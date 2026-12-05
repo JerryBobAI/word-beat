@@ -268,10 +268,12 @@ function now() { return paused ? pausedAt : rawNow() - pauseTotal; }
 function togglePause() {
   if (!paused) {
     paused = true; pausedAt = rawNow() - pauseTotal; pauseStart = rawNow();
+    uiSnd('pause');
     if ('speechSynthesis' in window) speechSynthesis.cancel();
     if (replayView && replayView.forceDone) replayView.forceDone();   // pausing voids playback — its voice must never leak under later words
   } else {
     pauseTotal += rawNow() - pauseStart; paused = false;
+    uiSnd('resume');
     if (actx) nextTick = actx.currentTime + 0.05;
     if (replayView) {                      // the replay was cut by this pause — say it again from zero
       replayView.hi = 0; replayView.t0 = now(); replayView.seen = false;
@@ -569,11 +571,13 @@ var shake = 0, pulse = 0, punch = 0, overlayA = 0;
 var hitFlashLane = -1, hitFlashAt = -9;
 
 var phase = 'word';                     // 'word' | 'sentence'
-var settings = { echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0 };   // echo off by default: play first, repeat after; bombs are opt-in
+var settings = { echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true };   // echo off by default: play first, repeat after; bombs are opt-in
 var settingsOpen = false, settingsFromPlay = false;
 var chartUnits = [], chartMap = [], flyers = [], chartFadeAt = -1;   // hit letters fly back to banner slots
+var padSweepAt = -1, padSweepTones = [];               // sentence-complete arpeggio: pads light in note order
 var czUnits = [];                        // zh chunks inherit the lane colour of the words they translate
 var typing = null;                       // type-the-sentence stage: pos/hits/errAt/doneAt drive the score line
+var typeFlashAt = -9, typeFlashCol = '255,255,255';    // per-word typed-right: whole-bg breath flash colour
 var laneHitAt = [-9, -9, -9, -9];
 var bombBeepAt = -9, boomFlashAt = -9;   // bomb proximity-beep clock + explosion red-flash clock                      // per-lane hit time — keycap Q-bounce clock
 var TONES = [                                        // hit voices, warm to bright — pick one in settings
@@ -635,18 +639,23 @@ function buildChart(labels, mode, tones) {
       chartMap.push({ off: off, len: 1 });
     }
   }
+  if (mode === 'word' && labels.length === 1) {   // one-syllable word = one whole note: drop it again, twice — repeats come quicker, each on its own lane
+    var gap = BEAT * 0.7;
+    for (var rk = 1; rk <= 2; rk++) notes.push({ s: labels[0], idx: 0, t: wordStart + rk * gap, lane: rk % LANES, tone: tones[0], done: false, judged: null });
+  }
   if (mode === 'sentence' && curSent.cz && curSent.cz.length) {       // zh words, each mapped to its English word's index
     czUnits = curSent.cz.map(function (p) { return { txt: p[0], wi: p[1], x: 0, w: 0 }; });
   }
   if (settings.bombs) {                 // bomb mode: some notes ride a bomb — hit them in time or they blow
     var lastBomb = -9;
     for (var bk = 2; bk < notes.length - 1; bk++) {
-      if (bk - lastBomb >= 3 && Math.random() < 0.22) { notes[bk].bomb = true; lastBomb = bk; }
+      if (bk - lastBomb >= 3 && Math.random() < 0.22) { notes[bk].bomb = true; notes[bk].bombY = 0.3 + Math.random() * 0.5; lastBomb = bk; }
     }
   }
   phase = mode;
   wordDone = false;
-  wordEndAt = wordStart + labels.length * BEAT + 0.9;
+  var lastNote = notes.length ? notes[notes.length - 1].t : wordStart;
+  wordEndAt = Math.max(wordStart + labels.length * BEAT, lastNote + BEAT) + 0.9;   // triplet replays push the stage out
   tickN = 0; punch = 1;                 // zoom punch on every new chart
 }
 function buildWord(i) {
@@ -730,7 +739,7 @@ function confirmRepeat() {               // space/tap: user echoed — play thei
 function nextWord() {
   wordIx++;
   if (wordIx < WORDS.length) buildWord(wordIx);
-  else state = 'result';
+  else { state = 'result'; uiSnd('finish'); }
 }
 function startGame() {
   ensureAudio();
@@ -743,16 +752,20 @@ function startGame() {
   }
   wordIx = 0; particles = []; floats = []; rings = [];
   state = 'play';
+  uiSnd('go');
   buildWord(0);
 }
 
 // ---------------------------------------------------------------- judging
+function bombCrashT(n) {               // the moment the falling block reaches the mine sitting mid-lane
+  return n.t - TRAVEL * (judgeY() - H * n.bombY) / (judgeY() + 120);
+}
 function judge(lane) {
   var t = now(), best = null, bestDt = 1e9;
   for (var i = 0; i < notes.length; i++) {
     var n = notes[i];
     if (n.done || n.lane !== lane) continue;
-    var dt = t - n.t;
+    var dt = t - (n.bomb ? bombCrashT(n) : n.t);   // a bomb note is judged when the block reaches the mine, not the line
     if (dt < -GOOD || dt > GOOD) continue;
     if (Math.abs(dt) < Math.abs(bestDt)) { best = n; bestDt = dt; }
   }
@@ -767,10 +780,13 @@ function judge(lane) {
   keyThump();                                          // the keycap's own thud — impact you feel
   launchFlyers(best);                                  // hit letters spring home into the banner
   laneHitAt[lane] = t;                                 // keycap Q-bounce clock starts
-  if (best.bomb) {                                     // defused! sparks of relief
-    floats.push({ txt: 'DEFUSED!', x: laneX(lane), y: judgeY() - 90, t: t, col: '#4ecdc4', life: 1 });
-    for (var dp = 0; dp < 16; dp++) particles.push({ x: laneX(lane) + (Math.random() - 0.5) * 50, y: judgeY() - 30, vx: (Math.random() - 0.5) * 300, vy: -80 - Math.random() * 200, t: t, col: dp % 2 ? '#4ecdc4' : '#ffffff', g: 700, size: 3, life: 0.8 });
-    defuseSnd();
+  if (best.bomb) {                                     // defused: the mine detonates safely mid-lane — a hit you feel
+    var byy = H * best.bombY;
+    boomFlashAt = t; boom(); shake = 12;               // the whole page jolts — it really did blow up
+    defuseSnd();                                       // …with the rising clicks of relief on top
+    floats.push({ txt: 'DEFUSED!', x: laneX(lane), y: byy - 46, t: t, col: '#4ecdc4', life: 1 });
+    for (var dp = 0; dp < 30; dp++) particles.push({ x: laneX(lane) + (Math.random() - 0.5) * 44, y: byy, vx: (Math.random() - 0.5) * 520, vy: -100 - Math.random() * 320, t: t, col: dp % 3 ? '#4ecdc4' : (dp % 2 ? '#ffffff' : '#ffb347'), g: 800, size: 3.5, life: 0.9 });
+    rings.push({ x: laneX(lane), y: byy, t: t, col: '#4ecdc4', dur: 0.5 });
   }
   if (actx && combo % 5 === 0) {                      // combo milestone: rising glissando + rainbow ring
     pianoNote(PENTA[(best.tone + 2) % PENTA.length], actx.currentTime + 0.08, 0.7);
@@ -901,9 +917,25 @@ function keyThump() {                  // the keycap's impact voice — selectab
   }
 }
 function typeKey(ch) {                 // the typing stage's keystroke voice — selectable in settings
-  if (!actx || settings.typeSnd === 3) return;   // 3 = SILENT
+  if (!actx || settings.typeSnd === 4) return;   // 4 = SILENT
   var t0 = actx.currentTime, kind = settings.typeSnd, o, g;
-  if (kind === 0) {                    // TYPEWRITER: grit click + low thock — a mechanical strike
+  if (kind === 0) {                    // BLUE SWITCH: crisp click-jacket tick, then the bottom-out thock — two-stage, tactile
+    var src = actx.createBufferSource(); src.buffer = noiseBuf();
+    var bp = actx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 4800; bp.Q.value = 4;
+    g = actx.createGain();
+    g.gain.setValueAtTime(0.5, t0);
+    g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.028);   // the click: high, tight, gone in 30 ms
+    src.connect(bp); bp.connect(g); g.connect(actx.destination);
+    src.start(t0); src.stop(t0 + 0.032);
+    var o2 = actx.createOscillator(), g2 = actx.createGain();   // bottom-out a hair later — the tactile drop
+    o2.type = 'sine';
+    o2.frequency.setValueAtTime(170 + (ch ? (ch.charCodeAt(0) % 5) * 11 : 0), t0 + 0.008);
+    g2.gain.setValueAtTime(0.001, t0);
+    g2.gain.setValueAtTime(0.36, t0 + 0.008);
+    g2.gain.exponentialRampToValueAtTime(0.001, t0 + 0.055);
+    o2.connect(g2); g2.connect(actx.destination);
+    o2.start(t0); o2.stop(t0 + 0.06);
+  } else if (kind === 1) {             // TYPEWRITER: grit click + low thock — a mechanical strike
     var src = actx.createBufferSource(); src.buffer = noiseBuf();
     var bp = actx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 2400; bp.Q.value = 2.5;
     g = actx.createGain();
@@ -918,7 +950,7 @@ function typeKey(ch) {                 // the typing stage's keystroke voice —
     g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.06);
     o.connect(g); g.connect(actx.destination);
     o.start(t0); o.stop(t0 + 0.08);
-  } else if (kind === 1) {             // POP: a bubbly blip whose pitch wanders per key
+  } else if (kind === 2) {             // POP: a bubbly blip whose pitch wanders per key
     o = actx.createOscillator(); g = actx.createGain();
     o.type = 'sine';
     o.frequency.setValueAtTime(520 + (ch ? (ch.charCodeAt(0) % 9) * 40 : 0), t0);
@@ -927,7 +959,7 @@ function typeKey(ch) {                 // the typing stage's keystroke voice —
     g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.09);
     o.connect(g); g.connect(actx.destination);
     o.start(t0); o.stop(t0 + 0.1);
-  } else {                             // KNOCK: woody tap, kin of the keycap thud
+  } else if (kind === 3) {             // KNOCK: woody tap, kin of the keycap thud
     o = actx.createOscillator(); g = actx.createGain();
     o.type = 'triangle';
     o.frequency.setValueAtTime(240, t0);
@@ -948,6 +980,47 @@ function typeErr() {                   // wrong key: a short rude buzz — the s
   g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.14);
   o.connect(g); g.connect(actx.destination);
   o.start(t0); o.stop(t0 + 0.16);
+}
+function uiSnd(kind) {                 // control sounds — each one says its meaning: sink down, lift up, walk on, the end
+  if (!actx) return;
+  var t0 = actx.currentTime;
+  function slide(f0, f1, dt, vol) {    // a soft glide between two pitches
+    var o = actx.createOscillator(), g = actx.createGain();
+    o.type = 'sine';
+    o.frequency.setValueAtTime(f0, t0 + dt);
+    o.frequency.exponentialRampToValueAtTime(f1, t0 + dt + 0.14);
+    g.gain.setValueAtTime(0.001, t0 + dt);
+    g.gain.setValueAtTime(vol, t0 + dt + 0.01);
+    g.gain.exponentialRampToValueAtTime(0.001, t0 + dt + 0.17);
+    o.connect(g); g.connect(actx.destination); o.start(t0 + dt); o.stop(t0 + dt + 0.2);
+  }
+  function blip(f, dt, vol) {          // a short marimba-ish tick
+    var o = actx.createOscillator(), g = actx.createGain();
+    o.type = 'triangle'; o.frequency.value = f;
+    g.gain.setValueAtTime(vol, t0 + dt);
+    g.gain.exponentialRampToValueAtTime(0.001, t0 + dt + 0.12);
+    o.connect(g); g.connect(actx.destination); o.start(t0 + dt); o.stop(t0 + dt + 0.14);
+  }
+  if (kind === 'pause') { slide(520, 240, 0, 0.28); slide(390, 180, 0.09, 0.22); }        // sinking: two falls — everything settles
+  else if (kind === 'resume') { slide(240, 520, 0, 0.28); slide(300, 640, 0.09, 0.22); }  // the exact mirror: lifted back up
+  else if (kind === 'open') { blip(880, 0, 0.18); }                                        // settings: high tick opens
+  else if (kind === 'close') { blip(660, 0, 0.15); }                                       // low tick closes
+  else if (kind === 'go') { blip(523.25, 0, 0.3); blip(659.25, 0.08, 0.3); blip(783.99, 0.16, 0.3); }   // C5 E5 G5: walking up — here we go
+  else if (kind === 'finish') { blip(659.25, 0, 0.32); blip(783.99, 0.09, 0.32); blip(1046.5, 0.18, 0.32); blip(1318.5, 0.3, 0.36); } // E5 G5 C6 E6: brighter, higher — the run is done
+}
+function wordDoneSnd(tone) {           // a word typed right: a glassy ping on the word's own tone —
+  if (!actx) return;                   // the chart arpeggio's cousin: same melody, different voice
+  var t0 = actx.currentTime, f = PENTA[tone % PENTA.length] * 2;   // an octave up, off the piano's register
+  var o = actx.createOscillator(), g = actx.createGain();
+  o.type = 'sine'; o.frequency.value = f;
+  g.gain.setValueAtTime(0.26, t0);
+  g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.5);
+  o.connect(g); g.connect(actx.destination); o.start(t0); o.stop(t0 + 0.55);
+  var o2 = actx.createOscillator(), g2 = actx.createGain();       // faint upper partial: the glassy shimmer
+  o2.type = 'sine'; o2.frequency.value = f * 2;
+  g2.gain.setValueAtTime(0.06, t0);
+  g2.gain.exponentialRampToValueAtTime(0.001, t0 + 0.22);
+  o2.connect(g2); g2.connect(actx.destination); o2.start(t0); o2.stop(t0 + 0.25);
 }
 function startTyping() {               // after the sentence chart: type what you just played
   var txt = curSent.t.replace(/,/g, '').replace(/\s+/g, ' ').trim();   // keep the capital letters and the full stop — drop only inner commas
@@ -972,6 +1045,8 @@ function handleType(ch) {              // right keys light up one by one; wrong 
     while (typing.pos < typing.text.length && !/[a-zA-Z0-9 ]/.test(typing.text[typing.pos])) typing.pos++;   // the full stop lights up on its own — display, not a key
     if (doneWi >= 0 && typing.wordEnd[doneWi] < typing.pos) {   // a word just got fully typed
       var wu = chartUnits[doneWi];
+      typeFlashAt = t;                                     // the screen breathes once in this word's colour
+      if (notes[doneWi]) { typeFlashCol = LANE_RGB[notes[doneWi].lane]; wordDoneSnd(notes[doneWi].tone); }
       if (wu && wu.col === '#6a6a72' && notes[doneWi]) {
         wu.col = LANE_COLORS[notes[doneWi].lane];   // typing it right revives a missed word
         wu.popAt = t;                               // the banner word hops as it relights
@@ -1130,22 +1205,33 @@ function update() {
   // metronome pulse for visuals
   var b = Math.floor((t - wordStart) / BEAT);
   if (b !== lastPulseBeat) { lastPulseBeat = b; }
-  for (var ob = 0; ob < orbs.length; ob++) {            // ambient orbs drift and wrap
-    orbs[ob].x += orbs[ob].vx * 0.016; orbs[ob].y += orbs[ob].vy * 0.016;
-    if (orbs[ob].x < -orbs[ob].r) orbs[ob].x = W + orbs[ob].r;
-    if (orbs[ob].x > W + orbs[ob].r) orbs[ob].x = -orbs[ob].r;
-    if (orbs[ob].y < -orbs[ob].r) orbs[ob].y = H + orbs[ob].r;
-    if (orbs[ob].y > H + orbs[ob].r) orbs[ob].y = -orbs[ob].r;
-  }
+  // ambient orbs drift as lissajous around their anchors in draw(); no per-frame integration here
 
-  // bomb proximity beeps: the nearest live bomb pings faster as it closes in
+  // bomb proximity beeps: the nearest live bomb pings faster as its block closes in on the mine
   if (settings.bombs && actx) {
     var bn = null;
     for (var bi = 0; bi < notes.length; bi++) {
-      var bdd = notes[bi].t - t;
+      var bdd = (notes[bi].bomb ? bombCrashT(notes[bi]) : notes[bi].t) - t;
       if (notes[bi].bomb && !notes[bi].done && bdd > 0 && bdd < 1.4) { if (!bn || bdd < bn) bn = bdd; }
     }
     if (bn && t - bombBeepAt > Math.max(0.1, bn * 0.22)) { bombBeepAt = t; bombBeep(); }
+  }
+
+  // bomb crash: the block reached the mine mid-lane and nobody pressed — it blows right there
+  if (settings.bombs) for (var ci = 0; ci < notes.length; ci++) {
+    var cn = notes[ci];
+    if (!cn.bomb || cn.done) continue;
+    if (t < bombCrashT(cn)) continue;
+    cn.judged = 'miss'; cn.done = true; cn.crashed = true;   // crashed: the block itself is gone in the blast
+    var cr = chartMap[cn.idx];         // its units grey out in the banner, same as a plain miss
+    if (cr) for (var cu = cr.off; cu < cr.off + cr.len; cu++) if (chartUnits[cu] && !chartUnits[cu].flying) chartUnits[cu].col = '#6a6a72';
+    boomFlashAt = t; boom(); shake = 12;
+    var cyy = H * cn.bombY;
+    floats.push({ txt: 'BOOM!', x: laneX(cn.lane), y: cyy - 40, t: t, col: '#ff5a3c', life: 1.1 });
+    floats.push({ txt: 'MISS', x: laneX(cn.lane), y: cyy + 30, t: t, col: '#888' });
+    for (var bp = 0; bp < 26; bp++) particles.push({ x: laneX(cn.lane) + (Math.random() - 0.5) * 44, y: cyy, vx: (Math.random() - 0.5) * 480, vy: -80 - Math.random() * 300, t: t, col: bp % 3 ? '#ff8c42' : '#ff5a3c', g: 900, size: 3.5, life: 0.9 });
+    rings.push({ x: laneX(cn.lane), y: cyy, t: t, col: '#ff5a3c', dur: 0.5 });
+    combo = 0; missN++;
   }
 
   // misses
@@ -1155,11 +1241,6 @@ function update() {
       n.judged = 'miss'; n.done = true;
       var mr = chartMap[n.idx];          // missed unit turns grey in the banner — and stays colourful at the end
       if (mr) for (var mu = mr.off; mu < mr.off + mr.len; mu++) if (chartUnits[mu] && !chartUnits[mu].flying) chartUnits[mu].col = '#6a6a72';
-      if (n.bomb) {                      // a missed bomb blows: red flash, boom, shrapnel — a miss you feel
-        boomFlashAt = t; boom(); shake = 8;
-        floats.push({ txt: 'BOOM!', x: laneX(n.lane), y: judgeY() - 60, t: t, col: '#ff5a3c', life: 1.1 });
-        for (var bp = 0; bp < 22; bp++) particles.push({ x: laneX(n.lane) + (Math.random() - 0.5) * 40, y: judgeY() - 20, vx: (Math.random() - 0.5) * 420, vy: -60 - Math.random() * 260, t: t, col: bp % 3 ? '#ff8c42' : '#ff5a3c', g: 900, size: 3.5, life: 0.9 });
-      }
       combo = 0; missN++;
       floats.push({ txt: 'MISS', x: laneX(n.lane), y: judgeY() - 40, t: t, col: '#888' });
       for (var d = 0; d < 6; d++) particles.push({ x: laneX(n.lane) + (Math.random() - 0.5) * 70, y: judgeY(), vx: (Math.random() - 0.5) * 100, vy: -30 - Math.random() * 90, t: t, col: '#6a6a72', g: 800, size: 3, life: 0.8 });
@@ -1204,13 +1285,15 @@ function update() {
     } else {
       var st = notes.map(function (n) { return n.tone; });
       wordChord(st);                       // closing chord on the sentence's own melody
+      padSweepAt = t; padSweepTones = st;  // pads replay the arpeggio in light — one pad per note, same 0.1s grid
       confettiRain();
       rings.push({ x: W / 2, y: H * 0.35, t: t, rainbow: true });   // sentence chart done: same ring as the word chart
       say(curSent.t, 1);                   // fluent repeat after playing it
       floats.push({ txt: curSent.t + '  ' + curSent.zh, x: W / 2, y: H * 0.35, t: t, col: '#4ecdc4', big: true, life: 2.8 });
       after(2800, function () {            // then type the sentence you just played — the echo stage follows it
         if (state !== 'play') return;
-        startTyping();
+        if (settings.typeDrill) startTyping();
+        else finishTyping();               // typing drill off: straight to the echo stage
       });
     }
   }
@@ -1222,7 +1305,7 @@ function update() {
     if (q.sway) q.x += Math.sin(t * 5 + q.sway) * 0.7; // confetti drifts side to side as it falls
   }
   for (var f = floats.length - 1; f >= 0; f--) if (t - floats[f].t > (floats[f].life || 0.8)) floats.splice(f, 1);
-  for (var r = rings.length - 1; r >= 0; r--) if (t - rings[r].t > (rings[r].rainbow ? 0.6 : 0.3)) rings.splice(r, 1);
+  for (var r = rings.length - 1; r >= 0; r--) if (t - rings[r].t > (rings[r].dur || (rings[r].rainbow ? 0.6 : 0.3))) rings.splice(r, 1);
   if (shake > 0) shake *= 0.85;
   if (pulse > 0) pulse -= 0.05;
   if (punch > 0) punch *= 0.88;        // zoom punch decays — it was set every chart but never decayed (permanent 3.5% zoom)
@@ -1238,17 +1321,28 @@ function draw() {
   cx.fillStyle = g; cx.fillRect(0, 0, W, H);
   var bfa = t - boomFlashAt;             // a blown bomb washes the screen red for a beat
   if (bfa >= 0 && bfa < 0.3) { cx.fillStyle = 'rgba(255,60,40,' + (0.26 * (1 - bfa / 0.3)) + ')'; cx.fillRect(0, 0, W, H); }
+  var tfA = t - typeFlashAt;             // a word typed right: the whole bg takes one slow breath of its colour
+  if (tfA >= 0 && tfA < 1.6) {
+    var tfE = tfA < 0.45 ? Math.sin((tfA / 0.45) * Math.PI / 2) : Math.cos(Math.min(1, (tfA - 0.45) / 1.15) * Math.PI / 2);
+    cx.fillStyle = 'rgba(' + typeFlashCol + ',' + (tfE * 0.16).toFixed(3) + ')';
+    cx.fillRect(0, 0, W, H);
+  }
+  cx.save();
+  if (shake > 0.2) cx.translate((Math.random() - 0.5) * shake * 1.3, (Math.random() - 0.5) * shake * 1.3);   // the blast rocks the backdrop too
   drawRain(t);                          // the word's own characters drift down — ambience, never competing
-  if (!orbs.length) for (var oi = 0; oi < 6; oi++) orbs.push({ x: Math.random() * W, y: Math.random() * H * 0.75, r: 100 + Math.random() * 170, c: oi % 4, vx: (Math.random() - 0.5) * 16, vy: (Math.random() - 0.5) * 10, ph: Math.random() * 6.28 });
-  for (oi = 0; oi < orbs.length; oi++) {               // drifting glow orbs, breathing with the beat
+  if (!orbs.length) for (var oi = 0; oi < 6; oi++) orbs.push({ x: Math.random() * W, y: Math.random() * H * 0.75, r: 100 + Math.random() * 170, c: oi % 4, ax: 40 + Math.random() * 55, ay: 26 + Math.random() * 44, sx: 0.09 + Math.random() * 0.09, sy: 0.07 + Math.random() * 0.08, ph: Math.random() * 6.28 });
+  for (oi = 0; oi < orbs.length; oi++) {               // glow orbs: each wanders its own slow Lissajous loop around an anchor
     var ob = orbs[oi];
+    var ox = ob.x + Math.sin(t * ob.sx + ob.ph) * ob.ax;
+    var oy = ob.y + Math.sin(t * ob.sy + ob.ph * 1.7) * ob.ay;
     var tw = 0.09 + 0.05 * Math.sin(t * 0.8 + ob.ph) + Math.max(0, pulse) * 0.06;
-    var og = cx.createRadialGradient(ob.x, ob.y, 0, ob.x, ob.y, ob.r);
+    var og = cx.createRadialGradient(ox, oy, 0, ox, oy, ob.r);
     og.addColorStop(0, 'rgba(' + LANE_RGB[ob.c] + ',' + tw.toFixed(3) + ')');
     og.addColorStop(1, 'rgba(' + LANE_RGB[ob.c] + ',0)');
     cx.fillStyle = og;
-    cx.fillRect(ob.x - ob.r, ob.y - ob.r, ob.r * 2, ob.r * 2);
+    cx.fillRect(ox - ob.r, oy - ob.r, ob.r * 2, ob.r * 2);
   }
+  cx.restore();                         // backdrop done — the playfield keeps its own, bigger shake below
   var ps = 1 + punch * 0.035;                          // zoom punch + hit shake
   cx.translate(W / 2 + (Math.random() - 0.5) * shake, H / 2 + (Math.random() - 0.5) * shake);
   cx.scale(ps, ps);
@@ -1296,6 +1390,7 @@ function draw() {
   for (var i = 0; i < notes.length; i++) {
     var n = notes[i];
     var dt = n.t - t;
+    if (n.crashed) continue;                              // a block that hit a mine is gone — the blast ate it
     if (dt > TRAVEL || (n.done && n.judged !== 'miss' && t - n.t > 0.3)) continue;
     if (n.judged === 'miss' && t - n.t > 0.35) continue;   // missed blocks fade fast — never fall into the pads
     var y = judgeY() - (dt / TRAVEL) * (judgeY() + 120);
@@ -1323,23 +1418,32 @@ function draw() {
     cx.font = '600 ' + (n.s.length > 6 ? 18 : (n.s.length > 4 ? 22 : 26)) + 'px ' + FONT;
     cx.textAlign = 'center'; cx.textBaseline = 'middle';
     cx.fillText(n.s, 0, 0);
-    if (n.bomb && !n.done) {           // the bomb rider: black ball on a fuse, blinking faster as it nears the line
-      var near = Math.max(0, 1 - dt / TRAVEL);
-      var blink = dt < 1.2 ? (Math.sin(t * (6 + near * 26)) > 0 ? 1 : 0.3) : 1;
-      cx.save();
-      cx.translate(0, -bh / 2 - 17);
-      cx.scale(1 + Math.sin(t * 8) * 0.06, 1 - Math.sin(t * 8) * 0.06);   // nervous pulse
-      cx.globalAlpha *= blink;
-      cx.fillStyle = '#12121c';
-      cx.beginPath(); cx.arc(0, 0, 11, 0, 7); cx.fill();
-      cx.strokeStyle = 'rgba(255,90,60,' + (0.4 + near * 0.6) + ')'; cx.lineWidth = 2;   // rim heats up with proximity
-      cx.beginPath(); cx.arc(0, 0, 11, 0, 7); cx.stroke();
-      cx.strokeStyle = '#c9a227';      // fuse
-      cx.beginPath(); cx.moveTo(4, -9); cx.quadraticCurveTo(9, -16, 6, -20); cx.stroke();
-      cx.fillStyle = '#ffb347';        // spark
-      cx.beginPath(); cx.arc(6, -20, 2.5 + Math.sin(t * 22), 0, 7); cx.fill();
-      cx.restore();
-    }
+    cx.restore();
+    cx.globalAlpha = 1;
+  }
+  // mines: static bombs parked mid-lane, waiting for the falling block — blink faster as it closes in
+  if (settings.bombs) for (var mb = 0; mb < notes.length; mb++) {
+    var mn = notes[mb];
+    if (!mn.bomb || mn.done) continue;
+    var mdt = mn.t - t;
+    if (mdt > TRAVEL + 1.2) continue;                     // appear a touch before the block enters
+    var mx = laneX(mn.lane), my = H * mn.bombY;
+    var mclose = Math.max(0, 1 - (bombCrashT(mn) - t) / 1.2);   // 0..1 as the block closes in
+    var mblink = mclose > 0.5 ? (Math.sin(t * (7 + mclose * 26)) > 0 ? 1 : 0.3) : 1;
+    cx.save();
+    cx.translate(mx, my);
+    cx.scale(1 + Math.sin(t * 7 + mn.t * 5) * 0.05, 1 - Math.sin(t * 7 + mn.t * 5) * 0.05);   // nervous pulse
+    cx.globalAlpha = mblink;
+    cx.fillStyle = '#12121c';
+    cx.beginPath(); cx.arc(0, 0, 19, 0, 7); cx.fill();
+    cx.strokeStyle = 'rgba(255,90,60,' + (0.4 + mclose * 0.6) + ')'; cx.lineWidth = 3;   // rim heats up with proximity
+    cx.beginPath(); cx.arc(0, 0, 19, 0, 7); cx.stroke();
+    cx.fillStyle = 'rgba(255,255,255,0.12)';   // a faint glint so the ball reads on the dark bg
+    cx.beginPath(); cx.arc(-6, -7, 5, 0, 7); cx.fill();
+    cx.strokeStyle = '#c9a227';        // fuse
+    cx.beginPath(); cx.moveTo(6, -15); cx.quadraticCurveTo(14, -25, 10, -31); cx.stroke();
+    cx.fillStyle = '#ffb347';          // spark
+    cx.beginPath(); cx.arc(10, -31, 3 + Math.sin(t * 22), 0, 7); cx.fill();
     cx.restore();
     cx.globalAlpha = 1;
   }
@@ -1353,11 +1457,12 @@ function draw() {
   cx.globalAlpha = 1;
   // rings (empty taps)
   for (var r = 0; r < rings.length; r++) {
-    var rg = rings[r], a = (t - rg.t) / (rg.rainbow ? 0.6 : 0.3);
+    var rg = rings[r], rdur = rg.dur || (rg.rainbow ? 0.6 : 0.3);
+    var a = (t - rg.t) / rdur;
     cx.globalAlpha = 1 - a;
-    cx.strokeStyle = rg.rainbow ? 'hsl(' + ((t * 400) % 360) + ',100%,65%)' : '#666';
-    cx.lineWidth = rg.rainbow ? 6 : 2;
-    cx.beginPath(); cx.arc(rg.x, rg.y, 20 + a * (rg.rainbow ? 260 : 30), 0, 7); cx.stroke();
+    cx.strokeStyle = rg.col || (rg.rainbow ? 'hsl(' + ((t * 400) % 360) + ',100%,65%)' : '#666');
+    cx.lineWidth = rg.col ? 4 : (rg.rainbow ? 6 : 2);
+    cx.beginPath(); cx.arc(rg.x, rg.y, 20 + a * (rg.col ? 120 : (rg.rainbow ? 260 : 30)), 0, 7); cx.stroke();
   }
   cx.globalAlpha = 1;
   cx.restore();                                          // end the above-the-line clip — floats render free
@@ -1418,8 +1523,8 @@ function draw() {
           var fp = chartFadeAt > 0 ? Math.min(1, Math.max(0, (t - chartFadeAt - hu * 0.07) / 0.35)) : 0;   // the fade sweeps left-to-right, a wave not a switch
           var wob = fp > 0 && fp < 1 ? Math.sin(fp * Math.PI) * -7 : 0;   // each letter lifts as the wave passes through it
           cx.fillStyle = u.col;
-          cx.fillText(u.txt, hX0 + hWs[hu] / 2, 84 + wob);
-          if (fp > 0) { cx.globalAlpha = fp; cx.fillStyle = 'rgba(255,255,255,0.95)'; cx.fillText(u.txt, hX0 + hWs[hu] / 2, 84 + wob); cx.globalAlpha = 1; }
+          cx.fillText(heroUnits[hu], hX0 + hWs[hu] / 2, 84 + wob);   // original token, not u.txt — hit text keeps its trailing punctuation
+          if (fp > 0) { cx.globalAlpha = fp; cx.fillStyle = 'rgba(255,255,255,0.95)'; cx.fillText(heroUnits[hu], hX0 + hWs[hu] / 2, 84 + wob); cx.globalAlpha = 1; }
         } else {
           cx.fillStyle = 'rgba(255,255,255,0.95)';
           cx.fillText(heroUnits[hu], hX0 + hWs[hu] / 2, 84);
@@ -1559,14 +1664,28 @@ function draw() {
     var press = (t - hitFlashAt < 0.15 && hitFlashLane === pl);
     var kbA = t - laneHitAt[pl];
     var kb = kbA > 0 && kbA < 0.45 ? Math.exp(-kbA * 9) * Math.sin(kbA * 26) : 0;   // Q-bounce: sink, overshoot up, settle
+    var sw = 0;                                    // arpeggio sweep: this pad's brightest un-decayed note
+    if (padSweepAt > 0) for (var sk = 0; sk < padSweepTones.length; sk++) {
+      if (sk % LANES !== pl) continue;             // note k lands on lane k%4 — the same pad the playfield used
+      var sa = t - padSweepAt - 0.05 - sk * 0.1;   // wordChord starts its notes at +0.05, one per 0.1s
+      if (sa > 0 && sa < 0.6) sw = Math.max(sw, Math.exp(-sa * 7));
+    }
     var px0 = pl * lw + 8, py0 = H - padH + kb * 9, pw0 = lw - 16, ph0 = H - 10 - py0;   // base stays planted — top edge squashes
     var kg = cx.createLinearGradient(0, py0, 0, py0 + ph0);
     if (press) { kg.addColorStop(0, LANE_COLORS[pl]); kg.addColorStop(1, 'rgba(' + LANE_RGB[pl] + ',0.55)'); }
     else { kg.addColorStop(0, '#262640'); kg.addColorStop(1, '#181830'); }
     cx.fillStyle = kg;
     roundRect(px0, py0, pw0, ph0, 16); cx.fill();
-    cx.strokeStyle = 'rgba(' + LANE_RGB[pl] + ',' + (press ? 0.95 : 0.45) + ')';    // lane-color rim
-    cx.lineWidth = press ? 4 : 2.5;
+    if (sw > 0.02) {                               // sweep flash: white rolls off the top into the lane colour, note-bright then gone
+      var sg = cx.createLinearGradient(0, py0, 0, py0 + ph0);
+      sg.addColorStop(0, 'rgba(255,255,255,' + (sw * 0.55).toFixed(3) + ')');
+      sg.addColorStop(0.55, 'rgba(' + LANE_RGB[pl] + ',' + (sw * 0.25).toFixed(3) + ')');
+      sg.addColorStop(1, 'rgba(255,255,255,0)');
+      cx.fillStyle = sg;
+      roundRect(px0, py0, pw0, ph0, 16); cx.fill();
+    }
+    cx.strokeStyle = 'rgba(' + LANE_RGB[pl] + ',' + Math.min(1, (press ? 0.95 : 0.45) + sw * 0.9) + ')';    // lane-color rim
+    cx.lineWidth = press ? 4 : sw > 0.05 ? 3.5 : 2.5;
     roundRect(px0, py0, pw0, ph0, 16); cx.stroke();
     cx.fillStyle = press ? 'rgba(18,18,31,0.92)' : LANE_COLORS[pl];
     cx.font = '600 22px ' + FONT; cx.textAlign = 'center'; cx.textBaseline = 'middle';
@@ -1779,7 +1898,7 @@ var ICON_PATHS = {
 var p2cache = {};
 function getP2(d) { if (!p2cache[d]) p2cache[d] = new Path2D(d); return p2cache[d]; }
 function drawWordIcon(name, x, y, s, col, lw) { // centered at x,y; 24x24 units scaled by s
-  var paths = ICON_PATHS[name];
+  var paths = ICON_PATHS[name] || SETTING_ICONS[name];
   if (!paths) {                              // no icon: special badge (color disc / digit / letter)
     cx.save();
     var NUMS = { one: '1', two: '2', three: '3', four: '4', five: '5' };
@@ -1873,20 +1992,33 @@ var THUMPS = [                         // keycap impact voices — same selector
   { name: '水滴', en: 'DROP' }
 ];
 var TYPE_SOUNDS = [                    // keystroke voices for the typing stage
+  { name: '青轴', en: 'BLUE SWITCH' },
   { name: '打字机', en: 'TYPEWRITER' },
   { name: '泡泡', en: 'POP' },
   { name: '敲木', en: 'KNOCK' },
   { name: '静音', en: 'SILENT' }
 ];
+var SETTING_ICONS = {                  // 24x24 line icons, one per settings row — same stroke language as the word icons
+  thump:     ['M4 9v6h4l5 4V5L8 9H4z', 'M16 9a4.5 4.5 0 0 1 0 6', 'M18.5 6.5a8 8 0 0 1 0 11'],
+  typeSnd:   ['M2 6h20v12H2z', 'M6 10h.5M10 10h.5M14 10h.5M18 10h.5', 'M7 14h10'],
+  tone:      ['M9 18V5l10-2v13', 'M9 18m-2.6 0a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0', 'M19 16m-2.6 0a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0'],
+  echoWord:  ['M12 3a2.5 2.5 0 0 1 2.5 2.5v6a2.5 2.5 0 0 1-5 0v-6A2.5 2.5 0 0 1 12 3z', 'M6.5 11a5.5 5.5 0 0 0 11 0', 'M12 16.5V21', 'M8.5 21h7'],
+  echoSent:  ['M4 10v4M8 8v8M12 5v14M16 8v8M20 10v4'],
+  chunkFirst:['M4 6h16M4 12h10M4 18h6'],
+  tick:      ['M9.5 3h5L18 19H6L9.5 3z', 'M12 8l4.5-4'],
+  bombs:     ['M12 13m-6.5 0a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0', 'M16.5 8.5l2.5-2.5', 'M20.5 4.5l1.2-1.2', 'M21 7l1.5-.5'],
+  typeDrill: ['M4 20L9.5 5l5.5 15', 'M6.5 14.5h6', 'M17.5 5v14', 'M15.5 5h4M15.5 19h4']
+};
 var SETTING_ROWS = [
+  { key: 'thump',      label: '撞击音效',   en: 'KEY THUMP', tone: true, voices: THUMPS },
+  { key: 'typeSnd',    label: '打字音效',   en: 'TYPE SOUND', tone: true, voices: TYPE_SOUNDS },
+  { key: 'tone',       label: '命中音色',   en: 'VOICE', tone: true },
+  { key: 'typeDrill',  label: '打字练习',   en: 'TYPING DRILL' },
   { key: 'echoWord',   label: '跟读单词',   en: 'ECHO WORD' },
   { key: 'echoSent',   label: '跟读句子',   en: 'ECHO SENTENCE' },
   { key: 'chunkFirst', label: '句子先分块', en: 'CHUNK FIRST', needs: 'echoSent' },
-  { key: 'tick',       label: '节拍底音',   en: 'METRONOME' },
-  { key: 'thump',      label: '撞击音效',   en: 'KEY THUMP', tone: true, voices: THUMPS },
-  { key: 'typeSnd',    label: '打字音效',   en: 'TYPE SOUND', tone: true, voices: TYPE_SOUNDS },
   { key: 'bombs',      label: '炸弹关卡',   en: 'BOMBS' },
-  { key: 'tone',       label: '命中音色',   en: 'VOICE', tone: true }
+  { key: 'tick',       label: '节拍底音',   en: 'METRONOME' }
 ];
 var PANEL = { w: 480, rowH: 66, headH: 88, pad: 30 };  // panel geometry, shared by draw + hit tests
 function panelBox() {
@@ -1900,10 +2032,12 @@ function openSettings() {              // opening mid-play pauses the run; closi
     togglePause();
   }
   settingsOpen = true;
+  uiSnd('open');
 }
 function closeSettings() {
   if (!settingsOpen) return;
   settingsOpen = false;
+  uiSnd('close');
   if (settingsFromPlay) {
     settingsFromPlay = false;
     togglePause();
@@ -1942,13 +2076,14 @@ function drawSettingsPanel() {
   for (var i = 0; i < SETTING_ROWS.length; i++) {
     var r = SETTING_ROWS[i], ry = b.y + PANEL.headH + i * PANEL.rowH + PANEL.rowH / 2;
     var dim = r.needs && !settings[r.needs];           // chunk-first dims out when sentence echo is off
+    drawWordIcon(r.key, b.x + 42, ry + 2, 1.1, dim ? 'rgba(255,255,255,0.15)' : '#4ecdc4', 1.8);   // row icon leads the label
     cx.textAlign = 'left';
     cx.fillStyle = dim ? 'rgba(255,255,255,0.28)' : 'rgba(255,255,255,0.88)';
     cx.font = '600 20px ' + FONT;
-    cx.fillText(r.label, b.x + 30, ry - 2);
+    cx.fillText(r.label, b.x + 62, ry - 2);
     cx.fillStyle = dim ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.38)';
     cx.font = '12px ' + FONT;
-    cx.fillText(r.en, b.x + 30, ry + 16);
+    cx.fillText(r.en, b.x + 62, ry + 16);
     if (r.tone) drawToneRow(b.x + b.w - 30, ry, r);
     else drawToggle(b.x + b.w - 30, ry, settings[r.key], dim);
   }
@@ -2009,17 +2144,28 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
 }
 var logoTap = { i: -1, at: -9 };                       // start-screen letter blocks answer a tap with their letter name
 var LOGO_BLOCKS = [ { dx: -120, dy: -26 }, { dx: 0, dy: -58 }, { dx: 120, dy: 14 } ];
+function drawLaneText(txt, cxp, cy, font, gap) {       // each word's chars wear the four lane colours, in reading order
+  cx.font = font; cx.textAlign = 'center'; cx.textBaseline = 'middle';
+  var g = gap || 8, widths = [], lanes = [], tot = -g, li = 0;
+  for (var i = 0; i < txt.length; i++) {
+    if (txt[i] === ' ') { widths.push(0); lanes.push(-1); tot += g; li = 0; continue; }   // a space resets: four colours per word
+    var w = cx.measureText(txt[i]).width;
+    widths.push(w); lanes.push(li++); tot += w + g;
+  }
+  var x0 = cxp - tot / 2;
+  for (i = 0; i < txt.length; i++) {
+    if (lanes[i] >= 0) { cx.fillStyle = LANE_COLORS[lanes[i] % 4]; cx.fillText(txt[i], x0 + widths[i] / 2, cy); }
+    x0 += widths[i] + g;
+  }
+}
 function drawStart() {
   var t = now();
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
   drawLogo(W / 2, H * 0.315, 1, t);                    // the mark: letter blocks falling onto the judge line
-  cx.fillStyle = '#fff';
-  cx.font = '600 64px ' + FONT;
-  cx.fillText('单词节拍', W / 2, H * 0.52);
-  cx.font = '600 20px ' + FONT; cx.fillStyle = '#9aa';
-  cx.fillText('W O R D   B E A T', W / 2, H * 0.52 + 48);
+  drawLaneText('单词节拍', W / 2, H * 0.52, '600 64px ' + FONT, 8);        // four chars, four lanes
+  drawLaneText('WORD BEAT', W / 2, H * 0.52 + 48, '600 20px ' + FONT, 14); // same rule: WORD and BEAT each cycle the four
   cx.font = '15px ' + FONT; cx.fillStyle = '#778';
-  cx.fillText('音节就是节拍 · ba-na-na 三拍三声 · 点字母听发音', W / 2, H * 0.52 + 82);
+  cx.fillText('音节就是节拍 · ba-na-na 三拍三声 · 点上方 a b c 听发音', W / 2, H * 0.52 + 82);
   var a = 0.5 + 0.5 * Math.sin(t * 3);                 // space is the only door in
   cx.strokeStyle = 'rgba(78,205,196,' + (0.35 + 0.45 * a) + ')';
   cx.lineWidth = 3;
@@ -2028,7 +2174,7 @@ function drawStart() {
   cx.font = '600 24px ' + FONT;
   cx.fillText('按 空格 开始', W / 2, H * 0.66);
   cx.font = '13px ' + FONT; cx.fillStyle = '#667';
-  cx.fillText('keys: D F J K  ·  space: 确认 / 暂停', W / 2, H * 0.66 + 58);
+  cx.fillText('键盘 D F J K  ·  空格 确认 / 暂停', W / 2, H * 0.66 + 58);
 }
 function drawLogo(x, y, s, t) {        // word-beat mark: ABC letter blocks falling onto the judge line
   cx.save();
@@ -2083,7 +2229,8 @@ function drawNote(x, y, s, col, t) {   // outlined eighth note — the beat made
   cx.restore();
 }
 var LETTER_NAMES = {   // letter names spelled out: a bare letter (even lowercase) can still read "capital A"
-  a: 'ay', b: 'bee', c: 'see', d: 'dee', e: 'ee', f: 'eff', g: 'gee', h: 'aitch',
+  a: 'ay',   // NOT 'ey' — Samantha reads "ey" exactly like "e" (same duration); "ay" = /eɪ/ on the English voice
+  b: 'bee', c: 'see', d: 'dee', e: 'ee', f: 'eff', g: 'gee', h: 'aitch',
   i: 'eye', j: 'jay', k: 'kay', l: 'ell', m: 'em', n: 'en', o: 'oh', p: 'pee',
   q: 'cue', r: 'are', s: 'ess', t: 'tee', u: 'you', v: 'vee', w: 'double you',
   x: 'ex', y: 'why', z: 'zee'
@@ -2146,6 +2293,15 @@ if (SHOT) {
   // frozen clock at 2.3s: one block at the line, two in flight, fresh hit on lane 3
   t0 = performance.now();
   if (/[?&]shot=3/.test(location.search)) { state = 'icons'; }   // icon preview sheet
+  else if (/[?&]shot=7/.test(location.search)) { settingsOpen = true; }   // settings panel staging: row icons, selectors, toggles
+  else if (/[?&]shot=8/.test(location.search)) {   // mines staging: two parked bombs mid-lane, lane 1 blinking near impact
+    state = 'play'; wordIx = 0; settings.bombs = true;
+    notes = [
+      { s: 'na', t: 3.57, lane: 1, done: false, judged: null, bomb: true, bombY: 0.5 },
+      { s: 'na', t: 4.60, lane: 2, done: false, judged: null, bomb: true, bombY: 0.62 }
+    ];
+    wordStart = 1.2; wordEndAt = 99; combo = 3; score = 620;
+  }
   else if (/[?&]shot=4/.test(location.search)) {   // repeat-overlay staging: chunk echo with per-chunk zh
     state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
     curSent = WORDS[2].sents[1];
