@@ -1013,7 +1013,7 @@ function wordChord(tones) { // arpeggio the word's own motif, then chord — eac
 var state = 'start';                    // start | play | result
 var wordIx = 0, notes = [], wordStart = 0, wordDone = false, wordEndAt = 0;
 var combo = 0, maxCombo = 0, perfectN = 0, goodN = 0, missN = 0, score = 0;
-var runDefuses = 0, savePill = null;                  // per-run defuses feed the score card; savePill is the result screen's export hitbox
+var runDefuses = 0, savePill = null, resultAt = 0;    // per-run defuses feed the score card; savePill is the result screen's export hitbox; resultAt gates restart clicks
 var particles = [], floats = [], rings = [];
 var lastPt = 0;                                           // previous update's clock for the particle integrator
 var orbs = [];                                        // neon candy: drifting glow orbs
@@ -1262,7 +1262,7 @@ function nextWord() {
   wordIx++;
   if (wordIx < WORDS.length) buildWord(wordIx);
   else {
-    state = 'result'; uiSnd('finish');
+    state = 'result'; resultAt = now(); uiSnd('finish');
     ACH.games++; saveAch();
     unlockBadge('tier');                // a full run always lands Tier Clear — the finisher badge
     if (!missN) unlockBadge('clean');   // zero misses across the whole deck — the run of a life
@@ -1837,6 +1837,7 @@ function tap(x, y) {
     tryLogoTap(x, y); return;
   }
   if (state === 'result') {              // the pill exports the share card; anywhere else restarts — the hint says so, and touch-only kids need it
+    if (now() - resultAt < 0.8) return;  // the last chart's splash clicks must not throw the card away — a beat of arrival time before restart fires (review 2026-12-06)
     if (savePill && x >= savePill.x && x <= savePill.x + savePill.w && y >= savePill.y && y <= savePill.y + savePill.h) saveCard();
     else startGame();
     return;
