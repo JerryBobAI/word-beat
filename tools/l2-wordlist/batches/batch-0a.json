@@ -1,0 +1,1842 @@
+[
+ {
+  "word": "time",
+  "zh": "时间",
+  "syllables": [
+   "time"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "What time is it now?",
+    "zh": "现在几点了？",
+    "g": 1,
+    "cz": [
+     [
+      "现在",
+      4
+     ],
+     [
+      "几点",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We have enough time to play.",
+    "zh": "我们有足够的时间玩。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "足够的时间",
+      3
+     ],
+     [
+      "玩",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma tells me a story at bedtime every time I visit her.",
+    "zh": "每次我去看奶奶，她都在睡前给我讲一个故事。",
+    "g": 3,
+    "cz": [
+     [
+      "每次",
+      8
+     ],
+     [
+      "她",
+      0
+     ],
+     [
+      "睡前",
+      6
+     ],
+     [
+      "给我",
+      2
+     ],
+     [
+      "讲一个故事",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "morning",
+  "zh": "早晨",
+  "syllables": [
+   "mor",
+   "ning"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Good morning, Miss Li!",
+    "zh": "李老师，早上好！",
+    "g": 1,
+    "cz": [
+     [
+      "李老师",
+      3
+     ],
+     [
+      "早上好",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The birds sing in the morning.",
+    "zh": "鸟儿在早晨唱歌。",
+    "g": 2,
+    "cz": [
+     [
+      "鸟儿",
+      1
+     ],
+     [
+      "在早晨",
+      5
+     ],
+     [
+      "唱歌",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Every morning I eat breakfast and walk to school with my brother.",
+    "zh": "每天早晨我都吃早饭，然后和哥哥一起走去学校。",
+    "g": 3,
+    "cz": [
+     [
+      "每天早晨",
+      1
+     ],
+     [
+      "我",
+      2
+     ],
+     [
+      "吃早饭",
+      4
+     ],
+     [
+      "和哥哥一起",
+      11
+     ],
+     [
+      "走去学校",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "afternoon",
+  "zh": "下午",
+  "syllables": [
+   "af",
+   "ter",
+   "noon"
+  ],
+  "tones": [
+   2,
+   5,
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "See you this afternoon!",
+    "zh": "下午见！",
+    "g": 1,
+    "cz": [
+     [
+      "下午见",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We play football in the afternoon.",
+    "zh": "我们下午踢足球。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "下午",
+      5
+     ],
+     [
+      "踢足球",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "In the afternoon the sun shines brightly on the quiet little garden.",
+    "zh": "下午，阳光灿烂地照在安静的小花园上。",
+    "g": 3,
+    "cz": [
+     [
+      "下午",
+      2
+     ],
+     [
+      "阳光",
+      4
+     ],
+     [
+      "照在",
+      5
+     ],
+     [
+      "安静的小花园上",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "noon",
+  "zh": "中午",
+  "syllables": [
+   "noon"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Let's eat at noon.",
+    "zh": "我们中午吃饭吧。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "中午",
+      3
+     ],
+     [
+      "吃饭",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The sun is high at noon.",
+    "zh": "中午太阳很高。",
+    "g": 2,
+    "cz": [
+     [
+      "中午",
+      5
+     ],
+     [
+      "太阳",
+      1
+     ],
+     [
+      "很高",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "At noon we sit under a big tree and eat our lunch together.",
+    "zh": "中午我们坐在一棵大树下一起吃午饭。",
+    "g": 3,
+    "cz": [
+     [
+      "中午",
+      1
+     ],
+     [
+      "我们",
+      2
+     ],
+     [
+      "坐在一棵大树下",
+      7
+     ],
+     [
+      "一起吃午饭",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "night",
+  "zh": "夜晚",
+  "syllables": [
+   "night"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The moon shines at night.",
+    "zh": "月亮在夜晚发光。",
+    "g": 1,
+    "cz": [
+     [
+      "月亮",
+      1
+     ],
+     [
+      "在夜晚",
+      4
+     ],
+     [
+      "发光",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "I go to bed at nine every night.",
+    "zh": "我每晚九点上床睡觉。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "每晚",
+      7
+     ],
+     [
+      "九点上床睡觉",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Many stars come out in the dark night sky above the hills.",
+    "zh": "许多星星出现在群山上方漆黑的夜空中。",
+    "g": 3,
+    "cz": [
+     [
+      "许多星星",
+      1
+     ],
+     [
+      "出现在",
+      2
+     ],
+     [
+      "群山上方",
+      11
+     ],
+     [
+      "漆黑的夜空",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tonight",
+  "zh": "今晚",
+  "syllables": [
+   "to",
+   "night"
+  ],
+  "tones": [
+   5,
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "We watch TV tonight.",
+    "zh": "我们今晚看电视。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "今晚",
+      3
+     ],
+     [
+      "看电视",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Are you free tonight after dinner, Tom?",
+    "zh": "汤姆，今晚晚饭后你有空吗？",
+    "g": 2,
+    "cz": [
+     [
+      "汤姆",
+      6
+     ],
+     [
+      "今晚",
+      3
+     ],
+     [
+      "晚饭后",
+      4
+     ],
+     [
+      "你",
+      1
+     ],
+     [
+      "有空吗",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My family will cook dumplings tonight because Grandma is coming to visit.",
+    "zh": "我们家今晚要包饺子，因为奶奶要来看我们。",
+    "g": 3,
+    "cz": [
+     [
+      "我们家",
+      1
+     ],
+     [
+      "今晚",
+      5
+     ],
+     [
+      "包饺子",
+      4
+     ],
+     [
+      "因为奶奶",
+      7
+     ],
+     [
+      "要来看我们",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tomorrow",
+  "zh": "明天",
+  "syllables": [
+   "to",
+   "mor",
+   "row"
+  ],
+  "tones": [
+   5,
+   3,
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Tomorrow is my birthday.",
+    "zh": "明天是我的生日。",
+    "g": 1,
+    "cz": [
+     [
+      "明天",
+      0
+     ],
+     [
+      "我的生日",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "It will rain tomorrow, I think.",
+    "zh": "我想明天会下雨。",
+    "g": 2,
+    "cz": [
+     [
+      "我想",
+      5
+     ],
+     [
+      "明天",
+      3
+     ],
+     [
+      "会下雨",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Tomorrow morning our class will visit the science museum by bus.",
+    "zh": "明天上午我们班要坐公交车去参观科学博物馆。",
+    "g": 3,
+    "cz": [
+     [
+      "明天",
+      0
+     ],
+     [
+      "上午",
+      1
+     ],
+     [
+      "我们班",
+      3
+     ],
+     [
+      "坐公交车",
+      10
+     ],
+     [
+      "参观",
+      5
+     ],
+     [
+      "科学博物馆",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "yesterday",
+  "zh": "昨天",
+  "syllables": [
+   "yes",
+   "ter",
+   "day"
+  ],
+  "tones": [
+   5,
+   2,
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "It rained hard yesterday.",
+    "zh": "昨天下了很大的雨。",
+    "g": 1,
+    "cz": [
+     [
+      "昨天",
+      3
+     ],
+     [
+      "下了",
+      1
+     ],
+     [
+      "很大的雨",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "I finished all my homework yesterday afternoon.",
+    "zh": "我昨天下午写完了所有作业。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "昨天下午",
+      5
+     ],
+     [
+      "写完了所有作业",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Yesterday we went to the farm and saw cows, ducks and a fat pig.",
+    "zh": "昨天我们去了农场，看到了奶牛、鸭子和一头肥猪。",
+    "g": 3,
+    "cz": [
+     [
+      "昨天",
+      0
+     ],
+     [
+      "我们",
+      1
+     ],
+     [
+      "去了农场",
+      5
+     ],
+     [
+      "看到了",
+      7
+     ],
+     [
+      "奶牛",
+      8
+     ],
+     [
+      "鸭子",
+      9
+     ],
+     [
+      "肥猪",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "date",
+  "zh": "日期",
+  "syllables": [
+   "date"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "What is the date today?",
+    "zh": "今天几号？",
+    "g": 1,
+    "cz": [
+     [
+      "今天几号",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Please write the date on your paper.",
+    "zh": "请在纸上写上日期。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "纸上",
+      6
+     ],
+     [
+      "写上日期",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The date of the school trip is written at the top of the page.",
+    "zh": "学校郊游的日期写在页面的最上面。",
+    "g": 3,
+    "cz": [
+     [
+      "学校郊游的日期",
+      1
+     ],
+     [
+      "写在",
+      7
+     ],
+     [
+      "页面的最上面",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "moment",
+  "zh": "时刻",
+  "syllables": [
+   "mo",
+   "ment"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Wait a moment, please.",
+    "zh": "请等一下。",
+    "g": 1,
+    "cz": [
+     [
+      "请等一下",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "That was a really happy moment for me.",
+    "zh": "那对我来说真是一个快乐的时刻。",
+    "g": 2,
+    "cz": [
+     [
+      "那",
+      0
+     ],
+     [
+      "对我来说",
+      7
+     ],
+     [
+      "快乐的时刻",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The moment the bell rang, all the children ran out to the playground.",
+    "zh": "铃声响的那一刻，所有的孩子都跑到了操场上。",
+    "g": 3,
+    "cz": [
+     [
+      "铃声响的那一刻",
+      1
+     ],
+     [
+      "所有的孩子",
+      7
+     ],
+     [
+      "跑到了操场上",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "period",
+  "zh": "时期",
+  "syllables": [
+   "pe",
+   "ri",
+   "od"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "We have art this period.",
+    "zh": "这节课我们上美术。",
+    "g": 1,
+    "cz": [
+     [
+      "这节课",
+      4
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "上美术",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The class period is forty minutes.",
+    "zh": "一节课的时长是四十分钟。",
+    "g": 2,
+    "cz": [
+     [
+      "一节课的时长",
+      2
+     ],
+     [
+      "四十分钟",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dinosaurs lived on Earth during a long period before people appeared.",
+    "zh": "恐龙在人类出现之前的很长一段时期生活在地球上。",
+    "g": 3,
+    "cz": [
+     [
+      "恐龙",
+      0
+     ],
+     [
+      "人类出现之前",
+      8
+     ],
+     [
+      "很长一段时期",
+      7
+     ],
+     [
+      "地球上",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "history",
+  "zh": "历史",
+  "syllables": [
+   "his",
+   "to",
+   "ry"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "I like history class.",
+    "zh": "我喜欢历史课。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "历史课",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa loves reading books about history.",
+    "zh": "爷爷喜欢读关于历史的书。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "喜欢读",
+      1
+     ],
+     [
+      "关于历史的书",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In history we learned how people built the Great Wall long ago.",
+    "zh": "在历史课上，我们学了很久以前人们怎样修建长城。",
+    "g": 3,
+    "cz": [
+     [
+      "历史课",
+      1
+     ],
+     [
+      "我们",
+      2
+     ],
+     [
+      "学了",
+      3
+     ],
+     [
+      "很久以前",
+      11
+     ],
+     [
+      "修建长城",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "future",
+  "zh": "未来",
+  "syllables": [
+   "fu",
+   "ture"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The future looks bright!",
+    "zh": "未来一片光明！",
+    "g": 1,
+    "cz": [
+     [
+      "未来",
+      1
+     ],
+     [
+      "一片光明",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "What will schools be like in the future?",
+    "zh": "将来学校会是什么样？",
+    "g": 2,
+    "cz": [
+     [
+      "将来",
+      7
+     ],
+     [
+      "学校",
+      2
+     ],
+     [
+      "会是什么样",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She practices the piano every day for a music career in the future.",
+    "zh": "她每天练钢琴，为了将来从事音乐事业。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "每天",
+      5
+     ],
+     [
+      "练钢琴",
+      3
+     ],
+     [
+      "将来",
+      12
+     ],
+     [
+      "音乐事业",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "age",
+  "zh": "年龄",
+  "syllables": [
+   "age"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "What age are you?",
+    "zh": "你多大了？",
+    "g": 1,
+    "cz": [
+     [
+      "你多大",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "My sister is the same age as me.",
+    "zh": "我妹妹和我同龄。",
+    "g": 2,
+    "cz": [
+     [
+      "我妹妹",
+      1
+     ],
+     [
+      "和我",
+      7
+     ],
+     [
+      "同龄",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "At the age of five, the little girl could already swim across the pool.",
+    "zh": "五岁时，这个小女孩就已经能游过游泳池了。",
+    "g": 3,
+    "cz": [
+     [
+      "五岁",
+      2
+     ],
+     [
+      "这个小女孩",
+      7
+     ],
+     [
+      "游过游泳池",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wind",
+  "zh": "风",
+  "syllables": [
+   "wind"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The wind is strong today.",
+    "zh": "今天风很大。",
+    "g": 1,
+    "cz": [
+     [
+      "今天",
+      4
+     ],
+     [
+      "风很大",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "A cool wind blows through the trees.",
+    "zh": "凉爽的风吹过树林。",
+    "g": 2,
+    "cz": [
+     [
+      "凉爽的风",
+      2
+     ],
+     [
+      "吹过树林",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "When the wind blows, the colorful kites dance high above the field.",
+    "zh": "起风的时候，五颜六色的风筝在田野上空高高飞舞。",
+    "g": 3,
+    "cz": [
+     [
+      "起风的时候",
+      2
+     ],
+     [
+      "五颜六色的风筝",
+      6
+     ],
+     [
+      "田野上空",
+      11
+     ],
+     [
+      "飞舞",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mountain",
+  "zh": "山",
+  "syllables": [
+   "moun",
+   "tain"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The mountain is very tall.",
+    "zh": "这座山非常高。",
+    "g": 1,
+    "cz": [
+     [
+      "这座山",
+      1
+     ],
+     [
+      "非常高",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We climbed the tall mountain together last Sunday.",
+    "zh": "上周日我们一起爬了那座高山。",
+    "g": 2,
+    "cz": [
+     [
+      "上周日",
+      7
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "一起",
+      5
+     ],
+     [
+      "爬了那座高山",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "From the top of the mountain we could see the whole green valley below.",
+    "zh": "从山顶上我们可以看到下面整个绿色的山谷。",
+    "g": 3,
+    "cz": [
+     [
+      "山顶上",
+      5
+     ],
+     [
+      "我们",
+      6
+     ],
+     [
+      "看到",
+      8
+     ],
+     [
+      "绿色的山谷",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "air",
+  "zh": "空气",
+  "syllables": [
+   "air"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Open the window for fresh air.",
+    "zh": "打开窗户呼吸新鲜空气。",
+    "g": 1,
+    "cz": [
+     [
+      "打开窗户",
+      0
+     ],
+     [
+      "新鲜空气",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The air by the sea smells clean.",
+    "zh": "海边的空气闻起来很清新。",
+    "g": 2,
+    "cz": [
+     [
+      "海边的空气",
+      1
+     ],
+     [
+      "闻起来很清新",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Birds and planes both fly through the air, but birds use their wings.",
+    "zh": "鸟和飞机都在空中飞，但鸟用的是自己的翅膀。",
+    "g": 3,
+    "cz": [
+     [
+      "鸟和飞机",
+      0
+     ],
+     [
+      "空中",
+      7
+     ],
+     [
+      "飞",
+      4
+     ],
+     [
+      "翅膀",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "water",
+  "zh": "水",
+  "syllables": [
+   "wa",
+   "ter"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "I drink water every day.",
+    "zh": "我每天喝水。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "每天",
+      4
+     ],
+     [
+      "喝水",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The water in the river is clean.",
+    "zh": "河里的水很干净。",
+    "g": 2,
+    "cz": [
+     [
+      "河里的",
+      4
+     ],
+     [
+      "水",
+      1
+     ],
+     [
+      "很干净",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Water boils at one hundred degrees and turns into steam.",
+    "zh": "水在一百度沸腾，变成蒸汽。",
+    "g": 3,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "在一百度",
+      1
+     ],
+     [
+      "沸腾",
+      5
+     ],
+     [
+      "变成",
+      7
+     ],
+     [
+      "蒸汽",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fire",
+  "zh": "火",
+  "syllables": [
+   "fire"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Don't play with fire!",
+    "zh": "不要玩火！",
+    "g": 1,
+    "cz": [
+     [
+      "不要玩火",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We cooked the fish over a fire.",
+    "zh": "我们在火上烤了鱼。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "火上",
+      6
+     ],
+     [
+      "烤了鱼",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Long ago people made a fire to keep warm and to cook their food.",
+    "zh": "很久以前人们生火取暖、做熟食物。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "人们",
+      2
+     ],
+     [
+      "生火",
+      5
+     ],
+     [
+      "取暖、做熟食物",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ice",
+  "zh": "冰",
+  "syllables": [
+   "ice"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The ice is very cold.",
+    "zh": "冰非常凉。",
+    "g": 1,
+    "cz": [
+     [
+      "冰",
+      1
+     ],
+     [
+      "非常凉",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Put some ice in my juice, please.",
+    "zh": "请给我的果汁加点冰。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      6
+     ],
+     [
+      "果汁",
+      5
+     ],
+     [
+      "加点冰",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "In winter the lake turns into ice, and we skate on it carefully.",
+    "zh": "冬天湖面结成冰，我们小心地在上面滑冰。",
+    "g": 3,
+    "cz": [
+     [
+      "冬天",
+      1
+     ],
+     [
+      "湖面",
+      3
+     ],
+     [
+      "结成冰",
+      6
+     ],
+     [
+      "滑冰",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "smoke",
+  "zh": "烟",
+  "syllables": [
+   "smoke"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The smoke is gray.",
+    "zh": "烟是灰色的。",
+    "g": 1,
+    "cz": [
+     [
+      "烟",
+      1
+     ],
+     [
+      "灰色的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "White smoke rose from the fire.",
+    "zh": "白烟从火里升起。",
+    "g": 2,
+    "cz": [
+     [
+      "白烟",
+      1
+     ],
+     [
+      "从火里",
+      5
+     ],
+     [
+      "升起",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Thin smoke rose from the chimney of the little house in the woods.",
+    "zh": "树林里小房子的烟囱升起淡淡的烟。",
+    "g": 3,
+    "cz": [
+     [
+      "树林里",
+      12
+     ],
+     [
+      "小房子",
+      9
+     ],
+     [
+      "烟囱",
+      5
+     ],
+     [
+      "淡淡的烟",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "heat",
+  "zh": "热",
+  "syllables": [
+   "heat"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "I can feel the heat.",
+    "zh": "我能感觉到热。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "感觉到",
+      2
+     ],
+     [
+      "热",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The heat of the sun melts the snow.",
+    "zh": "太阳的热把雪融化了。",
+    "g": 2,
+    "cz": [
+     [
+      "太阳的",
+      4
+     ],
+     [
+      "热",
+      1
+     ],
+     [
+      "雪融化了",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "During the heat of summer, we drink cold juice and rest in the shade.",
+    "zh": "盛夏酷热时，我们喝冷饮，在阴凉处休息。",
+    "g": 3,
+    "cz": [
+     [
+      "盛夏",
+      4
+     ],
+     [
+      "酷热",
+      2
+     ],
+     [
+      "冷饮",
+      8
+     ],
+     [
+      "阴凉处",
+      13
+     ],
+     [
+      "休息",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ground",
+  "zh": "地面",
+  "syllables": [
+   "ground"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Leaves fall to the ground.",
+    "zh": "树叶落到地上。",
+    "g": 1,
+    "cz": [
+     [
+      "树叶",
+      0
+     ],
+     [
+      "落到",
+      1
+     ],
+     [
+      "地上",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The ground is wet after the rain.",
+    "zh": "雨后地面是湿的。",
+    "g": 2,
+    "cz": [
+     [
+      "雨后",
+      6
+     ],
+     [
+      "地面",
+      1
+     ],
+     [
+      "湿的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The little rabbit dug a deep hole in the warm soft ground.",
+    "zh": "小兔子在温暖松软的地面挖了一个深深的洞。",
+    "g": 3,
+    "cz": [
+     [
+      "小兔子",
+      2
+     ],
+     [
+      "温暖松软的",
+      10
+     ],
+     [
+      "地面",
+      11
+     ],
+     [
+      "深深的洞",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sky",
+  "zh": "天空",
+  "syllables": [
+   "sky"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Look at the blue sky!",
+    "zh": "看那蓝色的天空！",
+    "g": 1,
+    "cz": [
+     [
+      "看",
+      0
+     ],
+     [
+      "蓝色的天空",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The stars fill the night sky.",
+    "zh": "星星布满夜空。",
+    "g": 2,
+    "cz": [
+     [
+      "星星",
+      1
+     ],
+     [
+      "布满",
+      2
+     ],
+     [
+      "夜空",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the evening the sky turns orange and pink before the sun goes down.",
+    "zh": "傍晚太阳落山前，天空变成橙色和粉色。",
+    "g": 3,
+    "cz": [
+     [
+      "傍晚",
+      2
+     ],
+     [
+      "太阳落山前",
+      11
+     ],
+     [
+      "天空",
+      4
+     ],
+     [
+      "橙色和粉色",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "river",
+  "zh": "河",
+  "syllables": [
+   "ri",
+   "ver"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The river runs fast.",
+    "zh": "河水流得很急。",
+    "g": 1,
+    "cz": [
+     [
+      "河水",
+      1
+     ],
+     [
+      "流得很急",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Ducks swim in the calm river.",
+    "zh": "鸭子在平静的河里游泳。",
+    "g": 2,
+    "cz": [
+     [
+      "鸭子",
+      0
+     ],
+     [
+      "平静的",
+      4
+     ],
+     [
+      "河里",
+      5
+     ],
+     [
+      "游泳",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We followed the river all the way to the old wooden bridge.",
+    "zh": "我们沿着河一路走到了古老的木桥。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "沿着河",
+      3
+     ],
+     [
+      "一路",
+      6
+     ],
+     [
+      "古老的木桥",
+      11
+     ]
+    ]
+   }
+  ]
+ }
+]

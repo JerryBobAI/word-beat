@@ -1,0 +1,2178 @@
+[
+ {
+  "word": "complicated",
+  "zh": "复杂的",
+  "syllables": [
+   "com",
+   "pli",
+   "ca",
+   "ted"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This puzzle is too complicated.",
+    "zh": "这个拼图太复杂了。",
+    "g": 1,
+    "cz": [
+     [
+      "这个拼图",
+      0
+     ],
+     [
+      "太复杂了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My homework has a complicated question about maps.",
+    "zh": "我的作业里有一道关于地图的复杂问题。",
+    "g": 2,
+    "cz": [
+     [
+      "我的作业里",
+      0
+     ],
+     [
+      "有",
+      2
+     ],
+     [
+      "一道",
+      3
+     ],
+     [
+      "关于地图的",
+      6
+     ],
+     [
+      "复杂",
+      4
+     ],
+     [
+      "问题",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old computer in our classroom is very complicated and hard to use.",
+    "zh": "我们教室里那台旧电脑非常复杂，很难使用。",
+    "g": 3,
+    "cz": [
+     [
+      "我们教室里",
+      5
+     ],
+     [
+      "旧电脑",
+      2
+     ],
+     [
+      "非常复杂",
+      8
+     ],
+     [
+      "很难使用",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "simple",
+  "zh": "简单的",
+  "syllables": [
+   "sim",
+   "ple"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The math test was simple.",
+    "zh": "这次数学测验很简单。",
+    "g": 1,
+    "cz": [
+     [
+      "这次数学测验",
+      1
+     ],
+     [
+      "很简单",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma made a simple breakfast of bread and milk.",
+    "zh": "奶奶做了一顿面包加牛奶的简单早餐。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶做了",
+      0
+     ],
+     [
+      "一顿",
+      2
+     ],
+     [
+      "面包加牛奶的",
+      6
+     ],
+     [
+      "简单",
+      3
+     ],
+     [
+      "早餐",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little bird built a simple nest with just three sticks and some grass.",
+    "zh": "小鸟只用三根树枝和一些草搭了一个简单的巢。",
+    "g": 3,
+    "cz": [
+     [
+      "小鸟",
+      2
+     ],
+     [
+      "只用三根树枝",
+      10
+     ],
+     [
+      "和一些草",
+      13
+     ],
+     [
+      "搭了",
+      3
+     ],
+     [
+      "一个简单的",
+      5
+     ],
+     [
+      "巢",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fun",
+  "zh": "有趣的",
+  "syllables": [
+   "fun"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The game is so much fun.",
+    "zh": "这个游戏太有趣了。",
+    "g": 1,
+    "cz": [
+     [
+      "这个游戏",
+      1
+     ],
+     [
+      "太有趣了",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We had fun at the zoo with our class.",
+    "zh": "我们全班在动物园玩得很开心。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "全班",
+      8
+     ],
+     [
+      "在动物园",
+      5
+     ],
+     [
+      "玩得很开心",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Splashing in the puddles after rain is great fun for little kids.",
+    "zh": "雨后在小水坑里踩水对小孩子来说是很大的乐趣。",
+    "g": 3,
+    "cz": [
+     [
+      "雨后",
+      5
+     ],
+     [
+      "在小水坑里",
+      3
+     ],
+     [
+      "踩水",
+      1
+     ],
+     [
+      "对小孩子来说",
+      11
+     ],
+     [
+      "是",
+      6
+     ],
+     [
+      "很大的乐趣",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "horrible",
+  "zh": "可怕的",
+  "syllables": [
+   "hor",
+   "ri",
+   "ble"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The storm sounds horrible outside.",
+    "zh": "外面的暴风雨听起来很可怕。",
+    "g": 1,
+    "cz": [
+     [
+      "外面的",
+      4
+     ],
+     [
+      "暴风雨",
+      1
+     ],
+     [
+      "听起来",
+      2
+     ],
+     [
+      "很可怕",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "I had a horrible dream about a wolf.",
+    "zh": "我做了一个关于狼的可怕的梦。",
+    "g": 2,
+    "cz": [
+     [
+      "我做了",
+      0
+     ],
+     [
+      "一个",
+      2
+     ],
+     [
+      "关于狼的",
+      7
+     ],
+     [
+      "可怕的",
+      3
+     ],
+     [
+      "梦",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The witch in the story has a horrible laugh that scares the little animals.",
+    "zh": "故事里的女巫有一声可怕的笑声，吓坏了小动物们。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里的",
+      4
+     ],
+     [
+      "女巫",
+      1
+     ],
+     [
+      "有",
+      5
+     ],
+     [
+      "一声可怕的",
+      7
+     ],
+     [
+      "笑声",
+      8
+     ],
+     [
+      "吓坏了小动物们",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "weird",
+  "zh": "怪异的",
+  "syllables": [
+   "weird"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That cat makes a weird sound.",
+    "zh": "那只猫发出怪异的叫声。",
+    "g": 1,
+    "cz": [
+     [
+      "那只猫",
+      1
+     ],
+     [
+      "发出",
+      2
+     ],
+     [
+      "怪异的",
+      4
+     ],
+     [
+      "叫声",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My brother wore weird socks to school today.",
+    "zh": "我哥哥今天穿着怪异的袜子去上学。",
+    "g": 2,
+    "cz": [
+     [
+      "我哥哥",
+      0
+     ],
+     [
+      "今天",
+      7
+     ],
+     [
+      "穿着",
+      2
+     ],
+     [
+      "怪异的",
+      3
+     ],
+     [
+      "袜子",
+      4
+     ],
+     [
+      "去上学",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The old tree at the end of our street looks weird in the fog.",
+    "zh": "我们街尾那棵老树在雾中看起来怪怪的。",
+    "g": 3,
+    "cz": [
+     [
+      "我们街尾",
+      8
+     ],
+     [
+      "那棵老树",
+      2
+     ],
+     [
+      "在雾中",
+      13
+     ],
+     [
+      "看起来",
+      9
+     ],
+     [
+      "怪怪的",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "strange",
+  "zh": "奇怪的",
+  "syllables": [
+   "strange"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I hear a strange noise upstairs.",
+    "zh": "我听到楼上有奇怪的声音。",
+    "g": 1,
+    "cz": [
+     [
+      "我听到",
+      0
+     ],
+     [
+      "楼上有",
+      5
+     ],
+     [
+      "奇怪的",
+      3
+     ],
+     [
+      "声音",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A strange dog followed us home after school.",
+    "zh": "放学后一只奇怪的狗跟着我们回了家。",
+    "g": 2,
+    "cz": [
+     [
+      "放学后",
+      7
+     ],
+     [
+      "一只奇怪的",
+      1
+     ],
+     [
+      "狗",
+      2
+     ],
+     [
+      "跟着我们回了家",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Something strange happened in the library when all the books fell off the shelf.",
+    "zh": "当所有的书都从架子上掉下来时，图书馆里发生了奇怪的事。",
+    "g": 3,
+    "cz": [
+     [
+      "当所有的书",
+      9
+     ],
+     [
+      "掉下来时",
+      10
+     ],
+     [
+      "图书馆里",
+      5
+     ],
+     [
+      "发生了",
+      2
+     ],
+     [
+      "奇怪的",
+      1
+     ],
+     [
+      "事",
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comfortable",
+  "zh": "舒服的",
+  "syllables": [
+   "com",
+   "for",
+   "ta",
+   "ble"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This chair is very comfortable.",
+    "zh": "这把椅子非常舒服。",
+    "g": 1,
+    "cz": [
+     [
+      "这把椅子",
+      1
+     ],
+     [
+      "非常舒服",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My new shoes are soft and comfortable for running.",
+    "zh": "我的新鞋又软又舒服，适合跑步。",
+    "g": 2,
+    "cz": [
+     [
+      "我的新鞋",
+      2
+     ],
+     [
+      "又软",
+      4
+     ],
+     [
+      "又舒服",
+      6
+     ],
+     [
+      "适合跑步",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The cat found a comfortable spot on the warm sofa and fell asleep quickly.",
+    "zh": "猫在温暖的沙发上找了个舒服的位置，很快就睡着了。",
+    "g": 3,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "在温暖的沙发上",
+      9
+     ],
+     [
+      "找了个",
+      2
+     ],
+     [
+      "舒服的",
+      4
+     ],
+     [
+      "位置",
+      5
+     ],
+     [
+      "很快就睡着了",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "incredible",
+  "zh": "难以置信的",
+  "syllables": [
+   "in",
+   "cred",
+   "i",
+   "ble"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The magic show was incredible.",
+    "zh": "这场魔术表演难以置信。",
+    "g": 1,
+    "cz": [
+     [
+      "这场魔术表演",
+      2
+     ],
+     [
+      "难以置信",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "An incredible rainbow appeared after the heavy rain stopped.",
+    "zh": "大雨停后出现了一道难以置信的彩虹。",
+    "g": 2,
+    "cz": [
+     [
+      "大雨停后",
+      7
+     ],
+     [
+      "出现了",
+      3
+     ],
+     [
+      "一道",
+      0
+     ],
+     [
+      "难以置信的",
+      1
+     ],
+     [
+      "彩虹",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The astronaut told us incredible stories about flying a spaceship around the earth.",
+    "zh": "宇航员给我们讲了难以置信的开飞船绕地球的故事。",
+    "g": 3,
+    "cz": [
+     [
+      "宇航员",
+      1
+     ],
+     [
+      "给我们讲了",
+      2
+     ],
+     [
+      "难以置信的",
+      4
+     ],
+     [
+      "开飞船绕地球的",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gross",
+  "zh": "恶心的",
+  "syllables": [
+   "gross"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The messy room looks gross.",
+    "zh": "凌乱的房间看起来很恶心。",
+    "g": 1,
+    "cz": [
+     [
+      "凌乱的房间",
+      2
+     ],
+     [
+      "看起来",
+      3
+     ],
+     [
+      "很恶心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dead bugs on the window look really gross.",
+    "zh": "窗子上的死虫子看起来真恶心。",
+    "g": 2,
+    "cz": [
+     [
+      "窗子上的",
+      4
+     ],
+     [
+      "死虫子",
+      1
+     ],
+     [
+      "看起来",
+      5
+     ],
+     [
+      "真恶心",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "He thought the lunch was gross, so he only ate the apple.",
+    "zh": "他觉得午饭很恶心，所以只吃了苹果。",
+    "g": 3,
+    "cz": [
+     [
+      "他觉得",
+      1
+     ],
+     [
+      "午饭",
+      3
+     ],
+     [
+      "很恶心",
+      5
+     ],
+     [
+      "所以",
+      6
+     ],
+     [
+      "只吃了",
+      9
+     ],
+     [
+      "苹果",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "regular",
+  "zh": "常规的",
+  "syllables": [
+   "reg",
+   "u",
+   "lar"
+  ],
+  "tones": [
+   1,
+   2,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This is my regular seat.",
+    "zh": "这是我的常规座位。",
+    "g": 1,
+    "cz": [
+     [
+      "这是我的",
+      2
+     ],
+     [
+      "常规座位",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We follow a regular schedule every school day.",
+    "zh": "每个上学日我们都会遵循常规时间表。",
+    "g": 2,
+    "cz": [
+     [
+      "每个上学日",
+      7
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "遵循",
+      1
+     ],
+     [
+      "常规",
+      3
+     ],
+     [
+      "时间表",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa walks his dog at the regular time every morning and evening without fail.",
+    "zh": "爷爷每天早晚都在固定时间遛狗，从不间断。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "每天",
+      8
+     ],
+     [
+      "早晚",
+      11
+     ],
+     [
+      "都在固定时间",
+      6
+     ],
+     [
+      "遛狗",
+      3
+     ],
+     [
+      "从不间断",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "same",
+  "zh": "相同的",
+  "syllables": [
+   "same"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "We wear the same uniform.",
+    "zh": "我们穿一样的校服。",
+    "g": 1,
+    "cz": [
+     [
+      "我们穿",
+      0
+     ],
+     [
+      "一样的",
+      3
+     ],
+     [
+      "校服",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My twin cousins look exactly the same to me.",
+    "zh": "我的双胞胎表弟在我看来长得一模一样。",
+    "g": 2,
+    "cz": [
+     [
+      "我的双胞胎表弟",
+      2
+     ],
+     [
+      "在我看来",
+      8
+     ],
+     [
+      "长得一模一样",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The two drawings look the same, but one has a hidden cat in it.",
+    "zh": "这两幅画乍看一样，但其中一幅藏着一只猫。",
+    "g": 3,
+    "cz": [
+     [
+      "这两幅画",
+      2
+     ],
+     [
+      "乍看一样",
+      5
+     ],
+     [
+      "但",
+      6
+     ],
+     [
+      "其中一幅",
+      7
+     ],
+     [
+      "藏着一只猫",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "different",
+  "zh": "不同的",
+  "syllables": [
+   "dif",
+   "fer",
+   "ent"
+  ],
+  "tones": [
+   1,
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "We like different colors.",
+    "zh": "我们喜欢不同的颜色。",
+    "g": 1,
+    "cz": [
+     [
+      "我们喜欢",
+      0
+     ],
+     [
+      "不同的",
+      2
+     ],
+     [
+      "颜色",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My sister and I go to different schools.",
+    "zh": "我姐姐和我上不同的学校。",
+    "g": 2,
+    "cz": [
+     [
+      "我姐姐",
+      1
+     ],
+     [
+      "和我",
+      3
+     ],
+     [
+      "上",
+      4
+     ],
+     [
+      "不同的",
+      6
+     ],
+     [
+      "学校",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Every snowflake has a different shape, so no two snowflakes are ever alike.",
+    "zh": "每片雪花都有不同的形状，所以没有两片雪花是一样的。",
+    "g": 3,
+    "cz": [
+     [
+      "每片雪花",
+      1
+     ],
+     [
+      "都有",
+      2
+     ],
+     [
+      "不同的",
+      4
+     ],
+     [
+      "形状",
+      5
+     ],
+     [
+      "所以",
+      6
+     ],
+     [
+      "没有两片雪花",
+      8
+     ],
+     [
+      "是一样的",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "typical",
+  "zh": "典型的",
+  "syllables": [
+   "ty",
+   "pi",
+   "cal"
+  ],
+  "tones": [
+   1,
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This is a typical school day.",
+    "zh": "这是典型的上学日。",
+    "g": 1,
+    "cz": [
+     [
+      "这是",
+      0
+     ],
+     [
+      "典型的",
+      3
+     ],
+     [
+      "上学日",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A typical breakfast here includes eggs and warm milk.",
+    "zh": "这里典型的早餐包括鸡蛋和热牛奶。",
+    "g": 2,
+    "cz": [
+     [
+      "这里",
+      3
+     ],
+     [
+      "典型的",
+      1
+     ],
+     [
+      "早餐",
+      2
+     ],
+     [
+      "包括",
+      4
+     ],
+     [
+      "鸡蛋",
+      5
+     ],
+     [
+      "热牛奶",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "On a typical rainy afternoon, Tom reads comics and drinks hot cocoa at home.",
+    "zh": "在一个典型的下雨午后，汤姆在家看漫画，喝热可可。",
+    "g": 3,
+    "cz": [
+     [
+      "在一个",
+      1
+     ],
+     [
+      "典型的",
+      2
+     ],
+     [
+      "下雨午后",
+      4
+     ],
+     [
+      "汤姆",
+      5
+     ],
+     [
+      "在家看漫画",
+      7
+     ],
+     [
+      "热可可",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "normal",
+  "zh": "正常的",
+  "syllables": [
+   "nor",
+   "mal"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Everything is back to normal.",
+    "zh": "一切恢复正常了。",
+    "g": 1,
+    "cz": [
+     [
+      "一切",
+      0
+     ],
+     [
+      "恢复正常了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "It is normal to feel nervous before a test.",
+    "zh": "考试前感到紧张是正常的。",
+    "g": 2,
+    "cz": [
+     [
+      "考试前感到紧张",
+      5
+     ],
+     [
+      "是正常的",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "After the fire drill, students walked back to class in a normal line.",
+    "zh": "消防演习后，学生们排着正常的队伍走回教室。",
+    "g": 3,
+    "cz": [
+     [
+      "消防演习后",
+      3
+     ],
+     [
+      "学生们",
+      4
+     ],
+     [
+      "排着正常的",
+      11
+     ],
+     [
+      "队伍",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "common",
+  "zh": "常见的",
+  "syllables": [
+   "com",
+   "mon"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Sparrows are common birds here.",
+    "zh": "麻雀是这里常见的鸟。",
+    "g": 1,
+    "cz": [
+     [
+      "麻雀",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "这里",
+      4
+     ],
+     [
+      "常见的",
+      2
+     ],
+     [
+      "鸟",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Colds are very common in winter.",
+    "zh": "感冒在冬天很常见。",
+    "g": 2,
+    "cz": [
+     [
+      "感冒",
+      0
+     ],
+     [
+      "在冬天",
+      5
+     ],
+     [
+      "很常见",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The rabbit is a common animal in our parks, and kids feed it carrots.",
+    "zh": "兔子是公园里常见的动物，很多孩子喂它胡萝卜。",
+    "g": 3,
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "公园里",
+      8
+     ],
+     [
+      "常见的",
+      4
+     ],
+     [
+      "动物",
+      5
+     ],
+     [
+      "很多孩子",
+      10
+     ],
+     [
+      "喂它胡萝卜",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "general",
+  "zh": "一般的",
+  "syllables": [
+   "gen",
+   "er",
+   "al"
+  ],
+  "tones": [
+   1,
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The general idea is simple.",
+    "zh": "大致的意思很简单。",
+    "g": 1,
+    "cz": [
+     [
+      "大致的意思",
+      1
+     ],
+     [
+      "很简单",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We had a general discussion about the class trip.",
+    "zh": "我们就班级旅行做了一般性的讨论。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "就班级旅行",
+      8
+     ],
+     [
+      "做了",
+      1
+     ],
+     [
+      "一般性的",
+      3
+     ],
+     [
+      "讨论",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In general, the students were happy with the new playground and the bigger library.",
+    "zh": "总体来说，学生们对新操场和更大的图书馆很满意。",
+    "g": 3,
+    "cz": [
+     [
+      "总体来说",
+      1
+     ],
+     [
+      "学生们",
+      3
+     ],
+     [
+      "对新操场",
+      9
+     ],
+     [
+      "和更大的",
+      12
+     ],
+     [
+      "图书馆",
+      13
+     ],
+     [
+      "很满意",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "popular",
+  "zh": "流行的",
+  "syllables": [
+   "pop",
+   "u",
+   "lar"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That song is very popular.",
+    "zh": "那首歌非常流行。",
+    "g": 1,
+    "cz": [
+     [
+      "那首歌",
+      1
+     ],
+     [
+      "非常流行",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Football is the most popular sport at our school.",
+    "zh": "足球是我们学校最受欢迎的运动。",
+    "g": 2,
+    "cz": [
+     [
+      "足球",
+      0
+     ],
+     [
+      "是我们学校",
+      8
+     ],
+     [
+      "最受欢迎的",
+      4
+     ],
+     [
+      "运动",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The popular train story is loved by children all over the world.",
+    "zh": "这个流行的火车故事深受全世界孩子们的喜爱。",
+    "g": 3,
+    "cz": [
+     [
+      "这个流行的",
+      1
+     ],
+     [
+      "火车故事",
+      3
+     ],
+     [
+      "深受",
+      5
+     ],
+     [
+      "全世界孩子们",
+      7
+     ],
+     [
+      "的喜爱",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "average",
+  "zh": "平均的",
+  "syllables": [
+   "av",
+   "er",
+   "age"
+  ],
+  "tones": [
+   1,
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "He is an average player.",
+    "zh": "他是个水平一般的球员。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "是个",
+      1
+     ],
+     [
+      "水平一般的",
+      3
+     ],
+     [
+      "球员",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The average temperature this week is twenty degrees.",
+    "zh": "本周的平均气温是二十度。",
+    "g": 2,
+    "cz": [
+     [
+      "本周的",
+      4
+     ],
+     [
+      "平均",
+      1
+     ],
+     [
+      "气温",
+      2
+     ],
+     [
+      "是二十度",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our team scores an average of three goals in every game this season.",
+    "zh": "我们队本赛季平均每场进三个球。",
+    "g": 3,
+    "cz": [
+     [
+      "我们队",
+      1
+     ],
+     [
+      "本赛季",
+      12
+     ],
+     [
+      "平均每场",
+      4
+     ],
+     [
+      "进三个球",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "particular",
+  "zh": "特别的",
+  "syllables": [
+   "par",
+   "tic",
+   "u",
+   "lar"
+  ],
+  "tones": [
+   3,
+   1,
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Is there a particular book?",
+    "zh": "有特别想看的书吗？",
+    "g": 1,
+    "cz": [
+     [
+      "有",
+      0
+     ],
+     [
+      "特别想看的",
+      3
+     ],
+     [
+      "书吗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My dad is very particular about fresh food.",
+    "zh": "我爸爸对新鲜食物非常讲究。",
+    "g": 2,
+    "cz": [
+     [
+      "我爸爸",
+      1
+     ],
+     [
+      "对新鲜食物",
+      7
+     ],
+     [
+      "非常讲究",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The pandas at the zoo like a particular kind of bamboo best of all.",
+    "zh": "动物园里的熊猫最喜欢一种特别的竹子。",
+    "g": 3,
+    "cz": [
+     [
+      "动物园里的",
+      4
+     ],
+     [
+      "熊猫",
+      1
+     ],
+     [
+      "最喜欢",
+      11
+     ],
+     [
+      "一种特别的",
+      7
+     ],
+     [
+      "竹子",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "own",
+  "zh": "自己的",
+  "syllables": [
+   "own"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I have my own room.",
+    "zh": "我有自己的房间。",
+    "g": 1,
+    "cz": [
+     [
+      "我有",
+      1
+     ],
+     [
+      "自己的",
+      3
+     ],
+     [
+      "房间",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little bird builds its own nest every spring.",
+    "zh": "小鸟每年春天都筑自己的巢。",
+    "g": 2,
+    "cz": [
+     [
+      "小鸟",
+      2
+     ],
+     [
+      "每年春天都筑",
+      3
+     ],
+     [
+      "自己的",
+      5
+     ],
+     [
+      "巢",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Each child made his own paper plane and flew it in the hall.",
+    "zh": "每个孩子都做了自己的纸飞机，在大厅里放飞。",
+    "g": 3,
+    "cz": [
+     [
+      "每个孩子",
+      1
+     ],
+     [
+      "都做了",
+      2
+     ],
+     [
+      "自己的",
+      4
+     ],
+     [
+      "纸飞机",
+      6
+     ],
+     [
+      "在大厅里放飞",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "serious",
+  "zh": "严肃的",
+  "syllables": [
+   "se",
+   "ri",
+   "ous"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The teacher looks very serious.",
+    "zh": "老师看起来很严肃。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "看起来",
+      2
+     ],
+     [
+      "很严肃",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He gave me a serious warning about safety.",
+    "zh": "他就安全给了我一个严肃的警告。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "就安全",
+      7
+     ],
+     [
+      "给了我",
+      1
+     ],
+     [
+      "一个严肃的",
+      4
+     ],
+     [
+      "警告",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The doctor said the dog was sick, but it was nothing serious.",
+    "zh": "医生说狗生病了，但并不严重。",
+    "g": 3,
+    "cz": [
+     [
+      "医生说",
+      1
+     ],
+     [
+      "狗生病了",
+      6
+     ],
+     [
+      "但并不严重",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "casual",
+  "zh": "随意的",
+  "syllables": [
+   "ca",
+   "sual"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "He wears casual clothes.",
+    "zh": "他穿随意的衣服。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "穿",
+      1
+     ],
+     [
+      "随意的",
+      2
+     ],
+     [
+      "衣服",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our talk was casual and full of laughs.",
+    "zh": "我们的聊天很随意，充满笑声。",
+    "g": 2,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "聊天",
+      1
+     ],
+     [
+      "很随意",
+      3
+     ],
+     [
+      "充满笑声",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "On Fridays school has a casual day and we wear funny clothes.",
+    "zh": "周五学校有个随意着装日，我们穿好玩的衣服。",
+    "g": 3,
+    "cz": [
+     [
+      "周五",
+      0
+     ],
+     [
+      "学校",
+      2
+     ],
+     [
+      "有个",
+      3
+     ],
+     [
+      "随意",
+      5
+     ],
+     [
+      "着装日",
+      6
+     ],
+     [
+      "我们",
+      8
+     ],
+     [
+      "穿",
+      9
+     ],
+     [
+      "好玩的",
+      10
+     ],
+     [
+      "衣服",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "important",
+  "zh": "重要的",
+  "syllables": [
+   "im",
+   "por",
+   "tant"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Water is important for us.",
+    "zh": "水对我们很重要。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "对我们",
+      4
+     ],
+     [
+      "很重要",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "It is important to wash your hands before dinner.",
+    "zh": "晚饭前洗手很重要。",
+    "g": 2,
+    "cz": [
+     [
+      "晚饭前",
+      8
+     ],
+     [
+      "洗手",
+      4
+     ],
+     [
+      "很重要",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The most important library rule is to keep your voice down and walk slowly.",
+    "zh": "图书馆最重要的规则是轻声慢步。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      3
+     ],
+     [
+      "最重要的",
+      2
+     ],
+     [
+      "规则是",
+      4
+     ],
+     [
+      "轻声慢步",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "main",
+  "zh": "主要的",
+  "syllables": [
+   "main"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The main road is very busy.",
+    "zh": "主要道路非常繁忙。",
+    "g": 1,
+    "cz": [
+     [
+      "主要道路",
+      1
+     ],
+     [
+      "非常繁忙",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Rice is the main food on our table.",
+    "zh": "米饭是我们餐桌上的主食。",
+    "g": 2,
+    "cz": [
+     [
+      "米饭",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "我们餐桌上的",
+      7
+     ],
+     [
+      "主食",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The main character is a small mouse who wants to see the sea.",
+    "zh": "主角是一只想去看看大海的小老鼠。",
+    "g": 3,
+    "cz": [
+     [
+      "主角",
+      1
+     ],
+     [
+      "是一只",
+      3
+     ],
+     [
+      "想去看看大海的",
+      12
+     ],
+     [
+      "小老鼠",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "formal",
+  "zh": "正式的",
+  "syllables": [
+   "for",
+   "mal"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "He wore a formal suit.",
+    "zh": "他穿了正式的西装。",
+    "g": 1,
+    "cz": [
+     [
+      "他穿了",
+      1
+     ],
+     [
+      "正式的",
+      3
+     ],
+     [
+      "西装",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We write a formal letter to the mayor.",
+    "zh": "我们给市长写一封正式的信。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "给市长",
+      7
+     ],
+     [
+      "写",
+      1
+     ],
+     [
+      "一封正式的",
+      3
+     ],
+     [
+      "信",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "At the formal dinner, everyone sat quietly and used knives and forks very carefully.",
+    "zh": "在正式晚宴上，大家安静地坐着，非常小心地使用刀叉。",
+    "g": 3,
+    "cz": [
+     [
+      "在正式",
+      2
+     ],
+     [
+      "晚宴上",
+      3
+     ],
+     [
+      "大家",
+      4
+     ],
+     [
+      "安静地坐着",
+      5
+     ],
+     [
+      "非常小心地使用刀叉",
+      11
+     ]
+    ]
+   }
+  ]
+ }
+]

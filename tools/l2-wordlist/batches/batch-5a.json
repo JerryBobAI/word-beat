@@ -1,0 +1,2064 @@
+[
+{
+"word": "emergency",
+"zh": "紧急情况",
+"syllables": [
+"e",
+"mer",
+"gen",
+"cy"
+],
+"tones": [
+2,
+3,
+1,
+4
+],
+"lv": 3,
+"sents": [
+{
+"t": "Call 911! It is an emergency.",
+"zh": "快打电话，这是紧急情况！",
+"g": 1,
+"cz": [
+[
+"快打电话",
+0
+],
+[
+"这是",
+2
+],
+[
+"紧急情况",
+5
+]
+]
+},
+{
+"t": "The hospital opened its door for the emergency.",
+"zh": "医院为紧急情况敞开了大门。",
+"g": 2,
+"cz": [
+[
+"医院",
+0
+],
+[
+"为",
+1
+],
+[
+"紧急情况",
+7
+],
+[
+"敞开了大门",
+3
+]
+]
+},
+{
+"t": "In an emergency, stay calm and follow the teacher's instructions quickly.",
+"zh": "遇到紧急情况时，保持冷静，快速听从老师的指示。",
+"g": 3,
+"cz": [
+[
+"遇到",
+0
+],
+[
+"紧急情况",
+2
+],
+[
+"时，保持冷静",
+3
+],
+[
+"快速听从老师的指示",
+6
+]
+]
+}
+]
+},
+{
+"word": "act",
+"zh": "表演",
+"syllables": [
+"act"
+],
+"tones": [
+5
+],
+"lv": 3,
+"sents": [
+{
+"t": "Can you act like a monkey?",
+"zh": "你能扮演猴子吗？",
+"g": 1,
+"cz": [
+[
+"你",
+1
+],
+[
+"能扮演",
+2
+],
+[
+"猴子",
+5
+]
+]
+},
+{
+"t": "The class will act out a story on Friday.",
+"zh": "班里将在周五把故事表演出来。",
+"g": 2,
+"cz": [
+[
+"班里",
+0
+],
+[
+"将",
+1
+],
+[
+"在周五",
+4
+],
+[
+"把故事",
+6
+],
+[
+"表演出来",
+3
+]
+]
+},
+{
+"t": "He learned to act in the school play and remembered all his lines.",
+"zh": "他学会了在学校话剧里表演，并记住了所有台词。",
+"g": 3,
+"cz": [
+[
+"他",
+0
+],
+[
+"学会了",
+1
+],
+[
+"在学校话剧里",
+4
+],
+[
+"表演",
+3
+],
+[
+"并记住了所有台词",
+8
+]
+]
+}
+]
+},
+{
+"word": "test",
+"zh": "测验",
+"syllables": [
+"test"
+],
+"tones": [
+3
+],
+"lv": 3,
+"sents": [
+{
+"t": "I studied hard for the test.",
+"zh": "我为测验努力复习了。",
+"g": 1,
+"cz": [
+[
+"我",
+0
+],
+[
+"为",
+1
+],
+[
+"测验",
+5
+],
+[
+"努力复习了",
+2
+]
+]
+},
+{
+"t": "The math test is on Monday morning.",
+"zh": "数学测验在星期一早上。",
+"g": 2,
+"cz": [
+[
+"数学",
+1
+],
+[
+"测验",
+2
+],
+[
+"在",
+3
+],
+[
+"星期一早上",
+5
+]
+]
+},
+{
+"t": "Our teacher gave us a spelling test with twenty words last week.",
+"zh": "上周老师给我们做了一个二十个单词的拼写测验。",
+"g": 3,
+"cz": [
+[
+"上周",
+10
+],
+[
+"老师",
+1
+],
+[
+"给我们做了一个",
+2
+],
+[
+"二十个单词的",
+7
+],
+[
+"拼写测验",
+6
+]
+]
+}
+]
+},
+{
+"word": "lesson",
+"zh": "课程",
+"syllables": [
+"les",
+"son"
+],
+"tones": [
+3,
+2
+],
+"lv": 3,
+"sents": [
+{
+"t": "Today's lesson is about animals.",
+"zh": "今天的课程是关于动物的。",
+"g": 1,
+"cz": [
+[
+"今天的",
+0
+],
+[
+"课程",
+1
+],
+[
+"是关于动物的",
+2
+]
+]
+},
+{
+"t": "We learned a new lesson in science class.",
+"zh": "我们在科学课上学习了一节新课。",
+"g": 2,
+"cz": [
+[
+"我们",
+0
+],
+[
+"在科学课上",
+5
+],
+[
+"学习了",
+1
+],
+[
+"一节",
+3
+],
+[
+"新课",
+4
+]
+]
+},
+{
+"t": "The first lesson of the swimming class teaches children how to float.",
+"zh": "游泳课的第一节课教孩子们如何漂浮。",
+"g": 3,
+"cz": [
+[
+"游泳课的",
+4
+],
+[
+"第一节课",
+2
+],
+[
+"教",
+7
+],
+[
+"孩子们",
+8
+],
+[
+"如何漂浮",
+9
+]
+]
+}
+]
+},
+{
+"word": "focus",
+"zh": "专注",
+"syllables": [
+"fo",
+"cus"
+],
+"tones": [
+3,
+1
+],
+"lv": 3,
+"sents": [
+{
+"t": "Focus on your homework now.",
+"zh": "现在专注做你的作业。",
+"g": 1,
+"cz": [
+[
+"现在",
+4
+],
+[
+"专注",
+0
+],
+[
+"做你的作业",
+2
+]
+]
+},
+{
+"t": "Please focus on the teacher during class.",
+"zh": "上课时请专注于老师。",
+"g": 2,
+"cz": [
+[
+"上课时",
+5
+],
+[
+"请",
+0
+],
+[
+"专注于",
+1
+],
+[
+"老师",
+4
+]
+]
+},
+{
+"t": "Owls focus on small mice in the grass even at night.",
+"zh": "猫头鹰即使在夜里也能专注盯着草丛中的老鼠。",
+"g": 3,
+"cz": [
+[
+"猫头鹰",
+0
+],
+[
+"即使在夜里",
+8
+],
+[
+"也能专注盯着",
+1
+],
+[
+"草丛中的老鼠",
+5
+]
+]
+}
+]
+},
+{
+"word": "step",
+"zh": "脚步",
+"syllables": [
+"step"
+],
+"tones": [
+4
+],
+"lv": 3,
+"sents": [
+{
+"t": "I heard steps outside the door.",
+"zh": "我听到门外的脚步声。",
+"g": 1,
+"cz": [
+[
+"我",
+0
+],
+[
+"听到",
+1
+],
+[
+"门外的",
+4
+],
+[
+"脚步声",
+2
+]
+]
+},
+{
+"t": "Take one step at a time.",
+"zh": "一步一步慢慢来。",
+"g": 2,
+"cz": [
+[
+"一步一步",
+2
+],
+[
+"慢慢来",
+0
+]
+]
+},
+{
+"t": "The old wooden bridge shook with every step we took on it.",
+"zh": "我们每走一步，这座旧木桥都在摇晃。",
+"g": 3,
+"cz": [
+[
+"我们",
+8
+],
+[
+"每走一步",
+7
+],
+[
+"这座旧木桥",
+2
+],
+[
+"都在摇晃",
+4
+]
+]
+}
+]
+},
+{
+"word": "education",
+"zh": "教育",
+"syllables": [
+"ed",
+"u",
+"ca",
+"tion"
+],
+"tones": [
+2,
+1,
+3,
+5
+],
+"lv": 3,
+"sents": [
+{
+"t": "School gives us good education.",
+"zh": "学校给我们良好的教育。",
+"g": 1,
+"cz": [
+[
+"学校",
+0
+],
+[
+"给我们",
+1
+],
+[
+"良好的",
+3
+],
+[
+"教育",
+4
+]
+]
+},
+{
+"t": "Education helps children learn and grow.",
+"zh": "教育帮助孩子学习和成长。",
+"g": 2,
+"cz": [
+[
+"教育",
+0
+],
+[
+"帮助孩子",
+1
+],
+[
+"学习和成长",
+3
+]
+]
+},
+{
+"t": "In many countries, all children can get free education at public schools.",
+"zh": "在许多国家，所有孩子都能在公立学校接受免费教育。",
+"g": 3,
+"cz": [
+[
+"在许多国家",
+1
+],
+[
+"所有孩子",
+3
+],
+[
+"都能在公立学校",
+9
+],
+[
+"接受",
+6
+],
+[
+"免费教育",
+8
+]
+]
+}
+]
+},
+{
+"word": "advertisement",
+"zh": "广告",
+"syllables": [
+"ad",
+"ver",
+"tise",
+"ment"
+],
+"tones": [
+1,
+3,
+2,
+5
+],
+"lv": 3,
+"sents": [
+{
+"t": "I saw a funny advertisement.",
+"zh": "我看到一个有趣的广告。",
+"g": 1,
+"cz": [
+[
+"我",
+0
+],
+[
+"看到",
+1
+],
+[
+"一个",
+2
+],
+[
+"有趣的",
+3
+],
+[
+"广告",
+4
+]
+]
+},
+{
+"t": "This advertisement tells us about a new toy.",
+"zh": "这则广告向我们介绍一款新玩具。",
+"g": 2,
+"cz": [
+[
+"这则",
+0
+],
+[
+"广告",
+1
+],
+[
+"向我们介绍",
+3
+],
+[
+"一款新玩具",
+6
+]
+]
+},
+{
+"t": "The company made a colorful advertisement to sell its new ice cream.",
+"zh": "那家公司制作了一则彩色广告来销售新冰淇淋。",
+"g": 3,
+"cz": [
+[
+"那家公司",
+1
+],
+[
+"制作了",
+2
+],
+[
+"一则彩色广告",
+5
+],
+[
+"来销售",
+7
+],
+[
+"新冰淇淋",
+8
+]
+]
+}
+]
+},
+{
+"word": "trick",
+"zh": "把戏",
+"syllables": [
+"trick"
+],
+"tones": [
+2
+],
+"lv": 3,
+"sents": [
+{
+"t": "The fox knows every trick.",
+"zh": "狐狸懂得各种把戏。",
+"g": 1,
+"cz": [
+[
+"狐狸",
+1
+],
+[
+"懂得",
+2
+],
+[
+"各种把戏",
+4
+]
+]
+},
+{
+"t": "My dog can do a funny trick.",
+"zh": "我的狗会玩一个有趣的把戏。",
+"g": 2,
+"cz": [
+[
+"我的狗",
+1
+],
+[
+"会玩",
+2
+],
+[
+"一个有趣的",
+4
+],
+[
+"把戏",
+6
+]
+]
+},
+{
+"t": "The magician showed us a card trick that surprised everyone at the party.",
+"zh": "魔术师给我们变了一个纸牌把戏，让聚会上的每个人都惊讶。",
+"g": 3,
+"cz": [
+[
+"魔术师",
+1
+],
+[
+"给我们变了一个纸牌",
+4
+],
+[
+"把戏",
+6
+],
+[
+"让聚会上的每个人都惊讶",
+9
+]
+]
+}
+]
+},
+{
+"word": "habit",
+"zh": "习惯",
+"syllables": [
+"hab",
+"it"
+],
+"tones": [
+2,
+1
+],
+"lv": 3,
+"sents": [
+{
+"t": "Brushing teeth is a good habit.",
+"zh": "刷牙是一个好习惯。",
+"g": 1,
+"cz": [
+[
+"刷牙",
+0
+],
+[
+"是",
+2
+],
+[
+"一个",
+3
+],
+[
+"好习惯",
+5
+]
+]
+},
+{
+"t": "Reading before bed is my favorite habit.",
+"zh": "睡前读书是我最喜欢的习惯。",
+"g": 2,
+"cz": [
+[
+"睡前读书",
+1
+],
+[
+"是我",
+3
+],
+[
+"最喜欢的",
+5
+],
+[
+"习惯",
+6
+]
+]
+},
+{
+"t": "Eating vegetables every day is a healthy habit that keeps your body strong.",
+"zh": "每天吃蔬菜是一个让身体保持强壮的健康习惯。",
+"g": 3,
+"cz": [
+[
+"每天",
+2
+],
+[
+"吃蔬菜",
+1
+],
+[
+"是一个让身体保持强壮的",
+9
+],
+[
+"健康习惯",
+7
+]
+]
+}
+]
+},
+{
+"word": "business",
+"zh": "生意",
+"syllables": [
+"busi",
+"ness"
+],
+"tones": [
+2,
+1
+],
+"lv": 3,
+"sents": [
+{
+"t": "Dad runs a small business.",
+"zh": "爸爸经营着小生意。",
+"g": 1,
+"cz": [
+[
+"爸爸",
+0
+],
+[
+"经营着",
+1
+],
+[
+"小生意",
+4
+]
+]
+},
+{
+"t": "Their flower business is near the park.",
+"zh": "他们的花店生意在公园附近。",
+"g": 2,
+"cz": [
+[
+"他们的",
+0
+],
+[
+"花店生意",
+2
+],
+[
+"在公园附近",
+5
+]
+]
+},
+{
+"t": "Grandma turned her love of baking into a busy bread business downtown.",
+"zh": "奶奶把自己对烘焙的热爱变成了市中心忙碌的面包生意。",
+"g": 3,
+"cz": [
+[
+"奶奶",
+0
+],
+[
+"把自己对烘焙的热爱",
+3
+],
+[
+"变成了",
+6
+],
+[
+"市中心",
+11
+],
+[
+"忙碌的",
+8
+],
+[
+"面包生意",
+10
+]
+]
+}
+]
+},
+{
+"word": "bath",
+"zh": "洗澡",
+"syllables": [
+"bath"
+],
+"tones": [
+1
+],
+"lv": 3,
+"sents": [
+{
+"t": "The baby loves her bath.",
+"zh": "宝宝喜欢洗澡。",
+"g": 1,
+"cz": [
+[
+"宝宝",
+1
+],
+[
+"喜欢",
+2
+],
+[
+"洗澡",
+4
+]
+]
+},
+{
+"t": "Take a warm bath before you sleep.",
+"zh": "睡觉前洗个热水澡。",
+"g": 2,
+"cz": [
+[
+"睡觉前",
+4
+],
+[
+"洗个热水澡",
+3
+]
+]
+},
+{
+"t": "After playing soccer in the mud, the twins needed a long warm bath.",
+"zh": "在泥地里踢完足球后，双胞胎需要洗一个长长的热水澡。",
+"g": 3,
+"cz": [
+[
+"在泥地里踢完足球后",
+4
+],
+[
+"双胞胎",
+7
+],
+[
+"需要",
+8
+],
+[
+"洗一个长长的热水澡",
+12
+]
+]
+}
+]
+},
+{
+"word": "security",
+"zh": "安全",
+"syllables": [
+"se",
+"cu",
+"ri",
+"ty"
+],
+"tones": [
+2,
+3,
+1,
+5
+],
+"lv": 3,
+"sents": [
+{
+"t": "Security keeps the school safe.",
+"zh": "保安让学校保持安全。",
+"g": 1,
+"cz": [
+[
+"保安",
+0
+],
+[
+"让",
+1
+],
+[
+"学校保持安全",
+4
+]
+]
+},
+{
+"t": "The airport checks bags for security.",
+"zh": "机场为安全检查行李。",
+"g": 2,
+"cz": [
+[
+"机场",
+1
+],
+[
+"为",
+4
+],
+[
+"安全",
+5
+],
+[
+"检查行李",
+3
+]
+]
+},
+{
+"t": "A strong lock on the gate gives the farm good security at night.",
+"zh": "大门上坚固的锁让农场在夜里很有安全保障。",
+"g": 3,
+"cz": [
+[
+"大门上",
+3
+],
+[
+"坚固的锁",
+2
+],
+[
+"让农场",
+7
+],
+[
+"在夜里",
+11
+],
+[
+"很有",
+6
+],
+[
+"安全保障",
+10
+]
+]
+}
+]
+},
+{
+"word": "treatment",
+"zh": "治疗",
+"syllables": [
+"treat",
+"ment"
+],
+"tones": [
+2,
+5
+],
+"lv": 3,
+"sents": [
+{
+"t": "The vet started the cat's treatment.",
+"zh": "兽医开始了猫咪的治疗。",
+"g": 1,
+"cz": [
+[
+"兽医",
+1
+],
+[
+"开始了",
+2
+],
+[
+"猫咪的",
+4
+],
+[
+"治疗",
+5
+]
+]
+},
+{
+"t": "This new treatment helps sick children.",
+"zh": "这种新治疗帮助生病的孩子。",
+"g": 2,
+"cz": [
+[
+"这种",
+0
+],
+[
+"新",
+1
+],
+[
+"治疗",
+2
+],
+[
+"帮助",
+3
+],
+[
+"生病的孩子",
+4
+]
+]
+},
+{
+"t": "The doctor said the treatment would take two weeks but would make him well.",
+"zh": "医生说治疗需要两周，但会让他好起来。",
+"g": 3,
+"cz": [
+[
+"医生",
+1
+],
+[
+"说",
+2
+],
+[
+"治疗",
+4
+],
+[
+"需要两周",
+6
+],
+[
+"但会让他好起来",
+10
+]
+]
+}
+]
+},
+{
+"word": "service",
+"zh": "服务",
+"syllables": [
+"ser",
+"vice"
+],
+"tones": [
+3,
+2
+],
+"lv": 3,
+"sents": [
+{
+"t": "This restaurant has friendly service.",
+"zh": "这家餐厅服务很友好。",
+"g": 1,
+"cz": [
+[
+"这家餐厅",
+1
+],
+[
+"服务很友好",
+4
+]
+]
+},
+{
+"t": "The hotel service made us feel at home.",
+"zh": "旅馆的服务让我们感到宾至如归。",
+"g": 2,
+"cz": [
+[
+"旅馆的",
+1
+],
+[
+"服务",
+2
+],
+[
+"让我们感到宾至如归",
+3
+]
+]
+},
+{
+"t": "The mail service brings letters and packages to our house every morning.",
+"zh": "邮政服务每天早上把信件和包裹送到我们家。",
+"g": 3,
+"cz": [
+[
+"邮政服务",
+2
+],
+[
+"每天早上",
+9
+],
+[
+"把信件和包裹",
+6
+],
+[
+"送到我们家",
+8
+]
+]
+}
+]
+},
+{
+"word": "task",
+"zh": "任务",
+"syllables": [
+"task"
+],
+"tones": [
+5
+],
+"lv": 3,
+"sents": [
+{
+"t": "Cleaning my room is today's task.",
+"zh": "打扫房间是今天的任务。",
+"g": 1,
+"cz": [
+[
+"打扫房间",
+2
+],
+[
+"是",
+3
+],
+[
+"今天的",
+4
+],
+[
+"任务",
+5
+]
+]
+},
+{
+"t": "Each team got a different task in the game.",
+"zh": "游戏中每个队得到不同的任务。",
+"g": 2,
+"cz": [
+[
+"游戏中",
+7
+],
+[
+"每个队",
+1
+],
+[
+"得到",
+2
+],
+[
+"不同的",
+4
+],
+[
+"任务",
+5
+]
+]
+},
+{
+"t": "The ants worked together on one big task, carrying food to their home.",
+"zh": "蚂蚁们齐心协力完成一个大任务，把食物搬回家。",
+"g": 3,
+"cz": [
+[
+"蚂蚁们",
+1
+],
+[
+"齐心协力完成",
+2
+],
+[
+"一个大任务",
+7
+],
+[
+"把食物搬回家",
+9
+]
+]
+}
+]
+},
+{
+"word": "project",
+"zh": "项目",
+"syllables": [
+"proj",
+"ect"
+],
+"tones": [
+2,
+1
+],
+"lv": 3,
+"sents": [
+{
+"t": "Our science project is about volcanoes.",
+"zh": "我们的科学项目是关于火山的。",
+"g": 1,
+"cz": [
+[
+"我们的",
+0
+],
+[
+"科学项目",
+2
+],
+[
+"是关于火山的",
+4
+]
+]
+},
+{
+"t": "The class worked on an art project together.",
+"zh": "全班一起做了一个艺术项目。",
+"g": 2,
+"cz": [
+[
+"全班",
+1
+],
+[
+"一起",
+7
+],
+[
+"做了一个",
+4
+],
+[
+"艺术项目",
+6
+]
+]
+},
+{
+"t": "For her project about birds, Mia drew a picture of twenty different owls.",
+"zh": "为了她关于鸟类的项目，米娅画了二十种不同的猫头鹰。",
+"g": 3,
+"cz": [
+[
+"为了她关于鸟类的项目",
+2
+],
+[
+"米娅",
+5
+],
+[
+"画了",
+6
+],
+[
+"二十种不同的猫头鹰",
+10
+]
+]
+}
+]
+},
+{
+"word": "duty",
+"zh": "责任",
+"syllables": [
+"du",
+"ty"
+],
+"tones": [
+2,
+3
+],
+"lv": 3,
+"sents": [
+{
+"t": "It is my duty to help.",
+"zh": "帮忙是我的责任。",
+"g": 1,
+"cz": [
+[
+"帮忙",
+4
+],
+[
+"是我的",
+2
+],
+[
+"责任",
+3
+]
+]
+},
+{
+"t": "A firefighter's duty is to save people.",
+"zh": "消防员的责任是救人。",
+"g": 2,
+"cz": [
+[
+"消防员的",
+1
+],
+[
+"责任",
+2
+],
+[
+"是救人",
+5
+]
+]
+},
+{
+"t": "The oldest students take turns on hall duty to help younger kids stay safe.",
+"zh": "高年级学生轮流承担走廊值日任务，帮助小同学保持安全。",
+"g": 3,
+"cz": [
+[
+"高年级学生",
+1
+],
+[
+"轮流承担",
+3
+],
+[
+"走廊值日任务",
+7
+],
+[
+"帮助小同学保持安全",
+8
+]
+]
+}
+]
+},
+{
+"word": "fault",
+"zh": "过错",
+"syllables": [
+"fault"
+],
+"tones": [
+1
+],
+"lv": 3,
+"sents": [
+{
+"t": "The broken vase was my fault.",
+"zh": "打碎花瓶是我的过错。",
+"g": 1,
+"cz": [
+[
+"打碎花瓶",
+3
+],
+[
+"是我的过错",
+5
+]
+]
+},
+{
+"t": "Nobody thinks the little dog is at fault.",
+"zh": "没人认为小狗有过错。",
+"g": 2,
+"cz": [
+[
+"没人",
+0
+],
+[
+"认为",
+1
+],
+[
+"小狗",
+4
+],
+[
+"有过错",
+7
+]
+]
+},
+{
+"t": "Finding fault with others is easy, but understanding them takes kindness.",
+"zh": "挑剔别人的过错很容易，但理解他们需要善意。",
+"g": 3,
+"cz": [
+[
+"挑剔别人的过错",
+1
+],
+[
+"很容易",
+4
+],
+[
+"但",
+6
+],
+[
+"理解他们",
+7
+],
+[
+"需要善意",
+9
+]
+]
+}
+]
+},
+{
+"word": "performance",
+"zh": "演出",
+"syllables": [
+"per",
+"for",
+"mance"
+],
+"tones": [
+3,
+2,
+1
+],
+"lv": 3,
+"sents": [
+{
+"t": "Your piano performance was wonderful.",
+"zh": "你的钢琴演出很精彩。",
+"g": 1,
+"cz": [
+[
+"你的钢琴",
+1
+],
+[
+"演出",
+2
+],
+[
+"很精彩",
+3
+]
+]
+},
+{
+"t": "The whole school watched the dance performance.",
+"zh": "全校观看了舞蹈演出。",
+"g": 2,
+"cz": [
+[
+"全校",
+1
+],
+[
+"观看了",
+2
+],
+[
+"舞蹈演出",
+6
+]
+]
+},
+{
+"t": "After months of practice, the lion performance in the circus amazed every child.",
+"zh": "经过几个月的练习，马戏团的狮子演出让每个孩子都惊叹。",
+"g": 3,
+"cz": [
+[
+"经过几个月的练习",
+3
+],
+[
+"马戏团的",
+8
+],
+[
+"狮子",
+5
+],
+[
+"演出",
+6
+],
+[
+"让每个孩子都惊叹",
+10
+]
+]
+}
+]
+},
+{
+"word": "concert",
+"zh": "音乐会",
+"syllables": [
+"con",
+"cert"
+],
+"tones": [
+2,
+4
+],
+"lv": 3,
+"sents": [
+{
+"t": "We sang at the school concert.",
+"zh": "我们在学校音乐会上唱歌。",
+"g": 1,
+"cz": [
+[
+"我们",
+0
+],
+[
+"在学校音乐会上",
+5
+],
+[
+"唱歌",
+1
+]
+]
+},
+{
+"t": "Mom and Dad enjoyed the outdoor concert.",
+"zh": "爸爸妈妈很享受那场户外音乐会。",
+"g": 2,
+"cz": [
+[
+"爸爸妈妈",
+2
+],
+[
+"很享受",
+3
+],
+[
+"那场户外",
+5
+],
+[
+"音乐会",
+6
+]
+]
+},
+{
+"t": "Thousands of people clapped when the famous band began its summer concert.",
+"zh": "当著名乐队开始夏季音乐会时，成千上万的人鼓掌。",
+"g": 3,
+"cz": [
+[
+"当",
+4
+],
+[
+"著名乐队",
+7
+],
+[
+"开始",
+8
+],
+[
+"夏季音乐会",
+11
+],
+[
+"时，成千上万的人鼓掌",
+2
+]
+]
+}
+]
+},
+{
+"word": "drama",
+"zh": "戏剧",
+"syllables": [
+"dra",
+"ma"
+],
+"tones": [
+2,
+1
+],
+"lv": 3,
+"sents": [
+{
+"t": "She loves watching school drama.",
+"zh": "她喜欢看校园戏剧。",
+"g": 1,
+"cz": [
+[
+"她",
+0
+],
+[
+"喜欢看",
+1
+],
+[
+"校园",
+3
+],
+[
+"戏剧",
+4
+]
+]
+},
+{
+"t": "The drama club meets every Thursday afternoon.",
+"zh": "戏剧社每周四下午活动。",
+"g": 2,
+"cz": [
+[
+"戏剧社",
+1
+],
+[
+"每周四下午",
+4
+],
+[
+"活动",
+3
+]
+]
+},
+{
+"t": "In the school drama, Ben played a brave knight who saved a tiny dragon.",
+"zh": "在这部校园戏剧里，本扮演了一位拯救小龙的勇敢骑士。",
+"g": 3,
+"cz": [
+[
+"在这部校园戏剧里",
+3
+],
+[
+"本",
+4
+],
+[
+"扮演了一位拯救小龙的",
+9
+],
+[
+"勇敢骑士",
+7
+]
+]
+}
+]
+},
+{
+"word": "opera",
+"zh": "歌剧",
+"syllables": [
+"op",
+"er",
+"a"
+],
+"tones": [
+1,
+3,
+2
+],
+"lv": 3,
+"sents": [
+{
+"t": "Grandpa listens to opera on Sundays.",
+"zh": "爷爷星期天听歌剧。",
+"g": 1,
+"cz": [
+[
+"爷爷",
+0
+],
+[
+"星期天",
+4
+],
+[
+"听",
+2
+],
+[
+"歌剧",
+3
+]
+]
+},
+{
+"t": "We watched a funny animal opera last night.",
+"zh": "昨晚我们看了一场有趣的动物歌剧。",
+"g": 2,
+"cz": [
+[
+"昨晚",
+6
+],
+[
+"我们",
+0
+],
+[
+"看了一场有趣的动物",
+4
+],
+[
+"歌剧",
+5
+]
+]
+},
+{
+"t": "In the story, a singing frog became the star of a grand palace opera.",
+"zh": "在故事里，一只会唱歌的青蛙成了盛大宫廷歌剧的主角。",
+"g": 3,
+"cz": [
+[
+"在故事里",
+2
+],
+[
+"一只会唱歌的青蛙",
+5
+],
+[
+"成了",
+6
+],
+[
+"盛大宫廷",
+11
+],
+[
+"歌剧的",
+13
+],
+[
+"主角",
+8
+]
+]
+}
+]
+},
+{
+"word": "math",
+"zh": "数学",
+"syllables": [
+"math"
+],
+"tones": [
+2
+],
+"lv": 3,
+"sents": [
+{
+"t": "I am good at math.",
+"zh": "我数学学得很好。",
+"g": 1,
+"cz": [
+[
+"我",
+0
+],
+[
+"数学",
+4
+],
+[
+"学得很好",
+1
+]
+]
+},
+{
+"t": "Today's math lesson is about shapes.",
+"zh": "今天的数学课是关于图形的。",
+"g": 2,
+"cz": [
+[
+"今天的",
+0
+],
+[
+"数学",
+1
+],
+[
+"课",
+2
+],
+[
+"是关于图形的",
+3
+]
+]
+},
+{
+"t": "The squirrel used math to count the acorns before hiding them for winter.",
+"zh": "松鼠用数学数了数橡果，然后藏起来过冬。",
+"g": 3,
+"cz": [
+[
+"松鼠",
+1
+],
+[
+"用数学数了数",
+3
+],
+[
+"橡果",
+7
+],
+[
+"然后藏起来过冬",
+9
+]
+]
+}
+]
+},
+{
+"word": "art",
+"zh": "美术",
+"syllables": [
+"art"
+],
+"tones": [
+1
+],
+"lv": 3,
+"sents": [
+{
+"t": "Art class is my favorite.",
+"zh": "美术课是我的最爱。",
+"g": 1,
+"cz": [
+[
+"美术",
+0
+],
+[
+"课是",
+1
+],
+[
+"我的最爱",
+3
+]
+]
+},
+{
+"t": "We painted autumn trees in art.",
+"zh": "我们在美术课上画秋天的树。",
+"g": 2,
+"cz": [
+[
+"我们",
+0
+],
+[
+"在美术课上",
+5
+],
+[
+"画秋天的树",
+3
+]
+]
+},
+{
+"t": "The children's art from every class hung along the school hallway this month.",
+"zh": "这个月，每个班的孩子们的艺术作品都挂在学校走廊里。",
+"g": 3,
+"cz": [
+[
+"这个月",
+11
+],
+[
+"每个班的孩子们的艺术作品",
+2
+],
+[
+"都挂在学校走廊里",
+8
+]
+]
+}
+]
+}
+]

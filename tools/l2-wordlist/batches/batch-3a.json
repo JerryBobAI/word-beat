@@ -1,0 +1,152 @@
+[
+{ "word": "wood", "zh": "木头", "syllables": ["wood"], "tones": [3], "lv": 2,
+  "sents": [
+    { "t": "This box is made of wood.", "zh": "这个盒子是木头做的。", "g": 1, "cz": [["这个盒子", 0], ["木头做的", 5]] },
+    { "t": "The wood burns brightly in the fireplace.", "zh": "木头在壁炉里烧得很旺。", "g": 2, "cz": [["木头", 1], ["在壁炉里", 4], ["烧得很旺", 2]] },
+    { "t": "Grandpa cut a piece of wood to build a birdhouse.", "zh": "爷爷砍了一块木头，做了一个鸟屋。", "g": 3, "cz": [["爷爷", 0], ["砍了", 1], ["一块木头", 5], ["做了", 6], ["鸟屋", 9]] }
+] },
+{ "word": "album", "zh": "相册", "syllables": ["al", "bum"], "tones": [3, 2], "lv": 2,
+  "sents": [
+    { "t": "Look at my photo album.", "zh": "看我的相册。", "g": 1, "cz": [["看", 0], ["我的", 2], ["相册", 4]] },
+    { "t": "Mom keeps our family photos in an album.", "zh": "妈妈把我们全家的照片放在相册里。", "g": 2, "cz": [["妈妈", 0], ["把我们全家的照片", 2], ["放在", 5], ["相册", 7]] },
+    { "t": "She filled a whole album with pictures of her summer holiday.", "zh": "她用一整本相册装满了暑假的照片。", "g": 3, "cz": [["她", 0], ["用一整本", 1], ["相册", 4], ["装满了", 5], ["暑假的照片", 8]] }
+] },
+{ "word": "menu", "zh": "菜单", "syllables": ["men", "u"], "tones": [1, 2], "lv": 2,
+  "sents": [
+    { "t": "May I see the menu?", "zh": "我可以看看菜单吗？", "g": 1, "cz": [["我", 1], ["可以看看", 2], ["菜单", 4]] },
+    { "t": "The waiter brought us a new menu.", "zh": "服务员给我们拿来一份新菜单。", "g": 2, "cz": [["服务员", 0], ["给我们", 2], ["拿来", 3], ["一份新菜单", 6]] },
+    { "t": "There are so many dishes on the menu that I cannot choose.", "zh": "菜单上有很多菜，我没法选。", "g": 3, "cz": [["菜单", 7], ["上有很多菜", 4], ["我没法选", 9]] }
+] },
+{ "word": "card", "zh": "卡片", "syllables": ["card"], "tones": [4], "lv": 2,
+  "sents": [
+    { "t": "I made a card for Grandma.", "zh": "我给奶奶做了一张卡片。", "g": 1, "cz": [["我", 0], ["给奶奶", 2], ["做了", 1], ["卡片", 3]] },
+    { "t": "She wrote her name on my card.", "zh": "她把她的名字写在了我的卡片上。", "g": 2, "cz": [["她", 0], ["把她的名字", 1], ["写在了", 3], ["卡片", 6]] },
+    { "t": "Grandma loved the card so much that she hung it on the wall.", "zh": "奶奶非常喜欢这张卡片，把它挂在了墙上。", "g": 3, "cz": [["奶奶", 0], ["非常喜欢这张", 2], ["卡片", 3], ["把它挂在了", 7], ["墙上", 12]] }
+] },
+{ "word": "envelope", "zh": "信封", "syllables": ["en", "ve", "lope"], "tones": [1, 3, 2], "lv": 2,
+  "sents": [
+    { "t": "Seal the envelope, please.", "zh": "请把信封封好。", "g": 1, "cz": [["请", 3], ["信封", 1], ["封好", 2]] },
+    { "t": "He put the letter into a big envelope.", "zh": "他把信装进了一个大信封。", "g": 2, "cz": [["他", 0], ["装进了", 1], ["大信封", 7]] },
+    { "t": "Remember to write the address on the envelope before you mail it.", "zh": "寄信之前，记得在信封上写好地址。", "g": 3, "cz": [["寄信之前", 8], ["记得", 0], ["在信封上", 7], ["写好地址", 4]] }
+] },
+{ "word": "ticket", "zh": "票", "syllables": ["tick", "et"], "tones": [2, 5], "lv": 2,
+  "sents": [
+    { "t": "I bought two tickets.", "zh": "我买了两张票。", "g": 1, "cz": [["我", 0], ["买了", 1], ["两张票", 3]] },
+    { "t": "Show your ticket to the man at the gate.", "zh": "把你的票出示给门口的工作人员看。", "g": 2, "cz": [["把你的票", 1], ["出示给", 2], ["门口的工作人员", 5]] },
+    { "t": "We arrived early because the train tickets were almost sold out.", "zh": "火车票快卖完了，所以我们到得很早。", "g": 3, "cz": [["火车", 5], ["票", 6], ["快卖完了", 7], ["所以我们到得很早", 0]] }
+] },
+{ "word": "pipe", "zh": "管子", "syllables": ["pipe"], "tones": [5], "lv": 2,
+  "sents": [
+    { "t": "Water flows through the pipe.", "zh": "水从管子里流过。", "g": 1, "cz": [["水", 0], ["从管子里", 4], ["流过", 1]] },
+    { "t": "The pipe under the sink is leaking badly.", "zh": "水槽下面的管子漏得很厉害。", "g": 2, "cz": [["水槽下面", 2], ["的管子", 1], ["漏得很厉害", 5]] },
+    { "t": "A worker came to fix the broken pipe in our kitchen this morning.", "zh": "今天早上，一名工人来修我们厨房里破了的管子。", "g": 3, "cz": [["今天早上", 10], ["一名工人", 0], ["来修", 2], ["管子", 7]] }
+] },
+{ "word": "tube", "zh": "软管", "syllables": ["tube"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "My toothpaste tube is empty.", "zh": "我的牙膏管空了。", "g": 1, "cz": [["我的", 0], ["牙膏管", 2], ["空了", 3]] },
+    { "t": "The scientist poured water into a glass tube.", "zh": "科学家把水倒进一根玻璃管。", "g": 2, "cz": [["科学家", 0], ["把水倒进", 2], ["一根玻璃管", 7]] },
+    { "t": "The little brother squeezed the paint tube until every last drop came out.", "zh": "弟弟把颜料管挤了又挤，直到最后一点都挤出来。", "g": 3, "cz": [["弟弟", 0], ["把颜料管", 5], ["挤了又挤", 6], ["直到", 7], ["最后一点", 8]] }
+] },
+{ "word": "wire", "zh": "电线", "syllables": ["wire"], "tones": [4], "lv": 2,
+  "sents": [
+    { "t": "Be careful, the wire is hot.", "zh": "小心，电线是烫的。", "g": 1, "cz": [["小心", 0], ["电线", 3], ["是烫的", 4]] },
+    { "t": "A bird sat on the wire outside our window.", "zh": "一只鸟落在我们窗外的那根线上。", "g": 2, "cz": [["一只鸟", 0], ["落在我们窗外", 2], ["那根线上", 5]] },
+    { "t": "Dad used a long wire to hang the picture frame on the wall.", "zh": "爸爸用一根长铁丝把相框挂到了墙上。", "g": 3, "cz": [["爸爸", 0], ["用一根长", 1], ["铁丝", 4], ["把相框挂到了", 5], ["墙上", 12]] }
+] },
+{ "word": "belt", "zh": "腰带", "syllables": ["belt"], "tones": [3], "lv": 2,
+  "sents": [
+    { "t": "My belt is too tight.", "zh": "我的腰带太紧了。", "g": 1, "cz": [["我的", 0], ["腰带", 1], ["太紧了", 3]] },
+    { "t": "He buckled the seat belt before the car started.", "zh": "汽车开动之前，他系好了安全带。", "g": 2, "cz": [["汽车开动之前", 5], ["他", 0], ["系好了", 1], ["安全带", 4]] },
+    { "t": "The karate teacher wore a black belt around his waist with pride.", "zh": "空手道老师自豪地系着一条黑腰带。", "g": 3, "cz": [["空手道老师", 0], ["自豪地", 10], ["系着", 3], ["一条黑腰带", 6]] }
+] },
+{ "word": "web", "zh": "网", "syllables": ["web"], "tones": [1], "lv": 2,
+  "sents": [
+    { "t": "The spider spins a web.", "zh": "蜘蛛织网。", "g": 1, "cz": [["蜘蛛", 1], ["织网", 4]] },
+    { "t": "Dew drops shine on the web in the morning.", "zh": "清晨，露珠在网上闪闪发光。", "g": 2, "cz": [["清晨", 8], ["露珠", 0], ["在网上", 5], ["闪闪发光", 6]] },
+    { "t": "The fly never noticed the sticky web until it was too late.", "zh": "苍蝇根本没有注意到黏黏的网，等发现已经太迟了。", "g": 3, "cz": [["苍蝇", 1], ["根本没有注意到", 2], ["黏黏的", 5], ["网", 6], ["太迟了", 11]] }
+] },
+{ "word": "screen", "zh": "屏幕", "syllables": ["screen"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "My screen is too bright.", "zh": "我的屏幕太亮了。", "g": 1, "cz": [["我的", 0], ["屏幕", 1], ["太亮了", 3]] },
+    { "t": "A tiny crack runs across the phone screen.", "zh": "手机屏幕上有一道细小的裂纹。", "g": 2, "cz": [["手机", 6], ["屏幕", 7], ["上有一道细小的裂纹", 4]] },
+    { "t": "The movie looked so real on the big screen that everyone gasped.", "zh": "电影在大银幕上看起来太逼真了，大家都倒吸一口气。", "g": 3, "cz": [["电影", 0], ["在", 5], ["大银幕上", 8], ["看起来太逼真了", 2], ["大家", 10]] }
+] },
+{ "word": "gift", "zh": "礼物", "syllables": ["gift"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "Thanks for the lovely gift.", "zh": "谢谢你送的可爱礼物。", "g": 1, "cz": [["谢谢你送的", 0], ["可爱礼物", 4]] },
+    { "t": "She unwrapped her birthday gift with shaking hands.", "zh": "她用颤抖的双手拆开了生日礼物。", "g": 2, "cz": [["她", 0], ["拆开了", 1], ["生日礼物", 4]] },
+    { "t": "The best gift of all was spending the whole day together as a family.", "zh": "最好的礼物就是一家人一整天都待在一起。", "g": 3, "cz": [["最好的礼物", 2], ["就是", 5], ["一家人一整天都待在一起", 6]] }
+] },
+{ "word": "channel", "zh": "频道", "syllables": ["chan", "nel"], "tones": [2, 3], "lv": 2,
+  "sents": [
+    { "t": "My favorite channel is on.", "zh": "我最喜欢的频道在播。", "g": 1, "cz": [["我最喜欢的", 0], ["频道在播", 2]] },
+    { "t": "Switch to the weather channel, it is raining.", "zh": "换到天气预报频道吧，正在下雨。", "g": 2, "cz": [["换到", 0], ["天气预报", 3], ["频道", 4], ["正在下雨", 5]] },
+    { "t": "The nature channel showed a film about penguins living in the icy south.", "zh": "自然频道播了一部关于企鹅生活在冰冷南极的影片。", "g": 3, "cz": [["自然频道", 0], ["播了一部", 2], ["企鹅", 7], ["影片", 12]] }
+] },
+{ "word": "alarm", "zh": "闹钟", "syllables": ["a", "larm"], "tones": [4, 1], "lv": 2,
+  "sents": [
+    { "t": "The alarm woke me up.", "zh": "闹钟把我叫醒了。", "g": 1, "cz": [["闹钟", 1], ["把我叫醒了", 2]] },
+    { "t": "I set my alarm for seven every evening.", "zh": "每天晚上我把闹钟定到七点。", "g": 2, "cz": [["每天晚上", 6], ["我把", 0], ["闹钟", 3], ["定到七点", 4]] },
+    { "t": "When the fire alarm rang, we lined up quietly and walked outside.", "zh": "火警铃响的时候，我们安静地排好队走到了外面。", "g": 3, "cz": [["火警", 2], ["铃响的时候", 3], ["我们", 5], ["排好队", 6], ["走到了外面", 10]] }
+] },
+{ "word": "electricity", "zh": "电", "syllables": ["e", "lec", "tri", "ci", "ty"], "tones": [3, 1, 4, 2, 5], "lv": 2,
+  "sents": [
+    { "t": "Turn off the electricity.", "zh": "把电关掉。", "g": 1, "cz": [["把电", 3], ["关掉", 0]] },
+    { "t": "The storm cut off our electricity for hours.", "zh": "暴风雨让我们停电了几个小时。", "g": 2, "cz": [["暴风雨", 0], ["让我们", 2], ["停电了", 5], ["几个小时", 6]] },
+    { "t": "Benjamin Franklin proved that lightning is a form of electricity with his famous kite.", "zh": "富兰克林用著名的风筝实验证明了闪电就是一种电。", "g": 3, "cz": [["富兰克林", 1], ["用著名的风筝实验证明了", 2], ["闪电", 4], ["就是一种电", 9]] }
+] },
+{ "word": "towel", "zh": "毛巾", "syllables": ["tow", "el"], "tones": [5, 1], "lv": 2,
+  "sents": [
+    { "t": "Dry your hands with this towel.", "zh": "用这条毛巾把手擦干。", "g": 1, "cz": [["用这条毛巾", 5], ["把手擦干", 1]] },
+    { "t": "A soft towel waited by the pool.", "zh": "一条软毛巾放在泳池边等着。", "g": 2, "cz": [["一条软毛巾", 2], ["放在泳池边等着", 3]] },
+    { "t": "After swimming, we wrapped ourselves in big fluffy towels and drank hot cocoa.", "zh": "游完泳，我们用蓬松的大毛巾裹住自己，喝了热可可。", "g": 3, "cz": [["游完泳", 1], ["我们", 2], ["用蓬松的大毛巾裹住自己", 8], ["喝了", 9], ["热可可", 12]] }
+] },
+{ "word": "carpet", "zh": "地毯", "syllables": ["car", "pet"], "tones": [3, 2], "lv": 2,
+  "sents": [
+    { "t": "The carpet feels so soft.", "zh": "地毯摸起来好软。", "g": 1, "cz": [["地毯", 1], ["摸起来好软", 2]] },
+    { "t": "A red carpet covers the floor of the hall.", "zh": "一条红地毯铺在大厅的地板上。", "g": 2, "cz": [["一条红地毯", 2], ["铺在", 3], ["大厅的地板上", 5]] },
+    { "t": "Grandma vacuumed the carpet twice because the puppy had spilled sand everywhere.", "zh": "因为小狗把沙子撒得到处都是，奶奶把地毯吸了两遍。", "g": 3, "cz": [["因为小狗", 6], ["把沙子撒得到处都是", 9], ["奶奶", 0], ["把地毯吸了两遍", 3]] }
+] },
+{ "word": "tool", "zh": "工具", "syllables": ["tool"], "tones": [4], "lv": 2,
+  "sents": [
+    { "t": "A hammer is a useful tool.", "zh": "锤子是一种有用的工具。", "g": 1, "cz": [["锤子", 1], ["是一种", 2], ["有用的工具", 5]] },
+    { "t": "Dad keeps every tool in the red box.", "zh": "爸爸把每件工具都放在红箱子里。", "g": 2, "cz": [["爸爸", 0], ["把每件工具都放在红箱子里", 3]] },
+    { "t": "Choose the right tool for the job and the work becomes much easier.", "zh": "为活儿选对工具，工作就会轻松很多。", "g": 3, "cz": [["为活儿选对", 1], ["工具", 3], ["工作", 9], ["轻松很多", 11]] }
+] },
+{ "word": "junk", "zh": "垃圾", "syllables": ["junk"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "This drawer is full of junk.", "zh": "这个抽屉里全是杂物。", "g": 1, "cz": [["这个抽屉", 1], ["全是杂物", 5]] },
+    { "t": "We sold our old junk at the yard sale.", "zh": "我们在庭院拍卖会上卖掉了旧杂物。", "g": 2, "cz": [["我们", 0], ["卖掉了", 1], ["旧杂物", 4]] },
+    { "t": "Eating too much junk food makes you feel slow and tired at school.", "zh": "吃太多垃圾食品会让你在学校觉得又慢又累。", "g": 3, "cz": [["吃太多垃圾食品", 3], ["会让你", 5], ["在学校觉得又慢又累", 7]] }
+] },
+{ "word": "medicine", "zh": "药", "syllables": ["med", "i", "cine"], "tones": [3, 1, 2], "lv": 2,
+  "sents": [
+    { "t": "Take your medicine after breakfast.", "zh": "早饭后吃你的药。", "g": 1, "cz": [["早饭后", 3], ["吃你的药", 2]] },
+    { "t": "The medicine tastes bad but it works.", "zh": "这药很难吃，但是管用。", "g": 2, "cz": [["这药很难吃", 1], ["但是管用", 4]] },
+    { "t": "Grandma keeps her medicine on the top shelf where the baby cannot reach.", "zh": "奶奶把药放在婴儿够不到的最上层架子上。", "g": 3, "cz": [["奶奶", 0], ["把药放在", 3], ["婴儿够不到的最上层架子上", 8]] }
+] },
+{ "word": "pill", "zh": "药丸", "syllables": ["pill"], "tones": [4], "lv": 2,
+  "sents": [
+    { "t": "The pill is very small.", "zh": "这颗药丸很小。", "g": 1, "cz": [["这颗药丸", 1], ["很小", 3]] },
+    { "t": "He swallows a pill with a glass of water.", "zh": "他用水送服一颗药丸。", "g": 2, "cz": [["他", 0], ["用水", 4], ["送服", 1], ["一颗药丸", 3]] },
+    { "t": "The nurse reminded Grandpa to take his pill after every single meal.", "zh": "护士提醒爷爷每顿饭后都要吃药丸。", "g": 3, "cz": [["护士", 0], ["提醒爷爷每顿饭后都要吃", 2], ["药丸", 7]] }
+] },
+{ "word": "couple", "zh": "夫妻", "syllables": ["cou", "ple"], "tones": [4, 2], "lv": 2,
+  "sents": [
+    { "t": "The old couple walks together.", "zh": "那对老夫妻一起散步。", "g": 1, "cz": [["那对老夫妻", 2], ["一起散步", 3]] },
+    { "t": "A kind couple runs the small bakery.", "zh": "一对和善的夫妻经营着这家小面包店。", "g": 2, "cz": [["一对和善的夫妻", 2], ["经营着", 3], ["这家小面包店", 4]] },
+    { "t": "My aunt and her husband are a happy couple who love camping.", "zh": "我的姑姑和姑父是一对喜欢露营的幸福夫妻。", "g": 3, "cz": [["我的姑姑", 1], ["和姑父", 2], ["是", 4], ["一对", 6], ["幸福夫妻", 8]] }
+] },
+{ "word": "double", "zh": "两倍", "syllables": ["dou", "ble"], "tones": [4, 2], "lv": 2,
+  "sents": [
+    { "t": "Twelve is double six.", "zh": "十二是六的两倍。", "g": 1, "cz": [["十二", 0], ["是", 1], ["六的", 3], ["两倍", 2]] },
+    { "t": "We need a double scoop of ice cream.", "zh": "我们需要一份双球的冰淇淋。", "g": 2, "cz": [["我们需要", 0], ["一份双球", 3], ["冰淇淋", 6]] },
+    { "t": "If you finish your homework early, you get double playtime after dinner.", "zh": "如果你提前写完作业，晚饭后就能玩双倍的时间。", "g": 3, "cz": [["如果你", 1], ["提前写完作业", 2], ["晚饭后就能玩", 6], ["双倍的时间", 8]] }
+] },
+{ "word": "load", "zh": "负荷", "syllables": ["load"], "tones": [3], "lv": 2,
+  "sents": [
+    { "t": "The truck carries a heavy load.", "zh": "卡车载着重重的货物。", "g": 1, "cz": [["卡车", 1], ["载着", 2], ["重重的货物", 5]] },
+    { "t": "Mom washed a big load of laundry.", "zh": "妈妈洗了一大堆衣服。", "g": 2, "cz": [["妈妈", 0], ["洗了", 1], ["一大堆衣服", 4]] },
+    { "t": "The bridge groaned under the load of the heavy truck crossing it.", "zh": "大桥在重型卡车经过的重压下呻吟。", "g": 3, "cz": [["大桥", 0], ["在", 3], ["重压", 5], ["下呻吟", 6]] }
+] }
+]

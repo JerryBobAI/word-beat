@@ -1,0 +1,2056 @@
+[
+ {
+  "word": "professional",
+  "zh": "专业的",
+  "syllables": [
+   "pro",
+   "fes",
+   "sion",
+   "al"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That is a professional photo.",
+    "zh": "那是一张专业的照片。",
+    "g": 1,
+    "cz": [
+     [
+      "那是一张",
+      0
+     ],
+     [
+      "专业的",
+      3
+     ],
+     [
+      "照片",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A professional cleaner cleans our school every week.",
+    "zh": "一位专业的清洁工每周打扫我们的学校。",
+    "g": 2,
+    "cz": [
+     [
+      "一位专业的",
+      1
+     ],
+     [
+      "清洁工",
+      2
+     ],
+     [
+      "每周打扫",
+      3
+     ],
+     [
+      "我们的学校",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The professional football player taught the kids how to pass the ball very fast.",
+    "zh": "这位专业足球运动员教孩子们如何快速传球。",
+    "g": 3,
+    "cz": [
+     [
+      "这位",
+      0
+     ],
+     [
+      "专业",
+      1
+     ],
+     [
+      "足球运动员",
+      3
+     ],
+     [
+      "教孩子们",
+      6
+     ],
+     [
+      "如何快速传球",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "necessary",
+  "zh": "必要的",
+  "syllables": [
+   "nec",
+   "es",
+   "sar",
+   "y"
+  ],
+  "tones": [
+   1,
+   1,
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Sleep is necessary for growth.",
+    "zh": "睡眠对成长是必要的。",
+    "g": 1,
+    "cz": [
+     [
+      "睡眠",
+      0
+     ],
+     [
+      "对成长",
+      4
+     ],
+     [
+      "是必要的",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "It is necessary to bring water on the hike.",
+    "zh": "远足时带水是必要的。",
+    "g": 2,
+    "cz": [
+     [
+      "远足时",
+      8
+     ],
+     [
+      "带水",
+      5
+     ],
+     [
+      "是必要的",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom said it is necessary to wear a helmet when we ride bikes.",
+    "zh": "妈妈说骑自行车时戴头盔是必要的。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈说",
+      1
+     ],
+     [
+      "骑自行车时",
+      12
+     ],
+     [
+      "戴头盔",
+      8
+     ],
+     [
+      "是必要的",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "free",
+  "zh": "免费的",
+  "syllables": [
+   "free"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The ice cream is free today.",
+    "zh": "今天冰淇淋免费。",
+    "g": 1,
+    "cz": [
+     [
+      "今天",
+      5
+     ],
+     [
+      "冰淇淋",
+      2
+     ],
+     [
+      "免费",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Children get a free balloon at the big store.",
+    "zh": "孩子们在这家大商店能拿到免费气球。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      0
+     ],
+     [
+      "在这家大商店",
+      8
+     ],
+     [
+      "能拿到",
+      1
+     ],
+     [
+      "免费",
+      3
+     ],
+     [
+      "气球",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The library gives free picture books to every child in the reading club.",
+    "zh": "图书馆给读书俱乐部的每个孩子免费送绘本。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "给读书俱乐部的",
+      12
+     ],
+     [
+      "每个孩子",
+      8
+     ],
+     [
+      "免费送",
+      3
+     ],
+     [
+      "绘本",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "relative",
+  "zh": "亲戚",
+  "syllables": [
+   "rel",
+   "a",
+   "tive"
+  ],
+  "tones": [
+   1,
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "A relative lives near us.",
+    "zh": "一位亲戚住在我们附近。",
+    "g": 1,
+    "cz": [
+     [
+      "一位亲戚",
+      1
+     ],
+     [
+      "住在",
+      2
+     ],
+     [
+      "我们附近",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My favorite relative visits us every Spring Festival.",
+    "zh": "我最喜欢的亲戚每年春节来看我们。",
+    "g": 2,
+    "cz": [
+     [
+      "我最喜欢的",
+      1
+     ],
+     [
+      "亲戚",
+      2
+     ],
+     [
+      "每年春节",
+      7
+     ],
+     [
+      "来看我们",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A relative from the countryside brought us a big basket of fresh fruit.",
+    "zh": "一位乡下来的亲戚给我们带来一大篮新鲜水果。",
+    "g": 3,
+    "cz": [
+     [
+      "一位乡下来的",
+      4
+     ],
+     [
+      "亲戚",
+      1
+     ],
+     [
+      "给我们带来",
+      5
+     ],
+     [
+      "一大篮",
+      9
+     ],
+     [
+      "新鲜水果",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "legal",
+  "zh": "合法的",
+  "syllables": [
+   "le",
+   "gal"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Parking here is not legal.",
+    "zh": "在这里停车是不合法的。",
+    "g": 1,
+    "cz": [
+     [
+      "在这里",
+      1
+     ],
+     [
+      "停车",
+      0
+     ],
+     [
+      "是不合法的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Only adults can sign a legal paper.",
+    "zh": "只有大人才能签合法的文件。",
+    "g": 2,
+    "cz": [
+     [
+      "只有大人",
+      1
+     ],
+     [
+      "才能签",
+      3
+     ],
+     [
+      "合法的",
+      5
+     ],
+     [
+      "文件",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The park made a legal rule that dogs must stay on a leash.",
+    "zh": "公园定了一条合法的规则，狗必须牵绳。",
+    "g": 3,
+    "cz": [
+     [
+      "公园",
+      1
+     ],
+     [
+      "定了一条",
+      2
+     ],
+     [
+      "合法的",
+      4
+     ],
+     [
+      "规则",
+      5
+     ],
+     [
+      "狗必须牵绳",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "physical",
+  "zh": "身体的",
+  "syllables": [
+   "phy",
+   "si",
+   "cal"
+  ],
+  "tones": [
+   1,
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Running is good physical exercise.",
+    "zh": "跑步是很好的身体锻炼。",
+    "g": 1,
+    "cz": [
+     [
+      "跑步",
+      0
+     ],
+     [
+      "是很好的",
+      2
+     ],
+     [
+      "身体锻炼",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A physical check-up keeps children healthy every year.",
+    "zh": "每年体检让孩子们保持健康。",
+    "g": 2,
+    "cz": [
+     [
+      "每年",
+      7
+     ],
+     [
+      "体检",
+      1
+     ],
+     [
+      "让孩子们",
+      4
+     ],
+     [
+      "保持健康",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The coach says sleep and exercise are both part of physical health.",
+    "zh": "教练说睡眠和锻炼都是身体健康的一部分。",
+    "g": 3,
+    "cz": [
+     [
+      "教练说",
+      1
+     ],
+     [
+      "睡眠和锻炼",
+      5
+     ],
+     [
+      "都是",
+      6
+     ],
+     [
+      "身体",
+      10
+     ],
+     [
+      "健康的一部分",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mental",
+  "zh": "心理的",
+  "syllables": [
+   "men",
+   "tal"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Puzzles are mental exercise.",
+    "zh": "拼图是动脑筋的锻炼。",
+    "g": 1,
+    "cz": [
+     [
+      "拼图",
+      0
+     ],
+     [
+      "动脑筋的锻炼",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Reading quietly is good for your mental health.",
+    "zh": "安静阅读对你的心理健康有好处。",
+    "g": 2,
+    "cz": [
+     [
+      "安静阅读",
+      0
+     ],
+     [
+      "对你的",
+      5
+     ],
+     [
+      "心理健康",
+      6
+     ],
+     [
+      "有好处",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Before the big test, the teacher said calm breathing helps our mental focus.",
+    "zh": "大考前老师告诉我们，平静呼吸有助于心理专注。",
+    "g": 3,
+    "cz": [
+     [
+      "大考前",
+      3
+     ],
+     [
+      "老师告诉我们",
+      6
+     ],
+     [
+      "平静呼吸",
+      8
+     ],
+     [
+      "有助于",
+      9
+     ],
+     [
+      "心理专注",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "local",
+  "zh": "当地的",
+  "syllables": [
+   "lo",
+   "cal"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "We buy fresh local fruit.",
+    "zh": "我们买新鲜的本地产水果。",
+    "g": 1,
+    "cz": [
+     [
+      "我们买",
+      1
+     ],
+     [
+      "新鲜的",
+      2
+     ],
+     [
+      "本地产",
+      3
+     ],
+     [
+      "水果",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The local library is a quiet place to read.",
+    "zh": "当地的图书馆是一个安静的阅读场所。",
+    "g": 2,
+    "cz": [
+     [
+      "当地的",
+      1
+     ],
+     [
+      "图书馆",
+      2
+     ],
+     [
+      "是",
+      3
+     ],
+     [
+      "一个",
+      4
+     ],
+     [
+      "安静的",
+      5
+     ],
+     [
+      "阅读场所",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Every Saturday our family visits the local farm to pick strawberries.",
+    "zh": "每周六我们全家去当地的农场摘草莓。",
+    "g": 3,
+    "cz": [
+     [
+      "每周六",
+      1
+     ],
+     [
+      "我们全家",
+      3
+     ],
+     [
+      "去",
+      4
+     ],
+     [
+      "当地的",
+      6
+     ],
+     [
+      "农场摘草莓",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "native",
+  "zh": "本地的",
+  "syllables": [
+   "na",
+   "tive"
+  ],
+  "tones": [
+   2,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The panda is native to China.",
+    "zh": "熊猫是中国本地的动物。",
+    "g": 1,
+    "cz": [
+     [
+      "熊猫",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "中国本地的",
+      3
+     ],
+     [
+      "动物",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "These native flowers grow by the small river.",
+    "zh": "这些本地花草长在小河边。",
+    "g": 2,
+    "cz": [
+     [
+      "这些",
+      0
+     ],
+     [
+      "本地花草",
+      1
+     ],
+     [
+      "长在",
+      3
+     ],
+     [
+      "小河边",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The native deer in this forest are not afraid of people.",
+    "zh": "这片森林里的本地鹿不怕人。",
+    "g": 3,
+    "cz": [
+     [
+      "这片森林里的",
+      5
+     ],
+     [
+      "本地鹿",
+      1
+     ],
+     [
+      "不怕",
+      7
+     ],
+     [
+      "人",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "international",
+  "zh": "国际的",
+  "syllables": [
+   "in",
+   "ter",
+   "na",
+   "tion",
+   "al"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   1,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "We watched an international match.",
+    "zh": "我们看了一场国际比赛。",
+    "g": 1,
+    "cz": [
+     [
+      "我们看了",
+      1
+     ],
+     [
+      "一场",
+      2
+     ],
+     [
+      "国际",
+      3
+     ],
+     [
+      "比赛",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "May first is a big international holiday for workers.",
+    "zh": "五一是一个面向工人的国际大节日。",
+    "g": 2,
+    "cz": [
+     [
+      "五一",
+      1
+     ],
+     [
+      "是一个",
+      2
+     ],
+     [
+      "面向工人的",
+      8
+     ],
+     [
+      "国际",
+      5
+     ],
+     [
+      "大节日",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our school has an international day with food and games from many countries.",
+    "zh": "我们学校有一个国际日，有许多国家的美食和游戏。",
+    "g": 3,
+    "cz": [
+     [
+      "我们学校",
+      1
+     ],
+     [
+      "有一个",
+      2
+     ],
+     [
+      "国际日",
+      4
+     ],
+     [
+      "许多国家的",
+      12
+     ],
+     [
+      "美食和游戏",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "public",
+  "zh": "公共的",
+  "syllables": [
+   "pub",
+   "lic"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Don't run in the public hall.",
+    "zh": "不要在公共大厅里跑。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "在公共",
+      4
+     ],
+     [
+      "大厅里",
+      5
+     ],
+     [
+      "跑",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We take the public bus to the city museum.",
+    "zh": "我们坐公共汽车去城市博物馆。",
+    "g": 2,
+    "cz": [
+     [
+      "我们坐",
+      1
+     ],
+     [
+      "公共汽车",
+      3
+     ],
+     [
+      "去",
+      5
+     ],
+     [
+      "城市博物馆",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The public park near my home has a lake and a playground.",
+    "zh": "我家附近的公共公园有一个湖和一个游乐场。",
+    "g": 3,
+    "cz": [
+     [
+      "我家附近的",
+      5
+     ],
+     [
+      "公共",
+      1
+     ],
+     [
+      "公园",
+      2
+     ],
+     [
+      "有一个湖",
+      8
+     ],
+     [
+      "和",
+      9
+     ],
+     [
+      "一个游乐场",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "worth",
+  "zh": "值得的",
+  "syllables": [
+   "worth"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This book is worth reading.",
+    "zh": "这本书值得读。",
+    "g": 1,
+    "cz": [
+     [
+      "这本书",
+      1
+     ],
+     [
+      "值得",
+      3
+     ],
+     [
+      "读",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old bridge is worth a visit.",
+    "zh": "那座老桥值得一看。",
+    "g": 2,
+    "cz": [
+     [
+      "那座老桥",
+      2
+     ],
+     [
+      "值得一看",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Helping the lost boy find his mom was worth doing that day.",
+    "zh": "那天帮走失的男孩找到妈妈是值得做的事。",
+    "g": 3,
+    "cz": [
+     [
+      "那天",
+      10
+     ],
+     [
+      "帮走失的男孩",
+      3
+     ],
+     [
+      "找到妈妈",
+      6
+     ],
+     [
+      "是值得做的事",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "across",
+  "zh": "穿过",
+  "syllables": [
+   "a",
+   "cross"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The cat runs across the road.",
+    "zh": "那只猫横穿过马路。",
+    "g": 1,
+    "cz": [
+     [
+      "那只猫",
+      1
+     ],
+     [
+      "横穿过",
+      3
+     ],
+     [
+      "马路",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We swam across the small lake in ten minutes.",
+    "zh": "我们十分钟游过了小湖。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "十分钟游过",
+      1
+     ],
+     [
+      "小湖",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The brave mouse ran across the kitchen floor and grabbed a cookie.",
+    "zh": "勇敢的老鼠穿过厨房地板，抓走了一块饼干。",
+    "g": 3,
+    "cz": [
+     [
+      "勇敢的老鼠",
+      2
+     ],
+     [
+      "穿过",
+      4
+     ],
+     [
+      "厨房地板",
+      7
+     ],
+     [
+      "抓走了一块饼干",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "along",
+  "zh": "沿着",
+  "syllables": [
+   "a",
+   "long"
+  ],
+  "tones": [
+   2,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "We walk along the river.",
+    "zh": "我们沿着河边走。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "沿着",
+      2
+     ],
+     [
+      "河边走",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "There are tall trees all along the school wall.",
+    "zh": "学校围墙沿途种满了大树。",
+    "g": 2,
+    "cz": [
+     [
+      "学校围墙",
+      8
+     ],
+     [
+      "沿途",
+      5
+     ],
+     [
+      "种满了大树",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The duck family marched along the garden path behind the mother.",
+    "zh": "鸭子一家跟在鸭妈妈后面沿着花园小路走。",
+    "g": 3,
+    "cz": [
+     [
+      "鸭子一家",
+      2
+     ],
+     [
+      "跟在鸭妈妈后面",
+      10
+     ],
+     [
+      "沿着",
+      4
+     ],
+     [
+      "花园小路走",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "past",
+  "zh": "经过",
+  "syllables": [
+   "past"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The bus goes past my house.",
+    "zh": "公共汽车经过我家。",
+    "g": 1,
+    "cz": [
+     [
+      "公共汽车",
+      1
+     ],
+     [
+      "经过我家",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "I walk past the bakery every morning.",
+    "zh": "我每天早上都经过面包店。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "每天早上",
+      6
+     ],
+     [
+      "都经过",
+      2
+     ],
+     [
+      "面包店",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old train rumbles past our village twice a day.",
+    "zh": "老火车每天两次隆隆驶过我们村。",
+    "g": 3,
+    "cz": [
+     [
+      "老火车",
+      2
+     ],
+     [
+      "每天两次",
+      7
+     ],
+     [
+      "隆隆驶过我们村",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "up",
+  "zh": "向上",
+  "syllables": [
+   "up"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The balloon flies up high.",
+    "zh": "气球向上飞得很高。",
+    "g": 1,
+    "cz": [
+     [
+      "气球",
+      1
+     ],
+     [
+      "向上",
+      3
+     ],
+     [
+      "飞得很高",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The kitten climbed up the tall apple tree.",
+    "zh": "小猫爬上了高高的苹果树。",
+    "g": 2,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "爬上了",
+      3
+     ],
+     [
+      "高高的",
+      5
+     ],
+     [
+      "苹果树",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The sun comes up early in summer, so we play outside longer.",
+    "zh": "夏天太阳升起得早，所以我们在外面玩得更久。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天",
+      6
+     ],
+     [
+      "太阳升起得早",
+      3
+     ],
+     [
+      "所以",
+      7
+     ],
+     [
+      "我们在外面玩得更久",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "through",
+  "zh": "通过",
+  "syllables": [
+   "through"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The train goes through the tunnel.",
+    "zh": "火车通过隧道。",
+    "g": 1,
+    "cz": [
+     [
+      "火车",
+      1
+     ],
+     [
+      "通过",
+      3
+     ],
+     [
+      "隧道",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Light shines through the clean window every morning.",
+    "zh": "阳光每天早晨透过干净的窗户照进来。",
+    "g": 2,
+    "cz": [
+     [
+      "阳光",
+      0
+     ],
+     [
+      "每天早晨",
+      7
+     ],
+     [
+      "透过",
+      2
+     ],
+     [
+      "干净的窗户照进来",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The rabbit slipped through the fence hole and ate the carrots.",
+    "zh": "兔子钻过篱笆洞，吃掉了胡萝卜。",
+    "g": 3,
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "钻过",
+      3
+     ],
+     [
+      "篱笆洞",
+      6
+     ],
+     [
+      "吃掉了胡萝卜",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "off",
+  "zh": "关掉",
+  "syllables": [
+   "off"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Please turn off the light.",
+    "zh": "请把灯关掉。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "把灯",
+      4
+     ],
+     [
+      "关掉",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "He took off his wet shoes at the door.",
+    "zh": "他在门口脱掉了湿鞋子。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "在门口",
+      8
+     ],
+     [
+      "脱掉了",
+      2
+     ],
+     [
+      "湿鞋子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The bird hopped off the branch and flew away to its friends.",
+    "zh": "小鸟跳离树枝，飞向它的朋友们。",
+    "g": 3,
+    "cz": [
+     [
+      "小鸟",
+      1
+     ],
+     [
+      "跳离",
+      3
+     ],
+     [
+      "树枝",
+      5
+     ],
+     [
+      "飞向它的朋友们",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "out",
+  "zh": "外面",
+  "syllables": [
+   "out"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The dog wants to go out.",
+    "zh": "狗想出去。",
+    "g": 1,
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "想",
+      2
+     ],
+     [
+      "出去",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We eat out on Fridays as a treat.",
+    "zh": "我们周五会出去吃饭当奖励。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "周五会",
+      4
+     ],
+     [
+      "出去吃饭",
+      2
+     ],
+     [
+      "当奖励",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Two rabbits crept out of their warm burrow to nibble the grass.",
+    "zh": "两只兔子爬出温暖的洞穴，去啃青草。",
+    "g": 3,
+    "cz": [
+     [
+      "两只兔子",
+      1
+     ],
+     [
+      "爬出",
+      3
+     ],
+     [
+      "温暖的洞穴",
+      7
+     ],
+     [
+      "去啃青草",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "against",
+  "zh": "反对",
+  "syllables": [
+   "a",
+   "gainst"
+  ],
+  "tones": [
+   2,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "We played against another class.",
+    "zh": "我们与另一个班对抗。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "与另一个班",
+      4
+     ],
+     [
+      "对抗",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The small boat sailed against the strong wind.",
+    "zh": "小船顶着大风航行。",
+    "g": 2,
+    "cz": [
+     [
+      "小船",
+      2
+     ],
+     [
+      "顶着大风",
+      4
+     ],
+     [
+      "航行",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our team played against the tallest class and still won the game.",
+    "zh": "我们队对抗最高的班级，还是赢了比赛。",
+    "g": 3,
+    "cz": [
+     [
+      "我们队",
+      1
+     ],
+     [
+      "对抗最高的班级",
+      3
+     ],
+     [
+      "还是赢了",
+      9
+     ],
+     [
+      "比赛",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "from",
+  "zh": "从",
+  "syllables": [
+   "from"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The cat came from the garden.",
+    "zh": "猫从花园来。",
+    "g": 1,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "从",
+      3
+     ],
+     [
+      "花园来",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "This postcard comes from my friend in Canada.",
+    "zh": "这张明信片来自我加拿大的朋友。",
+    "g": 2,
+    "cz": [
+     [
+      "这张明信片",
+      1
+     ],
+     [
+      "来自",
+      3
+     ],
+     [
+      "我加拿大的",
+      7
+     ],
+     [
+      "朋友",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Cold wind blows from the north, so we wear warm coats to school.",
+    "zh": "冷风从北方吹来，所以我们穿暖和的外套上学。",
+    "g": 3,
+    "cz": [
+     [
+      "冷风",
+      1
+     ],
+     [
+      "从北方吹来",
+      3
+     ],
+     [
+      "所以",
+      6
+     ],
+     [
+      "我们穿",
+      8
+     ],
+     [
+      "暖和的外套",
+      10
+     ],
+     [
+      "上学",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "to",
+  "zh": "到",
+  "syllables": [
+   "to"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I go to school early.",
+    "zh": "我早早地去学校。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "早早地",
+      4
+     ],
+     [
+      "去",
+      2
+     ],
+     [
+      "学校",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Give the carrot to the white rabbit, please.",
+    "zh": "请把胡萝卜给那只白兔。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      7
+     ],
+     [
+      "把胡萝卜",
+      2
+     ],
+     [
+      "给",
+      3
+     ],
+     [
+      "那只白兔",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The kind farmer showed the way to the lost ducklings and walked with them.",
+    "zh": "好心的农夫给走失的小鸭子指路，并陪它们走。",
+    "g": 3,
+    "cz": [
+     [
+      "好心的农夫",
+      2
+     ],
+     [
+      "给走失的小鸭子指路",
+      6
+     ],
+     [
+      "并陪它们走",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "toward",
+  "zh": "朝向",
+  "syllables": [
+   "to",
+   "ward"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The dog runs toward the door.",
+    "zh": "狗朝门跑去。",
+    "g": 1,
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "朝",
+      3
+     ],
+     [
+      "门跑去",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The hungry cat walked slowly toward its food bowl.",
+    "zh": "饿猫慢慢走向它的食盆。",
+    "g": 2,
+    "cz": [
+     [
+      "饿猫",
+      2
+     ],
+     [
+      "慢慢",
+      4
+     ],
+     [
+      "走向",
+      5
+     ],
+     [
+      "它的食盆",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The little boat sailed toward the golden island where the keeper waved.",
+    "zh": "小船驶向金色小岛，守塔人在那里挥手。",
+    "g": 3,
+    "cz": [
+     [
+      "小船",
+      2
+     ],
+     [
+      "驶向",
+      4
+     ],
+     [
+      "金色小岛",
+      7
+     ],
+     [
+      "守塔人在那里挥手",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "for",
+  "zh": "为了",
+  "syllables": [
+   "for"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This gift is for you.",
+    "zh": "这份礼物是给你的。",
+    "g": 1,
+    "cz": [
+     [
+      "这份礼物",
+      1
+     ],
+     [
+      "是给你的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad bought flowers for Mom on her birthday.",
+    "zh": "爸爸买花给妈妈过生日。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "买花",
+      2
+     ],
+     [
+      "给妈妈",
+      3
+     ],
+     [
+      "过生日",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The class made a big card for the sick teacher to make her smile.",
+    "zh": "全班为生病的老师做了一张大卡片，让她重新露出笑容。",
+    "g": 3,
+    "cz": [
+     [
+      "全班",
+      1
+     ],
+     [
+      "为",
+      6
+     ],
+     [
+      "生病的老师",
+      9
+     ],
+     [
+      "做了一张大卡片",
+      5
+     ],
+     [
+      "让她重新露出笑容",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "about",
+  "zh": "关于",
+  "syllables": [
+   "a",
+   "bout"
+  ],
+  "tones": [
+   2,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "We read a book about bears.",
+    "zh": "我们读一本关于熊的书。",
+    "g": 1,
+    "cz": [
+     [
+      "我们读",
+      1
+     ],
+     [
+      "一本",
+      2
+     ],
+     [
+      "关于熊的",
+      4
+     ],
+     [
+      "书",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa told a long story about his childhood.",
+    "zh": "爷爷讲了一个关于他童年的长故事。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "讲了",
+      1
+     ],
+     [
+      "一个",
+      2
+     ],
+     [
+      "关于他童年的",
+      5
+     ],
+     [
+      "长故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The two friends talked about their summer plans until the streetlights came on.",
+    "zh": "两个朋友聊着暑假计划，直到路灯亮起。",
+    "g": 3,
+    "cz": [
+     [
+      "两个朋友",
+      2
+     ],
+     [
+      "聊着",
+      4
+     ],
+     [
+      "暑假计划",
+      7
+     ],
+     [
+      "直到",
+      8
+     ],
+     [
+      "路灯亮起",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,1946 @@
+[
+ {
+  "word": "internet",
+  "zh": "互联网",
+  "syllables": [
+   "in",
+   "ter",
+   "net"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The internet helps us learn.",
+    "zh": "互联网帮助我们学习。",
+    "g": 1,
+    "cz": [
+     [
+      "互联网",
+      1
+     ],
+     [
+      "帮助我们",
+      2
+     ],
+     [
+      "学习",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa video-calls us over the internet.",
+    "zh": "爷爷通过互联网和我们视频通话。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "通过互联网",
+      5
+     ],
+     [
+      "和我们视频通话",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Before the internet, people waited days for letters to arrive from far-away friends.",
+    "zh": "在互联网出现之前，人们等信要等上好几天。",
+    "g": 3,
+    "cz": [
+     [
+      "在互联网出现之前",
+      2
+     ],
+     [
+      "人们等信要等上好几天",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "series",
+  "zh": "系列",
+  "syllables": [
+   "se",
+   "ries"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This book series is exciting.",
+    "zh": "这套系列书很精彩。",
+    "g": 1,
+    "cz": [
+     [
+      "这套系列书",
+      2
+     ],
+     [
+      "很精彩",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My favorite series has ten books now.",
+    "zh": "我最喜欢的系列现在有十本书了。",
+    "g": 2,
+    "cz": [
+     [
+      "我最喜欢的",
+      1
+     ],
+     [
+      "系列",
+      2
+     ],
+     [
+      "现在有",
+      3
+     ],
+     [
+      "十本书了",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The library bought every book in the adventure series because children love those stories.",
+    "zh": "图书馆买下了冒险系列的每一本书，因为孩子们爱那些故事。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "买下了",
+      2
+     ],
+     [
+      "冒险系列",
+      8
+     ],
+     [
+      "的每一本书",
+      4
+     ],
+     [
+      "因为",
+      9
+     ],
+     [
+      "孩子们",
+      10
+     ],
+     [
+      "爱那些故事",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "career",
+  "zh": "职业",
+  "syllables": [
+   "ca",
+   "reer"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "A pilot has an exciting career.",
+    "zh": "飞行员的职业很刺激。",
+    "g": 1,
+    "cz": [
+     [
+      "飞行员的",
+      1
+     ],
+     [
+      "职业",
+      5
+     ],
+     [
+      "很刺激",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She chose a career helping animals.",
+    "zh": "她选择了帮助动物的职业。",
+    "g": 2,
+    "cz": [
+     [
+      "她选择了",
+      1
+     ],
+     [
+      "帮助动物的",
+      4
+     ],
+     [
+      "职业",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Students in high school begin to think about their future career.",
+    "zh": "高中生开始思考自己未来的职业。",
+    "g": 3,
+    "cz": [
+     [
+      "高中生",
+      3
+     ],
+     [
+      "开始思考",
+      4
+     ],
+     [
+      "自己未来的",
+      9
+     ],
+     [
+      "职业",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "system",
+  "zh": "系统",
+  "syllables": [
+   "sys",
+   "tem"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The alarm system keeps us safe.",
+    "zh": "报警系统保护我们安全。",
+    "g": 1,
+    "cz": [
+     [
+      "报警系统",
+      2
+     ],
+     [
+      "保护我们安全",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The solar system has eight planets.",
+    "zh": "太阳系有八颗行星。",
+    "g": 2,
+    "cz": [
+     [
+      "太阳系",
+      2
+     ],
+     [
+      "有",
+      3
+     ],
+     [
+      "八颗行星",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The new school system helps teachers share homework and grades with parents quickly online.",
+    "zh": "新的学校系统帮老师快速在网上与家长分享作业和成绩。",
+    "g": 3,
+    "cz": [
+     [
+      "新的学校系统",
+      3
+     ],
+     [
+      "帮老师",
+      5
+     ],
+     [
+      "快速",
+      12
+     ],
+     [
+      "在网上",
+      13
+     ],
+     [
+      "与家长分享",
+      11
+     ],
+     [
+      "作业和成绩",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "language",
+  "zh": "语言",
+  "syllables": [
+   "lan",
+   "guage"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Sign language uses your hands.",
+    "zh": "手语用你的双手。",
+    "g": 1,
+    "cz": [
+     [
+      "手语",
+      1
+     ],
+     [
+      "用",
+      2
+     ],
+     [
+      "你的双手",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "English is an important world language.",
+    "zh": "英语是一门重要的世界语言。",
+    "g": 2,
+    "cz": [
+     [
+      "英语",
+      0
+     ],
+     [
+      "是一门重要的",
+      1
+     ],
+     [
+      "世界语言",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Learning a new language opens a door to new friends, books, and songs.",
+    "zh": "学一门新语言会打开通往新朋友、新书和新歌的门。",
+    "g": 3,
+    "cz": [
+     [
+      "学一门新语言",
+      3
+     ],
+     [
+      "会打开",
+      4
+     ],
+     [
+      "通往",
+      7
+     ],
+     [
+      "新朋友",
+      9
+     ],
+     [
+      "新书",
+      10
+     ],
+     [
+      "和新歌的门",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "favor",
+  "zh": "帮忙",
+  "syllables": [
+   "fa",
+   "vor"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Can you do me a favor?",
+    "zh": "你能帮我一个忙吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "能帮我一个忙",
+      5
+     ],
+     [
+      "吗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She did me a favor by carrying my bag.",
+    "zh": "她帮我拿包，帮了我一个忙。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "帮我拿包",
+      6
+     ],
+     [
+      "帮了我一个忙",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The kind giant did the village a huge favor by fixing the broken bridge.",
+    "zh": "好心的巨人为村庄帮了大忙，修好了断桥。",
+    "g": 3,
+    "cz": [
+     [
+      "好心的巨人",
+      2
+     ],
+     [
+      "为村庄",
+      5
+     ],
+     [
+      "帮了大忙",
+      8
+     ],
+     [
+      "修好了断桥",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "privilege",
+  "zh": "特权",
+  "syllables": [
+   "priv",
+   "i",
+   "lege"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Reading books is a privilege.",
+    "zh": "读书是一种特权。",
+    "g": 1,
+    "cz": [
+     [
+      "读书",
+      0
+     ],
+     [
+      "是一种",
+      2
+     ],
+     [
+      "特权",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Meeting the author was a special privilege.",
+    "zh": "见到作者是一种特别的特权。",
+    "g": 2,
+    "cz": [
+     [
+      "见到作者",
+      2
+     ],
+     [
+      "是一种特别的",
+      5
+     ],
+     [
+      "特权",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In the story, only the king had the privilege of riding a golden horse.",
+    "zh": "故事里，只有国王享有骑金马的特权。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "只有国王",
+      5
+     ],
+     [
+      "享有",
+      6
+     ],
+     [
+      "骑金马的特权",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mistake",
+  "zh": "错误",
+  "syllables": [
+   "mis",
+   "take"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Everyone makes a mistake sometimes.",
+    "zh": "每个人都会犯错误。",
+    "g": 1,
+    "cz": [
+     [
+      "每个人",
+      0
+     ],
+     [
+      "都会犯",
+      1
+     ],
+     [
+      "错误",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Fixing a mistake makes you smarter.",
+    "zh": "改正错误让你更聪明。",
+    "g": 2,
+    "cz": [
+     [
+      "改正",
+      0
+     ],
+     [
+      "错误",
+      2
+     ],
+     [
+      "让你",
+      3
+     ],
+     [
+      "更聪明",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The little robot learned from every mistake and finally danced perfectly on the stage.",
+    "zh": "小机器人从每个错误中学习，最后在舞台上跳得完美。",
+    "g": 3,
+    "cz": [
+     [
+      "小机器人",
+      2
+     ],
+     [
+      "从每个错误中",
+      6
+     ],
+     [
+      "学习",
+      3
+     ],
+     [
+      "最后",
+      8
+     ],
+     [
+      "在舞台上",
+      13
+     ],
+     [
+      "跳得完美",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "risk",
+  "zh": "风险",
+  "syllables": [
+   "risk"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Climbing high trees is a risk.",
+    "zh": "爬高树有风险。",
+    "g": 1,
+    "cz": [
+     [
+      "爬高树",
+      0
+     ],
+     [
+      "有风险",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Good riders know how to lower risk.",
+    "zh": "好骑手知道如何降低风险。",
+    "g": 2,
+    "cz": [
+     [
+      "好骑手",
+      1
+     ],
+     [
+      "知道",
+      2
+     ],
+     [
+      "如何降低",
+      5
+     ],
+     [
+      "风险",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The mouse took a big risk walking across the kitchen to the cheese.",
+    "zh": "老鼠穿过厨房去拿奶酪，冒了大风险。",
+    "g": 3,
+    "cz": [
+     [
+      "老鼠",
+      1
+     ],
+     [
+      "穿过厨房",
+      9
+     ],
+     [
+      "去拿奶酪",
+      12
+     ],
+     [
+      "冒了大风险",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "advantage",
+  "zh": "优势",
+  "syllables": [
+   "ad",
+   "van",
+   "tage"
+  ],
+  "tones": [
+   1,
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Speed is a cheetah's advantage.",
+    "zh": "速度是猎豹的优势。",
+    "g": 1,
+    "cz": [
+     [
+      "速度",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "猎豹的",
+      3
+     ],
+     [
+      "优势",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Being tall gives you an advantage.",
+    "zh": "个子高给你带来优势。",
+    "g": 2,
+    "cz": [
+     [
+      "个子高",
+      1
+     ],
+     [
+      "给你带来",
+      2
+     ],
+     [
+      "优势",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Knowing the map well gave our team a big advantage in the treasure hunt.",
+    "zh": "熟悉地图让我们的队在寻宝中占了很大优势。",
+    "g": 3,
+    "cz": [
+     [
+      "熟悉地图",
+      2
+     ],
+     [
+      "让我们的队",
+      6
+     ],
+     [
+      "在寻宝中占了",
+      13
+     ],
+     [
+      "很大优势",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "trouble",
+  "zh": "麻烦",
+  "syllables": [
+   "trou",
+   "ble"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The kitten is in trouble.",
+    "zh": "小猫遇到麻烦了。",
+    "g": 1,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "遇到",
+      2
+     ],
+     [
+      "麻烦了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Late homework causes trouble at school.",
+    "zh": "迟交作业会在学校惹麻烦。",
+    "g": 2,
+    "cz": [
+     [
+      "迟交作业",
+      1
+     ],
+     [
+      "会在学校",
+      5
+     ],
+     [
+      "惹麻烦",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Never tell a lie, because one small lie can bring you endless trouble later.",
+    "zh": "永远别撒谎，因为一个小谎以后会给你带来无尽麻烦。",
+    "g": 3,
+    "cz": [
+     [
+      "永远别撒谎",
+      0
+     ],
+     [
+      "因为",
+      4
+     ],
+     [
+      "一个小谎",
+      3
+     ],
+     [
+      "以后",
+      13
+     ],
+     [
+      "会给你带来",
+      9
+     ],
+     [
+      "无尽麻烦",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surprise",
+  "zh": "惊喜",
+  "syllables": [
+   "sur",
+   "prise"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "What a wonderful surprise!",
+    "zh": "多么美妙的惊喜！",
+    "g": 1,
+    "cz": [
+     [
+      "多么美妙的",
+      2
+     ],
+     [
+      "惊喜",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The party was a big surprise for Mom.",
+    "zh": "这个派对给妈妈一个大惊喜。",
+    "g": 2,
+    "cz": [
+     [
+      "这个派对",
+      1
+     ],
+     [
+      "给妈妈",
+      7
+     ],
+     [
+      "一个大惊喜",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Opening the old box, the boy found a dancing robot as a surprise.",
+    "zh": "打开旧盒子，男孩惊喜地发现一个跳舞机器人。",
+    "g": 3,
+    "cz": [
+     [
+      "打开旧盒子",
+      3
+     ],
+     [
+      "男孩",
+      5
+     ],
+     [
+      "惊喜地",
+      12
+     ],
+     [
+      "发现一个跳舞机器人",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "award",
+  "zh": "奖项",
+  "syllables": [
+   "a",
+   "ward"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "She won a school award.",
+    "zh": "她赢得了一个学校奖项。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "赢得了",
+      1
+     ],
+     [
+      "一个学校奖项",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The film received the best picture award.",
+    "zh": "这部电影获得最佳影片奖项。",
+    "g": 2,
+    "cz": [
+     [
+      "这部电影",
+      1
+     ],
+     [
+      "获得",
+      2
+     ],
+     [
+      "最佳影片",
+      5
+     ],
+     [
+      "奖项",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The judges gave the top award to the solar oven project.",
+    "zh": "评委把最高奖项颁给了太阳能炉项目。",
+    "g": 3,
+    "cz": [
+     [
+      "评委",
+      1
+     ],
+     [
+      "把最高奖项",
+      5
+     ],
+     [
+      "颁给了",
+      2
+     ],
+     [
+      "太阳能炉项目",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prize",
+  "zh": "奖品",
+  "syllables": [
+   "prize"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I won a toy prize!",
+    "zh": "我赢得了玩具奖品！",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "赢得了",
+      1
+     ],
+     [
+      "玩具奖品",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The winner picked a shiny prize from the box.",
+    "zh": "获胜者从盒子里挑了一个闪亮的奖品。",
+    "g": 2,
+    "cz": [
+     [
+      "获胜者",
+      1
+     ],
+     [
+      "从盒子里",
+      8
+     ],
+     [
+      "挑了",
+      2
+     ],
+     [
+      "一个闪亮的奖品",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Every child who finished the reading chart got a small prize.",
+    "zh": "每个完成阅读表的孩子都得到了一份小奖品。",
+    "g": 3,
+    "cz": [
+     [
+      "每个完成阅读表的孩子",
+      1
+     ],
+     [
+      "都得到了",
+      7
+     ],
+     [
+      "一份小奖品",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "diet",
+  "zh": "饮食",
+  "syllables": [
+   "di",
+   "et"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "A healthy diet makes you strong.",
+    "zh": "健康饮食让你强壮。",
+    "g": 1,
+    "cz": [
+     [
+      "健康饮食",
+      2
+     ],
+     [
+      "让你",
+      3
+     ],
+     [
+      "强壮",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The panda's diet is mostly bamboo.",
+    "zh": "熊猫的饮食主要是竹子。",
+    "g": 2,
+    "cz": [
+     [
+      "熊猫的",
+      1
+     ],
+     [
+      "饮食",
+      2
+     ],
+     [
+      "主要是",
+      3
+     ],
+     [
+      "竹子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A balanced diet with fruit and vegetables keeps the family well.",
+    "zh": "均衡的饮食加上水果和蔬菜让全家健康。",
+    "g": 3,
+    "cz": [
+     [
+      "均衡的饮食",
+      2
+     ],
+     [
+      "加上",
+      3
+     ],
+     [
+      "水果和蔬菜",
+      6
+     ],
+     [
+      "让全家健康",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "property",
+  "zh": "财产",
+  "syllables": [
+   "prop",
+   "er",
+   "ty"
+  ],
+  "tones": [
+   3,
+   2,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That field is grandpa's property.",
+    "zh": "那块地是爷爷的财产。",
+    "g": 1,
+    "cz": [
+     [
+      "那块地",
+      1
+     ],
+     [
+      "是爷爷的财产",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please respect other people's property at school.",
+    "zh": "在学校请尊重他人的财产。",
+    "g": 2,
+    "cz": [
+     [
+      "在学校",
+      6
+     ],
+     [
+      "请尊重",
+      1
+     ],
+     [
+      "他人的财产",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The farmer guarded his property so the curious foxes could not enter.",
+    "zh": "农夫看守自己的财产，不让好奇的狐狸进来。",
+    "g": 3,
+    "cz": [
+     [
+      "农夫",
+      1
+     ],
+     [
+      "看守自己的财产",
+      4
+     ],
+     [
+      "不让",
+      10
+     ],
+     [
+      "好奇的狐狸进来",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "case",
+  "zh": "情况",
+  "syllables": [
+   "case"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "In this case, just wait.",
+    "zh": "在这种情况下，只需等待。",
+    "g": 1,
+    "cz": [
+     [
+      "在这种情况下",
+      2
+     ],
+     [
+      "只需等待",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Each case needs its own answer.",
+    "zh": "每种情况都需要自己的答案。",
+    "g": 2,
+    "cz": [
+     [
+      "每种情况",
+      1
+     ],
+     [
+      "都需要",
+      2
+     ],
+     [
+      "自己的答案",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The doctor studied each case carefully before choosing the best medicine.",
+    "zh": "医生仔细研究每个情况，然后选择最好的药。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "仔细研究",
+      2
+     ],
+     [
+      "每个情况",
+      4
+     ],
+     [
+      "然后",
+      6
+     ],
+     [
+      "选择最好的药",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "example",
+  "zh": "例子",
+  "syllables": [
+   "ex",
+   "am",
+   "ple"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Give me one more example.",
+    "zh": "再给我一个例子。",
+    "g": 1,
+    "cz": [
+     [
+      "再给我",
+      0
+     ],
+     [
+      "一个例子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher drew an example on the board.",
+    "zh": "老师在黑板上画了一个例子。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "在黑板上",
+      7
+     ],
+     [
+      "画了",
+      2
+     ],
+     [
+      "一个例子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The bee is a great example of a tiny worker that helps flowers grow.",
+    "zh": "蜜蜂是帮助花朵生长的小工人的好例子。",
+    "g": 3,
+    "cz": [
+     [
+      "蜜蜂",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "帮助花朵生长的",
+      12
+     ],
+     [
+      "小工人的",
+      9
+     ],
+     [
+      "好例子",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sample",
+  "zh": "样品",
+  "syllables": [
+   "sam",
+   "ple"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Try a free sample here.",
+    "zh": "来试试这里的免费样品。",
+    "g": 1,
+    "cz": [
+     [
+      "来试试这里的",
+      4
+     ],
+     [
+      "免费样品",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The shop gave every guest a sample.",
+    "zh": "商店给每位客人一份样品。",
+    "g": 2,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "给",
+      2
+     ],
+     [
+      "每位客人",
+      4
+     ],
+     [
+      "一份样品",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The cook tasted a small sample of the soup before adding more salt.",
+    "zh": "厨师先尝了汤的一小份样品，再决定加盐。",
+    "g": 3,
+    "cz": [
+     [
+      "厨师",
+      1
+     ],
+     [
+      "先尝了",
+      2
+     ],
+     [
+      "汤的",
+      8
+     ],
+     [
+      "一小份样品",
+      5
+     ],
+     [
+      "再决定加盐",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "score",
+  "zh": "分数",
+  "syllables": [
+   "score"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "My test score was perfect.",
+    "zh": "我的考试分数是满分。",
+    "g": 1,
+    "cz": [
+     [
+      "我的考试分数",
+      2
+     ],
+     [
+      "是满分",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The final score was two to one.",
+    "zh": "最终分数是二比一。",
+    "g": 2,
+    "cz": [
+     [
+      "最终分数",
+      2
+     ],
+     [
+      "是",
+      3
+     ],
+     [
+      "二比一",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The team cheered loudly when the player raised the score with one last goal.",
+    "zh": "当球员用最后一球提高分数时，全队大声欢呼。",
+    "g": 3,
+    "cz": [
+     [
+      "当球员",
+      6
+     ],
+     [
+      "用最后一球",
+      13
+     ],
+     [
+      "提高分数时",
+      9
+     ],
+     [
+      "全队",
+      1
+     ],
+     [
+      "大声欢呼",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "limit",
+  "zh": "限制",
+  "syllables": [
+   "lim",
+   "it"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The park has a speed limit.",
+    "zh": "公园有速度限制。",
+    "g": 1,
+    "cz": [
+     [
+      "公园",
+      1
+     ],
+     [
+      "有",
+      2
+     ],
+     [
+      "速度",
+      4
+     ],
+     [
+      "限制",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "There is a time limit for this game.",
+    "zh": "这个游戏有时间限制。",
+    "g": 2,
+    "cz": [
+     [
+      "这个游戏",
+      7
+     ],
+     [
+      "有",
+      1
+     ],
+     [
+      "时间限制",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The library set a limit of three books for each child.",
+    "zh": "图书馆给每个孩子定了三本书的限制。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "给每个孩子",
+      10
+     ],
+     [
+      "定了三本书的",
+      7
+     ],
+     [
+      "限制",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "energy",
+  "zh": "能量",
+  "syllables": [
+   "en",
+   "er",
+   "gy"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Breakfast gives me morning energy.",
+    "zh": "早餐给我早晨的能量。",
+    "g": 1,
+    "cz": [
+     [
+      "早餐",
+      0
+     ],
+     [
+      "给我",
+      1
+     ],
+     [
+      "早晨的能量",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Rest well tonight to save energy.",
+    "zh": "今晚好好休息，保存能量。",
+    "g": 2,
+    "cz": [
+     [
+      "今晚好好休息",
+      2
+     ],
+     [
+      "保存能量",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The sun sends energy to Earth as light and warmth every day.",
+    "zh": "太阳每天以光和热的形式把能量送到地球。",
+    "g": 3,
+    "cz": [
+     [
+      "太阳",
+      1
+     ],
+     [
+      "每天",
+      11
+     ],
+     [
+      "以光和热的形式",
+      9
+     ],
+     [
+      "把能量送到地球",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "figure",
+  "zh": "数字",
+  "syllables": [
+   "fig",
+   "ure"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Say the figure out loud.",
+    "zh": "大声说出这个数字。",
+    "g": 1,
+    "cz": [
+     [
+      "大声说出",
+      0
+     ],
+     [
+      "这个数字",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The sales figure grew every single month.",
+    "zh": "销售数字每个月都在增长。",
+    "g": 2,
+    "cz": [
+     [
+      "销售数字",
+      2
+     ],
+     [
+      "每个月都在增长",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Check every figure on the bill before we pay the waiter.",
+    "zh": "付钱给服务员之前，核对账单上的每个数字。",
+    "g": 3,
+    "cz": [
+     [
+      "付钱给服务员之前",
+      10
+     ],
+     [
+      "核对",
+      0
+     ],
+     [
+      "账单上的",
+      5
+     ],
+     [
+      "每个数字",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "part",
+  "zh": "部分",
+  "syllables": [
+   "part"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Ears are a body part.",
+    "zh": "耳朵是身体的一部分。",
+    "g": 1,
+    "cz": [
+     [
+      "耳朵",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "身体的一部分",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The best part of the day is dinner.",
+    "zh": "一天里最好的部分是晚餐时光。",
+    "g": 2,
+    "cz": [
+     [
+      "一天里",
+      5
+     ],
+     [
+      "最好的部分",
+      2
+     ],
+     [
+      "是晚餐时光",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Each part of the story teaches the prince something new.",
+    "zh": "故事的每个部分都教给王子新的东西。",
+    "g": 3,
+    "cz": [
+     [
+      "故事的",
+      4
+     ],
+     [
+      "每个部分",
+      1
+     ],
+     [
+      "都教给",
+      5
+     ],
+     [
+      "王子",
+      7
+     ],
+     [
+      "新的东西",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "base",
+  "zh": "基地",
+  "syllables": [
+   "base"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Our secret base is the fort.",
+    "zh": "我们的秘密基地是堡垒。",
+    "g": 1,
+    "cz": [
+     [
+      "我们的秘密基地",
+      2
+     ],
+     [
+      "是堡垒",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The robots return to their base at night.",
+    "zh": "机器人晚上回到它们的基地。",
+    "g": 2,
+    "cz": [
+     [
+      "机器人",
+      1
+     ],
+     [
+      "晚上",
+      7
+     ],
+     [
+      "回到",
+      2
+     ],
+     [
+      "它们的基地",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The explorers built a wooden base near the river before climbing the tall mountain.",
+    "zh": "探险家们在爬高山之前，在河边建了一个木头基地。",
+    "g": 3,
+    "cz": [
+     [
+      "探险家们在",
+      1
+     ],
+     [
+      "爬高山之前",
+      10
+     ],
+     [
+      "在河边建了",
+      8
+     ],
+     [
+      "一个木头基地",
+      5
+     ]
+    ]
+   }
+  ]
+ }
+]

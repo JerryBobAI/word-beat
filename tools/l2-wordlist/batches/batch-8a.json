@@ -1,0 +1,1936 @@
+[
+  {
+    "word": "end",
+    "zh": "末尾",
+    "syllables": [
+      "end"
+    ],
+    "tones": [
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "School ends at four today.",
+        "zh": "今天学校四点放学。",
+        "g": 1,
+        "cz": [
+          [
+            "今天",
+            4
+          ],
+          [
+            "学校",
+            0
+          ],
+          [
+            "四点",
+            3
+          ],
+          [
+            "放学",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The end of the story is funny.",
+        "zh": "故事的结尾很有趣。",
+        "g": 2,
+        "cz": [
+          [
+            "故事的",
+            4
+          ],
+          [
+            "结尾",
+            1
+          ],
+          [
+            "很有趣",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Put a dot at the end of each sentence you write.",
+        "zh": "你写的每个句子末尾要加一个点。",
+        "g": 3,
+        "cz": [
+          [
+            "你写的",
+            10
+          ],
+          [
+            "每个句子",
+            8
+          ],
+          [
+            "末尾",
+            5
+          ],
+          [
+            "要加一个点",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "center",
+    "zh": "中心",
+    "syllables": [
+      "cen",
+      "ter"
+    ],
+    "tones": [
+      3,
+      1
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Sit in the center.",
+        "zh": "坐在中间。",
+        "g": 1,
+        "cz": [
+          [
+            "坐",
+            0
+          ],
+          [
+            "在",
+            1
+          ],
+          [
+            "中间",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Draw a circle in the center of the page.",
+        "zh": "在纸页中央画一个圆。",
+        "g": 2,
+        "cz": [
+          [
+            "在",
+            3
+          ],
+          [
+            "纸页",
+            8
+          ],
+          [
+            "中央",
+            5
+          ],
+          [
+            "画一个圆",
+            0
+          ]
+        ]
+      },
+      {
+        "t": "Our city built a big shopping center near the new train station.",
+        "zh": "我们的城市在新火车站附近建了一个大型购物中心。",
+        "g": 3,
+        "cz": [
+          [
+            "我们的城市",
+            0
+          ],
+          [
+            "在新火车站附近",
+            7
+          ],
+          [
+            "建了",
+            2
+          ],
+          [
+            "大型购物中心",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "direction",
+    "zh": "方向",
+    "syllables": [
+      "di",
+      "rec",
+      "tion"
+    ],
+    "tones": [
+      2,
+      5,
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Which direction is north?",
+        "zh": "哪个方向是北？",
+        "g": 1,
+        "cz": [
+          [
+            "哪个",
+            0
+          ],
+          [
+            "方向",
+            1
+          ],
+          [
+            "是",
+            2
+          ],
+          [
+            "北",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The wind changed direction after lunch.",
+        "zh": "午饭后风向变了。",
+        "g": 2,
+        "cz": [
+          [
+            "午饭后",
+            4
+          ],
+          [
+            "风向",
+            3
+          ],
+          [
+            "变了",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Follow the signs and the arrows will point you in the right direction.",
+        "zh": "跟着标志走，箭头会为你指出正确的方向。",
+        "g": 3,
+        "cz": [
+          [
+            "跟着标志走",
+            2
+          ],
+          [
+            "箭头",
+            5
+          ],
+          [
+            "会为",
+            6
+          ],
+          [
+            "你指出",
+            8
+          ],
+          [
+            "正确的方向",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "east",
+    "zh": "东",
+    "syllables": [
+      "east"
+    ],
+    "tones": [
+      2
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "The sun rises in the east.",
+        "zh": "太阳从东方升起。",
+        "g": 1,
+        "cz": [
+          [
+            "太阳",
+            1
+          ],
+          [
+            "从东方",
+            5
+          ],
+          [
+            "升起",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Japan lies to the east of China.",
+        "zh": "日本位于中国的东面。",
+        "g": 2,
+        "cz": [
+          [
+            "日本",
+            0
+          ],
+          [
+            "位于",
+            1
+          ],
+          [
+            "中国的东面",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "In the morning the whole classroom gets bright because the windows face east.",
+        "zh": "早晨整间教室都很明亮，因为窗户朝东。",
+        "g": 3,
+        "cz": [
+          [
+            "早晨",
+            2
+          ],
+          [
+            "整间教室",
+            5
+          ],
+          [
+            "都很明亮",
+            6
+          ],
+          [
+            "因为",
+            8
+          ],
+          [
+            "窗户朝东",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "west",
+    "zh": "西",
+    "syllables": [
+      "west"
+    ],
+    "tones": [
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "The sun sets in the west.",
+        "zh": "太阳在西边落下。",
+        "g": 1,
+        "cz": [
+          [
+            "太阳",
+            1
+          ],
+          [
+            "在西边",
+            5
+          ],
+          [
+            "落下",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "A cold wind blows from the west.",
+        "zh": "冷风从西边吹来。",
+        "g": 2,
+        "cz": [
+          [
+            "冷风",
+            2
+          ],
+          [
+            "从西边",
+            6
+          ],
+          [
+            "吹来",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The cowboys rode their horses west across the wide grassland for many days.",
+        "zh": "牛仔们骑着马向西穿越广阔的草原，走了许多天。",
+        "g": 3,
+        "cz": [
+          [
+            "牛仔们",
+            1
+          ],
+          [
+            "骑着马",
+            4
+          ],
+          [
+            "向西",
+            5
+          ],
+          [
+            "穿越广阔的草原",
+            9
+          ],
+          [
+            "走了许多天",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "north",
+    "zh": "北",
+    "syllables": [
+      "north"
+    ],
+    "tones": [
+      1
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "North is up on maps.",
+        "zh": "地图上北在上。",
+        "g": 1,
+        "cz": [
+          [
+            "地图上",
+            3
+          ],
+          [
+            "北",
+            0
+          ],
+          [
+            "在上",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The birds fly north in spring.",
+        "zh": "春天鸟儿飞向北方。",
+        "g": 2,
+        "cz": [
+          [
+            "春天",
+            5
+          ],
+          [
+            "鸟儿",
+            1
+          ],
+          [
+            "飞向北方",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Our school trip went to a small village north of the big lake.",
+        "zh": "我们学校旅行去了大湖北面的一个小村庄。",
+        "g": 3,
+        "cz": [
+          [
+            "我们学校旅行",
+            2
+          ],
+          [
+            "去了",
+            3
+          ],
+          [
+            "大湖",
+            11
+          ],
+          [
+            "北面的",
+            8
+          ],
+          [
+            "一个小村庄",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "south",
+    "zh": "南",
+    "syllables": [
+      "south"
+    ],
+    "tones": [
+      5
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "We drive south in winter.",
+        "zh": "冬天我们开车去南方。",
+        "g": 1,
+        "cz": [
+          [
+            "冬天",
+            4
+          ],
+          [
+            "我们开车",
+            0
+          ],
+          [
+            "去南方",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The south wind brings warm rain.",
+        "zh": "南风带来温暖的雨。",
+        "g": 2,
+        "cz": [
+          [
+            "南风",
+            1
+          ],
+          [
+            "带来",
+            3
+          ],
+          [
+            "温暖的雨",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Grandma lives on a farm far south of our busy city.",
+        "zh": "奶奶住在城市南面的农场里。",
+        "g": 3,
+        "cz": [
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "住在",
+            1
+          ],
+          [
+            "城市",
+            10
+          ],
+          [
+            "南面的",
+            6
+          ],
+          [
+            "农场里",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "quality",
+    "zh": "质量",
+    "syllables": [
+      "qual",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      3,
+      1,
+      2
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "This bag has good quality.",
+        "zh": "这个包质量很好。",
+        "g": 1,
+        "cz": [
+          [
+            "这个包",
+            1
+          ],
+          [
+            "质量很好",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The shop sells toys of high quality.",
+        "zh": "这家店卖的玩具质量很高。",
+        "g": 2,
+        "cz": [
+          [
+            "这家店卖的",
+            2
+          ],
+          [
+            "玩具",
+            3
+          ],
+          [
+            "质量很高",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Grandpa checks the quality of every apple before he sells them at the market.",
+        "zh": "爷爷在市场上卖苹果前，会检查每一个苹果的质量。",
+        "g": 3,
+        "cz": [
+          [
+            "爷爷",
+            0
+          ],
+          [
+            "在市场上卖苹果前",
+            13
+          ],
+          [
+            "会检查",
+            1
+          ],
+          [
+            "每一个苹果",
+            6
+          ],
+          [
+            "的质量",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "feature",
+    "zh": "特征",
+    "syllables": [
+      "fea",
+      "ture"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "This app has a new feature.",
+        "zh": "这个应用有个新功能。",
+        "g": 1,
+        "cz": [
+          [
+            "这个应用",
+            1
+          ],
+          [
+            "有个",
+            2
+          ],
+          [
+            "新功能",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The elephant's best feature is its long trunk.",
+        "zh": "大象最突出的特征是长鼻子。",
+        "g": 2,
+        "cz": [
+          [
+            "大象",
+            1
+          ],
+          [
+            "最突出的特征",
+            3
+          ],
+          [
+            "是长鼻子",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The main feature of this park is a lake with boats and ducks.",
+        "zh": "这个公园的主要特色是一个有船和鸭子的湖。",
+        "g": 3,
+        "cz": [
+          [
+            "这个公园的",
+            4
+          ],
+          [
+            "主要特色",
+            2
+          ],
+          [
+            "是",
+            6
+          ],
+          [
+            "一个有船和鸭子的湖",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "character",
+    "zh": "角色",
+    "syllables": [
+      "char",
+      "ac",
+      "ter"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Who is your favorite character?",
+        "zh": "你最喜欢的角色是谁？",
+        "g": 1,
+        "cz": [
+          [
+            "你最喜欢的",
+            3
+          ],
+          [
+            "角色",
+            4
+          ],
+          [
+            "是谁",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The story has six funny characters.",
+        "zh": "这个故事有六个有趣的角色。",
+        "g": 2,
+        "cz": [
+          [
+            "这个故事",
+            1
+          ],
+          [
+            "有",
+            2
+          ],
+          [
+            "六个有趣的角色",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "In the book every character learns something important by the last page.",
+        "zh": "在书里，每个角色到最后都学到了重要的东西。",
+        "g": 3,
+        "cz": [
+          [
+            "在书里",
+            2
+          ],
+          [
+            "每个角色",
+            4
+          ],
+          [
+            "到最后",
+            10
+          ],
+          [
+            "都学到了",
+            5
+          ],
+          [
+            "重要的东西",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "personality",
+    "zh": "性格",
+    "syllables": [
+      "per",
+      "son",
+      "al",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      2,
+      4,
+      3,
+      1,
+      2
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "She has a warm personality.",
+        "zh": "她性格很温暖。",
+        "g": 1,
+        "cz": [
+          [
+            "她",
+            0
+          ],
+          [
+            "性格很温暖",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "A good personality helps you make friends.",
+        "zh": "好的性格帮你交到朋友。",
+        "g": 2,
+        "cz": [
+          [
+            "好的",
+            1
+          ],
+          [
+            "性格",
+            2
+          ],
+          [
+            "帮你交到朋友",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "My twin brother and I look the same but have very different personalities.",
+        "zh": "我和双胞胎哥哥长得一样，但性格很不一样。",
+        "g": 3,
+        "cz": [
+          [
+            "我",
+            4
+          ],
+          [
+            "和双胞胎哥哥",
+            2
+          ],
+          [
+            "长得一样",
+            6
+          ],
+          [
+            "但性格",
+            12
+          ],
+          [
+            "很不一样",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "weight",
+    "zh": "体重",
+    "syllables": [
+      "weight"
+    ],
+    "tones": [
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Check your weight every month.",
+        "zh": "每个月查一次体重。",
+        "g": 1,
+        "cz": [
+          [
+            "每个月",
+            3
+          ],
+          [
+            "查一次",
+            0
+          ],
+          [
+            "体重",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The doctor measured the baby's weight.",
+        "zh": "医生量了宝宝的体重。",
+        "g": 2,
+        "cz": [
+          [
+            "医生",
+            1
+          ],
+          [
+            "量了",
+            2
+          ],
+          [
+            "宝宝的体重",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The old bridge can only hold the weight of one small car.",
+        "zh": "这座旧桥只能承受一辆小汽车的重量。",
+        "g": 3,
+        "cz": [
+          [
+            "这座旧桥",
+            2
+          ],
+          [
+            "只能承受",
+            5
+          ],
+          [
+            "一辆小汽车",
+            10
+          ],
+          [
+            "的重量",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "tone",
+    "zh": "语气",
+    "syllables": [
+      "tone"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Use a kind tone.",
+        "zh": "用温柔的语气。",
+        "g": 1,
+        "cz": [
+          [
+            "用",
+            0
+          ],
+          [
+            "温柔的语气",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Her tone showed she was worried.",
+        "zh": "她的语气显示出她很担心。",
+        "g": 2,
+        "cz": [
+          [
+            "她的",
+            0
+          ],
+          [
+            "语气",
+            1
+          ],
+          [
+            "显示出",
+            2
+          ],
+          [
+            "她很担心",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Mom asked the question in a calm tone so I did not feel scared.",
+        "zh": "妈妈用平静的语气问我，所以我没有感到害怕。",
+        "g": 3,
+        "cz": [
+          [
+            "妈妈",
+            0
+          ],
+          [
+            "用平静的语气",
+            7
+          ],
+          [
+            "问我",
+            3
+          ],
+          [
+            "所以",
+            8
+          ],
+          [
+            "我没有感到害怕",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "structure",
+    "zh": "结构",
+    "syllables": [
+      "struc",
+      "ture"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Look at the bridge structure.",
+        "zh": "看这座桥的结构。",
+        "g": 1,
+        "cz": [
+          [
+            "看",
+            0
+          ],
+          [
+            "这座桥",
+            3
+          ],
+          [
+            "的结构",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Each story has a clear structure.",
+        "zh": "每个故事都有清晰的结构。",
+        "g": 2,
+        "cz": [
+          [
+            "每个故事",
+            1
+          ],
+          [
+            "都有",
+            2
+          ],
+          [
+            "清晰的结构",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The teacher showed us how the structure of a report holds all the facts.",
+        "zh": "老师给我们讲解了报告的结构如何承载所有事实。",
+        "g": 3,
+        "cz": [
+          [
+            "老师",
+            1
+          ],
+          [
+            "给我们讲解了",
+            3
+          ],
+          [
+            "报告",
+            9
+          ],
+          [
+            "的结构",
+            6
+          ],
+          [
+            "如何承载所有事实",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "amount",
+    "zh": "数量",
+    "syllables": [
+      "a",
+      "mount"
+    ],
+    "tones": [
+      1,
+      5
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Add a small amount of salt.",
+        "zh": "加少量的盐。",
+        "g": 1,
+        "cz": [
+          [
+            "加",
+            0
+          ],
+          [
+            "少量的",
+            3
+          ],
+          [
+            "盐",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The jar holds a large amount of water.",
+        "zh": "罐子能装大量的水。",
+        "g": 2,
+        "cz": [
+          [
+            "罐子",
+            1
+          ],
+          [
+            "能装",
+            2
+          ],
+          [
+            "大量的水",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "We counted the amount of candy left after the school party ended.",
+        "zh": "学校聚会结束后，我们数了剩下的糖果数量。",
+        "g": 3,
+        "cz": [
+          [
+            "学校聚会结束后",
+            7
+          ],
+          [
+            "我们数了",
+            1
+          ],
+          [
+            "剩下的糖果数量",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "number",
+    "zh": "数字",
+    "syllables": [
+      "num",
+      "ber"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "What is your phone number?",
+        "zh": "你的电话号码是多少？",
+        "g": 1,
+        "cz": [
+          [
+            "你的",
+            2
+          ],
+          [
+            "电话号码",
+            4
+          ],
+          [
+            "是多少",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "Please write your student number here.",
+        "zh": "请在这里写你的学号。",
+        "g": 2,
+        "cz": [
+          [
+            "请在这里写",
+            1
+          ],
+          [
+            "你的",
+            2
+          ],
+          [
+            "学号",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The number of students in our class stays at thirty every year.",
+        "zh": "我们班的学生人数每年都保持在三十人。",
+        "g": 3,
+        "cz": [
+          [
+            "我们班",
+            5
+          ],
+          [
+            "的学生人数",
+            1
+          ],
+          [
+            "每年",
+            10
+          ],
+          [
+            "保持在三十人",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "measurement",
+    "zh": "测量",
+    "syllables": [
+      "mea",
+      "sure",
+      "ment"
+    ],
+    "tones": [
+      2,
+      4,
+      1
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "This measurement is not right.",
+        "zh": "这个测量不对。",
+        "g": 1,
+        "cz": [
+          [
+            "这个",
+            0
+          ],
+          [
+            "测量",
+            1
+          ],
+          [
+            "不对",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "We learned a new measurement in math.",
+        "zh": "我们在数学课学了一个新度量。",
+        "g": 2,
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "在数学课",
+            6
+          ],
+          [
+            "学了一个",
+            2
+          ],
+          [
+            "新度量",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Each measurement of the desk must be written down in your notebook.",
+        "zh": "书桌的每一次测量都要写进你的笔记本。",
+        "g": 3,
+        "cz": [
+          [
+            "书桌的每一次",
+            4
+          ],
+          [
+            "测量",
+            1
+          ],
+          [
+            "都要写进",
+            7
+          ],
+          [
+            "你的笔记本",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "distance",
+    "zh": "距离",
+    "syllables": [
+      "dis",
+      "tance"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "The shop is within walking distance.",
+        "zh": "商店在步行距离内。",
+        "g": 1,
+        "cz": [
+          [
+            "商店",
+            1
+          ],
+          [
+            "在",
+            2
+          ],
+          [
+            "步行距离内",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The long distance race made him tired.",
+        "zh": "长跑比赛让他很累。",
+        "g": 2,
+        "cz": [
+          [
+            "长跑比赛",
+            2
+          ],
+          [
+            "让他",
+            4
+          ],
+          [
+            "很累",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "We measured the distance from our school gate to the park with a rope.",
+        "zh": "我们用一根绳子量了从校门到公园的距离。",
+        "g": 3,
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "用一根绳子",
+            13
+          ],
+          [
+            "量了",
+            1
+          ],
+          [
+            "从校门",
+            7
+          ],
+          [
+            "到公园的距离",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "volume",
+    "zh": "音量",
+    "syllables": [
+      "vol",
+      "ume"
+    ],
+    "tones": [
+      3,
+      5
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Turn the volume down.",
+        "zh": "把音量调小。",
+        "g": 1,
+        "cz": [
+          [
+            "把音量",
+            2
+          ],
+          [
+            "调小",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Please turn the volume up a little.",
+        "zh": "请把音量调大一点。",
+        "g": 2,
+        "cz": [
+          [
+            "请把",
+            0
+          ],
+          [
+            "音量",
+            3
+          ],
+          [
+            "调大一点",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Please speak at a low volume while the baby sleeps in the next room.",
+        "zh": "宝宝在隔壁睡觉，请小声说话。",
+        "g": 3,
+        "cz": [
+          [
+            "宝宝",
+            8
+          ],
+          [
+            "在隔壁睡觉",
+            10
+          ],
+          [
+            "请",
+            0
+          ],
+          [
+            "小声说话",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "angle",
+    "zh": "角度",
+    "syllables": [
+      "an",
+      "gle"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "A square has four right angles.",
+        "zh": "正方形有四个直角。",
+        "g": 1,
+        "cz": [
+          [
+            "正方形",
+            1
+          ],
+          [
+            "有四个",
+            2
+          ],
+          [
+            "直角",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Cut the paper at an angle.",
+        "zh": "按一个角度剪纸。",
+        "g": 2,
+        "cz": [
+          [
+            "按一个角度",
+            5
+          ],
+          [
+            "剪纸",
+            0
+          ]
+        ]
+      },
+      {
+        "t": "The climber checked every angle of the rock wall before moving up.",
+        "zh": "攀岩者在向上爬之前检查了岩壁的每个角度。",
+        "g": 3,
+        "cz": [
+          [
+            "攀岩者",
+            1
+          ],
+          [
+            "在向上爬之前",
+            9
+          ],
+          [
+            "检查了",
+            2
+          ],
+          [
+            "岩壁的每个角度",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "level",
+    "zh": "关卡",
+    "syllables": [
+      "lev",
+      "el"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "This game level is hard.",
+        "zh": "这个游戏关卡很难。",
+        "g": 1,
+        "cz": [
+          [
+            "这个",
+            0
+          ],
+          [
+            "游戏关卡",
+            2
+          ],
+          [
+            "很难",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The water level rose after the rain.",
+        "zh": "雨后水位上涨了。",
+        "g": 2,
+        "cz": [
+          [
+            "雨后",
+            4
+          ],
+          [
+            "水位",
+            2
+          ],
+          [
+            "上涨了",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "She reached the final level of the reading game before dinner time.",
+        "zh": "她在晚饭时间前到达了阅读游戏的最后一关。",
+        "g": 3,
+        "cz": [
+          [
+            "她",
+            0
+          ],
+          [
+            "在晚饭时间前",
+            10
+          ],
+          [
+            "到达了",
+            1
+          ],
+          [
+            "阅读游戏的最后一关",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "grade",
+    "zh": "年级",
+    "syllables": [
+      "grade"
+    ],
+    "tones": [
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "I am in fourth grade.",
+        "zh": "我上四年级。",
+        "g": 1,
+        "cz": [
+          [
+            "我上",
+            0
+          ],
+          [
+            "四年级",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "She got a good grade on the test.",
+        "zh": "她考试得了好成绩。",
+        "g": 2,
+        "cz": [
+          [
+            "她",
+            0
+          ],
+          [
+            "考试得了",
+            5
+          ],
+          [
+            "好成绩",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The teacher will grade our science projects and return them next week.",
+        "zh": "老师将给我们科学项目打分，下周返还。",
+        "g": 3,
+        "cz": [
+          [
+            "老师",
+            1
+          ],
+          [
+            "将给我们",
+            4
+          ],
+          [
+            "科学项目",
+            6
+          ],
+          [
+            "打分",
+            3
+          ],
+          [
+            "下周返还",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "rank",
+    "zh": "名次",
+    "syllables": [
+      "rank"
+    ],
+    "tones": [
+      1
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "He holds a high rank.",
+        "zh": "他的级别很高。",
+        "g": 1,
+        "cz": [
+          [
+            "他",
+            0
+          ],
+          [
+            "的级别",
+            4
+          ],
+          [
+            "很高",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Our team won first rank in the match.",
+        "zh": "我们队在比赛中得了第一名。",
+        "g": 2,
+        "cz": [
+          [
+            "我们队",
+            1
+          ],
+          [
+            "在比赛中",
+            6
+          ],
+          [
+            "得了第一名",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "In chess club the players swap rank after every game they finish.",
+        "zh": "在国际象棋俱乐部，棋手每下完一盘就交换名次。",
+        "g": 3,
+        "cz": [
+          [
+            "在国际象棋俱乐部",
+            1
+          ],
+          [
+            "棋手",
+            4
+          ],
+          [
+            "每下完一盘",
+            9
+          ],
+          [
+            "就交换名次",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "standard",
+    "zh": "标准",
+    "syllables": [
+      "stan",
+      "dard"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Try to meet the standard.",
+        "zh": "努力达到标准。",
+        "g": 1,
+        "cz": [
+          [
+            "努力",
+            0
+          ],
+          [
+            "达到标准",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The school sets a high standard for safety.",
+        "zh": "学校定了很高的安全标准。",
+        "g": 2,
+        "cz": [
+          [
+            "学校",
+            1
+          ],
+          [
+            "定了很高的",
+            2
+          ],
+          [
+            "安全标准",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Every jump rope team must follow the same standard at the competition.",
+        "zh": "每支跳绳队在比赛中都必须遵守同样的标准。",
+        "g": 3,
+        "cz": [
+          [
+            "每支跳绳队",
+            3
+          ],
+          [
+            "在比赛中",
+            9
+          ],
+          [
+            "都必须遵守",
+            4
+          ],
+          [
+            "同样的标准",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "rate",
+    "zh": "速度",
+    "syllables": [
+      "rate"
+    ],
+    "tones": [
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "The rabbit's heart rate is fast.",
+        "zh": "兔子的心率很快。",
+        "g": 1,
+        "cz": [
+          [
+            "兔子",
+            1
+          ],
+          [
+            "的心率",
+            3
+          ],
+          [
+            "很快",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The train travels at a high rate.",
+        "zh": "火车以很高的速度行驶。",
+        "g": 2,
+        "cz": [
+          [
+            "火车",
+            1
+          ],
+          [
+            "以很高的速度",
+            6
+          ],
+          [
+            "行驶",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Read this page and record the rate of words you finish in one minute.",
+        "zh": "读这一页，记录你一分钟读完的单词速度。",
+        "g": 3,
+        "cz": [
+          [
+            "读这一页",
+            2
+          ],
+          [
+            "记录",
+            4
+          ],
+          [
+            "你",
+            9
+          ],
+          [
+            "一分钟",
+            13
+          ],
+          [
+            "读完的单词速度",
+            6
+          ]
+        ]
+      }
+    ]
+  }
+]

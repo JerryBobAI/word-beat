@@ -1,0 +1,2248 @@
+[
+ {
+  "word": "text",
+  "zh": "文本",
+  "syllables": [
+   "text"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Read the text out loud.",
+    "zh": "大声朗读这段文本。",
+    "g": 1,
+    "cz": [
+     [
+      "大声",
+      3
+     ],
+     [
+      "朗读",
+      0
+     ],
+     [
+      "这段",
+      1
+     ],
+     [
+      "文本",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My phone shows a long text from Dad.",
+    "zh": "手机上显示爸爸发来的长文本。",
+    "g": 2,
+    "cz": [
+     [
+      "手机上",
+      1
+     ],
+     [
+      "显示",
+      2
+     ],
+     [
+      "爸爸发来的",
+      7
+     ],
+     [
+      "长文本",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The museum put a short text beside each painting to explain its history.",
+    "zh": "博物馆在每幅画旁边放了一段解释历史的文本。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "在每幅画旁边",
+      8
+     ],
+     [
+      "放了",
+      2
+     ],
+     [
+      "一段",
+      4
+     ],
+     [
+      "解释历史的",
+      11
+     ],
+     [
+      "文本",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "list",
+  "zh": "清单",
+  "syllables": [
+   "list"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Mom made a shopping list.",
+    "zh": "妈妈列了购物清单。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "列了",
+      1
+     ],
+     [
+      "购物",
+      3
+     ],
+     [
+      "清单",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Check the list before leaving for camp.",
+    "zh": "出发野营前先核对清单。",
+    "g": 2,
+    "cz": [
+     [
+      "出发野营前",
+      4
+     ],
+     [
+      "先核对",
+      0
+     ],
+     [
+      "清单",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Santa keeps a long list of every child's wish for the winter holiday.",
+    "zh": "圣诞老人留着一份写满每个孩子愿望的冬日清单。",
+    "g": 3,
+    "cz": [
+     [
+      "圣诞老人",
+      0
+     ],
+     [
+      "留着",
+      1
+     ],
+     [
+      "一份",
+      2
+     ],
+     [
+      "写满每个孩子愿望的",
+      7
+     ],
+     [
+      "冬日",
+      11
+     ],
+     [
+      "清单",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "novel",
+  "zh": "小说",
+  "syllables": [
+   "nov",
+   "el"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This novel is about a panda.",
+    "zh": "这本小说是关于熊猫的。",
+    "g": 1,
+    "cz": [
+     [
+      "这本",
+      0
+     ],
+     [
+      "小说",
+      1
+     ],
+     [
+      "是关于",
+      2
+     ],
+     [
+      "熊猫的",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad reads a funny novel on the train.",
+    "zh": "爸爸在火车上读一本有趣的小说。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "在火车上",
+      6
+     ],
+     [
+      "读",
+      1
+     ],
+     [
+      "一本有趣的",
+      3
+     ],
+     [
+      "小说",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She finished a whole novel about a magic school in just two days.",
+    "zh": "她只用两天就读完了一整本魔法学校的小说。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "只用两天",
+      11
+     ],
+     [
+      "就读完了一整本",
+      4
+     ],
+     [
+      "魔法学校的",
+      8
+     ],
+     [
+      "小说",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "blog",
+  "zh": "博客",
+  "syllables": [
+   "blog"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Dad writes a cooking blog.",
+    "zh": "爸爸写烹饪博客。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "写",
+      1
+     ],
+     [
+      "烹饪",
+      3
+     ],
+     [
+      "博客",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her science blog has a new post today.",
+    "zh": "她的科学博客今天有新文章。",
+    "g": 2,
+    "cz": [
+     [
+      "她的科学博客",
+      2
+     ],
+     [
+      "今天",
+      7
+     ],
+     [
+      "有",
+      3
+     ],
+     [
+      "新文章",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our class started a blog to share photos from the school garden.",
+    "zh": "我们班开了一个博客，分享学校花园的照片。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班",
+      1
+     ],
+     [
+      "开了",
+      2
+     ],
+     [
+      "一个",
+      3
+     ],
+     [
+      "博客",
+      4
+     ],
+     [
+      "分享",
+      6
+     ],
+     [
+      "学校花园的",
+      10
+     ],
+     [
+      "照片",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rule",
+  "zh": "规则",
+  "syllables": [
+   "rule"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "One rule is no running.",
+    "zh": "一条规则是不许奔跑。",
+    "g": 1,
+    "cz": [
+     [
+      "一条",
+      0
+     ],
+     [
+      "规则",
+      1
+     ],
+     [
+      "是不许",
+      2
+     ],
+     [
+      "奔跑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every game works better with a clear rule.",
+    "zh": "每个游戏有清晰的规则才好玩。",
+    "g": 2,
+    "cz": [
+     [
+      "每个游戏",
+      1
+     ],
+     [
+      "有",
+      2
+     ],
+     [
+      "清晰的规则",
+      7
+     ],
+     [
+      "才好玩",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The first rule of the library says to speak softly to everyone.",
+    "zh": "图书馆的第一条规则是对每个人说话轻声。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆的",
+      5
+     ],
+     [
+      "第一条",
+      1
+     ],
+     [
+      "规则",
+      2
+     ],
+     [
+      "是对",
+      6
+     ],
+     [
+      "每个人",
+      11
+     ],
+     [
+      "说话轻声",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "law",
+  "zh": "法律",
+  "syllables": [
+   "law"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "A law keeps people safe.",
+    "zh": "法律保护人们安全。",
+    "g": 1,
+    "cz": [
+     [
+      "法律",
+      1
+     ],
+     [
+      "保护",
+      2
+     ],
+     [
+      "人们",
+      3
+     ],
+     [
+      "安全",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "There is a new law about throwing trash.",
+    "zh": "有一条关于扔垃圾的新法律。",
+    "g": 2,
+    "cz": [
+     [
+      "有一条",
+      1
+     ],
+     [
+      "关于扔垃圾的",
+      7
+     ],
+     [
+      "新",
+      3
+     ],
+     [
+      "法律",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the king writes a law so children can attend school.",
+    "zh": "故事里国王制定法律，让孩子们都能上学。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "国王",
+      4
+     ],
+     [
+      "制定",
+      6
+     ],
+     [
+      "法律",
+      7
+     ],
+     [
+      "让孩子们",
+      9
+     ],
+     [
+      "都能上学",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "grammar",
+  "zh": "语法",
+  "syllables": [
+   "gram",
+   "mar"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Good grammar makes writing clear.",
+    "zh": "好语法让写作清楚。",
+    "g": 1,
+    "cz": [
+     [
+      "好",
+      0
+     ],
+     [
+      "语法",
+      1
+     ],
+     [
+      "让",
+      2
+     ],
+     [
+      "写作",
+      3
+     ],
+     [
+      "清楚",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher explains grammar with funny examples.",
+    "zh": "老师用有趣的例子讲语法。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "用",
+      4
+     ],
+     [
+      "有趣的",
+      5
+     ],
+     [
+      "例子",
+      6
+     ],
+     [
+      "讲",
+      2
+     ],
+     [
+      "语法",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He fixed the grammar in his letter before mailing it to his pen pal.",
+    "zh": "寄给笔友之前，他修改了信里的语法。",
+    "g": 3,
+    "cz": [
+     [
+      "寄给笔友之前",
+      12
+     ],
+     [
+      "他",
+      0
+     ],
+     [
+      "修改了",
+      1
+     ],
+     [
+      "信里的",
+      6
+     ],
+     [
+      "语法",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "principle",
+  "zh": "原则",
+  "syllables": [
+   "prin",
+   "ci",
+   "ple"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Sharing is a good principle.",
+    "zh": "分享是个好原则。",
+    "g": 1,
+    "cz": [
+     [
+      "分享",
+      0
+     ],
+     [
+      "是个",
+      1
+     ],
+     [
+      "好",
+      3
+     ],
+     [
+      "原则",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Honesty is the first principle in our family.",
+    "zh": "诚实是我们家的第一原则。",
+    "g": 2,
+    "cz": [
+     [
+      "诚实",
+      0
+     ],
+     [
+      "是我们家的",
+      6
+     ],
+     [
+      "第一",
+      3
+     ],
+     [
+      "原则",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young knight followed one principle: never tell a lie to a friend.",
+    "zh": "年轻的骑士恪守一条原则：永不对朋友撒谎。",
+    "g": 3,
+    "cz": [
+     [
+      "年轻的骑士",
+      2
+     ],
+     [
+      "恪守一条",
+      4
+     ],
+     [
+      "原则",
+      5
+     ],
+     [
+      "永不对朋友撒谎",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "information",
+  "zh": "信息",
+  "syllables": [
+   "in",
+   "for",
+   "ma",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The sign gives useful information.",
+    "zh": "牌子给出有用的信息。",
+    "g": 1,
+    "cz": [
+     [
+      "牌子",
+      1
+     ],
+     [
+      "给出",
+      2
+     ],
+     [
+      "有用的",
+      3
+     ],
+     [
+      "信息",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The library has information about every planet.",
+    "zh": "图书馆有关于每个行星的信息。",
+    "g": 2,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "有",
+      2
+     ],
+     [
+      "关于",
+      4
+     ],
+     [
+      "每个行星的",
+      6
+     ],
+     [
+      "信息",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma got a phone call with wrong information about the train time.",
+    "zh": "奶奶接到了一个电话，里面的火车时间信息是错的。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "接到了一个电话",
+      4
+     ],
+     [
+      "里面的",
+      5
+     ],
+     [
+      "火车时间",
+      10
+     ],
+     [
+      "信息",
+      7
+     ],
+     [
+      "是错的",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "message",
+  "zh": "消息",
+  "syllables": [
+   "mes",
+   "sage"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I sent Mom a message.",
+    "zh": "我给妈妈发了条消息。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "给妈妈",
+      2
+     ],
+     [
+      "发了条",
+      3
+     ],
+     [
+      "消息",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The bottle carried a message across the sea.",
+    "zh": "瓶子带着消息漂过了大海。",
+    "g": 2,
+    "cz": [
+     [
+      "瓶子",
+      1
+     ],
+     [
+      "带着",
+      2
+     ],
+     [
+      "消息",
+      4
+     ],
+     [
+      "漂过了",
+      5
+     ],
+     [
+      "大海",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "A pigeon delivered an important message to the castle before the storm arrived.",
+    "zh": "暴风雨来临前，鸽子把重要消息送到了城堡。",
+    "g": 3,
+    "cz": [
+     [
+      "暴风雨来临前",
+      11
+     ],
+     [
+      "鸽子",
+      1
+     ],
+     [
+      "把",
+      5
+     ],
+     [
+      "重要消息",
+      6
+     ],
+     [
+      "送到了",
+      2
+     ],
+     [
+      "城堡",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fact",
+  "zh": "事实",
+  "syllables": [
+   "fact"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Tell me one fun fact.",
+    "zh": "告诉我一个有趣的事实。",
+    "g": 1,
+    "cz": [
+     [
+      "告诉我",
+      0
+     ],
+     [
+      "一个",
+      2
+     ],
+     [
+      "有趣的",
+      3
+     ],
+     [
+      "事实",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "It is a fact that honey never spoils.",
+    "zh": "蜂蜜不变质是个事实。",
+    "g": 2,
+    "cz": [
+     [
+      "蜂蜜不变质",
+      5
+     ],
+     [
+      "是个",
+      1
+     ],
+     [
+      "事实",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher said a strange fact: octopuses have three hearts inside their bodies.",
+    "zh": "老师说了一个奇怪的事实：章鱼体内有三颗心脏。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "说了",
+      2
+     ],
+     [
+      "一个",
+      3
+     ],
+     [
+      "奇怪的",
+      4
+     ],
+     [
+      "事实",
+      5
+     ],
+     [
+      "章鱼",
+      6
+     ],
+     [
+      "体内有",
+      7
+     ],
+     [
+      "三颗心脏",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "detail",
+  "zh": "细节",
+  "syllables": [
+   "de",
+   "tail"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Draw every small detail.",
+    "zh": "画出每个小细节。",
+    "g": 1,
+    "cz": [
+     [
+      "画出",
+      0
+     ],
+     [
+      "每个",
+      1
+     ],
+     [
+      "小",
+      2
+     ],
+     [
+      "细节",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The detective noticed a tiny detail on the floor.",
+    "zh": "侦探注意到地板上的一个小细节。",
+    "g": 2,
+    "cz": [
+     [
+      "侦探",
+      1
+     ],
+     [
+      "注意到",
+      2
+     ],
+     [
+      "地板上的",
+      7
+     ],
+     [
+      "一个",
+      3
+     ],
+     [
+      "小",
+      4
+     ],
+     [
+      "细节",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She added one last detail, a tiny sun, to the corner of her drawing.",
+    "zh": "她在画的角落加上了最后一个细节——一个小太阳。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "在画的角落",
+      10
+     ],
+     [
+      "加上了",
+      1
+     ],
+     [
+      "最后一个",
+      3
+     ],
+     [
+      "细节",
+      4
+     ],
+     [
+      "一个小太阳",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "evidence",
+  "zh": "证据",
+  "syllables": [
+   "ev",
+   "i",
+   "dence"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Show me your evidence.",
+    "zh": "给我看你的证据。",
+    "g": 1,
+    "cz": [
+     [
+      "给我看",
+      0
+     ],
+     [
+      "你的",
+      2
+     ],
+     [
+      "证据",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Muddy shoes were strong evidence of the hike.",
+    "zh": "沾泥的鞋是徒步的有力证据。",
+    "g": 2,
+    "cz": [
+     [
+      "沾泥的鞋",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "徒步的",
+      6
+     ],
+     [
+      "有力证据",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The detective found clear evidence that the cat knocked over the flower pot.",
+    "zh": "侦探找到了猫碰倒花盆的确凿证据。",
+    "g": 3,
+    "cz": [
+     [
+      "侦探",
+      1
+     ],
+     [
+      "找到了",
+      2
+     ],
+     [
+      "猫",
+      7
+     ],
+     [
+      "碰倒花盆的",
+      8
+     ],
+     [
+      "确凿证据",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "clue",
+  "zh": "线索",
+  "syllables": [
+   "clue"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This clue points to the kitchen.",
+    "zh": "这条线索指向厨房。",
+    "g": 1,
+    "cz": [
+     [
+      "这条",
+      0
+     ],
+     [
+      "线索",
+      1
+     ],
+     [
+      "指向",
+      2
+     ],
+     [
+      "厨房",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Each clue brings the young detective closer.",
+    "zh": "每条线索让小侦探更接近真相。",
+    "g": 2,
+    "cz": [
+     [
+      "每条",
+      0
+     ],
+     [
+      "线索",
+      1
+     ],
+     [
+      "让",
+      2
+     ],
+     [
+      "小侦探",
+      5
+     ],
+     [
+      "更接近真相",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Following a paper clue, the twins discovered the puppy behind the big bookcase.",
+    "zh": "顺着一张纸线索，双胞胎在大书柜后面找到了小狗。",
+    "g": 3,
+    "cz": [
+     [
+      "顺着",
+      0
+     ],
+     [
+      "一张纸线索",
+      3
+     ],
+     [
+      "双胞胎",
+      5
+     ],
+     [
+      "在大书柜后面找到了",
+      9
+     ],
+     [
+      "小狗",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "background",
+  "zh": "背景",
+  "syllables": [
+   "back",
+   "ground"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The sky is the background.",
+    "zh": "天空是背景。",
+    "g": 1,
+    "cz": [
+     [
+      "天空",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "背景",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She painted mountains as the background first.",
+    "zh": "她先画了山脉当背景。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "先画了",
+      6
+     ],
+     [
+      "山脉",
+      2
+     ],
+     [
+      "当",
+      3
+     ],
+     [
+      "背景",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The photo shows our whole family with the lake shining in the background.",
+    "zh": "照片里我们全家在一起，背景是闪亮的湖水。",
+    "g": 3,
+    "cz": [
+     [
+      "照片里",
+      1
+     ],
+     [
+      "我们全家",
+      4
+     ],
+     [
+      "在一起",
+      6
+     ],
+     [
+      "背景是",
+      12
+     ],
+     [
+      "闪亮的湖水",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "data",
+  "zh": "数据",
+  "syllables": [
+   "da",
+   "ta"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The chart shows our data.",
+    "zh": "图表显示我们的数据。",
+    "g": 1,
+    "cz": [
+     [
+      "图表",
+      1
+     ],
+     [
+      "显示",
+      2
+     ],
+     [
+      "我们的数据",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Scientists collect data about baby birds every spring.",
+    "zh": "科学家每年春天收集雏鸟的数据。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "每年春天",
+      7
+     ],
+     [
+      "收集",
+      1
+     ],
+     [
+      "雏鸟的",
+      5
+     ],
+     [
+      "数据",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We wrote down the data from our plant experiment in a small notebook.",
+    "zh": "我们把植物实验的数据记在一个小本子上。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "把",
+      6
+     ],
+     [
+      "植物实验的",
+      8
+     ],
+     [
+      "数据",
+      4
+     ],
+     [
+      "记在",
+      1
+     ],
+     [
+      "一个小本子上",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sign",
+  "zh": "标志",
+  "syllables": [
+   "sign"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That sign means stop here.",
+    "zh": "那个标志表示在此停下。",
+    "g": 1,
+    "cz": [
+     [
+      "那个",
+      0
+     ],
+     [
+      "标志",
+      1
+     ],
+     [
+      "表示",
+      2
+     ],
+     [
+      "在此停下",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A wooden sign points the way to the beach.",
+    "zh": "一个木头标志指着去海滩的路。",
+    "g": 2,
+    "cz": [
+     [
+      "一个",
+      0
+     ],
+     [
+      "木头",
+      1
+     ],
+     [
+      "标志",
+      2
+     ],
+     [
+      "指着",
+      3
+     ],
+     [
+      "去海滩的路",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "At the zoo, a funny sign asks visitors not to feed the monkeys.",
+    "zh": "在动物园里，一块有趣的标志牌让游客不要喂猴子。",
+    "g": 3,
+    "cz": [
+     [
+      "在动物园里",
+      2
+     ],
+     [
+      "一块",
+      3
+     ],
+     [
+      "有趣的",
+      4
+     ],
+     [
+      "标志牌",
+      5
+     ],
+     [
+      "让",
+      7
+     ],
+     [
+      "游客",
+      8
+     ],
+     [
+      "不要",
+      9
+     ],
+     [
+      "喂",
+      11
+     ],
+     [
+      "猴子",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "news",
+  "zh": "新闻",
+  "syllables": [
+   "news"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Dad watches the evening news.",
+    "zh": "爸爸看晚间新闻。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "看",
+      1
+     ],
+     [
+      "晚间",
+      3
+     ],
+     [
+      "新闻",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Good news traveled fast around our school.",
+    "zh": "好消息在我们学校传得很快。",
+    "g": 2,
+    "cz": [
+     [
+      "好消息",
+      1
+     ],
+     [
+      "在我们学校",
+      6
+     ],
+     [
+      "传得很快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The whole class clapped when the news of our winning team arrived.",
+    "zh": "获胜队伍的消息传来时，全班都鼓掌了。",
+    "g": 3,
+    "cz": [
+     [
+      "获胜队伍的",
+      10
+     ],
+     [
+      "消息",
+      6
+     ],
+     [
+      "传来时",
+      4
+     ],
+     [
+      "全班都鼓掌了",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "update",
+  "zh": "更新",
+  "syllables": [
+   "up",
+   "date"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Check for a game update.",
+    "zh": "查看游戏更新。",
+    "g": 1,
+    "cz": [
+     [
+      "查看",
+      0
+     ],
+     [
+      "游戏",
+      3
+     ],
+     [
+      "更新",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The app update fixed the small bugs.",
+    "zh": "应用更新修好了小毛病。",
+    "g": 2,
+    "cz": [
+     [
+      "应用",
+      1
+     ],
+     [
+      "更新",
+      2
+     ],
+     [
+      "修好了",
+      3
+     ],
+     [
+      "小毛病",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa asks for an update about the garden every time we visit him.",
+    "zh": "每次去看爷爷，他都要听我们汇报花园的新进展。",
+    "g": 3,
+    "cz": [
+     [
+      "每次去看爷爷",
+      11
+     ],
+     [
+      "他",
+      1
+     ],
+     [
+      "都要听我们",
+      2
+     ],
+     [
+      "汇报",
+      4
+     ],
+     [
+      "花园的新进展",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "notice",
+  "zh": "通知",
+  "syllables": [
+   "no",
+   "tice"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Did you see the notice?",
+    "zh": "你看到通知了吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "看到",
+      2
+     ],
+     [
+      "通知了吗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A paper notice hangs on the classroom door.",
+    "zh": "教室门上贴着一张纸质通知。",
+    "g": 2,
+    "cz": [
+     [
+      "教室门上",
+      6
+     ],
+     [
+      "贴着",
+      3
+     ],
+     [
+      "一张",
+      1
+     ],
+     [
+      "纸质通知",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom pinned the school notice about sports day onto the fridge door.",
+    "zh": "妈妈把运动会通知钉在冰箱门上。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "把",
+      2
+     ],
+     [
+      "运动会",
+      7
+     ],
+     [
+      "通知",
+      4
+     ],
+     [
+      "钉在",
+      1
+     ],
+     [
+      "冰箱门上",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "state",
+  "zh": "状态",
+  "syllables": [
+   "state"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "How is the robot's state?",
+    "zh": "机器人是什么状态？",
+    "g": 1,
+    "cz": [
+     [
+      "机器人",
+      3
+     ],
+     [
+      "是什么",
+      2
+     ],
+     [
+      "状态",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The weather state changed from sunny to rainy.",
+    "zh": "天气状态从晴天变成了雨天。",
+    "g": 2,
+    "cz": [
+     [
+      "天气",
+      1
+     ],
+     [
+      "状态",
+      2
+     ],
+     [
+      "从晴天",
+      4
+     ],
+     [
+      "变成了",
+      3
+     ],
+     [
+      "雨天",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The old house was in a poor state before the workers fixed it.",
+    "zh": "工人修理之前，老房子的状态很糟糕。",
+    "g": 3,
+    "cz": [
+     [
+      "工人",
+      10
+     ],
+     [
+      "修理",
+      12
+     ],
+     [
+      "之前",
+      9
+     ],
+     [
+      "老房子的",
+      3
+     ],
+     [
+      "状态",
+      8
+     ],
+     [
+      "很糟糕",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "condition",
+  "zh": "条件",
+  "syllables": [
+   "con",
+   "di",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Is the dog in good condition?",
+    "zh": "这只狗的情况好吗？",
+    "g": 1,
+    "cz": [
+     [
+      "这只狗",
+      2
+     ],
+     [
+      "的情况好吗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The car passed the safety check in great condition.",
+    "zh": "这辆车状态极佳，通过了安全检查。",
+    "g": 2,
+    "cz": [
+     [
+      "这辆车",
+      1
+     ],
+     [
+      "状态极佳",
+      8
+     ],
+     [
+      "通过了",
+      3
+     ],
+     [
+      "安全检查",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "One condition of joining the club is practicing with the team every weekend.",
+    "zh": "加入俱乐部的一个条件是每周末跟队伍训练。",
+    "g": 3,
+    "cz": [
+     [
+      "加入",
+      4
+     ],
+     [
+      "俱乐部的",
+      6
+     ],
+     [
+      "一个",
+      1
+     ],
+     [
+      "条件",
+      2
+     ],
+     [
+      "是",
+      7
+     ],
+     [
+      "每周末",
+      12
+     ],
+     [
+      "跟队伍训练",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "situation",
+  "zh": "情况",
+  "syllables": [
+   "sit",
+   "u",
+   "a",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The situation looks much better.",
+    "zh": "情况看起来好多了。",
+    "g": 1,
+    "cz": [
+     [
+      "情况",
+      1
+     ],
+     [
+      "看起来好多了",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Calm down and look at the situation.",
+    "zh": "冷静下来看看情况。",
+    "g": 2,
+    "cz": [
+     [
+      "冷静下来",
+      1
+     ],
+     [
+      "看看",
+      4
+     ],
+     [
+      "情况",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In a scary situation, the brave firefighter carried the kitten down from the tree.",
+    "zh": "在危急情况下，勇敢的消防员把小猫从树上抱了下来。",
+    "g": 3,
+    "cz": [
+     [
+      "在",
+      1
+     ],
+     [
+      "危急",
+      2
+     ],
+     [
+      "情况下",
+      3
+     ],
+     [
+      "勇敢的",
+      6
+     ],
+     [
+      "消防员",
+      7
+     ],
+     [
+      "把小猫",
+      9
+     ],
+     [
+      "从树上抱了下来",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mess",
+  "zh": "脏乱",
+  "syllables": [
+   "mess"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "My room is a mess.",
+    "zh": "我的房间一团糟。",
+    "g": 1,
+    "cz": [
+     [
+      "我的房间",
+      1
+     ],
+     [
+      "一团糟",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The puppy made a mess with the paper.",
+    "zh": "小狗把纸弄得乱七八糟。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "把纸",
+      6
+     ],
+     [
+      "弄得乱七八糟",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After cooking with Grandpa, the kitchen was a happy mess of flour and eggs.",
+    "zh": "和爷爷做完饭，厨房里是一片面粉和鸡蛋的快乐狼藉。",
+    "g": 3,
+    "cz": [
+     [
+      "和爷爷做完饭",
+      3
+     ],
+     [
+      "厨房里",
+      6
+     ],
+     [
+      "是一片",
+      7
+     ],
+     [
+      "面粉和鸡蛋的",
+      12
+     ],
+     [
+      "快乐狼藉",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "peace",
+  "zh": "和平",
+  "syllables": [
+   "peace"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Doves stand for peace.",
+    "zh": "鸽子代表和平。",
+    "g": 1,
+    "cz": [
+     [
+      "鸽子",
+      0
+     ],
+     [
+      "代表",
+      1
+     ],
+     [
+      "和平",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The two cats finally lived in peace.",
+    "zh": "两只猫终于和平相处了。",
+    "g": 2,
+    "cz": [
+     [
+      "两只猫",
+      2
+     ],
+     [
+      "终于",
+      3
+     ],
+     [
+      "和平相处了",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The wise queen brought peace between the two villages by sharing the well.",
+    "zh": "智慧的女王共享水井，让两村迎来和平。",
+    "g": 3,
+    "cz": [
+     [
+      "智慧的女王",
+      2
+     ],
+     [
+      "共享水井",
+      10
+     ],
+     [
+      "让两村迎来",
+      6
+     ],
+     [
+      "和平",
+      4
+     ]
+    ]
+   }
+  ]
+ }
+]

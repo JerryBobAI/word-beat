@@ -1,0 +1,2172 @@
+[
+ {
+  "word": "madam",
+  "zh": "女士",
+  "syllables": [
+   "mad",
+   "am"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "This madam helps lost children.",
+    "zh": "这位女士帮助走失的孩子。",
+    "g": 1,
+    "cz": [
+     [
+      "这位",
+      0
+     ],
+     [
+      "女士",
+      1
+     ],
+     [
+      "帮助",
+      2
+     ],
+     [
+      "走失的孩子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The madam at the shop smiles kindly.",
+    "zh": "店里的女士笑得很亲切。",
+    "g": 2,
+    "cz": [
+     [
+      "店里的",
+      2
+     ],
+     [
+      "女士",
+      1
+     ],
+     [
+      "笑得很亲切",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A kind madam gave the little boy directions to the station.",
+    "zh": "一位好心的女士给小男孩指了去车站的路。",
+    "g": 3,
+    "cz": [
+     [
+      "一位好心的",
+      1
+     ],
+     [
+      "女士",
+      2
+     ],
+     [
+      "给",
+      3
+     ],
+     [
+      "小男孩",
+      6
+     ],
+     [
+      "指了去车站的路",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "professor",
+  "zh": "教授",
+  "syllables": [
+   "pro",
+   "fes",
+   "sor"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "My professor tells funny stories.",
+    "zh": "我的教授讲有趣的故事。",
+    "g": 1,
+    "cz": [
+     [
+      "我的教授",
+      1
+     ],
+     [
+      "讲",
+      2
+     ],
+     [
+      "有趣的故事",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old professor works in the lab.",
+    "zh": "老教授在实验室里工作。",
+    "g": 2,
+    "cz": [
+     [
+      "老",
+      1
+     ],
+     [
+      "教授",
+      2
+     ],
+     [
+      "在实验室里",
+      3
+     ],
+     [
+      "工作",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our science professor showed us how rain forms in the sky.",
+    "zh": "我们的科学教授演示了雨如何在空中形成。",
+    "g": 3,
+    "cz": [
+     [
+      "我们的科学教授",
+      2
+     ],
+     [
+      "演示了",
+      3
+     ],
+     [
+      "雨",
+      6
+     ],
+     [
+      "如何在空中形成",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lawyer",
+  "zh": "律师",
+  "syllables": [
+   "law",
+   "yer"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The lawyer knows all the laws.",
+    "zh": "这位律师熟悉所有法律。",
+    "g": 1,
+    "cz": [
+     [
+      "这位",
+      0
+     ],
+     [
+      "律师",
+      1
+     ],
+     [
+      "熟悉",
+      2
+     ],
+     [
+      "所有法律",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A smart lawyer helps the poor man in court.",
+    "zh": "聪明的律师在法庭上帮助穷人。",
+    "g": 2,
+    "cz": [
+     [
+      "聪明的律师",
+      2
+     ],
+     [
+      "在法庭上",
+      7
+     ],
+     [
+      "帮助",
+      3
+     ],
+     [
+      "穷人",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The lawyer read the paper carefully before the judge arrived at court.",
+    "zh": "在法官到法庭之前，律师仔细地读了文件。",
+    "g": 3,
+    "cz": [
+     [
+      "在法官到法庭之前",
+      8
+     ],
+     [
+      "律师",
+      1
+     ],
+     [
+      "仔细地读了",
+      5
+     ],
+     [
+      "文件",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "engineer",
+  "zh": "工程师",
+  "syllables": [
+   "en",
+   "gi",
+   "neer"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "An engineer fixes the big bridge.",
+    "zh": "工程师修理大桥。",
+    "g": 1,
+    "cz": [
+     [
+      "工程师",
+      1
+     ],
+     [
+      "修理",
+      2
+     ],
+     [
+      "大桥",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My uncle is an engineer at the car factory.",
+    "zh": "我叔叔是汽车厂的工程师。",
+    "g": 2,
+    "cz": [
+     [
+      "我叔叔",
+      2
+     ],
+     [
+      "是",
+      3
+     ],
+     [
+      "汽车厂的",
+      7
+     ],
+     [
+      "工程师",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young engineer drew a careful plan for the new school building.",
+    "zh": "这位年轻工程师为新教学楼画了细致的图纸。",
+    "g": 3,
+    "cz": [
+     [
+      "这位年轻",
+      1
+     ],
+     [
+      "工程师",
+      2
+     ],
+     [
+      "为",
+      7
+     ],
+     [
+      "新教学楼",
+      9
+     ],
+     [
+      "画了细致的图纸",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "coach",
+  "zh": "教练",
+  "syllables": [
+   "coach"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Our coach is tall and strong.",
+    "zh": "我们的教练又高又壮。",
+    "g": 1,
+    "cz": [
+     [
+      "我们的教练",
+      1
+     ],
+     [
+      "又高又壮",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The football coach taught us a new game.",
+    "zh": "足球教练教了我们一个新玩法。",
+    "g": 2,
+    "cz": [
+     [
+      "足球",
+      1
+     ],
+     [
+      "教练",
+      2
+     ],
+     [
+      "教了",
+      3
+     ],
+     [
+      "我们一个新玩法",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Before the big match, the coach gave each player a high five.",
+    "zh": "大赛之前，教练和每个队员击了掌。",
+    "g": 3,
+    "cz": [
+     [
+      "大赛之前",
+      2
+     ],
+     [
+      "教练",
+      5
+     ],
+     [
+      "和",
+      6
+     ],
+     [
+      "每个队员",
+      8
+     ],
+     [
+      "击了掌",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "guard",
+  "zh": "警卫",
+  "syllables": [
+   "guard"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "A guard stands at the gate.",
+    "zh": "一名警卫站在大门口。",
+    "g": 1,
+    "cz": [
+     [
+      "一名",
+      0
+     ],
+     [
+      "警卫",
+      1
+     ],
+     [
+      "站在",
+      2
+     ],
+     [
+      "大门口",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The night guard walks around the museum.",
+    "zh": "夜班警卫绕着博物馆巡逻。",
+    "g": 2,
+    "cz": [
+     [
+      "夜班警卫",
+      2
+     ],
+     [
+      "绕着博物馆",
+      4
+     ],
+     [
+      "巡逻",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The friendly guard opened the heavy door for the visiting students this morning.",
+    "zh": "今天早上，友好的警卫为参观的学生打开了沉重的大门。",
+    "g": 3,
+    "cz": [
+     [
+      "今天早上",
+      10
+     ],
+     [
+      "友好的",
+      1
+     ],
+     [
+      "警卫",
+      2
+     ],
+     [
+      "为",
+      3
+     ],
+     [
+      "参观的学生",
+      9
+     ],
+     [
+      "打开了",
+      3
+     ],
+     [
+      "沉重的大门",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "judge",
+  "zh": "法官",
+  "syllables": [
+   "judge"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The judge listens to both sides.",
+    "zh": "法官听取双方的话。",
+    "g": 1,
+    "cz": [
+     [
+      "法官",
+      1
+     ],
+     [
+      "听取",
+      2
+     ],
+     [
+      "双方的话",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A wise judge made a fair decision.",
+    "zh": "明智的法官做出了公正的裁决。",
+    "g": 2,
+    "cz": [
+     [
+      "明智的",
+      1
+     ],
+     [
+      "法官",
+      2
+     ],
+     [
+      "做出了",
+      3
+     ],
+     [
+      "公正的裁决",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the kind judge lets the poor singer go free.",
+    "zh": "在故事里，善良的法官放穷歌手自由离开。",
+    "g": 3,
+    "cz": [
+     [
+      "在故事里",
+      2
+     ],
+     [
+      "善良的",
+      4
+     ],
+     [
+      "法官",
+      5
+     ],
+     [
+      "放",
+      6
+     ],
+     [
+      "穷歌手",
+      8
+     ],
+     [
+      "自由离开",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "group",
+  "zh": "小组",
+  "syllables": [
+   "group"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Our group cleans the park together.",
+    "zh": "我们小组一起打扫公园。",
+    "g": 1,
+    "cz": [
+     [
+      "我们小组",
+      1
+     ],
+     [
+      "一起打扫",
+      2
+     ],
+     [
+      "公园",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A small group of birds sat on the wire.",
+    "zh": "一小群鸟停在电线上。",
+    "g": 2,
+    "cz": [
+     [
+      "一小群",
+      2
+     ],
+     [
+      "鸟",
+      4
+     ],
+     [
+      "停在",
+      5
+     ],
+     [
+      "电线上",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The teacher split the class into five groups for the science project.",
+    "zh": "老师把全班分成五个小组做科学项目。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "把全班",
+      3
+     ],
+     [
+      "分成",
+      5
+     ],
+     [
+      "五个小组",
+      7
+     ],
+     [
+      "做",
+      8
+     ],
+     [
+      "科学项目",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "team",
+  "zh": "队伍",
+  "syllables": [
+   "team"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "My team wins every game.",
+    "zh": "我的队伍每场都赢。",
+    "g": 1,
+    "cz": [
+     [
+      "我的队伍",
+      1
+     ],
+     [
+      "每场都赢",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The red team scored three goals today.",
+    "zh": "红队今天进了三个球。",
+    "g": 2,
+    "cz": [
+     [
+      "红队",
+      2
+     ],
+     [
+      "今天",
+      6
+     ],
+     [
+      "进了",
+      3
+     ],
+     [
+      "三个球",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every player on the team got a shiny gold star after the match.",
+    "zh": "比赛结束后，队里每个队员都得到了一颗闪亮的金星。",
+    "g": 3,
+    "cz": [
+     [
+      "比赛结束后",
+      10
+     ],
+     [
+      "队里",
+      4
+     ],
+     [
+      "每个队员",
+      1
+     ],
+     [
+      "都得到了",
+      5
+     ],
+     [
+      "一颗闪亮的金星",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "human",
+  "zh": "人类",
+  "syllables": [
+   "hu",
+   "man"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "A human has two hands.",
+    "zh": "人有两只手。",
+    "g": 1,
+    "cz": [
+     [
+      "人",
+      1
+     ],
+     [
+      "有",
+      2
+     ],
+     [
+      "两只手",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dolphins are smart, but a human is smarter.",
+    "zh": "海豚聪明，但人类更聪明。",
+    "g": 2,
+    "cz": [
+     [
+      "海豚",
+      0
+     ],
+     [
+      "聪明",
+      1
+     ],
+     [
+      "但",
+      3
+     ],
+     [
+      "人类",
+      5
+     ],
+     [
+      "更聪明",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, no human could fly, but now planes carry people everywhere.",
+    "zh": "很久以前人类不能飞，现在飞机载着人们去各地。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "人类",
+      3
+     ],
+     [
+      "不能飞",
+      4
+     ],
+     [
+      "现在",
+      7
+     ],
+     [
+      "飞机",
+      8
+     ],
+     [
+      "载着人们",
+      9
+     ],
+     [
+      "去各地",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "staff",
+  "zh": "员工",
+  "syllables": [
+   "staff"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The zoo staff feeds the pandas.",
+    "zh": "动物园员工喂熊猫。",
+    "g": 1,
+    "cz": [
+     [
+      "动物园",
+      1
+     ],
+     [
+      "员工",
+      2
+     ],
+     [
+      "喂",
+      3
+     ],
+     [
+      "熊猫",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "All the staff wear green coats at school.",
+    "zh": "学校所有员工都穿绿色外套。",
+    "g": 2,
+    "cz": [
+     [
+      "学校所有员工",
+      2
+     ],
+     [
+      "都穿",
+      3
+     ],
+     [
+      "绿色外套",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The hotel staff welcomed every guest with a warm smile at the door.",
+    "zh": "酒店员工在门口微笑着欢迎每位客人。",
+    "g": 3,
+    "cz": [
+     [
+      "酒店员工",
+      2
+     ],
+     [
+      "在门口",
+      11
+     ],
+     [
+      "微笑着",
+      9
+     ],
+     [
+      "欢迎",
+      3
+     ],
+     [
+      "每位客人",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "generation",
+  "zh": "一代",
+  "syllables": [
+   "gen",
+   "e",
+   "ra",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "My generation loves video games.",
+    "zh": "我这代爱玩电子游戏。",
+    "g": 1,
+    "cz": [
+     [
+      "我这",
+      0
+     ],
+     [
+      "代",
+      1
+     ],
+     [
+      "爱玩电子游戏",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa tells stories about his generation.",
+    "zh": "爷爷讲他那一代的故事。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "讲",
+      1
+     ],
+     [
+      "他那一代",
+      5
+     ],
+     [
+      "的故事",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Each generation of our family plants a new tree in the old garden.",
+    "zh": "我们家每一代都在老花园里种一棵新树。",
+    "g": 3,
+    "cz": [
+     [
+      "我们家",
+      3
+     ],
+     [
+      "每一代",
+      1
+     ],
+     [
+      "都在老花园里",
+      9
+     ],
+     [
+      "种",
+      5
+     ],
+     [
+      "一棵新树",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "army",
+  "zh": "军队",
+  "syllables": [
+   "ar",
+   "my"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The army helps after floods.",
+    "zh": "军队在洪灾后帮忙。",
+    "g": 1,
+    "cz": [
+     [
+      "军队",
+      1
+     ],
+     [
+      "在",
+      2
+     ],
+     [
+      "洪灾后",
+      3
+     ],
+     [
+      "帮忙",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A small army of ants took the bread.",
+    "zh": "一支蚂蚁大军搬走了面包。",
+    "g": 2,
+    "cz": [
+     [
+      "一支",
+      1
+     ],
+     [
+      "蚂蚁",
+      4
+     ],
+     [
+      "大军",
+      2
+     ],
+     [
+      "搬走了",
+      5
+     ],
+     [
+      "面包",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The king sent his army to protect the village from the dragon.",
+    "zh": "国王派军队去保护村子免受恶龙侵袭。",
+    "g": 3,
+    "cz": [
+     [
+      "国王",
+      1
+     ],
+     [
+      "派",
+      2
+     ],
+     [
+      "军队",
+      4
+     ],
+     [
+      "去保护",
+      6
+     ],
+     [
+      "村子",
+      8
+     ],
+     [
+      "免受恶龙侵袭",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "government",
+  "zh": "政府",
+  "syllables": [
+   "gov",
+   "ern",
+   "ment"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The government builds new schools.",
+    "zh": "政府修建新学校。",
+    "g": 1,
+    "cz": [
+     [
+      "政府",
+      1
+     ],
+     [
+      "修建",
+      2
+     ],
+     [
+      "新学校",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our government protects the rivers and forests.",
+    "zh": "我们的政府保护河流和森林。",
+    "g": 2,
+    "cz": [
+     [
+      "我们的政府",
+      1
+     ],
+     [
+      "保护",
+      2
+     ],
+     [
+      "河流和森林",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The city government planted a thousand trees along the streets last spring.",
+    "zh": "去年春天市政府沿街种了一千棵树。",
+    "g": 3,
+    "cz": [
+     [
+      "去年春天",
+      10
+     ],
+     [
+      "市政府",
+      2
+     ],
+     [
+      "沿街",
+      7
+     ],
+     [
+      "种了",
+      3
+     ],
+     [
+      "一千棵树",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "words",
+  "zh": "单词",
+  "syllables": [
+   "words"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "New words pop up everywhere.",
+    "zh": "新单词到处冒出来。",
+    "g": 1,
+    "cz": [
+     [
+      "新",
+      0
+     ],
+     [
+      "单词",
+      1
+     ],
+     [
+      "到处冒出来",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandma loves kind words more than gifts.",
+    "zh": "奶奶喜欢好话胜过礼物。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "好话",
+      3
+     ],
+     [
+      "胜过礼物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The parrot learned fifty words and greeted every guest at the door.",
+    "zh": "鹦鹉学会了五十个单词，在门口跟每位客人打招呼。",
+    "g": 3,
+    "cz": [
+     [
+      "鹦鹉",
+      1
+     ],
+     [
+      "学会了",
+      2
+     ],
+     [
+      "五十个单词",
+      4
+     ],
+     [
+      "在门口",
+      10
+     ],
+     [
+      "跟每位客人打招呼",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "topic",
+  "zh": "话题",
+  "syllables": [
+   "top",
+   "ic"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Today's topic is wild animals.",
+    "zh": "今天的话题是野生动物。",
+    "g": 1,
+    "cz": [
+     [
+      "今天的话题",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "野生动物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dinner talk has a fun topic tonight.",
+    "zh": "今晚聊天有个有趣的话题。",
+    "g": 2,
+    "cz": [
+     [
+      "今晚",
+      6
+     ],
+     [
+      "聊天",
+      1
+     ],
+     [
+      "有个",
+      2
+     ],
+     [
+      "有趣的",
+      4
+     ],
+     [
+      "话题",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The students chose pollution as their topic for the class speech this term.",
+    "zh": "这学期学生们选了污染作为课堂演讲的话题。",
+    "g": 3,
+    "cz": [
+     [
+      "这学期",
+      11
+     ],
+     [
+      "学生们",
+      1
+     ],
+     [
+      "选了",
+      2
+     ],
+     [
+      "污染",
+      3
+     ],
+     [
+      "作为",
+      4
+     ],
+     [
+      "课堂演讲的",
+      9
+     ],
+     [
+      "话题",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "subject",
+  "zh": "科目",
+  "syllables": [
+   "sub",
+   "ject"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Math is my favorite subject.",
+    "zh": "数学是我最喜欢的科目。",
+    "g": 1,
+    "cz": [
+     [
+      "数学",
+      0
+     ],
+     [
+      "是我最喜欢的",
+      3
+     ],
+     [
+      "科目",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Which subject do you like at school?",
+    "zh": "你在学校喜欢哪个科目？",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      3
+     ],
+     [
+      "在学校",
+      5
+     ],
+     [
+      "喜欢",
+      4
+     ],
+     [
+      "哪个",
+      0
+     ],
+     [
+      "科目",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Science became her best subject after she joined the nature club.",
+    "zh": "参加自然俱乐部后，科学成了她最好的科目。",
+    "g": 3,
+    "cz": [
+     [
+      "参加自然俱乐部后",
+      8
+     ],
+     [
+      "科学",
+      0
+     ],
+     [
+      "成了她最好的",
+      3
+     ],
+     [
+      "科目",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "question",
+  "zh": "问题",
+  "syllables": [
+   "ques",
+   "tion"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "May I ask a question?",
+    "zh": "我能问个问题吗？",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      1
+     ],
+     [
+      "能问个问题",
+      2
+     ],
+     [
+      "吗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little girl asked a cute question.",
+    "zh": "小女孩问了个可爱的问题。",
+    "g": 2,
+    "cz": [
+     [
+      "小女孩",
+      2
+     ],
+     [
+      "问了个",
+      3
+     ],
+     [
+      "可爱的",
+      5
+     ],
+     [
+      "问题",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "If you have a question about the homework, raise your hand first.",
+    "zh": "如果你对作业有问题，请先举手。",
+    "g": 3,
+    "cz": [
+     [
+      "如果你",
+      1
+     ],
+     [
+      "对作业",
+      6
+     ],
+     [
+      "有问题",
+      4
+     ],
+     [
+      "请先举手",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "suggestion",
+  "zh": "建议",
+  "syllables": [
+   "sug",
+   "ges",
+   "tion"
+  ],
+  "tones": [
+   3,
+   2,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Your suggestion saved our picnic.",
+    "zh": "你的建议救了我们的野餐。",
+    "g": 1,
+    "cz": [
+     [
+      "你的建议",
+      1
+     ],
+     [
+      "救了",
+      2
+     ],
+     [
+      "我们的野餐",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom gave a good suggestion about my essay.",
+    "zh": "妈妈给我的作文提了个好建议。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "给我的作文",
+      6
+     ],
+     [
+      "提了个好建议",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The class took my suggestion and painted a mural on the wall.",
+    "zh": "班里采纳了我的建议，在墙上画了一幅壁画。",
+    "g": 3,
+    "cz": [
+     [
+      "班里",
+      1
+     ],
+     [
+      "采纳了",
+      2
+     ],
+     [
+      "我的建议",
+      4
+     ],
+     [
+      "在墙上",
+      10
+     ],
+     [
+      "画了一幅壁画",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "instruction",
+  "zh": "指令",
+  "syllables": [
+   "in",
+   "struc",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Read the instruction before building.",
+    "zh": "搭建前先读指令。",
+    "g": 1,
+    "cz": [
+     [
+      "搭建前",
+      3
+     ],
+     [
+      "先读",
+      0
+     ],
+     [
+      "指令",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Follow every instruction from the fire drill leader.",
+    "zh": "消防演练时听从领队的每条指令。",
+    "g": 2,
+    "cz": [
+     [
+      "消防演练时",
+      4
+     ],
+     [
+      "听从",
+      0
+     ],
+     [
+      "领队的",
+      7
+     ],
+     [
+      "每条",
+      1
+     ],
+     [
+      "指令",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The robot follows each instruction and cleans the room step by step.",
+    "zh": "机器人按每条指令一步步打扫房间。",
+    "g": 3,
+    "cz": [
+     [
+      "机器人",
+      1
+     ],
+     [
+      "按",
+      2
+     ],
+     [
+      "每条",
+      3
+     ],
+     [
+      "指令",
+      4
+     ],
+     [
+      "一步步",
+      9
+     ],
+     [
+      "打扫房间",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "permission",
+  "zh": "许可",
+  "syllables": [
+   "per",
+   "mis",
+   "sion"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Ask Dad for permission first.",
+    "zh": "先征得爸爸许可。",
+    "g": 1,
+    "cz": [
+     [
+      "先征得",
+      2
+     ],
+     [
+      "爸爸",
+      1
+     ],
+     [
+      "许可",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "You need permission to leave the classroom.",
+    "zh": "离开教室需要许可。",
+    "g": 2,
+    "cz": [
+     [
+      "离开",
+      4
+     ],
+     [
+      "教室",
+      6
+     ],
+     [
+      "需要",
+      1
+     ],
+     [
+      "许可",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "With the teacher's permission, the children fed the horses after class.",
+    "zh": "经老师许可，孩子们下课后喂了马。",
+    "g": 3,
+    "cz": [
+     [
+      "经",
+      0
+     ],
+     [
+      "老师",
+      2
+     ],
+     [
+      "许可",
+      3
+     ],
+     [
+      "孩子们",
+      5
+     ],
+     [
+      "下课后",
+      9
+     ],
+     [
+      "喂了",
+      6
+     ],
+     [
+      "马",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "document",
+  "zh": "文件",
+  "syllables": [
+   "do",
+   "cu",
+   "ment"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Sign this document, please.",
+    "zh": "请签这份文件。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      3
+     ],
+     [
+      "签",
+      0
+     ],
+     [
+      "这份",
+      1
+     ],
+     [
+      "文件",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa keeps an old document in the drawer.",
+    "zh": "爷爷在抽屉里留着一份旧文件。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "在抽屉里",
+      6
+     ],
+     [
+      "留着",
+      1
+     ],
+     [
+      "一份旧文件",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The explorer found a dusty document that told where the treasure was hidden.",
+    "zh": "探险家发现了一份写着宝藏藏处的旧文件。",
+    "g": 3,
+    "cz": [
+     [
+      "探险家",
+      1
+     ],
+     [
+      "发现了",
+      2
+     ],
+     [
+      "一份",
+      4
+     ],
+     [
+      "写着宝藏藏处的",
+      7
+     ],
+     [
+      "旧文件",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "story",
+  "zh": "故事",
+  "syllables": [
+   "sto",
+   "ry"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Grandma tells a story every night.",
+    "zh": "奶奶每晚讲一个故事。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "每晚",
+      5
+     ],
+     [
+      "讲",
+      1
+     ],
+     [
+      "一个",
+      2
+     ],
+     [
+      "故事",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This story about a brave mouse is funny.",
+    "zh": "这个勇敢老鼠的故事很有趣。",
+    "g": 2,
+    "cz": [
+     [
+      "这个",
+      0
+     ],
+     [
+      "勇敢老鼠的",
+      5
+     ],
+     [
+      "故事",
+      1
+     ],
+     [
+      "很有趣",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "At bedtime, Dad reads a story about dragons and magic lands to us.",
+    "zh": "睡觉前，爸爸给我们读一个关于龙和魔法大陆的故事。",
+    "g": 3,
+    "cz": [
+     [
+      "睡觉前",
+      1
+     ],
+     [
+      "爸爸",
+      2
+     ],
+     [
+      "给我们读",
+      3
+     ],
+     [
+      "一个关于龙",
+      7
+     ],
+     [
+      "和魔法大陆的",
+      9
+     ],
+     [
+      "故事",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "report",
+  "zh": "报告",
+  "syllables": [
+   "re",
+   "port"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I finished my book report.",
+    "zh": "我写完了读书报告。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "写完了",
+      1
+     ],
+     [
+      "读书",
+      3
+     ],
+     [
+      "报告",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The weather report says it will snow.",
+    "zh": "天气预报说要下雪了。",
+    "g": 2,
+    "cz": [
+     [
+      "天气",
+      1
+     ],
+     [
+      "预报",
+      2
+     ],
+     [
+      "说",
+      3
+     ],
+     [
+      "要下雪了",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Each student will report on one wild animal in front of the class.",
+    "zh": "每个学生要在全班面前汇报一种野生动物。",
+    "g": 3,
+    "cz": [
+     [
+      "每个学生",
+      1
+     ],
+     [
+      "要在全班面前",
+      11
+     ],
+     [
+      "汇报",
+      3
+     ],
+     [
+      "一种野生动物",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "note",
+  "zh": "笔记",
+  "syllables": [
+   "note"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Take a note of the date.",
+    "zh": "把日期记个笔记。",
+    "g": 1,
+    "cz": [
+     [
+      "把",
+      0
+     ],
+     [
+      "日期",
+      5
+     ],
+     [
+      "记个笔记",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "She left a thank-you note on the table.",
+    "zh": "她在桌上留了一张感谢便条。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "在桌上",
+      6
+     ],
+     [
+      "留了",
+      1
+     ],
+     [
+      "一张",
+      2
+     ],
+     [
+      "感谢便条",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "During the trip, Mom wrote a note about every place we visited.",
+    "zh": "旅途中妈妈把去过的每个地方都记了笔记。",
+    "g": 3,
+    "cz": [
+     [
+      "旅途中",
+      2
+     ],
+     [
+      "妈妈",
+      3
+     ],
+     [
+      "把去过的",
+      10
+     ],
+     [
+      "每个地方",
+      9
+     ],
+     [
+      "都记了",
+      4
+     ],
+     [
+      "笔记",
+      6
+     ]
+    ]
+   }
+  ]
+ }
+]

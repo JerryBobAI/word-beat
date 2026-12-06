@@ -1,0 +1,1736 @@
+[
+ {
+  "word": "already",
+  "zh": "已经",
+  "syllables": [
+   "al",
+   "rea",
+   "dy"
+  ],
+  "tones": [
+   2,
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I have already eaten.",
+    "zh": "我已经吃过了。",
+    "g": 1,
+    "cz": [
+     [
+      "我已经吃过了",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The train has already left the station.",
+    "zh": "火车已经离开车站了。",
+    "g": 2,
+    "cz": [
+     [
+      "火车",
+      1
+     ],
+     [
+      "已经离开车站了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "When I got up, my sister had already made breakfast.",
+    "zh": "我起床时，姐姐已经做好早饭了。",
+    "g": 3,
+    "cz": [
+     [
+      "我起床时",
+      0
+     ],
+     [
+      "姐姐",
+      5
+     ],
+     [
+      "已经做好早饭了",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "yet",
+  "zh": "还（没）",
+  "syllables": [
+   "yet"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Is supper ready yet?",
+    "zh": "晚饭好了吗？",
+    "g": 1,
+    "cz": [
+     [
+      "晚饭",
+      1
+     ],
+     [
+      "好了",
+      2
+     ],
+     [
+      "吗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The stars are not out yet.",
+    "zh": "星星还没出来。",
+    "g": 2,
+    "cz": [
+     [
+      "星星",
+      1
+     ],
+     [
+      "还没出来",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "He has not learned to swim yet, but he tries every day.",
+    "zh": "他还没学会游泳，但他每天都练。",
+    "g": 3,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "还没学会游泳",
+      6
+     ],
+     [
+      "但他每天都练",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ever",
+  "zh": "曾经",
+  "syllables": [
+   "ev",
+   "er"
+  ],
+  "tones": [
+   3,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Have you ever seen snow?",
+    "zh": "你曾经见过雪吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "曾经见过雪吗",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "This is the best cake I have ever tasted.",
+    "zh": "这是我尝过的最好吃的蛋糕。",
+    "g": 2,
+    "cz": [
+     [
+      "这是我尝过的",
+      7
+     ],
+     [
+      "最好吃的蛋糕",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Have you ever climbed a mountain as tall as clouds?",
+    "zh": "你爬过高得像云一样的山吗？",
+    "g": 3,
+    "cz": [
+     [
+      "你爬过",
+      2
+     ],
+     [
+      "高得像云一样的山",
+      5
+     ],
+     [
+      "吗",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "never",
+  "zh": "从不",
+  "syllables": [
+   "nev",
+   "er"
+  ],
+  "tones": [
+   4,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I never lie to Mom.",
+    "zh": "我从不骗妈妈。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "从不",
+      1
+     ],
+     [
+      "骗妈妈",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Our cat never wakes up before noon.",
+    "zh": "我们家的猫中午前从不醒来。",
+    "g": 2,
+    "cz": [
+     [
+      "我们家的猫",
+      1
+     ],
+     [
+      "中午前",
+      6
+     ],
+     [
+      "从不醒来",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The little snail never stops, even when the road is long.",
+    "zh": "小蜗牛从不停止，哪怕路很长。",
+    "g": 3,
+    "cz": [
+     [
+      "小蜗牛",
+      2
+     ],
+     [
+      "从不停止",
+      3
+     ],
+     [
+      "哪怕路很长",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "forever",
+  "zh": "永远",
+  "syllables": [
+   "for",
+   "ev",
+   "er"
+  ],
+  "tones": [
+   2,
+   3,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "We will be friends forever.",
+    "zh": "我们会永远是朋友。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "会永远是朋友",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "That song will stay in my heart forever.",
+    "zh": "那首歌会永远留在我心里。",
+    "g": 2,
+    "cz": [
+     [
+      "那首歌",
+      1
+     ],
+     [
+      "会永远留在",
+      7
+     ],
+     [
+      "我心里",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa says good stories live forever in the minds of children.",
+    "zh": "爷爷说好故事永远活在孩子们心里。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷说",
+      0
+     ],
+     [
+      "好故事",
+      3
+     ],
+     [
+      "永远活在",
+      5
+     ],
+     [
+      "孩子们心里",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "here",
+  "zh": "这里",
+  "syllables": [
+   "here"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Come here, little pup.",
+    "zh": "过来，小狗。",
+    "g": 1,
+    "cz": [
+     [
+      "过来",
+      1
+     ],
+     [
+      "小狗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Here is the map you wanted.",
+    "zh": "这是你要的地图。",
+    "g": 2,
+    "cz": [
+     [
+      "这",
+      0
+     ],
+     [
+      "是你要的地图",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The flowers grow best here because the sun shines all day.",
+    "zh": "这里的花长得最好，因为太阳整天照着。",
+    "g": 3,
+    "cz": [
+     [
+      "这里的花",
+      4
+     ],
+     [
+      "长得最好",
+      3
+     ],
+     [
+      "因为太阳整天照着",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "away",
+  "zh": "离开；远处",
+  "syllables": [
+   "a",
+   "way"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The bird flew away.",
+    "zh": "鸟飞走了。",
+    "g": 1,
+    "cz": [
+     [
+      "鸟",
+      1
+     ],
+     [
+      "飞走了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The beach is a short drive away.",
+    "zh": "海滩开车一小段路就到。",
+    "g": 2,
+    "cz": [
+     [
+      "海滩",
+      1
+     ],
+     [
+      "开车一小段路就到",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Take the plate away before the cat jumps on the table.",
+    "zh": "趁猫还没跳上桌子，把盘子拿走。",
+    "g": 3,
+    "cz": [
+     [
+      "趁猫还没跳上桌子",
+      6
+     ],
+     [
+      "把盘子",
+      2
+     ],
+     [
+      "拿走",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "forth",
+  "zh": "向前",
+  "syllables": [
+   "forth"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The knight rode forth at dawn.",
+    "zh": "骑士黎明时策马前行。",
+    "g": 1,
+    "cz": [
+     [
+      "骑士",
+      1
+     ],
+     [
+      "黎明时",
+      5
+     ],
+     [
+      "策马前行",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The captain called his crew forth to the deck.",
+    "zh": "船长叫船员们到甲板上来。",
+    "g": 2,
+    "cz": [
+     [
+      "船长",
+      1
+     ],
+     [
+      "叫船员们",
+      4
+     ],
+     [
+      "到甲板上来",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "From the cave, one by one, the bats came forth into the dark sky.",
+    "zh": "蝙蝠一只接一只从洞穴飞出，进入夜空。",
+    "g": 3,
+    "cz": [
+     [
+      "蝙蝠一只接一只",
+      7
+     ],
+     [
+      "从洞穴",
+      2
+     ],
+     [
+      "飞出",
+      9
+     ],
+     [
+      "进入夜空",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "apart",
+  "zh": "分开",
+  "syllables": [
+   "a",
+   "part"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The puzzle fell apart.",
+    "zh": "拼图散开了。",
+    "g": 1,
+    "cz": [
+     [
+      "拼图",
+      1
+     ],
+     [
+      "散开了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The twins sit far apart in class.",
+    "zh": "双胞胎在班里坐得很远。",
+    "g": 2,
+    "cz": [
+     [
+      "双胞胎",
+      1
+     ],
+     [
+      "在班里坐得很远",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Take the model plane apart and see how it flies.",
+    "zh": "把模型飞机拆开，看看它是怎么飞的。",
+    "g": 3,
+    "cz": [
+     [
+      "把模型飞机",
+      3
+     ],
+     [
+      "拆开",
+      4
+     ],
+     [
+      "看看它是怎么飞的",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "together",
+  "zh": "一起",
+  "syllables": [
+   "to",
+   "ge",
+   "ther"
+  ],
+  "tones": [
+   3,
+   3,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Let us sing together!",
+    "zh": "我们一起唱吧！",
+    "g": 1,
+    "cz": [
+     [
+      "我们一起唱吧",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The whole family eats dinner together at seven.",
+    "zh": "全家七点一起吃晚饭。",
+    "g": 2,
+    "cz": [
+     [
+      "全家",
+      2
+     ],
+     [
+      "七点",
+      7
+     ],
+     [
+      "一起",
+      5
+     ],
+     [
+      "吃晚饭",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "When the storm came, all the small animals hid together in the tree hole.",
+    "zh": "暴风雨来时，小动物们都一起躲进树洞里。",
+    "g": 3,
+    "cz": [
+     [
+      "暴风雨来时",
+      2
+     ],
+     [
+      "小动物们",
+      7
+     ],
+     [
+      "都",
+      8
+     ],
+     [
+      "一起躲进树洞里",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "aside",
+  "zh": "在旁边",
+  "syllables": [
+   "a",
+   "side"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Move aside a little, please.",
+    "zh": "请往旁边让一让。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      4
+     ],
+     [
+      "往旁边",
+      1
+     ],
+     [
+      "让一让",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "She set the book aside and stood up.",
+    "zh": "她把书放到一边，站了起来。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "把书放到",
+      1
+     ],
+     [
+      "一边",
+      4
+     ],
+     [
+      "站了起来",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The waiter moved the cups aside to make room for the big cake.",
+    "zh": "服务员把杯子挪到旁边，给大蛋糕腾地方。",
+    "g": 3,
+    "cz": [
+     [
+      "服务员",
+      1
+     ],
+     [
+      "把杯子",
+      4
+     ],
+     [
+      "挪到旁边",
+      5
+     ],
+     [
+      "给大蛋糕腾地方",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "alone",
+  "zh": "独自",
+  "syllables": [
+   "a",
+   "lone"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Do not swim alone.",
+    "zh": "别独自游泳。",
+    "g": 1,
+    "cz": [
+     [
+      "别",
+      1
+     ],
+     [
+      "独自",
+      3
+     ],
+     [
+      "游泳",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The puppy sat alone by the gate.",
+    "zh": "小狗独自坐在门边。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "独自坐",
+      3
+     ],
+     [
+      "在门边",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Leo was not afraid to stay home alone because his dog kept him company.",
+    "zh": "利奥不怕独自在家，因为有狗陪着他。",
+    "g": 3,
+    "cz": [
+     [
+      "利奥",
+      0
+     ],
+     [
+      "不怕",
+      3
+     ],
+     [
+      "独自在家",
+      7
+     ],
+     [
+      "因为有狗陪着他",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quite",
+  "zh": "相当",
+  "syllables": [
+   "quite"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The test was quite easy.",
+    "zh": "这次测试相当容易。",
+    "g": 1,
+    "cz": [
+     [
+      "这次测试",
+      1
+     ],
+     [
+      "相当容易",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "That hill is quite tall for a small dog.",
+    "zh": "对小狗来说，那座小山相当高。",
+    "g": 2,
+    "cz": [
+     [
+      "对小狗来说",
+      8
+     ],
+     [
+      "那座小山",
+      1
+     ],
+     [
+      "相当高",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The museum is quite far, so we should take the early bus.",
+    "zh": "博物馆相当远，我们该坐早班公交。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "相当远",
+      3
+     ],
+     [
+      "我们该坐早班公交",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "much",
+  "zh": "许多；很",
+  "syllables": [
+   "much"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "How much is the toy?",
+    "zh": "这个玩具多少钱？",
+    "g": 1,
+    "cz": [
+     [
+      "这个玩具",
+      4
+     ],
+     [
+      "多少钱",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "There is not much milk left in the jug.",
+    "zh": "壶里没剩多少牛奶了。",
+    "g": 2,
+    "cz": [
+     [
+      "壶里没剩",
+      5
+     ],
+     [
+      "多少",
+      3
+     ],
+     [
+      "牛奶了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Eating too much candy is bad for your teeth, the dentist says.",
+    "zh": "牙医说，吃太多糖对牙齿不好。",
+    "g": 3,
+    "cz": [
+     [
+      "牙医说",
+      10
+     ],
+     [
+      "吃太多糖",
+      2
+     ],
+     [
+      "对牙齿不好",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "very",
+  "zh": "非常",
+  "syllables": [
+   "ve",
+   "ry"
+  ],
+  "tones": [
+   4,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The panda is very cute.",
+    "zh": "熊猫非常可爱。",
+    "g": 1,
+    "cz": [
+     [
+      "熊猫",
+      1
+     ],
+     [
+      "非常可爱",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My grandma walks very slowly with her stick.",
+    "zh": "奶奶拄着拐杖走得很慢。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      1
+     ],
+     [
+      "拄着拐杖",
+      7
+     ],
+     [
+      "走得很慢",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The night was very dark, but the fireflies showed us the way home.",
+    "zh": "夜非常黑，但萤火虫给我们照了回家的路。",
+    "g": 3,
+    "cz": [
+     [
+      "夜",
+      1
+     ],
+     [
+      "非常黑",
+      3
+     ],
+     [
+      "但萤火虫",
+      7
+     ],
+     [
+      "给我们照了回家的路",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "well",
+  "zh": "好",
+  "syllables": [
+   "well"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "She sings very well.",
+    "zh": "她唱得非常好。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "唱得",
+      1
+     ],
+     [
+      "非常好",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The team played well in the final game.",
+    "zh": "球队在决赛中踢得很好。",
+    "g": 2,
+    "cz": [
+     [
+      "球队",
+      1
+     ],
+     [
+      "在决赛中",
+      6
+     ],
+     [
+      "踢得很好",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "If you sleep well tonight, you will run faster tomorrow morning.",
+    "zh": "今晚睡好，明早就能跑得更快。",
+    "g": 3,
+    "cz": [
+     [
+      "今晚睡好",
+      3
+     ],
+     [
+      "明早就能跑得更快",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "extremely",
+  "zh": "极其",
+  "syllables": [
+   "ex",
+   "treme",
+   "ly"
+  ],
+  "tones": [
+   4,
+   4,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The ice is extremely cold.",
+    "zh": "冰极其凉。",
+    "g": 1,
+    "cz": [
+     [
+      "冰",
+      1
+     ],
+     [
+      "极其凉",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "That was an extremely funny cartoon.",
+    "zh": "那是一部极其搞笑的动画片。",
+    "g": 2,
+    "cz": [
+     [
+      "那是一部",
+      2
+     ],
+     [
+      "极其搞笑的动画片",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The path was extremely narrow, so the goats walked one at a time.",
+    "zh": "小路极其窄，山羊们只能一只一只走。",
+    "g": 3,
+    "cz": [
+     [
+      "小路",
+      1
+     ],
+     [
+      "极其窄",
+      3
+     ],
+     [
+      "山羊们只能一只一只走",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "almost",
+  "zh": "几乎",
+  "syllables": [
+   "al",
+   "most"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Dinner is almost ready.",
+    "zh": "晚饭快好了。",
+    "g": 1,
+    "cz": [
+     [
+      "晚饭",
+      0
+     ],
+     [
+      "快好了",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The glass is almost full of orange juice.",
+    "zh": "杯子几乎装满了橙汁。",
+    "g": 2,
+    "cz": [
+     [
+      "杯子",
+      1
+     ],
+     [
+      "几乎装满了",
+      3
+     ],
+     [
+      "橙汁",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "We walked for so long that it was almost dark when we got home.",
+    "zh": "我们走了很久，到家时天几乎黑了。",
+    "g": 3,
+    "cz": [
+     [
+      "我们走了很久",
+      1
+     ],
+     [
+      "到家时",
+      13
+     ],
+     [
+      "天几乎黑了",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "enough",
+  "zh": "足够",
+  "syllables": [
+   "e",
+   "nough"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "We have enough chairs.",
+    "zh": "我们的椅子够了。",
+    "g": 1,
+    "cz": [
+     [
+      "我们的椅子",
+      3
+     ],
+     [
+      "够了",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Is the soup cool enough to drink now?",
+    "zh": "汤现在凉得能喝了吗？",
+    "g": 2,
+    "cz": [
+     [
+      "汤",
+      2
+     ],
+     [
+      "现在凉得能喝了吗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "There is enough bread for everyone, so do not worry about breakfast.",
+    "zh": "面包够大家吃，不用担心早饭。",
+    "g": 3,
+    "cz": [
+     [
+      "面包",
+      3
+     ],
+     [
+      "够大家吃",
+      2
+     ],
+     [
+      "不用担心早饭",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "actually",
+  "zh": "实际上",
+  "syllables": [
+   "ac",
+   "tu",
+   "al",
+   "ly"
+  ],
+  "tones": [
+   3,
+   2,
+   3,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Actually, I like winter best.",
+    "zh": "其实我最喜欢冬天。",
+    "g": 1,
+    "cz": [
+     [
+      "其实",
+      0
+     ],
+     [
+      "我最喜欢冬天",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The monster was actually a big friendly dog.",
+    "zh": "那只怪物其实是一只友好的大狗。",
+    "g": 2,
+    "cz": [
+     [
+      "那只怪物",
+      1
+     ],
+     [
+      "其实是",
+      3
+     ],
+     [
+      "一只友好的大狗",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Owls cannot actually talk, but their calls sound like questions at night.",
+    "zh": "猫头鹰其实不会说话，但它们夜里叫声像在问问题。",
+    "g": 3,
+    "cz": [
+     [
+      "猫头鹰",
+      0
+     ],
+     [
+      "其实不会说话",
+      2
+     ],
+     [
+      "但它们夜里叫声像在问问题",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "especially",
+  "zh": "尤其",
+  "syllables": [
+   "es",
+   "pe",
+   "cial",
+   "ly"
+  ],
+  "tones": [
+   4,
+   3,
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I love fruits, especially mangoes.",
+    "zh": "我爱水果，尤其是芒果。",
+    "g": 1,
+    "cz": [
+     [
+      "我爱水果",
+      2
+     ],
+     [
+      "尤其是",
+      3
+     ],
+     [
+      "芒果",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma likes quiet music, especially piano songs.",
+    "zh": "奶奶喜欢安静的音乐，尤其是钢琴曲。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "喜欢安静的音乐",
+      3
+     ],
+     [
+      "尤其是",
+      4
+     ],
+     [
+      "钢琴曲",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The whole trip was fun, especially the night we camped by the lake.",
+    "zh": "整个旅程都很有趣，尤其是我们在湖边露营的那晚。",
+    "g": 3,
+    "cz": [
+     [
+      "整个旅程都很有趣",
+      2
+     ],
+     [
+      "尤其是",
+      5
+     ],
+     [
+      "我们在湖边露营的那晚",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "absolutely",
+  "zh": "绝对",
+  "syllables": [
+   "ab",
+   "so",
+   "lute",
+   "ly"
+  ],
+  "tones": [
+   3,
+   3,
+   4,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That is absolutely right.",
+    "zh": "那完全正确。",
+    "g": 1,
+    "cz": [
+     [
+      "那",
+      0
+     ],
+     [
+      "完全正确",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The magic show was absolutely amazing.",
+    "zh": "魔术表演绝对精彩。",
+    "g": 2,
+    "cz": [
+     [
+      "魔术表演",
+      2
+     ],
+     [
+      "绝对精彩",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom said the answer is absolutely no before we ask again about the puppy.",
+    "zh": "妈妈说，在我们再问小狗的事之前，答案绝对是不行。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈说",
+      0
+     ],
+     [
+      "在我们再问小狗的事之前",
+      7
+     ],
+     [
+      "答案绝对是",
+      5
+     ],
+     [
+      "不行",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "certainly",
+  "zh": "当然",
+  "syllables": [
+   "cer",
+   "tain",
+   "ly"
+  ],
+  "tones": [
+   3,
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "You may certainly join us.",
+    "zh": "你当然可以加入我们。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "当然",
+      2
+     ],
+     [
+      "可以加入我们",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "He will certainly win the race this time.",
+    "zh": "这次他一定会赢比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "这次",
+      7
+     ],
+     [
+      "他一定会赢比赛",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The guide certainly knew the forest, for he named every tree we passed.",
+    "zh": "向导当然熟悉森林，他能叫出我们路过的每棵树。",
+    "g": 3,
+    "cz": [
+     [
+      "向导",
+      1
+     ],
+     [
+      "当然熟悉森林",
+      2
+     ],
+     [
+      "他能叫出",
+      8
+     ],
+     [
+      "我们路过的每棵树",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "soon",
+  "zh": "很快",
+  "syllables": [
+   "soon"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The bus will come soon.",
+    "zh": "公共汽车很快就来。",
+    "g": 1,
+    "cz": [
+     [
+      "公共汽车",
+      1
+     ],
+     [
+      "很快就来",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Soon the rain stopped and a rainbow came out.",
+    "zh": "不久雨停了，彩虹出来了。",
+    "g": 2,
+    "cz": [
+     [
+      "不久",
+      0
+     ],
+     [
+      "雨停了",
+      3
+     ],
+     [
+      "彩虹出来了",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The chicks will hatch soon, so keep the nest warm and safe.",
+    "zh": "小鸡很快就会孵出来，要让鸟窝又暖和又安全。",
+    "g": 3,
+    "cz": [
+     [
+      "小鸡",
+      1
+     ],
+     [
+      "很快就会孵出来",
+      4
+     ],
+     [
+      "要让鸟窝又暖和又安全",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "suddenly",
+  "zh": "突然",
+  "syllables": [
+   "sud",
+   "den",
+   "ly"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Suddenly, the lights went out.",
+    "zh": "突然，灯灭了。",
+    "g": 1,
+    "cz": [
+     [
+      "突然",
+      0
+     ],
+     [
+      "灯灭了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The rabbit suddenly jumped into the tall grass.",
+    "zh": "兔子突然跳进了高高的草丛。",
+    "g": 2,
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "突然跳进了",
+      2
+     ],
+     [
+      "高高的草丛",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "We were drawing quietly when the bell suddenly rang for lunch.",
+    "zh": "我们正安静地画画，午饭铃突然响了。",
+    "g": 3,
+    "cz": [
+     [
+      "我们正安静地画画",
+      2
+     ],
+     [
+      "午饭铃",
+      6
+     ],
+     [
+      "突然响了",
+      7
+     ]
+    ]
+   }
+  ]
+ }
+]
