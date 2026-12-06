@@ -1279,15 +1279,16 @@ function startGame() {
   pendingTimers.length = 0;             // drop stale transitions from a dead run
   awaitRepeat = null; sentIntro = null; replayView = null; heroOut = null;
   combo = 0; maxCombo = 0; perfectN = 0; goodN = 0; missN = 0; score = 0; runDefuses = 0; newBadges = [];
-  for (var si = WORDS.length - 1; si > 0; si--) {   // Fisher-Yates: every run walks the deck in a fresh order
+  var pool = WORDS_ALL.filter(function (w) { return (w.lv || 1) === settings.difficulty + 1; });
+  var deck = pool.length ? pool : WORDS_ALL;   // the picked tier becomes the deck; tiers without a library yet keep the full deck
+  for (var si = deck.length - 1; si > 0; si--) {   // Fisher-Yates: every run walks the deck in a fresh order — shuffling WORDS before the tier swap landed on a discarded array, so every run after the first walked a frozen order (review 2026-12-06)
     var sj = (Math.random() * (si + 1)) | 0;
-    var sw = WORDS[si]; WORDS[si] = WORDS[sj]; WORDS[sj] = sw;
+    var sw = deck[si]; deck[si] = deck[sj]; deck[sj] = sw;
   }
   var seen = prog[settings.difficulty] || [];       // progress survives reloads: the deck leads with words the kid hasn't met yet
-  WORDS.sort(function (a, b) { return (seen.indexOf(a.word) >= 0 ? 1 : 0) - (seen.indexOf(b.word) >= 0 ? 1 : 0); });
+  deck.sort(function (a, b) { return (seen.indexOf(a.word) >= 0 ? 1 : 0) - (seen.indexOf(b.word) >= 0 ? 1 : 0); });
   wordIx = 0; particles = []; floats = []; rings = [];
-  var pool = WORDS_ALL.filter(function (w) { return (w.lv || 1) === settings.difficulty + 1; });
-  if (pool.length) WORDS = pool;        // the picked tier becomes the deck; tiers without a library yet keep the starter deck
+  WORDS = deck;
   state = 'play';
   uiSnd('go');
   buildWord(0);
