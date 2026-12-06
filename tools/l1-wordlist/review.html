@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>L1 词表 400 词审查</title>
+<style>
+  body { margin: 0; background: #f6f2ea; color: #3a3630; font-family: "PingFang SC", sans-serif; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 34px 26px 120px; }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  .sub { color: #8a8375; font-size: 13.5px; line-height: 1.7; margin-bottom: 26px; }
+  .sub b { color: #57503f; }
+  .book { margin-bottom: 30px; }
+  .book h2 { font-size: 15px; color: #6b6350; margin: 0 0 12px; padding-left: 10px; border-left: 4px solid #c26d4f; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 10px; }
+  .card { background: #fffdf8; border: 1px solid #e3dccb; border-radius: 10px; padding: 12px 10px 10px; cursor: pointer; user-select: none; position: relative; transition: box-shadow .12s; }
+  .card:hover { box-shadow: 0 2px 10px rgba(90,70,40,.14); }
+  .card .w { font-size: 17px; font-weight: 700; }
+  .card .zh { font-size: 12.5px; color: #8a8375; margin-top: 3px; line-height: 1.45; }
+  .card .freq { position: absolute; top: 8px; right: 9px; font-size: 10px; color: #b9b09a; }
+  .card.del { opacity: .45; }
+  .card.del .w { text-decoration: line-through; color: #b3402e; }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; background: #2e2a22; color: #f0ead9; padding: 13px 22px; display: flex; gap: 16px; align-items: center; font-size: 13.5px; box-shadow: 0 -4px 18px rgba(0,0,0,.18); }
+  .bar .n { font-weight: 700; font-size: 15px; }
+  .bar .list { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #cfc6ad; }
+  .bar button { background: #c26d4f; border: 0; color: #fff; padding: 7px 16px; border-radius: 8px; font-size: 13px; cursor: pointer; }
+  .bar button:hover { background: #a95a3e; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>L1 补充词表 · 400 词</h1>
+  <div class="sub">
+    来源：人教版 PEP 小学 8 册（3 上～6 下）· 已剔除现有 120 词（100 内置 + 20 试产）· 教材学习顺序排序<br>
+    <b>点卡片标「删」</b>（再点取消），底部复制删除名单发我即可 · 册序 badge = 该词最早出现的册 · freq = 通用语料词频排名（空白 = 通用语料 1 万名外，但儿童高频）
+  </div>
+  <div id="books"></div>
+</div>
+<div class="bar">
+  <span class="n">拟删 <span id="cnt">0</span> / 400</span>
+  <span class="list" id="list">（点击卡片标记，无操作 = 全部保留）</span>
+  <button onclick="copyDel()">复制名单</button>
+</div>
+<script>
+const BOOKS = { 1:'三年级上册', 2:'三年级下册', 3:'四年级上册', 4:'四年级下册', 5:'五年级上册', 6:'五年级下册', 7:'六年级上册', 8:'六年级下册' };
+const del = new Set(JSON.parse(localStorage.getItem('wb-l1-del') || '[]'));
+
+async function load() {
+  const { words } = await fetch('wordlist-400.json').then(r => r.json());
+  const byBook = {};
+  words.forEach((w, i) => { (byBook[w.first] = byBook[w.first] || []).push({ ...w, ix: i }); });
+  const root = document.getElementById('books');
+  for (const b of Object.keys(byBook)) {
+    const sec = document.createElement('div');
+    sec.className = 'book';
+    sec.innerHTML = '<h2>' + BOOKS[b] + ' 起 · ' + byBook[b].length + ' 词</h2>';
+    const grid = document.createElement('div');
+    grid.className = 'grid';
+    for (const w of byBook[b]) {
+      const c = document.createElement('div');
+      c.className = 'card' + (del.has(w.word) ? ' del' : '');
+      c.innerHTML = '<div class="freq">' + (w.freq ? '#' + w.freq : '') + '</div><div class="w">' + w.word + '</div><div class="zh">' + w.zh + '</div>';
+      c.onclick = () => {
+        if (del.has(w.word)) del.delete(w.word); else del.add(w.word);
+        c.classList.toggle('del'); renderBar();
+      };
+      grid.appendChild(c);
+    }
+    sec.appendChild(grid);
+    root.appendChild(sec);
+  }
+  renderBar();
+}
+function renderBar() {
+  const arr = [...del];
+  localStorage.setItem('wb-l1-del', JSON.stringify(arr));
+  document.getElementById('cnt').textContent = arr.length;
+  document.getElementById('list').textContent = arr.length ? arr.join(', ') : '（点击卡片标记，无操作 = 全部保留）';
+}
+function copyDel() {
+  const arr = [...del];
+  navigator.clipboard.writeText(arr.join(', ')).then(
+    () => { document.querySelector('.bar button').textContent = '已复制 ' + arr.length + ' 个'; setTimeout(() => location.reload(), 900); },
+    () => prompt('手动复制：', arr.join(', ')));
+}
+load();
+</script>
+</body>
+</html>

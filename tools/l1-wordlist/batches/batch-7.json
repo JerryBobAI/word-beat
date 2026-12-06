@@ -1,0 +1,3264 @@
+[
+ {
+  "word": "fourth",
+  "zh": "第四",
+  "syllables": [
+   "fourth"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "My seat is the fourth row.",
+    "zh": "我的座位在第四排。",
+    "g": 1,
+    "cz": [
+     [
+      "我的座位在",
+      0
+     ],
+     [
+      "第四排",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "April is the fourth month of the year.",
+    "zh": "四月是一年的第四个月。",
+    "g": 2,
+    "cz": [
+     [
+      "四月是",
+      1
+     ],
+     [
+      "一年的",
+      4
+     ],
+     [
+      "第四个月",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This is my fourth time visiting the zoo, and I still love the pandas.",
+    "zh": "这是我第四次来动物园，我仍然很喜欢熊猫。",
+    "g": 3,
+    "cz": [
+     [
+      "这是我",
+      0
+     ],
+     [
+      "第四次",
+      3
+     ],
+     [
+      "来动物园",
+      5
+     ],
+     [
+      "我仍然很喜欢熊猫",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fifth",
+  "zh": "第五",
+  "syllables": [
+   "fifth"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Today is my fifth birthday.",
+    "zh": "今天是我第五个生日。",
+    "g": 1,
+    "cz": [
+     [
+      "今天是我",
+      0
+     ],
+     [
+      "第五个生日",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The fifth player kicked the winning goal.",
+    "zh": "第五名球员踢进了制胜一球。",
+    "g": 2,
+    "cz": [
+     [
+      "第五名球员",
+      1
+     ],
+     [
+      "踢进了",
+      3
+     ],
+     [
+      "制胜一球",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our team finished in fifth place, but we were happy anyway.",
+    "zh": "我们队得了第五名，但我们还是很开心。",
+    "g": 3,
+    "cz": [
+     [
+      "我们队",
+      0
+     ],
+     [
+      "得了第五名",
+      4
+     ],
+     [
+      "但我们还是很开心",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "twelfth",
+  "zh": "第十二",
+  "syllables": [
+   "twelfth"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "My birthday is on the twelfth.",
+    "zh": "我的生日在十二号。",
+    "g": 1,
+    "cz": [
+     [
+      "我的生日在",
+      0
+     ],
+     [
+      "十二号",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We live on the twelfth floor of this building.",
+    "zh": "我们住在这栋楼的第十二层。",
+    "g": 2,
+    "cz": [
+     [
+      "我们住在",
+      1
+     ],
+     [
+      "这栋楼的",
+      6
+     ],
+     [
+      "第十二层",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She ate the twelfth dumpling at the party and laughed happily.",
+    "zh": "她在聚会上吃了第十二个饺子，笑得很开心。",
+    "g": 3,
+    "cz": [
+     [
+      "她在聚会上吃了",
+      0
+     ],
+     [
+      "第十二个饺子",
+      3
+     ],
+     [
+      "笑得很开心",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "twentieth",
+  "zh": "第二十",
+  "syllables": [
+   "twen",
+   "ti",
+   "eth"
+  ],
+  "tones": [
+   4,
+   3,
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "This is my twentieth star.",
+    "zh": "这是我的第二十颗星星。",
+    "g": 1,
+    "cz": [
+     [
+      "这是我的",
+      0
+     ],
+     [
+      "第二十颗星星",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our school will celebrate its twentieth birthday next year.",
+    "zh": "我们学校明年庆祝它的第二十岁生日。",
+    "g": 2,
+    "cz": [
+     [
+      "我们学校",
+      0
+     ],
+     [
+      "明年",
+      7
+     ],
+     [
+      "庆祝",
+      3
+     ],
+     [
+      "它的第二十岁生日",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The runner finished in twentieth place, but she smiled at everyone cheering.",
+    "zh": "那个跑步的人得了第二十名，但她对每个欢呼的人微笑。",
+    "g": 3,
+    "cz": [
+     [
+      "那个跑步的人",
+      1
+     ],
+     [
+      "得了第二十名",
+      4
+     ],
+     [
+      "但她",
+      7
+     ],
+     [
+      "对每个欢呼的人微笑",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "thirtieth",
+  "zh": "第三十",
+  "syllables": [
+   "thir",
+   "ti",
+   "eth"
+  ],
+  "tones": [
+   4,
+   3,
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "This is my thirtieth jump.",
+    "zh": "这是我跳的第三十下。",
+    "g": 1,
+    "cz": [
+     [
+      "这是我跳的",
+      0
+     ],
+     [
+      "第三十下",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The library celebrates its thirtieth birthday this Saturday.",
+    "zh": "图书馆这周六庆祝它的第三十个生日。",
+    "g": 2,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "这周六",
+      6
+     ],
+     [
+      "庆祝",
+      2
+     ],
+     [
+      "它的第三十个生日",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our team won its thirtieth game of the season, and everyone cheered loudly.",
+    "zh": "我们队赢下了赛季的第三十场比赛，大家都大声欢呼。",
+    "g": 3,
+    "cz": [
+     [
+      "我们队",
+      0
+     ],
+     [
+      "赢下了",
+      2
+     ],
+     [
+      "赛季的第三十场比赛",
+      4
+     ],
+     [
+      "大家都大声欢呼",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "special",
+  "zh": "特殊的",
+  "syllables": [
+   "spe",
+   "cial"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Mom made a special cake.",
+    "zh": "妈妈做了一个特殊的蛋糕。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈做了",
+      1
+     ],
+     [
+      "特殊的蛋糕",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "It is a special day for our family.",
+    "zh": "对我们家来说这是特殊的一天。",
+    "g": 2,
+    "cz": [
+     [
+      "对我们家来说",
+      5
+     ],
+     [
+      "这是特殊的一天",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The panda got a special gift of fresh bamboo on its birthday.",
+    "zh": "熊猫过生日时收到了特殊的礼物，是新鲜竹子。",
+    "g": 3,
+    "cz": [
+     [
+      "熊猫过生日时",
+      9
+     ],
+     [
+      "收到了特殊的礼物",
+      4
+     ],
+     [
+      "是新鲜竹子",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fool",
+  "zh": "蠢人",
+  "syllables": [
+   "fool"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Don't be a fool.",
+    "zh": "别当蠢人。",
+    "g": 1,
+    "cz": [
+     [
+      "别当",
+      1
+     ],
+     [
+      "蠢人",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He felt like a fool in the funny hat.",
+    "zh": "戴着滑稽的帽子，他觉得自己像个蠢人。",
+    "g": 2,
+    "cz": [
+     [
+      "戴着滑稽的帽子",
+      6
+     ],
+     [
+      "他觉得自己像个蠢人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The clever rabbit tricked the fool into giving away his carrots.",
+    "zh": "聪明的兔子骗那个蠢人交出了他的胡萝卜。",
+    "g": 3,
+    "cz": [
+     [
+      "聪明的兔子",
+      2
+     ],
+     [
+      "骗那个蠢人",
+      5
+     ],
+     [
+      "交出了他的胡萝卜",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "kitten",
+  "zh": "小猫",
+  "syllables": [
+   "kit",
+   "ten"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "The kitten is so cute.",
+    "zh": "这只小猫真可爱。",
+    "g": 1,
+    "cz": [
+     [
+      "这只小猫",
+      1
+     ],
+     [
+      "真可爱",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Our new kitten likes to sleep in my hat.",
+    "zh": "我们家的新小猫喜欢睡在我的帽子里。",
+    "g": 2,
+    "cz": [
+     [
+      "我们家的新小猫",
+      2
+     ],
+     [
+      "喜欢睡在",
+      4
+     ],
+     [
+      "我的帽子里",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "That little kitten chased a red ball across the kitchen floor.",
+    "zh": "小猫追着一个红球跑过厨房地板。",
+    "g": 3,
+    "cz": [
+     [
+      "小猫",
+      2
+     ],
+     [
+      "追着一个红球",
+      4
+     ],
+     [
+      "跑过厨房地板",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "diary",
+  "zh": "日记",
+  "syllables": [
+   "di",
+   "a",
+   "ry"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "I write in my diary.",
+    "zh": "我写日记。",
+    "g": 1,
+    "cz": [
+     [
+      "我写",
+      1
+     ],
+     [
+      "日记",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She keeps a diary about her summer trip.",
+    "zh": "她用日记记录她的夏天旅行。",
+    "g": 2,
+    "cz": [
+     [
+      "她用日记记录",
+      3
+     ],
+     [
+      "她的夏天旅行",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Every night before bed, Lisa writes three lines in her diary.",
+    "zh": "每天睡前，丽莎都在日记里写三行字。",
+    "g": 3,
+    "cz": [
+     [
+      "每天睡前",
+      0
+     ],
+     [
+      "丽莎",
+      4
+     ],
+     [
+      "都在日记里写三行字",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "still",
+  "zh": "仍然",
+  "syllables": [
+   "still"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Look! The baby is still sleeping.",
+    "zh": "看！宝宝还在睡觉。",
+    "g": 1,
+    "cz": [
+     [
+      "宝宝",
+      2
+     ],
+     [
+      "还在睡觉",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My grandpa still runs every morning.",
+    "zh": "我爷爷仍然每天早上跑步。",
+    "g": 2,
+    "cz": [
+     [
+      "我爷爷",
+      0
+     ],
+     [
+      "仍然",
+      2
+     ],
+     [
+      "每天早上跑步",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The wind stopped, but the leaves still danced in the warm sunlight.",
+    "zh": "风停了，但树叶仍然在温暖的阳光里跳舞。",
+    "g": 3,
+    "cz": [
+     [
+      "风停了",
+      1
+     ],
+     [
+      "但树叶",
+      4
+     ],
+     [
+      "仍然在温暖的阳光里跳舞",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "noise",
+  "zh": "噪音",
+  "syllables": [
+   "noise"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "What is that noise?",
+    "zh": "那是什么噪音？",
+    "g": 1,
+    "cz": [
+     [
+      "那是什么",
+      1
+     ],
+     [
+      "噪音",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The loud noise woke up my baby sister.",
+    "zh": "巨大的噪音吵醒了我妹妹。",
+    "g": 2,
+    "cz": [
+     [
+      "巨大的噪音",
+      2
+     ],
+     [
+      "吵醒了我妹妹",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Please make less noise, because your dad is working in the next room.",
+    "zh": "请小点噪音，因为你爸爸在隔壁房间工作。",
+    "g": 3,
+    "cz": [
+     [
+      "请小点噪音",
+      3
+     ],
+     [
+      "因为你爸爸",
+      5
+     ],
+     [
+      "在隔壁房间工作",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fur",
+  "zh": "皮毛",
+  "syllables": [
+   "fur"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "My cat has soft fur.",
+    "zh": "我的猫有柔软的皮毛。",
+    "g": 1,
+    "cz": [
+     [
+      "我的猫有",
+      1
+     ],
+     [
+      "柔软的皮毛",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The puppy's fur is white and curly.",
+    "zh": "小狗的皮毛又白又卷。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗的皮毛",
+      2
+     ],
+     [
+      "又白又卷",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In winter, the fox grows thick fur to keep its body warm.",
+    "zh": "冬天，狐狸会长出厚厚的皮毛给身体保暖。",
+    "g": 3,
+    "cz": [
+     [
+      "冬天",
+      1
+     ],
+     [
+      "狐狸会长出",
+      3
+     ],
+     [
+      "厚厚的皮毛",
+      6
+     ],
+     [
+      "给身体保暖",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "open",
+  "zh": "开着的",
+  "syllables": [
+   "o",
+   "pen"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "The door is open.",
+    "zh": "门是开着的。",
+    "g": 1,
+    "cz": [
+     [
+      "门是",
+      1
+     ],
+     [
+      "开着的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This shop is open until nine at night.",
+    "zh": "这家商店晚上九点前都开着。",
+    "g": 2,
+    "cz": [
+     [
+      "这家商店",
+      1
+     ],
+     [
+      "晚上九点前",
+      4
+     ],
+     [
+      "都开着",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Leave the window open so the fresh air can come into the room.",
+    "zh": "让窗户开着，好让新鲜空气进到房间里。",
+    "g": 3,
+    "cz": [
+     [
+      "让窗户",
+      2
+     ],
+     [
+      "开着",
+      3
+     ],
+     [
+      "好让新鲜空气进到房间里",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "climbing",
+  "zh": "攀登",
+  "syllables": [
+   "climb",
+   "ing"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Look, he is climbing!",
+    "zh": "看，他在往上攀登！",
+    "g": 1,
+    "cz": [
+     [
+      "看，他",
+      1
+     ],
+     [
+      "在往上攀登",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The children are climbing the hill behind their school.",
+    "zh": "孩子们正在攀登学校后面的小山。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "正在攀登",
+      3
+     ],
+     [
+      "学校后面的小山",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "With strong arms and a brave heart, she kept climbing the tall mountain.",
+    "zh": "凭着有力的手臂和勇敢的心，她一直攀登那座高山。",
+    "g": 3,
+    "cz": [
+     [
+      "凭着有力的手臂和勇敢的心",
+      7
+     ],
+     [
+      "她一直攀登",
+      9
+     ],
+     [
+      "那座高山",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "each",
+  "zh": "每个",
+  "syllables": [
+   "each"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Give each child one apple.",
+    "zh": "每个孩子得到一个苹果。",
+    "g": 1,
+    "cz": [
+     [
+      "每个孩子",
+      1
+     ],
+     [
+      "得到一个苹果",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Wash your hands before you eat each meal.",
+    "zh": "吃每顿饭之前都要洗手。",
+    "g": 2,
+    "cz": [
+     [
+      "吃每顿饭之前",
+      6
+     ],
+     [
+      "都要洗手",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The teacher gave each student a sticker for their wonderful work.",
+    "zh": "老师给每个学生发了一枚贴纸，表扬他们出色的工作。",
+    "g": 3,
+    "cz": [
+     [
+      "老师给",
+      2
+     ],
+     [
+      "每个学生",
+      3
+     ],
+     [
+      "发了一枚贴纸",
+      5
+     ],
+     [
+      "表扬他们出色的工作",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "other",
+  "zh": "其他",
+  "syllables": [
+   "oth",
+   "er"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Where is my other shoe?",
+    "zh": "我另外那只鞋在哪儿？",
+    "g": 1,
+    "cz": [
+     [
+      "我另外那只鞋",
+      3
+     ],
+     [
+      "在哪儿",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Some kids like football, and other kids enjoy swimming.",
+    "zh": "有些孩子喜欢足球，另外一些孩子喜欢游泳。",
+    "g": 2,
+    "cz": [
+     [
+      "有些孩子喜欢足球",
+      2
+     ],
+     [
+      "另外一些孩子",
+      5
+     ],
+     [
+      "喜欢游泳",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "One hand claps, but it needs the other hand to make a happy sound.",
+    "zh": "一只手拍不响，它需要另外一只手才能发出快乐的声音。",
+    "g": 3,
+    "cz": [
+     [
+      "一只手拍不响",
+      1
+     ],
+     [
+      "它需要",
+      4
+     ],
+     [
+      "另外一只手",
+      7
+     ],
+     [
+      "才能发出快乐的声音",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "excited",
+  "zh": "兴奋的",
+  "syllables": [
+   "ex",
+   "ci",
+   "ted"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "I am so excited!",
+    "zh": "我太兴奋了！",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "太兴奋了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The kids got excited about the school trip.",
+    "zh": "孩子们对学校旅行感到兴奋。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "对学校旅行感到兴奋",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She was so excited that she jumped up when she saw the snow.",
+    "zh": "看到下雪，她兴奋得跳了起来。",
+    "g": 3,
+    "cz": [
+     [
+      "看到下雪",
+      9
+     ],
+     [
+      "她兴奋得跳了起来",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "like",
+  "zh": "像",
+  "syllables": [
+   "like"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "You look like Mom.",
+    "zh": "你长得像妈妈。",
+    "g": 1,
+    "cz": [
+     [
+      "你长得",
+      0
+     ],
+     [
+      "像",
+      2
+     ],
+     [
+      "妈妈",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He swims like a little fish in the pool.",
+    "zh": "他在泳池里游得像一条小鱼。",
+    "g": 2,
+    "cz": [
+     [
+      "他在泳池里游得",
+      2
+     ],
+     [
+      "像一条小鱼",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The clouds moved slowly across the sky like white sheep on a hill.",
+    "zh": "云朵慢慢飘过天空，像山坡上的白绵羊。",
+    "g": 3,
+    "cz": [
+     [
+      "云朵慢慢飘过天空",
+      5
+     ],
+     [
+      "像山坡上的白绵羊",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "keep",
+  "zh": "保持",
+  "syllables": [
+   "keep"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Please keep the room clean.",
+    "zh": "请保持房间干净。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "保持房间干净",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "You should keep your desk tidy every day.",
+    "zh": "你应该每天保持书桌整洁。",
+    "g": 2,
+    "cz": [
+     [
+      "你应该",
+      1
+     ],
+     [
+      "每天",
+      6
+     ],
+     [
+      "保持书桌整洁",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "If you keep practicing the piano, you will play beautiful songs one day.",
+    "zh": "如果你坚持练琴，总有一天你会弹出美丽的曲子。",
+    "g": 3,
+    "cz": [
+     [
+      "如果你坚持练琴",
+      2
+     ],
+     [
+      "总有一天",
+      10
+     ],
+     [
+      "你会弹出美丽的曲子",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bamboo",
+  "zh": "竹子",
+  "syllables": [
+   "bam",
+   "boo"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Pandas love to eat bamboo.",
+    "zh": "熊猫爱吃竹子。",
+    "g": 1,
+    "cz": [
+     [
+      "熊猫爱吃",
+      1
+     ],
+     [
+      "竹子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The tall bamboo grows fast near the river.",
+    "zh": "高高的竹子在河边长得很快。",
+    "g": 2,
+    "cz": [
+     [
+      "高高的竹子",
+      2
+     ],
+     [
+      "在河边长得很快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Every morning, the zoo keeps fresh bamboo ready for the hungry panda.",
+    "zh": "每天早上，动物园都为饥饿的熊猫备好新鲜竹子。",
+    "g": 3,
+    "cz": [
+     [
+      "每天早上",
+      0
+     ],
+     [
+      "动物园",
+      3
+     ],
+     [
+      "为饥饿的熊猫备好新鲜竹子",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "its",
+  "zh": "它的",
+  "syllables": [
+   "its"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "My dog wags its tail.",
+    "zh": "我的狗摇着它的尾巴。",
+    "g": 1,
+    "cz": [
+     [
+      "我的狗",
+      1
+     ],
+     [
+      "摇着它的尾巴",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A bird built its nest high in the tree.",
+    "zh": "鸟把它的巢筑在高高的树上。",
+    "g": 2,
+    "cz": [
+     [
+      "鸟把它的巢筑在",
+      3
+     ],
+     [
+      "高高的树上",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The little turtle pulled its head into its shell and went to sleep.",
+    "zh": "小乌龟把头缩进它的壳里，然后睡觉了。",
+    "g": 3,
+    "cz": [
+     [
+      "小乌龟",
+      2
+     ],
+     [
+      "把头缩进它的壳里",
+      4
+     ],
+     [
+      "然后睡觉了",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "anything",
+  "zh": "任何事物",
+  "syllables": [
+   "an",
+   "y",
+   "thing"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Is there anything new?",
+    "zh": "有什么新东西吗？",
+    "g": 1,
+    "cz": [
+     [
+      "有",
+      0
+     ],
+     [
+      "什么新东西吗",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "You can ask me anything about the stars.",
+    "zh": "关于星星的事，你可以问我任何东西。",
+    "g": 2,
+    "cz": [
+     [
+      "关于星星的事",
+      5
+     ],
+     [
+      "你可以问我",
+      2
+     ],
+     [
+      "任何东西",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the magic shop, anything you draw can become a real toy.",
+    "zh": "在魔法商店里，你画的任何东西都能变成真的玩具。",
+    "g": 3,
+    "cz": [
+     [
+      "在魔法商店里",
+      3
+     ],
+     [
+      "你画的",
+      5
+     ],
+     [
+      "任何东西都能变成真的玩具",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "else",
+  "zh": "另外",
+  "syllables": [
+   "else"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Who else wants cake?",
+    "zh": "还有谁想要蛋糕？",
+    "g": 1,
+    "cz": [
+     [
+      "还有谁",
+      1
+     ],
+     [
+      "想要蛋糕",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Would you like anything else for your picnic?",
+    "zh": "你的野餐还需要别的东西吗？",
+    "g": 2,
+    "cz": [
+     [
+      "你的野餐",
+      5
+     ],
+     [
+      "还需要别的东西吗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Nobody else knew the answer, so Mia raised her hand slowly.",
+    "zh": "没有别人知道答案，所以米娅慢慢举起了手。",
+    "g": 3,
+    "cz": [
+     [
+      "没有别人",
+      1
+     ],
+     [
+      "知道答案",
+      3
+     ],
+     [
+      "所以米娅慢慢举起了手",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "exhibition",
+  "zh": "展览",
+  "syllables": [
+   "ex",
+   "hi",
+   "bi",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "We saw a robot exhibition.",
+    "zh": "我们看了一个机器人展览。",
+    "g": 1,
+    "cz": [
+     [
+      "我们看了",
+      1
+     ],
+     [
+      "一个机器人展览",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The art exhibition opens at ten this morning.",
+    "zh": "美术展览今天上午十点开幕。",
+    "g": 2,
+    "cz": [
+     [
+      "美术展览",
+      2
+     ],
+     [
+      "今天上午十点开幕",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My drawing of the blue whale won a prize at the school exhibition.",
+    "zh": "我画的蓝鲸在学校展览上得了奖。",
+    "g": 3,
+    "cz": [
+     [
+      "我画的蓝鲸",
+      5
+     ],
+     [
+      "在学校展览上得了奖",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "say",
+  "zh": "说",
+  "syllables": [
+   "say"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "What did you say?",
+    "zh": "你说什么了？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      2
+     ],
+     [
+      "说什么了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma always says kind words to everyone.",
+    "zh": "奶奶总是对每个人说友善的话。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶总是",
+      1
+     ],
+     [
+      "对每个人",
+      5
+     ],
+     [
+      "说友善的话",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The parrot can say hello and goodbye in a very funny voice.",
+    "zh": "这只鹦鹉能用滑稽的声音说你好和再见。",
+    "g": 3,
+    "cz": [
+     [
+      "这只鹦鹉",
+      1
+     ],
+     [
+      "能用滑稽的声音",
+      7
+     ],
+     [
+      "说你好和再见",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sushi",
+  "zh": "寿司",
+  "syllables": [
+   "su",
+   "shi"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "I love eating sushi.",
+    "zh": "我爱吃寿司。",
+    "g": 1,
+    "cz": [
+     [
+      "我爱吃",
+      1
+     ],
+     [
+      "寿司",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa makes sushi with rice and fresh fish.",
+    "zh": "爷爷用米饭和新鲜的鱼做寿司。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      1
+     ],
+     [
+      "用米饭和新鲜的鱼",
+      3
+     ],
+     [
+      "做寿司",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "At the party, the children tried sushi for the very first time.",
+    "zh": "聚会上，孩子们第一次尝试了寿司。",
+    "g": 3,
+    "cz": [
+     [
+      "聚会上",
+      2
+     ],
+     [
+      "孩子们",
+      4
+     ],
+     [
+      "第一次尝试了寿司",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "teach",
+  "zh": "教",
+  "syllables": [
+   "teach"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Can you teach me?",
+    "zh": "你能教我吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "能教我吗",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom will teach me how to cook rice.",
+    "zh": "妈妈会教我怎么做米饭。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈会教我",
+      2
+     ],
+     [
+      "怎么做米饭",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The older students teach the younger ones how to read easy books.",
+    "zh": "高年级的学生教小孩子读简单的书。",
+    "g": 3,
+    "cz": [
+     [
+      "高年级的学生",
+      2
+     ],
+     [
+      "教小孩子",
+      3
+     ],
+     [
+      "读简单的书",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sure",
+  "zh": "当然",
+  "syllables": [
+   "sure"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "I am sure about that.",
+    "zh": "我确信那件事。",
+    "g": 1,
+    "cz": [
+     [
+      "我确信",
+      2
+     ],
+     [
+      "那件事",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Lily is sure that the test will be easy.",
+    "zh": "莉莉确信这次测验会很简单。",
+    "g": 2,
+    "cz": [
+     [
+      "莉莉确信",
+      2
+     ],
+     [
+      "这次测验会很简单",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Are you sure the little door is big enough for our big dog?",
+    "zh": "你确定小门对我们的狗来说够大吗？",
+    "g": 3,
+    "cz": [
+     [
+      "你确定",
+      2
+     ],
+     [
+      "小门对我们的狗来说够大吗",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "science",
+  "zh": "科学",
+  "syllables": [
+   "sci",
+   "ence"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "I like science class.",
+    "zh": "我喜欢科学课。",
+    "g": 1,
+    "cz": [
+     [
+      "我喜欢",
+      1
+     ],
+     [
+      "科学课",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We do a fun science experiment every Friday.",
+    "zh": "我们每周五做一个有趣的科学实验。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      1
+     ],
+     [
+      "每周五",
+      6
+     ],
+     [
+      "做一个有趣的科学实验",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The science museum shows us how big dinosaurs lived long ago.",
+    "zh": "科学博物馆向我们展示巨大的恐龙很久以前是怎么生活的。",
+    "g": 3,
+    "cz": [
+     [
+      "科学博物馆",
+      1
+     ],
+     [
+      "向我们展示",
+      4
+     ],
+     [
+      "巨大的恐龙很久以前是怎么生活的",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "museum",
+  "zh": "博物馆",
+  "syllables": [
+   "mu",
+   "se",
+   "um"
+  ],
+  "tones": [
+   3,
+   2,
+   4
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "The museum is free today.",
+    "zh": "博物馆今天免费。",
+    "g": 1,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "今天免费",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We saw old ships inside the big museum.",
+    "zh": "我们在大博物馆里看到了古老的船。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "在大博物馆里看到了古老的船",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our class will visit the dinosaur museum next Monday morning together.",
+    "zh": "我们班下周一早上要一起参观恐龙博物馆。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班",
+      0
+     ],
+     [
+      "下周一早上",
+      8
+     ],
+     [
+      "要一起参观",
+      3
+     ],
+     [
+      "恐龙博物馆",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bookstore",
+  "zh": "书店",
+  "syllables": [
+   "book",
+   "store"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "The bookstore is over there.",
+    "zh": "书店在那边。",
+    "g": 1,
+    "cz": [
+     [
+      "书店",
+      1
+     ],
+     [
+      "在那边",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "She buys funny comic books at the bookstore.",
+    "zh": "她在书店买滑稽的漫画书。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "在书店买",
+      7
+     ],
+     [
+      "滑稽的漫画书",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We spent the whole afternoon reading storybooks quietly in the bookstore.",
+    "zh": "我们在书店安静地读了一下午故事书。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "在书店安静地读了一下午故事书",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cinema",
+  "zh": "电影院",
+  "syllables": [
+   "cin",
+   "e",
+   "ma"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Let's go to the cinema.",
+    "zh": "我们去看电影吧。",
+    "g": 1,
+    "cz": [
+     [
+      "我们去看",
+      1
+     ],
+     [
+      "电影吧",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The new cinema has very big and soft seats.",
+    "zh": "新电影院有又大又软的座位。",
+    "g": 2,
+    "cz": [
+     [
+      "新电影院",
+      2
+     ],
+     [
+      "有又大又软的座位",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "After dinner, the whole family walked to the cinema near the park.",
+    "zh": "晚饭后，全家人步行去了公园附近的电影院。",
+    "g": 3,
+    "cz": [
+     [
+      "晚饭后",
+      1
+     ],
+     [
+      "全家人",
+      4
+     ],
+     [
+      "步行去了",
+      5
+     ],
+     [
+      "公园附近的电影院",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hospital",
+  "zh": "医院",
+  "syllables": [
+   "hos",
+   "pi",
+   "tal"
+  ],
+  "tones": [
+   3,
+   2,
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "My aunt works in a hospital.",
+    "zh": "我姑姑在医院工作。",
+    "g": 1,
+    "cz": [
+     [
+      "我姑姑",
+      1
+     ],
+     [
+      "在医院工作",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The hospital is next to the big park.",
+    "zh": "医院在大公园旁边。",
+    "g": 2,
+    "cz": [
+     [
+      "医院",
+      1
+     ],
+     [
+      "在大公园旁边",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "When Ben broke his arm, an ambulance took him to the hospital quickly.",
+    "zh": "本摔断胳膊时，救护车迅速把他送到了医院。",
+    "g": 3,
+    "cz": [
+     [
+      "本摔断胳膊时",
+      2
+     ],
+     [
+      "救护车",
+      6
+     ],
+     [
+      "迅速把他送到了医院",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crossing",
+  "zh": "十字路口",
+  "syllables": [
+   "cross",
+   "ing"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Please stop at the crossing.",
+    "zh": "请在十字路口停下来。",
+    "g": 1,
+    "cz": [
+     [
+      "请在十字路口",
+      4
+     ],
+     [
+      "停下来",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "There are traffic lights at every crossing.",
+    "zh": "每个十字路口都有红绿灯。",
+    "g": 2,
+    "cz": [
+     [
+      "每个十字路口",
+      6
+     ],
+     [
+      "都有红绿灯",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Wait for the green light before you walk across the busy crossing.",
+    "zh": "过繁忙的十字路口前，要等绿灯。",
+    "g": 3,
+    "cz": [
+     [
+      "过繁忙的十字路口前",
+      11
+     ],
+     [
+      "要等绿灯",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "left",
+  "zh": "左边",
+  "syllables": [
+   "left"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Turn left here, please.",
+    "zh": "请在这里左转。",
+    "g": 1,
+    "cz": [
+     [
+      "请在这里",
+      2
+     ],
+     [
+      "左转",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The bakery is on the left of the bank.",
+    "zh": "面包店在银行的左边。",
+    "g": 2,
+    "cz": [
+     [
+      "面包店",
+      1
+     ],
+     [
+      "在银行的左边",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Look both ways first, then step out with your left foot.",
+    "zh": "先两边看看，再迈出你的左脚。",
+    "g": 3,
+    "cz": [
+     [
+      "先两边看看",
+      3
+     ],
+     [
+      "再迈出",
+      5
+     ],
+     [
+      "你的左脚",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "taxi",
+  "zh": "出租车",
+  "syllables": [
+   "tax",
+   "i"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Here comes our taxi!",
+    "zh": "我们的出租车来了！",
+    "g": 1,
+    "cz": [
+     [
+      "我们的",
+      2
+     ],
+     [
+      "出租车来了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We took a taxi to the train station.",
+    "zh": "我们坐出租车去了火车站。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "坐出租车去了",
+      3
+     ],
+     [
+      "火车站",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The yellow taxi stopped, and the driver helped us with our heavy bags.",
+    "zh": "黄色出租车停了下来，司机帮我们搬沉重的行李。",
+    "g": 3,
+    "cz": [
+     [
+      "黄色出租车",
+      2
+     ],
+     [
+      "停了下来",
+      3
+     ],
+     [
+      "司机",
+      6
+     ],
+     [
+      "帮我们搬沉重的行李",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ship",
+  "zh": "船",
+  "syllables": [
+   "ship"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "That big ship sails to Hainan.",
+    "zh": "那艘大船开往海南。",
+    "g": 1,
+    "cz": [
+     [
+      "那艘大船",
+      2
+     ],
+     [
+      "开往海南",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A huge ship carries cars across the sea.",
+    "zh": "巨大的船载着汽车横渡大海。",
+    "g": 2,
+    "cz": [
+     [
+      "巨大的船",
+      2
+     ],
+     [
+      "载着汽车",
+      3
+     ],
+     [
+      "横渡大海",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The passengers waved from the ship as it left the quiet harbor.",
+    "zh": "船驶离宁静的港口时，乘客们在船上挥手。",
+    "g": 3,
+    "cz": [
+     [
+      "船驶离",
+      5
+     ],
+     [
+      "宁静的港口时",
+      10
+     ],
+     [
+      "乘客们在船上挥手",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "subway",
+  "zh": "地铁",
+  "syllables": [
+   "sub",
+   "way"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "We ride the subway.",
+    "zh": "我们坐地铁。",
+    "g": 1,
+    "cz": [
+     [
+      "我们坐",
+      1
+     ],
+     [
+      "地铁",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In the city, the subway is very fast.",
+    "zh": "在城市里，地铁非常快。",
+    "g": 2,
+    "cz": [
+     [
+      "在城市里",
+      4
+     ],
+     [
+      "地铁非常快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "During rush hour, the subway cars are full of people going to work.",
+    "zh": "高峰时段，地铁车厢里挤满了去上班的人。",
+    "g": 3,
+    "cz": [
+     [
+      "高峰时段",
+      2
+     ],
+     [
+      "地铁车厢里挤满了",
+      4
+     ],
+     [
+      "去上班的人",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "down",
+  "zh": "减少",
+  "syllables": [
+   "down"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "The sun goes down.",
+    "zh": "太阳落下去了。",
+    "g": 1,
+    "cz": [
+     [
+      "太阳",
+      1
+     ],
+     [
+      "落下去了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Apple prices went down this week.",
+    "zh": "苹果的价格这周降下来了。",
+    "g": 2,
+    "cz": [
+     [
+      "苹果的价格",
+      2
+     ],
+     [
+      "这周降下来了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Please slow down at the corner, because children are playing there.",
+    "zh": "请在拐角处减速慢行，因为孩子们在那儿玩。",
+    "g": 3,
+    "cz": [
+     [
+      "请在拐角处减速慢行",
+      2
+     ],
+     [
+      "因为孩子们在那儿玩",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "stop",
+  "zh": "停下",
+  "syllables": [
+   "stop"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "The bus stops here.",
+    "zh": "公共汽车在这儿停下。",
+    "g": 1,
+    "cz": [
+     [
+      "公共汽车",
+      1
+     ],
+     [
+      "在这儿停下",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Cars must stop when the light is red.",
+    "zh": "红灯亮时汽车必须停下。",
+    "g": 2,
+    "cz": [
+     [
+      "红灯亮时",
+      4
+     ],
+     [
+      "汽车必须停下",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The rain finally stopped, so we could continue our picnic in the park.",
+    "zh": "雨终于停了，我们可以继续在公园里野餐。",
+    "g": 3,
+    "cz": [
+     [
+      "雨终于停了",
+      3
+     ],
+     [
+      "我们可以继续在公园里野餐",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "early",
+  "zh": "早到的",
+  "syllables": [
+   "ear",
+   "ly"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "I wake up early.",
+    "zh": "我起床很早。",
+    "g": 1,
+    "cz": [
+     [
+      "我起床",
+      1
+     ],
+     [
+      "很早",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The early bird catches the worm.",
+    "zh": "早起的鸟儿有虫吃。",
+    "g": 2,
+    "cz": [
+     [
+      "早起的",
+      1
+     ],
+     [
+      "鸟儿有虫吃",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We arrived at the station twenty minutes early, so we drank hot tea.",
+    "zh": "我们提前二十分钟到了车站，所以喝了热茶。",
+    "g": 3,
+    "cz": [
+     [
+      "我们提前二十分钟到了车站",
+      7
+     ],
+     [
+      "所以喝了热茶",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "helmet",
+  "zh": "头盔",
+  "syllables": [
+   "hel",
+   "met"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Please wear your helmet.",
+    "zh": "请戴上你的头盔。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "戴上你的头盔",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A good helmet keeps your head safe.",
+    "zh": "好头盔能保护你的头部安全。",
+    "g": 2,
+    "cz": [
+     [
+      "好头盔",
+      2
+     ],
+     [
+      "能保护你的头部安全",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Before riding his bike, Tom always puts on his red helmet carefully.",
+    "zh": "骑车之前，汤姆总是仔细地戴上他的红色头盔。",
+    "g": 3,
+    "cz": [
+     [
+      "骑车之前",
+      2
+     ],
+     [
+      "汤姆",
+      4
+     ],
+     [
+      "总是仔细地",
+      5
+     ],
+     [
+      "戴上他的红色头盔",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "must",
+  "zh": "必须",
+  "syllables": [
+   "must"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "You must try this.",
+    "zh": "你必须试试这个。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "必须试试这个",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We must wash our hands before dinner.",
+    "zh": "晚饭前我们必须洗手。",
+    "g": 2,
+    "cz": [
+     [
+      "晚饭前",
+      4
+     ],
+     [
+      "我们必须洗手",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "To keep the library quiet, you must speak in a small voice.",
+    "zh": "为了保持图书馆安静，你必须小声说话。",
+    "g": 3,
+    "cz": [
+     [
+      "为了保持图书馆安静",
+      2
+     ],
+     [
+      "你必须小声说话",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wear",
+  "zh": "戴",
+  "syllables": [
+   "wear"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "I wear glasses at school.",
+    "zh": "我在学校戴着眼镜。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "在学校戴着眼镜",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "People wear warm coats in cold winter.",
+    "zh": "寒冷的冬天人们穿着保暖的外套。",
+    "g": 2,
+    "cz": [
+     [
+      "寒冷的冬天",
+      4
+     ],
+     [
+      "人们穿着保暖的外套",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "All the players wear the same blue shirts when they play big games.",
+    "zh": "打大赛时，所有球员都穿同样的蓝色球衣。",
+    "g": 3,
+    "cz": [
+     [
+      "打大赛时",
+      9
+     ],
+     [
+      "所有球员",
+      2
+     ],
+     [
+      "都穿同样的蓝色球衣",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "traffic",
+  "zh": "交通",
+  "syllables": [
+   "traf",
+   "fic"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "The traffic is heavy.",
+    "zh": "交通很拥挤。",
+    "g": 1,
+    "cz": [
+     [
+      "交通",
+      1
+     ],
+     [
+      "很拥挤",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We were late because of the morning traffic.",
+    "zh": "因为早上的交通，我们迟到了。",
+    "g": 2,
+    "cz": [
+     [
+      "因为早上的交通",
+      7
+     ],
+     [
+      "我们迟到了",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The police officer helps the traffic move safely through the busy street.",
+    "zh": "警察帮助交通安全地通过繁忙的街道。",
+    "g": 3,
+    "cz": [
+     [
+      "警察",
+      1
+     ],
+     [
+      "帮助交通",
+      5
+     ],
+     [
+      "安全地通过繁忙的街道",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sled",
+  "zh": "雪橇",
+  "syllables": [
+   "sled"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "The red sled is fast.",
+    "zh": "红雪橇跑得快。",
+    "g": 1,
+    "cz": [
+     [
+      "红雪橇",
+      2
+     ],
+     [
+      "跑得快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Children ride a sled down the snowy hill.",
+    "zh": "孩子们乘雪橇从积雪的山上滑下来。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      0
+     ],
+     [
+      "乘雪橇",
+      3
+     ],
+     [
+      "从积雪的山上滑下来",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The dogs pulled the wooden sled across the white, quiet field.",
+    "zh": "狗拉着木雪橇穿过白色宁静的田野。",
+    "g": 3,
+    "cz": [
+     [
+      "狗拉着",
+      2
+     ],
+     [
+      "木雪橇",
+      5
+     ],
+     [
+      "穿过白色宁静的田野",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ferry",
+  "zh": "轮渡",
+  "syllables": [
+   "fer",
+   "ry"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "The ferry comes at nine.",
+    "zh": "轮渡九点来。",
+    "g": 1,
+    "cz": [
+     [
+      "轮渡",
+      1
+     ],
+     [
+      "九点来",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We take the ferry across the wide river.",
+    "zh": "我们乘轮渡过宽阔的河。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "乘轮渡",
+      3
+     ],
+     [
+      "过宽阔的河",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every morning, workers ride the small ferry to the island for their jobs.",
+    "zh": "每天早上，工人们乘小轮渡去岛上上班。",
+    "g": 3,
+    "cz": [
+     [
+      "每天早上",
+      0
+     ],
+     [
+      "工人们",
+      2
+     ],
+     [
+      "乘小轮渡去岛上上班",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "film",
+  "zh": "电影",
+  "syllables": [
+   "film"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "This film is funny.",
+    "zh": "这部电影很滑稽。",
+    "g": 1,
+    "cz": [
+     [
+      "这部电影",
+      1
+     ],
+     [
+      "很滑稽",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We watched a film about wild animals last night.",
+    "zh": "昨晚我们看了一部关于野生动物的电影。",
+    "g": 2,
+    "cz": [
+     [
+      "昨晚我们看了一部",
+      4
+     ],
+     [
+      "关于野生动物的电影",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The famous film star signed her name on the young fan's notebook.",
+    "zh": "那位电影明星在小影迷的笔记本上签了名。",
+    "g": 3,
+    "cz": [
+     [
+      "那位电影明星",
+      2
+     ],
+     [
+      "在小影迷的笔记本上签了名",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "supermarket",
+  "zh": "超市",
+  "syllables": [
+   "su",
+   "per",
+   "mar",
+   "ket"
+  ],
+  "tones": [
+   3,
+   2,
+   4,
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Mom shops at the supermarket.",
+    "zh": "妈妈在超市购物。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "在超市购物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The big supermarket sells fruit, milk and bread.",
+    "zh": "大超市卖水果、牛奶和面包。",
+    "g": 2,
+    "cz": [
+     [
+      "大超市",
+      2
+     ],
+     [
+      "卖水果、牛奶和面包",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We made a long list before going to the crowded supermarket on Saturday.",
+    "zh": "周六去拥挤的超市之前，我们列了一个长长的清单。",
+    "g": 3,
+    "cz": [
+     [
+      "周六去拥挤的超市之前",
+      10
+     ],
+     [
+      "我们列了一个长长的清单",
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "evening",
+  "zh": "晚上",
+  "syllables": [
+   "eve",
+   "ning"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 1,
+  "sents": [
+   {
+    "t": "Good evening, my dear Grandpa!",
+    "zh": "爷爷，晚上好！",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷，",
+      2
+     ],
+     [
+      "晚上好",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The family reads books together every evening.",
+    "zh": "一家人每天晚上一起读书。",
+    "g": 2,
+    "cz": [
+     [
+      "一家人",
+      1
+     ],
+     [
+      "每天晚上一起读书",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In the cool evening, fireflies light up the quiet garden like tiny stars.",
+    "zh": "在凉爽的晚上，萤火虫像小星星一样点亮安静的花园。",
+    "g": 3,
+    "cz": [
+     [
+      "在凉爽的晚上",
+      3
+     ],
+     [
+      "萤火虫",
+      4
+     ],
+     [
+      "像小星星一样点亮安静的花园",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]

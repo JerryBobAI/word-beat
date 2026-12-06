@@ -1,0 +1,122 @@
+[
+  {
+    "word": "us",
+    "zh": "我们",
+    "syllables": ["us"],
+    "tones": [3],
+    "lv": 1,
+    "sents": [
+      { "t": "Come and sit with us.", "zh": "过来和我们坐在一起。", "g": 1, "cz": [["过来", 0], ["和", 1], ["我们坐在一起", 4]] },
+      { "t": "My friends often play with us after school.", "zh": "我的朋友们放学后经常和我们玩。", "g": 2, "cz": [["我的朋友们", 0], ["放学后", 6], ["经常", 2], ["和我们玩", 5]] },
+      { "t": "When the weather is nice, our teacher takes us to the park.", "zh": "天气好的时候，我们老师带我们去公园。", "g": 3, "cz": [["天气好的时候", 0], ["我们老师", 5], ["带", 7], ["我们去公园", 8]] }
+    ]
+  },
+  {
+    "word": "old",
+    "zh": "老的",
+    "syllables": ["old"],
+    "tones": [2],
+    "lv": 1,
+    "sents": [
+      { "t": "My grandpa is very old.", "zh": "我的爷爷年纪很大。", "g": 1, "cz": [["我的爷爷", 0], ["年纪很大", 4]] },
+      { "t": "That old tree is taller than our house.", "zh": "那棵老树比我们的房子还高。", "g": 2, "cz": [["那棵老树", 1], ["比我们的房子还高", 5]] },
+      { "t": "This old photo shows my grandma when she was a young girl.", "zh": "这张老照片展示了奶奶年轻时的模样。", "g": 3, "cz": [["这张", 0], ["老照片", 1], ["展示了奶奶年轻时的模样", 3]] }
+    ]
+  },
+  {
+    "word": "young",
+    "zh": "年轻的",
+    "syllables": ["young"],
+    "tones": [1],
+    "lv": 1,
+    "sents": [
+      { "t": "The young nurse is kind.", "zh": "那位年轻护士很体贴。", "g": 1, "cz": [["那位年轻护士", 1], ["很体贴", 3]] },
+      { "t": "Our young cousin learns to swim every summer.", "zh": "我们年轻的表哥每年夏天学游泳。", "g": 2, "cz": [["我们年轻的表哥", 1], ["每年夏天", 6], ["学游泳", 4]] },
+      { "t": "The young panda likes to play in the bamboo forest all day.", "zh": "那只年幼的熊猫整天喜欢在竹林里玩。", "g": 3, "cz": [["那只年幼的熊猫", 1], ["整天", 10], ["喜欢在竹林里玩", 4]] }
+    ]
+  },
+  {
+    "word": "kind",
+    "zh": "体贴的",
+    "syllables": ["kind"],
+    "tones": [4],
+    "lv": 1,
+    "sents": [
+      { "t": "She is kind to everyone.", "zh": "她对每个人都很体贴。", "g": 1, "cz": [["她", 0], ["对每个人", 3], ["都很体贴", 2]] },
+      { "t": "A kind boy helped me find my bag.", "zh": "一位体贴的男孩帮我找到了书包。", "g": 2, "cz": [["一位体贴的男孩", 1], ["帮我找到了书包", 3]] },
+      { "t": "It was kind of you to share your umbrella with me in the rain.", "zh": "下雨时你把伞分享给我，真体贴。", "g": 3, "cz": [["下雨时", 11], ["你把伞分享给我", 4], ["真体贴", 2]] }
+    ]
+  },
+  {
+    "word": "strict",
+    "zh": "严厉的",
+    "syllables": ["strict"],
+    "tones": [5],
+    "lv": 1,
+    "sents": [
+      { "t": "Dad is strict but nice.", "zh": "爸爸很严厉，但人很好。", "g": 1, "cz": [["爸爸", 0], ["很严厉", 2], ["但人很好", 3]] },
+      { "t": "Our strict teacher wants us to work hard.", "zh": "我们严厉的老师希望我们努力学习。", "g": 2, "cz": [["我们严厉的老师", 1], ["希望", 3], ["我们努力学习", 4]] },
+      { "t": "My swimming coach is strict about rules, so everyone arrives on time.", "zh": "我的游泳教练对规则很严厉，所以大家都很准时。", "g": 3, "cz": [["我的游泳教练", 2], ["对规则很严厉", 4], ["所以", 7], ["大家都很准时", 8]] }
+    ]
+  },
+  {
+    "word": "helpful",
+    "zh": "乐于助人的",
+    "syllables": ["help", "ful"],
+    "tones": [4, 1],
+    "lv": 1,
+    "sents": [
+      { "t": "Tom is a helpful boy.", "zh": "汤姆是个乐于助人的男孩。", "g": 1, "cz": [["汤姆", 0], ["是个乐于助人的男孩", 3]] },
+      { "t": "Helpful students carry books for the teacher.", "zh": "乐于助人的学生帮老师搬书。", "g": 2, "cz": [["乐于助人的学生", 0], ["帮老师搬书", 2]] },
+      { "t": "The librarian is very helpful and shows me where the story books are.", "zh": "图书管理员非常乐于助人，告诉我故事书在哪里。", "g": 3, "cz": [["图书管理员", 1], ["非常乐于助人", 4], ["告诉我", 6], ["故事书在哪里", 8]] }
+    ]
+  },
+  {
+    "word": "clever",
+    "zh": "聪明的",
+    "syllables": ["cle", "ver"],
+    "tones": [2, 3],
+    "lv": 1,
+    "sents": [
+      { "t": "What a clever answer!", "zh": "多聪明的回答！", "g": 1, "cz": [["多聪明的回答", 2]] },
+      { "t": "A clever fox wants to eat the grapes.", "zh": "一只聪明的狐狸想吃葡萄。", "g": 2, "cz": [["一只聪明的狐狸", 1], ["想吃", 3], ["葡萄", 6]] },
+      { "t": "My clever little sister can count to one hundred and read short stories.", "zh": "我聪明的小妹妹能数到一百，还会读小故事。", "g": 3, "cz": [["我聪明的小妹妹", 1], ["能数到一百", 4], ["还会读小故事", 10]] }
+    ]
+  },
+  {
+    "word": "shy",
+    "zh": "羞怯的",
+    "syllables": ["shy"],
+    "tones": [2],
+    "lv": 1,
+    "sents": [
+      { "t": "Don't be shy, say hello.", "zh": "别害羞，打个招呼吧。", "g": 1, "cz": [["别害羞", 2], ["打个招呼吧", 3]] },
+      { "t": "The shy girl smiles but does not talk much.", "zh": "那个羞怯的女孩会微笑，但话不多。", "g": 2, "cz": [["那个羞怯的女孩", 1], ["会微笑", 3], ["但话不多", 5]] },
+      { "t": "At first my new classmate was shy, but now she plays with everyone.", "zh": "起初我的新同学很害羞，现在她和大家都玩得来。", "g": 3, "cz": [["起初", 0], ["我的新同学", 2], ["很害羞", 6], ["现在", 8], ["她和大家都玩得来", 9]] }
+    ]
+  },
+  {
+    "word": "know",
+    "zh": "知道",
+    "syllables": ["know"],
+    "tones": [1],
+    "lv": 1,
+    "sents": [
+      { "t": "I know that song.", "zh": "我知道那首歌。", "g": 1, "cz": [["我", 0], ["知道", 1], ["那首歌", 3]] },
+      { "t": "Do you know the way to the zoo?", "zh": "你知道去动物园的路吗？", "g": 2, "cz": [["你", 1], ["知道", 2], ["去动物园的路吗", 4]] },
+      { "t": "Good readers look at pictures to help them know what happens next.", "zh": "会阅读的人看图画来帮助自己知道接下来发生什么。", "g": 3, "cz": [["会阅读的人", 1], ["看图画", 2], ["来帮助自己", 6], ["知道", 8], ["接下来发生什么", 9]] }
+    ]
+  },
+  {
+    "word": "our",
+    "zh": "我们的",
+    "syllables": ["our"],
+    "tones": [2],
+    "lv": 1,
+    "sents": [
+      { "t": "This is our classroom.", "zh": "这是我们的教室。", "g": 1, "cz": [["这是", 0], ["我们的教室", 2]] },
+      { "t": "Our school has a big library and two playgrounds.", "zh": "我们的学校有一个大图书馆和两个操场。", "g": 2, "cz": [["我们的学校", 2], ["有一个大图书馆", 3], ["和", 6], ["两个操场", 7]] },
+      { "t": "Every spring our family cleans the house together and opens all the windows.", "zh": "每年春天我们全家一起打扫房子，打开所有的窗。", "g": 3, "cz": [["每年春天", 1], ["我们全家", 2], ["一起打扫房子", 4], ["打开所有的窗", 8]] }
+    ]
+  }
+]

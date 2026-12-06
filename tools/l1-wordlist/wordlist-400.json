@@ -1,0 +1,3388 @@
+{
+ "meta": {
+  "source": "PEP 人教小学 8 册(3上-6下) · 教材学习顺序排序 · 去重现有120词(100内置+20试产)",
+  "generated": "2026-12-06",
+  "dropped": {
+   "phrase": [
+    "pencil box",
+    "teacher's desk",
+    "maths book",
+    "english book",
+    "chinese book",
+    "so much",
+    "living room",
+    "help yourself",
+    "baby brother",
+    "football player",
+    "first floor",
+    "second floor",
+    "teacher's office",
+    "computer room",
+    "art room",
+    "music room",
+    "next to",
+    "english class",
+    "music class",
+    "pe class",
+    "get up",
+    "go to school",
+    "go home",
+    "go to bed",
+    "hurry up",
+    "come on",
+    "just a minute",
+    "be careful",
+    "new york",
+    "how about...",
+    "green beans",
+    "try on",
+    "of course",
+    "how much",
+    "hard-working",
+    "wash my clothes",
+    "watch tv",
+    "do homework",
+    "read books",
+    "play football",
+    "play sports",
+    "ice cream",
+    "sing english songs",
+    "play the pipa",
+    "kung fu",
+    "do kung fu",
+    "draw cartoons",
+    "play basketball",
+    "ping-pong",
+    "play ping-pong",
+    "speak english",
+    "no problem",
+    "water bottle",
+    "in front of",
+    "lots of",
+    "go boating",
+    "eat breakfast",
+    "have...class",
+    "do morning exercise",
+    "eat dinner",
+    "clean my room",
+    "go for a walk",
+    "go shopping",
+    "take a dancing class",
+    "go swimming",
+    "go on a picnic",
+    "pick apples",
+    "make a snowman",
+    "go swimming.",
+    "good job",
+    "a few",
+    "sports meet",
+    "the great wall",
+    "national day",
+    "look for",
+    "twenty-first",
+    "twenty-third",
+    "each other",
+    "doing morning exercises",
+    "having...class",
+    "eating lunch",
+    "reading a book",
+    "listening to music",
+    "keep to the right",
+    "keep your desk clean",
+    "talk quietly",
+    "take turns",
+    "have a look",
+    "post office",
+    "on foot",
+    "slow down",
+    "pay attention to",
+    "traffic lights",
+    "papa westray",
+    "see a film",
+    "take a trip",
+    "next week",
+    "comic book",
+    "word book",
+    "post card",
+    "mid-autumn festival",
+    "get together",
+    "pen pal",
+    "police officer",
+    "head teacher",
+    "see a doctor",
+    "take a deep breath",
+    "count to ten",
+    "had a cold",
+    "went camping",
+    "went fishing",
+    "took pictures",
+    "labour day",
+    "dining hall",
+    "go cycling",
+    "ice-skate",
+    "look up"
+   ],
+   "abbrev": [
+    "uk",
+    "usa",
+    "rsvp",
+    "gps"
+   ],
+   "broken": [
+    "o'clock",
+    "we'll",
+    "house.",
+    "aren't",
+    "a.m.",
+    "p.m.",
+    "wear."
+   ],
+   "proper": [
+    "london",
+    "moscow",
+    "singapore",
+    "sydney",
+    "ms",
+    "spain",
+    "easter",
+    "american",
+    "thanksgiving",
+    "canadian",
+    "spanish",
+    "mrs",
+    "munich",
+    "germany",
+    "alaska",
+    "scotland",
+    "canberra",
+    "turpan",
+    "internet",
+    "italian"
+   ],
+   "variant": [
+    "yours",
+    "cooking",
+    "boating",
+    "hers",
+    "theirs",
+    "ours",
+    "eating",
+    "playing",
+    "jumping",
+    "drinking",
+    "sleeping",
+    "studies",
+    "cleaned",
+    "stayed",
+    "washed",
+    "watched",
+    "laughed"
+   ],
+   "ambig": [
+    "china"
+   ]
+  }
+ },
+ "words": [
+  {
+   "word": "ruler",
+   "zh": "尺子",
+   "first": 1,
+   "minBookRank": 1,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "pencil",
+   "zh": "铅笔",
+   "first": 1,
+   "minBookRank": 2,
+   "nBooks": 1,
+   "freq": 9442
+  },
+  {
+   "word": "eraser",
+   "zh": "橡皮",
+   "first": 1,
+   "minBookRank": 3,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "funny",
+   "zh": "滑稽的；好笑的",
+   "first": 1,
+   "minBookRank": 3,
+   "nBooks": 2,
+   "freq": 2347
+  },
+  {
+   "word": "crayon",
+   "zh": "蜡笔",
+   "first": 1,
+   "minBookRank": 4,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "no",
+   "zh": "不",
+   "first": 1,
+   "minBookRank": 9,
+   "nBooks": 1,
+   "freq": 48
+  },
+  {
+   "word": "your",
+   "zh": "你（们）的",
+   "first": 1,
+   "minBookRank": 10,
+   "nBooks": 1,
+   "freq": 24
+  },
+  {
+   "word": "brown",
+   "zh": "棕色；棕色的",
+   "first": 1,
+   "minBookRank": 16,
+   "nBooks": 1,
+   "freq": 1268
+  },
+  {
+   "word": "orange",
+   "zh": "橙色；橙色的",
+   "first": 1,
+   "minBookRank": 18,
+   "nBooks": 2,
+   "freq": 2164
+  },
+  {
+   "word": "ok",
+   "zh": "好；行",
+   "first": 1,
+   "minBookRank": 19,
+   "nBooks": 1,
+   "freq": 1161
+  },
+  {
+   "word": "mum",
+   "zh": "妈妈",
+   "first": 1,
+   "minBookRank": 20,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "arm",
+   "zh": "胳膊",
+   "first": 1,
+   "minBookRank": 26,
+   "nBooks": 1,
+   "freq": 3230
+  },
+  {
+   "word": "head",
+   "zh": "头",
+   "first": 1,
+   "minBookRank": 28,
+   "nBooks": 1,
+   "freq": 692
+  },
+  {
+   "word": "body",
+   "zh": "身体",
+   "first": 1,
+   "minBookRank": 29,
+   "nBooks": 1,
+   "freq": 570
+  },
+  {
+   "word": "leg",
+   "zh": "腿",
+   "first": 1,
+   "minBookRank": 30,
+   "nBooks": 1,
+   "freq": 4093
+  },
+  {
+   "word": "zoo",
+   "zh": "动物园",
+   "first": 1,
+   "minBookRank": 43,
+   "nBooks": 1,
+   "freq": 5536
+  },
+  {
+   "word": "juice",
+   "zh": "果汁",
+   "first": 1,
+   "minBookRank": 46,
+   "nBooks": 1,
+   "freq": 5751
+  },
+  {
+   "word": "six",
+   "zh": "六",
+   "first": 1,
+   "minBookRank": 58,
+   "nBooks": 1,
+   "freq": 1121
+  },
+  {
+   "word": "seven",
+   "zh": "七",
+   "first": 1,
+   "minBookRank": 59,
+   "nBooks": 1,
+   "freq": 1855
+  },
+  {
+   "word": "eight",
+   "zh": "八",
+   "first": 1,
+   "minBookRank": 60,
+   "nBooks": 1,
+   "freq": 2439
+  },
+  {
+   "word": "nine",
+   "zh": "九",
+   "first": 1,
+   "minBookRank": 61,
+   "nBooks": 1,
+   "freq": 2910
+  },
+  {
+   "word": "ten",
+   "zh": "十",
+   "first": 1,
+   "minBookRank": 62,
+   "nBooks": 1,
+   "freq": 1755
+  },
+  {
+   "word": "plate",
+   "zh": "盘子",
+   "first": 1,
+   "minBookRank": 64,
+   "nBooks": 1,
+   "freq": 3157
+  },
+  {
+   "word": "canada",
+   "zh": "加拿大",
+   "first": 2,
+   "minBookRank": 2,
+   "nBooks": 1,
+   "freq": 430
+  },
+  {
+   "word": "she",
+   "zh": "她；（指雌性动物）它",
+   "first": 2,
+   "minBookRank": 5,
+   "nBooks": 1,
+   "freq": 170
+  },
+  {
+   "word": "student",
+   "zh": "学生, 学者",
+   "first": 2,
+   "minBookRank": 6,
+   "nBooks": 1,
+   "freq": 542
+  },
+  {
+   "word": "pupil",
+   "zh": "小学生",
+   "first": 2,
+   "minBookRank": 7,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "he",
+   "zh": "他；它（指雄性动物）",
+   "first": 2,
+   "minBookRank": 8,
+   "nBooks": 1,
+   "freq": 53
+  },
+  {
+   "word": "boy",
+   "zh": "男孩, 儿子, 孩子气的人, 男仆",
+   "first": 2,
+   "minBookRank": 10,
+   "nBooks": 1,
+   "freq": 1393
+  },
+  {
+   "word": "and",
+   "zh": "和",
+   "first": 2,
+   "minBookRank": 11,
+   "nBooks": 1,
+   "freq": 3
+  },
+  {
+   "word": "girl",
+   "zh": "女孩, 少女, 女仆, (商店等的)女工作人员",
+   "first": 2,
+   "minBookRank": 12,
+   "nBooks": 1,
+   "freq": 902
+  },
+  {
+   "word": "new",
+   "zh": "新的，新近的；新来的；不熟悉的",
+   "first": 2,
+   "minBookRank": 13,
+   "nBooks": 1,
+   "freq": 27
+  },
+  {
+   "word": "today",
+   "zh": "今天；现在，目前",
+   "first": 2,
+   "minBookRank": 15,
+   "nBooks": 1,
+   "freq": 284
+  },
+  {
+   "word": "father",
+   "zh": "父亲；爸爸",
+   "first": 2,
+   "minBookRank": 16,
+   "nBooks": 1,
+   "freq": 1692
+  },
+  {
+   "word": "man",
+   "zh": "男人",
+   "first": 2,
+   "minBookRank": 18,
+   "nBooks": 1,
+   "freq": 413
+  },
+  {
+   "word": "woman",
+   "zh": "女人",
+   "first": 2,
+   "minBookRank": 19,
+   "nBooks": 1,
+   "freq": 1135
+  },
+  {
+   "word": "mother",
+   "zh": "母亲；妈妈",
+   "first": 2,
+   "minBookRank": 20,
+   "nBooks": 1,
+   "freq": 1430
+  },
+  {
+   "word": "grandmother",
+   "zh": "（外）祖母",
+   "first": 2,
+   "minBookRank": 23,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "grandma",
+   "zh": "（口语）（外）祖母",
+   "first": 2,
+   "minBookRank": 24,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "grandfather",
+   "zh": "（外）祖父",
+   "first": 2,
+   "minBookRank": 25,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "grandpa",
+   "zh": "（口语）（外）祖父",
+   "first": 2,
+   "minBookRank": 26,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "thin",
+   "zh": "瘦的",
+   "first": 2,
+   "minBookRank": 28,
+   "nBooks": 1,
+   "freq": 4349
+  },
+  {
+   "word": "fat",
+   "zh": "胖的；肥的",
+   "first": 2,
+   "minBookRank": 29,
+   "nBooks": 1,
+   "freq": 1690
+  },
+  {
+   "word": "tall",
+   "zh": "高的",
+   "first": 2,
+   "minBookRank": 30,
+   "nBooks": 1,
+   "freq": 4724
+  },
+  {
+   "word": "short",
+   "zh": "矮的；短的",
+   "first": 2,
+   "minBookRank": 31,
+   "nBooks": 1,
+   "freq": 746
+  },
+  {
+   "word": "long",
+   "zh": "长的",
+   "first": 2,
+   "minBookRank": 32,
+   "nBooks": 1,
+   "freq": 264
+  },
+  {
+   "word": "giraffe",
+   "zh": "长颈鹿",
+   "first": 2,
+   "minBookRank": 35,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "so",
+   "zh": "这么；那么",
+   "first": 2,
+   "minBookRank": 36,
+   "nBooks": 1,
+   "freq": 66
+  },
+  {
+   "word": "children",
+   "zh": "儿童",
+   "first": 2,
+   "minBookRank": 37,
+   "nBooks": 1,
+   "freq": 354
+  },
+  {
+   "word": "child",
+   "zh": "儿童",
+   "first": 2,
+   "minBookRank": 38,
+   "nBooks": 1,
+   "freq": 655
+  },
+  {
+   "word": "tail",
+   "zh": "尾巴",
+   "first": 2,
+   "minBookRank": 39,
+   "nBooks": 1,
+   "freq": 5936
+  },
+  {
+   "word": "on",
+   "zh": "在⋯⋯上",
+   "first": 2,
+   "minBookRank": 40,
+   "nBooks": 1,
+   "freq": 9
+  },
+  {
+   "word": "in",
+   "zh": "在⋯⋯里",
+   "first": 2,
+   "minBookRank": 41,
+   "nBooks": 1,
+   "freq": 6
+  },
+  {
+   "word": "under",
+   "zh": "在⋯⋯下面",
+   "first": 2,
+   "minBookRank": 42,
+   "nBooks": 1,
+   "freq": 190
+  },
+  {
+   "word": "cap",
+   "zh": "帽子",
+   "first": 2,
+   "minBookRank": 45,
+   "nBooks": 1,
+   "freq": 3032
+  },
+  {
+   "word": "map",
+   "zh": "地图",
+   "first": 2,
+   "minBookRank": 49,
+   "nBooks": 1,
+   "freq": 197
+  },
+  {
+   "word": "pear",
+   "zh": "梨",
+   "first": 2,
+   "minBookRank": 52,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "watermelon",
+   "zh": "西瓜",
+   "first": 2,
+   "minBookRank": 56,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "strawberry",
+   "zh": "草莓",
+   "first": 2,
+   "minBookRank": 57,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "grape",
+   "zh": "葡萄",
+   "first": 2,
+   "minBookRank": 58,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "buy",
+   "zh": "买",
+   "first": 2,
+   "minBookRank": 59,
+   "nBooks": 1,
+   "freq": 130
+  },
+  {
+   "word": "fruit",
+   "zh": "水果",
+   "first": 2,
+   "minBookRank": 60,
+   "nBooks": 1,
+   "freq": 3342
+  },
+  {
+   "word": "eleven",
+   "zh": "十一",
+   "first": 2,
+   "minBookRank": 61,
+   "nBooks": 1,
+   "freq": 8875
+  },
+  {
+   "word": "twelve",
+   "zh": "十二",
+   "first": 2,
+   "minBookRank": 62,
+   "nBooks": 1,
+   "freq": 5671
+  },
+  {
+   "word": "thirteen",
+   "zh": "十三",
+   "first": 2,
+   "minBookRank": 63,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "fourteen",
+   "zh": "十四",
+   "first": 2,
+   "minBookRank": 64,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "fifteen",
+   "zh": "十五",
+   "first": 2,
+   "minBookRank": 65,
+   "nBooks": 1,
+   "freq": 8688
+  },
+  {
+   "word": "sixteen",
+   "zh": "十六",
+   "first": 2,
+   "minBookRank": 66,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "seventeen",
+   "zh": "十七",
+   "first": 2,
+   "minBookRank": 67,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "eighteen",
+   "zh": "十八",
+   "first": 2,
+   "minBookRank": 68,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "nineteen",
+   "zh": "十九",
+   "first": 2,
+   "minBookRank": 69,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "twenty",
+   "zh": "二十",
+   "first": 2,
+   "minBookRank": 70,
+   "nBooks": 1,
+   "freq": 3549
+  },
+  {
+   "word": "beautiful",
+   "zh": "美丽的",
+   "first": 2,
+   "minBookRank": 72,
+   "nBooks": 1,
+   "freq": 1397
+  },
+  {
+   "word": "classroom",
+   "zh": "教室",
+   "first": 3,
+   "minBookRank": 1,
+   "nBooks": 1,
+   "freq": 3648
+  },
+  {
+   "word": "blackboard",
+   "zh": "黑板",
+   "first": 3,
+   "minBookRank": 3,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "light",
+   "zh": "电灯",
+   "first": 3,
+   "minBookRank": 4,
+   "nBooks": 1,
+   "freq": 613
+  },
+  {
+   "word": "picture",
+   "zh": "图画",
+   "first": 3,
+   "minBookRank": 5,
+   "nBooks": 1,
+   "freq": 631
+  },
+  {
+   "word": "computer",
+   "zh": "计算机",
+   "first": 3,
+   "minBookRank": 8,
+   "nBooks": 1,
+   "freq": 312
+  },
+  {
+   "word": "fan",
+   "zh": "风扇",
+   "first": 3,
+   "minBookRank": 9,
+   "nBooks": 1,
+   "freq": 1746
+  },
+  {
+   "word": "wall",
+   "zh": "墙壁",
+   "first": 3,
+   "minBookRank": 10,
+   "nBooks": 1,
+   "freq": 1374
+  },
+  {
+   "word": "floor",
+   "zh": "地板",
+   "first": 3,
+   "minBookRank": 11,
+   "nBooks": 1,
+   "freq": 1533
+  },
+  {
+   "word": "really",
+   "zh": "真的",
+   "first": 3,
+   "minBookRank": 12,
+   "nBooks": 1,
+   "freq": 472
+  },
+  {
+   "word": "near",
+   "zh": "距离近",
+   "first": 3,
+   "minBookRank": 13,
+   "nBooks": 1,
+   "freq": 989
+  },
+  {
+   "word": "tv",
+   "zh": "电视",
+   "first": 3,
+   "minBookRank": 14,
+   "nBooks": 1,
+   "freq": 483
+  },
+  {
+   "word": "clean",
+   "zh": "打扫",
+   "first": 3,
+   "minBookRank": 15,
+   "nBooks": 1,
+   "freq": 1809
+  },
+  {
+   "word": "help",
+   "zh": "帮助",
+   "first": 3,
+   "minBookRank": 16,
+   "nBooks": 1,
+   "freq": 76
+  },
+  {
+   "word": "schoolbag",
+   "zh": "书包",
+   "first": 3,
+   "minBookRank": 17,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "dinner",
+   "zh": "正餐",
+   "first": 3,
+   "minBookRank": 19,
+   "nBooks": 2,
+   "freq": 2986
+  },
+  {
+   "word": "storybook",
+   "zh": "故事书",
+   "first": 3,
+   "minBookRank": 21,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "notebook",
+   "zh": "笔记本",
+   "first": 3,
+   "minBookRank": 23,
+   "nBooks": 1,
+   "freq": 3295
+  },
+  {
+   "word": "wow",
+   "zh": "呀",
+   "first": 3,
+   "minBookRank": 26,
+   "nBooks": 1,
+   "freq": 3718
+  },
+  {
+   "word": "lost",
+   "zh": "丢失",
+   "first": 3,
+   "minBookRank": 27,
+   "nBooks": 1,
+   "freq": 1079
+  },
+  {
+   "word": "cute",
+   "zh": "可爱的",
+   "first": 3,
+   "minBookRank": 29,
+   "nBooks": 1,
+   "freq": 3996
+  },
+  {
+   "word": "strong",
+   "zh": "强壮的",
+   "first": 3,
+   "minBookRank": 30,
+   "nBooks": 1,
+   "freq": 1340
+  },
+  {
+   "word": "friendly",
+   "zh": "友好的",
+   "first": 3,
+   "minBookRank": 31,
+   "nBooks": 1,
+   "freq": 1254
+  },
+  {
+   "word": "glasses",
+   "zh": "眼镜",
+   "first": 3,
+   "minBookRank": 35,
+   "nBooks": 1,
+   "freq": 4808
+  },
+  {
+   "word": "his",
+   "zh": "他的",
+   "first": 3,
+   "minBookRank": 36,
+   "nBooks": 2,
+   "freq": 67
+  },
+  {
+   "word": "or",
+   "zh": "或者",
+   "first": 3,
+   "minBookRank": 37,
+   "nBooks": 1,
+   "freq": 18
+  },
+  {
+   "word": "right",
+   "zh": "对的",
+   "first": 3,
+   "minBookRank": 38,
+   "nBooks": 2,
+   "freq": 234
+  },
+  {
+   "word": "her",
+   "zh": "她的",
+   "first": 3,
+   "minBookRank": 40,
+   "nBooks": 1,
+   "freq": 138
+  },
+  {
+   "word": "bedroom",
+   "zh": "卧室",
+   "first": 3,
+   "minBookRank": 41,
+   "nBooks": 1,
+   "freq": 2963
+  },
+  {
+   "word": "study",
+   "zh": "书房",
+   "first": 3,
+   "minBookRank": 43,
+   "nBooks": 1,
+   "freq": 508
+  },
+  {
+   "word": "kitchen",
+   "zh": "厨房",
+   "first": 3,
+   "minBookRank": 44,
+   "nBooks": 1,
+   "freq": 1339
+  },
+  {
+   "word": "bathroom",
+   "zh": "浴室",
+   "first": 3,
+   "minBookRank": 45,
+   "nBooks": 1,
+   "freq": 3946
+  },
+  {
+   "word": "table",
+   "zh": "桌子",
+   "first": 3,
+   "minBookRank": 48,
+   "nBooks": 1,
+   "freq": 464
+  },
+  {
+   "word": "sofa",
+   "zh": "长沙发",
+   "first": 3,
+   "minBookRank": 49,
+   "nBooks": 1,
+   "freq": 8365
+  },
+  {
+   "word": "fridge",
+   "zh": "冰箱",
+   "first": 3,
+   "minBookRank": 50,
+   "nBooks": 1,
+   "freq": 9522
+  },
+  {
+   "word": "find",
+   "zh": "找到",
+   "first": 3,
+   "minBookRank": 51,
+   "nBooks": 1,
+   "freq": 100
+  },
+  {
+   "word": "them",
+   "zh": "他们",
+   "first": 3,
+   "minBookRank": 52,
+   "nBooks": 1,
+   "freq": 133
+  },
+  {
+   "word": "beef",
+   "zh": "牛肉",
+   "first": 3,
+   "minBookRank": 53,
+   "nBooks": 1,
+   "freq": 5584
+  },
+  {
+   "word": "chicken",
+   "zh": "鸡肉",
+   "first": 3,
+   "minBookRank": 54,
+   "nBooks": 1,
+   "freq": 3605
+  },
+  {
+   "word": "noodles",
+   "zh": "面条",
+   "first": 3,
+   "minBookRank": 55,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "soup",
+   "zh": "汤",
+   "first": 3,
+   "minBookRank": 56,
+   "nBooks": 1,
+   "freq": 5944
+  },
+  {
+   "word": "vegetable",
+   "zh": "蔬菜",
+   "first": 3,
+   "minBookRank": 57,
+   "nBooks": 1,
+   "freq": 7658
+  },
+  {
+   "word": "chopsticks",
+   "zh": "筷子",
+   "first": 3,
+   "minBookRank": 58,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "bowl",
+   "zh": "碗",
+   "first": 3,
+   "minBookRank": 59,
+   "nBooks": 1,
+   "freq": 3423
+  },
+  {
+   "word": "fork",
+   "zh": "餐叉",
+   "first": 3,
+   "minBookRank": 60,
+   "nBooks": 1,
+   "freq": 7405
+  },
+  {
+   "word": "knife",
+   "zh": "刀",
+   "first": 3,
+   "minBookRank": 61,
+   "nBooks": 1,
+   "freq": 5631
+  },
+  {
+   "word": "spoon",
+   "zh": "匙,勺子",
+   "first": 3,
+   "minBookRank": 62,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "ready",
+   "zh": "准备好",
+   "first": 3,
+   "minBookRank": 64,
+   "nBooks": 1,
+   "freq": 1292
+  },
+  {
+   "word": "pass",
+   "zh": "给",
+   "first": 3,
+   "minBookRank": 66,
+   "nBooks": 1,
+   "freq": 1493
+  },
+  {
+   "word": "try",
+   "zh": "试",
+   "first": 3,
+   "minBookRank": 67,
+   "nBooks": 1,
+   "freq": 684
+  },
+  {
+   "word": "parents",
+   "zh": "父母",
+   "first": 3,
+   "minBookRank": 68,
+   "nBooks": 1,
+   "freq": 1334
+  },
+  {
+   "word": "cousin",
+   "zh": "同辈表亲",
+   "first": 3,
+   "minBookRank": 69,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "uncle",
+   "zh": "叔叔",
+   "first": 3,
+   "minBookRank": 70,
+   "nBooks": 1,
+   "freq": 7224
+  },
+  {
+   "word": "aunt",
+   "zh": "阿姨",
+   "first": 3,
+   "minBookRank": 71,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "doctor",
+   "zh": "医生",
+   "first": 3,
+   "minBookRank": 73,
+   "nBooks": 1,
+   "freq": 2034
+  },
+  {
+   "word": "cook",
+   "zh": "厨师",
+   "first": 3,
+   "minBookRank": 74,
+   "nBooks": 2,
+   "freq": 3139
+  },
+  {
+   "word": "driver",
+   "zh": "司机",
+   "first": 3,
+   "minBookRank": 75,
+   "nBooks": 1,
+   "freq": 1698
+  },
+  {
+   "word": "farmer",
+   "zh": "农民",
+   "first": 3,
+   "minBookRank": 76,
+   "nBooks": 1,
+   "freq": 5867
+  },
+  {
+   "word": "nurse",
+   "zh": "护士",
+   "first": 3,
+   "minBookRank": 77,
+   "nBooks": 1,
+   "freq": 4200
+  },
+  {
+   "word": "people",
+   "zh": "人们",
+   "first": 3,
+   "minBookRank": 78,
+   "nBooks": 1,
+   "freq": 105
+  },
+  {
+   "word": "but",
+   "zh": "但是",
+   "first": 3,
+   "minBookRank": 79,
+   "nBooks": 1,
+   "freq": 43
+  },
+  {
+   "word": "little",
+   "zh": "小的",
+   "first": 3,
+   "minBookRank": 80,
+   "nBooks": 1,
+   "freq": 398
+  },
+  {
+   "word": "puppy",
+   "zh": "小狗",
+   "first": 3,
+   "minBookRank": 81,
+   "nBooks": 1,
+   "freq": 8293
+  },
+  {
+   "word": "job",
+   "zh": "工作",
+   "first": 3,
+   "minBookRank": 83,
+   "nBooks": 1,
+   "freq": 429
+  },
+  {
+   "word": "basketball",
+   "zh": "篮球",
+   "first": 3,
+   "minBookRank": 84,
+   "nBooks": 1,
+   "freq": 2374
+  },
+  {
+   "word": "library",
+   "zh": "图书馆",
+   "first": 4,
+   "minBookRank": 4,
+   "nBooks": 1,
+   "freq": 471
+  },
+  {
+   "word": "playground",
+   "zh": "操场",
+   "first": 4,
+   "minBookRank": 5,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "homework",
+   "zh": "作业",
+   "first": 4,
+   "minBookRank": 10,
+   "nBooks": 1,
+   "freq": 6634
+  },
+  {
+   "word": "class",
+   "zh": "班级",
+   "first": 4,
+   "minBookRank": 11,
+   "nBooks": 1,
+   "freq": 388
+  },
+  {
+   "word": "forty",
+   "zh": "四十",
+   "first": 4,
+   "minBookRank": 12,
+   "nBooks": 1,
+   "freq": 7703
+  },
+  {
+   "word": "way",
+   "zh": "方向",
+   "first": 4,
+   "minBookRank": 13,
+   "nBooks": 1,
+   "freq": 203
+  },
+  {
+   "word": "breakfast",
+   "zh": "早餐",
+   "first": 4,
+   "minBookRank": 14,
+   "nBooks": 1,
+   "freq": 2237
+  },
+  {
+   "word": "lunch",
+   "zh": "午饭",
+   "first": 4,
+   "minBookRank": 16,
+   "nBooks": 1,
+   "freq": 3584
+  },
+  {
+   "word": "over",
+   "zh": "结束",
+   "first": 4,
+   "minBookRank": 24,
+   "nBooks": 1,
+   "freq": 110
+  },
+  {
+   "word": "now",
+   "zh": "现在",
+   "first": 4,
+   "minBookRank": 25,
+   "nBooks": 1,
+   "freq": 75
+  },
+  {
+   "word": "kid",
+   "zh": "小孩",
+   "first": 4,
+   "minBookRank": 27,
+   "nBooks": 1,
+   "freq": 3435
+  },
+  {
+   "word": "thirty",
+   "zh": "三十",
+   "first": 4,
+   "minBookRank": 28,
+   "nBooks": 1,
+   "freq": 5423
+  },
+  {
+   "word": "cool",
+   "zh": "凉的",
+   "first": 4,
+   "minBookRank": 33,
+   "nBooks": 1,
+   "freq": 1457
+  },
+  {
+   "word": "warm",
+   "zh": "温暖的",
+   "first": 4,
+   "minBookRank": 34,
+   "nBooks": 1,
+   "freq": 3359
+  },
+  {
+   "word": "sunny",
+   "zh": "阳光充足的",
+   "first": 4,
+   "minBookRank": 36,
+   "nBooks": 1,
+   "freq": 6406
+  },
+  {
+   "word": "windy",
+   "zh": "多风的",
+   "first": 4,
+   "minBookRank": 37,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "cloudy",
+   "zh": "多云的",
+   "first": 4,
+   "minBookRank": 38,
+   "nBooks": 1,
+   "freq": 4709
+  },
+  {
+   "word": "snowy",
+   "zh": "下雪的",
+   "first": 4,
+   "minBookRank": 39,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "rainy",
+   "zh": "阴雨的",
+   "first": 4,
+   "minBookRank": 40,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "outside",
+   "zh": "在户外",
+   "first": 4,
+   "minBookRank": 41,
+   "nBooks": 1,
+   "freq": 1190
+  },
+  {
+   "word": "degree",
+   "zh": "度",
+   "first": 4,
+   "minBookRank": 46,
+   "nBooks": 1,
+   "freq": 1203
+  },
+  {
+   "word": "world",
+   "zh": "世界",
+   "first": 4,
+   "minBookRank": 47,
+   "nBooks": 1,
+   "freq": 119
+  },
+  {
+   "word": "fly",
+   "zh": "放（风筝）",
+   "first": 4,
+   "minBookRank": 52,
+   "nBooks": 1,
+   "freq": 2806
+  },
+  {
+   "word": "love",
+   "zh": "爱你的",
+   "first": 4,
+   "minBookRank": 53,
+   "nBooks": 1,
+   "freq": 370
+  },
+  {
+   "word": "tomato",
+   "zh": "西红柿",
+   "first": 4,
+   "minBookRank": 54,
+   "nBooks": 1,
+   "freq": 9324
+  },
+  {
+   "word": "potato",
+   "zh": "马铃薯",
+   "first": 4,
+   "minBookRank": 55,
+   "nBooks": 1,
+   "freq": 8549
+  },
+  {
+   "word": "carrot",
+   "zh": "胡萝卜",
+   "first": 4,
+   "minBookRank": 57,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "horse",
+   "zh": "马",
+   "first": 4,
+   "minBookRank": 58,
+   "nBooks": 1,
+   "freq": 1401
+  },
+  {
+   "word": "hen",
+   "zh": "母鸡",
+   "first": 4,
+   "minBookRank": 61,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "these",
+   "zh": "这些",
+   "first": 4,
+   "minBookRank": 62,
+   "nBooks": 1,
+   "freq": 93
+  },
+  {
+   "word": "yum",
+   "zh": "味道好",
+   "first": 4,
+   "minBookRank": 63,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "animal",
+   "zh": "动物",
+   "first": 4,
+   "minBookRank": 64,
+   "nBooks": 1,
+   "freq": 1294
+  },
+  {
+   "word": "those",
+   "zh": "那些",
+   "first": 4,
+   "minBookRank": 65,
+   "nBooks": 1,
+   "freq": 238
+  },
+  {
+   "word": "farm",
+   "zh": "农场",
+   "first": 4,
+   "minBookRank": 67,
+   "nBooks": 1,
+   "freq": 1717
+  },
+  {
+   "word": "goat",
+   "zh": "山羊",
+   "first": 4,
+   "minBookRank": 68,
+   "nBooks": 1,
+   "freq": 9758
+  },
+  {
+   "word": "clothes",
+   "zh": "服装",
+   "first": 4,
+   "minBookRank": 70,
+   "nBooks": 1,
+   "freq": 2888
+  },
+  {
+   "word": "pants",
+   "zh": "裤子",
+   "first": 4,
+   "minBookRank": 71,
+   "nBooks": 1,
+   "freq": 4198
+  },
+  {
+   "word": "dress",
+   "zh": "连衣裙",
+   "first": 4,
+   "minBookRank": 73,
+   "nBooks": 1,
+   "freq": 2868
+  },
+  {
+   "word": "skirt",
+   "zh": "女裙",
+   "first": 4,
+   "minBookRank": 74,
+   "nBooks": 1,
+   "freq": 6185
+  },
+  {
+   "word": "coat",
+   "zh": "大衣",
+   "first": 4,
+   "minBookRank": 75,
+   "nBooks": 1,
+   "freq": 5341
+  },
+  {
+   "word": "sweater",
+   "zh": "毛衣",
+   "first": 4,
+   "minBookRank": 76,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "sock",
+   "zh": "短袜",
+   "first": 4,
+   "minBookRank": 77,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "shorts",
+   "zh": "短裤",
+   "first": 4,
+   "minBookRank": 78,
+   "nBooks": 1,
+   "freq": 4954
+  },
+  {
+   "word": "jacket",
+   "zh": "夹克衫",
+   "first": 4,
+   "minBookRank": 79,
+   "nBooks": 1,
+   "freq": 4122
+  },
+  {
+   "word": "shirt",
+   "zh": "衬衫",
+   "first": 4,
+   "minBookRank": 80,
+   "nBooks": 1,
+   "freq": 2004
+  },
+  {
+   "word": "whose",
+   "zh": "谁的",
+   "first": 4,
+   "minBookRank": 82,
+   "nBooks": 1,
+   "freq": 1881
+  },
+  {
+   "word": "mine",
+   "zh": "我的",
+   "first": 4,
+   "minBookRank": 83,
+   "nBooks": 2,
+   "freq": 2768
+  },
+  {
+   "word": "pack",
+   "zh": "收拾",
+   "first": 4,
+   "minBookRank": 84,
+   "nBooks": 1,
+   "freq": 1570
+  },
+  {
+   "word": "wait",
+   "zh": "等待",
+   "first": 4,
+   "minBookRank": 85,
+   "nBooks": 1,
+   "freq": 2071
+  },
+  {
+   "word": "glove",
+   "zh": "手套",
+   "first": 4,
+   "minBookRank": 86,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "scarf",
+   "zh": "围巾",
+   "first": 4,
+   "minBookRank": 87,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "umbrella",
+   "zh": "伞",
+   "first": 4,
+   "minBookRank": 88,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "sunglasses",
+   "zh": "太阳镜",
+   "first": 4,
+   "minBookRank": 89,
+   "nBooks": 1,
+   "freq": 5812
+  },
+  {
+   "word": "pretty",
+   "zh": "美丽的",
+   "first": 4,
+   "minBookRank": 90,
+   "nBooks": 1,
+   "freq": 1597
+  },
+  {
+   "word": "expensive",
+   "zh": "贵的",
+   "first": 4,
+   "minBookRank": 91,
+   "nBooks": 1,
+   "freq": 4004
+  },
+  {
+   "word": "cheap",
+   "zh": "便宜的",
+   "first": 4,
+   "minBookRank": 92,
+   "nBooks": 1,
+   "freq": 827
+  },
+  {
+   "word": "nice",
+   "zh": "好的",
+   "first": 4,
+   "minBookRank": 93,
+   "nBooks": 1,
+   "freq": 1157
+  },
+  {
+   "word": "too",
+   "zh": "太",
+   "first": 4,
+   "minBookRank": 97,
+   "nBooks": 1,
+   "freq": 436
+  },
+  {
+   "word": "just",
+   "zh": "正好",
+   "first": 4,
+   "minBookRank": 98,
+   "nBooks": 1,
+   "freq": 109
+  },
+  {
+   "word": "eighty",
+   "zh": "八十",
+   "first": 4,
+   "minBookRank": 100,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "dollar",
+   "zh": "元",
+   "first": 4,
+   "minBookRank": 101,
+   "nBooks": 1,
+   "freq": 2282
+  },
+  {
+   "word": "sale",
+   "zh": "特价销售",
+   "first": 4,
+   "minBookRank": 102,
+   "nBooks": 1,
+   "freq": 425
+  },
+  {
+   "word": "more",
+   "zh": "更多的",
+   "first": 4,
+   "minBookRank": 103,
+   "nBooks": 2,
+   "freq": 28
+  },
+  {
+   "word": "us",
+   "zh": "我们",
+   "first": 4,
+   "minBookRank": 104,
+   "nBooks": 1,
+   "freq": 35
+  },
+  {
+   "word": "old",
+   "zh": "老的",
+   "first": 5,
+   "minBookRank": 1,
+   "nBooks": 1,
+   "freq": 371
+  },
+  {
+   "word": "young",
+   "zh": "年轻的",
+   "first": 5,
+   "minBookRank": 2,
+   "nBooks": 1,
+   "freq": 571
+  },
+  {
+   "word": "kind",
+   "zh": "体贴的",
+   "first": 5,
+   "minBookRank": 4,
+   "nBooks": 1,
+   "freq": 1139
+  },
+  {
+   "word": "strict",
+   "zh": "严厉的",
+   "first": 5,
+   "minBookRank": 5,
+   "nBooks": 1,
+   "freq": 7139
+  },
+  {
+   "word": "helpful",
+   "zh": "有用的",
+   "first": 5,
+   "minBookRank": 8,
+   "nBooks": 1,
+   "freq": 1781
+  },
+  {
+   "word": "clever",
+   "zh": "聪明的",
+   "first": 5,
+   "minBookRank": 9,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "shy",
+   "zh": "羞怯的",
+   "first": 5,
+   "minBookRank": 10,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "know",
+   "zh": "知道",
+   "first": 5,
+   "minBookRank": 11,
+   "nBooks": 1,
+   "freq": 201
+  },
+  {
+   "word": "our",
+   "zh": "我们的",
+   "first": 5,
+   "minBookRank": 12,
+   "nBooks": 1,
+   "freq": 44
+  },
+  {
+   "word": "will",
+   "zh": "将要",
+   "first": 5,
+   "minBookRank": 14,
+   "nBooks": 1,
+   "freq": 32
+  },
+  {
+   "word": "sometimes",
+   "zh": "有时",
+   "first": 5,
+   "minBookRank": 15,
+   "nBooks": 1,
+   "freq": 1737
+  },
+  {
+   "word": "him",
+   "zh": "他",
+   "first": 5,
+   "minBookRank": 17,
+   "nBooks": 1,
+   "freq": 321
+  },
+  {
+   "word": "speak",
+   "zh": "会说",
+   "first": 5,
+   "minBookRank": 18,
+   "nBooks": 1,
+   "freq": 2544
+  },
+  {
+   "word": "finish",
+   "zh": "完成",
+   "first": 5,
+   "minBookRank": 19,
+   "nBooks": 1,
+   "freq": 2674
+  },
+  {
+   "word": "monday",
+   "zh": "星期一",
+   "first": 5,
+   "minBookRank": 20,
+   "nBooks": 1,
+   "freq": 1013
+  },
+  {
+   "word": "tuesday",
+   "zh": "星期二",
+   "first": 5,
+   "minBookRank": 21,
+   "nBooks": 1,
+   "freq": 1149
+  },
+  {
+   "word": "wednesday",
+   "zh": "星期三",
+   "first": 5,
+   "minBookRank": 22,
+   "nBooks": 1,
+   "freq": 1198
+  },
+  {
+   "word": "thursday",
+   "zh": "星期四",
+   "first": 5,
+   "minBookRank": 23,
+   "nBooks": 1,
+   "freq": 1183
+  },
+  {
+   "word": "friday",
+   "zh": "星期五",
+   "first": 5,
+   "minBookRank": 24,
+   "nBooks": 1,
+   "freq": 939
+  },
+  {
+   "word": "saturday",
+   "zh": "星期六",
+   "first": 5,
+   "minBookRank": 25,
+   "nBooks": 1,
+   "freq": 1169
+  },
+  {
+   "word": "sunday",
+   "zh": "星期日",
+   "first": 5,
+   "minBookRank": 26,
+   "nBooks": 1,
+   "freq": 1075
+  },
+  {
+   "word": "wash",
+   "zh": "洗",
+   "first": 5,
+   "minBookRank": 28,
+   "nBooks": 1,
+   "freq": 5204
+  },
+  {
+   "word": "play",
+   "zh": "玩",
+   "first": 5,
+   "minBookRank": 29,
+   "nBooks": 2,
+   "freq": 516
+  },
+  {
+   "word": "watch",
+   "zh": "看",
+   "first": 5,
+   "minBookRank": 30,
+   "nBooks": 1,
+   "freq": 871
+  },
+  {
+   "word": "live",
+   "zh": "住",
+   "first": 5,
+   "minBookRank": 31,
+   "nBooks": 2,
+   "freq": 461
+  },
+  {
+   "word": "do",
+   "zh": "做",
+   "first": 5,
+   "minBookRank": 32,
+   "nBooks": 1,
+   "freq": 47
+  },
+  {
+   "word": "often",
+   "zh": "时常",
+   "first": 5,
+   "minBookRank": 39,
+   "nBooks": 1,
+   "freq": 866
+  },
+  {
+   "word": "park",
+   "zh": "公园",
+   "first": 5,
+   "minBookRank": 40,
+   "nBooks": 1,
+   "freq": 549
+  },
+  {
+   "word": "tired",
+   "zh": "疲倦的",
+   "first": 5,
+   "minBookRank": 41,
+   "nBooks": 1,
+   "freq": 5678
+  },
+  {
+   "word": "sport",
+   "zh": "体育运动",
+   "first": 5,
+   "minBookRank": 42,
+   "nBooks": 1,
+   "freq": 1291
+  },
+  {
+   "word": "should",
+   "zh": "应该",
+   "first": 5,
+   "minBookRank": 44,
+   "nBooks": 2,
+   "freq": 134
+  },
+  {
+   "word": "every",
+   "zh": "每一个",
+   "first": 5,
+   "minBookRank": 45,
+   "nBooks": 1,
+   "freq": 393
+  },
+  {
+   "word": "day",
+   "zh": "一天",
+   "first": 5,
+   "minBookRank": 46,
+   "nBooks": 1,
+   "freq": 113
+  },
+  {
+   "word": "schedule",
+   "zh": "工作计划",
+   "first": 5,
+   "minBookRank": 47,
+   "nBooks": 1,
+   "freq": 1255
+  },
+  {
+   "word": "sandwich",
+   "zh": "三明治",
+   "first": 5,
+   "minBookRank": 48,
+   "nBooks": 1,
+   "freq": 8563
+  },
+  {
+   "word": "salad",
+   "zh": "沙拉",
+   "first": 5,
+   "minBookRank": 49,
+   "nBooks": 1,
+   "freq": 6737
+  },
+  {
+   "word": "tea",
+   "zh": "茶",
+   "first": 5,
+   "minBookRank": 52,
+   "nBooks": 1,
+   "freq": 2862
+  },
+  {
+   "word": "fresh",
+   "zh": "新鲜的",
+   "first": 5,
+   "minBookRank": 53,
+   "nBooks": 1,
+   "freq": 2085
+  },
+  {
+   "word": "healthy",
+   "zh": "健康的",
+   "first": 5,
+   "minBookRank": 54,
+   "nBooks": 1,
+   "freq": 2615
+  },
+  {
+   "word": "delicious",
+   "zh": "美味的",
+   "first": 5,
+   "minBookRank": 55,
+   "nBooks": 1,
+   "freq": 7625
+  },
+  {
+   "word": "sweet",
+   "zh": "甜的",
+   "first": 5,
+   "minBookRank": 57,
+   "nBooks": 1,
+   "freq": 2466
+  },
+  {
+   "word": "drink",
+   "zh": "喝",
+   "first": 5,
+   "minBookRank": 58,
+   "nBooks": 1,
+   "freq": 2724
+  },
+  {
+   "word": "thirsty",
+   "zh": "渴的",
+   "first": 5,
+   "minBookRank": 59,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "favourite",
+   "zh": "特别喜欢的",
+   "first": 5,
+   "minBookRank": 60,
+   "nBooks": 1,
+   "freq": 3163
+  },
+  {
+   "word": "food",
+   "zh": "食物",
+   "first": 5,
+   "minBookRank": 61,
+   "nBooks": 1,
+   "freq": 418
+  },
+  {
+   "word": "dear",
+   "zh": "亲爱的",
+   "first": 5,
+   "minBookRank": 62,
+   "nBooks": 1,
+   "freq": 3613
+  },
+  {
+   "word": "onion",
+   "zh": "洋葱",
+   "first": 5,
+   "minBookRank": 63,
+   "nBooks": 1,
+   "freq": 8560
+  },
+  {
+   "word": "song",
+   "zh": "歌曲",
+   "first": 5,
+   "minBookRank": 65,
+   "nBooks": 1,
+   "freq": 1225
+  },
+  {
+   "word": "draw",
+   "zh": "画",
+   "first": 5,
+   "minBookRank": 71,
+   "nBooks": 1,
+   "freq": 3350
+  },
+  {
+   "word": "cartoon",
+   "zh": "漫画",
+   "first": 5,
+   "minBookRank": 72,
+   "nBooks": 1,
+   "freq": 3738
+  },
+  {
+   "word": "plant",
+   "zh": "植物",
+   "first": 5,
+   "minBookRank": 81,
+   "nBooks": 2,
+   "freq": 1549
+  },
+  {
+   "word": "next",
+   "zh": "下一个的",
+   "first": 5,
+   "minBookRank": 82,
+   "nBooks": 1,
+   "freq": 121
+  },
+  {
+   "word": "wonderful",
+   "zh": "极好的",
+   "first": 5,
+   "minBookRank": 83,
+   "nBooks": 1,
+   "freq": 2767
+  },
+  {
+   "word": "learn",
+   "zh": "学习",
+   "first": 5,
+   "minBookRank": 84,
+   "nBooks": 1,
+   "freq": 424
+  },
+  {
+   "word": "any",
+   "zh": "任何的",
+   "first": 5,
+   "minBookRank": 85,
+   "nBooks": 1,
+   "freq": 62
+  },
+  {
+   "word": "problem",
+   "zh": "没问题",
+   "first": 5,
+   "minBookRank": 86,
+   "nBooks": 1,
+   "freq": 553
+  },
+  {
+   "word": "want",
+   "zh": "要",
+   "first": 5,
+   "minBookRank": 88,
+   "nBooks": 1,
+   "freq": 254
+  },
+  {
+   "word": "send",
+   "zh": "邮寄",
+   "first": 5,
+   "minBookRank": 89,
+   "nBooks": 1,
+   "freq": 233
+  },
+  {
+   "word": "email",
+   "zh": "电子邮件",
+   "first": 5,
+   "minBookRank": 90,
+   "nBooks": 1,
+   "freq": 115
+  },
+  {
+   "word": "at",
+   "zh": "（接邮件地址）",
+   "first": 5,
+   "minBookRank": 91,
+   "nBooks": 1,
+   "freq": 22
+  },
+  {
+   "word": "bottle",
+   "zh": "瓶子",
+   "first": 5,
+   "minBookRank": 94,
+   "nBooks": 1,
+   "freq": 4030
+  },
+  {
+   "word": "photo",
+   "zh": "照片",
+   "first": 5,
+   "minBookRank": 97,
+   "nBooks": 1,
+   "freq": 304
+  },
+  {
+   "word": "between",
+   "zh": "在⋯⋯中间",
+   "first": 5,
+   "minBookRank": 100,
+   "nBooks": 1,
+   "freq": 260
+  },
+  {
+   "word": "above",
+   "zh": "在⋯⋯上面",
+   "first": 5,
+   "minBookRank": 101,
+   "nBooks": 1,
+   "freq": 547
+  },
+  {
+   "word": "beside",
+   "zh": "在旁边",
+   "first": 5,
+   "minBookRank": 102,
+   "nBooks": 1,
+   "freq": 9426
+  },
+  {
+   "word": "behind",
+   "zh": "在⋯⋯后面",
+   "first": 5,
+   "minBookRank": 103,
+   "nBooks": 1,
+   "freq": 1531
+  },
+  {
+   "word": "there",
+   "zh": "（存在或发生）",
+   "first": 5,
+   "minBookRank": 104,
+   "nBooks": 1,
+   "freq": 63
+  },
+  {
+   "word": "grandparent",
+   "zh": "（外）祖父母",
+   "first": 5,
+   "minBookRank": 105,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "their",
+   "zh": "他们的",
+   "first": 5,
+   "minBookRank": 106,
+   "nBooks": 1,
+   "freq": 58
+  },
+  {
+   "word": "house",
+   "zh": "房子",
+   "first": 5,
+   "minBookRank": 107,
+   "nBooks": 1,
+   "freq": 297
+  },
+  {
+   "word": "lot",
+   "zh": "大量",
+   "first": 5,
+   "minBookRank": 108,
+   "nBooks": 1,
+   "freq": 748
+  },
+  {
+   "word": "move",
+   "zh": "搬家",
+   "first": 5,
+   "minBookRank": 111,
+   "nBooks": 1,
+   "freq": 1142
+  },
+  {
+   "word": "dirty",
+   "zh": "肮脏的",
+   "first": 5,
+   "minBookRank": 112,
+   "nBooks": 1,
+   "freq": 4328
+  },
+  {
+   "word": "everywhere",
+   "zh": "处处",
+   "first": 5,
+   "minBookRank": 113,
+   "nBooks": 1,
+   "freq": 5681
+  },
+  {
+   "word": "mouse",
+   "zh": "老鼠",
+   "first": 5,
+   "minBookRank": 114,
+   "nBooks": 1,
+   "freq": 2382
+  },
+  {
+   "word": "nature",
+   "zh": "自然界",
+   "first": 5,
+   "minBookRank": 116,
+   "nBooks": 1,
+   "freq": 1002
+  },
+  {
+   "word": "forest",
+   "zh": "森林",
+   "first": 5,
+   "minBookRank": 117,
+   "nBooks": 1,
+   "freq": 1879
+  },
+  {
+   "word": "lake",
+   "zh": "湖",
+   "first": 5,
+   "minBookRank": 119,
+   "nBooks": 1,
+   "freq": 940
+  },
+  {
+   "word": "hill",
+   "zh": "小山",
+   "first": 5,
+   "minBookRank": 121,
+   "nBooks": 1,
+   "freq": 1271
+  },
+  {
+   "word": "bridge",
+   "zh": "桥",
+   "first": 5,
+   "minBookRank": 123,
+   "nBooks": 1,
+   "freq": 2289
+  },
+  {
+   "word": "building",
+   "zh": "建筑",
+   "first": 5,
+   "minBookRank": 124,
+   "nBooks": 1,
+   "freq": 606
+  },
+  {
+   "word": "village",
+   "zh": "村庄",
+   "first": 5,
+   "minBookRank": 125,
+   "nBooks": 1,
+   "freq": 1933
+  },
+  {
+   "word": "high",
+   "zh": "高的",
+   "first": 5,
+   "minBookRank": 131,
+   "nBooks": 1,
+   "freq": 164
+  },
+  {
+   "word": "exercise",
+   "zh": "活动",
+   "first": 6,
+   "minBookRank": 4,
+   "nBooks": 1,
+   "freq": 2042
+  },
+  {
+   "word": "turn",
+   "zh": "顺序",
+   "first": 6,
+   "minBookRank": 8,
+   "nBooks": 2,
+   "freq": 1007
+  },
+  {
+   "word": "take",
+   "zh": "上（课）",
+   "first": 6,
+   "minBookRank": 10,
+   "nBooks": 1,
+   "freq": 246
+  },
+  {
+   "word": "by",
+   "zh": "在⋯⋯之前",
+   "first": 6,
+   "minBookRank": 11,
+   "nBooks": 2,
+   "freq": 11
+  },
+  {
+   "word": "dancing",
+   "zh": "跳舞",
+   "first": 6,
+   "minBookRank": 11,
+   "nBooks": 1,
+   "freq": 4728
+  },
+  {
+   "word": "when",
+   "zh": "什么时候",
+   "first": 6,
+   "minBookRank": 13,
+   "nBooks": 1,
+   "freq": 68
+  },
+  {
+   "word": "after",
+   "zh": "在⋯⋯之后",
+   "first": 6,
+   "minBookRank": 14,
+   "nBooks": 1,
+   "freq": 150
+  },
+  {
+   "word": "start",
+   "zh": "开始",
+   "first": 6,
+   "minBookRank": 15,
+   "nBooks": 1,
+   "freq": 474
+  },
+  {
+   "word": "usually",
+   "zh": "通常地",
+   "first": 6,
+   "minBookRank": 16,
+   "nBooks": 1,
+   "freq": 847
+  },
+  {
+   "word": "late",
+   "zh": "晚",
+   "first": 6,
+   "minBookRank": 18,
+   "nBooks": 1,
+   "freq": 1231
+  },
+  {
+   "word": "why",
+   "zh": "为什么",
+   "first": 6,
+   "minBookRank": 21,
+   "nBooks": 1,
+   "freq": 385
+  },
+  {
+   "word": "shop",
+   "zh": "购物",
+   "first": 6,
+   "minBookRank": 22,
+   "nBooks": 1,
+   "freq": 343
+  },
+  {
+   "word": "work",
+   "zh": "工作",
+   "first": 6,
+   "minBookRank": 23,
+   "nBooks": 1,
+   "freq": 125
+  },
+  {
+   "word": "last",
+   "zh": "上一个的",
+   "first": 6,
+   "minBookRank": 24,
+   "nBooks": 2,
+   "freq": 126
+  },
+  {
+   "word": "sound",
+   "zh": "听起来好像",
+   "first": 6,
+   "minBookRank": 25,
+   "nBooks": 1,
+   "freq": 803
+  },
+  {
+   "word": "also",
+   "zh": "还",
+   "first": 6,
+   "minBookRank": 26,
+   "nBooks": 1,
+   "freq": 74
+  },
+  {
+   "word": "busy",
+   "zh": "忙的",
+   "first": 6,
+   "minBookRank": 27,
+   "nBooks": 1,
+   "freq": 4087
+  },
+  {
+   "word": "need",
+   "zh": "需要",
+   "first": 6,
+   "minBookRank": 28,
+   "nBooks": 1,
+   "freq": 183
+  },
+  {
+   "word": "letter",
+   "zh": "信",
+   "first": 6,
+   "minBookRank": 30,
+   "nBooks": 1,
+   "freq": 1194
+  },
+  {
+   "word": "island",
+   "zh": "岛",
+   "first": 6,
+   "minBookRank": 32,
+   "nBooks": 1,
+   "freq": 781
+  },
+  {
+   "word": "always",
+   "zh": "总是",
+   "first": 6,
+   "minBookRank": 33,
+   "nBooks": 1,
+   "freq": 610
+  },
+  {
+   "word": "cave",
+   "zh": "山洞",
+   "first": 6,
+   "minBookRank": 34,
+   "nBooks": 1,
+   "freq": 7512
+  },
+  {
+   "word": "show",
+   "zh": "指导，引导",
+   "first": 6,
+   "minBookRank": 36,
+   "nBooks": 2,
+   "freq": 268
+  },
+  {
+   "word": "win",
+   "zh": "获胜",
+   "first": 6,
+   "minBookRank": 36,
+   "nBooks": 1,
+   "freq": 1240
+  },
+  {
+   "word": "summer",
+   "zh": "夏天",
+   "first": 6,
+   "minBookRank": 38,
+   "nBooks": 1,
+   "freq": 1201
+  },
+  {
+   "word": "autumn",
+   "zh": "秋天",
+   "first": 6,
+   "minBookRank": 39,
+   "nBooks": 1,
+   "freq": 6341
+  },
+  {
+   "word": "winter",
+   "zh": "冬天",
+   "first": 6,
+   "minBookRank": 40,
+   "nBooks": 1,
+   "freq": 1604
+  },
+  {
+   "word": "picnic",
+   "zh": "野餐",
+   "first": 6,
+   "minBookRank": 42,
+   "nBooks": 1,
+   "freq": 9556
+  },
+  {
+   "word": "trip",
+   "zh": "旅行",
+   "first": 6,
+   "minBookRank": 42,
+   "nBooks": 3,
+   "freq": 1706
+  },
+  {
+   "word": "pick",
+   "zh": "摘",
+   "first": 6,
+   "minBookRank": 44,
+   "nBooks": 1,
+   "freq": 2096
+  },
+  {
+   "word": "snowman",
+   "zh": "雪人",
+   "first": 6,
+   "minBookRank": 46,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "which",
+   "zh": "哪一个",
+   "first": 6,
+   "minBookRank": 49,
+   "nBooks": 1,
+   "freq": 57
+  },
+  {
+   "word": "best",
+   "zh": "最",
+   "first": 6,
+   "minBookRank": 50,
+   "nBooks": 1,
+   "freq": 151
+  },
+  {
+   "word": "because",
+   "zh": "因为",
+   "first": 6,
+   "minBookRank": 53,
+   "nBooks": 1,
+   "freq": 236
+  },
+  {
+   "word": "vacation",
+   "zh": "假期",
+   "first": 6,
+   "minBookRank": 54,
+   "nBooks": 1,
+   "freq": 1504
+  },
+  {
+   "word": "all",
+   "zh": "完全",
+   "first": 6,
+   "minBookRank": 55,
+   "nBooks": 1,
+   "freq": 25
+  },
+  {
+   "word": "lovely",
+   "zh": "可爱的",
+   "first": 6,
+   "minBookRank": 57,
+   "nBooks": 1,
+   "freq": 4836
+  },
+  {
+   "word": "leaf",
+   "zh": "叶子",
+   "first": 6,
+   "minBookRank": 58,
+   "nBooks": 1,
+   "freq": 5029
+  },
+  {
+   "word": "fall",
+   "zh": "落下",
+   "first": 6,
+   "minBookRank": 59,
+   "nBooks": 1,
+   "freq": 1232
+  },
+  {
+   "word": "paint",
+   "zh": "绘画",
+   "first": 6,
+   "minBookRank": 60,
+   "nBooks": 1,
+   "freq": 3445
+  },
+  {
+   "word": "january",
+   "zh": "一月",
+   "first": 6,
+   "minBookRank": 61,
+   "nBooks": 1,
+   "freq": 194
+  },
+  {
+   "word": "february",
+   "zh": "二月",
+   "first": 6,
+   "minBookRank": 62,
+   "nBooks": 1,
+   "freq": 609
+  },
+  {
+   "word": "march",
+   "zh": "三月",
+   "first": 6,
+   "minBookRank": 63,
+   "nBooks": 1,
+   "freq": 492
+  },
+  {
+   "word": "april",
+   "zh": "四月",
+   "first": 6,
+   "minBookRank": 64,
+   "nBooks": 1,
+   "freq": 519
+  },
+  {
+   "word": "may",
+   "zh": "五月",
+   "first": 6,
+   "minBookRank": 65,
+   "nBooks": 1,
+   "freq": 55
+  },
+  {
+   "word": "june",
+   "zh": "六月",
+   "first": 6,
+   "minBookRank": 66,
+   "nBooks": 1,
+   "freq": 467
+  },
+  {
+   "word": "july",
+   "zh": "七月",
+   "first": 6,
+   "minBookRank": 67,
+   "nBooks": 1,
+   "freq": 498
+  },
+  {
+   "word": "august",
+   "zh": "八月",
+   "first": 6,
+   "minBookRank": 68,
+   "nBooks": 1,
+   "freq": 560
+  },
+  {
+   "word": "september",
+   "zh": "九月",
+   "first": 6,
+   "minBookRank": 69,
+   "nBooks": 1,
+   "freq": 494
+  },
+  {
+   "word": "october",
+   "zh": "十月",
+   "first": 6,
+   "minBookRank": 70,
+   "nBooks": 1,
+   "freq": 468
+  },
+  {
+   "word": "november",
+   "zh": "十一月",
+   "first": 6,
+   "minBookRank": 71,
+   "nBooks": 1,
+   "freq": 469
+  },
+  {
+   "word": "december",
+   "zh": "十二月",
+   "first": 6,
+   "minBookRank": 72,
+   "nBooks": 1,
+   "freq": 405
+  },
+  {
+   "word": "few",
+   "zh": "不多",
+   "first": 6,
+   "minBookRank": 73,
+   "nBooks": 1,
+   "freq": 575
+  },
+  {
+   "word": "thing",
+   "zh": "事情",
+   "first": 6,
+   "minBookRank": 75,
+   "nBooks": 1,
+   "freq": 823
+  },
+  {
+   "word": "meet",
+   "zh": "集会",
+   "first": 6,
+   "minBookRank": 76,
+   "nBooks": 1,
+   "freq": 859
+  },
+  {
+   "word": "year",
+   "zh": "年",
+   "first": 6,
+   "minBookRank": 80,
+   "nBooks": 1,
+   "freq": 112
+  },
+  {
+   "word": "contest",
+   "zh": "比赛",
+   "first": 6,
+   "minBookRank": 82,
+   "nBooks": 1,
+   "freq": 3575
+  },
+  {
+   "word": "national",
+   "zh": "国家的",
+   "first": 6,
+   "minBookRank": 84,
+   "nBooks": 1,
+   "freq": 243
+  },
+  {
+   "word": "christmas",
+   "zh": "圣诞节",
+   "first": 6,
+   "minBookRank": 88,
+   "nBooks": 1,
+   "freq": 1170
+  },
+  {
+   "word": "game",
+   "zh": "游戏",
+   "first": 6,
+   "minBookRank": 90,
+   "nBooks": 1,
+   "freq": 305
+  },
+  {
+   "word": "roll",
+   "zh": "滚动",
+   "first": 6,
+   "minBookRank": 91,
+   "nBooks": 1,
+   "freq": 2595
+  },
+  {
+   "word": "chocolate",
+   "zh": "巧克力",
+   "first": 6,
+   "minBookRank": 93,
+   "nBooks": 1,
+   "freq": 3267
+  },
+  {
+   "word": "bunny",
+   "zh": "兔子",
+   "first": 6,
+   "minBookRank": 94,
+   "nBooks": 1,
+   "freq": 9203
+  },
+  {
+   "word": "first",
+   "zh": "第一",
+   "first": 6,
+   "minBookRank": 97,
+   "nBooks": 1,
+   "freq": 83
+  },
+  {
+   "word": "second",
+   "zh": "第二",
+   "first": 6,
+   "minBookRank": 98,
+   "nBooks": 1,
+   "freq": 486
+  },
+  {
+   "word": "third",
+   "zh": "第三",
+   "first": 6,
+   "minBookRank": 99,
+   "nBooks": 1,
+   "freq": 835
+  },
+  {
+   "word": "fourth",
+   "zh": "第四",
+   "first": 6,
+   "minBookRank": 100,
+   "nBooks": 1,
+   "freq": 3003
+  },
+  {
+   "word": "fifth",
+   "zh": "第五",
+   "first": 6,
+   "minBookRank": 101,
+   "nBooks": 1,
+   "freq": 4292
+  },
+  {
+   "word": "twelfth",
+   "zh": "第十二",
+   "first": 6,
+   "minBookRank": 102,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "twentieth",
+   "zh": "第二十",
+   "first": 6,
+   "minBookRank": 103,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "thirtieth",
+   "zh": "第三十",
+   "first": 6,
+   "minBookRank": 106,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "special",
+   "zh": "特殊的",
+   "first": 6,
+   "minBookRank": 107,
+   "nBooks": 1,
+   "freq": 273
+  },
+  {
+   "word": "fool",
+   "zh": "蠢人",
+   "first": 6,
+   "minBookRank": 108,
+   "nBooks": 1,
+   "freq": 7585
+  },
+  {
+   "word": "kitten",
+   "zh": "小猫",
+   "first": 6,
+   "minBookRank": 109,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "diary",
+   "zh": "日记",
+   "first": 6,
+   "minBookRank": 110,
+   "nBooks": 1,
+   "freq": 4586
+  },
+  {
+   "word": "still",
+   "zh": "仍然",
+   "first": 6,
+   "minBookRank": 111,
+   "nBooks": 1,
+   "freq": 390
+  },
+  {
+   "word": "noise",
+   "zh": "噪音",
+   "first": 6,
+   "minBookRank": 112,
+   "nBooks": 1,
+   "freq": 3061
+  },
+  {
+   "word": "fur",
+   "zh": "动物皮毛",
+   "first": 6,
+   "minBookRank": 113,
+   "nBooks": 1,
+   "freq": 8165
+  },
+  {
+   "word": "open",
+   "zh": "开着的",
+   "first": 6,
+   "minBookRank": 114,
+   "nBooks": 1,
+   "freq": 283
+  },
+  {
+   "word": "climbing",
+   "zh": "攀登",
+   "first": 6,
+   "minBookRank": 122,
+   "nBooks": 1,
+   "freq": 5692
+  },
+  {
+   "word": "each",
+   "zh": "每个",
+   "first": 6,
+   "minBookRank": 128,
+   "nBooks": 1,
+   "freq": 168
+  },
+  {
+   "word": "other",
+   "zh": "其他",
+   "first": 6,
+   "minBookRank": 129,
+   "nBooks": 1,
+   "freq": 46
+  },
+  {
+   "word": "excited",
+   "zh": "兴奋地",
+   "first": 6,
+   "minBookRank": 131,
+   "nBooks": 1,
+   "freq": 6352
+  },
+  {
+   "word": "like",
+   "zh": "像⋯⋯那样",
+   "first": 6,
+   "minBookRank": 132,
+   "nBooks": 1,
+   "freq": 96
+  },
+  {
+   "word": "keep",
+   "zh": "保持",
+   "first": 6,
+   "minBookRank": 138,
+   "nBooks": 1,
+   "freq": 656
+  },
+  {
+   "word": "bamboo",
+   "zh": "竹子",
+   "first": 6,
+   "minBookRank": 144,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "its",
+   "zh": "它的",
+   "first": 6,
+   "minBookRank": 145,
+   "nBooks": 1,
+   "freq": 95
+  },
+  {
+   "word": "anything",
+   "zh": "任何事物",
+   "first": 6,
+   "minBookRank": 147,
+   "nBooks": 1,
+   "freq": 1065
+  },
+  {
+   "word": "else",
+   "zh": "另外",
+   "first": 6,
+   "minBookRank": 148,
+   "nBooks": 1,
+   "freq": 833
+  },
+  {
+   "word": "exhibition",
+   "zh": "展览",
+   "first": 6,
+   "minBookRank": 149,
+   "nBooks": 1,
+   "freq": 4350
+  },
+  {
+   "word": "say",
+   "zh": "说；讲",
+   "first": 6,
+   "minBookRank": 150,
+   "nBooks": 1,
+   "freq": 496
+  },
+  {
+   "word": "sushi",
+   "zh": "寿司",
+   "first": 6,
+   "minBookRank": 152,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "teach",
+   "zh": "教",
+   "first": 6,
+   "minBookRank": 153,
+   "nBooks": 1,
+   "freq": 3806
+  },
+  {
+   "word": "sure",
+   "zh": "当然",
+   "first": 6,
+   "minBookRank": 154,
+   "nBooks": 1,
+   "freq": 716
+  },
+  {
+   "word": "science",
+   "zh": "科学",
+   "first": 7,
+   "minBookRank": 1,
+   "nBooks": 1,
+   "freq": 440
+  },
+  {
+   "word": "museum",
+   "zh": "博物馆",
+   "first": 7,
+   "minBookRank": 2,
+   "nBooks": 1,
+   "freq": 1744
+  },
+  {
+   "word": "bookstore",
+   "zh": "书店",
+   "first": 7,
+   "minBookRank": 4,
+   "nBooks": 1,
+   "freq": 5635
+  },
+  {
+   "word": "cinema",
+   "zh": "电影院",
+   "first": 7,
+   "minBookRank": 5,
+   "nBooks": 1,
+   "freq": 3953
+  },
+  {
+   "word": "hospital",
+   "zh": "医院",
+   "first": 7,
+   "minBookRank": 6,
+   "nBooks": 1,
+   "freq": 1345
+  },
+  {
+   "word": "crossing",
+   "zh": "十字路口",
+   "first": 7,
+   "minBookRank": 7,
+   "nBooks": 1,
+   "freq": 5948
+  },
+  {
+   "word": "left",
+   "zh": "左",
+   "first": 7,
+   "minBookRank": 9,
+   "nBooks": 1,
+   "freq": 448
+  },
+  {
+   "word": "taxi",
+   "zh": "出租汽车",
+   "first": 7,
+   "minBookRank": 14,
+   "nBooks": 1,
+   "freq": 7789
+  },
+  {
+   "word": "ship",
+   "zh": "船",
+   "first": 7,
+   "minBookRank": 15,
+   "nBooks": 1,
+   "freq": 1348
+  },
+  {
+   "word": "subway",
+   "zh": "地铁",
+   "first": 7,
+   "minBookRank": 16,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "down",
+   "zh": "减少",
+   "first": 7,
+   "minBookRank": 19,
+   "nBooks": 1,
+   "freq": 311
+  },
+  {
+   "word": "stop",
+   "zh": "停下",
+   "first": 7,
+   "minBookRank": 21,
+   "nBooks": 1,
+   "freq": 1038
+  },
+  {
+   "word": "early",
+   "zh": "早到的",
+   "first": 7,
+   "minBookRank": 23,
+   "nBooks": 1,
+   "freq": 801
+  },
+  {
+   "word": "helmet",
+   "zh": "头盔",
+   "first": 7,
+   "minBookRank": 24,
+   "nBooks": 1,
+   "freq": 8791
+  },
+  {
+   "word": "must",
+   "zh": "必须",
+   "first": 7,
+   "minBookRank": 25,
+   "nBooks": 1,
+   "freq": 218
+  },
+  {
+   "word": "wear",
+   "zh": "戴",
+   "first": 7,
+   "minBookRank": 26,
+   "nBooks": 1,
+   "freq": 2664
+  },
+  {
+   "word": "traffic",
+   "zh": "交通",
+   "first": 7,
+   "minBookRank": 29,
+   "nBooks": 1,
+   "freq": 1435
+  },
+  {
+   "word": "sled",
+   "zh": "雪橇",
+   "first": 7,
+   "minBookRank": 34,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "ferry",
+   "zh": "轮渡",
+   "first": 7,
+   "minBookRank": 36,
+   "nBooks": 1,
+   "freq": 6574
+  },
+  {
+   "word": "film",
+   "zh": "电影",
+   "first": 7,
+   "minBookRank": 40,
+   "nBooks": 1,
+   "freq": 677
+  },
+  {
+   "word": "supermarket",
+   "zh": "超市",
+   "first": 7,
+   "minBookRank": 44,
+   "nBooks": 1,
+   "freq": null
+  },
+  {
+   "word": "evening",
+   "zh": "晚上",
+   "first": 7,
+   "minBookRank": 45,
+   "nBooks": 1,
+   "freq": 2378
+  }
+ ]
+}
