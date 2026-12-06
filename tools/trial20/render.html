@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>word-beat 试产批 · 20 词成色报告</title>
+<style>
+  body { margin: 0; background: #12121e; color: #e8eaf2; font-family: "PingFang SC", sans-serif; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 36px 28px 60px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .sub { color: #8a93ad; font-size: 13px; margin-bottom: 28px; }
+  .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+  .card { background: #1a1a2c; border: 1px solid #2a2a42; border-radius: 14px; padding: 18px 10px 14px; text-align: center; position: relative; }
+  .card canvas { display: block; margin: 0 auto; }
+  .w { font-weight: 700; font-size: 17px; margin-top: 10px; }
+  .zh { color: #8a93ad; font-size: 13px; margin-top: 2px; }
+  .src { position: absolute; top: 8px; right: 10px; font-size: 10px; padding: 2px 7px; border-radius: 8px; }
+  .lucide { background: rgba(62,207,142,.15); color: #3ecf8e; }
+  .ai { background: rgba(255,157,75,.18); color: #ff9d4b; }
+  .dual { grid-column: span 1; }
+  .vs { color: #666f88; font-size: 11px; margin: 4px 0 0; }
+  h2 { font-size: 18px; margin: 40px 0 14px; color: #cdd3e6; }
+  .ref { display: grid; grid-template-columns: repeat(8, 1fr); gap: 12px; }
+  .ref .card { padding: 14px 6px 10px; }
+  .sents { font-size: 13.5px; line-height: 1.9; color: #b9bfd2; }
+  .sents b { color: #ffe14d; font-weight: 600; }
+  .sents .g { color: #666f88; font-size: 11px; margin-right: 8px; }
+  .sents .zhline { color: #7d8499; }
+  .sents p { margin: 2px 0 10px; }
+  .wordblock { margin-bottom: 14px; border-left: 2px solid #2a2a42; padding-left: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>试产批 · 20 词图标成色</h1>
+  <div class="sub">渲染参数与游戏 drawWordIcon 完全一致（24×24 · stroke 1.6 · round cap/join）· 绿标=lucide 直映射 · 橙标=AI 直出 · hat 双样本对比</div>
+  <div class="grid" id="grid"></div>
+  <h2>对照 · 现有库样例（手工精修基准）</h2>
+  <div class="ref" id="ref"></div>
+  <h2>例句样本 · 每词 3 级（g1 口语短句 / g2 描述 / g3 长句）</h2>
+  <div class="sents" id="sents"></div>
+</div>
+<script>
+let LUCIDE, AI, WORDS;
+
+function drawIcon(paths, cv, s, col) { // same geometry as drawWordIcon
+  const c = cv.getContext('2d');
+  const px = Math.round(24 * s);
+  cv.width = px; cv.height = px;
+  c.save();
+  c.scale(s, s);
+  c.lineJoin = 'round'; c.lineCap = 'round';
+  c.lineWidth = 1.6;
+  c.strokeStyle = col;
+  c.globalAlpha = 0.95;
+  for (const d of paths) {
+    const p = new Path2D(d);
+    c.stroke(p);
+  }
+  c.restore();
+}
+
+const S = 4.2;                       // icon render size in the report grid
+function buildDom() {
+  const grid = document.getElementById('grid');
+  for (const w of WORDS) {
+    const card = document.createElement('div');
+    card.className = 'card';
+    const src = LUCIDE[w.word] ? 'lucide' : 'ai';
+    const label = src === 'lucide'
+      ? '<span class="src lucide">lucide · ' + LUCIDE[w.word].icon + '</span>'
+      : '<span class="src ai">AI 直出</span>';
+    let inner;
+    if (w.word === 'hat') {            // dual sample: lucide hard-hat vs AI sun-hat
+      inner = '<canvas data-p="lucide:hat"></canvas><div class="vs">↑ lucide hard-hat</div>' +
+              '<canvas data-p="ai:sunHat"></canvas><div class="vs">↑ AI 直出 sun-hat</div>';
+    } else {
+      inner = '<canvas data-p="' + src + ':' + w.word + '"></canvas>';
+    }
+    card.innerHTML = inner + '<div class="w">' + w.word + '</div><div class="zh">' + w.zh + '</div>' + label;
+    grid.appendChild(card);
+  }
+  const ref = document.getElementById('ref');
+  const REF_ICONS = {
+  banana: ["M4 13c3.5-2 8-2 10 2a5.5 5.5 0 0 1 8 5","M5.15 17.89c5.52-1.52 8.65-6.89 7-12C11.55 4 11.5 2 13 2c3.22 0 5 5.5 5 8 0 6.5-4.2 12-10.49 12C5.11 22 2 22 2 20c0-1.5 1.14-1.55 3.15-2.11"],
+  tiger: ["M6 6l2-3 2.5 2","M18 6l-2-3-2.5 2","M12 22c4 0 7-2.5 7-6 0-3-2-5.5-4-7l1-3-3 1.5a10 10 0 0 0-2 0L8 6l1 3c-2 1.5-4 4-4 7 0 3.5 3 6 7 6z"],
+  apple: ["M12 6.528V3a1 1 0 0 1 1-1","M18.237 21A15 15 0 0 0 22 11a6 6 0 0 0-10-4.472A6 6 0 0 0 2 11a15.1 15.1 0 0 0 3.763 10 3 3 0 0 0 3.648.648 5.5 5.5 0 0 1 5.178 0A3 3 0 0 0 18.237 21"],
+  cat: ["M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7 .57 1.07 1 2.24 1 3.44C21 17.9 16.97 21 12 21s-9-3-9-7.56c0-1.25.5-2.4 1-3.44 0 0-1.89-6.42-.5-7s4.72.23 6.5 2.23A9 9 0 0 1 12 5","M8 14v.5","M16 14v.5","M11.25 16.25h1.5L12 17z"],
+  bus: ["M8 6v6","M15 6v6","M2 12h19.6","M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2s-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3","M5 18 A2 2 0 1 0 9 18 A2 2 0 1 0 5 18 Z","M9 18h5","M14 18 A2 2 0 1 0 18 18 A2 2 0 1 0 14 18 Z"],
+  cake: ["M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8","M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1","M2 21h20","M7 8v3","M12 8v3","M17 8v3","M7 4h.01","M12 4h.01","M17 4h.01"],
+  candy: ["M10 7v10.9","M14 6.1V17","M16 7V3a1 1 0 0 1 1.707-.707 2.5 2.5 0 0 0 2.152.717 1 1 0 0 1 1.131 1.131 2.5 2.5 0 0 0 .717 2.152A1 1 0 0 1 21 8h-4","M16.536 7.465a5 5 0 0 0-7.072 0l-2 2a5 5 0 0 0 0 7.07 5 5 0 0 0 7.072 0l2-2a5 5 0 0 0 0-7.07","M8 17v4a1 1 0 0 1-1.707.707 2.5 2.5 0 0 0-2.152-.717 1 1 0 0 1-1.131-1.131 2.5 2.5 0 0 0-.717-2.152A1 1 0 0 1 3 16h4"],
+  robot: ["M12 2v3","M8 5h8a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z","M9 11h.01","M15 11h.01","M10 15h4","M4 10v3","M20 10v3"]
+};
+for (const [name, paths] of Object.entries(REF_ICONS)) {
+  const card = document.createElement('div');
+  card.className = 'card';
+    card.innerHTML = '<canvas data-raw="' + encodeURIComponent(JSON.stringify(paths)) + '"></canvas><div class="w">' + name + '</div>';
+    ref.appendChild(card);
+  }
+}
+// paint all canvases (data via fetch — the report is served over http by serve-all)
+async function load() {
+  const [l, a, w] = await Promise.all([
+    fetch('icons-lucide.json').then(r => r.json()),
+    fetch('ai-icons.json').then(r => r.json()),
+    fetch('trial20.json').then(r => r.json())
+  ]);
+  LUCIDE = l; AI = a; WORDS = w;
+  buildDom();
+  document.querySelectorAll('canvas[data-p]').forEach(cv => {
+    const [src, name] = cv.dataset.p.split(':');
+    drawIcon((src === 'lucide' ? LUCIDE : AI)[name].paths, cv, S, '#e8eaf2');
+  });
+  document.querySelectorAll('canvas[data-raw]').forEach(cv => {
+    drawIcon(JSON.parse(decodeURIComponent(cv.dataset.raw)), cv, S * 0.9, '#8a93ad');
+  });
+  const sen = document.getElementById('sents');
+  for (const w of WORDS) {
+    const blk = document.createElement('div');
+    blk.className = 'wordblock';
+    blk.innerHTML = '<b>' + w.word + '</b> <span style="color:#666f88">' + w.zh + ' · 音节 ' + w.syllables.join('-') + '</span>' +
+      w.sents.map(s => '<p><span class="g">g' + s.g + '</span>' + s.t + '<br><span class="zhline">' + s.zh + '</span></p>').join('');
+    sen.appendChild(blk);
+  }
+}
+load();
+</script>
+</body>
+</html>
