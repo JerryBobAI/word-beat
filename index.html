@@ -611,24 +611,32 @@ var voice = null;
 function pickVoice() {
   var vs = speechSynthesis.getVoices();
   var i;                                            // local voices first: Chrome's Google network voice dies with no route to Google — silently
-  for (i = 0; i < vs.length; i++) if (vs[i].localService && /en[-_]US/i.test(vs[i].lang) && /Samantha|Aria|Zira/i.test(vs[i].name)) return vs[i];
-  for (i = 0; i < vs.length; i++) if (vs[i].localService && /en[-_]US/i.test(vs[i].lang)) return vs[i];
-  for (i = 0; i < vs.length; i++) if (vs[i].localService && /^en/i.test(vs[i].lang)) return vs[i];
-  for (var j = 0; j < vs.length; j++) if (/^en/i.test(vs[j].lang)) return vs[j];   // last resort: a network voice
-  return null;
+  voice = null;
+  for (i = 0; i < vs.length; i++) if (vs[i].localService && /en[-_]US/i.test(vs[i].lang) && /Samantha|Aria|Zira/i.test(vs[i].name)) { voice = vs[i]; return voice; }
+  for (i = 0; i < vs.length; i++) if (vs[i].localService && /en[-_]US/i.test(vs[i].lang)) { voice = vs[i]; return voice; }
+  for (i = 0; i < vs.length; i++) if (vs[i].localService && /^en/i.test(vs[i].lang)) { voice = vs[i]; return voice; }
+  for (var j = 0; j < vs.length; j++) if (/^en/i.test(vs[j].lang)) { voice = vs[j]; return voice; }   // last resort: a network voice
+  return voice;
 }
 if (!SHOT && 'speechSynthesis' in window) {
   pickVoice();
-  speechSynthesis.onvoiceschanged = pickVoice;
+  speechSynthesis.onvoiceschanged = pickVoice;      // the cache refreshes here too — iOS loads its voice list late
 }
 var utterPin = [];                        // pin utterances vs GC — Chrome drops queued speech otherwise
+var TTSDBG = /[?&]debug=1/.test(location.search);
+var ttsDbg = { sayN: 0, startN: 0, errN: 0, lastErr: '' };
 function say(text, rate, onWord, onEnd) {
+  if (TTSDBG) ttsDbg.sayN++;           // count every call, even the ones the paused gate drops — the debug strip must see the attempt
   if (SHOT || paused || !('speechSynthesis' in window)) { if (onEnd) after(300, onEnd); return; }
   if (text.length === 1 && LETTER_NAMES[text.toLowerCase()]) text = LETTER_NAMES[text.toLowerCase()];   // a bare letter reads "capital X" — spell its name instead
   var u = new SpeechSynthesisUtterance(text);
   u.voice = voice || pickVoice();
   u.lang = 'en-US'; u.rate = rate || 0.85; u.pitch = 1.15; u.volume = 1;
   if (onWord) u.onboundary = function (e) { onWord(e.charIndex); };
+  if (TTSDBG) {                        // real-phone vitals: did the engine even accept the utterance?
+    u.onstart = function () { ttsDbg.startN++; };
+    u.onerror = function (e) { ttsDbg.errN++; ttsDbg.lastErr = (e && e.error) || 'unknown'; };
+  }
   if (onEnd) {                           // Chrome sometimes never fires onend — timer backstop
     var fired = false;
     var fire = function () { if (!fired) { fired = true; onEnd(); } };
@@ -1131,9 +1139,9 @@ function nextWord() {
 function startGame() {
   ensureAudio();
   if (!SHOT && 'speechSynthesis' in window) {
-    try {                                              // iOS: the first speak() must land inside a user gesture, or the whole TTS engine stays mute — warm it with a muted word
+    try {                                              // iOS: the first speak() must land inside a user gesture, or the whole TTS engine stays mute — warm it with a near-silent word
       var warm = new SpeechSynthesisUtterance('ok');
-      warm.volume = 0; warm.rate = 2;
+      warm.volume = 0.01; warm.rate = 2;               // 0.01, not 0: iOS is suspected of skipping zero-volume playback, which would leave the engine cold
       speechSynthesis.speak(warm);
     } catch (e) {}
   }
@@ -1736,7 +1744,7 @@ function autoResume() {                  // back: resume, and re-arm a mic that 
   autoPaused = false;
   if (actx && actx.state === 'suspended') ensureAudio();   // iOS suspends the context in background — same unlock recipe as a gesture
   try { speechSynthesis.cancel(); } catch (e) {}           // the background killed any queued utterances — drop the corpses
-  if (!SHOT && 'speechSynthesis' in window) { try { var w = new SpeechSynthesisUtterance('ok'); w.volume = 0; w.rate = 2; speechSynthesis.speak(w); } catch (e) {} }   // re-warm the engine: backgrounded TTS stays silent until spoken to (user call, 2026-12-06)
+  if (!SHOT && 'speechSynthesis' in window) { try { var w = new SpeechSynthesisUtterance('ok'); w.volume = 0.01; w.rate = 2; speechSynthesis.speak(w); } catch (e) {} }   // re-warm the engine: backgrounded TTS stays silent until spoken to (user call, 2026-12-06)
   togglePause();
   if (awaitRepeat && !recProc) { awaitRepeat.hi = 0; startRec(); }
 }
@@ -2576,6 +2584,20 @@ function draw() {
     for (var di = 0; di < recDiag.log.length; di++) {
       cx.fillStyle = 'rgba(140,255,170,' + (0.35 + 0.65 * (di + 1) / recDiag.log.length) + ')';
       cx.fillText((di + 1) + '. ' + recDiag.log[di], 14, 22 + di * 16);
+    }
+  }
+  if (TTSDBG) {                          // speech diagnosis (?debug=1), top-left under the mic log — a real phone is the only oracle for silent TTS
+    cx.textAlign = 'left'; cx.textBaseline = 'alphabetic';
+    cx.font = '12px monospace';
+    var vs9 = 'speechSynthesis' in window ? speechSynthesis.getVoices().length : 0;
+    var t9 = [
+      'voices ' + vs9 + ' · pick ' + (voice ? voice.name.slice(0, 20) : 'NONE'),
+      'say ' + ttsDbg.sayN + ' · start ' + ttsDbg.startN + ' · err ' + ttsDbg.errN + (ttsDbg.lastErr ? ' · ' + ttsDbg.lastErr : ''),
+      'paused ' + !!paused + ' · actx ' + (actx ? actx.state : 'none')
+    ];
+    for (var ti9 = 0; ti9 < t9.length; ti9++) {
+      cx.fillStyle = 'rgba(255,220,120,' + (0.5 + 0.5 * (ti9 + 1) / t9.length) + ')';
+      cx.fillText(t9[ti9], 14, (recDiag.log.length ? 22 + recDiag.log.length * 16 + 8 : 22) + ti9 * 16);
     }
   }
   cx.globalAlpha = 1;
