@@ -1752,7 +1752,7 @@ function update() {
       rings.push({ x: W / 2, y: H * 0.35, t: t, rainbow: true });   // chart done = ring, not left to combo luck
       say(wd.word, 0.8);
       say(wd.zh, 1.1);                     // English then Chinese meaning
-      floats.push({ txt: wd.word, zh: wd.zh, x: W / 2, y: H * 0.35, t: t, col: '#fff', big: true, life: 2.6 });
+      floats.push({ txt: wd.word, x: W / 2, y: H * 0.35, t: t, col: '#fff', big: true, life: 2.6 });   // EN only — same call as the sentence float: the title's subtitle already carries the zh (user call, 2026-12-06)
       var echoOn = false;                  // word echo: record only AFTER the demo readings finish —
       function beginEcho() {               // a fixed 2600ms timer could start mid-speech and bake the demo into the blob
         if (echoOn || state !== 'play') return;
@@ -1973,24 +1973,13 @@ function draw() {
     var a2 = pr < 0.6 ? 0 : (pr - 0.6) / 0.4; // hold full alpha, fade only at the end
     cx.globalAlpha = 1 - a2;
     cx.fillStyle = fl.col;
-    if (fl.big) {                                        // big payoff float: EN line + zh line beneath, each width-fitted — one glued line used to blow past phone screens
+    if (fl.big) {                                        // big payoff float: one EN line, width-fitted — the zh line is gone, same call as the sentence float (2026-12-06)
       var bigFs = fl.txt.length > 30 ? 26 : (fl.txt.length > 12 ? 40 : 54);
       if (IS_TOUCH) bigFs = Math.round(bigFs * 0.72);    // phones read oversized at full float scale — 54/40 shrink, desktop keeps its numbers
       cx.font = '600 ' + bigFs + 'px ' + FONT;
       var bw = cx.measureText(fl.txt).width;
       if (bw > W - 32) bigFs = Math.max(14, bigFs * (W - 32) / bw);   // long sentences still shrink to fit, independently of the touch scale
       cx.font = '600 ' + bigFs + 'px ' + FONT;
-      if (fl.zh) {
-        var zf = Math.round(bigFs * 0.55);
-        cx.font = '600 ' + zf + 'px ' + FONT;
-        var zw = cx.measureText(fl.zh).width;
-        if (zw > W - 32) zf = Math.max(12, zf * (W - 32) / zw);
-        cx.font = '600 ' + zf + 'px ' + FONT;
-        cx.fillStyle = '#8a93ad';                          // zh reads as a subtitle — grey, same hue as every other zh line in the game
-        cx.fillText(fl.zh, fl.x, fl.y - pr * 50 + bigFs * 1.15);   // a real line of air between EN and zh — 0.72em had them glued together
-        cx.fillStyle = fl.col;
-        cx.font = '600 ' + bigFs + 'px ' + FONT;   // restore before the EN line draws
-      }
     } else cx.font = '600 ' + (fl.fs || 20) + 'px ' + FONT;
     cx.textAlign = 'center'; cx.textBaseline = 'middle';
     if (!fl.big) { cx.lineWidth = 4; cx.strokeStyle = 'rgba(10,12,26,0.8)'; cx.strokeText(fl.txt, fl.x, fl.y - pr * 50); }
@@ -3534,7 +3523,7 @@ if (SHOT) {
     phase = 'word';
     notes = [{ s: 'ba', t: 3.57, lane: 1, done: false, judged: null }];
     rings.push({ x: W / 2, y: H * 0.35, t: 2.15, rainbow: true });
-    floats.push({ txt: 'banana', zh: '香蕉', x: W / 2, y: H * 0.35, t: 2.15, col: '#fff', big: true, life: 2.6 });
+    floats.push({ txt: 'banana', x: W / 2, y: H * 0.35, t: 2.15, col: '#fff', big: true, life: 2.6 });
     floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 64, t: 2.15, col: '#ffe14d', life: 2.4, fs: 26, coin: true });
   }
   else if (/[?&]shot=14/.test(location.search)) {   // hero-out staging: the finished sentence gliding out as the next word's title lands
