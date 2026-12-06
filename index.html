@@ -3246,6 +3246,19 @@ function drawSettingsIcon(x, y, r, t) {   // sliders — the settings icon that 
   }
   cx.restore();
 }
+function drawCameraIcon(x, y, r, col) {   // inline vector camera, same family as the gear/pause glyphs — the one emoji on the page breaks the set
+  cx.save();
+  cx.translate(x, y);
+  cx.strokeStyle = col; cx.lineWidth = 2; cx.lineCap = 'round'; cx.lineJoin = 'round';
+  var bw = r * 1.5, bh = r;
+  roundRect(-bw / 2, -bh / 2, bw, bh, r * 0.3); cx.stroke();
+  cx.beginPath(); cx.arc(0, 0, r * 0.34, 0, 7); cx.stroke();
+  cx.beginPath();                                          // viewfinder bump
+  cx.moveTo(-r * 0.38, -bh / 2); cx.lineTo(-r * 0.22, -bh / 2 - r * 0.3);
+  cx.lineTo(r * 0.22, -bh / 2 - r * 0.3); cx.lineTo(r * 0.38, -bh / 2);
+  cx.stroke();
+  cx.restore();
+}
 var BUILD = '';                                        // build stamp = the file's own Last-Modified, read once via HEAD — no manual bumping
 if (!/^\s*file:/i.test(location.href)) fetch(location.href, { method: 'HEAD' }).then(function (r) {
   var d = r.headers.get('last-modified');
@@ -3794,7 +3807,8 @@ function drawResult() {
   roundRect(savePill.x, savePill.y, savePill.w, savePill.h, 23); cx.fill();
   cx.strokeStyle = 'rgba(78,205,196,0.7)'; cx.lineWidth = 2; roundRect(savePill.x, savePill.y, savePill.w, savePill.h, 23); cx.stroke();
   cx.fillStyle = '#4ecdc4'; cx.font = '600 20px ' + FONT;
-  cx.fillText('📷 保存成绩卡', savePill.x + savePill.w / 2, tapY);
+  cx.fillText('保存成绩卡', savePill.x + savePill.w / 2 + 12, tapY);
+  drawCameraIcon(savePill.x + savePill.w / 2 - 62, tapY - 1, 10, '#4ecdc4');
   cx.restore();
   drawMark();                                          // provenance stamp: survives screenshots and reuploads
 }
