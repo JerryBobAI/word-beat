@@ -1744,7 +1744,7 @@ function update() {
     wordDone = true;
     chartFadeAt = notes.some(function (nn) { return nn.judged === 'miss'; }) ? -1 : t;   // clean chart fades home; a miss keeps the colours
     score += 300;
-    floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 104, t: t, col: '#ffe14d', life: 2.4, fs: 26, coin: true });   // the exact payoff floats with the ring; -104 keeps it clear of the sentence float even after both drift up 50px
+    floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 64, t: t, col: '#ffe14d', life: 2.4, fs: 26, coin: true });   // the exact payoff floats with the ring — the sentence float is gone, so -64 is headroom again
     if (phase === 'word') {
       var wd = WORDS[wordIx];
       wordChord(wd.tones);                 // the word's own motif as payoff
@@ -1783,7 +1783,7 @@ function update() {
       confettiRain();
       rings.push({ x: W / 2, y: H * 0.35, t: t, rainbow: true });   // sentence chart done: same ring as the word chart
       say(curSent.t, 1);                   // fluent repeat after playing it
-      floats.push({ txt: curSent.t, zh: curSent.zh, x: W / 2, y: H * 0.35, t: t, col: '#4ecdc4', big: true, life: 2.8 });
+                                           // no sentence float here: the title already shows this exact sentence — a second copy read as clutter and overflowed phones (user call, 2026-12-06)
       after(2800, function () {            // then type the sentence you just played — the echo stage follows it
         if (state !== 'play') return;
         if (settings.typeDrill) startTyping();
@@ -3532,7 +3532,7 @@ if (SHOT) {
     notes = [{ s: 'ba', t: 3.57, lane: 1, done: false, judged: null }];
     rings.push({ x: W / 2, y: H * 0.35, t: 2.15, rainbow: true });
     floats.push({ txt: 'banana', zh: '香蕉', x: W / 2, y: H * 0.35, t: 2.15, col: '#fff', big: true, life: 2.6 });
-    floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 104, t: 2.15, col: '#ffe14d', life: 2.4, fs: 26, coin: true });
+    floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 64, t: 2.15, col: '#ffe14d', life: 2.4, fs: 26, coin: true });
   }
   else if (/[?&]shot=14/.test(location.search)) {   // hero-out staging: the finished sentence gliding out as the next word's title lands
     state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
