@@ -1357,7 +1357,7 @@ function layoutSent(text) {            // the hero title's fit+wrap as a pure fu
   for (var r3 = 0; r3 < rows; r3++) {
     var rw3 = 0;
     for (i = 0; i < ws.length; i++) if (rowOf[i] === r3) rw3 += (rw3 > 0 ? gap : 0) + ws[i];
-    rowX.push(W / 2 - rw3 / 2 + (r3 === 0 ? 35 * ik : 0));   // row 0 pairs with the icon, the rest centre plain — the banner's exact rule
+    rowX.push(W / 2 - rw3 / 2);   // every row centres its glyphs ALONE — the icon hangs left of row 0, out of the centring, so EN row 0 and the zh line share one centre axis (user call 2026-12-06)
   }
   return { fs: fs, gap: gap, ws: ws, toks: toks, rows: rows, rowOf: rowOf, rowX: rowX, lineH: lineH,
            zhY: rows > 1 ? hy + rows * lineH + 8 : hy + 42 };
@@ -1368,7 +1368,7 @@ function drawSentLayout(L, baseY, fs) {  // paint a sentence in its layout: toke
   for (var r = 0; r < L.rows; r++) {
     var rw = 0, i;
     for (i = 0; i < L.ws.length; i++) if (L.rowOf[i] === r) rw += (rw > 0 ? g : 0) + L.ws[i] * k;
-    var rx = W / 2 - rw / 2 + (r === 0 ? 35 * (fs / 44) : 0);
+    var rx = W / 2 - rw / 2;   // glyphs alone — must mirror layoutSent rowX exactly or panel→glide→banner rows would drift (user call 2026-12-06)
     var uy = baseY + r * Math.round(fs * 1.3);
     for (i = 0; i < L.ws.length; i++) if (L.rowOf[i] === r) {
       cx.fillText(L.toks[i], rx + L.ws[i] * k / 2, uy);
@@ -2128,9 +2128,9 @@ function draw() {
     cx.textAlign = 'center'; cx.textBaseline = 'middle';
     var coinTX = fl.x;
     if (fl.coin) {                                       // payoff float: a little gold coin leads the number — emoji reads too small at float sizes
-      var pw9 = cx.measureText(fl.txt).width + 31;       // pair = icon(22) + gap(9) + glyphs — centred as ONE unit on fl.x (user call 2026-12-06)
-      var cX = fl.x - pw9 / 2 + 11, cY = fl.y - pr * 50;
-      coinTX = fl.x + pw9 / 2 - cx.measureText(fl.txt).width / 2;
+      var tw9 = cx.measureText(fl.txt).width;            // "+300" centres ALONE on fl.x — the coin hangs left of the glyphs, out of the centring (user call 2026-12-06)
+      var cX = fl.x - tw9 / 2 - 20, cY = fl.y - pr * 50;   // coin centre: 11 radius + 9 gap off the text's left edge
+      coinTX = fl.x;
       cx.fillStyle = '#ffd700';
       cx.beginPath(); cx.arc(cX, cY, 11, 0, 7); cx.fill();
       cx.strokeStyle = 'rgba(122,84,0,0.55)'; cx.lineWidth = 2.5;
@@ -2209,10 +2209,10 @@ function draw() {
       } while (hTries < 4);
     }
   }
-  var ik = heroFs / 44;                                  // icon scale tracks the fitted font — the pair centring below needs it
+  var ik = heroFs / 44;                                  // icon scale tracks the fitted font — the icon at rowX[0]-46ik needs it
   heroLineH = Math.round(heroFs * 1.3);                  // row pitch when wrapped — global: launchFlyers reads it
   heroFsCur = heroFs;                                    // flyers land at the live banner font
-  var rowX = [W / 2 - hTot / 2 + 35 * ik, 0];            // row 0: centre the icon+text PAIR (icon rides 46ik left, 24ik half-width — glyphs alone centred shoved the pair right, user call 2026-12-06)
+  var rowX = [W / 2 - hTot / 2, 0];                      // glyphs centre ALONE on the axis — the icon hangs left of row 0 at rowX[0]-46ik, out of the centring (user call 2026-12-06: EN row 0 and zh must share one centre)
   var rowOf = [0];                                       // per-unit row index; wrap mode fills it below
   if (heroRows > 1 && hCuts) {
     var hsi = 0, hrw = [];
@@ -2223,7 +2223,7 @@ function draw() {
       hrw.push(hwr2);
     }
     rowX = [];
-    for (hr = 0; hr < heroRows; hr++) rowX.push(W / 2 - hrw[hr] / 2 + (hr === 0 ? 35 * ik : 0));   // row 0 still pairs with the icon, the rest centre plain
+    for (hr = 0; hr < heroRows; hr++) rowX.push(W / 2 - hrw[hr] / 2);   // every row centres its glyphs alone — icon rides left of row 0, uncentred
     heroZhY = heroY2 + heroRows * heroLineH + 8;         // the zh subtitle drops below the last row
   } else {
     heroZhY = heroY2 + 42;
