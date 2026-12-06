@@ -11,11 +11,19 @@ const slice = /[ab]$/.test(N) ? (N.endsWith('a') ? allSlice.slice(0, half) : all
 const batch = JSON.parse(fs.readFileSync(path.join(__dirname, 'batches/batch-' + N + '.json'), 'utf8'));
 
 const errs = [];
-const stem = w => w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.endsWith('ied') ? w.slice(0, -3) + 'y'
-  : /(?:[sxzo]|ch|sh)es$/.test(w) ? w.slice(0, -2) : w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1)
-  : /([bcdfgklmnprstvz])\1ed$/.test(w) ? w.slice(0, -3) : /([bcdfgklmnprstvz])\1ing$/.test(w) ? w.slice(0, -4)
-  : w.replace(/(ing|ed)$/, '');
-const isVarOf = (bare, word) => bare === word || stem(bare) === stem(word);
+// surface form can't distinguish "stopped"(stop+p+ed, drop 3) from "rolled"(roll+ed, drop 2) — return BOTH candidates
+const stems = w => {
+  const out = [w];
+  if (w.endsWith('ies')) out.push(w.slice(0, -3) + 'y');
+  else if (w.endsWith('ied')) out.push(w.slice(0, -3) + 'y');
+  else if (/(?:[sxzo]|ch|sh)es$/.test(w)) out.push(w.slice(0, -2));
+  else if (w.endsWith('s') && !w.endsWith('ss')) out.push(w.slice(0, -1));
+  if (/([bcdfgklmnprstvz])\1ed$/.test(w)) out.push(w.slice(0, -3), w.slice(0, -2));
+  else if (/([bcdfgklmnprstvz])\1ing$/.test(w)) out.push(w.slice(0, -4), w.slice(0, -3));
+  else if (/(ing|ed)$/.test(w)) out.push(w.replace(/(ing|ed)$/, ''));
+  return out;
+};
+const isVarOf = (bare, word) => bare === word || stems(bare).includes(word);
 
 if (!Array.isArray(batch)) errs.push('root: not an array');
 if (batch.length !== slice.length) errs.push(`count: batch ${batch.length} vs slice ${slice.length}`);

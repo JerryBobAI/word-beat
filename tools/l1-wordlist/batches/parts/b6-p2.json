@@ -1,0 +1,34 @@
+[
+{"word":"summer","zh":"夏天","syllables":["sum","mer"],"tones":[2,3],"lv":1,"sents":[
+{"t":"Summer is my favorite season.","zh":"夏天是我最喜欢的季节。","g":1,"cz":[["夏天",0],["是我最喜欢的季节",1]]},
+{"t":"We swim in the sea every summer.","zh":"每年夏天我们都去海里游泳。","g":2,"cz":[["每年夏天",6],["我们都去海里游泳",0]]},
+{"t":"In summer, we eat watermelon and ice cream under the big tree.","zh":"夏天，我们在大树下吃西瓜和冰淇淋。","g":3,"cz":[["夏天",1],["我们在大树下吃西瓜和冰淇淋",2]]}]},
+{"word":"autumn","zh":"秋天","syllables":["au","tumn"],"tones":[3,1],"lv":1,"sents":[
+{"t":"Autumn is cool and nice.","zh":"秋天凉爽又舒服。","g":1,"cz":[["秋天",0],["凉爽又舒服",1]]},
+{"t":"The leaves turn yellow in autumn.","zh":"秋天树叶变黄了。","g":2,"cz":[["秋天树叶变黄了",5]]},
+{"t":"In autumn, the farmer picks big red apples and puts them into wooden boxes.","zh":"秋天，农民摘下大红苹果，把它们放进木箱里。","g":3,"cz":[["秋天",1],["农民摘下大红苹果",2],["把它们放进木箱里",9]]}]},
+{"word":"winter","zh":"冬天","syllables":["win","ter"],"tones":[2,3],"lv":1,"sents":[
+{"t":"Winter is very cold.","zh":"冬天非常冷。","g":1,"cz":[["冬天",0],["非常冷",1]]},
+{"t":"We make a snowman in winter.","zh":"冬天我们堆雪人。","g":2,"cz":[["冬天",5],["我们堆雪人",0]]},
+{"t":"Many birds fly to warm places in winter because it gets too cold here.","zh":"冬天许多鸟飞去温暖的地方，因为这里变得太冷了。","g":3,"cz":[["冬天许多鸟飞去温暖的地方",7],["因为这里变得太冷了",8]]}]},
+{"word":"picnic","zh":"野餐","syllables":["pic","nic"],"tones":[2,3],"lv":1,"sents":[
+{"t":"Let's have a picnic.","zh":"我们去野餐吧。","g":1,"cz":[["我们去野餐吧",3]]},
+{"t":"Our family has a picnic in the park.","zh":"我们全家在公园里野餐。","g":2,"cz":[["我们全家在公园里野餐",4]]},
+{"t":"We took sandwiches, fruit and juice to the river for a picnic last Saturday.","zh":"上周六我们带三明治、水果和果汁去河边野餐。","g":3,"cz":[["上周六",12],["我们带三明治、水果和果汁去河边野餐",11]]}]},
+{"word":"trip","zh":"旅行","syllables":["trip"],"tones":[2],"lv":1,"sents":[
+{"t":"Have a good trip.","zh":"祝你旅行愉快。","g":1,"cz":[["祝你旅行愉快",3]]},
+{"t":"The train trip to Beijing takes five hours.","zh":"坐火车去北京的旅行要花五个小时。","g":2,"cz":[["坐火车去北京的旅行",2],["要花五个小时",5]]},
+{"t":"Dad is planning a long car trip to the mountains for the summer holiday.","zh":"爸爸正在计划暑假开车去山里长途旅行。","g":3,"cz":[["爸爸正在计划暑假开车去山里长途旅行",6]]}]},
+{"word":"pick","zh":"摘","syllables":["pick"],"tones":[2],"lv":1,"sents":[
+{"t":"Pick an apple for me.","zh":"给我摘一个苹果。","g":1,"cz":[["给我摘一个苹果",0]]},
+{"t":"We pick strawberries on the farm in spring.","zh":"春天我们在农场摘草莓。","g":2,"cz":[["春天",6],["我们在农场摘草莓",1]]},
+{"t":"In the garden, Grandpa teaches me how to pick tomatoes without hurting the plant.","zh":"在花园里，爷爷教我怎样摘西红柿而不伤到植株。","g":3,"cz":[["在花园里",0],["爷爷教我",3],["怎样摘西红柿而不伤到植株",8]]}]},
+{"word":"snowman","zh":"雪人","syllables":["snow","man"],"tones":[3,1],"lv":1,"sents":[
+{"t":"The snowman has a red nose.","zh":"雪人有一个红鼻子。","g":1,"cz":[["雪人",1],["有一个红鼻子",2]]},
+{"t":"Let's make a snowman with two big eyes.","zh":"我们来堆一个有大眼睛的雪人。","g":2,"cz":[["我们来堆一个有大眼睛的雪人",3]]},
+{"t":"The snowman stands in the yard, wearing a hat and a blue scarf.","zh":"雪人戴着帽子和蓝围巾，站在院子里。","g":3,"cz":[["雪人戴着帽子和蓝围巾",1],["站在院子里",2]]}]},
+{"word":"which","zh":"哪一个","syllables":["which"],"tones":[2],"lv":1,"sents":[
+{"t":"Which one do you like?","zh":"你喜欢哪一个？","g":1,"cz":[["你喜欢哪一个",0]]},
+{"t":"Tell me which color you want, red or blue.","zh":"告诉我你想要哪个颜色，红色还是蓝色。","g":2,"cz":[["告诉我",2],["你想要哪个颜色",3],["红色还是蓝色",6]]},
+{"t":"I can't decide which book to read first, because they all look so interesting.","zh":"我决定不了先读哪本书，因为它们看起来都太有趣了。","g":3,"cz":[["我决定不了先读哪本书",3],["因为它们看起来都太有趣了",8]]}]}
+]
