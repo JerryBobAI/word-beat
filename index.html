@@ -1022,7 +1022,7 @@ var shake = 0, bgShake = 0, pulse = 0, punch = 0, overlayA = 0;   // bgShake: bo
 var hitFlashLane = -1, hitFlashAt = -9;
 
 var phase = 'word';                     // 'word' | 'sentence'
-var settings = { difficulty: 0, echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0 };   // difficulty 0 = starter 500; bombs are opt-in; keycaps 0 = D F J K for keyboard beginners
+var settings = { difficulty: 0, runLen: 2, echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0 };   // difficulty 0 = starter 500; runLen 2 = 20 words a run (the deck's length); bombs are opt-in; keycaps 0 = D F J K for keyboard beginners
 var IS_TOUCH = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);   // coarse pointer ONLY — 'ontouchstart' in window is always true on desktop Chrome and mis-fired every touch downgrade on Macs (fonts, copy, pads all shrank)
 if (/[?&]touch/.test(location.search)) IS_TOUCH = true;   // staging: audit the touch-only path on a desktop
 function saveSet() { try { localStorage.setItem('wb-settings', JSON.stringify(settings)); } catch (e) {} }
@@ -1289,7 +1289,7 @@ function startGame() {
   var seen = prog[settings.difficulty] || [];       // progress survives reloads: the deck leads with words the kid hasn't met yet
   deck.sort(function (a, b) { return (seen.indexOf(a.word) >= 0 ? 1 : 0) - (seen.indexOf(b.word) >= 0 ? 1 : 0); });
   wordIx = 0; particles = []; floats = []; rings = [];
-  WORDS = deck;
+  WORDS = deck.slice(0, RUN_LENS[settings.runLen].n);   // the run deals a slice of the tier pool — unseen words still lead (user call, 2026-12-06); the run ends wherever WORDS.length lands, badges and counters follow
   state = 'play';
   uiSnd('go');
   buildWord(0);
@@ -3135,6 +3135,7 @@ var TYPE_SOUNDS = [                    // keystroke voices for the typing stage
 ];
 var SETTING_ICONS = {                  // 24x24 line icons, one per settings row — same stroke language as the word icons
   difficulty:['M4 20h16', 'M6 20v-5h4v5', 'M10 15v-6h4v6', 'M14 9V4h4v16'],
+  runLen:    ['M8 4h10v9H8z', 'M6 11h10v9H6z', 'M10 8h6'],   // two stacked cards: the run deals a slice of the tier pool
   thump:     ['M4 9v6h4l5 4V5L8 9H4z', 'M16 9a4.5 4.5 0 0 1 0 6', 'M18.5 6.5a8 8 0 0 1 0 11'],
   keycaps:   ['M4 19L8.5 5l4.5 14', 'M5.8 14.5h5.4', 'M14 12h6v4h-6z', 'M14 19h6'],
   typeSnd:   ['M2 6h20v12H2z', 'M6 10h.5M10 10h.5M14 10h.5M18 10h.5', 'M7 14h10'],
@@ -3159,11 +3160,18 @@ var LEVELS = [                         // vocab tiers on the 1368-word spine, th
   { name: '4500 词', en: 'COLLEGE' },
   { name: '6000 词', en: 'MASTER' }
 ];
+var RUN_LENS = [                       // words dealt per run — short decks for the small sitters; the tier's pool always leads with unseen words (user call, 2026-12-06)
+  { n: 10, name: '10 词', en: 'QUICK' },
+  { n: 15, name: '15 词', en: 'SHORT' },
+  { n: 20, name: '20 词', en: 'COZY' },
+  { n: 25, name: '25 词', en: 'FULL' }
+];
 var TABS = [ { name: '玩法', en: 'PLAY' }, { name: '声音', en: 'SOUND' }, { name: '跟读', en: 'ECHO' }, { name: '成绩', en: 'SCORE' }, { name: '关于', en: 'ABOUT' } ];   // settings tabs: play / sound / echo trio / score wall / about
 var settingsTab = 0;
 function tabRows() { return SETTING_ROWS.filter(function (r) { return r.tab === settingsTab && !(r.key === 'keycaps' && IS_TOUCH); }); }   // touch hides the keycap pick: caps are always initials there, nothing to choose
 var SETTING_ROWS = [
   { key: 'difficulty', label: '单词难度',   en: 'WORD LEVEL', tone: true, voices: LEVELS, tab: 0 },
+  { key: 'runLen',     label: '每局词数',   en: 'WORDS PER RUN', tone: true, voices: RUN_LENS, tab: 0 },
   { key: 'thump',      label: '撞击音效',   en: 'KEY THUMP', tone: true, voices: THUMPS, tab: 1 },
   { key: 'keycaps',    label: '键帽字母',   en: 'KEYCAPS',  tone: true, voices: KEYCAPS, tab: 0 },
   { key: 'typeSnd',    label: '打字音效',   en: 'TYPE SOUND', tone: true, voices: TYPE_SOUNDS, tab: 1 },
