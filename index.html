@@ -1677,6 +1677,7 @@ function update() {
     wordDone = true;
     chartFadeAt = notes.some(function (nn) { return nn.judged === 'miss'; }) ? -1 : t;   // clean chart fades home; a miss keeps the colours
     score += 300;
+    floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 64, t: t, col: '#ffe14d', life: 2.4, fs: 26, coin: true });   // the exact payoff floats with the ring — word and sentence stages both land here
     if (phase === 'word') {
       var wd = WORDS[wordIx];
       wordChord(wd.tones);                 // the word's own motif as payoff
@@ -1890,6 +1891,7 @@ function draw() {
   for (var r = 0; r < rings.length; r++) {
     var rg = rings[r], rdur = rg.dur || (rg.rainbow ? 0.6 : 0.3);
     var a = (t - rg.t) / rdur;
+    if (a < 0) continue;                 // a ring pinned ahead of the clock (staging) has nothing to draw yet — arc() would throw on the negative radius
     cx.globalAlpha = 1 - a;
     cx.strokeStyle = rg.col || (rg.rainbow ? 'hsl(' + ((t * 400) % 360) + ',100%,65%)' : '#666');
     cx.lineWidth = rg.col ? 4 : (rg.rainbow ? 6 : 2);
@@ -1904,9 +1906,19 @@ function draw() {
     var a2 = pr < 0.6 ? 0 : (pr - 0.6) / 0.4; // hold full alpha, fade only at the end
     cx.globalAlpha = 1 - a2;
     cx.fillStyle = fl.col;
-    cx.font = (fl.big ? '600 ' + (fl.txt.length > 30 ? 26 : (fl.txt.length > 12 ? 40 : 54)) + 'px' : '600 20px') + ' ' + FONT;
+    cx.font = (fl.big ? '600 ' + (fl.txt.length > 30 ? 26 : (fl.txt.length > 12 ? 40 : 54)) + 'px' : '600 ' + (fl.fs || 20) + 'px') + ' ' + FONT;
     cx.textAlign = 'center'; cx.textBaseline = 'middle';
     if (!fl.big) { cx.lineWidth = 4; cx.strokeStyle = 'rgba(10,12,26,0.8)'; cx.strokeText(fl.txt, fl.x, fl.y - pr * 50); }
+    if (fl.coin) {                                       // payoff float: a little gold coin leads the number — emoji reads too small at float sizes
+      var cX = fl.x - cx.measureText(fl.txt).width / 2 - 20, cY = fl.y - pr * 50;
+      cx.fillStyle = '#ffd700';
+      cx.beginPath(); cx.arc(cX, cY, 11, 0, 7); cx.fill();
+      cx.strokeStyle = 'rgba(122,84,0,0.55)'; cx.lineWidth = 2.5;
+      cx.beginPath(); cx.arc(cX, cY, 6.5, 0, 7); cx.stroke();
+      cx.fillStyle = 'rgba(255,255,255,0.85)';
+      cx.beginPath(); cx.arc(cX - 3.5, cY - 3.5, 2.2, 0, 7); cx.fill();   // a glint
+      cx.lineWidth = 4; cx.strokeStyle = 'rgba(10,12,26,0.8)';
+    }
     cx.fillText(fl.txt, fl.x, fl.y - pr * 50);
   }
   cx.globalAlpha = 1;
@@ -1951,8 +1963,10 @@ function draw() {
   }
   var hX0 = W / 2 - hTot / 2;
   if (!(awaitRepeat || replayView || typing)) {
-    var ik = heroFs / 44;                                  // icon tracks the title: shrinks with the fitted font, rides its optical middle
-    drawWordIcon(wd.word, hX0 - 46 * ik, heroY - heroFs * 0.35, 2.0 * ik, wmGlow > 0.25 ? '#ffffff' : LANE_COLORS[wordIx % 4], 1.1);   // centred on the text's optical middle, not its baseline
+    var ik = heroFs / 44;                                  // icon tracks the title: shrinks with the fitted font
+    var hm0 = cx.measureText(heroUnits[0]);                // centre on the glyphs' real ink, not a cap-height guess — no font can lie to us
+    var optMid = heroY + ((hm0.actualBoundingBoxDescent || 0) - (hm0.actualBoundingBoxAscent || heroFs * 0.7)) / 2;
+    drawWordIcon(wd.word, hX0 - 46 * ik, optMid, 2.0 * ik, wmGlow > 0.25 ? '#ffffff' : LANE_COLORS[wordIx % 4], 1.1);   // rides the text's optical middle
     for (hu = 0; hu < heroUnits.length; hu++) {
       var u = chartUnits[hu];
       if (u) { u.x = hX0; u.w = hWs[hu]; }               // banner slots the flyers home into
@@ -2947,6 +2961,14 @@ function drawStart() {
   cx.fillText('按 空格 开始', W / 2, BY);
   cx.font = '13px ' + FONT; cx.fillStyle = '#667';
   cx.fillText('键盘 D F J K  ·  空格 确认 / 暂停', W / 2, BY + 58);
+  drawMark();                                          // provenance stamp: survives screenshots and reuploads
+}
+function drawMark() {                  // bottom-right provenance: quiet enough to ignore, persistent enough to trace
+  cx.save();
+  cx.font = '12px ' + FONT; cx.fillStyle = 'rgba(255,255,255,0.28)';
+  cx.textAlign = 'right'; cx.textBaseline = 'alphabetic';
+  cx.fillText('onemac.fun · © 2026 Jerry', W - 14, H - 12);
+  cx.restore();
 }
 function drawLogo(x, y, s, t) {        // word-beat mark: ABC letter blocks falling onto the judge line
   cx.save();
@@ -3023,11 +3045,44 @@ var SYLL_SAY = {       // chunk -> respelling: spoken alone a chunk reads differ
   ry: 'ree',           // memory: me-mo-ree
   age: 'idge',         // encourage: encour-idge ≈ /ɪdʒ/
   ci: 'she',           // appreciate: ap-pre-she-ate
-  trol: 'troll'        // control: con-troll, not "trawl"
+  trol: 'troll',       // control: con-troll, not "trawl"
+  // -- soft-g / j family (say+ASR audit 2026-12-06) --
+  ge: 'juh',           // generous / generosity: soft g /dʒə/, not "gay"
+  gine: 'jin',         // imagine: i-ma-jin, not "China"-like /dʒaɪn/
+  jour: 'jur',         // journey: j-kernel /dʒər/, TTS alone reads "sure" /ʃ/
+  chal: 'chall',       // challenge: real ch /tʃæl/, TTS alone reads "sell"
+  lenge: 'lenj',       // challenge: ends in /ndʒ/, TTS alone drops the j
+  gic: 'jick',         // magic: ma-jick, not hard-g /gɪk/
+  cher: 'chur',        // teacher: tea-chur, TTS alone reads "share" /ʃ/
+  bur: 'burr',         // hamburger: ham-burr, weak /bər/
+  // -- weak vowels spelled as vowel letters (TTS reads the letter name) --
+  i: 'ih',             // fam-i-ly / hol-i-day / i-ma-gine: weak /ɪ/, never "eye"
+  a: 'uh',             // a-gree / tem-per-a-ture: weak /ə/, never letter "A"
+  e: 'uh',             // el-e-phant / ben-e-fit / so-ci-e-ty: weak /ə/
+  y: 'ee',             // heav-y: final weak /i/ (standalone y otherwise reads "why")
+  si: 'see',           // con-si-der / re-spon-si-bi-li-ty: weak /sɪ~sə/, never "sigh"
+  fi: 'feh',           // con-fi-dence: weak /fə/, TTS alone reads "fie"
+  ney: 'nee',          // jour-ney: final weak /niː/
+  mu: 'mew',           // com-mu-ni-ty: /mjuː/, plain "moo" drops the y-glide
+  pi: 'pee',           // pi-an-o: /piː/, TTS alone reads "pie"
+  cou: 'cuh',          // cou-rage: weak /kʌ/, TTS alone reads "coo"
+  rous: 'rus',         // gene-rous: weak /rəs/, TTS alone reads "rouse"
+  tive: 'tiv',         // per-spec-tive: /tɪv/, TTS alone reads "tive" as "tyve"
+  tice: 'tiss',        // prac-tice: /tɪs/, TTS alone reads "tyce"
+  tial: 'shell',       // po-ten-tial: /ʃəl/, TTS alone reads "tye-all"
+  tient: 'shunt',      // pa-tient: /ʃənt/, TTS alone reads "tyent"
+  cient: 'shunt',      // an-cient: /ʃənt/, TTS alone reads "syent"
+  qui: 'kwy',          // qui-et: /kwaɪ/, TTS alone reads "key"
+  know: 'naw',         // know-ledge: /nɑː/, "no" /noʊ/ is the wrong vowel
+  hon: 'on',           // hon-est: silent h, /ˈɑn.ɪst/
+  wea: 'weh',          // wea-ther: /wɛ/, TTS alone reads "wee"
+  cu: 'cue'            // cu-ri-ous / cu-ri-o-si-ty: /kjʊ/, TTS alone reads "coo"
 };
 var SYLL_SAY_WORD = {  // per-word overrides: same spelling, different in-word sound than the global table assumes
-  society: { ci: 'sigh' },     // so-CI-e-ty: /saɪ/ — appreciate's "she" would be wrong here
-  curiosity: { si: 'see' }     // cu-ri-o-SI-ty: /si/, not "sigh"
+  society: { ci: 'sigh' },  // so-CI-e-ty: /saɪ/ — appreciate's "she" would be wrong here
+  dinosaur: { di: 'die' }, // DI-no-saur: /daɪ/ — tradition/discover keep the weak "di"
+  tiger: { ti: 'tie' },    // TI-ger: /taɪ/ — fes-ti-val / gra-ti-tude keep the weak "ti"
+  lion: { li: 'lie' }      // LI-on: /laɪ/ — re-spon-si-bi-li-ty keeps the weak "li"
 };
 function syllSay(s, word) {
   var o = word && SYLL_SAY_WORD[word];
@@ -3216,6 +3271,7 @@ function drawResult() {
   cx.fillStyle = '#4ecdc4'; cx.font = '600 20px ' + FONT;
   cx.fillText('📷 保存成绩卡', savePill.x + savePill.w / 2, tapY);
   cx.restore();
+  drawMark();                                          // provenance stamp: survives screenshots and reuploads
 }
 
 // ---------------------------------------------------------------- shot mode
@@ -3310,6 +3366,14 @@ if (SHOT) {
     var ws11 = sentenceWords(curSent.t);
     var tones11 = ws11.map(function (_, k) { return (k + 1) % PENTA.length; });
     buildChart(ws11, 'sentence', tones11);
+  }
+  else if (/[?&]shot=13/.test(location.search)) {   // completion payoff staging: ring + word float + score float together
+    state = 'play'; wordIx = 0; wordStart = 1.2; wordEndAt = 99;
+    phase = 'word';
+    notes = [{ s: 'ba', t: 3.57, lane: 1, done: false, judged: null }];
+    rings.push({ x: W / 2, y: H * 0.35, t: 2.15, rainbow: true });
+    floats.push({ txt: 'banana  香蕉', x: W / 2, y: H * 0.35, t: 2.15, col: '#fff', big: true, life: 2.6 });
+    floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 64, t: 2.15, col: '#ffe14d', life: 2.4, fs: 26, coin: true });
   }
   else if (/[?&]shot=2/.test(location.search)) {   // result-screen staging: full card book
     state = 'result'; wordIx = WORDS.length;
