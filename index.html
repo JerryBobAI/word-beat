@@ -2232,7 +2232,7 @@ function draw() {
       cx.fillStyle = 'rgba(255,255,255,0.85)';
       cx.beginPath(); cx.arc(cX - 3.5, cY - 3.5, 2.2, 0, 7); cx.fill();   // a glint
     }
-    if (!fl.big) { cx.lineWidth = 4; cx.strokeStyle = 'rgba(10,12,26,0.8)'; cx.strokeText(fl.txt, coinTX, fl.y - pr * 50); }   // stroke rides the text, not fl.x — pairing shifted the glyphs 15px right and the stranded outline read as a black shadow behind "+300" (user call, 2026-12-06)
+    if (!fl.big && !fl.coin) { cx.lineWidth = 4; cx.strokeStyle = 'rgba(10,12,26,0.8)'; cx.strokeText(fl.txt, coinTX, fl.y - pr * 50); }   // coin float ditches the dark stroke — on the gold payoff it read as mud (user call, 2026-12-06)
     cx.fillText(fl.txt, coinTX, fl.y - pr * 50);
   }
   cx.globalAlpha = 1;
