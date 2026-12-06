@@ -938,7 +938,8 @@ var TONES = [                                        // hit voices, warm to brig
   { name: '木琴',   en: 'XYLOPHONE', partials: [[1, 0.55], [6.3, 0.18], [10.7, 0.06]],         decay: 0.32, type: 'triangle' },
   { name: '八音盒', en: 'MUSIC BOX', partials: [[1, 0.5], [3.9, 0.2], [9.2, 0.08]],            decay: 1.5,  type: 'sine' }
 ];
-var curSent = null, sentIntro = null, sentFly = null;   // sentIntro: sentence panel up while it reads; sentFly: it gliding home into the title
+var curSent = null, sentIntro = null, sentFly = null;   // sentIntro: sentence panel up while it reads; sentFly: it gliding home i
+var heroY = 84, heroZhY = 126;                          // banner rows, refreshed each frame — portrait drops them clear of the HUD into the title
 var awaitRepeat = null;                 // {kind:'word'} | {kind:'chunk',idx,chunks} — repeat-after-me
 var replayView = null;                  // KTV playback view: tokens fill as the replay speaks
 var confirmAt = -1e9;                   // last repeat-confirm time — guards space against double-fire pause
@@ -1255,7 +1256,7 @@ function launchFlyers(n) {             // the hit unit's letters spring back to 
     var u = chartUnits[i];
     if (!u || u.flying) continue;
     u.flying = true;
-    var x0 = laneX(n.lane), y0 = judgeY() - 44, x1 = u.x + u.w / 2, y1 = 84;
+    var x0 = laneX(n.lane), y0 = judgeY() - 44, x1 = u.x + u.w / 2, y1 = heroY;
     var mx = (x0 + x1) / 2 + (Math.random() * 120 - 60);    // random arc — clamped to the corridor
     mx = Math.max(Math.min(x0, x1) - 50, Math.min(mx, Math.max(x0, x1) + 50));   // so a left letter never swings far right
     var my = Math.min(y0, y1) - 60 - Math.random() * 90;
@@ -1936,13 +1937,22 @@ function draw() {
   if (wmGlow > 0) wmGlow = Math.max(0, wmGlow - 0.03);   // hit flash decays on the banner icon now
   var heroUnits = phase === 'word' ? wd.word.split('') : curSent.t.split(' ');
   var heroFs = phase === 'word' ? 44 : 34;               // bigger titles — the word is the lesson
+  var heroY2 = W < 560 ? 118 : 84;                       // narrow portrait: drop the title clear of the HUD row
+  heroY = heroY2; heroZhY = heroY2 + 42;
   cx.font = '600 ' + heroFs + 'px ' + FONT;
   var hGap = phase === 'word' ? heroFs * 0.35 : cx.measureText(' ').width;
   var hWs = [], hTot = -hGap;
   for (var hu = 0; hu < heroUnits.length; hu++) { var hw0 = cx.measureText(heroUnits[hu]).width; hWs.push(hw0); hTot += hw0 + hGap; }
+  var hMaxW = W - 140;                                   // keep the banner icon (46px lane) and edge margin even on phones
+  if (hTot > hMaxW && hTot > 0) {                        // long sentence on a narrow screen: shrink to fit, slots stay proportional
+    var hs = hMaxW / hTot;
+    heroFs *= hs; hGap *= hs; hTot = 0;
+    for (hu = 0; hu < hWs.length; hu++) { hWs[hu] *= hs; hTot += hWs[hu] + hGap; }
+  }
   var hX0 = W / 2 - hTot / 2;
   if (!(awaitRepeat || replayView || typing)) {
-    drawWordIcon(wd.word, hX0 - 46, 84 - heroFs * 0.33, 2.0, wmGlow > 0.25 ? '#ffffff' : LANE_COLORS[wordIx % 4], 1.1);   // centred on the text's optical middle, not its baseline
+    var ik = heroFs / 44;                                  // icon tracks the title: shrinks with the fitted font, rides its optical middle
+    drawWordIcon(wd.word, hX0 - 46 * ik, heroY - heroFs * 0.35, 2.0 * ik, wmGlow > 0.25 ? '#ffffff' : LANE_COLORS[wordIx % 4], 1.1);   // centred on the text's optical middle, not its baseline
     for (hu = 0; hu < heroUnits.length; hu++) {
       var u = chartUnits[hu];
       if (u) { u.x = hX0; u.w = hWs[hu]; }               // banner slots the flyers home into
@@ -1953,11 +1963,11 @@ function draw() {
           var fp = chartFadeAt > 0 ? Math.min(1, Math.max(0, (t - chartFadeAt - hu * 0.07) / 0.35)) : 0;   // the fade sweeps left-to-right, a wave not a switch
           var wob = fp > 0 && fp < 1 ? Math.sin(fp * Math.PI) * -7 : 0;   // each letter lifts as the wave passes through it
           cx.fillStyle = u.col;
-          cx.fillText(heroUnits[hu], hX0 + hWs[hu] / 2, 84 + wob);   // original token, not u.txt — hit text keeps its trailing punctuation
-          if (fp > 0) { cx.globalAlpha = fp; cx.fillStyle = 'rgba(255,255,255,0.95)'; cx.fillText(heroUnits[hu], hX0 + hWs[hu] / 2, 84 + wob); cx.globalAlpha = 1; }
+          cx.fillText(heroUnits[hu], hX0 + hWs[hu] / 2, heroY + wob);   // original token, not u.txt — hit text keeps its trailing punctuation
+          if (fp > 0) { cx.globalAlpha = fp; cx.fillStyle = 'rgba(255,255,255,0.95)'; cx.fillText(heroUnits[hu], hX0 + hWs[hu] / 2, heroY + wob); cx.globalAlpha = 1; }
         } else {
           cx.fillStyle = 'rgba(255,255,255,0.95)';
-          cx.fillText(heroUnits[hu], hX0 + hWs[hu] / 2, 84);
+          cx.fillText(heroUnits[hu], hX0 + hWs[hu] / 2, heroY);
         }
       }
       hX0 += hWs[hu] + hGap;
@@ -1980,28 +1990,28 @@ function draw() {
             var zh2 = zp > 0 ? Math.sin(zp * Math.PI) * -7 : 0;
             if (zf >= 1) {               // completion wave done: the tint drains away — rest at the same quiet grey as unhit
               cx.fillStyle = 'rgba(255,255,255,0.5)';
-              cx.fillText(z.txt, cz0 + cw0[cu] / 2, 126);
+              cx.fillText(z.txt, cz0 + cw0[cu] / 2, heroZhY);
             } else {
               if (zf > 0) cx.globalAlpha = 1 - zf;   // wave passing: crossfade pastel out, clean grey in — no tint residue
               cx.fillStyle = pastelOf(eu.col);       // mixed toward white — reads as "faint", not "dark"
-              cx.fillText(z.txt, cz0 + cw0[cu] / 2, 126 + zw + zh2);
+              cx.fillText(z.txt, cz0 + cw0[cu] / 2, heroZhY + zw + zh2);
               cx.globalAlpha = 1;
-              if (zf > 0) { cx.fillStyle = 'rgba(255,255,255,0.5)'; cx.fillText(z.txt, cz0 + cw0[cu] / 2, 126 + zw); }
+              if (zf > 0) { cx.fillStyle = 'rgba(255,255,255,0.5)'; cx.fillText(z.txt, cz0 + cw0[cu] / 2, heroZhY + zw); }
             }
           } else {                       // not yet hit: quiet grey
             cx.fillStyle = 'rgba(255,255,255,0.5)';
-            cx.fillText(z.txt, cz0 + cw0[cu] / 2, 126);
+            cx.fillText(z.txt, cz0 + cw0[cu] / 2, heroZhY);
           }
           cz0 += cw0[cu] + cg;
         }
       } else {
         cx.fillStyle = 'rgba(255,255,255,0.5)';
-        cx.fillText(curSent.zh, W / 2, 126);
+        cx.fillText(curSent.zh, W / 2, heroZhY);
       }
     } else {                             // word stage: zh stays neutral grey — a whole word has no single lane to inherit
       cx.font = '20px ' + FONT;
       cx.fillStyle = 'rgba(255,255,255,0.5)';
-      cx.fillText(wd.zh, W / 2, 126);
+      cx.fillText(wd.zh, W / 2, heroZhY);
     }
   }
   cx.font = '600 ' + heroFs + 'px ' + FONT;
@@ -2025,8 +2035,12 @@ function draw() {
   }
   // sentence intro panel: up while the sentence reads — no empty screen
   if (sentIntro && phase === 'word') {
+    var siFs = sentIntro.t.length > 16 ? 30 : 44;
+    cx.font = '600 ' + siFs + 'px ' + FONT;
+    var siW = cx.measureText(sentIntro.t).width;
+    if (siW > W - 32) siFs = Math.max(14, siFs * (W - 32) / siW);   // narrow screen: shrink to fit, never clip the sentence
     cx.fillStyle = 'rgba(255,255,255,0.9)';
-    cx.font = '600 ' + (sentIntro.t.length > 16 ? 30 : 44) + 'px ' + FONT;
+    cx.font = '600 ' + siFs + 'px ' + FONT;
     cx.fillText(sentIntro.t, W / 2, H * 0.42);      // same line rule as the echo/replay overlays — one sentence, one place
     cx.fillStyle = 'rgba(255,255,255,0.5)';
     cx.font = '24px ' + FONT;
@@ -2039,10 +2053,13 @@ function draw() {
       var fe = fp2 < 0.5 ? 2 * fp2 * fp2 : 1 - Math.pow(-2 * fp2 + 2, 2) / 2;   // easeInOutQuad: lifts off soft, lands soft
       cx.fillStyle = 'rgba(255,255,255,0.9)';
       cx.font = '600 ' + (sentFly.fs0 + (34 - sentFly.fs0) * fe) + 'px ' + FONT;
-      cx.fillText(sentFly.en, W / 2, H * 0.42 + (84 - H * 0.42) * fe);
+      var fw = cx.measureText(sentFly.en).width;
+      var fc = fw > W - 32 ? (W - 32) / fw : 1;    // narrow screen: the glider shrinks too, landing at the same fitted size as the hero
+      cx.font = '600 ' + ((sentFly.fs0 + (34 - sentFly.fs0) * fe) * fc) + 'px ' + FONT;
+      cx.fillText(sentFly.en, W / 2, H * 0.42 + (heroY - H * 0.42) * fe);
       cx.fillStyle = 'rgba(255,255,255,0.5)';
       cx.font = '600 ' + (24 + (20 - 24) * fe) + 'px ' + FONT;
-      cx.fillText(sentFly.zh, W / 2, H * 0.50 + (126 - H * 0.50) * fe);
+      cx.fillText(sentFly.zh, W / 2, H * 0.50 + (heroZhY - H * 0.50) * fe);
     }
   }
   // typing stage: the sentence you just played, now spelled out letter by letter
