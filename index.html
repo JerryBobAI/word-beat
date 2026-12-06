@@ -3226,6 +3226,7 @@ var SYLL_SAY = {       // chunk -> respelling: spoken alone a chunk reads differ
   tice: 'tiss',        // prac-tice: /tɪs/, TTS alone reads "tyce"
   tial: 'shell',       // po-ten-tial: /ʃəl/, TTS alone reads "tye-all"
   tient: 'shunt',      // pa-tient: /ʃənt/, TTS alone reads "tyent"
+  tience: 'shense',    // pa-tience: /ʃəns/ — "pay. shense." re-transcribes as "patience"; shunt's clean-s twin
   cient: 'shunt',      // an-cient: /ʃənt/, TTS alone reads "syent"
   qui: 'kwy',          // qui-et: /kwaɪ/, TTS alone reads "key"
   know: 'naw',         // know-ledge: /nɑː/, "no" /noʊ/ is the wrong vowel
@@ -3237,7 +3238,9 @@ var SYLL_SAY_WORD = {  // per-word overrides: same spelling, different in-word s
   society: { ci: 'sigh' },  // so-CI-e-ty: /saɪ/ — appreciate's "she" would be wrong here
   dinosaur: { di: 'die' }, // DI-no-saur: /daɪ/ — tradition/discover keep the weak "di"
   tiger: { ti: 'tie' },    // TI-ger: /taɪ/ — fes-ti-val / gra-ti-tude keep the weak "ti"
-  lion: { li: 'lie' }      // LI-on: /laɪ/ — re-spon-si-bi-li-ty keeps the weak "li"
+  lion: { li: 'lie' },     // LI-on: /laɪ/ — re-spon-si-bi-li-ty keeps the weak "li"
+  patient: { pa: 'pay' },  // PA-tient: /peɪ/ — panda/papa keep the open "pa"
+  patience: { pa: 'pay' }  // PA-tience: same /peɪ/ as patient
 };
 function syllSay(s, word) {
   var o = word && SYLL_SAY_WORD[word];
