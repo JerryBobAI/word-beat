@@ -2001,13 +2001,13 @@ function draw() {
   cx.lineWidth = 2; roundRect(14, 14, cbW, 36, 18); cx.stroke();
   cx.fillStyle = hot ? '#ff8fc0' : combo > 1 ? '#e8e8f0' : 'rgba(232,232,240,0.4)';
   cx.fillText(cbTxt, 29, 33);
-  var prTxt = 'word ' + (wordIx + 1) + ' / ' + WORDS.length + '  ·  ' + score;
-  cx.font = '14px ' + FONT;
+  var prTxt = 'word ' + (wordIx + 1) + ' / ' + WORDS.length + (W < 560 ? '' : '  ·  ' + score);   // phones drop the score here: three HUD items + pause + gear can't share 393px (the result page shows the big score)
+  cx.font = (W < 560 ? 12 : 14) + 'px ' + FONT;
   var prW = cx.measureText(prTxt).width + 26;
   cx.fillStyle = 'rgba(255,255,255,0.07)';
-  roundRect(W - prW - 68, 17, prW, 30, 15); cx.fill();   // shifted left: the gear owns the corner now
+  roundRect(W - prW - 128, 17, prW, 30, 15); cx.fill();   // shifted left: gear AND the pause button own the corner now
   cx.fillStyle = 'rgba(255,255,255,0.65)';
-  cx.fillText(prTxt, W - prW - 55, 33);
+  cx.fillText(prTxt, W - prW - 115, 33);
   cx.textBaseline = 'alphabetic';
   // top banner: the word's icon rides left of the title; letters are drawn per-unit so
   // hit letters can fly home into their exact slots (suppressed under repeat/replay overlays)
