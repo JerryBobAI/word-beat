@@ -3303,6 +3303,14 @@ if (SHOT) {
     buildChart(ws10, 'sentence', tones10);
     sentFly = { t0: (SHOTCL || 2.3) - 0.3, en: curSent.t, zh: curSent.zh, fs0: curSent.t.length > 16 ? 30 : 44 };   // pinned to the frozen shot clock: 0.3/0.6 = the midpoint frame
   }
+  else if (/[?&]shot=11/.test(location.search)) {   // sentence banner staging: plain hero row, no overlays — portrait fit checks
+    state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
+    curSent = WORDS[2].sents[1];
+    phase = 'sentence';
+    var ws11 = sentenceWords(curSent.t);
+    var tones11 = ws11.map(function (_, k) { return (k + 1) % PENTA.length; });
+    buildChart(ws11, 'sentence', tones11);
+  }
   else if (/[?&]shot=2/.test(location.search)) {   // result-screen staging: full card book
     state = 'result'; wordIx = WORDS.length;
     perfectN = 28; goodN = 9; missN = 2; maxCombo = 12; score = 4850;
