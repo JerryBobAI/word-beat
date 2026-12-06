@@ -1075,6 +1075,18 @@ var curSent = null, sentIntro = null, sentFly = null;   // sentIntro: sentence p
 var heroOut = null;                                     // the finished sentence's hero copy gliding out as the next word's title lands
 var heroY = 84, heroZhY = 126;                          // banner rows, refreshed each frame — portrait drops them clear of the HUD into the title
 var heroLineH = 0, heroFsCur = 34;                      // wrapped-title row height + live font — flyers read these for their landing slot
+function rowInkBox(units, ws, gap, a, b) {              // true ink box of units[a,b) laid out from x=0 at the current font: [left, right] relative to the layout start — advance centring ships the first glyph's left bearing inside the box, and iOS SF drifted the word title 6.9px left while macOS Chrome drifts 11px right (device shot 2026-12-06); ink centring is exact on both
+  var x = 0, lo = Infinity, hi = -Infinity;
+  for (var i = a; i < b; i++) {
+    var m = cx.measureText(units[i]);
+    var l = m.actualBoundingBoxLeft != null ? x + ws[i] / 2 - m.actualBoundingBoxLeft : x;   // textAlign is 'center' here — abbLeft runs left of the centre anchor; undefined on old Safari → plain advance fallback
+    var r = m.actualBoundingBoxRight != null ? x + ws[i] / 2 + m.actualBoundingBoxRight : x + ws[i];
+    if (l < lo) lo = l;
+    if (r > hi) hi = r;
+    x += ws[i] + gap;
+  }
+  return lo === Infinity ? [0, 0] : [lo, hi];
+}
 var awaitRepeat = null;                 // {kind:'word'} | {kind:'chunk',idx,chunks} — repeat-after-me
 var replayView = null;                  // KTV playback view: tokens fill as the replay speaks
 var confirmAt = -1e9;                   // last repeat-confirm time — guards space against double-fire pause
@@ -2295,18 +2307,19 @@ function draw() {
   var ik = heroFs / 44;                                  // icon scale tracks the fitted font — the icon at rowX[0]-46ik needs it
   heroLineH = Math.round(heroFs * 1.3);                  // row pitch when wrapped — global: launchFlyers reads it
   heroFsCur = heroFs;                                    // flyers land at the live banner font
-  var rowX = [W / 2 - hTot / 2, 0];                      // glyphs centre ALONE on the axis — the icon hangs left of row 0 at rowX[0]-46ik, out of the centring (user call 2026-12-06: EN row 0 and zh must share one centre)
+  cx.font = '600 ' + heroFs + 'px ' + FONT;              // ink measurements need the FINAL size — the shrink branch rescales hWs numerically and never resets font
+  var hInk0 = rowInkBox(heroUnits, hWs, hGap, 0, heroUnits.length);
+  var rowX = [W / 2 - (hInk0[1] - hInk0[0]) / 2 - hInk0[0], 0];   // glyphs centre ALONE on the axis, by true ink — the icon hangs left of row 0 at rowX[0]-46ik, out of the centring (user call 2026-12-06: EN row 0 and zh must share one centre)
   var rowOf = [0];                                       // per-unit row index; wrap mode fills it below
   if (heroRows > 1 && hCuts) {
-    var hsi = 0, hrw = [];
+    var hsi = 0;
     for (hu = 0; hu < hWs.length; hu++) { if (hsi + 1 < hCuts.length && hu >= hCuts[hsi + 1]) hsi++; rowOf[hu] = hsi; }
-    for (var hr = 0; hr < heroRows; hr++) {
-      var hwr2 = 0, hEnd2 = hr + 1 < heroRows ? hCuts[hr + 1] : hWs.length;
-      for (hu = hCuts[hr]; hu < hEnd2; hu++) hwr2 += (hwr2 > 0 ? hGap : 0) + hWs[hu];
-      hrw.push(hwr2);
-    }
     rowX = [];
-    for (hr = 0; hr < heroRows; hr++) rowX.push(W / 2 - hrw[hr] / 2);   // every row centres its glyphs alone — icon rides left of row 0, uncentred
+    for (var hr = 0; hr < heroRows; hr++) {
+      var hEnd2 = hr + 1 < heroRows ? hCuts[hr + 1] : hWs.length;
+      var hb = rowInkBox(heroUnits, hWs, hGap, hCuts[hr], hEnd2);
+      rowX.push(W / 2 - (hb[1] - hb[0]) / 2 - hb[0]);    // every row centres its own ink — icon rides left of row 0, uncentred
+    }
     heroZhY = heroY2 + heroRows * heroLineH + 8;         // the zh subtitle drops below the last row
   } else {
     heroZhY = heroY2 + 42;
@@ -2318,7 +2331,7 @@ function draw() {
     var pairTxt = heroUnits.slice(0, heroRows > 1 ? r0end : heroUnits.length).join('');
     var hm0 = cx.measureText(pairTxt);                     // centre on the WHOLE string's ink — the first glyph's ascender alone hangs the icon high (user call 2026-12-06)
     var optMid = heroY + ((hm0.actualBoundingBoxDescent || 0) - (hm0.actualBoundingBoxAscent || heroFs * 0.7)) / 2;
-    drawWordIcon(wd.word, rowX[0] - 46 * ik, optMid, 2.0 * ik, wmGlow > 0.25 ? '#ffffff' : LANE_COLORS[wordIx % 4], 1.1);   // pairs with row 0, at its optical middle
+    drawWordIcon(wd.word, Math.max(rowX[0] - 46 * ik, 26 * ik), optMid, 2.0 * ik, wmGlow > 0.25 ? '#ffffff' : LANE_COLORS[wordIx % 4], 1.1);   // pairs with row 0, at its optical middle — clamped: ink centring moves rowX[0] per word, the heart keeps ≥7px off the edge (kindness had 0 to spare)
     var curX = rowX[0], curR = 0;
     for (hu = 0; hu < heroUnits.length; hu++) {
       var u = chartUnits[hu];
