@@ -1015,6 +1015,7 @@ var wordIx = 0, notes = [], wordStart = 0, wordDone = false, wordEndAt = 0;
 var combo = 0, maxCombo = 0, perfectN = 0, goodN = 0, missN = 0, score = 0;
 var runDefuses = 0, savePill = null;                  // per-run defuses feed the score card; savePill is the result screen's export hitbox
 var particles = [], floats = [], rings = [];
+var lastPt = 0;                                           // previous update's clock for the particle integrator
 var orbs = [];                                        // neon candy: drifting glow orbs
 var laneFlash = { lane: -1, at: -9, perf: false };    // full-lane hit flash — peripheral-readable score
 var shake = 0, bgShake = 0, pulse = 0, punch = 0, overlayA = 0;   // bgShake: bomb blasts — backdrop only, the playfield and HUD never move
@@ -2028,10 +2029,12 @@ function update() {
     }
   }
   // particles
+  var pdt = lastPt ? Math.min(0.05, t - lastPt) : 0.016;    // real frame delta, clamped — a fixed 0.016 ran particles at 2x speed on 120Hz ProMotion (review 2026-12-06)
+  lastPt = t;
   for (var p = particles.length - 1; p >= 0; p--) {
     var q = particles[p], age = t - q.t;
     if (age > (q.life || 0.7)) { particles.splice(p, 1); continue; }
-    q.x += q.vx * 0.016; q.y += q.vy * 0.016; q.vy += (q.g || 600) * 0.016;
+    q.x += q.vx * pdt; q.y += q.vy * pdt; q.vy += (q.g || 600) * pdt;
     if (q.sway) q.x += Math.sin(t * 5 + q.sway) * 0.7; // confetti drifts side to side as it falls
   }
   for (var f = floats.length - 1; f >= 0; f--) if (t - floats[f].t > (floats[f].life || 0.8)) floats.splice(f, 1);
