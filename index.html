@@ -3804,13 +3804,15 @@ function drawResult() {
   var accSegs = [{ t: 'accuracy ', c: '#ccc' }, { t: acc + '%', c: '#ffe14d' }, { t: ' · max combo ', c: '#ccc' }, { t: '' + maxCombo, c: '#ff9d4d' }];
   var statSegs = [{ t: 'perfect ', c: '#ccc' }, { t: '' + perfectN, c: '#3dffc0' }, { t: ' / good ', c: '#ccc' }, { t: '' + goodN, c: '#ffe14d' }, { t: ' / miss ', c: '#ccc' }, { t: '' + missN, c: '#ff5e9c' }];
   var accLine = 'accuracy ' + acc + '% · max combo ' + maxCombo + ' · perfect ' + perfectN + ' / good ' + goodN + ' / miss ' + missN;
-  if (cx.measureText(accLine).width > W - 24) {                // phone: split into two lines instead of shrinking past readability
+  var twoLine = cx.measureText(accLine).width > W - 24;        // phone: split into two lines instead of shrinking past readability
+  if (twoLine) {
     segLine(accSegs, H * 0.345);
     segLine(statSegs, H * 0.345 + 24);
   } else {
     segLine(accSegs.concat([{ t: ' · ', c: '#ccc' }], statSegs), H * 0.345);
   }
-  drawBadgeRow(cx, W / 2, H * 0.415, Math.min(28, (W - 48 - 160) / 10));   // five coins at gap 2r+40 = 10r+160 wide — squeeze r on phones so the row stays inside (drawBadgeRow's own tight-squeeze formula)
+  var badgeY = Math.max(H * 0.415, twoLine ? H * 0.345 + 60 : H * 0.345 + 40);   // coins never kiss the stat line — the two-line phone split ate the fixed 0.415 gap on short viewports (真机 2026-12-06)
+  drawBadgeRow(cx, W / 2, badgeY, Math.min(28, (W - 48 - 160) / 10));   // five coins at gap 2r+40 = 10r+160 wide — squeeze r on phones so the row stays inside (drawBadgeRow's own tight-squeeze formula)
   // card book: every played word becomes a tilted polaroid — v1's collection loop, seeded here
   cx.fillStyle = '#8a93ad'; cx.font = '600 16px ' + FONT;
   cx.fillText(wordIx > 15 ? '词卡收集 · CARD BOOK · ' + wordIx + ' 张' : '词卡收集 · CARD BOOK', W / 2, H * 0.55);
