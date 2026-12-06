@@ -624,19 +624,26 @@ if (!SHOT && 'speechSynthesis' in window) {
 }
 var utterPin = [];                        // pin utterances vs GC — Chrome drops queued speech otherwise
 var TTSDBG = /[?&]debug=1/.test(location.search);
-var ttsDbg = { sayN: 0, startN: 0, errN: 0, lastErr: '' };
+var ttsDbg = { sayN: 0, startN: 0, errN: 0, lastErr: '', watchN: 0 };
+var ttsEver = false;                      // has ANY utterance ever started on this engine? iOS wedges hard before the first success
+function liveVoice() {                    // re-resolve by name EVERY speak — iOS invalidates old SpeechSynthesisVoice instances when its voice list refreshes, and a stale instance is accepted then silently never started (user call 2026-12-06)
+  if (!('speechSynthesis' in window)) return null;
+  var vs = speechSynthesis.getVoices();
+  if (!vs.length || !voice) return null;
+  for (var i = 0; i < vs.length; i++) if (vs[i].name === voice.name) return vs[i];
+  return null;                            // name gone: speak on the system default rather than a dead instance
+}
 function say(text, rate, onWord, onEnd) {
   if (TTSDBG) ttsDbg.sayN++;           // count every call, even the ones the paused gate drops — the debug strip must see the attempt
   if (SHOT || paused || !('speechSynthesis' in window)) { if (onEnd) after(300, onEnd); return; }
   if (text.length === 1 && LETTER_NAMES[text.toLowerCase()]) text = LETTER_NAMES[text.toLowerCase()];   // a bare letter reads "capital X" — spell its name instead
   var u = new SpeechSynthesisUtterance(text);
-  u.voice = voice || pickVoice();
+  var lv = liveVoice();
+  if (lv) u.voice = lv;
   u.lang = 'en-US'; u.rate = rate || 0.85; u.pitch = 1.15; u.volume = 1;
   if (onWord) u.onboundary = function (e) { onWord(e.charIndex); };
-  if (TTSDBG) {                        // real-phone vitals: did the engine even accept the utterance?
-    u.onstart = function () { ttsDbg.startN++; };
-    u.onerror = function (e) { ttsDbg.errN++; ttsDbg.lastErr = (e && e.error) || 'unknown'; };
-  }
+  u.onstart = function () { u.__started = true; ttsEver = true; if (TTSDBG) ttsDbg.startN++; };
+  if (TTSDBG) u.onerror = function (e) { ttsDbg.errN++; ttsDbg.lastErr = (e && e.error) || 'unknown'; };
   if (onEnd) {                           // Chrome sometimes never fires onend — timer backstop
     var fired = false;
     var fire = function () { if (!fired) { fired = true; onEnd(); } };
@@ -644,7 +651,23 @@ function say(text, rate, onWord, onEnd) {
     after(600 + text.length * 95, fire);
   }
   utterPin.push(u); if (utterPin.length > 8) utterPin.shift();
+  if (!ttsEver && !speechSynthesis.speaking && !speechSynthesis.pending) { try { speechSynthesis.cancel(); } catch (e) {} }   // zombie queue: on iOS one early failed utterance wedges the engine forever — clear it until the first successful start proves it alive
   speechSynthesis.speak(u);
+  (function (u2, txt2, rt2) {            // watchdog: if nothing starts, the engine is wedged — cancel and retry voiceless (system defaults always work)
+    setTimeout(function () {
+      if (u2.__started || speechSynthesis.speaking || speechSynthesis.pending || paused) return;
+      if (TTSDBG) ttsDbg.watchN++;
+      try { speechSynthesis.cancel(); } catch (e) {}
+      try {
+        var u3 = new SpeechSynthesisUtterance(txt2);
+        u3.lang = 'en-US'; u3.rate = rt2 || 0.85; u3.pitch = 1.15; u3.volume = 1;
+        u3.onstart = u2.onstart;
+        if (TTSDBG) u3.onerror = u2.onerror;
+        utterPin.push(u3); if (utterPin.length > 8) utterPin.shift();
+        speechSynthesis.speak(u3);
+      } catch (e) {}
+    }, 700);
+  })(u, text, rate);
 }
 var ttsUnlockAt = 0;
 function ttsUnlock(force) {              // the voice engine needs one real playback from inside a gesture to un-mute — iOS accepts the utterance but never starts it otherwise (say N, start 0 on device). A near-silent space does the job without a sound.
@@ -656,7 +679,8 @@ function ttsUnlock(force) {              // the voice engine needs one real play
   try {
     var w = new SpeechSynthesisUtterance(' ');
     w.volume = 0.01; w.rate = 2;
-    var v = voice || pickVoice(); if (v) w.voice = v;
+    w.onstart = function () { w.__started = true; ttsEver = true; if (TTSDBG) ttsDbg.startN++; };   // the warm-up counts as a start too — it's the first proof the engine can move
+    var lv = liveVoice(); if (lv) w.voice = lv;
     speechSynthesis.speak(w);
   } catch (e) {}
 }
@@ -1298,6 +1322,7 @@ function layoutSent(text) {            // the hero title's fit+wrap as a pure fu
       for (i = 0; i < ws.length; i++) { ws[i] *= s; tot += ws[i] + gap; }
     } else {                           // floor font, then split into the FEWEST rows that each fit the screen — cuts at the word bounds nearest equal division (user call 2026-12-06)
       fs = minFs;
+      cx.font = '600 ' + fs + 'px ' + FONT;   // re-set BEFORE measuring — measuring at the stale 34px font inflated widths ~55%: rows over-counted AND painted glyphs (22px) advanced by 34px cells, the huge word gaps (user call 2026-12-06)
       gap = cx.measureText(' ').width;
       ws = []; tot = 0;
       for (i = 0; i < toks.length; i++) { var w9 = cx.measureText(toks[i]).width; ws.push(w9); tot += w9; }
@@ -2159,6 +2184,7 @@ function draw() {
       for (hu = 0; hu < hWs.length; hu++) { hWs[hu] *= hs; hTot += hWs[hu] + hGap; }
     } else {                                             // floor font, then the FEWEST rows that each clear the screen — cuts at the word bounds nearest equal division (same rule as layoutSent, 2026-12-06)
       heroFs = heroMin;
+      cx.font = '600 ' + heroFs + 'px ' + FONT;          // re-set BEFORE measuring — the stale 34px font inflated widths ~55% (phantom third row + huge word gaps, user call 2026-12-06)
       hGap = cx.measureText(' ').width;
       hWs = []; hTot = 0;
       for (hu = 0; hu < heroUnits.length; hu++) { var hw9 = cx.measureText(heroUnits[hu]).width; hWs.push(hw9); hTot += hw9; }
@@ -2638,7 +2664,7 @@ function draw() {
     var vs9 = 'speechSynthesis' in window ? speechSynthesis.getVoices().length : 0;
     var t9 = [
       'voices ' + vs9 + ' · pick ' + (voice ? voice.name.slice(0, 20) : 'NONE'),
-      'say ' + ttsDbg.sayN + ' · start ' + ttsDbg.startN + ' · err ' + ttsDbg.errN + (ttsDbg.lastErr ? ' · ' + ttsDbg.lastErr : ''),
+      'say ' + ttsDbg.sayN + ' · start ' + ttsDbg.startN + ' · err ' + ttsDbg.errN + (ttsDbg.lastErr ? ' · ' + ttsDbg.lastErr : '') + (ttsDbg.watchN ? ' · retry ' + ttsDbg.watchN : ''),
       'q ' + (('speechSynthesis' in window && (speechSynthesis.speaking || speechSynthesis.pending)) ? 'busy' : 'idle') + ' · paused ' + !!paused + ' · actx ' + (actx ? actx.state : 'none')
     ];
     for (var ti9 = 0; ti9 < t9.length; ti9++) {
