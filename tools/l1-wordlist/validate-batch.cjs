@@ -2,13 +2,17 @@
 // Usage: node validate-batch.cjs <batchN>   (reads slice-N.txt + batch-N.json)
 const fs = require('fs'), path = require('path');
 const N = process.argv[2];
-const slice = fs.readFileSync(path.join(__dirname, 'batches/slice-' + N + '.txt'), 'utf8').trim().split('\n')
+// 3a/3b are halves of slice-3 written separately to dodge the 32k output ceiling
+const sliceFile = fs.existsSync(path.join(__dirname, 'batches/slice-' + N + '.txt')) ? 'slice-' + N : 'slice-' + N.replace(/[ab]$/, '');
+const allSlice = fs.readFileSync(path.join(__dirname, 'batches/' + sliceFile + '.txt'), 'utf8').trim().split('\n')
   .map(l => l.split('|')[0].trim());
+const half = Math.ceil(allSlice.length / 2);
+const slice = /[ab]$/.test(N) ? (N.endsWith('a') ? allSlice.slice(0, half) : allSlice.slice(half)) : allSlice;
 const batch = JSON.parse(fs.readFileSync(path.join(__dirname, 'batches/batch-' + N + '.json'), 'utf8'));
 
 const errs = [];
 const stem = w => w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.endsWith('ied') ? w.slice(0, -3) + 'y'
-  : /(?:[sxz]|ch|sh)es$/.test(w) ? w.slice(0, -2) : w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1)
+  : /(?:[sxzo]|ch|sh)es$/.test(w) ? w.slice(0, -2) : w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1)
   : /([bcdfgklmnprstvz])\1ed$/.test(w) ? w.slice(0, -3) : /([bcdfgklmnprstvz])\1ing$/.test(w) ? w.slice(0, -4)
   : w.replace(/(ing|ed)$/, '');
 const isVarOf = (bare, word) => bare === word || stem(bare) === stem(word);
