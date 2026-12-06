@@ -2350,7 +2350,7 @@ function draw() {
     cx.translate(tyErr, 0);
     var tRow = 0;
     for (ti = 0; ti < typing.text.length; ti++) {
-      if (rowOf && rowOf[ti] !== tRow) { tRow = rowOf[ti]; tx0 = W / 2 - rw[1] / 2; }   // row 2 starts: re-center the line
+      if (rowOf && rowOf[ti] !== tRow) { tRow = rowOf[ti]; tx0 = rowXs[tRow]; }   // every row centres on its own measured start — the old rw[1] was the hero banner's row-2 width, which parked short rows on the left (user call 2026-12-06)
       var chx = tx0 + tws[ti] / 2;
       var uy = tyY + tRow * tyLineH;
       var hitAge = typing.hits[ti] !== undefined ? t - typing.hits[ti] : -1;
