@@ -1374,8 +1374,7 @@ function tap(x, y) {
   }
   if (state === 'book') {                // pointerdown only starts a drag — the tap-or-scroll verdict lands on pointerup
     bookDrag = { x: x, y: y, s: bookScroll, moved: false };
-    var bkg = bookBack(), bsg = bookSeg();
-    bookPress = hitBox(x, y, bkg) ? 'back' : hitBox(x, y, bsg.all) ? 'all' : hitBox(x, y, bsg.lvl) ? 'lvl' : hitBox(x, y, bookSave()) ? 'save' : hitBox(x, y, bookShare()) ? 'share' : null;
+    bookPress = bookButtonAt(x, y);
     return;
   }
   if (state === 'result') {              // the pill exports the share card; anywhere else restarts — the hint says so, and touch-only kids need it
@@ -1389,7 +1388,15 @@ function tap(x, y) {
 }
 cv.addEventListener('pointerdown', function (e) { e.preventDefault(); ensureAudio(); ttsUnlock(false); tap(e.clientX, e.clientY); });   // ensureAudio here too: iPadOS refuses the visibilitychange resume (no gesture behind it) and only a real touch reopens the audio gate (user call 2026-12-06)
 window.addEventListener('pointermove', function (e) {   // card book scroll: pointer drags the page; 6px of travel flips a tap into a scroll
-  if (state !== 'book' || !bookDrag) return;
+  if (state !== 'book') {                                // leaving the book clears the hover light and the pointer cursor
+    if (bookHover) { bookHover = null; cv.style.cursor = 'default'; }
+    return;
+  }
+  if (!bookDrag) {                                       // desktop hover feedback: the pill under the pointer lights, cursor turns pointer
+    bookHover = bookButtonAt(e.clientX, e.clientY);
+    if (!IS_TOUCH) cv.style.cursor = bookHover ? 'pointer' : 'default';
+    return;
+  }
   var dy = e.clientY - bookDrag.y;
   if (Math.abs(dy) > 6) bookDrag.moved = true;
   if (bookDrag.moved) bookScroll = Math.max(0, Math.min(bookScrollMax(), bookDrag.s - dy));
@@ -2857,6 +2864,7 @@ function startPill() {                                    // the start button's 
 // 错词以「待救援」乌云贴出现，不做错误清单、不做进度图表——收集循环是长线钩子，家长只看一行摘要。
 var bookScroll = 0, bookDrag = null;    // scroll offset + pending pointer drag (moved=true means it was a scroll, not a tap)
 var bookPress = null;                   // which book button the finger is down on ('back'/'all'/'lvl'/'save'/'share') — lights until release
+var bookHover = null;                   // desktop pointer rest — same ids, lights fainter than press
 var bookView = -1;                      // -1 = every level · settings.difficulty = this level only — the two views the parent asked for (2026-12-06)
 function bookPill() {                                     // the card-book door on the start page — drawStart paints it, tap() hits it, one truth
   var S = startScale(), BY = H * 0.52 + 150 * S;
@@ -2865,12 +2873,12 @@ function bookPill() {                                     // the card-book door 
 function bookBack() {                                     // the ← pill inside the book page, same shared-box pattern
   return { x: 14, y: 14, w: 74, h: 40 };
 }
-function bookSeg() {                                      // the 全部/本档 view switch — two pills centred under the summary line
+function bookSeg() {                                      // the 全部/本档 view switch — two pills between the title and the summary line
   var w2 = 118, h2 = 32, gap = 12, tot = w2 * 2 + gap;
   return {
     h: h2,
-    all: { x: W / 2 - tot / 2, y: 88, w: w2, h: h2 },
-    lvl: { x: W / 2 - tot / 2 + w2 + gap, y: 88, w: w2, h: h2 }
+    all: { x: W / 2 - tot / 2, y: 66, w: w2, h: h2 },
+    lvl: { x: W / 2 - tot / 2 + w2 + gap, y: 66, w: w2, h: h2 }
   };
 }
 function bookSave() {                                     // export button hit-box — bottom bar, left of share
@@ -2885,7 +2893,7 @@ function bookGrid() {                                     // card book layout �
   var cw = phone ? Math.min(80, (W - 32 - 3 * 10) / 4) : 88;
   var ch = phone ? 76 : 86;
   var gridW = cols * cw + (cols - 1) * 10;
-  return { cols: cols, cw: cw, ch: ch, cgx: 10, cgy: 12, x0: W / 2 - gridW / 2, y0: 132 };
+  return { cols: cols, cw: cw, ch: ch, cgx: 10, cgy: 12, x0: W / 2 - gridW / 2, y0: 140 };
 }
 function bookPool() {                                     // the words the open view collects: -1 shows every level, else just the playing level
   if (!WORDS_ALL) return [];
@@ -2902,7 +2910,7 @@ function bookSummary(pool) {             // the parent's one line — counts, no
     if (rv) { resc++; if (rv.due <= t0) dueN++; }
     else if (ACH.words[pool[i].word]) owned++;
   }
-  return (bookView >= 0 ? 'L' + (bookView + 1) + ' ' : '全档 ') + '掌握 ' + owned + ' · 救援中 ' + resc + ' · 今日到期 ' + dueN;
+  return (bookView >= 0 ? 'L' + (bookView + 1) + ' ' : '全档 ') + '掌握 ' + owned + ' · 救援中 ' + resc + ' · 今日到期 ' + dueN + ' · 共 ' + pool.length + ' 词';
 }
 function bookCardState(w) {            // 0 mastered · 1 rescuing (in the Ebbinghaus queue) · 2 met-but-unfinished · 3 never seen
   if (REVIEW[w.word]) return 1;        // REVIEW first: a missed word also finished its chain, so it's in ACH.words too
@@ -2984,32 +2992,35 @@ function drawBook() {
   var t = now();
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
   var bk = bookBack();                   // ← pill
-  cx.fillStyle = bookPress === 'back' ? 'rgba(255,255,255,0.24)' : 'rgba(255,255,255,0.10)';
+  cx.fillStyle = btnFill('back');
   roundRect(bk.x, bk.y, bk.w, bk.h, 20); cx.fill();
-  cx.strokeStyle = bookPress === 'back' ? 'rgba(255,255,255,0.5)' : 'rgba(255,255,255,0.22)'; cx.lineWidth = 1.5;
+  cx.strokeStyle = btnStroke('back'); cx.lineWidth = 1.5;
   roundRect(bk.x, bk.y, bk.w, bk.h, 20); cx.stroke();
   cx.fillStyle = 'rgba(255,255,255,0.85)'; cx.font = '600 15px ' + FONT;
   cx.fillText('← 返回', bk.x + bk.w / 2 + 4, bk.y + bk.h / 2);
   cx.fillStyle = '#fff'; cx.font = '600 22px ' + FONT;
   cx.fillText('词卡册 · CARD BOOK', W / 2, 44);
-  var pool = bookPool();
-  cx.fillStyle = '#8a93ad'; cx.font = '13px ' + FONT;
-  cx.fillText(bookSummary(pool), W / 2, 76);
-  var seg = bookSeg();                   // the 全部/本档 view switch — teal fill marks the open view
+  function btnFill(id) { return bookPress === id ? 'rgba(255,255,255,0.26)' : bookHover === id ? 'rgba(255,255,255,0.17)' : 'rgba(255,255,255,0.10)'; }   // press > hover > rest
+  function btnStroke(id) { return bookPress === id ? 'rgba(255,255,255,0.5)' : bookHover === id ? 'rgba(255,255,255,0.4)' : 'rgba(255,255,255,0.22)'; }
+  var seg = bookSeg();                   // the 全部/本档 view switch sits under the title, the summary line under the switch (user call 2026-12-06)
   var views = [seg.all, seg.lvl];
-  var pressIds = ['all', 'lvl'];
+  var segIds = ['all', 'lvl'];
   var labels = [['全部', 'ALL'], ['本档', 'L' + (settings.difficulty + 1)]];
+  var pool = bookPool();
   for (var i = 0; i < 2; i++) {   // var i leads the function — the summary loop that used to declare it moved into bookSummary()
     var on = (i === 0) === (bookView < 0);
-    var pressed = bookPress === pressIds[i];
+    var hot = bookPress === segIds[i], warm = !hot && bookHover === segIds[i];
     var v = views[i];
-    if (on || pressed) { cx.fillStyle = pressed ? 'rgba(78,205,196,0.38)' : 'rgba(78,205,196,0.20)'; roundRect(v.x, v.y, v.w, v.h, v.h / 2); cx.fill(); }
-    cx.strokeStyle = on ? 'rgba(78,205,196,0.85)' : pressed ? 'rgba(255,255,255,0.5)' : 'rgba(255,255,255,0.20)'; cx.lineWidth = 1.5;
+    if (on) { cx.fillStyle = hot ? 'rgba(78,205,196,0.38)' : warm ? 'rgba(78,205,196,0.28)' : 'rgba(78,205,196,0.20)'; roundRect(v.x, v.y, v.w, v.h, v.h / 2); cx.fill(); }
+    else { cx.fillStyle = hot ? btnFill(segIds[i]) : warm ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.08)'; roundRect(v.x, v.y, v.w, v.h, v.h / 2); cx.fill(); }   // the resting pill wears a faint fill now — outline-only read as dead (user call 2026-12-06)
+    cx.strokeStyle = on ? 'rgba(78,205,196,0.85)' : hot ? 'rgba(255,255,255,0.5)' : warm ? 'rgba(255,255,255,0.4)' : 'rgba(255,255,255,0.22)'; cx.lineWidth = 1.5;
     roundRect(v.x, v.y, v.w, v.h, v.h / 2); cx.stroke();
-    cx.fillStyle = on ? '#4ecdc4' : pressed ? 'rgba(255,255,255,0.9)' : 'rgba(255,255,255,0.55)';
+    cx.fillStyle = on ? '#4ecdc4' : hot ? 'rgba(255,255,255,0.9)' : 'rgba(255,255,255,0.55)';
     cx.font = '600 14px ' + FONT;
     cx.fillText(labels[i][0] + ' · ' + labels[i][1], v.x + v.w / 2, v.y + v.h / 2);
   }
+  cx.fillStyle = '#8a93ad'; cx.font = (W < 560 ? 11 : 13) + 'px ' + FONT;   // the counts line grew a total — phones step down to keep one line
+  cx.fillText(bookSummary(pool), W / 2, 118);
   var g = bookGrid();
   bookScroll = Math.min(bookScroll, bookScrollMax());
   var clipTop = g.y0, clipBot = H - 68;   // cards roll in at the grid top and under the bottom bar — never through the header (iPad scroll-through, 2026-12-06)
@@ -3028,12 +3039,12 @@ function drawBook() {
   var bs = bookSave(), bsh = bookShare();    // bottom bar: the album leaves through one door or the other
   var bar = [[bs, '保存 PNG', 'save'], [bsh, '分享', 'share']];
   for (i = 0; i < 2; i++) {
-    var bb = bar[i][0], bpr = bookPress === bar[i][2];
-    cx.fillStyle = bpr ? 'rgba(255,255,255,0.26)' : 'rgba(255,255,255,0.10)';
+    var bb = bar[i][0], bid = bar[i][2];
+    cx.fillStyle = btnFill(bid);
     roundRect(bb.x, bb.y, bb.w, bb.h, bb.h / 2); cx.fill();
-    cx.strokeStyle = bpr ? 'rgba(255,255,255,0.55)' : 'rgba(255,255,255,0.28)'; cx.lineWidth = 1.5;
+    cx.strokeStyle = btnStroke(bid); cx.lineWidth = 1.5;
     roundRect(bb.x, bb.y, bb.w, bb.h, bb.h / 2); cx.stroke();
-    cx.fillStyle = 'rgba(255,255,255,' + (bpr ? 1 : 0.88) + ')'; cx.font = '600 15px ' + FONT;
+    cx.fillStyle = 'rgba(255,255,255,' + (bookPress === bid ? 1 : 0.88) + ')'; cx.font = '600 15px ' + FONT;
     cx.fillText(bar[i][1], bb.x + bb.w / 2, bb.y + bb.h / 2);
   }
   for (i = floats.length - 1; i >= 0; i--) {             // the tapped word's zh drifting up — expiry splice happens in the shared loop
@@ -3047,6 +3058,10 @@ function drawBook() {
   drawMark();
 }
 function hitBox(x, y, b) { return x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h; }   // the shared-box pattern's tiny sibling
+function bookButtonAt(x, y) {            // which book button sits under the point — press on down, hover on move, one truth for both
+  var bsg = bookSeg();
+  return hitBox(x, y, bookBack()) ? 'back' : hitBox(x, y, bsg.all) ? 'all' : hitBox(x, y, bsg.lvl) ? 'lvl' : hitBox(x, y, bookSave()) ? 'save' : hitBox(x, y, bookShare()) ? 'share' : null;
+}
 function bookFloat(txt) {                              // feedback above the bottom bar — same drift language as the word zh
   floats.push({ txt: txt, x: W / 2, y: H - 72, t: now(), col: '#ffe14d', life: 1.4, fs: 16 });
 }
