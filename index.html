@@ -1368,7 +1368,13 @@ function tap(x, y) {
   if (state === 'start') {               // the start pill answers a tap; letters off the pill still speak
     var sp = startPill();                // the same box drawStart paints — hit-testing can never drift from the drawing
     if (x >= sp.x && x <= sp.x + sp.w && y >= sp.y && y <= sp.y + sp.h) { startGame(); return; }
+    var bp = bookPill();
+    if (WORDS_ALL && x >= bp.x && x <= bp.x + bp.w && y >= bp.y && y <= bp.y + bp.h) { state = 'book'; bookScroll = 0; return; }
     tryLogoTap(x, y); return;
+  }
+  if (state === 'book') {                // pointerdown only starts a drag — the tap-or-scroll verdict lands on pointerup
+    bookDrag = { x: x, y: y, s: bookScroll, moved: false };
+    return;
   }
   if (state === 'result') {              // the pill exports the share card; anywhere else restarts — the hint says so, and touch-only kids need it
     if (now() - resultAt < 0.8) return;  // the last chart's splash clicks must not throw the card away — a beat of arrival time before restart fires (review 2026-12-06)
@@ -1380,10 +1386,35 @@ function tap(x, y) {
   judge(lane);
 }
 cv.addEventListener('pointerdown', function (e) { e.preventDefault(); ensureAudio(); ttsUnlock(false); tap(e.clientX, e.clientY); });   // ensureAudio here too: iPadOS refuses the visibilitychange resume (no gesture behind it) and only a real touch reopens the audio gate (user call 2026-12-06)
+window.addEventListener('pointermove', function (e) {   // card book scroll: pointer drags the page; 6px of travel flips a tap into a scroll
+  if (state !== 'book' || !bookDrag) return;
+  var dy = e.clientY - bookDrag.y;
+  if (Math.abs(dy) > 6) bookDrag.moved = true;
+  if (bookDrag.moved) bookScroll = Math.max(0, Math.min(bookScrollMax(), bookDrag.s - dy));
+});
 window.addEventListener('pointerup', function (e) {   // staged row changes land on release — a physical-switch feel with real press feedback
   if (settingsOpen && setPress >= 0 && panelHit(e.clientX, e.clientY) === setPress) settingsTap(e.clientX, e.clientY);
   setPress = -9;
+  if (state === 'book' && bookDrag) {
+    if (!bookDrag.moved) {
+      var bx = e.clientX, by = e.clientY, bk = bookBack();
+      if (bx >= bk.x && bx <= bk.x + bk.w && by >= bk.y && by <= bk.y + bk.h) state = 'start';
+      else {
+        var card = cardAt(bx, by);
+        if (card) {                                    // lit/met cards read the word + float the zh; silhouettes stay silent
+          say(card.word, 0.85);
+          floats.push({ txt: card.zh, x: Math.min(Math.max(bx, 40), W - 40), y: by - 34, t: now(), col: '#ffe14d', life: 1.3, fs: 17 });
+        }
+      }
+    }
+    bookDrag = null;
+  }
 });
+window.addEventListener('wheel', function (e) {        // card book scrolls with the wheel — trackpad kids get the same page
+  if (state !== 'book') return;
+  bookScroll = Math.max(0, Math.min(bookScrollMax(), bookScroll + e.deltaY));
+  e.preventDefault();
+}, { passive: false });
 window.addEventListener('keydown', function (e) {
   var map = { 'd': 0, 'f': 1, 'j': 2, 'k': 3 };
   var k = (e.key || '').toLowerCase();
@@ -1393,12 +1424,16 @@ window.addEventListener('keydown', function (e) {
     if (settingsOpen) { closeSettings(); return; } // space closes the panel instead of pausing/starting
     if (awaitRepeat) { confirmRepeat(); return; } // space confirms the repeat, not pause
     if (typing && state === 'play') { handleType(' '); return; }   // space types a space — or sails on when done
+    if (state === 'book') { state = 'start'; return; }   // space and Esc both walk out of the book — space must NOT fall through to startGame
     if (state === 'play') {
       if (performance.now() - confirmAt > 400) togglePause();
     } else startGame();                            // space is the only way in — no stray key, no stray tap
     return;
   }
-  if (k === 'escape' && settingsOpen) { closeSettings(); return; }
+  if (k === 'escape') {
+    if (settingsOpen) { closeSettings(); return; }
+    if (state === 'book') { state = 'start'; return; }
+  }
   if (k === 'enter' && replayView && replayView.forceDone) {   // wedged playback: Enter force-continues
     replayView.forceDone();
     return;
@@ -1637,6 +1672,7 @@ function draw() {
   if (state === 'start') { drawStart(); cx.restore(); drawChrome(t); return; }
   if (state === 'result') { drawResult(); cx.restore(); drawChrome(t); return; }
   if (state === 'icons') { drawIconSheet(); cx.restore(); return; }
+  if (state === 'book') { drawBook(); cx.restore(); return; }
 
   var wd = WORDS[wordIx];               // no countdown — blocks start falling straight away
   // lanes
@@ -2807,6 +2843,137 @@ function startPill() {                                    // the start button's 
   var S = startScale(), BY = H * 0.52 + 150 * S;
   return { S: S, x: W / 2 - 170 * S, y: BY - 30 * S, w: 340 * S, h: 60 * S, by: BY };
 }
+// ---------------------------------------------------------------- card book
+// 词卡册收集页（docs/2026-12-06-词卡册收集页-实现计划.md）：四态卡（掌握/救援/见过/未见过），
+// 错词以「待救援」乌云贴出现，不做错误清单、不做进度图表——收集循环是长线钩子，家长只看一行摘要。
+var bookScroll = 0, bookDrag = null;    // scroll offset + pending pointer drag (moved=true means it was a scroll, not a tap)
+function bookPill() {                                     // the card-book door on the start page — drawStart paints it, tap() hits it, one truth
+  var S = startScale(), BY = H * 0.52 + 150 * S;
+  return { x: W / 2 - 100 * S, y: BY + 84 * S, w: 200 * S, h: 36 * S };
+}
+function bookBack() {                                     // the ← pill inside the book page, same shared-box pattern
+  return { x: 14, y: 14, w: 74, h: 40 };
+}
+function bookGrid() {                                     // card book layout — drawBook and cardAt share one truth
+  var phone = W < 560;
+  var cols = phone ? 4 : 5;
+  var cw = phone ? Math.min(80, (W - 32 - 3 * 10) / 4) : 88;
+  var ch = phone ? 76 : 86;
+  var gridW = cols * cw + (cols - 1) * 10;
+  return { cols: cols, cw: cw, ch: ch, cgx: 10, cgy: 12, x0: W / 2 - gridW / 2, y0: 84 };
+}
+function bookPool() { return WORDS_ALL ? WORDS_ALL.filter(function (w) { return (w.lv || 1) === settings.difficulty + 1; }) : []; }
+function bookScrollMax() {
+  var g = bookGrid();
+  return Math.max(0, Math.ceil(bookPool().length / g.cols) * (g.ch + g.cgy) - (H - g.y0 - 14));
+}
+function bookCardState(w) {            // 0 mastered · 1 rescuing (in the Ebbinghaus queue) · 2 met-but-unfinished · 3 never seen
+  if (REVIEW[w.word]) return 1;        // REVIEW first: a missed word also finished its chain, so it's in ACH.words too
+  if (ACH.words[w.word]) return 0;
+  var seen = prog[settings.difficulty] || [];
+  return seen.indexOf(w.word) >= 0 ? 2 : 3;
+}
+function drawCloud(x, y, s) {                             // the rescue badge: a small grey cloud pinned to the card corner — it leaves when the word passes its due date
+  cx.save();
+  cx.fillStyle = 'rgba(96,106,138,0.92)';
+  cx.beginPath();
+  cx.arc(x - 6 * s, y + 1 * s, 4.5 * s, 0, 7);
+  cx.arc(x, y - 2 * s, 6 * s, 0, 7);
+  cx.arc(x + 6.5 * s, y + 1 * s, 4.5 * s, 0, 7);
+  cx.closePath(); cx.fill();
+  cx.restore();
+}
+function drawBookCard(w, x, y, st, i) {   // st 0/1 lit polaroid (1 wears the cloud) · 2 met · 3 silhouette
+  var g = bookGrid(), cw = g.cw, ch = g.ch;
+  if (w.tilt === undefined) w.tilt = (Math.random() - 0.5) * 0.14;   // stable tilt per word, same trick as the result wall
+  cx.save();
+  cx.translate(x, y); cx.rotate(w.tilt);
+  cx.textAlign = 'center'; cx.textBaseline = 'middle';
+  var iconY = -ch / 2 + 23, wordY = ch / 2 - 16, zhY = ch / 2 - 3;
+  if (st <= 1) {
+    cx.fillStyle = '#f7f3e8';
+    roundRect(-cw / 2, -ch / 2, cw, ch, 10); cx.fill();
+    cx.strokeStyle = 'rgba(' + LANE_RGB[i % 4] + ',0.8)'; cx.lineWidth = 2.5;
+    roundRect(-cw / 2, -ch / 2, cw, ch, 10); cx.stroke();
+    drawWordIcon(w.word, 0, iconY, 1.05, 'rgb(' + LANE_RGB[i % 4] + ')');
+    cx.fillStyle = '#20203a';
+    var fs = 14, wwid = cx.measureText(w.word).width;
+    cx.font = '600 ' + fs + 'px ' + FONT;
+    if (wwid > cw - 12) { fs = Math.max(9, fs * (cw - 12) / wwid); cx.font = '600 ' + fs + 'px ' + FONT; }
+    cx.fillText(w.word, 0, wordY - 8);
+    cx.fillStyle = '#7a7f92'; cx.font = Math.max(9, fs * 0.72) + 'px ' + FONT;
+    cx.fillText(w.zh, 0, wordY + 7);
+    if (st === 1) drawCloud(cw / 2 - 11, -ch / 2 + 11, 0.85);
+  } else if (st === 2) {
+    cx.fillStyle = 'rgba(255,255,255,0.10)';
+    roundRect(-cw / 2, -ch / 2, cw, ch, 10); cx.fill();
+    drawWordIcon(w.word, 0, iconY, 1.05, 'rgba(255,255,255,0.28)');
+    cx.fillStyle = 'rgba(255,255,255,0.42)';
+    var fs2 = 14, ww2 = cx.measureText(w.word).width;
+    cx.font = '600 ' + fs2 + 'px ' + FONT;
+    if (ww2 > cw - 12) { fs2 = Math.max(9, fs2 * (cw - 12) / ww2); cx.font = '600 ' + fs2 + 'px ' + FONT; }
+    cx.fillText(w.word, 0, wordY - 8);
+  } else {
+    cx.fillStyle = 'rgba(255,255,255,0.05)';
+    roundRect(-cw / 2, -ch / 2, cw, ch, 10); cx.fill();
+    cx.fillStyle = 'rgba(255,255,255,0.16)';
+    cx.font = '700 28px ' + FONT;
+    cx.fillText('?', 0, 2);
+  }
+  cx.restore();
+}
+function cardAt(x, y) {                  // which card sits under the pointer — same layout drawBook paints; silhouette cards answer nothing
+  var g = bookGrid(), pool = bookPool();
+  var c = Math.floor((x - g.x0) / (g.cw + g.cgx));
+  if (c < 0 || c >= g.cols) return null;
+  var r = Math.floor((y - g.y0 + bookScroll) / (g.ch + g.cgy));
+  if (r < 0 || r >= Math.ceil(pool.length / g.cols)) return null;
+  var idx = r * g.cols + c;
+  if (idx >= pool.length) return null;
+  var cxr = g.x0 + c * (g.cw + g.cgx), cyr = g.y0 + r * (g.ch + g.cgy) - bookScroll;
+  if (x < cxr || x > cxr + g.cw || y < cyr || y > cyr + g.ch) return null;
+  return bookCardState(pool[idx]) <= 2 ? pool[idx] : null;
+}
+function drawBook() {
+  var t = now();
+  cx.textAlign = 'center'; cx.textBaseline = 'middle';
+  var bk = bookBack();                   // ← pill
+  cx.fillStyle = 'rgba(255,255,255,0.10)';
+  roundRect(bk.x, bk.y, bk.w, bk.h, 20); cx.fill();
+  cx.strokeStyle = 'rgba(255,255,255,0.22)'; cx.lineWidth = 1.5;
+  roundRect(bk.x, bk.y, bk.w, bk.h, 20); cx.stroke();
+  cx.fillStyle = 'rgba(255,255,255,0.85)'; cx.font = '600 15px ' + FONT;
+  cx.fillText('← 返回', bk.x + bk.w / 2 + 4, bk.y + bk.h / 2);
+  cx.fillStyle = '#fff'; cx.font = '600 22px ' + FONT;
+  cx.fillText('词卡册 · CARD BOOK', W / 2, 34);
+  var pool = bookPool(), t0 = todayStr(), owned = 0, resc = 0, dueN = 0;
+  for (var i = 0; i < pool.length; i++) {
+    var rv = REVIEW[pool[i].word];
+    if (rv) { resc++; if (rv.due <= t0) dueN++; }      // the parent's one-line summary — counts, not charts
+    else if (ACH.words[pool[i].word]) owned++;
+  }
+  cx.fillStyle = '#8a93ad'; cx.font = '13px ' + FONT;
+  cx.fillText('L' + (settings.difficulty + 1) + ' 掌握 ' + owned + ' · 救援中 ' + resc + ' · 今日到期 ' + dueN, W / 2, 62);
+  var g = bookGrid();
+  var viewH = H - g.y0 - 14;
+  if (bookScroll > Math.max(0, Math.ceil(pool.length / g.cols) * (g.ch + g.cgy) - viewH)) bookScroll = Math.max(0, Math.ceil(pool.length / g.cols) * (g.ch + g.cgy) - viewH);
+  for (i = 0; i < pool.length; i++) {
+    var r = (i / g.cols) | 0, c = i % g.cols;
+    var x = g.x0 + c * (g.cw + g.cgx) + g.cw / 2;
+    var y = g.y0 + r * (g.ch + g.cgy) + g.ch / 2 - bookScroll;
+    if (y < g.y0 - g.ch / 2 - 10 || y > H + g.ch / 2 + 10) continue;   // viewport cull
+    drawBookCard(pool[i], x, y, bookCardState(pool[i]), i);
+  }
+  for (i = floats.length - 1; i >= 0; i--) {             // the tapped word's zh drifting up — expiry splice happens in the shared loop
+    var fl = floats[i], life = fl.life || 0.8, pr = (t - fl.t) / life;
+    if (pr >= 1) continue;
+    cx.globalAlpha = 1 - pr;
+    cx.fillStyle = fl.col; cx.font = '600 ' + (fl.fs || 17) + 'px ' + FONT;
+    cx.fillText(fl.txt, fl.x, fl.y - pr * 26);
+    cx.globalAlpha = 1;
+  }
+  drawMark();
+}
 function drawStart() {
   var t = now();
   var S = startScale(), pill = startPill();
@@ -2845,6 +3012,16 @@ function drawStart() {
   } else {
     cx.fillText('键盘 D F J K  ·  空格 确认 / 暂停', W / 2, BY + 58 * S);
   }
+  var bp = bookPill();                                   // card-book door: the collection loop gets its own page
+  var bOwn = 0, bPool = bookPool();
+  for (var bo = 0; bo < bPool.length; bo++) if (ACH.words[bPool[bo].word]) bOwn++;
+  var bpa = 0.5 + 0.5 * Math.sin(t * 2.2);
+  cx.strokeStyle = 'rgba(255,255,255,' + (0.16 + 0.14 * bpa) + ')';
+  cx.lineWidth = 2;
+  roundRect(bp.x, bp.y, bp.w, bp.h, bp.h / 2); cx.stroke();
+  cx.fillStyle = 'rgba(255,255,255,' + (0.45 + 0.3 * bpa) + ')';
+  cx.font = '600 ' + Math.round(14 * S) + 'px ' + FONT;
+  cx.fillText('词卡册 · CARD BOOK · ' + bOwn + ' / ' + bPool.length, W / 2, bp.y + bp.h / 2);
   drawMark();                                          // provenance stamp: survives screenshots and reuploads
 }
 function drawMark() {                  // bottom-right provenance: quiet enough to ignore, persistent enough to trace
