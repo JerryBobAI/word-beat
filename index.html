@@ -2781,20 +2781,38 @@ function drawSettingsPanel() {
   cx.fillStyle = 'rgba(255,255,255,0.4)'; cx.font = '13px ' + FONT;
   cx.fillText('点开关切换 · 点空白处关闭', W / 2, b.y + b.h + 18);   // outside the panel: never crowds the last row on squeezed screens
 }
+function tabCaption(txt, y) {             // small section caption inside the score tab
+  cx.fillStyle = 'rgba(255,255,255,0.35)'; cx.font = '600 11px ' + FONT;
+  cx.fillText(txt, W / 2, y);
+}
+function drawSegLine(parts, y, fs) {      // one centered line whose segments wear their own colours
+  cx.font = '600 ' + fs + 'px ' + FONT;
+  var tot = 0, ws = [], i;
+  for (i = 0; i < parts.length; i++) { ws.push(cx.measureText(parts[i].txt).width); tot += ws[i]; }
+  var x0 = W / 2 - tot / 2;
+  for (i = 0; i < parts.length; i++) { cx.fillStyle = parts[i].col; cx.fillText(parts[i].txt, x0 + ws[i] / 2, y); x0 += ws[i]; }
+}
 function drawScoreTab(b, m) {            // the run's trophies and the rules that earn them — a kid (or parent) checking score mid-pause
   var top = b.y + m.headH + m.tabH, ch = b.h - m.headH - m.tabH - m.pad;
-  var r = Math.min(26, ch * 0.11);
-  drawBadgeRow(cx, W / 2, top + ch * 0.26, r);
+  var tight = ch < 210;
+  var r = tight ? 18 : 24;
+  tabCaption('徽章 · BADGES', top + ch * 0.055);                       // three captioned sections, evenly paced
+  drawBadgeRow(cx, W / 2, top + ch * 0.22, r);
   var learned = Object.keys(ACH.words).length;
-  cx.fillStyle = 'rgba(255,255,255,0.6)'; cx.font = '600 15px ' + FONT;
-  cx.fillText('第 ' + ACH.games + ' 局 · 累计拆雷 ' + ACH.defuseTotal + ' · 学会 ' + learned + ' / 100 词', W / 2, top + ch * 0.50);
-  cx.strokeStyle = 'rgba(255,255,255,0.12)'; cx.lineWidth = 1;
-  cx.beginPath(); cx.moveTo(b.x + 60, top + ch * 0.61); cx.lineTo(b.x + b.w - 60, top + ch * 0.61); cx.stroke();
-  cx.fillStyle = 'rgba(255,255,255,0.42)'; cx.font = '600 13px ' + FONT;
-  cx.fillText('—— 得分规则 SCORING ——', W / 2, top + ch * 0.72);
-  cx.fillStyle = 'rgba(255,255,255,0.72)'; cx.font = '14px ' + FONT;
-  cx.fillText('PERFECT +100 + 连击×5 · GOOD +50 + 连击×2', W / 2, top + ch * 0.84);
-  cx.fillText('拆雷 +25 · 整词完成 +300 · miss 清零连击', W / 2, top + ch * 0.94);
+  tabCaption('战绩 · RECORD', top + ch * 0.47);
+  var stats = [[ACH.games, '局对局'], [ACH.defuseTotal, '累计拆雷'], [learned + ' / 100', '学会词数']];
+  var bw = b.w / 3;
+  for (var i = 0; i < stats.length; i++) {
+    var bx = b.x + bw * (i + 0.5);
+    cx.fillStyle = 'rgba(255,255,255,0.85)'; cx.font = '700 ' + (tight ? 16 : 20) + 'px ' + FONT;
+    cx.fillText(stats[i][0], bx, top + ch * 0.585);
+    cx.fillStyle = 'rgba(255,255,255,0.4)'; cx.font = (tight ? 10 : 11) + 'px ' + FONT;
+    cx.fillText(stats[i][1], bx, top + ch * 0.655);
+  }
+  tabCaption('得分规则 · SCORING', top + ch * 0.755);                  // each rule's verb keeps its lane colour from play
+  var dim = 'rgba(255,255,255,0.62)';
+  drawSegLine([{ txt: 'PERFECT ', col: '#ffe14d' }, { txt: '+100+连击×5', col: dim }, { txt: '    GOOD ', col: '#4ecdc4' }, { txt: '+50+连击×2', col: dim }], top + ch * 0.85, tight ? 12 : 14);
+  drawSegLine([{ txt: '拆雷 ', col: '#3dffc0' }, { txt: '+25', col: dim }, { txt: '    整词 ', col: '#ff5e9c' }, { txt: '+300', col: dim }, { txt: '    miss ', col: 'rgba(255,107,107,0.9)' }, { txt: '清零连击', col: dim }], top + ch * 0.935, tight ? 12 : 14);
 }
 function drawToggle(xRight, cy, on, dim) {
   var w2 = 56, h2 = 30, x0 = xRight - w2, y0 = cy - h2 / 2;
@@ -2991,63 +3009,58 @@ function tryLogoTap(x, y) {            // a tapped letter says its name, via pla
   }
   return false;
 }
-function drawBadgeIcon(g, id, x, y, s, hue) {   // chunky kid-vector marks, one per badge id — s ≈ icon half-size
-  g.save(); g.translate(x, y);
-  g.fillStyle = hue; g.strokeStyle = hue;
-  g.lineWidth = Math.max(2, s * 0.24); g.lineJoin = 'round'; g.lineCap = 'round';
-  var i, rr, ang;
-  if (id === 'clean') {                                          // five-point star
-    g.beginPath();
-    for (i = 0; i < 10; i++) {
-      rr = i % 2 ? s * 0.45 : s; ang = -Math.PI / 2 + i * Math.PI / 5;
-      g[i ? 'lineTo' : 'moveTo'](Math.cos(ang) * rr, Math.sin(ang) * rr);
-    }
-    g.closePath(); g.fill();
-  } else if (id === 'combo') {                                   // flame with an inner bite
-    g.beginPath();
-    g.moveTo(0, -s);
-    g.bezierCurveTo(s * 0.9, -s * 0.2, s * 0.62, s * 0.55, 0, s);
-    g.bezierCurveTo(-s * 0.62, s * 0.55, -s * 0.9, -s * 0.2, 0, -s);
-    g.fill();
-    g.fillStyle = '#12122a';
-    g.beginPath(); g.arc(0, s * 0.3, s * 0.3, 0, 6.284); g.fill();
-  } else if (id === 'mines') {                                   // the lane mine, certified
-    g.beginPath(); g.arc(0, s * 0.12, s * 0.72, 0, 6.284); g.fill();
-    g.strokeStyle = '#12122a';
-    g.beginPath(); g.moveTo(-s * 0.4, s * 0.12); g.lineTo(-s * 0.08, s * 0.44); g.lineTo(s * 0.44, -s * 0.24); g.stroke();
-    g.fillStyle = hue;                                           // fuse back on top of the cutout
-    g.beginPath(); g.arc(s * 0.5, -s * 0.7, s * 0.14, 0, 6.284); g.fill();
-  } else if (id === 'words') {                                   // a stack of three books
-    for (i = 2; i >= 0; i--) {
-      var bw = s * (1.7 - i * 0.26), by = s * 0.6 - i * s * 0.5;
-      g.fillRect(-bw / 2, by - s * 0.18, bw, s * 0.36);
-    }
-  } else {                                                       // trophy: cup, stem, base
-    g.beginPath();
-    g.moveTo(-s * 0.75, -s * 0.75); g.lineTo(s * 0.75, -s * 0.75); g.lineTo(s * 0.4, s * 0.1); g.lineTo(-s * 0.4, s * 0.1); g.closePath(); g.fill();
-    g.fillRect(-s * 0.13, s * 0.1, s * 0.26, s * 0.42);
-    g.fillRect(-s * 0.5, s * 0.52, s, s * 0.22);
+function hexA(h, a) { return 'rgba(' + parseInt(h.slice(1, 3), 16) + ',' + parseInt(h.slice(3, 5), 16) + ',' + parseInt(h.slice(5, 7), 16) + ',' + a + ')'; }
+var BADGE_PATHS = {                      // 24×24 SVG path marks — crisp at any coin size, one shape per badge id
+  clean: { fill: ['M12 2.5l2.7 5.9 6.4.7-4.8 4.4 1.3 6.3-5.6-3.2-5.6 3.2 1.3-6.3L4.9 9.1l6.4-.7z'] },
+  combo: { fill: ['M12 2.2C13.4 5.4 16.9 7.1 16.9 11.1a4.9 4.9 0 0 1-9.8 0c0-1.7.6-3.1 1.6-4.4.3 1.4 1.1 2.4 2.1 3-.6-2.4-.1-5.1 1.2-7.5z'], hole: ['M12 11.3c.95 1.25 1.75 2.3 1.75 3.6a1.75 1.75 0 0 1-3.5 0c0-1.3.8-2.35 1.75-3.6z'] },
+  mines: { fill: ['M12 13m-6.4 0a6.4 6.4 0 1 0 12.8 0a6.4 6.4 0 1 0-12.8 0z'], stroke: ['M14.6 7.6L17 5.2', 'M19.2 3.4l1.8-1.8', 'M20.6 6.5l2.2-.8'] },
+  words: { fill: ['M3.2 5.4C5.8 4 8.5 4.1 11 5.8v13.4c-2.5-1.6-5.2-1.6-7.8-.4V5.4z', 'M20.8 5.4C18.2 4 15.5 4.1 13 5.8v13.4c2.5-1.6 5.2-1.6 7.8-.4V5.4z'] },
+  tier:  { fill: ['M6.8 3.6h10.4v5.5a5.2 5.2 0 0 1-10.4 0V3.6z', 'M11 14.6h2v2.2h-2z', 'M8.2 16.8h7.6v1.8H8.2z', 'M6.6 18.6h10.8v2H6.6z'], stroke: ['M6.8 5.2H4.2v1.5a3.4 3.4 0 0 0 3.4 3.4', 'M17.2 5.2h2.6v1.5a3.4 3.4 0 0 1-3.4 3.4'] }
+};
+function drawBadgeIcon(g, id, x, y, s, hue, ghost) {   // the 24-box scaled to a 2s coin; ghost = grey silhouette for a locked badge
+  var P = BADGE_PATHS[id]; if (!P) return;
+  g.save();
+  g.translate(x, y);
+  var sc = (s * 2) / 24;
+  g.scale(sc, sc);
+  g.translate(-12, -12);
+  var col = ghost ? 'rgba(138,147,173,0.30)' : hue;
+  g.fillStyle = col; g.strokeStyle = col;
+  g.lineWidth = 1.9; g.lineCap = 'round'; g.lineJoin = 'round';
+  var i;
+  for (i = 0; i < P.fill.length; i++) g.fill(new Path2D(P.fill[i]));
+  for (i = 0; i < (P.stroke || []).length; i++) g.stroke(new Path2D(P.stroke[i]));
+  if (!ghost && P.hole) {                  // the inner flame reads as a cutout on both the panel navy and the card navy
+    g.fillStyle = 'rgba(16,18,38,0.9)';
+    for (i = 0; i < P.hole.length; i++) g.fill(new Path2D(P.hole[i]));
   }
   g.restore();
 }
-function drawBadgeRow(g, cx0, cy0, r) {   // the five-badge wall: lit colours for owned, grey ghosts for the rest, glow for tonight's
-  var gap = r * 2 + 34;
+function drawBadgeRow(g, cx0, cy0, r) {   // the five-badge wall: halo-lit coins for owned, grey silhouettes for the rest, pulse for tonight's
+  var gap = r * 2 + 40;
   g.save();
   g.textAlign = 'center'; g.textBaseline = 'middle';
   for (var i = 0; i < BADGES.length; i++) {
     var b = BADGES[i], x = cx0 + (i - (BADGES.length - 1) / 2) * gap, owned = ACH.unlocked[b.id], fresh = newBadges.indexOf(b.id) >= 0;
     g.save();
     g.translate(x, cy0);
+    if (owned) {                           // earned: the badge's hue breathes out of the coin
+      var halo = g.createRadialGradient(0, 0, r * 0.2, 0, 0, r * 1.4);
+      halo.addColorStop(0, hexA(b.hue, fresh ? 0.34 : 0.18));
+      halo.addColorStop(1, 'rgba(255,255,255,0)');
+      g.fillStyle = halo;
+      g.beginPath(); g.arc(0, 0, r * 1.4, 0, 6.284); g.fill();
+    }
     if (fresh) { g.shadowColor = b.hue; g.shadowBlur = 14 + 8 * Math.sin(now() * 4); }
     g.beginPath(); g.arc(0, 0, r, 0, 6.284);
-    g.fillStyle = owned ? 'rgba(255,255,255,0.10)' : 'rgba(255,255,255,0.04)'; g.fill();
-    g.lineWidth = 2.5; g.strokeStyle = owned ? b.hue : 'rgba(138,147,173,0.5)'; g.stroke();
+    g.fillStyle = owned ? hexA(b.hue, 0.13) : 'rgba(255,255,255,0.05)'; g.fill();
+    g.lineWidth = 2;
+    g.strokeStyle = owned ? b.hue : 'rgba(138,147,173,0.35)'; g.stroke();
     g.shadowBlur = 0;
-    if (owned) drawBadgeIcon(g, b.id, 0, -2, r * 0.55, b.hue);
-    else { g.fillStyle = 'rgba(138,147,173,0.5)'; g.font = '600 ' + Math.round(r * 0.6) + 'px ' + FONT; g.fillText('?', 0, -2); }
-    g.font = '600 ' + Math.max(11, Math.round(r * 0.26)) + 'px ' + FONT;
-    g.fillStyle = fresh ? b.hue : (owned ? '#ccc' : 'rgba(138,147,173,0.7)');
-    g.fillText(b.name, 0, r + 16);
+    drawBadgeIcon(g, b.id, 0, 0, r * 0.52, b.hue, !owned);   // locked shows the shape in grey — a goal, not a question mark
+    g.font = '600 ' + Math.max(10.5, Math.round(r * 0.24)) + 'px ' + FONT;
+    g.fillStyle = fresh ? b.hue : (owned ? 'rgba(255,255,255,0.78)' : 'rgba(138,147,173,0.55)');
+    g.fillText(b.name, 0, r + 15);
     g.restore();
   }
   g.restore();
@@ -3211,7 +3224,14 @@ if (SHOT) {
   // frozen clock at 2.3s: one block at the line, two in flight, fresh hit on lane 3
   t0 = performance.now();
   if (/[?&]shot=3/.test(location.search)) { state = 'icons'; }   // icon preview sheet
-  else if (/[?&]shot=7/.test(location.search)) { settingsOpen = true; }   // settings panel staging: row icons, selectors, toggles
+  else if (/[?&]shot=7/.test(location.search)) {   // settings panel staging: row icons, selectors, toggles
+    settingsOpen = true;
+    if (/[?&]ach=1/.test(location.search)) {   // demo unlocks: three earned, one fresh-pulsing, two silhouettes
+      ACH.unlocked = { clean: 1, combo: 1, tier: 1 }; ACH.games = 12; ACH.defuseTotal = 7;
+      ACH.words = {}; for (var wi7 = 0; wi7 < 34; wi7++) ACH.words['w' + wi7] = 1;
+      newBadges = ['combo'];
+    }
+  }
   else if (/[?&]shot=8/.test(location.search)) {   // mines staging: a parked bomb mid-lane + a plain block — the reachable on-screen pair (two live mines is a composition production placement can no longer emit)
     state = 'play'; wordIx = 0; settings.bombs = true;
     if (/[?&]caps/.test(location.search)) settings.keycaps = 1;   // letter-keycap staging
