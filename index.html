@@ -1751,7 +1751,7 @@ function update() {
       rings.push({ x: W / 2, y: H * 0.35, t: t, rainbow: true });   // chart done = ring, not left to combo luck
       say(wd.word, 0.8);
       say(wd.zh, 1.1);                     // English then Chinese meaning
-      floats.push({ txt: wd.word + '  ' + wd.zh, x: W / 2, y: H * 0.35, t: t, col: '#fff', big: true, life: 2.6 });
+      floats.push({ txt: wd.word, zh: wd.zh, x: W / 2, y: H * 0.35, t: t, col: '#fff', big: true, life: 2.6 });
       var echoOn = false;                  // word echo: record only AFTER the demo readings finish —
       function beginEcho() {               // a fixed 2600ms timer could start mid-speech and bake the demo into the blob
         if (echoOn || state !== 'play') return;
@@ -1782,7 +1782,7 @@ function update() {
       confettiRain();
       rings.push({ x: W / 2, y: H * 0.35, t: t, rainbow: true });   // sentence chart done: same ring as the word chart
       say(curSent.t, 1);                   // fluent repeat after playing it
-      floats.push({ txt: curSent.t + '  ' + curSent.zh, x: W / 2, y: H * 0.35, t: t, col: '#4ecdc4', big: true, life: 2.8 });
+      floats.push({ txt: curSent.t, zh: curSent.zh, x: W / 2, y: H * 0.35, t: t, col: '#4ecdc4', big: true, life: 2.8 });
       after(2800, function () {            // then type the sentence you just played — the echo stage follows it
         if (state !== 'play') return;
         if (settings.typeDrill) startTyping();
@@ -1972,7 +1972,23 @@ function draw() {
     var a2 = pr < 0.6 ? 0 : (pr - 0.6) / 0.4; // hold full alpha, fade only at the end
     cx.globalAlpha = 1 - a2;
     cx.fillStyle = fl.col;
-    cx.font = (fl.big ? '600 ' + (fl.txt.length > 30 ? 26 : (fl.txt.length > 12 ? 40 : 54)) + 'px' : '600 ' + (fl.fs || 20) + 'px') + ' ' + FONT;
+    if (fl.big) {                                        // big payoff float: EN line + zh line beneath, each width-fitted — one glued line used to blow past phone screens
+      var bigFs = fl.txt.length > 30 ? 26 : (fl.txt.length > 12 ? 40 : 54);
+      if (IS_TOUCH) bigFs = Math.round(bigFs * 0.72);    // phones read oversized at full float scale — 54/40 shrink, desktop keeps its numbers
+      cx.font = '600 ' + bigFs + 'px ' + FONT;
+      var bw = cx.measureText(fl.txt).width;
+      if (bw > W - 32) bigFs = Math.max(14, bigFs * (W - 32) / bw);   // long sentences still shrink to fit, independently of the touch scale
+      cx.font = '600 ' + bigFs + 'px ' + FONT;
+      if (fl.zh) {
+        var zf = Math.round(bigFs * 0.55);
+        cx.font = '600 ' + zf + 'px ' + FONT;
+        var zw = cx.measureText(fl.zh).width;
+        if (zw > W - 32) zf = Math.max(12, zf * (W - 32) / zw);
+        cx.font = '600 ' + zf + 'px ' + FONT;
+        cx.fillText(fl.zh, fl.x, fl.y - pr * 50 + bigFs * 0.72);
+        cx.font = '600 ' + bigFs + 'px ' + FONT;   // restore before the EN line draws
+      }
+    } else cx.font = '600 ' + (fl.fs || 20) + 'px ' + FONT;
     cx.textAlign = 'center'; cx.textBaseline = 'middle';
     if (!fl.big) { cx.lineWidth = 4; cx.strokeStyle = 'rgba(10,12,26,0.8)'; cx.strokeText(fl.txt, fl.x, fl.y - pr * 50); }
     if (fl.coin) {                                       // payoff float: a little gold coin leads the number — emoji reads too small at float sizes
@@ -2278,11 +2294,11 @@ function draw() {
     if (awaitRepeat.kind === 'word') {
       var w0 = WORDS[wordIx], lets = w0.word.split('');
       var fs0 = (w0.word.length + w0.zh.length + 2) > 16 ? 30 : 44;
+      if (IS_TOUCH) fs0 = Math.round(fs0 * 0.8);   // phones read oversized at full scale; the sweep stays the star
       cx.font = '600 ' + fs0 + 'px ' + FONT;
       var lws = [], lw = 0;
       for (var li = 0; li < lets.length; li++) { lws.push(cx.measureText(lets[li]).width); lw += lws[li]; }
-      var zws = cx.measureText(w0.zh).width, spw = cx.measureText('  ').width;
-      var lx0 = W / 2 - (lw + spw + zws) / 2;
+      var lx0 = W / 2 - lw / 2;
       cx.textAlign = 'left';
       var dh = awaitRepeat.displayHi || 0;   // eased view value: even a one-syllable word sweeps letter by letter
       if (awaitRepeat.hi > dh) dh = Math.min(awaitRepeat.hi, dh + Math.max(0.12, (awaitRepeat.hi - dh) * 0.14));
@@ -2295,14 +2311,26 @@ function draw() {
         cx.globalAlpha = 1;
         lx0 += lws[li];
       }
-      cx.fillStyle = '#ffffff';              // the Chinese stays full-strength — only letters dim before they are read
-      cx.fillText(w0.zh, lx0 + spw, H * 0.42);
       cx.textAlign = 'center';
+      cx.fillStyle = '#ffffff';              // the Chinese gets its own line — one glued line used to blow past phone screens
+      var wzfs = Math.round(fs0 * 0.6);
+      cx.font = '600 ' + wzfs + 'px ' + FONT;
+      var zww = cx.measureText(w0.zh).width;
+      if (zww > W - 32) { wzfs = Math.max(12, wzfs * (W - 32) / zww); cx.font = '600 ' + wzfs + 'px ' + FONT; }
+      cx.fillText(w0.zh, W / 2, H * 0.42 + fs0 * 0.75);
     } else {
       var rw = (isFull ? awaitRepeat.chunks.join(' ') : awaitRepeat.chunks[awaitRepeat.idx]).split(' ');
-      var rg = 14, rws = [], rtot = -rg;
-      cx.font = '600 ' + ((isFull ? awaitRepeat.chunks.join(' ') : awaitRepeat.chunks[awaitRepeat.idx]).length > 16 ? 30 : 44) + 'px ' + FONT;
+      var rg = 14, rfs = (isFull ? awaitRepeat.chunks.join(' ') : awaitRepeat.chunks[awaitRepeat.idx]).length > 16 ? 30 : 44;
+      if (IS_TOUCH) rfs = Math.round(rfs * 0.8);
+      cx.font = '600 ' + rfs + 'px ' + FONT;
+      var rws = [], rtot = -rg;
       for (var ri = 0; ri < rw.length; ri++) { rws.push(cx.measureText(rw[ri]).width); rtot += rws[ri] + rg; }
+      if (rtot > W - 32 && rtot > 0) {       // narrow screen: the whole line scales down together, gaps included
+        var rsc = (W - 32) / rtot;
+        rfs *= rsc; rg *= rsc; rtot = 0;
+        for (ri = 0; ri < rw.length; ri++) { rws[ri] *= rsc; rtot += rws[ri] + rg; }
+        cx.font = '600 ' + rfs + 'px ' + FONT;
+      }
       var rx = W / 2 - rtot / 2;
       cx.textAlign = 'left';
       for (ri = 0; ri < rw.length; ri++) {
@@ -2334,9 +2362,17 @@ function draw() {
     cx.fillText(replayView.mine ? '你的声音 YOUR VOICE' : '回放 PLAYBACK', W / 2, H * 0.30);
     var tk = replayView.words, gap = replayView.big ? 2 : 14;
     var rpt = replayView.sayText || replayView.words.join(' ');   // same size rule as the echo overlay: no jump on switch
-    cx.font = '600 ' + (replayView.big ? 44 : (rpt.length > 16 ? 30 : 44)) + 'px ' + FONT;
+    var kvfs = replayView.big ? 44 : (rpt.length > 16 ? 30 : 44);
+    if (IS_TOUCH) kvfs = Math.round(kvfs * 0.8);
+    cx.font = '600 ' + kvfs + 'px ' + FONT;
     var tws = [], tot = -gap;
     for (var i = 0; i < tk.length; i++) { tws.push(cx.measureText(tk[i]).width); tot += tws[i] + gap; }
+    if (tot > W - 32 && tot > 0) {         // narrow screen: the whole line scales down together, gaps included
+      var ksc = (W - 32) / tot;
+      kvfs *= ksc; gap *= ksc; tot = 0;
+      for (i = 0; i < tk.length; i++) { tws[i] *= ksc; tot += tws[i] + gap; }
+      cx.font = '600 ' + kvfs + 'px ' + FONT;
+    }
     var x = W / 2 - tot / 2;
     cx.textAlign = 'left';
     var rhi = replayView.hi;
@@ -3475,7 +3511,7 @@ if (SHOT) {
     phase = 'word';
     notes = [{ s: 'ba', t: 3.57, lane: 1, done: false, judged: null }];
     rings.push({ x: W / 2, y: H * 0.35, t: 2.15, rainbow: true });
-    floats.push({ txt: 'banana  香蕉', x: W / 2, y: H * 0.35, t: 2.15, col: '#fff', big: true, life: 2.6 });
+    floats.push({ txt: 'banana', zh: '香蕉', x: W / 2, y: H * 0.35, t: 2.15, col: '#fff', big: true, life: 2.6 });
     floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 64, t: 2.15, col: '#ffe14d', life: 2.4, fs: 26, coin: true });
   }
   else if (/[?&]shot=14/.test(location.search)) {   // hero-out staging: the finished sentence gliding out as the next word's title lands
