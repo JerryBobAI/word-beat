@@ -31,9 +31,10 @@ var PAUSETEST = /[?&]pausetest/.test(location.search);
 
 var cv = document.getElementById('c');
 var cx = cv.getContext('2d');
-var W = 0, H = 0, DPR = 0;
+var W = 0, H = 0, DPR = 0, lastDv = 0;
 function resize() {
   DPR = Math.min(window.devicePixelRatio || 1, 2);   // re-read every time — display switches and zoom change it mid-session
+  lastDv = window.devicePixelRatio || 1;             // raw, uncapped — the geometry probe compares like with like (raw-vs-capped never converges on DPR-3 phones)
   W = window.innerWidth; H = window.innerHeight;
   cv.width = W * DPR; cv.height = H * DPR;
   cx.setTransform(DPR, 0, 0, DPR, 0, 0);
@@ -971,22 +972,17 @@ function buildChart(labels, mode, tones) {
   if (mode === 'sentence' && curSent.cz && curSent.cz.length) {       // zh words, each mapped to its English word's index
     czUnits = curSent.cz.map(function (p) { return { txt: p[0], wi: p[1], x: 0, w: 0 }; });
   }
-  if (settings.bombs) try {             // bomb mode: every 4 notes carry 1-2 mines — dense enough to feel hunted.
+  if (settings.bombs) try {             // bomb mode: mines sit 70-80% down one random lane, spaced a whole screen apart — two live at once was unreadable for a kid.
                                         // mines are decoration: any failure here degrades to a mineless chart, NEVER kills the teaching chain
                                         // (a throw before phase/wordEndAt are set froze the whole advance loop — 50% of 4-syllable charts)
+    var lastMine = null, MINE_GAP = TRAVEL + 0.15;   // gap floor derives from travel time — "one mine judged before the next spawns" is structural, not a 2.0s coincidence (2.0s at the fixed 96 BPM)
     for (var bg = 0; bg * 4 + 2 < notes.length - 1; bg++) {
       var b0 = bg * 4 + 2;
-      var cnt = 1 + (Math.random() < 0.5 ? 1 : 0);
-      if (b0 + cnt > notes.length - 1) cnt = Math.max(1, notes.length - 1 - b0);
       var pickSpan = Math.min(4, notes.length - 1 - b0);   // picks stay inside [b0, b0+pickSpan) — the last note is never a mine
-      var used = [];
-      for (var bc = 0; bc < cnt; bc++) {
-        var tries = 0, pick;
-        do { pick = b0 + ((Math.random() * pickSpan) | 0); tries++; } while (used.indexOf(pick) >= 0 && tries < 20);
-        if (used.indexOf(pick) >= 0) continue;
-        used.push(pick);
-        notes[pick].bomb = true; notes[pick].bombY = 0.5 + Math.random() * 0.3;   // lower half only: 30% pops too early to read
-      }
+      var pick = b0 + ((Math.random() * pickSpan) | 0);
+      if (lastMine && notes[pick].t - lastMine.t < MINE_GAP) continue;   // mine one is judged and gone before mine two even spawns
+      notes[pick].bomb = true; notes[pick].bombY = Math.min(0.7 + Math.random() * 0.1, 1 - 156 / H);   // short screens clamp the mine above the judge line so bombCrashT's numerator stays positive (H ≥ 780 leaves the 70-80% band untouched)
+      lastMine = notes[pick];
     }
   } catch (e) { console.warn('mine placement degraded:', e); }
   phase = mode;
@@ -1115,7 +1111,8 @@ function judge(lane) {
     if (Math.abs(dt) < Math.abs(bestDt)) { best = n; bestDt = dt; }
   }
   if (!best) { rings.push({ x: laneX(lane), y: judgeY(), t: t, dead: true }); return; }
-  if (best.bomb) {                                     // defuse: the mine blows mid-lane — the block keeps falling and still owes its press on the line
+  if (best.bomb && !best.defused) {                    // defuse: the mine blows mid-lane — the block keeps falling and still owes its press on the line
+                                                       // (once defused the note must reach the NORMAL hit path below, or the line press never lands and the letters never fly home)
     best.defused = true;
     var byy = H * best.bombY;
     boomFlashAt = t; boom(); bgShake = 12;             // only the backdrop jolts — notes, lanes and HUD stay put
@@ -1207,6 +1204,11 @@ function easeOutBack(p) {              // overshoot past the slot, settle back �
 function launchFlyers(n) {             // the hit unit's letters spring back to their banner slots
   var r = chartMap[n.idx];
   if (!r) return;
+  var canon = null;                    // the chunk's earliest note owns the banner colour — one-syllable words replay on other lanes,
+  for (var cn = 0; cn < notes.length; cn++) {   // notes are built ascending, so the first idx match is the main note; replay hits must never
+    if (notes[cn].idx === n.idx) { canon = notes[cn]; break; }   // repaint letters in a foreign lane colour (mixed-banner bug)
+  }
+  var fl = LANE_COLORS[(canon || n).lane];
   for (var i = r.off; i < r.off + r.len; i++) {
     var u = chartUnits[i];
     if (!u || u.flying) continue;
@@ -1216,7 +1218,7 @@ function launchFlyers(n) {             // the hit unit's letters spring back to 
     mx = Math.max(Math.min(x0, x1) - 50, Math.min(mx, Math.max(x0, x1) + 50));   // so a left letter never swings far right
     var my = Math.min(y0, y1) - 60 - Math.random() * 90;
     flyers.push({ txt: u.txt, ui: i, x0: x0, y0: y0, x1: x1, y1: y1, mx: mx, my: my,
-      t0: now(), dur: 0.5 + Math.random() * 0.2, col: LANE_COLORS[n.lane],
+      t0: now(), dur: 0.5 + Math.random() * 0.2, col: fl,
       fs: phase === 'word' ? 44 : 34 });
   }
 }
@@ -1361,6 +1363,7 @@ function uiSnd(kind) {                 // control sounds — each one says its m
   else if (kind === 'close') { blip(660, 0, 0.15); }                                       // low tick closes
   else if (kind === 'go') { blip(523.25, 0, 0.3); blip(659.25, 0.08, 0.3); blip(783.99, 0.16, 0.3); }   // C5 E5 G5: walking up — here we go
   else if (kind === 'finish') { blip(659.25, 0, 0.32); blip(783.99, 0.09, 0.32); blip(1046.5, 0.18, 0.32); blip(1318.5, 0.3, 0.36); } // E5 G5 C6 E6: brighter, higher — the run is done
+  else if (kind === 'deny') { blip(220, 0, 0.09); blip(175, 0.1, 0.13); }                  // two low thuds: the list ends here
 }
 function wordDoneSnd(tone) {           // a word typed right: a glassy ping on the word's own tone —
   if (!actx) return;                   // the chart arpeggio's cousin: same melody, different voice
@@ -1506,6 +1509,7 @@ window.addEventListener('keydown', function (e) {
     if (/^[a-z]$/.test(k)) handleType(k);          // k is lowercased on entry — display case never blocks a key
     return;
   }
+  if (paused || settingsOpen) return;              // frozen clock / open panel take no lane inputs — pointer taps gate the same way (space and escape were handled above)
   if (settings.keycaps && /^[a-z]$/.test(k)) {     // letter mode: a chunk inside the judge window owns its initial outright — the kid presses the letter they see
     var nowt = now();
     for (var bk = 0; bk < notes.length; bk++) {
@@ -2063,7 +2067,7 @@ function draw() {
     cx.strokeStyle = 'rgba(' + LANE_RGB[pl] + ',' + Math.min(1, (press ? 0.95 : 0.45) + sw * 0.9) + ')';    // lane-color rim
     cx.lineWidth = press ? 4 : sw > 0.05 ? 3.5 : 2.5;
     roundRect(px0, py0, pw0, ph0, 16); cx.stroke();
-    var capTxt = ['D', 'F', 'J', 'K'][pl], capSub = '';
+    var capTxt = ['D', 'F', 'J', 'K'][pl];
     if (settings.keycaps) {                        // letter mode: the nearest falling chunk's own initial — eyes match letters, not keyboard positions
       var cn = null, cc = null;
       for (var ck = 0; ck < notes.length; ck++) {
@@ -2074,15 +2078,10 @@ function draw() {
       }
       var show = cn || cc;                         // finished letters hold until the next word/sentence chart refreshes in
       capTxt = show ? show.s[0].toUpperCase() : '';
-      capSub = show ? ['D', 'F', 'J', 'K'][pl] : '';
     }
     cx.fillStyle = press ? 'rgba(18,18,31,0.92)' : LANE_COLORS[pl];
     cx.font = '600 22px ' + FONT; cx.textAlign = 'center'; cx.textBaseline = 'middle';
     cx.fillText(capTxt, laneX(pl), py0 + ph0 / 2 + (press ? 3 : 1)); // press sinks the key
-    if (capSub) {
-      cx.fillStyle = 'rgba(255,255,255,0.32)'; cx.font = '600 11px ' + FONT;
-      cx.fillText(capSub, px0 + pw0 - 16, py0 + ph0 - 14);
-    }
   }
   cx.textBaseline = 'alphabetic';
   cx.globalAlpha = overlayA;             // overlays fade in/out instead of popping
@@ -2594,6 +2593,16 @@ var SETTING_ROWS = [
   { key: 'onemac', label: '造物站 onemac.fun',  en: 'CREATIONS', tab: 3, link: 'https://onemac.fun' },
   { key: 'version', label: '版本',              en: 'BUILD',     tab: 3, info: true }
 ];
+SETTING_ROWS.forEach(function (r) {    // self-heal stale saved values: an out-of-range tier (saved before the list shrank) reads undefined at draw time and blanks the row
+  if (!r.tone) return;
+  var list = r.voices || TONES, max = list.length - 1;
+  var v = settings[r.key] | 0;         // coerce before guarding — a hand-edited string "3" passes the loose compare but renders "31 / 5" at draw time
+  if (v !== settings[r.key] || v < 0 || v > max) {
+    settings[r.key] = Math.max(0, Math.min(max, v));
+    if (r.key === 'difficulty') { GRADE = settings.difficulty + 1; settings.keycaps = settings.difficulty >= 2 ? 1 : 0; }   // derived state follows the healed tier — GRADE froze at parse time and sentences scale with it
+    saveSet();
+  }
+});
 var PANEL = { w: 480, rowH: 66, headH: 84, tabH: 54, pad: 30 };  // panel geometry, shared by draw + hit tests
 var MAX_TAB_ROWS = Math.max.apply(null, TABS.map(function (t, ti) {
   return SETTING_ROWS.filter(function (r) { return r.tab === ti; }).length;
@@ -2730,9 +2739,11 @@ function drawToneRow(xRight, cy, r) {  // ‹ voice name › with an instant pre
   cx.fillStyle = 'rgba(255,255,255,0.35)';
   cx.font = '11px ' + FONT;
   cx.fillText((val + 1) + ' / ' + list.length, xRight - 96, cy + 16);
-  cx.fillStyle = 'rgba(255,255,255,0.75)';
   cx.font = '600 22px ' + FONT;
+  var hi = 'rgba(255,255,255,0.75)', dim = 'rgba(255,255,255,0.18)';   // arrows dim at the walls: nowhere left to walk
+  cx.fillStyle = val > 0 ? hi : dim;
   cx.fillText('‹', xRight - 186, cy - 1);
+  cx.fillStyle = val + 1 < (r.lockedFrom != null ? r.lockedFrom : list.length) ? hi : dim;
   cx.fillText('›', xRight - 6, cy - 1);
 }
 var setPress = -9;                     // settings row the finger is resting on (tab-internal index) — highlit until release
@@ -2764,9 +2775,9 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
     if (r.tone) {
       var xr = b.x + b.w - 30, list = r.voices || TONES;
       ensureAudio();                                 // panel taps are user gestures — legal to create the context here
-      var lk = r.lockedFrom != null ? r.lockedFrom : list.length + 1;
-      if (x > xr - 206 && x < xr - 166) { if (settings[r.key] > 0) { settings[r.key]--; saveSet(); } }            // ‹ walks down, never wraps into locked tiers
-      else if (x > xr - 26 && x < xr + 14) { if (settings[r.key] + 1 < lk) { settings[r.key]++; saveSet(); } }    // › stops at the first locked tier
+      var lk = r.lockedFrom != null ? r.lockedFrom : list.length;   // the last entry is a real stop, not a locked tier
+      if (x > xr - 206 && x < xr - 166) { if (settings[r.key] > 0) { settings[r.key]--; saveSet(); } else { uiSnd('deny'); return; } }            // ‹ walks down; the wall answers with its deny alone — no close tick or preview stacked on top
+      else if (x > xr - 26 && x < xr + 14) { if (settings[r.key] + 1 < lk) { settings[r.key]++; saveSet(); } else { uiSnd('deny'); return; } }    // › stops at the first locked tier — the wall answers too
       else if (!(x > xr - 166 && x < xr - 26)) return;   // tapping the voice name re-previews the current pick
       if (r.key === 'difficulty') { settings.keycaps = settings.difficulty >= 2 ? 1 : 0; GRADE = settings.difficulty + 1; saveSet(); uiSnd('close'); return; }   // level pick: soft click; keycaps follow the deck — DFJK for the ≤1000 starters, initials from 1368 on; sentences scale with it too
       if (actx) {                                    // preview: the voice you just picked speaks at once
@@ -2986,12 +2997,12 @@ if (SHOT) {
   t0 = performance.now();
   if (/[?&]shot=3/.test(location.search)) { state = 'icons'; }   // icon preview sheet
   else if (/[?&]shot=7/.test(location.search)) { settingsOpen = true; }   // settings panel staging: row icons, selectors, toggles
-  else if (/[?&]shot=8/.test(location.search)) {   // mines staging: two parked bombs mid-lane, lane 1 blinking near impact
+  else if (/[?&]shot=8/.test(location.search)) {   // mines staging: a parked bomb mid-lane + a plain block — the reachable on-screen pair (two live mines is a composition production placement can no longer emit)
     state = 'play'; wordIx = 0; settings.bombs = true;
     if (/[?&]caps/.test(location.search)) settings.keycaps = 1;   // letter-keycap staging
     notes = [
-      { s: 'na', t: 3.57, lane: 1, done: false, judged: null, bomb: true, bombY: 0.5 },
-      { s: 'na', t: 4.60, lane: 2, done: false, judged: null, bomb: true, bombY: 0.62 }
+      { s: 'na', t: 3.57, lane: 1, done: false, judged: null, bomb: true, bombY: 0.74 },
+      { s: 'na', t: 4.60, lane: 2, done: false, judged: null }
     ];
     wordStart = 1.2; wordEndAt = 99; combo = 3; score = 620;
   }
@@ -3090,7 +3101,7 @@ function frame() {
   cx.save();                                           // geometry probe: paints ONLY while the world disagrees with the canvas — screenshot this line when the shrink recurs
   var vv = window.visualViewport, dv = window.devicePixelRatio || 1;
   var bad = cv.clientWidth !== window.innerWidth || cv.clientHeight !== window.innerHeight ||
-            Math.abs(dv - DPR) > 0.01 || (vv && (Math.abs(vv.scale - 1) > 0.01 || vv.offsetLeft > 1 || vv.offsetTop > 1));
+            Math.abs(dv - lastDv) > 0.01 || (vv && (Math.abs(vv.scale - 1) > 0.01 || vv.offsetLeft > 1 || vv.offsetTop > 1));
   if (bad) {
     cx.fillStyle = 'rgba(0,0,0,0.65)'; cx.fillRect(0, 0, 980, 24);
     cx.fillStyle = '#ffd700'; cx.font = '11px monospace'; cx.textAlign = 'left'; cx.textBaseline = 'top';
