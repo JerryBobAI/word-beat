@@ -841,6 +841,10 @@ function ensureAudio() {
   try {
     actx = new (window.AudioContext || window.webkitAudioContext)();
     nextTick = actx.currentTime + 0.1;
+    actx.resume();                                     // iOS births the context suspended even inside a gesture — resume in the same stack
+    var ub = actx.createBuffer(1, 1, actx.sampleRate); // one silent frame played in-gesture: iOS's audio gate opens on real playback, not on creation (user call, 2026-12-06)
+    var us = actx.createBufferSource();
+    us.buffer = ub; us.connect(actx.destination); us.start(0);
   } catch (e) { actx = null; }
 }
 function tickSound(t, strong) {
@@ -943,6 +947,7 @@ var TONES = [                                        // hit voices, warm to brig
 var curSent = null, sentIntro = null, sentFly = null;   // sentIntro: sentence panel up while it reads; sentFly: it gliding home i
 var heroOut = null;                                     // the finished sentence's hero copy gliding out as the next word's title lands
 var heroY = 84, heroZhY = 126;                          // banner rows, refreshed each frame — portrait drops them clear of the HUD into the title
+var heroLineH = 0, heroFsCur = 34;                      // wrapped-title row height + live font — flyers read these for their landing slot
 var awaitRepeat = null;                 // {kind:'word'} | {kind:'chunk',idx,chunks} — repeat-after-me
 var replayView = null;                  // KTV playback view: tokens fill as the replay speaks
 var confirmAt = -1e9;                   // last repeat-confirm time — guards space against double-fire pause
@@ -1035,7 +1040,7 @@ function buildWord(i) {
 function startSentenceIntro() {          // after the word repeat-confirm: read + build sentence chart
   var wd = WORDS[wordIx];
   curSent = pickSentence(wd);            // random each replay, scaled by GRADE
-  floats = floats.filter(function (f) { return !f.big; });   // the incoming panel owns the stage — the payoff float fading out on top of it read as doubled titles (user call, 2026-12-06)
+  floats = floats.filter(function (f) { return !(f.big || f.coin); });   // the incoming panel owns the stage — the payoff float fading out on top of it read as doubled titles (user call, 2026-12-06)
   sentIntro = curSent; replayView = null; // panel up the moment reading starts
   say(curSent.t, 0.85);                  // English sentence
   say(curSent.zh, 1.05);                 // then Chinese meaning (queued; overlaps the drop)
@@ -1125,6 +1130,13 @@ function nextWord() {
 }
 function startGame() {
   ensureAudio();
+  if (!SHOT && 'speechSynthesis' in window) {
+    try {                                              // iOS: the first speak() must land inside a user gesture, or the whole TTS engine stays mute — warm it with a muted word
+      var warm = new SpeechSynthesisUtterance('ok');
+      warm.volume = 0; warm.rate = 2;
+      speechSynthesis.speak(warm);
+    } catch (e) {}
+  }
   pendingTimers.length = 0;             // drop stale transitions from a dead run
   awaitRepeat = null; sentIntro = null; replayView = null; heroOut = null;
   combo = 0; maxCombo = 0; perfectN = 0; goodN = 0; missN = 0; score = 0; runDefuses = 0; newBadges = [];
@@ -1262,13 +1274,13 @@ function launchFlyers(n) {             // the hit unit's letters spring back to 
     var u = chartUnits[i];
     if (!u || u.flying) continue;
     u.flying = true;
-    var x0 = laneX(n.lane), y0 = judgeY() - 44, x1 = u.x + u.w / 2, y1 = heroY;
+    var x0 = laneX(n.lane), y0 = judgeY() - 44, x1 = u.x + u.w / 2, y1 = heroY + (u.row || 0) * heroLineH;   // wrapped titles: land on the unit's own row
     var mx = (x0 + x1) / 2 + (Math.random() * 120 - 60);    // random arc — clamped to the corridor
     mx = Math.max(Math.min(x0, x1) - 50, Math.min(mx, Math.max(x0, x1) + 50));   // so a left letter never swings far right
     var my = Math.min(y0, y1) - 60 - Math.random() * 90;
     flyers.push({ txt: u.txt, ui: i, x0: x0, y0: y0, x1: x1, y1: y1, mx: mx, my: my,
       t0: now(), dur: 0.5 + Math.random() * 0.2, col: fl,
-      fs: phase === 'word' ? 44 : 34 });
+      fs: heroFsCur });
   }
 }
 var _noiseB = null;
@@ -1429,7 +1441,7 @@ function wordDoneSnd(tone) {           // a word typed right: a glassy ping on t
   o2.connect(g2); g2.connect(actx.destination); o2.start(t0); o2.stop(t0 + 0.25);
 }
 function startTyping() {               // after the sentence chart: type what you just played
-  floats = floats.filter(function (f) { return !f.big; });   // clear the stage for the typing overlay — no crossfade doubling with the payoff float
+  floats = floats.filter(function (f) { return !(f.big || f.coin); });   // clear the stage for the typing overlay — no crossfade doubling with the payoff float
   var txt = curSent.t.replace(/,/g, '').replace(/\s+/g, ' ').trim();   // keep the capital letters and the full stop — drop only inner commas
   if (!txt) { finishTyping(); return; }
   var cw = [], wend = [], wi5 = -1, inW = false;
@@ -1441,6 +1453,7 @@ function startTyping() {               // after the sentence chart: type what yo
 }
 function handleType(ch) {              // right keys light up one by one; wrong keys shake the line
   if (!typing || paused) return;       // paused: space belongs to resume
+  vkPress = { ch: ch.toUpperCase(), t0: now() };   // the matching cap lifts, keyboard or not — same feedback either input
   if (/[a-zA-Z]/.test(ch)) ch = ch.toLowerCase();   // the vkeys send caps (VK_ROWS) — sentence-middle letters misjudged as wrong until both sides normalize (user call, 2026-12-06)
   var t = now();
   if (typing.doneAt > 0) { if (t - typing.doneAt > 0.4) finishTyping(); return; }   // done: space sails on (brief lockout vs the last key)
@@ -1523,23 +1536,31 @@ function drawVKeys(t) {                 // drawn in the pads' slot while typing 
   for (var i = 0; i < ks.length; i++) {
     var k = ks[i];
     var pr = vkPress && vkPress.ch === k.ch && t - vkPress.t0 < 0.15;
-    var kg = cx.createLinearGradient(0, k.y, 0, k.y + k.h);
+    var lift = 0;
+    if (pr) { var pa = Math.max(0, 1 - (t - vkPress.t0) / 0.15); lift = pa * pa; }   // ease-out: pops up fast, settles back — the iOS lift; clamped so a clock jump can't blow the scale up
+    var sc = 1 + 0.18 * lift, up = 6 * lift;
+    cx.save();
+    if (lift > 0) { cx.shadowColor = 'rgba(0,0,0,0.5)'; cx.shadowBlur = 16 * lift; cx.shadowOffsetY = 7 * lift; }   // floating above the board
+    cx.translate(k.x + k.w / 2, k.y + k.h / 2 - up);
+    cx.scale(sc, sc);
+    var kg = cx.createLinearGradient(0, -k.h / 2, 0, k.h / 2);
     kg.addColorStop(0, pr ? '#4ecdc4' : '#262640');
     kg.addColorStop(1, pr ? 'rgba(78,205,196,0.55)' : '#181830');
     cx.fillStyle = kg;
-    roundRect(k.x, k.y, k.w, k.h, 10); cx.fill();
+    roundRect(-k.w / 2, -k.h / 2, k.w, k.h, 10); cx.fill();
     cx.strokeStyle = pr ? 'rgba(78,205,196,0.9)' : 'rgba(255,255,255,0.22)';
     cx.lineWidth = 2;
-    roundRect(k.x, k.y, k.w, k.h, 10); cx.stroke();
+    roundRect(-k.w / 2, -k.h / 2, k.w, k.h, 10); cx.stroke();
     if (k.ch === ' ') {                  // space: an OUTLINED word-bar, no label — same visual family as the letter caps, not a solid white brick
       cx.strokeStyle = pr ? 'rgba(18,18,31,0.92)' : 'rgba(255,255,255,0.4)';
       cx.lineWidth = 2;
-      roundRect(k.x + k.w * 0.22, k.y + k.h / 2 - 5, k.w * 0.56, 10, 5); cx.stroke();
+      roundRect(-k.w * 0.28, -5, k.w * 0.56, 10, 5); cx.stroke();
     } else {
       cx.fillStyle = pr ? 'rgba(18,18,31,0.92)' : 'rgba(255,255,255,0.85)';
       cx.font = '600 ' + Math.round(Math.min(20, k.w * 0.42)) + 'px ' + FONT;
-      cx.fillText(k.ch, k.x + k.w / 2, k.y + k.h / 2 + (pr ? 2 : 0));
+      cx.fillText(k.ch, 0, pr ? 2 : 0);
     }
+    cx.restore();
   }
   cx.textBaseline = 'alphabetic';
 }
@@ -1581,7 +1602,7 @@ function tap(x, y) {
   if (state === 'play' && Math.abs(x - (W - 88)) < 28 && Math.abs(y - 30) < 28) { togglePause(); return; }   // the pause button — the only pause door touch-only kids have
   if (typing && state === 'play') {      // the on-canvas keyboard owns the tap — a missed cap does NOT fall through to the lanes
     var vk = vkHit(x, y);
-    if (vk) { vkPress = { ch: vk, t0: now() }; handleType(vk); }
+    if (vk) handleType(vk);   // vkPress now rides handleType itself — one setter, touch and physical keys both lift the cap
     else if (typing.doneAt > 0) handleType(' ');   // sentence finished: any tap off the keyboard sails on, exactly like space
     return;
   }
@@ -1662,6 +1683,9 @@ function autoPause() {                   // focus lost / tab hidden: freeze ever
 function autoResume() {                  // back: resume, and re-arm a mic that never started or was dropped
   if (!paused || !autoPaused) return;
   autoPaused = false;
+  if (actx && actx.state === 'suspended') ensureAudio();   // iOS suspends the context in background — same unlock recipe as a gesture
+  try { speechSynthesis.cancel(); } catch (e) {}           // the background killed any queued utterances — drop the corpses
+  if (!SHOT && 'speechSynthesis' in window) { try { var w = new SpeechSynthesisUtterance('ok'); w.volume = 0; w.rate = 2; speechSynthesis.speak(w); } catch (e) {} }   // re-warm the engine: backgrounded TTS stays silent until spoken to (user call, 2026-12-06)
   togglePause();
   if (awaitRepeat && !recProc) { awaitRepeat.hi = 0; startRec(); }
 }
@@ -1747,15 +1771,15 @@ function update() {
     wordDone = true;
     chartFadeAt = notes.some(function (nn) { return nn.judged === 'miss'; }) ? -1 : t;   // clean chart fades home; a miss keeps the colours
     score += 300;
-    floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 64, t: t, col: '#ffe14d', life: 2.4, fs: 26, coin: true });   // the exact payoff floats with the ring — the sentence float is gone, so -64 is headroom again
+    floats.push({ txt: '+300', x: W / 2, y: H * 0.45 - 64, t: t, col: '#ffe14d', life: 2.4, fs: 26, coin: true });   // payoff group starts below the title block — 0.35 put the coin on the subtitle (user call, 2026-12-06)
     if (phase === 'word') {
       var wd = WORDS[wordIx];
       wordChord(wd.tones);                 // the word's own motif as payoff
       confettiRain();
-      rings.push({ x: W / 2, y: H * 0.35, t: t, rainbow: true });   // chart done = ring, not left to combo luck
+      rings.push({ x: W / 2, y: H * 0.45, t: t, rainbow: true });   // chart done = ring, not left to combo luck
       say(wd.word, 0.8);
       say(wd.zh, 1.1);                     // English then Chinese meaning
-      floats.push({ txt: wd.word, x: W / 2, y: H * 0.35, t: t, col: '#fff', big: true, life: 2.6 });   // EN only — same call as the sentence float: the title's subtitle already carries the zh (user call, 2026-12-06)
+      floats.push({ txt: wd.word, x: W / 2, y: H * 0.45, t: t, col: '#fff', big: true, life: 2.6 });   // EN only — same call as the sentence float: the title's subtitle already carries the zh (user call, 2026-12-06)
       var echoOn = false;                  // word echo: record only AFTER the demo readings finish —
       function beginEcho() {               // a fixed 2600ms timer could start mid-speech and bake the demo into the blob
         if (echoOn || state !== 'play') return;
@@ -1784,9 +1808,9 @@ function update() {
       wordChord(st);                       // closing chord on the sentence's own melody
       padSweepAt = t; padSweepTones = st;  // pads replay the arpeggio in light — one pad per note, same 0.1s grid
       confettiRain();
-      rings.push({ x: W / 2, y: H * 0.35, t: t, rainbow: true });   // sentence chart done: same ring as the word chart
+      rings.push({ x: W / 2, y: H * 0.45, t: t, rainbow: true });   // sentence chart done: same ring as the word chart
       say(curSent.t, 1);                   // fluent repeat after playing it
-      floats.push({ txt: curSent.t, x: W / 2, y: H * 0.35, t: t, col: '#4ecdc4', big: true, life: 2.8 });   // EN only — the zh would repeat the title's subtitle and crowd phones (user call, 2026-12-06)
+      floats.push({ txt: curSent.t, x: W / 2, y: H * 0.45, t: t, col: '#4ecdc4', big: true, life: 2.8 });   // EN only — the zh would repeat the title's subtitle and crowd phones (user call, 2026-12-06)
       after(2800, function () {            // then type the sentence you just played — the echo stage follows it
         if (state !== 'play') return;
         if (settings.typeDrill) startTyping();
@@ -1892,8 +1916,11 @@ function draw() {
     if (dt > TRAVEL || (n.done && n.judged !== 'miss' && t - n.t > 0.3)) continue;
     if (n.judged === 'miss' && t - n.t > GOOD + 0.35) continue;   // missed blocks sink behind the pads, then the fade ends
     var y = judgeY() - (dt / TRAVEL) * (judgeY() + 120);
-    var bw = Math.min(lw * 0.72, 150), bh = 58;
+    var nfs = n.s.length > 6 ? 20 : (n.s.length > 4 ? 23 : 26);   // readable floor: 20px even for the longest syllables
+    cx.font = '600 ' + nfs + 'px ' + FONT;
+    var bw = Math.max(Math.min(lw * 0.72, 150), cx.measureText(n.s).width + 28), bh = 58;   // grow past the lane when the syllable needs it — phones are too narrow to shrink instead
     var x = laneX(n.lane) - bw / 2;
+    if (x < 8) x = 8; else if (x + bw > W - 8) x = W - 8 - bw;   // cross-lane is fine, off-screen is not — 8px breathing room both edges (user call 2026-12-06)
     var col = LANE_COLORS[n.lane];
     if (n.judged === 'miss') col = '#555';
     else if (n.done) { // hit: pop scale
@@ -1915,7 +1942,7 @@ function draw() {
     cx.fillStyle = 'rgba(255,255,255,0.26)';
     roundRect(-bw / 2 + 9, -bh / 2 + 6, Math.max(12, bw * 0.36), 7, 3.5); cx.fill();
     cx.fillStyle = 'rgba(0,0,0,0.55)';
-    cx.font = '600 ' + (n.s.length > 6 ? 18 : (n.s.length > 4 ? 22 : 26)) + 'px ' + FONT;
+    cx.font = '600 ' + nfs + 'px ' + FONT;
     cx.textAlign = 'center'; cx.textBaseline = 'middle';
     cx.fillText(n.s, 0, 0);
     cx.restore();
@@ -1972,7 +1999,7 @@ function draw() {
   // floats
   for (var f = 0; f < floats.length; f++) {
     var fl = floats[f], life = fl.life || 0.8, pr = (t - fl.t) / life;
-    if ((awaitRepeat || replayView) && fl.big) continue; // overlay shows the text; the drifting float behind is noise
+    if ((awaitRepeat || replayView) && (fl.big || fl.coin)) continue; // overlay shows the text; the drifting float behind is noise — the coin drifts through it too
     var a2 = pr < 0.6 ? 0 : (pr - 0.6) / 0.4; // hold full alpha, fade only at the end
     cx.globalAlpha = 1 - a2;
     cx.fillStyle = fl.col;
@@ -1986,8 +2013,11 @@ function draw() {
     } else cx.font = '600 ' + (fl.fs || 20) + 'px ' + FONT;
     cx.textAlign = 'center'; cx.textBaseline = 'middle';
     if (!fl.big) { cx.lineWidth = 4; cx.strokeStyle = 'rgba(10,12,26,0.8)'; cx.strokeText(fl.txt, fl.x, fl.y - pr * 50); }
+    var coinTX = fl.x;
     if (fl.coin) {                                       // payoff float: a little gold coin leads the number — emoji reads too small at float sizes
-      var cX = fl.x - cx.measureText(fl.txt).width / 2 - 20, cY = fl.y - pr * 50;
+      var pw9 = cx.measureText(fl.txt).width + 31;       // pair = icon(22) + gap(9) + glyphs — centred as ONE unit on fl.x (user call 2026-12-06)
+      var cX = fl.x - pw9 / 2 + 11, cY = fl.y - pr * 50;
+      coinTX = fl.x + pw9 / 2 - cx.measureText(fl.txt).width / 2;
       cx.fillStyle = '#ffd700';
       cx.beginPath(); cx.arc(cX, cY, 11, 0, 7); cx.fill();
       cx.strokeStyle = 'rgba(122,84,0,0.55)'; cx.lineWidth = 2.5;
@@ -1996,7 +2026,7 @@ function draw() {
       cx.beginPath(); cx.arc(cX - 3.5, cY - 3.5, 2.2, 0, 7); cx.fill();   // a glint
       cx.lineWidth = 4; cx.strokeStyle = 'rgba(10,12,26,0.8)';
     }
-    cx.fillText(fl.txt, fl.x, fl.y - pr * 50);
+    cx.fillText(fl.txt, coinTX, fl.y - pr * 50);
   }
   cx.globalAlpha = 1;
   cx.restore(); cx.save();             // UI layer: HUD/pads/banner stay screen-pinned — punch/shake only shake the playfield
@@ -2033,20 +2063,55 @@ function draw() {
   var hWs = [], hTot = -hGap;
   for (var hu = 0; hu < heroUnits.length; hu++) { var hw0 = cx.measureText(heroUnits[hu]).width; hWs.push(hw0); hTot += hw0 + hGap; }
   var hMaxW = W - 140;                                   // keep the banner icon (46px lane) and edge margin even on phones
-  if (hTot > hMaxW && hTot > 0) {                        // long sentence on a narrow screen: shrink to fit, slots stay proportional
+  var heroMin = 22, heroRows = 1;                        // sentence title's floor font — below it wraps to two rows instead of shrinking further (user call, 2026-12-06)
+  if (hTot > hMaxW && hTot > 0) {
     var hs = hMaxW / hTot;
-    heroFs *= hs; hGap *= hs; hTot = 0;
-    for (hu = 0; hu < hWs.length; hu++) { hWs[hu] *= hs; hTot += hWs[hu] + hGap; }
+    if (phase === 'word' || heroFs * hs >= heroMin) {    // words stay single-row; sentences shrink only to the floor
+      heroFs *= hs; hGap *= hs; hTot = 0;
+      for (hu = 0; hu < hWs.length; hu++) { hWs[hu] *= hs; hTot += hWs[hu] + hGap; }
+    } else {                                             // wrap: re-measure at the floor font, rows split at the word break nearest mid-width
+      heroFs = heroMin;
+      hGap = cx.measureText(' ').width;
+      hWs = []; hTot = 0;
+      for (hu = 0; hu < heroUnits.length; hu++) { var hw9 = cx.measureText(heroUnits[hu]).width; hWs.push(hw9); hTot += hw9; }
+      hTot += hGap * (hWs.length - 1);
+      heroRows = 2;
+    }
   }
-  var hX0 = W / 2 - hTot / 2;
+  var ik = heroFs / 44;                                  // icon scale tracks the fitted font — the pair centring below needs it
+  heroLineH = Math.round(heroFs * 1.3);                  // row pitch when wrapped — global: launchFlyers reads it
+  heroFsCur = heroFs;                                    // flyers land at the live banner font
+  var rowX = [W / 2 - hTot / 2 + 35 * ik, 0];            // row 0: centre the icon+text PAIR (icon rides 46ik left, 24ik half-width — glyphs alone centred shoved the pair right, user call 2026-12-06)
+  var rowOf = [0];                                       // per-unit row index; two-row mode fills it below
+  if (heroRows === 2) {
+    var halfT = hTot / 2, acc9 = 0, cur9 = 0, rw = [0, 0];
+    for (hu = 0; hu < hWs.length; hu++) {
+      if (cur9 === 0 && acc9 > halfT && hu > 0) cur9 = 1;
+      rowOf[hu] = cur9;
+      rw[cur9] += (rw[cur9] > 0 ? hGap : 0) + hWs[hu];
+      acc9 += hWs[hu] + hGap;
+    }
+    rowX[0] = W / 2 - rw[0] / 2 + 35 * ik;               // row 0 still pairs with the icon
+    rowX[1] = W / 2 - rw[1] / 2;                         // row 1 centres plain
+    heroZhY = heroY2 + 2 * heroLineH + 8;                // the zh subtitle drops below row 1
+  } else {
+    heroZhY = heroY2 + 42;
+  }
+  var hX0 = rowX[0];
   if (!(awaitRepeat || replayView || typing)) {
-    var ik = heroFs / 44;                                  // icon tracks the title: shrinks with the fitted font
-    var hm0 = cx.measureText(heroUnits[0]);                // centre on the glyphs' real ink, not a cap-height guess — no font can lie to us
+    var r0end = 0;
+    if (heroRows === 2) for (var r9 = 0; r9 < rowOf.length; r9++) if (!rowOf[r9]) r0end = r9 + 1;   // two rows: the icon pairs with row 0's ink only
+    var pairTxt = heroUnits.slice(0, heroRows === 2 ? r0end : heroUnits.length).join('');
+    var hm0 = cx.measureText(pairTxt);                     // centre on the WHOLE string's ink — the first glyph's ascender alone hangs the icon high (user call 2026-12-06)
     var optMid = heroY + ((hm0.actualBoundingBoxDescent || 0) - (hm0.actualBoundingBoxAscent || heroFs * 0.7)) / 2;
-    drawWordIcon(wd.word, hX0 - 46 * ik, optMid, 2.0 * ik, wmGlow > 0.25 ? '#ffffff' : LANE_COLORS[wordIx % 4], 1.1);   // rides the text's optical middle
+    drawWordIcon(wd.word, rowX[0] - 46 * ik, optMid, 2.0 * ik, wmGlow > 0.25 ? '#ffffff' : LANE_COLORS[wordIx % 4], 1.1);   // pairs with row 0, at its optical middle
+    var curX = rowX[0], curR = 0;
     for (hu = 0; hu < heroUnits.length; hu++) {
       var u = chartUnits[hu];
-      if (u) { u.x = hX0; u.w = hWs[hu]; }               // banner slots the flyers home into
+      var uRow = heroRows === 2 ? (rowOf[hu] || 0) : 0;
+      if (uRow !== curR) { curR = uRow; curX = rowX[curR]; }   // wrapped: jump the cursor to the next row's start
+      var uy = heroY + curR * heroLineH;
+      if (u) { u.x = curX; u.w = hWs[hu]; u.row = curR; }    // banner slots the flyers home into
       var pop = u && u.popAt ? Math.max(0, 1 - (t - u.popAt) / 0.4) : 0;
       cx.font = '600 ' + (heroFs * (1 + pop * 0.3)) + 'px ' + FONT;
       if (!(u && u.flying) && !sentFly) {   // gliding home: the flying sentence IS the title — drawing the hero copy too would double it
@@ -2054,14 +2119,14 @@ function draw() {
           var fp = chartFadeAt > 0 ? Math.min(1, Math.max(0, (t - chartFadeAt - hu * 0.07) / 0.35)) : 0;   // the fade sweeps left-to-right, a wave not a switch
           var wob = fp > 0 && fp < 1 ? Math.sin(fp * Math.PI) * -7 : 0;   // each letter lifts as the wave passes through it
           cx.fillStyle = u.col;
-          cx.fillText(heroUnits[hu], hX0 + hWs[hu] / 2, heroY + wob);   // original token, not u.txt — hit text keeps its trailing punctuation
-          if (fp > 0) { cx.globalAlpha = fp; cx.fillStyle = 'rgba(255,255,255,0.95)'; cx.fillText(heroUnits[hu], hX0 + hWs[hu] / 2, heroY + wob); cx.globalAlpha = 1; }
+          cx.fillText(heroUnits[hu], curX + hWs[hu] / 2, uy + wob);   // original token, not u.txt — hit text keeps its trailing punctuation
+          if (fp > 0) { cx.globalAlpha = fp; cx.fillStyle = 'rgba(255,255,255,0.95)'; cx.fillText(heroUnits[hu], curX + hWs[hu] / 2, uy + wob); cx.globalAlpha = 1; }
         } else {
           cx.fillStyle = 'rgba(255,255,255,0.95)';
-          cx.fillText(heroUnits[hu], hX0 + hWs[hu] / 2, heroY);
+          cx.fillText(heroUnits[hu], curX + hWs[hu] / 2, uy);
         }
       }
-      hX0 += hWs[hu] + hGap;
+      curX += hWs[hu] + hGap;
     }
     if (sentFly) {                           // gliding home: the flying copy owns the whole title line — neither en nor zh nor the word's zh may echo it
   } else if (phase !== 'word') {    // same rule for the zh line under it — one sentence on screen, never two
@@ -2175,20 +2240,70 @@ function draw() {
     cx.font = '600 ' + tyFs + 'px ' + FONT;
     var tg = tyFs * 0.22, tws = [], ttot = -tg;
     for (var ti = 0; ti < typing.text.length; ti++) { var w0t = cx.measureText(typing.text[ti]).width; tws.push(w0t); ttot += w0t + tg; }
-    if (ttot > W - 24 && ttot > 0) {               // narrow screen: the whole line scales down together, gaps included
-      var tsc = (W - 24) / ttot;
-      tyFs *= tsc; tg *= tsc; ttot = 0;
-      for (ti = 0; ti < tws.length; ti++) { tws[ti] *= tsc; ttot += tws[ti] + tg; }
+    var tyMin = 24, tyRows = 1, tyLineH = 0, rowOf = null, rowXs = null;   // the floor is the point: shrink is capped, wrapping is not
+    var maxW = W - 24;
+    if (ttot > maxW && ttot > 0 && typing.text.indexOf(' ') >= 0) {   // wrap at word gaps — as many rows as the floor demands (user call 2026-12-06: 2 not enough → 3)
+      var toks = [], ts9 = -1;
+      for (ti = 0; ti < typing.text.length; ti++) {
+        if (typing.text[ti] === ' ') { if (ts9 >= 0) { toks.push([ts9, ti - 1]); ts9 = -1; } }
+        else if (ts9 < 0) ts9 = ti;
+      }
+      if (ts9 >= 0) toks.push([ts9, typing.text.length - 1]);
+      var tokW = function (k0) {                   // rendered width INCLUDING the inner per-char gaps — every glyph advances tws+tg, and the word's trailing space rides along
+        var w9 = 0;
+        for (var q = toks[k0][0]; q <= toks[k0][1]; q++) w9 += tws[q] + tg;
+        var sp = toks[k0][1] + 1;
+        if (typing.text[sp] === ' ') w9 += tws[sp] + tg;
+        return w9;
+      };
+      var rows9 = [], ct9 = [], cw9 = -tg;         // greedy fill at the natural size — the row structure is decided once, glyphs only shrink below it
+      for (var k9 = 0; k9 < toks.length; k9++) {
+        if (ct9.length && cw9 + tokW(k9) > maxW) { rows9.push(ct9); ct9 = []; cw9 = -tg; }
+        ct9.push(k9); cw9 += tokW(k9);
+      }
+      if (ct9.length) rows9.push(ct9);
+      if (rows9.length >= 2) {
+        var mw9 = 0;
+        for (k9 = 0; k9 < rows9.length; k9++) {
+          var f9 = toks[rows9[k9][0]][0], l9 = toks[rows9[k9][rows9[k9].length - 1]][1], w9 = -tg;
+          for (var q = f9; q <= l9; q++) w9 += tws[q] + tg;
+          if (w9 > mw9) mw9 = w9;
+        }
+        tyFs = Math.max(tyMin, Math.min(tyFs, tyFs * maxW / mw9));   // fit the widest row, never under the floor
+        cx.font = '600 ' + tyFs + 'px ' + FONT;
+        tg = tyFs * 0.22;                            // gaps track the final font — re-measure every glyph once
+        tws = [];
+        for (ti = 0; ti < typing.text.length; ti++) tws.push(cx.measureText(typing.text[ti]).width);
+        tyRows = rows9.length;
+        rowOf = []; rowXs = [];
+        for (k9 = 0; k9 < tyRows; k9++) {
+          var f8 = toks[rows9[k9][0]][0], l8 = toks[rows9[k9][rows9[k9].length - 1]][1];
+          for (var q = f8; q <= l8; q++) rowOf[q] = k9;
+          if (k9 < tyRows - 1 && typing.text[l8 + 1] === ' ') rowOf[l8 + 1] = k9;   // the break space rides the old row, invisible
+          var w8 = -tg;
+          for (q = f8; q <= l8; q++) w8 += tws[q] + tg;
+          rowXs.push(W / 2 - w8 / 2);
+        }
+        tyLineH = Math.round(tyFs * 1.3);
+        ttot = 0;                                    // unused in the wrapped path
+      } else {                                       // no space to break at (one huge token): the old uniform shrink, uncapped
+        var tsc = maxW / ttot;
+        tyFs *= tsc; tg *= tsc; ttot = 0;
+        for (ti = 0; ti < tws.length; ti++) { tws[ti] *= tsc; ttot += tws[ti] + tg; }
+      }
     }
-    var tx0 = W / 2 - ttot / 2;
+    var tx0 = tyRows > 1 ? rowXs[0] : W / 2 - ttot / 2;
     var tyErr = t - typing.errAt < 0.28 ? Math.sin(t * 70) * 5 * (1 - (t - typing.errAt) / 0.28) : 0;
     var tyY = H * 0.42 + (typing.doneAt > 0 ? Math.min(14, (t - typing.doneAt) * 30) : 0);
     var doneA = typing.doneAt > 0 ? Math.max(0.55, 1 - Math.max(0, t - typing.doneAt - 0.8) * 0.5) : 1;
     var errHot = typing.errAt > 0 && t - typing.errAt < 0.28 && typing.doneAt < 0;
     cx.save();
     cx.translate(tyErr, 0);
+    var tRow = 0;
     for (ti = 0; ti < typing.text.length; ti++) {
+      if (rowOf && rowOf[ti] !== tRow) { tRow = rowOf[ti]; tx0 = W / 2 - rw[1] / 2; }   // row 2 starts: re-center the line
       var chx = tx0 + tws[ti] / 2;
+      var uy = tyY + tRow * tyLineH;
       var hitAge = typing.hits[ti] !== undefined ? t - typing.hits[ti] : -1;
       var popK = hitAge >= 0 && hitAge < 0.16 ? 1 + 0.35 * (1 - hitAge / 0.16) : 1;
       cx.font = '600 ' + (tyFs * popK) + 'px ' + FONT;
@@ -2200,13 +2315,14 @@ function draw() {
       else if (errHot && ti === typing.pos) cx.fillStyle = 'rgba(255,90,90,0.95)';
       else if (ti === typing.pos) cx.fillStyle = 'rgba(255,255,255,' + (0.45 + Math.sin(t * 5) * 0.25) + ')';
       else cx.fillStyle = 'rgba(255,255,255,0.22)';
-      cx.fillText(typing.text[ti], chx, tyY);
-      if (ti === typing.pos && typing.doneAt < 0) { cx.fillStyle = '#4ecdc4'; cx.fillRect(chx - tws[ti] / 2, tyY + 8, tws[ti], 3); }
+      cx.fillText(typing.text[ti], chx, uy);
+      if (ti === typing.pos && typing.doneAt < 0) { cx.fillStyle = '#4ecdc4'; cx.fillRect(chx - tws[ti] / 2, uy + 8, tws[ti], 3); }
       tx0 += tws[ti] + tg;
     }
     cx.restore();
     cx.textAlign = 'center';
     cx.font = '20px ' + FONT;
+    var zhY = Math.max(H * 0.50, tyY + tyRows * tyLineH + 26);   // wrapped rows push the zh line down — never overlap (user call 2026-12-06)
     if (czUnits.length) {                  // zh under the typing line: each word lights with its English word once typed
       var kzg = 8, kzw = [], kzt = -kzg;
       for (var kz = 0; kz < czUnits.length; kz++) { var kw0 = cx.measureText(czUnits[kz].txt).width; kzw.push(kw0); kzt += kw0 + kzg; }
@@ -2217,18 +2333,18 @@ function draw() {
         var ktyped = typing.wordEnd && typing.wordEnd[kc.wi] !== undefined && typing.pos > typing.wordEnd[kc.wi];
         if (ktyped && kec && notes[kc.wi]) cx.fillStyle = LANE_PASTEL[notes[kc.wi].lane];   // mixed toward white — faint, not dark
         else cx.fillStyle = 'rgba(255,255,255,0.5)';
-        cx.fillText(kc.txt, kx0 + kzw[kz] / 2, H * 0.50);
+        cx.fillText(kc.txt, kx0 + kzw[kz] / 2, zhY);
         kx0 += kzw[kz] + kzg;
       }
     } else {
       cx.fillStyle = 'rgba(255,255,255,0.5)';
-      cx.fillText(curSent.zh, W / 2, H * 0.50);
+      cx.fillText(curSent.zh, W / 2, zhY);
     }
     if (typing.doneAt > 0) {
       var tipA = Math.min(1, Math.max(0, (t - typing.doneAt - 0.4) * 2));
       cx.fillStyle = 'rgba(255,255,255,' + (tipA * 0.6) + ')';
       cx.font = '600 18px ' + FONT;
-      cx.fillText(IS_TOUCH ? '点按继续 ▸' : '按 空格 继续 ▸', W / 2, H * 0.57);
+      cx.fillText(IS_TOUCH ? '点按继续 ▸' : '按 空格 继续 ▸', W / 2, zhY + H * 0.07);
     }
   }
   // piano pads: chunky keycaps — gradient body, light top edge, lane-colored rim
@@ -2970,7 +3086,7 @@ function drawScoreTab(b, m) {            // the run's trophies and the rules tha
   var r = tight ? 18 : 24;
   var s1 = ch * 0.40, s2 = ch * 0.26;    // badge / record / scoring — section heights with visible air between them
   tabCaption('徽章 · BADGES', top + 12);
-  drawBadgeRow(cx, W / 2, top + s1 * 0.52, r);
+  drawBadgeRow(cx, W / 2, top + s1 * 0.52, Math.min(r, Math.floor((b.w - 184) / 10)));   // five coins at gap 2r+40 = 10r+160 wide — squeeze r before the row bleeds past the narrowed panel
   var learned = Object.keys(ACH.words).length;
   var y2 = top + s1 + 8;
   tabCaption('战绩 · RECORD', y2 + 12);
@@ -3542,9 +3658,9 @@ if (SHOT) {
     state = 'play'; wordIx = 0; wordStart = 1.2; wordEndAt = 99;
     phase = 'word';
     notes = [{ s: 'ba', t: 3.57, lane: 1, done: false, judged: null }];
-    rings.push({ x: W / 2, y: H * 0.35, t: 2.15, rainbow: true });
-    floats.push({ txt: 'banana', x: W / 2, y: H * 0.35, t: 2.15, col: '#fff', big: true, life: 2.6 });
-    floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 64, t: 2.15, col: '#ffe14d', life: 2.4, fs: 26, coin: true });
+    rings.push({ x: W / 2, y: H * 0.45, t: 2.15, rainbow: true });
+    floats.push({ txt: 'banana', x: W / 2, y: H * 0.45, t: 2.15, col: '#fff', big: true, life: 2.6 });
+    floats.push({ txt: '+300', x: W / 2, y: H * 0.45 - 64, t: 2.15, col: '#ffe14d', life: 2.4, fs: 26, coin: true });
   }
   else if (/[?&]shot=14/.test(location.search)) {   // hero-out staging: the finished sentence gliding out as the next word's title lands
     state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
