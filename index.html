@@ -1734,7 +1734,7 @@ function tap(x, y) {
   var lane = Math.max(0, Math.min(LANES - 1, (x / W * LANES) | 0));
   judge(lane);
 }
-cv.addEventListener('pointerdown', function (e) { e.preventDefault(); ttsUnlock(false); tap(e.clientX, e.clientY); });
+cv.addEventListener('pointerdown', function (e) { e.preventDefault(); ensureAudio(); ttsUnlock(false); tap(e.clientX, e.clientY); });   // ensureAudio here too: iPadOS refuses the visibilitychange resume (no gesture behind it) and only a real touch reopens the audio gate (user call 2026-12-06)
 window.addEventListener('pointerup', function (e) {   // staged row changes land on release — a physical-switch feel with real press feedback
   if (settingsOpen && setPress >= 0 && panelHit(e.clientX, e.clientY) === setPress) settingsTap(e.clientX, e.clientY);
   setPress = -9;
@@ -1782,8 +1782,14 @@ window.onerror = function (msg, src, ln) { // visible failure instead of silent 
   cx.fillStyle = '#fff'; cx.font = '14px monospace'; cx.textAlign = 'left';
   cx.fillText('ERROR: ' + msg + ' @line ' + ln, 20, 40);
 };
+function rebuildAudio() {                 // tear the AudioContext down on return-to-foreground — iPadOS can resume() a backgrounded context to 'running' yet keep it silent forever, only a fresh one speaks (user call 2026-12-06)
+  if (!actx) return;
+  abortRec();                             // the mic tap hangs off the dying context — startRec() rebuilds it when the echo re-arms
+  try { actx.close(); } catch (e) {}
+  actx = null;
+}
 document.addEventListener('visibilitychange', function () { // hidden tab must not keep playing blind
-  if (document.hidden) autoPause(); else autoResume();
+  if (document.hidden) autoPause(); else { rebuildAudio(); autoResume(); }
 });
 
 var autoPaused = false;                  // an auto-pause resumes itself; a deliberate space-pause waits
@@ -1797,7 +1803,7 @@ function autoPause() {                   // focus lost / tab hidden: freeze ever
 function autoResume() {                  // back: resume, and re-arm a mic that never started or was dropped
   if (!paused || !autoPaused) return;
   autoPaused = false;
-  if (actx && (actx.state === 'suspended' || actx.state === 'interrupted')) ensureAudio();   // iOS lands in 'interrupted' after backgrounding — resume here, the gesture path re-checks anyway
+  rebuildAudio();   // a backgrounded context can resume() to 'running' yet stay silent — the fresh one births suspended and the next touch reopens it in-gesture
   try { speechSynthesis.cancel(); } catch (e) {}           // the background killed any queued utterances — drop the corpses
   ttsUnlock(true);                                         // re-arm the voice engine — warm from a visibility callback never plays (not in a gesture stack)
   togglePause();
@@ -2119,7 +2125,7 @@ function draw() {
     cx.fillStyle = fl.col;
     if (fl.big) {                                        // big payoff float: one EN line, width-fitted — the zh line is gone, same call as the sentence float (2026-12-06)
       var bigFs = fl.txt.length > 30 ? 26 : (fl.txt.length > 12 ? 40 : 54);
-      if (IS_TOUCH) bigFs = Math.round(bigFs * 0.72);    // phones read oversized at full float scale — 54/40 shrink, desktop keeps its numbers
+      if (IS_TOUCH && W < 500) bigFs = Math.round(bigFs * 0.72);   // phones shrink — iPad reads like the desktop at full float scale (user call 2026-12-06: 0.72 on a 768-1024pt screen read too small)
       cx.font = '600 ' + bigFs + 'px ' + FONT;
       var bw = cx.measureText(fl.txt).width;
       if (bw > W - 32) bigFs = Math.max(14, bigFs * (W - 32) / bw);   // long sentences still shrink to fit, independently of the touch scale
@@ -2169,7 +2175,7 @@ function draw() {
   if (wmGlow > 0) wmGlow = Math.max(0, wmGlow - 0.03);   // hit flash decays on the banner icon now
   var heroUnits = phase === 'word' ? wd.word.split('') : curSent.t.split(' ');
   var heroFs = phase === 'word' ? 44 : 34;               // bigger titles — the word is the lesson
-  var heroY2 = W < 560 ? 118 : 84;                       // narrow portrait: drop the title clear of the HUD row
+  var heroY2 = W < 560 ? 118 : (H > W ? 150 : 84);       // phones 118; portrait tablets 150 — the HUD corners sit closer to the title there (user call 2026-12-06); landscape/desktop keeps 84
   heroY = heroY2; heroZhY = heroY2 + 42;
   cx.font = '600 ' + heroFs + 'px ' + FONT;
   var hGap = phase === 'word' ? heroFs * 0.35 : cx.measureText(' ').width;
