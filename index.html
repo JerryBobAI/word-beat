@@ -89,6 +89,7 @@ function togglePause() {
     paused = true; pausedAt = rawNow() - pauseTotal; pauseStart = rawNow();
     uiSnd('pause');
     if ('speechSynthesis' in window) speechSynthesis.cancel();
+    vHush();                                             // kill the live clip + queued BufferSources immediately — silence must be instant (user report 2026-12-07)
     if (replayView && replayView.forceDone) replayView.forceDone();   // pausing voids playback — its voice must never leak under later words
   } else {
     pauseTotal += rawNow() - pauseStart; paused = false;
@@ -155,12 +156,17 @@ function ensureVoiceBuf(f) {              // fetch + decode one pack; keep only 
     while (VOICE.ord.length > 4) delete VOICE.bufs[VOICE.ord.shift()];
   }).catch(function () { delete VOICE.loading[f]; });
 }
-var vq = [], vqBusy = false;              // speechSynthesis queued natively; BufferSources don't — keep our own FIFO
+var vq = [], vqBusy = false, vqSrc = null; // speechSynthesis queued natively; BufferSources don't — keep our own FIFO
 function vPush(job) { vq.push(job); vPump(); }
 function vPump() {
   if (vqBusy || !vq.length) return;
   vqBusy = true;
   vq.shift()(function () { vqBusy = false; vPump(); });
+}
+function vHush() {                        // pause: drop queued jobs and stop the live clip — stop() still fires onended, whose fire->next() unlocks the pump
+  vq.length = 0;
+  try { if (vqSrc) vqSrc.stop(); } catch (e) {}
+  vqSrc = null;
 }
 if (!SHOT) voiceInit();                   // fetch the clip index right away; packs follow per word
 function fakeBoundary(text, dur, onWord) {   // speechSynthesis fired real boundary events; clips have none — light the echo words on char-proportion timers
@@ -203,6 +209,7 @@ function say(text, rate, onWord, onEnd) {
       src.onended = fire;
       setTimeout(fire, clip.d / pb * 1000 + 400);      // iOS sometimes never fires onended — timer backstop, same pattern as the speech path
       src.start(0, clip.at, clip.d);
+      vqSrc = src;                       // remembered so pause can stop the live clip mid-word
       if (TTSDBG) { ttsDbg.startN++; ttsEver = true; }
     });
     return;
