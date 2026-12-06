@@ -1569,12 +1569,12 @@ function tap(x, y) {
     return;
   }
   if (paused) {                          // frozen: the gear still answers, any other tap resumes — touch-only kids have no spacebar
-    if (Math.abs(x - (W - 40)) < 30 && Math.abs(y - 32) < 30) { openSettings(); return; }
+    if (Math.abs(x - (W - 36)) < 28 && Math.abs(y - 30) < 28) { openSettings(); return; }
     togglePause();
     return;
   }
-  if (Math.abs(x - (W - 40)) < 30 && Math.abs(y - 32) < 30) { openSettings(); return; }   // the gear, on any screen
-  if (state === 'play' && Math.abs(x - (W - 100)) < 30 && Math.abs(y - 32) < 30) { togglePause(); return; }   // the pause button — the only pause door touch-only kids have
+  if (Math.abs(x - (W - 36)) < 28 && Math.abs(y - 30) < 28) { openSettings(); return; }   // the gear, on any screen
+  if (state === 'play' && Math.abs(x - (W - 88)) < 28 && Math.abs(y - 30) < 28) { togglePause(); return; }   // the pause button — the only pause door touch-only kids have
   if (typing && state === 'play') {      // the on-canvas keyboard owns the tap — a missed cap does NOT fall through to the lanes
     var vk = vkHit(x, y);
     if (vk) { vkPress = { ch: vk, t0: now() }; handleType(vk); }
@@ -1583,8 +1583,8 @@ function tap(x, y) {
   }
   if (awaitRepeat) { confirmRepeat(); return; }
   if (state === 'start') {               // the start pill answers a tap; letters off the pill still speak
-    var sBY = H * 0.52 + 150;            // same formula drawStart uses for the pill's center
-    if (Math.abs(x - W / 2) < 170 && Math.abs(y - sBY) < 30) { startGame(); return; }
+    var sp = startPill();                // the same box drawStart paints — hit-testing can never drift from the drawing
+    if (x >= sp.x && x <= sp.x + sp.w && y >= sp.y && y <= sp.y + sp.h) { startGame(); return; }
     tryLogoTap(x, y); return;
   }
   if (state === 'result') {              // the pill exports the share card; anywhere else restarts — the hint says so, and touch-only kids need it
@@ -2859,25 +2859,33 @@ function closeSettings() {
   }
 }
 function drawChrome(t) {               // gear button on every screen + the panel above everything
-  drawSettingsIcon(W - 40, 32, 19, t);
-  if (state === 'play') drawPauseIcon(W - 100, 32, 19, t);   // touch has no spacebar — an explicit pause door next to the gear
+  drawSettingsIcon(W - 36, 30, 15, t);
+  if (state === 'play') drawPauseIcon(W - 88, 30, 15, t, paused);   // touch has no spacebar — an explicit pause door next to the gear
   if (settingsOpen) drawSettingsPanel();
 }
-function drawPauseIcon(x, y, r, t) {   // two bars — the pause glyph, styled like the gear's pad
+function drawPauseIcon(x, y, r, t, isPaused) {   // ⏸ two bars while running, ▶ triangle while paused — the glyph IS the state, styled like the gear's pad
   cx.save();
   cx.translate(x, y);
   cx.fillStyle = 'rgba(255,255,255,0.07)';
-  cx.beginPath(); cx.arc(0, 0, r + 7, 0, 7); cx.fill();
+  cx.beginPath(); cx.arc(0, 0, r + 6, 0, 7); cx.fill();
   cx.fillStyle = 'rgba(255,255,255,0.55)';
-  cx.fillRect(-r * 0.34, -r * 0.52, r * 0.26, r * 1.04);
-  cx.fillRect(r * 0.08, -r * 0.52, r * 0.26, r * 1.04);
+  if (isPaused) {
+    cx.beginPath();
+    cx.moveTo(-r * 0.28, -r * 0.55);
+    cx.lineTo(r * 0.52, 0);
+    cx.lineTo(-r * 0.28, r * 0.55);
+    cx.closePath(); cx.fill();
+  } else {
+    cx.fillRect(-r * 0.34, -r * 0.52, r * 0.26, r * 1.04);
+    cx.fillRect(r * 0.08, -r * 0.52, r * 0.26, r * 1.04);
+  }
   cx.restore();
 }
 function drawSettingsIcon(x, y, r, t) {   // sliders — the settings icon that reads as settings
   cx.save();
   cx.translate(x, y);
   cx.fillStyle = 'rgba(255,255,255,0.07)';
-  cx.beginPath(); cx.arc(0, 0, r + 7, 0, 7); cx.fill();
+  cx.beginPath(); cx.arc(0, 0, r + 6, 0, 7); cx.fill();
   cx.strokeStyle = 'rgba(255,255,255,0.55)'; cx.lineWidth = 2.5; cx.lineCap = 'round';
   var rows = [-r * 0.45, 0, r * 0.45], dots = [-r * 0.3, r * 0.28, -r * 0.12];
   for (var i = 0; i < 3; i++) {
@@ -3078,24 +3086,33 @@ function drawLaneText(txt, cxp, cy, font, gap) {       // each word's chars wear
     x0 += widths[i] + g;
   }
 }
+function startScale() { return Math.min(1, W / 500); }   // phones shrink the whole title group — the logo alone paints 420px wide, a 393px screen used to clip its last block
+function startPill() {                                    // the start button's box, shared by drawStart and tap() so hit-testing can never drift from the drawing
+  var S = startScale(), BY = H * 0.52 + 150 * S;
+  return { S: S, x: W / 2 - 170 * S, y: BY - 30 * S, w: 340 * S, h: 60 * S, by: BY };
+}
 function drawStart() {
   var t = now();
+  var S = startScale(), pill = startPill();
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
-  drawLogo(W / 2, H * 0.315, 1, t);                    // the mark: letter blocks falling onto the judge line
-  drawLaneText('单词节拍', W / 2, H * 0.52, '600 64px ' + FONT, 8);        // four chars, four lanes
-  drawLaneText('WORD BEAT', W / 2, H * 0.52 + 48, '600 20px ' + FONT, 14); // same rule: WORD and BEAT each cycle the four
-  cx.font = '15px ' + FONT; cx.fillStyle = '#778';
-  cx.fillText('音节就是节拍 · ba-na-na 三拍三声 · 点上方 a b c 听发音', W / 2, H * 0.52 + 82);
-  var BY = H * 0.52 + 150;                             // fixed offset from the title group: keeps 30px clear of the tagline at any canvas height (H<800 used to overlap)
-  var a = 0.5 + 0.5 * Math.sin(t * 3);                 // space is the only door in
+  drawLogo(W / 2, H * 0.315, S, t);                    // the mark: letter blocks falling onto the judge line
+  drawLaneText('单词节拍', W / 2, H * 0.52, '600 ' + Math.round(64 * S) + 'px ' + FONT, 8 * S);        // four chars, four lanes
+  drawLaneText('WORD BEAT', W / 2, H * 0.52 + 48 * S, '600 ' + Math.round(20 * S) + 'px ' + FONT, 14 * S); // same rule: WORD and BEAT each cycle the four
+  var tgFs = 15 * S;
+  cx.font = tgFs + 'px ' + FONT; cx.fillStyle = '#778';
+  var tag = '音节就是节拍 · ba-na-na 三拍三声 · 点上方 a b c 听发音';
+  var tw2 = cx.measureText(tag).width;
+  if (tw2 > W - 24) { tgFs *= (W - 24) / tw2; cx.font = tgFs + 'px ' + FONT; }   // the tagline is long — shrink rather than clip on narrow phones
+  cx.fillText(tag, W / 2, H * 0.52 + 82 * S);
+  var BY = pill.by, a = 0.5 + 0.5 * Math.sin(t * 3);   // space is the only door in
   cx.strokeStyle = 'rgba(78,205,196,' + (0.35 + 0.45 * a) + ')';
   cx.lineWidth = 3;
-  roundRect(W / 2 - 170, BY - 30, 340, 60, 30); cx.stroke();
+  roundRect(pill.x, pill.y, pill.w, pill.h, 30 * S); cx.stroke();
   cx.fillStyle = 'rgba(255,255,255,' + (0.55 + 0.45 * a) + ')';
-  cx.font = '600 24px ' + FONT;
+  cx.font = '600 ' + Math.round(24 * S) + 'px ' + FONT;
   cx.fillText(IS_TOUCH ? '点按开始' : '按 空格 开始', W / 2, BY);
-  cx.font = '13px ' + FONT; cx.fillStyle = '#667';
-  cx.fillText(IS_TOUCH ? '点按 ⏸ 暂停 · ⚙ 设置' : '键盘 D F J K  ·  空格 确认 / 暂停', W / 2, BY + 58);
+  cx.font = Math.round(13 * S) + 'px ' + FONT; cx.fillStyle = '#667';
+  cx.fillText(IS_TOUCH ? '点按 ⏸ 暂停 · ⚙ 设置' : '键盘 D F J K  ·  空格 确认 / 暂停', W / 2, BY + 58 * S);
   drawMark();                                          // provenance stamp: survives screenshots and reuploads
 }
 function drawMark() {                  // bottom-right provenance: quiet enough to ignore, persistent enough to trace
