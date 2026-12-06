@@ -950,8 +950,20 @@ function playMine(view, url, wordsN, onDone, ttsFallback, fallbackMs) {   // rea
   });
 }
 var nextTick = 0, tickN = 0;
+var audioStale = false, actxRebuilt = 0;   // audioStale: page backgrounded — iOS leaves the ctx 'running' but the render pipeline is dead; resume can't revive that (device: state running, zero sound, 2026-12-06)
+function reopenAudio() {                   // swap in a factory-fresh context — born unlocked, never in the 'running but silent' state
+  var old = actx;
+  try {
+    actx = new (window.AudioContext || window.webkitAudioContext)();
+  } catch (e) { actx = old; return; }      // context quota: keep the old one, stay on the resume path — never worse than before
+  audioStale = false; actxRebuilt++;
+  nextTick = actx.currentTime + 0.1;
+  if (old) { try { old.close(); } catch (e) {} }
+  if (recProc) { try { abortRec(); } catch (e) {} }      // mic nodes belonged to the dead context; startRec re-arms on the next echo
+}
 function ensureAudio() {
   if (SHOT || PAUSETEST) return;
+  if (audioStale && actx) reopenAudio();   // first call after backgrounding swaps the ctx — the proactive close-in-visibility variant regressed (ctx pile-up); this keeps exactly one live ctx at all times
   if (actx) { if (actx.state === 'suspended' || actx.state === 'interrupted') actx.resume(); return; }   // a gesture revives a suspended OR interrupted context — iOS backgrounds land in 'interrupted' and nothing else clears it (user call, 2026-12-06)
   try {
     actx = new (window.AudioContext || window.webkitAudioContext)();
@@ -1858,6 +1870,7 @@ document.addEventListener('visibilitychange', function () { // hidden tab must n
 
 var autoPaused = false;                  // an auto-pause resumes itself; a deliberate space-pause waits
 function autoPause() {                   // focus lost / tab hidden: freeze everything, hush the voice, drop the take
+  audioStale = true;                     // flag BEFORE the gate — any backgrounding leaves the ctx suspect; the next tap swaps it
   if (state !== 'play' || paused) return;
   autoPaused = true;
   if (awaitRepeat) abortRec();           // mid-echo: the kid is away, the partial take is garbage
@@ -1867,7 +1880,7 @@ function autoPause() {                   // focus lost / tab hidden: freeze ever
 function autoResume() {                  // back: resume, and re-arm a mic that never started or was dropped
   if (!paused || !autoPaused) return;
   autoPaused = false;
-  if (actx && (actx.state === 'suspended' || actx.state === 'interrupted')) ensureAudio();   // iOS lands in 'interrupted' after backgrounding — resume here, the gesture path re-checks anyway. NEVER close(): repeated background rounds pile up AudioContexts faster than iOS reaps them (~4 per page) and every later create() fails — a total, untouchable mute (user call 2026-12-06: the rebuild experiment regressed)
+  if (actx && (actx.state === 'suspended' || actx.state === 'interrupted')) ensureAudio();   // auto path: resume if possible; ensureAudio swaps the ctx outright when audioStale — a factory-fresh context is the only cure for device-proven 'running but silent' (2026-12-06)
   try { speechSynthesis.cancel(); } catch (e) {}           // the background killed any queued utterances — drop the corpses
   ttsUnlock(true);                                         // re-arm the voice engine — warm from a visibility callback never plays (not in a gesture stack)
   togglePause();
@@ -2735,7 +2748,7 @@ function draw() {
     var t9 = [
       'voices ' + vs9 + ' · pick ' + (voice ? voice.name.slice(0, 20) : 'NONE'),
       'say ' + ttsDbg.sayN + ' · start ' + ttsDbg.startN + ' · err ' + ttsDbg.errN + (ttsDbg.lastErr ? ' · ' + ttsDbg.lastErr : '') + (ttsDbg.watchN ? ' · retry ' + ttsDbg.watchN : ''),
-      'q ' + (('speechSynthesis' in window && (speechSynthesis.speaking || speechSynthesis.pending)) ? 'busy' : 'idle') + ' · paused ' + !!paused + ' · actx ' + (actx ? actx.state : 'none'),
+      'q ' + (('speechSynthesis' in window && (speechSynthesis.speaking || speechSynthesis.pending)) ? 'busy' : 'idle') + ' · paused ' + !!paused + ' · actx ' + (actx ? actx.state : 'none') + (actxRebuilt ? ' · re#' + actxRebuilt : ''),
       'voice-bank ' + (VOICE.idx ? Object.keys(VOICE.idx).length + ' clips' : 'loading') + ' · bufs ' + Object.keys(VOICE.bufs).length + (VOICE.idx && VOICE.idx[curSent ? curSent.t : (WORDS[wordIx] && WORDS[wordIx].word)] ? (VOICE.bufs[VOICE.idx[curSent ? curSent.t : (WORDS[wordIx] && WORDS[wordIx].word)].f] ? ' · HIT' : ' · miss') : '')
     ];
     for (var ti9 = 0; ti9 < t9.length; ti9++) {
