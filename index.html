@@ -882,6 +882,7 @@ function wordChord(tones) { // arpeggio the word's own motif, then chord — eac
 var state = 'start';                    // start | play | result
 var wordIx = 0, notes = [], wordStart = 0, wordDone = false, wordEndAt = 0;
 var combo = 0, maxCombo = 0, perfectN = 0, goodN = 0, missN = 0, score = 0;
+var runDefuses = 0, savePill = null;                  // per-run defuses feed the score card; savePill is the result screen's export hitbox
 var particles = [], floats = [], rings = [];
 var orbs = [];                                        // neon candy: drifting glow orbs
 var laneFlash = { lane: -1, at: -9, perf: false };    // full-lane hit flash — peripheral-readable score
@@ -891,6 +892,30 @@ var hitFlashLane = -1, hitFlashAt = -9;
 var phase = 'word';                     // 'word' | 'sentence'
 var settings = { difficulty: 0, echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0 };   // difficulty 0 = starter 500; bombs are opt-in; keycaps 0 = D F J K for keyboard beginners
 function saveSet() { try { localStorage.setItem('wb-settings', JSON.stringify(settings)); } catch (e) {} }
+var ACH = { unlocked: {}, defuseTotal: 0, words: {}, games: 0 };    // badge wall + lifetime counters — the collection loop's long memory
+try {                                                   // only known shapes merge back; stale or foreign payloads can't poison it
+  var achSaved = JSON.parse(localStorage.getItem('wb-achievements') || 'null');
+  if (achSaved) { ACH.unlocked = achSaved.unlocked || {}; ACH.defuseTotal = achSaved.defuseTotal | 0; ACH.words = achSaved.words || {}; ACH.games = achSaved.games | 0; }
+} catch (e) {}
+function saveAch() { try { localStorage.setItem('wb-achievements', JSON.stringify(ACH)); } catch (e) {} }
+var BADGES = [                                          // v1 wall: five badges — the first lands within a sitting, that's the hook
+  { id: 'clean', name: '首次全对', hue: '#ffe14d' },
+  { id: 'combo', name: '连击 20', hue: '#ff9d4d' },
+  { id: 'mines', name: '拆雷专家', hue: '#3dffc0' },
+  { id: 'words', name: '100 词俱乐部', hue: '#4da6ff' },
+  { id: 'tier', name: '通关一档', hue: '#ff5e9c' }
+];
+var newBadges = [];                                     // ids unlocked this run — the result card spotlights them
+function unlockBadge(id) {                              // idempotent; the first time celebrates in-game with confetti + a float
+  if (ACH.unlocked[id]) return;
+  ACH.unlocked[id] = 1;
+  saveAch();
+  newBadges.push(id);
+  var b = BADGES.filter(function (x) { return x.id === id; })[0];
+  floats.push({ txt: '🏅 徽章解锁 · ' + b.name, x: W / 2, y: H * 0.3, t: now(), col: b.hue, life: 2.2 });
+  confettiRain();
+  uiSnd('finish');
+}
 try {                                                   // settings survive reloads — only known keys merge back, stale shapes can't poison a run
   var ss = JSON.parse(localStorage.getItem('wb-settings') || 'null');
   if (ss) for (var sk in settings) if (sk in ss) settings[sk] = ss[sk];
@@ -1074,15 +1099,26 @@ function confirmRepeat() {               // space/tap: user echoed — play thei
   }
 }
 function nextWord() {
+  var finished = WORDS[wordIx];         // the word that just walked the full chain — credit it before moving on
+  if (finished && !ACH.words[finished.word]) {
+    ACH.words[finished.word] = 1;
+    if (Object.keys(ACH.words).length >= 100) unlockBadge('words');
+    saveAch();
+  }
   wordIx++;
   if (wordIx < WORDS.length) buildWord(wordIx);
-  else { state = 'result'; uiSnd('finish'); }
+  else {
+    state = 'result'; uiSnd('finish');
+    ACH.games++; saveAch();
+    unlockBadge('tier');                // a full run always lands Tier Clear — the finisher badge
+    if (!missN) unlockBadge('clean');   // zero misses across the whole deck — the run of a life
+  }
 }
 function startGame() {
   ensureAudio();
   pendingTimers.length = 0;             // drop stale transitions from a dead run
   awaitRepeat = null; sentIntro = null; replayView = null;
-  combo = 0; maxCombo = 0; perfectN = 0; goodN = 0; missN = 0; score = 0;
+  combo = 0; maxCombo = 0; perfectN = 0; goodN = 0; missN = 0; score = 0; runDefuses = 0; newBadges = [];
   for (var si = WORDS.length - 1; si > 0; si--) {   // Fisher-Yates: every run walks the deck in a fresh order
     var sj = (Math.random() * (si + 1)) | 0;
     var sw = WORDS[si]; WORDS[si] = WORDS[sj]; WORDS[sj] = sw;
@@ -1118,6 +1154,8 @@ function judge(lane) {
     boomFlashAt = t; boom(); bgShake = 12;             // only the backdrop jolts — notes, lanes and HUD stay put
     defuseSnd();                                       // the rising clicks of relief
     score += 25;                                       // defuse bonus; the note itself is still pending
+    runDefuses++; ACH.defuseTotal++;                   // lifetime mine count feeds the badge wall
+    if (!ACH.unlocked.mines && ACH.defuseTotal >= 10) unlockBadge('mines'); else saveAch();
     floats.push({ txt: 'DEFUSED!', x: laneX(lane), y: byy - 46, t: t, col: '#4ecdc4', life: 1 });
     for (var dp = 0; dp < 30; dp++) particles.push({ x: laneX(lane) + (Math.random() - 0.5) * 44, y: byy, vx: (Math.random() - 0.5) * 520, vy: -100 - Math.random() * 320, t: t, col: dp % 3 ? '#4ecdc4' : (dp % 2 ? '#ffffff' : '#ffb347'), g: 800, size: 3.5, life: 0.9 });
     rings.push({ x: laneX(lane), y: byy, t: t, col: '#4ecdc4', dur: 0.5 });
@@ -1133,6 +1171,7 @@ function judge(lane) {
   var perf = Math.abs(bestDt) <= PERFECT;
   best.judged = perf ? 'perfect' : 'good';
   combo++; maxCombo = Math.max(maxCombo, combo);
+  if (combo >= 20) unlockBadge('combo');
   if (perf) { perfectN++; score += 100 + combo * 5; } else { goodN++; score += 50 + combo * 2; }
   say(syllSay(best.s), 1);   // hit sound: the chunk as it sounds INSIDE the word, never the isolated spelling
   pianoNote(PENTA[best.tone], actx.currentTime, 1); // the word's own motif — every word sounds different
@@ -1474,7 +1513,11 @@ function tap(x, y) {
   if (Math.abs(x - (W - 40)) < 30 && Math.abs(y - 32) < 30) { openSettings(); return; }   // the gear, on any screen
   if (awaitRepeat) { confirmRepeat(); return; }
   if (state === 'start') { tryLogoTap(x, y); return; }   // start waits for space; letters still answer a tap
-  if (state === 'result') return;                        // space restarts — no stray-tap restarts
+  if (state === 'result') {              // the pill exports the share card; anywhere else restarts — the hint says so, and touch-only kids need it
+    if (savePill && x >= savePill.x && x <= savePill.x + savePill.w && y >= savePill.y && y <= savePill.y + savePill.h) saveCard();
+    else startGame();
+    return;
+  }
   var lane = Math.max(0, Math.min(LANES - 1, (x / W * LANES) | 0));
   judge(lane);
 }
@@ -2913,20 +2956,148 @@ function tryLogoTap(x, y) {            // a tapped letter says its name, via pla
   }
   return false;
 }
+function drawBadgeIcon(g, id, x, y, s, hue) {   // chunky kid-vector marks, one per badge id — s ≈ icon half-size
+  g.save(); g.translate(x, y);
+  g.fillStyle = hue; g.strokeStyle = hue;
+  g.lineWidth = Math.max(2, s * 0.24); g.lineJoin = 'round'; g.lineCap = 'round';
+  var i, rr, ang;
+  if (id === 'clean') {                                          // five-point star
+    g.beginPath();
+    for (i = 0; i < 10; i++) {
+      rr = i % 2 ? s * 0.45 : s; ang = -Math.PI / 2 + i * Math.PI / 5;
+      g[i ? 'lineTo' : 'moveTo'](Math.cos(ang) * rr, Math.sin(ang) * rr);
+    }
+    g.closePath(); g.fill();
+  } else if (id === 'combo') {                                   // flame with an inner bite
+    g.beginPath();
+    g.moveTo(0, -s);
+    g.bezierCurveTo(s * 0.9, -s * 0.2, s * 0.62, s * 0.55, 0, s);
+    g.bezierCurveTo(-s * 0.62, s * 0.55, -s * 0.9, -s * 0.2, 0, -s);
+    g.fill();
+    g.fillStyle = '#12122a';
+    g.beginPath(); g.arc(0, s * 0.3, s * 0.3, 0, 6.284); g.fill();
+  } else if (id === 'mines') {                                   // the lane mine, certified
+    g.beginPath(); g.arc(0, s * 0.12, s * 0.72, 0, 6.284); g.fill();
+    g.strokeStyle = '#12122a';
+    g.beginPath(); g.moveTo(-s * 0.4, s * 0.12); g.lineTo(-s * 0.08, s * 0.44); g.lineTo(s * 0.44, -s * 0.24); g.stroke();
+    g.fillStyle = hue;                                           // fuse back on top of the cutout
+    g.beginPath(); g.arc(s * 0.5, -s * 0.7, s * 0.14, 0, 6.284); g.fill();
+  } else if (id === 'words') {                                   // a stack of three books
+    for (i = 2; i >= 0; i--) {
+      var bw = s * (1.7 - i * 0.26), by = s * 0.6 - i * s * 0.5;
+      g.fillRect(-bw / 2, by - s * 0.18, bw, s * 0.36);
+    }
+  } else {                                                       // trophy: cup, stem, base
+    g.beginPath();
+    g.moveTo(-s * 0.75, -s * 0.75); g.lineTo(s * 0.75, -s * 0.75); g.lineTo(s * 0.4, s * 0.1); g.lineTo(-s * 0.4, s * 0.1); g.closePath(); g.fill();
+    g.fillRect(-s * 0.13, s * 0.1, s * 0.26, s * 0.42);
+    g.fillRect(-s * 0.5, s * 0.52, s, s * 0.22);
+  }
+  g.restore();
+}
+function drawBadgeRow(g, cx0, cy0, r) {   // the five-badge wall: lit colours for owned, grey ghosts for the rest, glow for tonight's
+  var gap = r * 2 + 34;
+  g.save();
+  g.textAlign = 'center'; g.textBaseline = 'middle';
+  for (var i = 0; i < BADGES.length; i++) {
+    var b = BADGES[i], x = cx0 + (i - (BADGES.length - 1) / 2) * gap, owned = ACH.unlocked[b.id], fresh = newBadges.indexOf(b.id) >= 0;
+    g.save();
+    g.translate(x, cy0);
+    if (fresh) { g.shadowColor = b.hue; g.shadowBlur = 14 + 8 * Math.sin(now() * 4); }
+    g.beginPath(); g.arc(0, 0, r, 0, 6.284);
+    g.fillStyle = owned ? 'rgba(255,255,255,0.10)' : 'rgba(255,255,255,0.04)'; g.fill();
+    g.lineWidth = 2.5; g.strokeStyle = owned ? b.hue : 'rgba(138,147,173,0.5)'; g.stroke();
+    g.shadowBlur = 0;
+    if (owned) drawBadgeIcon(g, b.id, 0, -2, r * 0.55, b.hue);
+    else { g.fillStyle = 'rgba(138,147,173,0.5)'; g.font = '600 ' + Math.round(r * 0.6) + 'px ' + FONT; g.fillText('?', 0, -2); }
+    g.font = '600 ' + Math.max(11, Math.round(r * 0.26)) + 'px ' + FONT;
+    g.fillStyle = fresh ? b.hue : (owned ? '#ccc' : 'rgba(138,147,173,0.7)');
+    g.fillText(b.name, 0, r + 16);
+    g.restore();
+  }
+  g.restore();
+}
+function buildCard() {                  // 900×1200 share card — the artifact parents post; the screen tells the same story live
+  var c = document.createElement('canvas'); c.width = 900; c.height = 1200;
+  var g = c.getContext('2d');
+  var d = new Date();
+  var dateStr = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  var total = perfectN + goodN + missN;
+  var acc = total ? Math.round((perfectN * 1 + goodN * 0.5) / total * 100) : 0;
+  var learned = Object.keys(ACH.words).length;
+  g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillStyle = '#12122a'; g.fillRect(0, 0, 900, 1200);
+  var glow = g.createRadialGradient(450, 330, 40, 450, 330, 540);   // the score's halo — same candy energy as the lanes
+  glow.addColorStop(0, 'rgba(255,225,77,0.16)'); glow.addColorStop(1, 'rgba(255,225,77,0)');
+  g.fillStyle = glow; g.fillRect(0, 0, 900, 720);
+  g.fillStyle = '#fff'; g.font = '600 58px ' + FONT;
+  g.fillText('单词节拍', 450, 106);
+  g.font = '26px ' + FONT; g.fillStyle = '#8a93ad';
+  g.fillText('WORD BEAT · ' + dateStr + ' · L' + (settings.difficulty + 1), 450, 158);
+  g.font = '700 148px ' + FONT; g.fillStyle = '#ffe14d';
+  g.fillText(score, 450, 330);
+  g.font = '26px ' + FONT; g.fillStyle = '#8a93ad';
+  g.fillText('本局得分 · SCORE', 450, 418);
+  var cells = [['词数', wordIx], ['PERFECT', perfectN], ['最高连击', maxCombo], ['拆雷', runDefuses]];
+  for (var i = 0; i < cells.length; i++) {
+    var x0 = 43 + i * 208;
+    g.beginPath();
+    g.moveTo(x0 + 16, 470); g.arcTo(x0 + 190, 470, x0 + 190, 590, 16); g.arcTo(x0 + 190, 590, x0, 590, 16); g.arcTo(x0, 590, x0, 470, 16); g.arcTo(x0, 470, x0 + 190, 470, 16);
+    g.closePath();
+    g.fillStyle = 'rgba(255,255,255,0.06)'; g.fill();
+    g.strokeStyle = 'rgba(255,255,255,0.14)'; g.lineWidth = 2; g.stroke();
+    g.fillStyle = '#fff'; g.font = '600 46px ' + FONT;
+    g.fillText(cells[i][1], x0 + 95, 520);
+    g.fillStyle = '#8a93ad'; g.font = '22px ' + FONT;
+    g.fillText(cells[i][0], x0 + 95, 560);
+  }
+  g.fillStyle = '#ccc'; g.font = '600 22px ' + FONT;
+  g.fillText('徽章 · BADGES', 450, 648);
+  drawBadgeRow(g, 450, 742, 52);
+  g.fillStyle = '#ccc'; g.font = '600 24px ' + FONT;
+  g.fillText('已学会 ' + learned + ' / 100 词', 450, 928);
+  g.fillStyle = 'rgba(255,255,255,0.08)';
+  g.fillRect(166, 966, 568, 20);
+  var pw = Math.min(568, 568 * learned / 100);
+  if (pw > 4) {
+    var pg = g.createLinearGradient(166, 0, 734, 0);
+    pg.addColorStop(0, '#ff5e9c'); pg.addColorStop(1, '#3dffc0');
+    g.fillStyle = pg;
+    g.fillRect(166, 966, pw, 20);
+  }
+  g.font = '24px ' + FONT; g.fillStyle = '#5a6280';
+  g.fillText('jerrybob.com · onemac.fun', 450, 1130);
+  return c;
+}
+function saveCard() {                   // export: desktop downloads straight away, iOS lands where long-press sharing works
+  try {
+    var d = new Date();
+    var ds = d.getFullYear() + ('0' + (d.getMonth() + 1)).slice(-2) + ('0' + d.getDate()).slice(-2);
+    var a = document.createElement('a');
+    a.download = 'word-beat-' + ds + '.png';
+    a.href = buildCard().toDataURL('image/png');
+    document.body.appendChild(a); a.click(); a.remove();
+  } catch (e) {}
+}
 function drawResult() {
   var total = perfectN + goodN + missN;
   var acc = total ? Math.round((perfectN * 1 + goodN * 0.5) / total * 100) : 0;
+  var d = new Date();
+  var dateStr = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
-  cx.fillStyle = '#fff'; cx.font = '600 44px ' + FONT;
-  cx.fillText('SESSION COMPLETE', W / 2, H * 0.22);
-  cx.font = '24px ' + FONT; cx.fillStyle = '#ccc';
-  cx.fillText('accuracy ' + acc + '%', W / 2, H * 0.36);
-  cx.fillText('max combo ' + maxCombo, W / 2, H * 0.42);
-  cx.fillText('perfect ' + perfectN + ' / good ' + goodN + ' / miss ' + missN, W / 2, H * 0.48);
+  cx.fillStyle = '#fff'; cx.font = '600 40px ' + FONT;
+  cx.fillText('SESSION COMPLETE', W / 2, H * 0.185);
+  cx.font = '19px ' + FONT; cx.fillStyle = '#8a93ad';
+  cx.fillText(dateStr + ' · L' + (settings.difficulty + 1) + ' · 第 ' + ACH.games + ' 局', W / 2, H * 0.228);
+  cx.font = '700 58px ' + FONT; cx.fillStyle = '#ffe14d';
+  cx.fillText(score, W / 2, H * 0.285);                        // the score finally headlines the result screen
+  cx.font = '17px ' + FONT; cx.fillStyle = '#ccc';
+  cx.fillText('accuracy ' + acc + '% · max combo ' + maxCombo + ' · perfect ' + perfectN + ' / good ' + goodN + ' / miss ' + missN, W / 2, H * 0.345);
+  drawBadgeRow(cx, W / 2, H * 0.415, 28);                      // owned badges lit, tonight's fresh ones glowing
   // card book: every played word becomes a tilted polaroid — v1's collection loop, seeded here
   cx.fillStyle = '#8a93ad'; cx.font = '600 16px ' + FONT;
   cx.fillText(wordIx > 15 ? '词卡收集 · CARD BOOK · ' + wordIx + ' 张' : '词卡收集 · CARD BOOK', W / 2, H * 0.55);
-  var cw = 104, ch = 74, cgx = 14, cgy = 20, ccols = 5;
+  var cw = 88, ch = 62, cgx = 12, cgy = 14, ccols = 5;
   var cgrid = ccols * cw + (ccols - 1) * cgx;
   var ccx0 = W / 2 - cgrid / 2, cy0 = H * 0.60;
   var cfrom = Math.max(0, wordIx - 15);          // wall only fits ~3 rows: show the newest 15, counter keeps the total
@@ -2941,18 +3112,27 @@ function drawResult() {
     roundRect(-cw / 2, -ch / 2, cw, ch, 10); cx.fill();
     cx.strokeStyle = 'rgba(' + LANE_RGB[ci % 4] + ',0.8)'; cx.lineWidth = 2.5;
     roundRect(-cw / 2, -ch / 2, cw, ch, 10); cx.stroke();
-    cx.fillStyle = '#20203a'; cx.font = '600 19px ' + FONT; cx.textAlign = 'center';
-    cx.fillText(cwd.word, 0, -6);
-    cx.fillStyle = '#7a7f92'; cx.font = '14px ' + FONT;
-    cx.fillText(cwd.zh, 0, 18);
+    cx.fillStyle = '#20203a'; cx.font = '600 17px ' + FONT; cx.textAlign = 'center';
+    cx.fillText(cwd.word, 0, -5);
+    cx.fillStyle = '#7a7f92'; cx.font = '13px ' + FONT;
+    cx.fillText(cwd.zh, 0, 15);
     cx.restore();
   }
   var t = now();
   var a = 0.5 + 0.5 * Math.sin(t * 3);
+  var drawnRows = Math.ceil(Math.min(wordIx - cfrom, 15) / ccols);
+  var tapY = cy0 + drawnRows * (ch + cgy) + 40;                 // hugs the wall's DRAWN rows — wordIx alone counts rows the grid never shows
+  savePill = { x: W / 2 + 64, y: tapY - 23, w: 214, h: 46 };    // the share artifact's door
   cx.fillStyle = 'rgba(255,255,255,' + (0.35 + 0.4 * a) + ')';
-  cx.font = '600 22px ' + FONT;
-  var tapY = cy0 + Math.ceil(Math.min(wordIx, WORDS.length) / ccols) * (ch + cgy) + 44; // hugs the card wall, never overlaps
-  cx.fillText('TAP TO PLAY AGAIN', W / 2, tapY);
+  cx.font = '600 21px ' + FONT;
+  cx.fillText('再玩一局 · PLAY AGAIN', W / 2 - 150, tapY);
+  cx.save();                                                    // save pill: teal like the defuse relief — the relief of a finished run
+  cx.fillStyle = 'rgba(78,205,196,' + (0.16 + 0.1 * a) + ')';
+  roundRect(savePill.x, savePill.y, savePill.w, savePill.h, 23); cx.fill();
+  cx.strokeStyle = 'rgba(78,205,196,0.7)'; cx.lineWidth = 2; roundRect(savePill.x, savePill.y, savePill.w, savePill.h, 23); cx.stroke();
+  cx.fillStyle = '#4ecdc4'; cx.font = '600 20px ' + FONT;
+  cx.fillText('📷 保存成绩卡', savePill.x + savePill.w / 2, tapY);
+  cx.restore();
 }
 
 // ---------------------------------------------------------------- shot mode
@@ -3005,6 +3185,12 @@ if (SHOT) {
       { s: 'na', t: 4.60, lane: 2, done: false, judged: null }
     ];
     wordStart = 1.2; wordEndAt = 99; combo = 3; score = 620;
+  }
+  else if (/[?&]shot=9/.test(location.search)) {   // result card staging: a finished run, two fresh badges, 97/100 learned
+    state = 'result'; wordIx = 25; score = 5867; maxCombo = 23; perfectN = 18; goodN = 5; missN = 2; runDefuses = 4; ACH.games = 12;
+    for (var wi9 = 0; wi9 < 97; wi9++) ACH.words['w' + wi9] = 1;
+    ACH.unlocked = { clean: 1, combo: 1, mines: 1, tier: 1 };
+    newBadges = ['combo', 'mines'];
   }
   else if (/[?&]shot=4/.test(location.search)) {   // repeat-overlay staging: chunk echo with per-chunk zh
     state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
