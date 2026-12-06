@@ -939,6 +939,7 @@ var TONES = [                                        // hit voices, warm to brig
   { name: '八音盒', en: 'MUSIC BOX', partials: [[1, 0.5], [3.9, 0.2], [9.2, 0.08]],            decay: 1.5,  type: 'sine' }
 ];
 var curSent = null, sentIntro = null, sentFly = null;   // sentIntro: sentence panel up while it reads; sentFly: it gliding home i
+var heroOut = null;                                     // the finished sentence's hero copy gliding out as the next word's title lands
 var heroY = 84, heroZhY = 126;                          // banner rows, refreshed each frame — portrait drops them clear of the HUD into the title
 var awaitRepeat = null;                 // {kind:'word'} | {kind:'chunk',idx,chunks} — repeat-after-me
 var replayView = null;                  // KTV playback view: tokens fill as the replay speaks
@@ -1018,6 +1019,8 @@ function buildChart(labels, mode, tones) {
   tickN = 0; punch = 1;                 // zoom punch on every new chart
 }
 function buildWord(i) {
+  if (phase === 'sentence' && curSent)   // the sentence just finished its echo chain — glide its hero copy out instead of a cut
+    heroOut = { t0: now(), en: curSent.t, zh: curSent.zh };
   var wd = WORDS[i];
   if (wd) {                                          // mark it met: this tier's deck will lead with fresh words next run
     var seen = prog[settings.difficulty] || (prog[settings.difficulty] = []);
@@ -1120,7 +1123,7 @@ function nextWord() {
 function startGame() {
   ensureAudio();
   pendingTimers.length = 0;             // drop stale transitions from a dead run
-  awaitRepeat = null; sentIntro = null; replayView = null;
+  awaitRepeat = null; sentIntro = null; replayView = null; heroOut = null;
   combo = 0; maxCombo = 0; perfectN = 0; goodN = 0; missN = 0; score = 0; runDefuses = 0; newBadges = [];
   for (var si = WORDS.length - 1; si > 0; si--) {   // Fisher-Yates: every run walks the deck in a fresh order
     var sj = (Math.random() * (si + 1)) | 0;
@@ -2074,6 +2077,22 @@ function draw() {
       cx.fillStyle = 'rgba(255,255,255,0.5)';
       cx.font = '600 ' + (24 + (20 - 24) * fe) + 'px ' + FONT;
       cx.fillText(sentFly.zh, W / 2, H * 0.50 + (heroZhY - H * 0.50) * fe);
+    }
+  }
+  if (heroOut) {                                   // the old sentence lifts out of the title as the next word takes over — a relay, not a swap
+    var fo = Math.min(1, (t - heroOut.t0) / 0.45);
+    if (fo >= 1) heroOut = null;
+    else {
+      var oe = 1 - Math.pow(1 - fo, 2);            // easeOutQuad: quick lift, gentle fade
+      cx.font = '600 34px ' + FONT;
+      var ow = cx.measureText(heroOut.en).width;
+      var oc = ow > W - 32 ? (W - 32) / ow : 1;
+      cx.font = '600 ' + (34 * oc) + 'px ' + FONT;
+      cx.fillStyle = 'rgba(255,255,255,' + (0.9 * (1 - fo)) + ')';
+      cx.fillText(heroOut.en, W / 2, heroY - 30 * oe);
+      cx.fillStyle = 'rgba(255,255,255,' + (0.5 * (1 - fo)) + ')';
+      cx.font = '600 20px ' + FONT;
+      cx.fillText(heroOut.zh, W / 2, heroZhY - 22 * oe);
     }
   }
   // typing stage: the sentence you just played, now spelled out letter by letter
@@ -3250,7 +3269,11 @@ function drawResult() {
     roundRect(-cw / 2, -ch / 2, cw, ch, 10); cx.fill();
     cx.strokeStyle = 'rgba(' + LANE_RGB[ci % 4] + ',0.8)'; cx.lineWidth = 2.5;
     roundRect(-cw / 2, -ch / 2, cw, ch, 10); cx.stroke();
-    cx.fillStyle = '#20203a'; cx.font = '600 17px ' + FONT; cx.textAlign = 'center';
+    cx.fillStyle = '#20203a'; cx.textAlign = 'center';
+    var cardFs = 17;                                       // long words shrink to the card, short words keep poster size
+    cx.font = '600 ' + cardFs + 'px ' + FONT;
+    var cwid = cx.measureText(cwd.word).width;
+    if (cwid > cw - 14) { cardFs = Math.max(10, cardFs * (cw - 14) / cwid); cx.font = '600 ' + cardFs + 'px ' + FONT; }
     cx.fillText(cwd.word, 0, -5);
     cx.fillStyle = '#7a7f92'; cx.font = '13px ' + FONT;
     cx.fillText(cwd.zh, 0, 15);
@@ -3374,6 +3397,13 @@ if (SHOT) {
     rings.push({ x: W / 2, y: H * 0.35, t: 2.15, rainbow: true });
     floats.push({ txt: 'banana  香蕉', x: W / 2, y: H * 0.35, t: 2.15, col: '#fff', big: true, life: 2.6 });
     floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 64, t: 2.15, col: '#ffe14d', life: 2.4, fs: 26, coin: true });
+  }
+  else if (/[?&]shot=14/.test(location.search)) {   // hero-out staging: the finished sentence gliding out as the next word's title lands
+    state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
+    phase = 'word';
+    curSent = WORDS[2].sents[1];
+    heroOut = { t0: 2.08, en: curSent.t, zh: curSent.zh };   // frozen clock is 2.3 — fo≈0.49, mid-lift
+    buildChart(WORDS[2].syllables, 'word', WORDS[2].tones);
   }
   else if (/[?&]shot=2/.test(location.search)) {   // result-screen staging: full card book
     state = 'result'; wordIx = WORDS.length;
