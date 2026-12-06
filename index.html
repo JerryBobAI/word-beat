@@ -1166,8 +1166,7 @@ function buildChart(labels, mode, tones) {
 }
 function buildWord(i) {
   prefetchVoice();                       // the fresh word's pack plus the next, fetching while the intro plays
-  if (phase === 'sentence' && curSent)   // the sentence just finished its echo chain — glide its hero copy out instead of a cut
-    heroOut = { t0: now(), en: curSent.t, zh: curSent.zh, lay: layoutSent(curSent.t) };
+  // heroOut relay retired (user call 2026-12-06): the sentence title lifting out while the word title landed read as two overlapping titles — the swap is a cut now
   var wd = WORDS[i];
   if (wd) {                                          // mark it met: this tier's deck will lead with fresh words next run
     var seen = prog[settings.difficulty] || (prog[settings.difficulty] = []);
