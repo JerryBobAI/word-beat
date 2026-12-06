@@ -1,0 +1,14 @@
+[
+{"word":"forest","zh":"森林","syllables":["for","est"],"tones":[1,3],"lv":1,"sents":[
+{"t":"The forest is very quiet.","zh":"森林里非常安静。","g":1,"cz":[["森林里",1],["非常安静",3]]},
+{"t":"Many animals make homes in the forest.","zh":"许多动物在森林里安家。","g":2,"cz":[["许多动物",1],["在森林里",6],["安家",2]]},
+{"t":"Last autumn, our class planted one hundred small trees near the green forest.","zh":"去年秋天，我们班在绿色森林附近种了一百棵小树。","g":3,"cz":[["去年秋天",1],["我们班",2],["在绿色",11],["森林附近",12],["种了",4],["一百棵小树",5]]}]},
+{"word":"lake","zh":"湖","syllables":["lake"],"tones":[2],"lv":1,"sents":[
+{"t":"The lake looks like glass.","zh":"湖面看起来像玻璃。","g":1,"cz":[["湖面",1],["看起来像玻璃",3]]},
+{"t":"We row a small boat on the lake.","zh":"我们在湖上划一条小船。","g":2,"cz":[["我们",0],["在湖上",7],["划一条小船",1]]},
+{"t":"Ducks swim across the quiet lake while fish hide under the green lily pads.","zh":"鸭子游过安静的湖面，鱼儿藏在绿色的荷叶下面。","g":3,"cz":[["鸭子",0],["游过",1],["安静的",4],["湖面",5],["鱼儿",7],["藏在绿色的荷叶下面",8]]}]},
+{"word":"hill","zh":"小山","syllables":["hill"],"tones":[2],"lv":1,"sents":[
+{"t":"Sheep walk up the hill.","zh":"绵羊走上小山坡。","g":1,"cz":[["绵羊",0],["走上",1],["小山坡",4]]},
+{"t":"Their village sits on a green hill.","zh":"他们的村庄坐落在一座绿山上。","g":2,"cz":[["他们的村庄",1],["坐落在",2],["一座绿山上",6]]},
+{"t":"From the top of the hill, we can see the whole town below.","zh":"从山顶上，我们能看到下面的整个小镇。","g":3,"cz":[["从",0],["山顶",5],["上",2],["我们",6],["能看到",8],["下面的",12],["整个小镇",10]]}]}
+]

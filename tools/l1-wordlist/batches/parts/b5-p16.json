@@ -1,0 +1,14 @@
+[
+{"word":"shop","zh":"购物","syllables":["shop"],"tones":[3],"lv":1,"sents":[
+{"t":"Where do you shop?","zh":"你在哪儿购物？","g":1,"cz":[["你",2],["在哪儿",0],["购物",3]]},
+{"t":"Mom shops for fresh vegetables at the market.","zh":"妈妈在市场购物，买新鲜蔬菜。","g":2,"cz":[["妈妈",0],["在市场",6],["购物",1],["买新鲜蔬菜",4]]},
+{"t":"Many tourists shop in the old street because the little stores sell handmade toys.","zh":"许多游客在老街上购物，因为小店卖手工玩具。","g":3,"cz":[["许多游客",1],["在老街上",5],["购物",2],["因为",7],["小店",9],["卖",11],["手工玩具",12]]}]},
+{"word":"work","zh":"工作","syllables":["work"],"tones":[2],"lv":1,"sents":[
+{"t":"Dad goes to work early.","zh":"爸爸很早去上班。","g":1,"cz":[["爸爸",0],["很早去上班",3]]},
+{"t":"My aunt works at a big hospital nearby.","zh":"我姑姑在附近一家大医院工作。","g":2,"cz":[["我姑姑",1],["在附近一家大医院",3],["工作",2]]},
+{"t":"Busy bees work together all summer to make sweet honey for the hive.","zh":"蜜蜂整个夏天一起辛勤工作，为整个蜂巢酿甜蜂蜜。","g":3,"cz":[["蜜蜂",1],["整个夏天",5],["一起辛勤工作",2],["为整个蜂巢",11],["酿甜蜂蜜",7]]}]},
+{"word":"last","zh":"上一个","syllables":["last"],"tones":[3],"lv":1,"sents":[
+{"t":"Who came last time?","zh":"上次谁来了？","g":1,"cz":[["上次",2],["谁来了",1]]},
+{"t":"Last weekend we visited a dairy farm.","zh":"上周末我们参观了一个奶牛场。","g":2,"cz":[["上周末",0],["我们",2],["参观了一个奶牛场",4]]},
+{"t":"Our team lost the last game but won the next one.","zh":"我们队输掉了上一场，但赢了下一场。","g":3,"cz":[["我们队",1],["输掉了上一场",4],["但",6],["赢了下一场",7]]}]}
+]

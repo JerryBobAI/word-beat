@@ -1,0 +1,14 @@
+[
+{"word":"take","zh":"上课","syllables":["take"],"tones":[2],"lv":1,"sents":[
+{"t":"I take art lessons.","zh":"我上美术课。","g":1,"cz":[["我",0],["上美术课",1]]},
+{"t":"She takes piano classes on Saturday morning.","zh":"她周六早上上钢琴课。","g":2,"cz":[["她",0],["周六早上",5],["上钢琴课",1]]},
+{"t":"My brother takes swimming lessons at the indoor pool every weekend evening.","zh":"我哥哥每周末晚上在室内游泳池上游泳课。","g":3,"cz":[["我哥哥",1],["每周末晚上",9],["在室内游泳池",5],["上游泳课",2]]}]},
+{"word":"by","zh":"在之前","syllables":["by"],"tones":[4],"lv":1,"sents":[
+{"t":"Come home by six.","zh":"六点前回家。","g":1,"cz":[["六点前",2],["回家",0]]},
+{"t":"Please finish your homework by nine tonight.","zh":"请在今晚九点前完成作业。","g":2,"cz":[["请在今晚",6],["九点前",4],["完成作业",1]]},
+{"t":"The library says all books must go back by the end of this month.","zh":"图书馆说所有书都必须在本月底之前还回。","g":3,"cz":[["图书馆说",1],["所有书",3],["都必须",5],["在本月底之前",8],["还回",7]]}]},
+{"word":"dancing","zh":"跳舞","syllables":["dan","cing"],"tones":[2,4],"lv":1,"sents":[
+{"t":"We love dancing together.","zh":"我们喜欢一起跳舞。","g":1,"cz":[["我们",0],["喜欢",1],["一起跳舞",2]]},
+{"t":"My aunt teaches dancing at a small studio.","zh":"我姑姑在一家小工作室教跳舞。","g":2,"cz":[["我姑姑",1],["在一家小工作室",5],["教跳舞",3]]},
+{"t":"At the school party, Lily's dancing made everyone clap and cheer very loudly.","zh":"学校聚会上，莉莉的舞蹈让大家使劲鼓掌欢呼。","g":3,"cz":[["学校聚会上",2],["莉莉的",4],["舞蹈",5],["让大家",6],["使劲鼓掌欢呼",8]]}]}
+]

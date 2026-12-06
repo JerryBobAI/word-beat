@@ -1,0 +1,14 @@
+[
+{"word":"grandparent","zh":"祖父母","syllables":["grand","par","ent"],"tones":[3,2,4],"lv":1,"sents":[
+{"t":"I love my grandparents.","zh":"我爱我的祖父母。","g":1,"cz":[["我",0],["爱",1],["我的",2],["祖父母",3]]},
+{"t":"My grandparents live on a quiet farm.","zh":"我的祖父母住在一个安静的农场。","g":2,"cz":[["我的祖父母",1],["住在",2],["一个安静的农场",4]]},
+{"t":"Every summer, my grandparents take me fishing and cook delicious food for me.","zh":"每年夏天，祖父母都带我去钓鱼，还给我做好吃的饭。","g":3,"cz":[["每年夏天",0],["祖父母",3],["都带我去钓鱼",4],["还给我做",8],["好吃的饭",9]]}]},
+{"word":"their","zh":"他们的","syllables":["their"],"tones":[2],"lv":1,"sents":[
+{"t":"This is their car.","zh":"这是他们的汽车。","g":1,"cz":[["这是",1],["他们的",2],["汽车",3]]},
+{"t":"The children tidy their rooms every morning.","zh":"孩子们每天早上整理他们的房间。","g":2,"cz":[["孩子们",1],["每天早上",5],["整理",2],["他们的房间",3]]},
+{"t":"My cousins finished their homework quickly, so they could watch a film together.","zh":"我的表兄妹们很快完成了他们的作业，所以能一起看电影。","g":3,"cz":[["我的表兄妹们",1],["很快完成了",2],["他们的作业",3],["所以",6],["能一起看电影",7]]}]},
+{"word":"house","zh":"房子","syllables":["house"],"tones":[3],"lv":1,"sents":[
+{"t":"Their house has two floors.","zh":"他们的房子有两层。","g":1,"cz":[["他们的",0],["房子",1],["有两层",3]]},
+{"t":"A red bird often visits our house.","zh":"一只红鸟常来我们家做客。","g":2,"cz":[["一只红鸟",2],["常",3],["来",4],["我们家做客",6]]},
+{"t":"In winter we decorate the house with lights and a tall green tree.","zh":"冬天我们用彩灯和一棵高高的绿树装饰房子。","g":3,"cz":[["冬天",1],["我们",2],["用彩灯和一棵高高的绿树",7],["装饰",3],["房子",5]]}]}
+]

@@ -1,0 +1,14 @@
+[
+{"word":"when","zh":"什么时候","syllables":["when"],"tones":[2],"lv":1,"sents":[
+{"t":"When do we eat lunch?","zh":"我们什么时候吃午饭？","g":1,"cz":[["我们",2],["什么时候",0],["吃午饭",3]]},
+{"t":"Tell me when the train leaves the station.","zh":"告诉我火车什么时候离开车站。","g":2,"cz":[["告诉我",0],["火车什么时候",2],["离开车站",4]]},
+{"t":"Nobody knows when the rain will stop, so the match moves to Sunday afternoon.","zh":"没人知道雨什么时候停，所以比赛挪到周日下午。","g":3,"cz":[["没人知道",0],["雨什么时候",2],["停",6],["所以",7],["比赛",9],["挪到周日下午",11]]}]},
+{"word":"after","zh":"在之后","syllables":["af","ter"],"tones":[1,3],"lv":1,"sents":[
+{"t":"Play outside after dinner.","zh":"晚饭后在外面玩。","g":1,"cz":[["晚饭后",2],["在外面玩",1]]},
+{"t":"We clean the room after the party.","zh":"聚会结束后我们打扫房间。","g":2,"cz":[["聚会结束后",4],["我们打扫房间",0]]},
+{"t":"After the long winter, green grass and colorful flowers come back to the fields.","zh":"漫长冬季过后，绿草和五彩的花回到田野。","g":3,"cz":[["漫长冬季过后",0],["绿草",4],["和",6],["五彩的花",7],["回到田野",9]]}]},
+{"word":"start","zh":"开始","syllables":["start"],"tones":[4],"lv":1,"sents":[
+{"t":"The show starts at seven.","zh":"演出七点开始。","g":1,"cz":[["演出",1],["七点",3],["开始",2]]},
+{"t":"School starts in early September here.","zh":"这里学校九月初开学。","g":2,"cz":[["这里",5],["学校",0],["九月初开学",1]]},
+{"t":"When the music starts, all the children run to the middle of the hall.","zh":"音乐一响，所有的孩子都跑向大厅中央。","g":3,"cz":[["音乐",2],["一响",3],["所有的孩子",4],["都跑向大厅中央",6]]}]}
+]

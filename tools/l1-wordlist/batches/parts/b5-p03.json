@@ -1,0 +1,14 @@
+[
+{"word":"problem","zh":"问题","syllables":["prob","lem"],"tones":[1,4],"lv":1,"sents":[
+{"t":"No problem at all.","zh":"完全没问题。","g":1,"cz":[["完全",3],["没问题",1]]},
+{"t":"This math problem is too hard for me.","zh":"这道数学题对我来说太难了。","g":2,"cz":[["这道数学题",2],["对我来说",6],["太难了",4]]},
+{"t":"Can you help me solve this problem before the class ends?","zh":"上课结束前你能帮我解决这道难题吗？","g":3,"cz":[["上课结束前",8],["你",1],["能帮我",2],["解决",4],["这道难题",6],["吗",10]]}]},
+{"word":"want","zh":"要","syllables":["want"],"tones":[4],"lv":1,"sents":[
+{"t":"I want an apple.","zh":"我想要一个苹果。","g":1,"cz":[["我",0],["想要",1],["一个苹果",3]]},
+{"t":"What do you want for dinner tonight?","zh":"你今晚晚饭想吃什么？","g":2,"cz":[["你",2],["今晚",6],["晚饭",5],["想吃",3],["什么",0]]},
+{"t":"My sister wants a new bike, so she saves all her pocket money now.","zh":"我姐姐想要一辆新自行车，所以她把零花钱全攒起来。","g":3,"cz":[["我姐姐",1],["想要",2],["一辆新自行车",5],["所以",6],["她",7],["把零花钱全攒起来",11]]}]},
+{"word":"send","zh":"寄出","syllables":["send"],"tones":[3],"lv":1,"sents":[
+{"t":"Please send this letter.","zh":"请寄出这封信。","g":1,"cz":[["请",0],["寄出",1],["这封信",3]]},
+{"t":"Mom will send the package to grandma.","zh":"妈妈要把包裹寄给奶奶。","g":2,"cz":[["妈妈",0],["要把",2],["包裹",4],["寄给",1],["奶奶",6]]},
+{"t":"I will send a postcard to my friend when we get to the sea.","zh":"到了海边，我会给朋友寄一张明信片。","g":3,"cz":[["到了海边",10],["我",0],["会",1],["给朋友",6],["寄",2],["一张明信片",4]]}]}
+]

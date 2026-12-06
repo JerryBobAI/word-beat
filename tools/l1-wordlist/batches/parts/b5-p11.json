@@ -1,0 +1,14 @@
+[
+{"word":"bridge","zh":"桥","syllables":["bridge"],"tones":[2],"lv":1,"sents":[
+{"t":"Walk across the bridge.","zh":"走过这座桥。","g":1,"cz":[["走过",0],["这座桥",3]]},
+{"t":"An old stone bridge crosses the river.","zh":"一座古老的石桥横跨这条河。","g":2,"cz":[["一座古老的石桥",3],["横跨",4],["这条河",5]]},
+{"t":"The new wooden bridge helps villagers cross the river safely even in heavy rain.","zh":"即使在下大雨天，新木桥也能帮助村民安全过河。","g":3,"cz":[["即使在下大雨天",10],["新木桥",3],["也能帮助村民",4],["安全过河",6]]}]},
+{"word":"building","zh":"建筑物","syllables":["build","ing"],"tones":[3,4],"lv":1,"sents":[
+{"t":"That building is very tall.","zh":"那座大楼非常高。","g":1,"cz":[["那座大楼",1],["非常高",4]]},
+{"t":"This old building has a hundred windows.","zh":"这座老建筑有一百扇窗。","g":2,"cz":[["这座老建筑",2],["有一百扇窗",3]]},
+{"t":"In the city centre, every tall building shines with bright lights after dark.","zh":"在市中心，每座高楼天黑后都亮着明亮的灯。","g":3,"cz":[["在市中心",2],["每座高楼",6],["天黑后",10],["都亮着明亮的灯",7]]}]},
+{"word":"village","zh":"村庄","syllables":["vil","lage"],"tones":[3,2],"lv":1,"sents":[
+{"t":"My grandma lives in a village.","zh":"我奶奶住在一个村子里。","g":1,"cz":[["我奶奶",1],["住在",2],["一个村子里",5]]},
+{"t":"The small village sits beside a quiet river.","zh":"小村庄坐落在一条安静的河边。","g":2,"cz":[["小村庄",2],["坐落在",3],["一条安静的河边",5]]},
+{"t":"In the mountain village, people grow vegetables and ride horses along the country road.","zh":"在山村里，人们种蔬菜，还沿着乡间小路骑马。","g":3,"cz":[["在山村里",3],["人们",4],["种蔬菜",5],["还沿着",10],["乡间小路",11],["骑马",8]]}]}
+]

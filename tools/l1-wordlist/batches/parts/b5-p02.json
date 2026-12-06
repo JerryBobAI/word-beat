@@ -1,0 +1,14 @@
+[
+{"word":"wonderful","zh":"很棒的","syllables":["won","der","ful"],"tones":[2,3,1],"lv":1,"sents":[
+{"t":"What a wonderful day!","zh":"多么美好的一天！","g":1,"cz":[["多么",0],["美好",2],["的一天",3]]},
+{"t":"You did a wonderful job in the show.","zh":"你在演出中的表现非常精彩。","g":2,"cz":[["你",0],["在演出中的表现",5],["非常精彩",3]]},
+{"t":"It was a wonderful trip because we saw the sea and a tall mountain.","zh":"那是一次很棒的旅行，因为我们看到了大海和高山。","g":3,"cz":[["那",0],["是一次",1],["很棒的旅行",3],["因为",5],["我们",6],["看到了",7],["大海",9],["和",10],["高山",13]]}]},
+{"word":"learn","zh":"学习","syllables":["learn"],"tones":[2],"lv":1,"sents":[
+{"t":"We learn English at school.","zh":"我们在学校学英语。","g":1,"cz":[["我们",0],["在学校",4],["学",1],["英语",2]]},
+{"t":"Children learn new things very quickly.","zh":"孩子们学新东西特别快。","g":2,"cz":[["孩子们",0],["学",1],["新东西",2],["特别快",4]]},
+{"t":"I want to learn how to swim with my cousin at the pool.","zh":"我想和表哥在游泳池学会游泳。","g":3,"cz":[["我",0],["想",1],["和表哥",8],["在游泳池",10],["学会",3],["游泳",6]]}]},
+{"word":"any","zh":"任何","syllables":["an","y"],"tones":[2,4],"lv":1,"sents":[
+{"t":"Do you have any questions?","zh":"你有问题吗？","g":1,"cz":[["你",1],["有",2],["问题吗",3]]},
+{"t":"You can ask me any question after class.","zh":"下课后你可以问我任何问题。","g":2,"cz":[["下课后",6],["你可以",0],["问我",3],["任何",4],["问题",5]]},
+{"t":"There isn't any milk at home, so Dad buys some at the shop.","zh":"家里一点牛奶都没有了，所以爸爸去商店买了一些。","g":3,"cz":[["家里",5],["一点",2],["牛奶",3],["都没有了",1],["所以",6],["爸爸",7],["去商店",11],["买了一些",8]]}]}
+]

@@ -1,0 +1,14 @@
+[
+{"word":"high","zh":"高的","syllables":["high"],"tones":[2],"lv":1,"sents":[
+{"t":"How high is that wall?","zh":"那堵墙有多高？","g":1,"cz":[["那堵墙",3],["有多高",1]]},
+{"t":"The monkey jumps very high in the trees.","zh":"猴子在树上跳得很高。","g":2,"cz":[["猴子",1],["在树上跳得",2],["很高",4]]},
+{"t":"The red team scores because the ball flies high over the tall goalkeeper.","zh":"红队得分了，因为球高高地飞过了高大的守门员。","g":3,"cz":[["红队得分了",2],["因为",4],["球",6],["高高地",8],["飞过了",7],["高大的守门员",10]]}]},
+{"word":"exercise","zh":"锻炼","syllables":["ex","er","cise"],"tones":[2,3,4],"lv":1,"sents":[
+{"t":"Morning exercise feels great.","zh":"早锻炼感觉很好。","g":1,"cz":[["早锻炼",1],["感觉很好",2]]},
+{"t":"Swimming is good exercise for the whole body.","zh":"游泳是对全身都好的锻炼。","g":2,"cz":[["游泳",0],["是",1],["对全身都好的锻炼",3]]},
+{"t":"Doctors say children should get an hour of exercise every day to stay strong.","zh":"医生说孩子们每天应该锻炼一小时来保持强壮。","g":3,"cz":[["医生说",1],["孩子们",2],["每天应该",9],["锻炼",8],["一小时来保持强壮",10]]}]},
+{"word":"turn","zh":"轮流","syllables":["turn"],"tones":[2],"lv":1,"sents":[
+{"t":"It is your turn now.","zh":"现在轮到你了。","g":1,"cz":[["现在",4],["轮到你了",3]]},
+{"t":"We wait and take turns on the swing.","zh":"我们排队轮流玩秋千。","g":2,"cz":[["我们",0],["排队",1],["轮流玩",4],["秋千",6]]},
+{"t":"At the food stall, everyone gets a fair turn to pick one sweet cake.","zh":"在小吃摊前，每个人都能公平地轮到一次挑选甜糕。","g":3,"cz":[["在小吃摊前",3],["每个人",4],["都能",5],["公平地",7],["轮到一次",8],["挑选",9],["甜糕",12]]}]}
+]

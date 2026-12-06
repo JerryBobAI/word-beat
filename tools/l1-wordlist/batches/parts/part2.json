@@ -1,0 +1,122 @@
+[
+  {
+    "word": "will",
+    "zh": "将要",
+    "syllables": ["will"],
+    "tones": [4],
+    "lv": 1,
+    "sents": [
+      { "t": "It will rain tomorrow.", "zh": "明天将要下雨。", "g": 1, "cz": [["明天", 3], ["将要下雨", 1]] },
+      { "t": "We will visit grandma next weekend.", "zh": "下周末我们将会去看望奶奶。", "g": 2, "cz": [["下周末", 4], ["我们将会去看望奶奶", 1]] },
+      { "t": "The bus will stop at our school gate, so we can get off there.", "zh": "公交车将在我们学校门口停，所以我们可以在那儿下车。", "g": 3, "cz": [["公交车", 1], ["将在我们学校门口停", 2], ["所以", 8], ["我们可以在那儿下车", 9]] }
+    ]
+  },
+  {
+    "word": "sometimes",
+    "zh": "有时",
+    "syllables": ["some", "times"],
+    "tones": [3, 4],
+    "lv": 1,
+    "sents": [
+      { "t": "Sometimes I read at night.", "zh": "有时我在晚上看书。", "g": 1, "cz": [["有时", 0], ["我在晚上看书", 1]] },
+      { "t": "My dad sometimes works at the weekend.", "zh": "我爸爸有时在周末工作。", "g": 2, "cz": [["我爸爸", 0], ["有时", 2], ["在周末工作", 3]] },
+      { "t": "After dinner we sometimes walk to the river and watch the ducks swim.", "zh": "晚饭后我们有时走到河边，看鸭子游泳。", "g": 3, "cz": [["晚饭后", 1], ["我们", 2], ["有时", 3], ["走到河边", 4], ["看鸭子游泳", 8]] }
+    ]
+  },
+  {
+    "word": "him",
+    "zh": "他",
+    "syllables": ["him"],
+    "tones": [3],
+    "lv": 1,
+    "sents": [
+      { "t": "Please give him the ball.", "zh": "请把球给他。", "g": 1, "cz": [["请把球给他", 2]] },
+      { "t": "I saw him at the library reading quietly.", "zh": "我在图书馆看到他安静地看书。", "g": 2, "cz": [["我", 0], ["在图书馆看到他", 2], ["安静地看书", 6]] },
+      { "t": "Grandpa tells funny stories, and the children all love listening to him.", "zh": "爷爷讲有趣的故事，孩子们都爱听他讲。", "g": 3, "cz": [["爷爷讲有趣的故事", 1], ["孩子们", 6], ["都爱听他讲", 11]] }
+    ]
+  },
+  {
+    "word": "speak",
+    "zh": "说话",
+    "syllables": ["speak"],
+    "tones": [2],
+    "lv": 1,
+    "sents": [
+      { "t": "May I speak to Miss Li?", "zh": "我能和李老师说话吗？", "g": 1, "cz": [["我", 1], ["能和李老师说话吗", 2]] },
+      { "t": "Please speak slowly so I can hear you.", "zh": "请说慢一点，这样我能听见你。", "g": 2, "cz": [["请说慢一点", 1], ["这样我能听见你", 3]] },
+      { "t": "Our English teacher says we should speak English every day, even at home.", "zh": "我们英语老师说我们应该每天说英语，在家也一样。", "g": 3, "cz": [["我们英语老师", 1], ["说", 3], ["我们应该每天说英语", 6], ["在家也一样", 11]] }
+    ]
+  },
+  {
+    "word": "finish",
+    "zh": "完成",
+    "syllables": ["fin", "ish"],
+    "tones": [1, 3],
+    "lv": 1,
+    "sents": [
+      { "t": "Finish your milk, please.", "zh": "请把你的牛奶喝完。", "g": 1, "cz": [["请把你的牛奶喝完", 0]] },
+      { "t": "We finish school at four in the afternoon.", "zh": "我们下午四点放学。", "g": 2, "cz": [["我们", 0], ["下午四点", 3], ["放学", 1]] },
+      { "t": "Try to finish your homework before dinner so we can watch a film together.", "zh": "尽量在晚饭前完成作业，这样我们可以一起看电影。", "g": 3, "cz": [["尽量在晚饭前", 5], ["完成作业", 2], ["这样我们可以一起看电影", 7]] }
+    ]
+  },
+  {
+    "word": "monday",
+    "zh": "星期一",
+    "syllables": ["mon", "day"],
+    "tones": [3, 2],
+    "lv": 1,
+    "sents": [
+      { "t": "School starts on Monday.", "zh": "星期一开学。", "g": 1, "cz": [["星期一", 3], ["开学", 1]] },
+      { "t": "We have a music class on Monday morning.", "zh": "我们星期一上午有一节音乐课。", "g": 2, "cz": [["我们", 0], ["星期一上午", 6], ["有一节音乐课", 2]] },
+      { "t": "On Monday our class visits the science museum and eats lunch in the park.", "zh": "星期一我们班参观科学博物馆，还在公园吃午饭。", "g": 3, "cz": [["星期一", 1], ["我们班", 2], ["参观", 4], ["科学博物馆", 6], ["还在公园吃午饭", 11]] }
+    ]
+  },
+  {
+    "word": "tuesday",
+    "zh": "星期二",
+    "syllables": ["tues", "day"],
+    "tones": [4, 1],
+    "lv": 1,
+    "sents": [
+      { "t": "I swim every Tuesday.", "zh": "我每个星期二都游泳。", "g": 1, "cz": [["我", 0], ["每个星期二都游泳", 3]] },
+      { "t": "Our football match is on Tuesday afternoon.", "zh": "我们的足球赛在星期二下午。", "g": 2, "cz": [["我们的足球赛", 2], ["在星期二下午", 5]] },
+      { "t": "Last Tuesday it rained all day, so we played chess in the classroom.", "zh": "上个星期二下了一整天雨，所以我们在教室里下棋。", "g": 3, "cz": [["上个星期二", 1], ["下了一整天雨", 2], ["所以", 6], ["我们在教室里下棋", 9]] }
+    ]
+  },
+  {
+    "word": "wednesday",
+    "zh": "星期三",
+    "syllables": ["wednes", "day"],
+    "tones": [2, 3],
+    "lv": 1,
+    "sents": [
+      { "t": "Wednesday comes after Tuesday.", "zh": "星期三在星期二之后。", "g": 1, "cz": [["星期三", 0], ["在星期二之后", 2]] },
+      { "t": "The farmers market opens on Wednesday.", "zh": "农贸市场星期三开门。", "g": 2, "cz": [["农贸市场", 1], ["星期三", 5], ["开门", 2]] },
+      { "t": "Every Wednesday the school cook makes noodles, and everyone asks for more.", "zh": "每个星期三学校厨师都做面条，每个人都想再来一份。", "g": 3, "cz": [["每个星期三", 1], ["学校厨师", 3], ["都做面条", 5], ["每个人都想再来一份", 8]] }
+    ]
+  },
+  {
+    "word": "thursday",
+    "zh": "星期四",
+    "syllables": ["thurs", "day"],
+    "tones": [1, 3],
+    "lv": 1,
+    "sents": [
+      { "t": "Thursday we water the plants.", "zh": "星期四我们给植物浇水。", "g": 1, "cz": [["星期四", 3], ["我们给植物浇水", 0]] },
+      { "t": "My grandma visits us every Thursday.", "zh": "我奶奶每个星期四来看我们。", "g": 2, "cz": [["我奶奶", 1], ["每个星期四来看我们", 5]] },
+      { "t": "There is a horse riding lesson on Thursday, so I take the early bus.", "zh": "星期四有一节骑马课，所以我要坐早班公交车。", "g": 3, "cz": [["星期四", 7], ["有一节骑马课", 2], ["所以", 8], ["我要坐早班公交车", 9]] }
+    ]
+  },
+  {
+    "word": "friday",
+    "zh": "星期五",
+    "syllables": ["fri", "day"],
+    "tones": [2, 5],
+    "lv": 1,
+    "sents": [
+      { "t": "Friday is almost here.", "zh": "星期五快到了。", "g": 1, "cz": [["星期五", 0], ["快到了", 2]] },
+      { "t": "Our class reads funny books on Friday.", "zh": "我们班星期五读有趣的书。", "g": 2, "cz": [["我们班", 2], ["星期五", 6], ["读有趣的书", 1]] },
+      { "t": "On Friday evening our whole family watches a film and eats popcorn together.", "zh": "星期五晚上我们全家一起看电影，还吃爆米花。", "g": 3, "cz": [["星期五晚上", 1], ["我们全家", 3], ["一起看电影", 6], ["还吃爆米花", 9]] }
+    ]
+  }
+]

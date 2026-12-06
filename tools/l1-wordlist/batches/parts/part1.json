@@ -115,7 +115,7 @@
     "lv": 1,
     "sents": [
       { "t": "This is our classroom.", "zh": "这是我们的教室。", "g": 1, "cz": [["这是", 0], ["我们的教室", 2]] },
-      { "t": "Our school has a big library and two playgrounds.", "zh": "我们的学校有一个大图书馆和两个操场。", "g": 2, "cz": [["我们的学校", 2], ["有一个大图书馆", 3], ["和", 6], ["两个操场", 7]] },
+      { "t": "Our school has a big library and two playgrounds.", "zh": "我们的学校有一个大图书馆和两个操场。", "g": 2, "cz": [["我们的学校", 0], ["有一个大图书馆", 3], ["和", 6], ["两个操场", 7]] },
       { "t": "Every spring our family cleans the house together and opens all the windows.", "zh": "每年春天我们全家一起打扫房子，打开所有的窗。", "g": 3, "cz": [["每年春天", 1], ["我们全家", 2], ["一起打扫房子", 4], ["打开所有的窗", 8]] }
     ]
   }
