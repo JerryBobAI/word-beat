@@ -891,7 +891,7 @@ var hitFlashLane = -1, hitFlashAt = -9;
 
 var phase = 'word';                     // 'word' | 'sentence'
 var settings = { difficulty: 0, echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0 };   // difficulty 0 = starter 500; bombs are opt-in; keycaps 0 = D F J K for keyboard beginners
-var IS_TOUCH = (window.matchMedia && matchMedia('(pointer: coarse)').matches) || ('ontouchstart' in window);   // coarse pointer / touch: lanes are tapped, not keyed — D F J K lose their meaning
+var IS_TOUCH = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);   // coarse pointer ONLY — 'ontouchstart' in window is always true on desktop Chrome and mis-fired every touch downgrade on Macs (fonts, copy, pads all shrank)
 if (/[?&]touch/.test(location.search)) IS_TOUCH = true;   // staging: audit the touch-only path on a desktop
 function saveSet() { try { localStorage.setItem('wb-settings', JSON.stringify(settings)); } catch (e) {} }
 var ACH = { unlocked: {}, defuseTotal: 0, words: {}, games: 0 };    // badge wall + lifetime counters — the collection loop's long memory
@@ -1528,9 +1528,10 @@ function drawVKeys(t) {                 // drawn in the pads' slot while typing 
     cx.strokeStyle = pr ? 'rgba(78,205,196,0.9)' : 'rgba(255,255,255,0.22)';
     cx.lineWidth = 2;
     roundRect(k.x, k.y, k.w, k.h, 10); cx.stroke();
-    if (k.ch === ' ') {                  // space: a word-bar, no label — kids read shape not text
-      cx.fillStyle = pr ? 'rgba(18,18,31,0.92)' : 'rgba(255,255,255,0.55)';
-      roundRect(k.x + k.w * 0.22, k.y + k.h / 2 - 5, k.w * 0.56, 10, 5); cx.fill();
+    if (k.ch === ' ') {                  // space: an OUTLINED word-bar, no label — same visual family as the letter caps, not a solid white brick
+      cx.strokeStyle = pr ? 'rgba(18,18,31,0.92)' : 'rgba(255,255,255,0.4)';
+      cx.lineWidth = 2;
+      roundRect(k.x + k.w * 0.22, k.y + k.h / 2 - 5, k.w * 0.56, 10, 5); cx.stroke();
     } else {
       cx.fillStyle = pr ? 'rgba(18,18,31,0.92)' : 'rgba(255,255,255,0.85)';
       cx.font = '600 ' + Math.round(Math.min(20, k.w * 0.42)) + 'px ' + FONT;
@@ -1743,7 +1744,7 @@ function update() {
     wordDone = true;
     chartFadeAt = notes.some(function (nn) { return nn.judged === 'miss'; }) ? -1 : t;   // clean chart fades home; a miss keeps the colours
     score += 300;
-    floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 64, t: t, col: '#ffe14d', life: 2.4, fs: 26, coin: true });   // the exact payoff floats with the ring — word and sentence stages both land here
+    floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 104, t: t, col: '#ffe14d', life: 2.4, fs: 26, coin: true });   // the exact payoff floats with the ring; -104 keeps it clear of the sentence float even after both drift up 50px
     if (phase === 'word') {
       var wd = WORDS[wordIx];
       wordChord(wd.tones);                 // the word's own motif as payoff
@@ -1985,7 +1986,9 @@ function draw() {
         var zw = cx.measureText(fl.zh).width;
         if (zw > W - 32) zf = Math.max(12, zf * (W - 32) / zw);
         cx.font = '600 ' + zf + 'px ' + FONT;
-        cx.fillText(fl.zh, fl.x, fl.y - pr * 50 + bigFs * 0.72);
+        cx.fillStyle = '#8a93ad';                          // zh reads as a subtitle — grey, same hue as every other zh line in the game
+        cx.fillText(fl.zh, fl.x, fl.y - pr * 50 + bigFs * 1.15);   // a real line of air between EN and zh — 0.72em had them glued together
+        cx.fillStyle = fl.col;
         cx.font = '600 ' + bigFs + 'px ' + FONT;   // restore before the EN line draws
       }
     } else cx.font = '600 ' + (fl.fs || 20) + 'px ' + FONT;
@@ -3529,7 +3532,7 @@ if (SHOT) {
     notes = [{ s: 'ba', t: 3.57, lane: 1, done: false, judged: null }];
     rings.push({ x: W / 2, y: H * 0.35, t: 2.15, rainbow: true });
     floats.push({ txt: 'banana', zh: '香蕉', x: W / 2, y: H * 0.35, t: 2.15, col: '#fff', big: true, life: 2.6 });
-    floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 64, t: 2.15, col: '#ffe14d', life: 2.4, fs: 26, coin: true });
+    floats.push({ txt: '+300', x: W / 2, y: H * 0.35 - 104, t: 2.15, col: '#ffe14d', life: 2.4, fs: 26, coin: true });
   }
   else if (/[?&]shot=14/.test(location.search)) {   // hero-out staging: the finished sentence gliding out as the next word's title lands
     state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
