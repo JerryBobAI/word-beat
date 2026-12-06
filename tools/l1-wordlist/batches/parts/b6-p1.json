@@ -1,0 +1,34 @@
+[
+{"word":"busy","zh":"忙的","syllables":["bus","y"],"tones":[3,2],"lv":1,"sents":[
+{"t":"Dad is busy today.","zh":"爸爸今天很忙。","g":1,"cz":[["爸爸",0],["今天",3],["很忙",2]]},
+{"t":"The little bee is busy among the flowers.","zh":"小蜜蜂在花丛中很忙。","g":2,"cz":[["小蜜蜂",2],["在花丛中很忙",4]]},
+{"t":"Mom is busy cooking dinner, but she still smiles at me.","zh":"妈妈很忙，在做饭，但她仍然对我微笑。","g":3,"cz":[["妈妈很忙",2],["在做饭",3],["但她仍然对我微笑",5]]}]},
+{"word":"need","zh":"需要","syllables":["need"],"tones":[2],"lv":1,"sents":[
+{"t":"I need some help.","zh":"我需要一些帮助。","g":1,"cz":[["我",0],["需要一些帮助",1]]},
+{"t":"Plants need water and sunshine to grow well.","zh":"植物需要水和阳光才能长好。","g":2,"cz":[["植物",0],["需要",1],["水和阳光才能长好",2]]},
+{"t":"Before you cross the street, you need to look left and right carefully.","zh":"过马路之前，你需要仔细看看左边和右边。","g":3,"cz":[["过马路之前",0],["你",5],["需要仔细看看左边和右边",6]]}]},
+{"word":"letter","zh":"信","syllables":["let","ter"],"tones":[2,3],"lv":1,"sents":[
+{"t":"I got a letter.","zh":"我收到一封信。","g":1,"cz":[["我收到一封信",3]]},
+{"t":"Grandma writes me a letter every month.","zh":"奶奶每个月给我写一封信。","g":2,"cz":[["奶奶",0],["每个月给我写",1],["一封信",4]]},
+{"t":"He wrote a long letter to his friend about the summer camp.","zh":"他给朋友写了一封关于夏令营的长信。","g":3,"cz":[["他给朋友写了",0],["一封关于夏令营的长信",4]]}]},
+{"word":"island","zh":"岛","syllables":["is","land"],"tones":[2,3],"lv":1,"sents":[
+{"t":"We went to an island.","zh":"我们去了一座岛。","g":1,"cz":[["我们",0],["去了一座岛",4]]},
+{"t":"The small island has no houses on it.","zh":"那座小岛上没有房子。","g":2,"cz":[["那座小岛",2],["上没有房子",3]]},
+{"t":"A boat takes us to a beautiful island where birds sing all day long.","zh":"船带我们去一座美丽的岛，那里的鸟整天唱歌。","g":3,"cz":[["船带我们去一座美丽的岛",7],["那里的鸟整天唱歌",8]]}]},
+{"word":"always","zh":"总是","syllables":["al","ways"],"tones":[2,3],"lv":1,"sents":[
+{"t":"She always smiles at me.","zh":"她总是对我微笑。","g":1,"cz":[["她",0],["总是",1],["对我微笑",2]]},
+{"t":"My dog always waits for me at the door.","zh":"我的狗总是在门口等我。","g":2,"cz":[["我的狗",1],["总是",2],["在门口等我",3]]},
+{"t":"Grandpa always tells me funny stories before I go to sleep at night.","zh":"爷爷总是在我晚上睡觉前给我讲有趣的故事。","g":3,"cz":[["爷爷",0],["总是",1],["在我晚上睡觉前给我讲有趣的故事",2]]}]},
+{"word":"cave","zh":"山洞","syllables":["cave"],"tones":[3],"lv":1,"sents":[
+{"t":"Look at that big cave.","zh":"看那个大山洞。","g":1,"cz":[["看那个大山洞",4]]},
+{"t":"Bears sleep in a cave during the winter.","zh":"熊在冬天睡在山洞里。","g":2,"cz":[["熊",0],["在冬天睡在山洞里",4]]},
+{"t":"The children found a dark cave behind the rocks and heard water inside it.","zh":"孩子们在岩石后面发现一个黑暗的山洞，听到里面有水声。","g":3,"cz":[["孩子们",1],["在岩石后面发现一个黑暗的山洞",5],["听到里面有水声",10]]}]},
+{"word":"show","zh":"展示","syllables":["show"],"tones":[3],"lv":1,"sents":[
+{"t":"I can show you.","zh":"我能展示给你看。","g":1,"cz":[["我",0],["能展示给你看",2]]},
+{"t":"The teacher will show us a funny cartoon today.","zh":"老师今天要给我们展示一部有趣的动画片。","g":2,"cz":[["老师",1],["今天要给我们展示一部有趣的动画片",3]]},
+{"t":"My cousin will show me how to make a paper plane after school.","zh":"放学后表哥要展示给我看怎样折纸飞机。","g":3,"cz":[["放学后表哥要展示给我看怎样折纸飞机",3]]}]},
+{"word":"win","zh":"获胜","syllables":["win"],"tones":[2],"lv":1,"sents":[
+{"t":"I want to win.","zh":"我想获胜。","g":1,"cz":[["我想获胜",3]]},
+{"t":"Work hard and you will win the race.","zh":"努力练习，你就会赢得这场比赛。","g":2,"cz":[["努力练习",0],["你就会赢得这场比赛",5]]},
+{"t":"If we play together and help each other, we can win every game.","zh":"如果我们一起玩、互相帮助，就能赢得每一场比赛。","g":3,"cz":[["如果我们一起玩、互相帮助",2],["就能赢得每一场比赛",10]]}]}
+]
