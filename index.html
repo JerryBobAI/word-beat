@@ -1035,6 +1035,7 @@ function buildWord(i) {
 function startSentenceIntro() {          // after the word repeat-confirm: read + build sentence chart
   var wd = WORDS[wordIx];
   curSent = pickSentence(wd);            // random each replay, scaled by GRADE
+  floats = floats.filter(function (f) { return !f.big; });   // the incoming panel owns the stage — the payoff float fading out on top of it read as doubled titles (user call, 2026-12-06)
   sentIntro = curSent; replayView = null; // panel up the moment reading starts
   say(curSent.t, 0.85);                  // English sentence
   say(curSent.zh, 1.05);                 // then Chinese meaning (queued; overlaps the drop)
@@ -1428,6 +1429,7 @@ function wordDoneSnd(tone) {           // a word typed right: a glassy ping on t
   o2.connect(g2); g2.connect(actx.destination); o2.start(t0); o2.stop(t0 + 0.25);
 }
 function startTyping() {               // after the sentence chart: type what you just played
+  floats = floats.filter(function (f) { return !f.big; });   // clear the stage for the typing overlay — no crossfade doubling with the payoff float
   var txt = curSent.t.replace(/,/g, '').replace(/\s+/g, ' ').trim();   // keep the capital letters and the full stop — drop only inner commas
   if (!txt) { finishTyping(); return; }
   var cw = [], wend = [], wi5 = -1, inW = false;
