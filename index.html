@@ -3106,7 +3106,23 @@ function drawStart() {
   cx.font = '600 ' + Math.round(24 * S) + 'px ' + FONT;
   cx.fillText(IS_TOUCH ? '点按开始' : '按 空格 开始', W / 2, BY);
   cx.font = Math.round(13 * S) + 'px ' + FONT; cx.fillStyle = '#667';
-  cx.fillText(IS_TOUCH ? '点按 ⏸ 暂停 · ⚙ 设置' : '键盘 D F J K  ·  空格 确认 / 暂停', W / 2, BY + 58 * S);
+  if (IS_TOUCH) {                        // inline vector icons — the same glyphs as the HUD buttons; emoji ⏸⚙ read as a different icon set (user call, 2026-12-06)
+    var ir = 7 * S, pad = ir + 6 + 5 * S;              // pad = disc radius (r+6) + breathing room on each side
+    var segs = ['点按 ', ' 暂停 · ', ' 设置'], hy = BY + 58 * S;
+    var hw = cx.measureText(segs[0]).width + cx.measureText(segs[1]).width + cx.measureText(segs[2]).width + (pad + ir) * 4;
+    var hx = W / 2 - hw / 2;
+    cx.textAlign = 'left';
+    cx.fillText(segs[0], hx, hy);
+    var ic1 = hx + cx.measureText(segs[0]).width + pad + ir;   // icon centers
+    drawPauseIcon(ic1, hy, ir, t, false);
+    cx.fillText(segs[1], ic1 + pad + ir, hy);
+    var ic2 = ic1 + pad + ir + cx.measureText(segs[1]).width + pad + ir;
+    drawSettingsIcon(ic2, hy, ir, t);
+    cx.fillText(segs[2], ic2 + pad + ir, hy);
+    cx.textAlign = 'center';
+  } else {
+    cx.fillText('键盘 D F J K  ·  空格 确认 / 暂停', W / 2, BY + 58 * S);
+  }
   drawMark();                                          // provenance stamp: survives screenshots and reuploads
 }
 function drawMark() {                  // bottom-right provenance: quiet enough to ignore, persistent enough to trace
