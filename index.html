@@ -2667,7 +2667,7 @@ SETTING_ROWS.forEach(function (r) {    // self-heal stale saved values: an out-o
     saveSet();
   }
 });
-var PANEL = { w: 480, rowH: 66, headH: 84, tabH: 54, pad: 30 };  // panel geometry, shared by draw + hit tests
+var PANEL = { w: 480, rowH: 70, headH: 84, tabH: 54, pad: 38 };  // panel geometry, shared by draw + hit tests (short screens still squeeze via panelMetrics)
 var MAX_TAB_ROWS = Math.max.apply(null, TABS.map(function (t, ti) {
   return SETTING_ROWS.filter(function (r) { return r.tab === ti; }).length;
 }));                                   // geometry sizes to the fullest tab so switching never resizes the panel
@@ -2796,25 +2796,28 @@ function drawSegLine(parts, y, fs) {      // one centered line whose segments we
 }
 function drawScoreTab(b, m) {            // the run's trophies and the rules that earn them — a kid (or parent) checking score mid-pause
   var top = b.y + m.headH + m.tabH, ch = b.h - m.headH - m.tabH - m.pad;
-  var tight = ch < 210;
+  var tight = ch < 235;
   var r = tight ? 18 : 24;
-  tabCaption('徽章 · BADGES', top + ch * 0.055);                       // three captioned sections, evenly paced
-  drawBadgeRow(cx, W / 2, top + ch * 0.22, r);
+  var s1 = ch * 0.40, s2 = ch * 0.26;    // badge / record / scoring — section heights with visible air between them
+  tabCaption('徽章 · BADGES', top + 12);
+  drawBadgeRow(cx, W / 2, top + s1 * 0.52, r);
   var learned = Object.keys(ACH.words).length;
-  tabCaption('战绩 · RECORD', top + ch * 0.47);
+  var y2 = top + s1 + 8;
+  tabCaption('战绩 · RECORD', y2 + 12);
   var stats = [[ACH.games, '局对局'], [ACH.defuseTotal, '累计拆雷'], [learned + ' / 100', '学会词数']];
   var bw = b.w / 3;
   for (var i = 0; i < stats.length; i++) {
     var bx = b.x + bw * (i + 0.5);
     cx.fillStyle = 'rgba(255,255,255,0.85)'; cx.font = '700 ' + (tight ? 16 : 20) + 'px ' + FONT;
-    cx.fillText(stats[i][0], bx, top + ch * 0.585);
+    cx.fillText(stats[i][0], bx, y2 + 40);
     cx.fillStyle = 'rgba(255,255,255,0.4)'; cx.font = (tight ? 10 : 11) + 'px ' + FONT;
-    cx.fillText(stats[i][1], bx, top + ch * 0.655);
+    cx.fillText(stats[i][1], bx, y2 + 60);
   }
-  tabCaption('得分规则 · SCORING', top + ch * 0.755);                  // each rule's verb keeps its lane colour from play
+  var y3 = y2 + s2 + 8;
+  tabCaption('得分规则 · SCORING', y3 + 12);                           // each rule's verb keeps its lane colour from play
   var dim = 'rgba(255,255,255,0.62)';
-  drawSegLine([{ txt: 'PERFECT ', col: '#ffe14d' }, { txt: '+100+连击×5', col: dim }, { txt: '    GOOD ', col: '#4ecdc4' }, { txt: '+50+连击×2', col: dim }], top + ch * 0.85, tight ? 12 : 14);
-  drawSegLine([{ txt: '拆雷 ', col: '#3dffc0' }, { txt: '+25', col: dim }, { txt: '    整词 ', col: '#ff5e9c' }, { txt: '+300', col: dim }, { txt: '    miss ', col: 'rgba(255,107,107,0.9)' }, { txt: '清零连击', col: dim }], top + ch * 0.935, tight ? 12 : 14);
+  drawSegLine([{ txt: 'PERFECT ', col: '#ffe14d' }, { txt: '+100+连击×5', col: dim }, { txt: '    GOOD ', col: '#4ecdc4' }, { txt: '+50+连击×2', col: dim }], y3 + 40, tight ? 12 : 14);
+  drawSegLine([{ txt: '拆雷 ', col: '#3dffc0' }, { txt: '+25', col: dim }, { txt: '    整词 ', col: '#ff5e9c' }, { txt: '+300', col: dim }, { txt: '    miss ', col: 'rgba(255,107,107,0.9)' }, { txt: '清零连击', col: dim }], y3 + 40 + (tight ? 22 : 27), tight ? 12 : 14);
 }
 function drawToggle(xRight, cy, on, dim) {
   var w2 = 56, h2 = 30, x0 = xRight - w2, y0 = cy - h2 / 2;
