@@ -622,6 +622,53 @@ if (!SHOT && 'speechSynthesis' in window) {
   pickVoice();
   speechSynthesis.onvoiceschanged = pickVoice;      // the cache refreshes here too — iOS loads its voice list late
 }
+// ---------------- pre-generated voice bank: speechSynthesis is dead on the user's iPad+iPhone
+// (engine accepts utterances, never starts them — four fix rounds and a WebKit twin all green, devices
+// still mute), so all voice audio is generated offline (tools/genvoice.cjs: macOS `say` at pitch 1.15,
+// Samantha/Tingting) and say() routes here first; speechSynthesis remains the desktop fallback on a miss.
+var VOICE = { idx: null, bufs: {}, loading: {}, ord: [] };
+var VDEC = null;
+function vdecode(ab) {                    // decodeAudioData needs a context but not a live one — OfflineAudioContext needs no gesture
+  if (!VDEC) VDEC = new OfflineAudioContext(1, 1, 22050);
+  return VDEC.decodeAudioData(ab);
+}
+function voiceInit() {
+  fetch('voice/index.json').then(function (r) { return r.json(); }).then(function (j) {
+    VOICE.idx = j.clips; prefetchVoice();
+  }).catch(function () {});
+}
+function prefetchVoice() {                // the current word's pack plus the next — decode finishes long before the kid reaches the word
+  if (!VOICE.idx) return;
+  var c = VOICE.idx[WORDS[wordIx] && WORDS[wordIx].word];
+  if (c) ensureVoiceBuf(c.f);
+  var nx = WORDS[wordIx + 1];
+  if (nx) { var c2 = VOICE.idx[nx.word]; if (c2) ensureVoiceBuf(c2.f); }
+}
+function ensureVoiceBuf(f) {              // fetch + decode one pack; keep only the freshest few in memory (iPad RAM safety)
+  if (VOICE.bufs[f] || VOICE.loading[f]) return;
+  VOICE.loading[f] = 1;
+  fetch('voice/' + f).then(function (r) { return r.arrayBuffer(); }).then(vdecode).then(function (buf) {
+    VOICE.bufs[f] = buf; delete VOICE.loading[f];
+    VOICE.ord.push(f);
+    while (VOICE.ord.length > 4) delete VOICE.bufs[VOICE.ord.shift()];
+  }).catch(function () { delete VOICE.loading[f]; });
+}
+var vq = [], vqBusy = false;              // speechSynthesis queued natively; BufferSources don't — keep our own FIFO
+function vPush(job) { vq.push(job); vPump(); }
+function vPump() {
+  if (vqBusy || !vq.length) return;
+  vqBusy = true;
+  vq.shift()(function () { vqBusy = false; vPump(); });
+}
+if (!SHOT) voiceInit();                   // fetch the clip index right away; packs follow per word
+function fakeBoundary(text, dur, onWord) {   // speechSynthesis fired real boundary events; clips have none — light the echo words on char-proportion timers
+  if (!onWord) return;
+  var toks = text.split(' ');
+  onWord(0);
+  if (toks.length < 2) return;
+  var off = 0;
+  for (var i = 0; i < toks.length; i++) (function (ci, delay) { setTimeout(function () { onWord(ci); }, delay); })(off, dur * off / text.length * 1000), off += toks[i].length + 1;
+}
 var utterPin = [];                        // pin utterances vs GC — Chrome drops queued speech otherwise
 var TTSDBG = /[?&]debug=1/.test(location.search);
 var ttsDbg = { sayN: 0, startN: 0, errN: 0, lastErr: '', watchN: 0 };
@@ -635,8 +682,30 @@ function liveVoice() {                    // re-resolve by name EVERY speak — 
 }
 function say(text, rate, onWord, onEnd) {
   if (TTSDBG) ttsDbg.sayN++;           // count every call, even the ones the paused gate drops — the debug strip must see the attempt
-  if (SHOT || paused || !('speechSynthesis' in window)) { if (onEnd) after(300, onEnd); return; }
+  if (SHOT || paused) { if (onEnd) after(300, onEnd); return; }
   if (text.length === 1 && LETTER_NAMES[text.toLowerCase()]) text = LETTER_NAMES[text.toLowerCase()];   // a bare letter reads "capital X" — spell its name instead
+  var clip = VOICE.idx && VOICE.idx[text];             // pre-generated clip for this exact text?
+  if (clip && VOICE.bufs[clip.f]) {                    // WebAudio path — bypasses the dead iOS speechSynthesis entirely
+    var pb = (rate || 0.85) / clip.b;                  // clips are generated at base 0.85 (EN) / 1.05 (zh); runtime rate lands in ±18% around it
+    fakeBoundary(text, clip.d / pb, onWord);
+    vPush(function (next) {
+      var buf = VOICE.bufs[clip.f];                    // may have been LRU-evicted while queued — re-check, fall through to onEnd
+      if (!buf || !actx) { if (onEnd) onEnd(); next(); return; }
+      ensureAudio();
+      if (!actx) { if (onEnd) onEnd(); next(); return; }
+      var src = actx.createBufferSource();
+      src.buffer = buf; src.playbackRate.value = pb;
+      src.connect(actx.destination);
+      var fired = false;
+      var fire = function () { if (fired) return; fired = true; if (onEnd) onEnd(); next(); };
+      src.onended = fire;
+      setTimeout(fire, clip.d / pb * 1000 + 400);      // iOS sometimes never fires onended — timer backstop, same pattern as the speech path
+      src.start(0, clip.at, clip.d);
+      if (TTSDBG) { ttsDbg.startN++; ttsEver = true; }
+    });
+    return;
+  }
+  if (!('speechSynthesis' in window)) { if (onEnd) after(300, onEnd); return; }
   var u = new SpeechSynthesisUtterance(text);
   var lv = liveVoice();
   if (lv) u.voice = lv;
@@ -1072,6 +1141,7 @@ function buildChart(labels, mode, tones) {
   tickN = 0; punch = 1;                 // zoom punch on every new chart
 }
 function buildWord(i) {
+  prefetchVoice();                       // the fresh word's pack plus the next, fetching while the intro plays
   if (phase === 'sentence' && curSent)   // the sentence just finished its echo chain — glide its hero copy out instead of a cut
     heroOut = { t0: now(), en: curSent.t, zh: curSent.zh, lay: layoutSent(curSent.t) };
   var wd = WORDS[i];
@@ -1782,14 +1852,8 @@ window.onerror = function (msg, src, ln) { // visible failure instead of silent 
   cx.fillStyle = '#fff'; cx.font = '14px monospace'; cx.textAlign = 'left';
   cx.fillText('ERROR: ' + msg + ' @line ' + ln, 20, 40);
 };
-function rebuildAudio() {                 // tear the AudioContext down on return-to-foreground — iPadOS can resume() a backgrounded context to 'running' yet keep it silent forever, only a fresh one speaks (user call 2026-12-06)
-  if (!actx) return;
-  abortRec();                             // the mic tap hangs off the dying context — startRec() rebuilds it when the echo re-arms
-  try { actx.close(); } catch (e) {}
-  actx = null;
-}
 document.addEventListener('visibilitychange', function () { // hidden tab must not keep playing blind
-  if (document.hidden) autoPause(); else { rebuildAudio(); autoResume(); }
+  if (document.hidden) autoPause(); else autoResume();
 });
 
 var autoPaused = false;                  // an auto-pause resumes itself; a deliberate space-pause waits
@@ -1803,7 +1867,7 @@ function autoPause() {                   // focus lost / tab hidden: freeze ever
 function autoResume() {                  // back: resume, and re-arm a mic that never started or was dropped
   if (!paused || !autoPaused) return;
   autoPaused = false;
-  rebuildAudio();   // a backgrounded context can resume() to 'running' yet stay silent — the fresh one births suspended and the next touch reopens it in-gesture
+  if (actx && (actx.state === 'suspended' || actx.state === 'interrupted')) ensureAudio();   // iOS lands in 'interrupted' after backgrounding — resume here, the gesture path re-checks anyway. NEVER close(): repeated background rounds pile up AudioContexts faster than iOS reaps them (~4 per page) and every later create() fails — a total, untouchable mute (user call 2026-12-06: the rebuild experiment regressed)
   try { speechSynthesis.cancel(); } catch (e) {}           // the background killed any queued utterances — drop the corpses
   ttsUnlock(true);                                         // re-arm the voice engine — warm from a visibility callback never plays (not in a gesture stack)
   togglePause();
@@ -2671,7 +2735,8 @@ function draw() {
     var t9 = [
       'voices ' + vs9 + ' · pick ' + (voice ? voice.name.slice(0, 20) : 'NONE'),
       'say ' + ttsDbg.sayN + ' · start ' + ttsDbg.startN + ' · err ' + ttsDbg.errN + (ttsDbg.lastErr ? ' · ' + ttsDbg.lastErr : '') + (ttsDbg.watchN ? ' · retry ' + ttsDbg.watchN : ''),
-      'q ' + (('speechSynthesis' in window && (speechSynthesis.speaking || speechSynthesis.pending)) ? 'busy' : 'idle') + ' · paused ' + !!paused + ' · actx ' + (actx ? actx.state : 'none')
+      'q ' + (('speechSynthesis' in window && (speechSynthesis.speaking || speechSynthesis.pending)) ? 'busy' : 'idle') + ' · paused ' + !!paused + ' · actx ' + (actx ? actx.state : 'none'),
+      'voice-bank ' + (VOICE.idx ? Object.keys(VOICE.idx).length + ' clips' : 'loading') + ' · bufs ' + Object.keys(VOICE.bufs).length + (VOICE.idx && VOICE.idx[curSent ? curSent.t : (WORDS[wordIx] && WORDS[wordIx].word)] ? (VOICE.bufs[VOICE.idx[curSent ? curSent.t : (WORDS[wordIx] && WORDS[wordIx].word)].f] ? ' · HIT' : ' · miss') : '')
     ];
     for (var ti9 = 0; ti9 < t9.length; ti9++) {
       cx.fillStyle = 'rgba(255,220,120,' + (0.5 + 0.5 * (ti9 + 1) / t9.length) + ')';
