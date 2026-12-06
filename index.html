@@ -1441,6 +1441,7 @@ function startTyping() {               // after the sentence chart: type what yo
 }
 function handleType(ch) {              // right keys light up one by one; wrong keys shake the line
   if (!typing || paused) return;       // paused: space belongs to resume
+  if (/[a-zA-Z]/.test(ch)) ch = ch.toLowerCase();   // the vkeys send caps (VK_ROWS) — sentence-middle letters misjudged as wrong until both sides normalize (user call, 2026-12-06)
   var t = now();
   if (typing.doneAt > 0) { if (t - typing.doneAt > 0.4) finishTyping(); return; }   // done: space sails on (brief lockout vs the last key)
   var want = typing.text[typing.pos];
