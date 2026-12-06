@@ -721,7 +721,7 @@ function reviveWordCols() {             // a clean replay counts as review: the 
     for (var j = r.off; j < r.off + r.len; j++) if (chartUnits[j]) chartUnits[j].col = LANE_COLORS[notes[i].lane];
   }
 }
-var GRADE = 2;                          // kid's grade — sentence difficulty scales with it
+var GRADE = settings.difficulty + 1;    // kid's grade — sentence difficulty scales with it, and with the deck tier
 function pickSentence(wd) {
   var pool = wd.sents.filter(function (s) { return s.g <= GRADE; });
   pool = pool.length ? pool : wd.sents;
@@ -2485,7 +2485,7 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
       if (x > xr - 206 && x < xr - 166) { if (settings[r.key] > 0) { settings[r.key]--; saveSet(); } }            // ‹ walks down, never wraps into locked tiers
       else if (x > xr - 26 && x < xr + 14) { if (settings[r.key] + 1 < lk) { settings[r.key]++; saveSet(); } }    // › stops at the first locked tier
       else if (!(x > xr - 166 && x < xr - 26)) return;   // tapping the voice name re-previews the current pick
-      if (r.key === 'difficulty') { settings.keycaps = settings.difficulty >= 2 ? 1 : 0; saveSet(); uiSnd('close'); return; }   // level pick: soft click; keycaps follow the deck — DFJK for the ≤1000 starters, initials from 1368 on
+      if (r.key === 'difficulty') { settings.keycaps = settings.difficulty >= 2 ? 1 : 0; GRADE = settings.difficulty + 1; saveSet(); uiSnd('close'); return; }   // level pick: soft click; keycaps follow the deck — DFJK for the ≤1000 starters, initials from 1368 on; sentences scale with it too
       if (actx) {                                    // preview: the voice you just picked speaks at once
         if (r.key === 'tone') {
           var pt0 = actx.currentTime + 0.05;
