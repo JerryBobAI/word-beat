@@ -680,7 +680,15 @@ var shake = 0, bgShake = 0, pulse = 0, punch = 0, overlayA = 0;   // bgShake: bo
 var hitFlashLane = -1, hitFlashAt = -9;
 
 var phase = 'word';                     // 'word' | 'sentence'
-var settings = { difficulty: 0, echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true };   // difficulty 0 = starter 500; bombs are opt-in
+var settings = { difficulty: 0, echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0 };   // difficulty 0 = starter 500; bombs are opt-in; keycaps 0 = D F J K for keyboard beginners
+function saveSet() { try { localStorage.setItem('wb-settings', JSON.stringify(settings)); } catch (e) {} }
+try {                                                   // settings survive reloads — only known keys merge back, stale shapes can't poison a run
+  var ss = JSON.parse(localStorage.getItem('wb-settings') || 'null');
+  if (ss) for (var sk in settings) if (sk in ss) settings[sk] = ss[sk];
+} catch (e) {}
+var prog = {};                                          // difficulty tier -> words already played; the deck leads with unseen ones next run
+function saveProg() { try { localStorage.setItem('wb-progress', JSON.stringify(prog)); } catch (e) {} }
+try { var ps = JSON.parse(localStorage.getItem('wb-progress') || 'null'); if (ps && typeof ps === 'object') prog = ps; } catch (e) {}
 var settingsOpen = false, settingsFromPlay = false;
 var chartUnits = [], chartMap = [], flyers = [], chartFadeAt = -1;   // hit letters fly back to banner slots
 var padSweepAt = -1, padSweepTones = [];               // sentence-complete arpeggio: pads light in note order
@@ -755,21 +763,24 @@ function buildChart(labels, mode, tones) {
   if (mode === 'sentence' && curSent.cz && curSent.cz.length) {       // zh words, each mapped to its English word's index
     czUnits = curSent.cz.map(function (p) { return { txt: p[0], wi: p[1], x: 0, w: 0 }; });
   }
-  if (settings.bombs) {                 // bomb mode: every 4 notes carry 1-2 mines — dense enough to feel hunted
+  if (settings.bombs) try {             // bomb mode: every 4 notes carry 1-2 mines — dense enough to feel hunted.
+                                        // mines are decoration: any failure here degrades to a mineless chart, NEVER kills the teaching chain
+                                        // (a throw before phase/wordEndAt are set froze the whole advance loop — 50% of 4-syllable charts)
     for (var bg = 0; bg * 4 + 2 < notes.length - 1; bg++) {
       var b0 = bg * 4 + 2;
       var cnt = 1 + (Math.random() < 0.5 ? 1 : 0);
       if (b0 + cnt > notes.length - 1) cnt = Math.max(1, notes.length - 1 - b0);
+      var pickSpan = Math.min(4, notes.length - 1 - b0);   // picks stay inside [b0, b0+pickSpan) — the last note is never a mine
       var used = [];
       for (var bc = 0; bc < cnt; bc++) {
         var tries = 0, pick;
-        do { pick = b0 + ((Math.random() * 4) | 0); tries++; } while (used.indexOf(pick) >= 0 && tries < 20);
+        do { pick = b0 + ((Math.random() * pickSpan) | 0); tries++; } while (used.indexOf(pick) >= 0 && tries < 20);
         if (used.indexOf(pick) >= 0) continue;
         used.push(pick);
         notes[pick].bomb = true; notes[pick].bombY = 0.5 + Math.random() * 0.3;   // lower half only: 30% pops too early to read
       }
     }
-  }
+  } catch (e) { console.warn('mine placement degraded:', e); }
   phase = mode;
   wordDone = false;
   var lastNote = notes.length ? notes[notes.length - 1].t : wordStart;
@@ -778,6 +789,10 @@ function buildChart(labels, mode, tones) {
 }
 function buildWord(i) {
   var wd = WORDS[i];
+  if (wd) {                                          // mark it met: this tier's deck will lead with fresh words next run
+    var seen = prog[settings.difficulty] || (prog[settings.difficulty] = []);
+    if (seen.indexOf(wd.word) < 0) { seen.push(wd.word); saveProg(); }
+  }
   sentIntro = null; replayView = null;
   buildChart(wd.syllables, 'word', wd.tones);
   say(wd.word, 0.8);                    // preview whole word
@@ -868,6 +883,8 @@ function startGame() {
     var sj = (Math.random() * (si + 1)) | 0;
     var sw = WORDS[si]; WORDS[si] = WORDS[sj]; WORDS[sj] = sw;
   }
+  var seen = prog[settings.difficulty] || [];       // progress survives reloads: the deck leads with words the kid hasn't met yet
+  WORDS.sort(function (a, b) { return (seen.indexOf(a.word) >= 0 ? 1 : 0) - (seen.indexOf(b.word) >= 0 ? 1 : 0); });
   wordIx = 0; particles = []; floats = []; rings = [];
   var pool = WORDS_ALL.filter(function (w) { return (w.lv || 1) === settings.difficulty + 1; });
   if (pool.length) WORDS = pool;        // the picked tier becomes the deck; tiers without a library yet keep the starter deck
@@ -1236,7 +1253,12 @@ function confettiRain() {               // full-screen candy rain on stage compl
 // ---------------------------------------------------------------- input
 function tap(x, y) {
   if (actx && actx.state === 'suspended') actx.resume(); // self-heal a suspended context
-  if (settingsOpen) { settingsTap(x, y); return; }
+  if (settingsOpen) {                    // panel: tabs and outside-close act at once; rows stage for the press state
+    var hit = panelHit(x, y);
+    if (hit === 'tab' || hit < 0) { settingsTap(x, y); return; }   // outside the card still closes on touch-down
+    setPress = hit;
+    return;
+  }
   if (paused) return;                    // paused without the panel: taps stay inert
   if (Math.abs(x - (W - 40)) < 30 && Math.abs(y - 32) < 30) { openSettings(); return; }   // the gear, on any screen
   if (awaitRepeat) { confirmRepeat(); return; }
@@ -1246,6 +1268,10 @@ function tap(x, y) {
   judge(lane);
 }
 cv.addEventListener('pointerdown', function (e) { e.preventDefault(); if (!paused || settingsOpen) tap(e.clientX, e.clientY); });
+window.addEventListener('pointerup', function (e) {   // staged row changes land on release — a physical-switch feel with real press feedback
+  if (settingsOpen && setPress >= 0 && panelHit(e.clientX, e.clientY) === setPress) settingsTap(e.clientX, e.clientY);
+  setPress = -9;
+});
 window.addEventListener('keydown', function (e) {
   var map = { 'd': 0, 'f': 1, 'j': 2, 'k': 3 };
   var k = (e.key || '').toLowerCase();
@@ -1272,7 +1298,15 @@ window.addEventListener('keydown', function (e) {
     if (/^[a-z]$/.test(k)) handleType(k);          // k is lowercased on entry — display case never blocks a key
     return;
   }
-  if (map[k] !== undefined) judge(map[k]);
+  if (settings.keycaps && /^[a-z]$/.test(k)) {     // letter mode: a chunk inside the judge window owns its initial outright — the kid presses the letter they see
+    var nowt = now();
+    for (var bk = 0; bk < notes.length; bk++) {
+      var bn = notes[bk];
+      var ba = bn.bomb && !bn.defused ? bombCrashT(bn) : bn.t;   // same anchor the judge uses: live mines are pressed early, at the mine
+      if (!bn.done && !bn.judged && bn.s[0].toLowerCase() === k && Math.abs(nowt - ba) <= GOOD) { judge(bn.lane); return; }
+    }
+  }
+  if (map[k] !== undefined) judge(map[k]);         // position keys always work — letters just open a second door
 });
 window.onerror = function (msg, src, ln) { // visible failure instead of silent black screen
   cx.setTransform(1, 0, 0, 1, 0, 0);
@@ -1311,7 +1345,7 @@ setInterval(function () {
   for (var i = pendingTimers.length - 1; i >= 0; i--) {
     var tm = pendingTimers[i];
     tm.left -= 16;
-    if (tm.left <= 0) { pendingTimers.splice(i, 1); tm.fn(); }
+    if (tm.left <= 0) { pendingTimers.splice(i, 1); try { tm.fn(); } catch (e) { lastErr = e; document.title = 'TIMERERR ' + (e.message || e) + ' | ' + String(e.stack || '').split('\n')[1]; } }
   }
 }, 16);
 
@@ -1821,9 +1855,26 @@ function draw() {
     cx.strokeStyle = 'rgba(' + LANE_RGB[pl] + ',' + Math.min(1, (press ? 0.95 : 0.45) + sw * 0.9) + ')';    // lane-color rim
     cx.lineWidth = press ? 4 : sw > 0.05 ? 3.5 : 2.5;
     roundRect(px0, py0, pw0, ph0, 16); cx.stroke();
+    var capTxt = ['D', 'F', 'J', 'K'][pl], capSub = '';
+    if (settings.keycaps) {                        // letter mode: the nearest falling chunk's own initial — eyes match letters, not keyboard positions
+      var cn = null, cc = null;
+      for (var ck = 0; ck < notes.length; ck++) {
+        var q = notes[ck];
+        if (q.lane !== pl) continue;
+        if (!cc || q.t > cc.t) cc = q;             // the lane's last chunk in this chart
+        if (!q.done && !q.judged && (!cn || q.t < cn.t)) cn = q;
+      }
+      var show = cn || cc;                         // finished letters hold until the next word/sentence chart refreshes in
+      capTxt = show ? show.s[0].toUpperCase() : '';
+      capSub = show ? ['D', 'F', 'J', 'K'][pl] : '';
+    }
     cx.fillStyle = press ? 'rgba(18,18,31,0.92)' : LANE_COLORS[pl];
     cx.font = '600 22px ' + FONT; cx.textAlign = 'center'; cx.textBaseline = 'middle';
-    cx.fillText(['D', 'F', 'J', 'K'][pl], laneX(pl), py0 + ph0 / 2 + (press ? 3 : 1)); // press sinks the key
+    cx.fillText(capTxt, laneX(pl), py0 + ph0 / 2 + (press ? 3 : 1)); // press sinks the key
+    if (capSub) {
+      cx.fillStyle = 'rgba(255,255,255,0.32)'; cx.font = '600 11px ' + FONT;
+      cx.fillText(capSub, px0 + pw0 - 16, py0 + ph0 - 14);
+    }
   }
   cx.textBaseline = 'alphabetic';
   cx.globalAlpha = overlayA;             // overlays fade in/out instead of popping
@@ -2125,6 +2176,10 @@ var THUMPS = [                         // keycap impact voices — same selector
   { name: '敲木', en: 'KNOCK' },
   { name: '水滴', en: 'DROP' }
 ];
+var KEYCAPS = [                        // what the four pads read: fixed key names, or each lane's falling chunk initial
+  { name: 'D F J K', en: 'KEYS' },
+  { name: '首字母', en: 'LETTERS' }
+];
 var TYPE_SOUNDS = [                    // keystroke voices for the typing stage
   { name: '青轴', en: 'BLUE SWITCH' },
   { name: '打字机', en: 'TYPEWRITER' },
@@ -2135,6 +2190,7 @@ var TYPE_SOUNDS = [                    // keystroke voices for the typing stage
 var SETTING_ICONS = {                  // 24x24 line icons, one per settings row — same stroke language as the word icons
   difficulty:['M4 20h16', 'M6 20v-5h4v5', 'M10 15v-6h4v6', 'M14 9V4h4v16'],
   thump:     ['M4 9v6h4l5 4V5L8 9H4z', 'M16 9a4.5 4.5 0 0 1 0 6', 'M18.5 6.5a8 8 0 0 1 0 11'],
+  keycaps:   ['M4 19L8.5 5l4.5 14', 'M5.8 14.5h5.4', 'M14 12h6v4h-6z', 'M14 19h6'],
   typeSnd:   ['M2 6h20v12H2z', 'M6 10h.5M10 10h.5M14 10h.5M18 10h.5', 'M7 14h10'],
   tone:      ['M9 18V5l10-2v13', 'M9 18m-2.6 0a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0', 'M19 16m-2.6 0a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0'],
   echoWord:  ['M12 3a2.5 2.5 0 0 1 2.5 2.5v6a2.5 2.5 0 0 1-5 0v-6A2.5 2.5 0 0 1 12 3z', 'M6.5 11a5.5 5.5 0 0 0 11 0', 'M12 16.5V21', 'M8.5 21h7'],
@@ -2142,7 +2198,11 @@ var SETTING_ICONS = {                  // 24x24 line icons, one per settings row
   chunkFirst:['M4 6h16M4 12h10M4 18h6'],
   tick:      ['M9.5 3h5L18 19H6L9.5 3z', 'M12 8l4.5-4'],
   bombs:     ['M12 13m-6.5 0a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0', 'M16.5 8.5l2.5-2.5', 'M20.5 4.5l1.2-1.2', 'M21 7l1.5-.5'],
-  typeDrill: ['M4 20L9.5 5l5.5 15', 'M6.5 14.5h6', 'M17.5 5v14', 'M15.5 5h4M15.5 19h4']
+  typeDrill: ['M4 20L9.5 5l5.5 15', 'M6.5 14.5h6', 'M17.5 5v14', 'M15.5 5h4M15.5 19h4'],
+  author:    ['M12 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z', 'M5 20v-1.5a6.5 6.5 0 0 1 14 0V20'],
+  site:      ['M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', 'M3 12h18', 'M12 3a14 14 0 0 1 0 18', 'M12 3a14 14 0 0 0 0 18'],
+  onemac:    ['M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z', 'M3.3 7L12 12l8.7-5', 'M12 22V12'],
+  version:   ['M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', 'M12 7v5l3.5 3.5']
 };
 var LEVELS = [                         // vocab tiers on the 1368-word spine; tiers past the book unlock as their libraries land
   { name: '500 词',  en: 'STARTER' },
@@ -2153,22 +2213,42 @@ var LEVELS = [                         // vocab tiers on the 1368-word spine; ti
   { name: '4500 词', en: 'SOON' },
   { name: '6000 词', en: 'SOON' }
 ];
+var TABS = [ { name: '玩法', en: 'PLAY' }, { name: '声音', en: 'SOUND' }, { name: '跟读', en: 'ECHO' }, { name: '关于', en: 'ABOUT' } ];   // settings tabs: play / sound / echo trio / about
+var settingsTab = 0;
+function tabRows() { return SETTING_ROWS.filter(function (r) { return r.tab === settingsTab; }); }
 var SETTING_ROWS = [
-  { key: 'difficulty', label: '单词难度',   en: 'WORD LEVEL', tone: true, voices: LEVELS, lockedFrom: 3 },
-  { key: 'thump',      label: '撞击音效',   en: 'KEY THUMP', tone: true, voices: THUMPS },
-  { key: 'typeSnd',    label: '打字音效',   en: 'TYPE SOUND', tone: true, voices: TYPE_SOUNDS },
-  { key: 'tone',       label: '命中音色',   en: 'VOICE', tone: true },
-  { key: 'typeDrill',  label: '打字练习',   en: 'TYPING DRILL' },
-  { key: 'echoWord',   label: '跟读单词',   en: 'ECHO WORD' },
-  { key: 'echoSent',   label: '跟读句子',   en: 'ECHO SENTENCE' },
-  { key: 'chunkFirst', label: '句子先分块', en: 'CHUNK FIRST', needs: 'echoSent' },
-  { key: 'bombs',      label: '炸弹关卡',   en: 'BOMBS' },
-  { key: 'tick',       label: '节拍底音',   en: 'METRONOME' }
+  { key: 'difficulty', label: '单词难度',   en: 'WORD LEVEL', tone: true, voices: LEVELS, lockedFrom: 3, tab: 0 },
+  { key: 'thump',      label: '撞击音效',   en: 'KEY THUMP', tone: true, voices: THUMPS, tab: 1 },
+  { key: 'keycaps',    label: '键帽字母',   en: 'KEYCAPS',  tone: true, voices: KEYCAPS, tab: 0 },
+  { key: 'typeSnd',    label: '打字音效',   en: 'TYPE SOUND', tone: true, voices: TYPE_SOUNDS, tab: 1 },
+  { key: 'tone',       label: '命中音色',   en: 'VOICE', tone: true, tab: 1 },
+  { key: 'typeDrill',  label: '打字练习',   en: 'TYPING DRILL', tab: 0 },
+  { key: 'echoWord',   label: '跟读单词',   en: 'ECHO WORD', tab: 2 },
+  { key: 'echoSent',   label: '跟读句子',   en: 'ECHO SENTENCE', tab: 2 },
+  { key: 'chunkFirst', label: '句子先分块', en: 'CHUNK FIRST', needs: 'echoSent', tab: 2 },
+  { key: 'bombs',      label: '炸弹关卡',   en: 'BOMBS', tab: 0 },
+  { key: 'tick',       label: '节拍底音',   en: 'METRONOME', tab: 1 },
+  { key: 'author', label: '作者 JerryBobAI',    en: 'AUTHOR',    tab: 3, link: 'https://github.com/JerryBobAI' },
+  { key: 'site',   label: '个人网站 jerrybob.com', en: 'WEBSITE',  tab: 3, link: 'https://jerrybob.com' },
+  { key: 'onemac', label: '造物站 onemac.fun',  en: 'CREATIONS', tab: 3, link: 'https://onemac.fun' },
+  { key: 'version', label: '版本',              en: 'BUILD',     tab: 3, info: true }
 ];
-var PANEL = { w: 480, rowH: 66, headH: 88, pad: 30 };  // panel geometry, shared by draw + hit tests
+var PANEL = { w: 480, rowH: 66, headH: 84, tabH: 54, pad: 30 };  // panel geometry, shared by draw + hit tests
+var MAX_TAB_ROWS = Math.max.apply(null, TABS.map(function (t, ti) {
+  return SETTING_ROWS.filter(function (r) { return r.tab === ti; }).length;
+}));                                   // geometry sizes to the fullest tab so switching never resizes the panel
+function panelMetrics() {              // short screens squeeze the panel: never taller than 70% of the viewport — no page scroll on iPad/phone
+  var rows = MAX_TAB_ROWS, budget = H * 0.7;
+  var m = { headH: PANEL.headH, tabH: PANEL.tabH, rowH: PANEL.rowH, pad: PANEL.pad, en: true };
+  if (m.headH + m.tabH + rows * m.rowH + m.pad <= budget) return m;
+  m.headH = 62; m.tabH = 46; m.pad = 14;             // squeeze the chrome before squeezing the rows
+  m.rowH = Math.max(34, Math.floor((budget - m.headH - m.tabH - m.pad) / rows));
+  if (m.rowH < 48) m.en = false;                     // drop the EN subtitles before text overlaps
+  return m;
+}
 function panelBox() {
-  var h = PANEL.headH + SETTING_ROWS.length * PANEL.rowH + PANEL.pad;
-  return { x: W / 2 - PANEL.w / 2, y: H / 2 - h / 2, w: PANEL.w, h: h };
+  var m = panelMetrics(), h = m.headH + m.tabH + MAX_TAB_ROWS * m.rowH + m.pad;
+  return { x: W / 2 - PANEL.w / 2, y: H / 2 - h / 2, w: PANEL.w, h: h, m: m };
 }
 function openSettings() {              // opening mid-play pauses the run; closing hands it back
   if (state === 'play' && !paused) {
@@ -2208,8 +2288,13 @@ function drawSettingsIcon(x, y, r, t) {   // sliders — the settings icon that 
   }
   cx.restore();
 }
+var BUILD = '';                                        // build stamp = the file's own Last-Modified, read once via HEAD — no manual bumping
+if (!/^\s*file:/i.test(location.href)) fetch(location.href, { method: 'HEAD' }).then(function (r) {
+  var d = r.headers.get('last-modified');
+  if (d) { var t = new Date(d); BUILD = 'v ' + t.getFullYear() + '.' + (t.getMonth() + 1) + '.' + t.getDate() + ' ' + ('0' + t.getHours()).slice(-2) + ':' + ('0' + t.getMinutes()).slice(-2); }
+}).catch(function () {});
 function drawSettingsPanel() {
-  var b = panelBox();
+  var b = panelBox(), m = b.m;
   cx.fillStyle = 'rgba(8,10,22,0.72)'; cx.fillRect(0, 0, W, H);
   cx.fillStyle = 'rgba(30,32,56,0.96)';
   roundRect(b.x, b.y, b.w, b.h, 22); cx.fill();
@@ -2217,24 +2302,51 @@ function drawSettingsPanel() {
   roundRect(b.x, b.y, b.w, b.h, 22); cx.stroke();
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
   cx.fillStyle = '#fff'; cx.font = '600 26px ' + FONT;
-  cx.fillText('设置 SETTINGS', W / 2, b.y + 46);
-  for (var i = 0; i < SETTING_ROWS.length; i++) {
-    var r = SETTING_ROWS[i], ry = b.y + PANEL.headH + i * PANEL.rowH + PANEL.rowH / 2;
+  cx.fillText('设置 SETTINGS', W / 2, b.y + m.headH / 2 - 4);
+  var trackX = b.x + 14, trackW = b.w - 28, segW = trackW / TABS.length, ty = b.y + m.headH;   // segmented control: one track, segments measured inside it
+  cx.fillStyle = 'rgba(255,255,255,0.07)';
+  roundRect(trackX, ty + 3, trackW, m.tabH - 6, 16); cx.fill();
+  for (var ti = 0; ti < TABS.length; ti++) {
+    var tx = trackX + ti * segW, on = ti === settingsTab;
+    if (on) { cx.fillStyle = 'rgba(78,205,196,0.22)'; roundRect(tx, ty + 3, segW, m.tabH - 6, 14); cx.fill(); }   // fills its whole third — no gaps at either end
+    cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.45)';
+    cx.font = '600 17px ' + FONT;
+    cx.fillText(TABS[ti].name, tx + segW / 2, ty + m.tabH / 2 + (m.en ? -8 : 0));
+    if (m.en) { cx.fillStyle = on ? 'rgba(78,205,196,0.55)' : 'rgba(255,255,255,0.22)'; cx.font = '10px ' + FONT; cx.fillText(TABS[ti].en, tx + segW / 2, ty + m.tabH / 2 + 10); }
+  }
+  var rows = tabRows();
+  for (var i = 0; i < rows.length; i++) {
+    var r = rows[i], ry = b.y + m.headH + m.tabH + i * m.rowH + m.rowH / 2;
     var dim = r.needs && !settings[r.needs];           // chunk-first dims out when sentence echo is off
+    if (i === setPress) { cx.fillStyle = 'rgba(255,255,255,0.09)'; roundRect(b.x + 14, ry - m.rowH / 2 + 5, b.w - 28, m.rowH - 10, 12); cx.fill(); }   // the finger's row lights up until release
     drawWordIcon(r.key, b.x + 42, ry + 2, 1.1, dim ? 'rgba(255,255,255,0.15)' : '#4ecdc4', 1.8);   // row icon leads the label
     cx.textAlign = 'left';
     cx.fillStyle = dim ? 'rgba(255,255,255,0.28)' : 'rgba(255,255,255,0.88)';
-    cx.font = '600 20px ' + FONT;
-    cx.fillText(r.label, b.x + 62, ry - 2);
-    cx.fillStyle = dim ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.38)';
-    cx.font = '12px ' + FONT;
-    cx.fillText(r.en, b.x + 62, ry + 16);
-    if (r.tone) drawToneRow(b.x + b.w - 30, ry, r);
+    cx.font = '600 17px ' + FONT;
+    var lbl = r.key === 'version' ? (BUILD || '版本 …') : r.label;   // build stamp lands async from the file's Last-Modified
+    cx.fillText(lbl, b.x + 62, ry + (m.en ? -4 : 0));
+    if (m.en) {
+      cx.fillStyle = dim ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.38)';
+      cx.font = '10px ' + FONT;
+      cx.fillText(r.en, b.x + 62, ry + 13);
+    }
+    if (r.info) { /* display-only row: no control on the right */ }
+    else if (r.link) {                                 // about rows: outward-arrow glyph instead of a control
+      cx.strokeStyle = 'rgba(78,205,196,0.65)'; cx.lineWidth = 2.5; cx.lineCap = 'round'; cx.lineJoin = 'round';
+      var ax = b.x + b.w - 46;
+      cx.beginPath();
+      cx.moveTo(ax - 6, ry + 8); cx.lineTo(ax + 6, ry - 8);          // the diagonal
+      cx.moveTo(ax - 2, ry - 8); cx.lineTo(ax + 6, ry - 8);          // arrowhead
+      cx.lineTo(ax + 6, ry);                                         //   corner
+      cx.stroke();
+      cx.strokeStyle = 'rgba(255,255,255,0.3)';                      // the box the arrow escapes
+      cx.strokeRect(ax - 12, ry - 6, 18, 18);
+    } else if (r.tone) drawToneRow(b.x + b.w - 30, ry, r);
     else drawToggle(b.x + b.w - 30, ry, settings[r.key], dim);
   }
   cx.textAlign = 'center';
   cx.fillStyle = 'rgba(255,255,255,0.4)'; cx.font = '13px ' + FONT;
-  cx.fillText('点开关切换 · 点空白处关闭', W / 2, b.y + b.h - 22);
+  cx.fillText('点开关切换 · 点空白处关闭', W / 2, b.y + b.h + 18);   // outside the panel: never crowds the last row on squeezed screens
 }
 function drawToggle(xRight, cy, on, dim) {
   var w2 = 56, h2 = 30, x0 = xRight - w2, y0 = cy - h2 / 2;
@@ -2249,7 +2361,7 @@ function drawToneRow(xRight, cy, r) {  // ‹ voice name › with an instant pre
   var list = r.voices || TONES, val = settings[r.key];
   var locked = r.lockedFrom != null && val >= r.lockedFrom;   // locked tiers read grey, not teal
   cx.textAlign = 'center';
-  var label = list[val].name + ' · ' + list[val].en, fs = 18;   // long names shrink to fit between the arrows
+  var label = list[val].name + ' · ' + list[val].en, fs = 16;   // long names shrink to fit between the arrows; starts under the 17px row label
   cx.font = '600 ' + fs + 'px ' + FONT;
   while (fs > 12 && cx.measureText(label).width > 164) { fs--; cx.font = '600 ' + fs + 'px ' + FONT; }
   cx.fillStyle = locked ? 'rgba(255,255,255,0.30)' : '#4ecdc4';
@@ -2262,20 +2374,40 @@ function drawToneRow(xRight, cy, r) {  // ‹ voice name › with an instant pre
   cx.fillText('‹', xRight - 186, cy - 1);
   cx.fillText('›', xRight - 6, cy - 1);
 }
+var setPress = -9;                     // settings row the finger is resting on (tab-internal index) — highlit until release
+function panelHit(x, y) {              // where in the panel a point lands: 'tab', a row index, -2 between rows, -1 outside
+  var b = panelBox();
+  if (x < b.x || x > b.x + b.w || y < b.y || y > b.y + b.h) return -1;
+  if (y > b.y + b.m.headH && y < b.y + b.m.headH + b.m.tabH) return 'tab';
+  var rows = tabRows();
+  for (var i = 0; i < rows.length; i++) {
+    var ry = b.y + b.m.headH + b.m.tabH + i * b.m.rowH + b.m.rowH / 2;
+    if (Math.abs(y - ry) <= b.m.rowH / 2 - 6) return i;
+  }
+  return -2;
+}
 function settingsTap(x, y) {           // toggles flip in place; outside the card closes
   var b = panelBox();
   if (x < b.x || x > b.x + b.w || y < b.y || y > b.y + b.h) { closeSettings(); return; }
-  for (var i = 0; i < SETTING_ROWS.length; i++) {
-    var r = SETTING_ROWS[i], ry = b.y + PANEL.headH + i * PANEL.rowH + PANEL.rowH / 2;
-    if (Math.abs(y - ry) > PANEL.rowH / 2 - 6) continue;
+  if (y > b.y + b.m.headH && y < b.y + b.m.headH + b.m.tabH) {   // tab rail: segments measured inside the track, same as drawn
+    var segW = (b.w - 28) / TABS.length;
+    settingsTab = Math.max(0, Math.min(TABS.length - 1, Math.floor((x - (b.x + 14)) / segW)));
+    return;
+  }
+  var rows = tabRows();
+  for (var i = 0; i < rows.length; i++) {
+    var r = rows[i], ry = b.y + b.m.headH + b.m.tabH + i * b.m.rowH + b.m.rowH / 2;
+    if (Math.abs(y - ry) > b.m.rowH / 2 - 6) continue;
+    if (r.link) { window.open(r.link, '_blank'); return; }   // about rows jump out — a tap is a user gesture, so no popup block
+    if (r.info) return;                               // display-only: version row ignores taps
     if (r.tone) {
       var xr = b.x + b.w - 30, list = r.voices || TONES;
       ensureAudio();                                 // panel taps are user gestures — legal to create the context here
       var lk = r.lockedFrom != null ? r.lockedFrom : list.length + 1;
-      if (x > xr - 206 && x < xr - 166) { if (settings[r.key] > 0) settings[r.key]--; }            // ‹ walks down, never wraps into locked tiers
-      else if (x > xr - 26 && x < xr + 14) { if (settings[r.key] + 1 < lk) settings[r.key]++; }    // › stops at the first locked tier
+      if (x > xr - 206 && x < xr - 166) { if (settings[r.key] > 0) { settings[r.key]--; saveSet(); } }            // ‹ walks down, never wraps into locked tiers
+      else if (x > xr - 26 && x < xr + 14) { if (settings[r.key] + 1 < lk) { settings[r.key]++; saveSet(); } }    // › stops at the first locked tier
       else if (!(x > xr - 166 && x < xr - 26)) return;   // tapping the voice name re-previews the current pick
-      if (r.key === 'difficulty') { uiSnd('close'); return; }   // level pick: soft click, the new deck lands next game
+      if (r.key === 'difficulty') { settings.keycaps = settings.difficulty >= 2 ? 1 : 0; saveSet(); uiSnd('close'); return; }   // level pick: soft click; keycaps follow the deck — DFJK for the ≤1000 starters, initials from 1368 on
       if (actx) {                                    // preview: the voice you just picked speaks at once
         if (r.key === 'tone') {
           var pt0 = actx.currentTime + 0.05;
@@ -2283,9 +2415,10 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
         } else if (r.key === 'typeSnd') typeKey('a');   // one keystroke of the picked voice
         else keyThump();
       }
-    } else if (x > b.x + b.w - 96 && x < b.x + b.w - 24) {
+    } else {                                           // toggles take the whole row — a bigger target for small fingers
       if (r.needs && !settings[r.needs]) return;       // dim row: no toggle
       settings[r.key] = !settings[r.key];
+      saveSet();
     }
     return;
   }
@@ -2450,6 +2583,42 @@ function drawResult() {
 }
 
 // ---------------------------------------------------------------- shot mode
+var tabM = /[?&]tab=(\d+)/.exec(location.search);   // diagnostic: open the panel straight onto one tab, e.g. ?shot=7&tab=3
+if (tabM) settingsTab = Math.min(TABS.length - 1, +tabM[1]);
+if (/[?&]bombflow/.test(location.search)) {   // diagnostic: run the real loop with bombs on — the advance-chain state lands in the title every 300ms
+  settings.bombs = true;
+  if (/[?&]caps/.test(location.search)) settings.keycaps = 1;   // letter mode without needing shot=8 staging
+  startGame();
+  setInterval(function () {
+    document.title = 'bf st=' + state + ' ph=' + phase + ' wI=' + wordIx + ' n=' + notes.length +
+      ' wd=' + (wordDone ? 1 : 0) + ' intro=' + (sentIntro ? 1 : 0) +
+      ' typ=' + (typing ? typing.pos + '/' + typing.text.length : '-') +
+      ' rep=' + (awaitRepeat ? awaitRepeat.kind : '-') + ' pz=' + (paused ? 1 : 0) +
+      ' t=' + now().toFixed(1) + ' err=' + (lastErr ? 'Y:' + (lastErr.message || lastErr) : 'N') +
+      ' sc=' + score + '/pf=' + perfectN +
+      ' q=' + pendingTimers.map(function (tm) { return tm.left | 0; }).join('/');
+  }, 300);
+}
+if (/[?&]autoplay/.test(location.search)) {   // diagnostic: dispatch real keydowns — letters route through the actual input path, nothing is poked directly
+  setInterval(function () {
+    if (paused || state !== 'play') return;
+    if (awaitRepeat) { window.dispatchEvent(new KeyboardEvent('keydown', { key: ' ' })); return; }
+    if (typing) {
+      if (typing.doneAt > 0) { window.dispatchEvent(new KeyboardEvent('keydown', { key: ' ' })); return; }
+      var ch = typing.text[typing.pos];
+      window.dispatchEvent(new KeyboardEvent('keydown', { key: ch && /[a-zA-Z]/.test(ch) ? ch : ' ' }));
+      return;
+    }
+    var nowt = now(), best = null;
+    for (var ak = 0; ak < notes.length; ak++) {
+      var an = notes[ak];
+      if (an.done || an.judged) continue;
+      var dd = nowt - (an.bomb && !an.defused ? bombCrashT(an) : an.t);   // mines are pressed at the mine, like the real key routing
+      if (dd > -0.18 && dd < 0.08 && (!best || Math.abs(dd) < Math.abs(best.dd))) best = { n: an, dd: dd };
+    }
+    if (best) window.dispatchEvent(new KeyboardEvent('keydown', { key: best.n.s[0].toUpperCase() }));
+  }, 25);
+}
 if (SHOT) {
   // frozen clock at 2.3s: one block at the line, two in flight, fresh hit on lane 3
   t0 = performance.now();
@@ -2457,6 +2626,7 @@ if (SHOT) {
   else if (/[?&]shot=7/.test(location.search)) { settingsOpen = true; }   // settings panel staging: row icons, selectors, toggles
   else if (/[?&]shot=8/.test(location.search)) {   // mines staging: two parked bombs mid-lane, lane 1 blinking near impact
     state = 'play'; wordIx = 0; settings.bombs = true;
+    if (/[?&]caps/.test(location.search)) settings.keycaps = 1;   // letter-keycap staging
     notes = [
       { s: 'na', t: 3.57, lane: 1, done: false, judged: null, bomb: true, bombY: 0.5 },
       { s: 'na', t: 4.60, lane: 2, done: false, judged: null, bomb: true, bombY: 0.62 }
@@ -2535,14 +2705,25 @@ if (PAUSETEST) {
   }
 }
 
-var frames = 0;
+var frames = 0, healBoost = 0, lastErr = null;
 function frame() {
   if (cv.clientWidth !== W || cv.clientHeight !== H) resize();   // self-heal: missed resize events (display switch, occluded window) can't leave stale W/H
-  if (++frames % 240 === 0) resize();   // periodic re-texture: a stuck compositor layer (display/occlusion transitions) shows stale tiles — frozen boomFlash wash, fresh orb pixels beyond it — while every JS-side number stays consistent; a fresh buffer forces the GPU to re-rasterize within 4s
-  update(); draw(); lastFrame = performance.now();
-  cx.save();                                           // build tag: any screenshot tells which build this tab is running
-  cx.globalAlpha = 0.45; cx.fillStyle = '#fff'; cx.font = '10px monospace'; cx.textAlign = 'left'; cx.textBaseline = 'bottom';
-  cx.fillText('wb v27', 8, H - 6);
+  var nw = performance.now();
+  if (lastFrame && nw - lastFrame > 200) healBoost = 60;   // rAF just woke from starvation (occlusion/tab boundary even when no event fired) — dense re-texture from the next frame
+  if (healBoost > 0) { healBoost--; resize(); }            // fresh buffer right after a visibility boundary: a compositor that froze the layer re-rasterizes within a frame or two
+  else if (++frames % 240 === 0) resize();                 // steady-state fallback on a 4s cadence
+  try { update(); draw(); } catch (e) {                    // a thrown error kills the rest of this frame and every frame after it — pin it on-screen so any screenshot IS the diagnosis
+    lastErr = e;
+    if (document.title.indexOf('ERR') < 0) document.title = 'ERR ' + (e.message || e);
+  }
+  lastFrame = nw;
+  cx.save();                                           // error stamp: persistent until reload, survives transient glitches
+  if (lastErr) {
+    cx.fillStyle = 'rgba(70,0,0,0.85)'; cx.fillRect(0, H - 60, 720, 28);
+    cx.fillStyle = '#ff6b6b'; cx.font = '11px monospace'; cx.textAlign = 'left'; cx.textBaseline = 'middle';
+    cx.fillText('ERR ' + (lastErr.message || lastErr) + ' | ' + String(lastErr.stack || '').split('\n')[1], 8, H - 46);
+    cx.textBaseline = 'alphabetic';
+  }
   cx.restore();
   cx.save();                                           // geometry probe: paints ONLY while the world disagrees with the canvas — screenshot this line when the shrink recurs
   var vv = window.visualViewport, dv = window.devicePixelRatio || 1;
