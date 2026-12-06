@@ -1,0 +1,152 @@
+[
+  { "word": "skirt", "zh": "裙子", "syllables": ["skirt"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "The skirt is red.", "zh": "这条裙子是红色的。", "g": 1, "cz": [["这条裙子", 1], ["是红色的", 3]] },
+      { "t": "She wears a green skirt to school.", "zh": "她穿着绿裙子去上学。", "g": 2, "cz": [["她", 0], ["穿着", 1], ["绿裙子", 4], ["去上学", 5]] },
+      { "t": "My new blue skirt has little white flowers on the front.", "zh": "我的新蓝裙子前面有小白花。", "g": 3, "cz": [["我的", 0], ["新蓝裙子", 3], ["前面有", 4], ["小白花", 7]] }
+    ] },
+  { "word": "coat", "zh": "大衣", "syllables": ["coat"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "This coat is too big.", "zh": "这件大衣太大了。", "g": 1, "cz": [["这件大衣", 1], ["太大了", 3]] },
+      { "t": "Dad puts on his warm coat.", "zh": "爸爸穿上他暖和的大衣。", "g": 2, "cz": [["爸爸", 0], ["穿上", 1], ["他", 3], ["暖和的", 4], ["大衣", 5]] },
+      { "t": "In cold winter, everyone wears a very heavy coat outside.", "zh": "寒冷的冬天，大家在外面都穿非常厚重的大衣。", "g": 3, "cz": [["寒冷的冬天", 1], ["大家", 3], ["在外面", 9], ["都穿", 4], ["非常厚重的", 6], ["大衣", 8]] }
+    ] },
+  { "word": "sweater", "zh": "毛衣", "syllables": ["sweat", "er"], "tones": [2, 5], "lv": 1,
+    "sents": [
+      { "t": "My sweater is soft.", "zh": "我的毛衣很软。", "g": 1, "cz": [["我的", 0], ["毛衣", 1], ["很软", 3]] },
+      { "t": "Grandma knitted this blue sweater for me.", "zh": "奶奶给我织了这件蓝毛衣。", "g": 2, "cz": [["奶奶", 0], ["给我", 5], ["织了", 1], ["这件", 2], ["蓝毛衣", 4]] },
+      { "t": "On chilly mornings, a cozy sweater keeps you warm at school.", "zh": "凉爽的早晨，一件舒服的毛衣让你在学校也暖和。", "g": 3, "cz": [["凉爽的早晨", 1], ["一件", 3], ["舒服的", 4], ["毛衣", 5], ["让你", 6], ["在学校", 10], ["暖和", 8]] }
+    ] },
+  { "word": "sock", "zh": "短袜", "syllables": ["sock"], "tones": [3], "lv": 1,
+    "sents": [
+      { "t": "Where is my sock?", "zh": "我的短袜在哪？", "g": 1, "cz": [["我的", 2], ["短袜", 3], ["在哪", 0]] },
+      { "t": "Put on one sock, then the other.", "zh": "先穿一只短袜，再穿另一只。", "g": 2, "cz": [["先穿", 0], ["一只", 2], ["短袜", 3], ["再穿另一只", 6]] },
+      { "t": "These wool socks keep my feet warm in the snow.", "zh": "这些羊毛短袜让我的脚在雪里也暖和。", "g": 3, "cz": [["这些", 0], ["羊毛", 1], ["短袜", 2], ["让我的脚", 4], ["在雪里", 8], ["暖和", 6]] }
+    ] },
+  { "word": "shorts", "zh": "短裤", "syllables": ["shorts"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "I wear shorts in summer.", "zh": "我夏天穿短裤。", "g": 1, "cz": [["我", 0], ["夏天", 4], ["穿", 1], ["短裤", 2]] },
+      { "t": "He wears blue shorts to the beach.", "zh": "他穿蓝色短裤去海边。", "g": 2, "cz": [["他", 0], ["穿", 1], ["蓝色", 2], ["短裤", 3], ["去海边", 4]] },
+      { "t": "In hot weather, kids run and play in cool shorts.", "zh": "炎热天气里，孩子们穿着凉快的短裤跑跳玩耍。", "g": 3, "cz": [["炎热天气里", 1], ["孩子们", 3], ["穿着", 2], ["凉快的", 8], ["短裤", 9], ["跑跳玩耍", 4]] }
+    ] },
+  { "word": "jacket", "zh": "夹克衫", "syllables": ["jack", "et"], "tones": [3, 5], "lv": 1,
+    "sents": [
+      { "t": "My jacket has a zipper.", "zh": "我的夹克衫有拉链。", "g": 1, "cz": [["我的", 0], ["夹克衫", 1], ["有", 2], ["拉链", 4]] },
+      { "t": "Take your jacket; it is cold outside.", "zh": "带上你的夹克衫，外面很冷。", "g": 2, "cz": [["带上", 0], ["你的", 1], ["夹克衫", 2], ["外面", 6], ["很冷", 5]] },
+      { "t": "He keeps his keys in the pocket of his jacket.", "zh": "他把钥匙放在夹克衫的口袋里。", "g": 3, "cz": [["他把钥匙", 3], ["放在", 1], ["夹克衫的", 9], ["口袋里", 6]] }
+    ] },
+  { "word": "shirt", "zh": "衬衫", "syllables": ["shirt"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "Your shirt is white.", "zh": "你的衬衫是白色的。", "g": 1, "cz": [["你的", 0], ["衬衫", 1], ["是白色的", 3]] },
+      { "t": "He ironed his shirt this morning.", "zh": "他今天早上熨了衬衫。", "g": 2, "cz": [["他", 0], ["今天早上", 4], ["熨了", 1], ["衬衫", 3]] },
+      { "t": "The team wears a red shirt for every big game.", "zh": "球队每场大赛都穿红色衬衫。", "g": 3, "cz": [["球队", 1], ["每场大赛", 7], ["都穿", 2], ["红色", 4], ["衬衫", 5]] }
+    ] },
+  { "word": "whose", "zh": "谁的", "syllables": ["whose"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "Whose bag is this?", "zh": "这是谁的包？", "g": 1, "cz": [["这是", 2], ["谁的", 0], ["包", 1]] },
+      { "t": "Whose shoes are by the door?", "zh": "门边的鞋子是谁的？", "g": 2, "cz": [["门边的", 4], ["鞋子", 1], ["是谁的", 0]] },
+      { "t": "Whose umbrella is this in the corner of the classroom?", "zh": "教室角落里的这把伞是谁的？", "g": 3, "cz": [["教室角落里的", 8], ["这把伞", 1], ["是谁的", 0]] }
+    ] },
+  { "word": "mine", "zh": "我的", "syllables": ["mine"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "This seat is mine.", "zh": "这个座位是我的。", "g": 1, "cz": [["这个座位", 1], ["是我的", 3]] },
+      { "t": "The red ball on the floor is mine.", "zh": "地上那个红球是我的。", "g": 2, "cz": [["地上那个", 5], ["红球", 1], ["是我的", 7]] },
+      { "t": "You take the blue cup, because the green one is mine.", "zh": "你拿蓝杯子，因为绿的那个是我的。", "g": 3, "cz": [["你拿", 0], ["蓝杯子", 3], ["因为", 5], ["绿的那个", 7], ["是我的", 10]] }
+    ] },
+  { "word": "pack", "zh": "收拾", "syllables": ["pack"], "tones": [3], "lv": 1,
+    "sents": [
+      { "t": "Pack your bag now.", "zh": "现在收拾你的书包。", "g": 1, "cz": [["现在", 3], ["收拾", 0], ["你的", 1], ["书包", 2]] },
+      { "t": "We pack our bags before the trip.", "zh": "旅行前我们收拾好行李。", "g": 2, "cz": [["旅行前", 6], ["我们", 0], ["收拾好", 1], ["行李", 3]] },
+      { "t": "Mom helps me pack my big suitcase for grandma's house.", "zh": "妈妈帮我收拾去奶奶家的大行李箱。", "g": 3, "cz": [["妈妈", 0], ["帮我", 1], ["收拾", 3], ["去奶奶家的", 7], ["大行李箱", 6]] }
+    ] },
+  { "word": "wait", "zh": "等待", "syllables": ["wait"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "Please wait for me.", "zh": "请等我。", "g": 1, "cz": [["请", 0], ["等我", 1]] },
+      { "t": "We wait for the bus every morning.", "zh": "我们每天早上等公交车。", "g": 2, "cz": [["我们", 0], ["每天早上", 5], ["等", 1], ["公交车", 4]] },
+      { "t": "You must wait until the light turns green before crossing.", "zh": "过马路前你必须等到绿灯亮。", "g": 3, "cz": [["过马路前", 9], ["你必须", 0], ["等到", 2], ["绿灯亮", 7]] }
+    ] },
+  { "word": "glove", "zh": "手套", "syllables": ["glove"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "I lost one glove.", "zh": "我丢了一只手套。", "g": 1, "cz": [["我", 0], ["丢了", 1], ["一只", 2], ["手套", 3]] },
+      { "t": "Wear gloves when you make a snowman.", "zh": "堆雪人时戴上手套。", "g": 2, "cz": [["堆雪人时", 6], ["戴上", 0], ["手套", 1]] },
+      { "t": "These thick gloves keep my hands warm on the icy walk.", "zh": "走在结冰的路上，这副厚手套让我的手很暖。", "g": 3, "cz": [["走在", 10], ["结冰的路上", 9], ["这副", 0], ["厚手套", 2], ["让我的手", 4], ["很暖", 6]] }
+    ] },
+  { "word": "scarf", "zh": "围巾", "syllables": ["scarf"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "Her scarf is long.", "zh": "她的围巾很长。", "g": 1, "cz": [["她的", 0], ["围巾", 1], ["很长", 3]] },
+      { "t": "Wrap the scarf around your neck.", "zh": "把围巾围在你的脖子上。", "g": 2, "cz": [["把围巾", 2], ["围在", 0], ["你的", 4], ["脖子上", 5]] },
+      { "t": "A warm scarf and gloves make winter walks much nicer.", "zh": "暖和的围巾和手套让冬天散步舒服多了。", "g": 3, "cz": [["暖和的", 1], ["围巾", 2], ["和", 3], ["手套", 4], ["让", 5], ["冬天", 6], ["散步", 7], ["舒服多了", 9]] }
+    ] },
+  { "word": "umbrella", "zh": "伞", "syllables": ["um", "brel", "la"], "tones": [3, 5, 2], "lv": 1,
+    "sents": [
+      { "t": "Please take your umbrella.", "zh": "请带上你的伞。", "g": 1, "cz": [["请", 0], ["带上", 1], ["你的", 2], ["伞", 3]] },
+      { "t": "Open the umbrella before it rains.", "zh": "下雨前把伞撑开。", "g": 2, "cz": [["下雨前", 4], ["把伞", 2], ["撑开", 0]] },
+      { "t": "On rainy days, everyone walks to school with an umbrella.", "zh": "下雨天，大家都撑着伞走去学校。", "g": 3, "cz": [["下雨天", 1], ["大家都", 3], ["撑着伞", 9], ["走去学校", 5]] }
+    ] },
+  { "word": "sunglasses", "zh": "太阳镜", "syllables": ["sun", "glass", "es"], "tones": [3, 5, 2], "lv": 1,
+    "sents": [
+      { "t": "My sunglasses are black.", "zh": "我的太阳镜是黑色的。", "g": 1, "cz": [["我的", 0], ["太阳镜", 1], ["是黑色的", 3]] },
+      { "t": "Wear your sunglasses at the beach in summer.", "zh": "夏天在海边要戴你的太阳镜。", "g": 2, "cz": [["夏天", 6], ["在海边", 3], ["要戴", 0], ["你的", 1], ["太阳镜", 2]] },
+      { "t": "Dad puts on sunglasses when he drives on sunny days.", "zh": "晴天开车时爸爸会戴上太阳镜。", "g": 3, "cz": [["晴天", 7], ["开车时", 5], ["爸爸", 0], ["会戴上", 1], ["太阳镜", 3]] }
+    ] },
+  { "word": "pretty", "zh": "漂亮的", "syllables": ["pret", "ty"], "tones": [3, 5], "lv": 1,
+    "sents": [
+      { "t": "The flower is pretty.", "zh": "这朵花很漂亮。", "g": 1, "cz": [["这朵花", 1], ["很漂亮", 3]] },
+      { "t": "What a pretty bird in the tree!", "zh": "树上那只鸟真漂亮！", "g": 2, "cz": [["树上", 5], ["那只鸟", 3], ["真漂亮", 2]] },
+      { "t": "My aunt wears a pretty dress to the party tonight.", "zh": "今晚姑姑穿一条漂亮的连衣裙去聚会。", "g": 3, "cz": [["今晚", 8], ["姑姑", 1], ["穿", 2], ["一条", 3], ["漂亮的", 4], ["连衣裙", 5], ["去聚会", 6]] }
+    ] },
+  { "word": "expensive", "zh": "贵的", "syllables": ["ex", "pen", "sive"], "tones": [3, 5, 2], "lv": 1,
+    "sents": [
+      { "t": "That toy is expensive.", "zh": "那个玩具很贵。", "g": 1, "cz": [["那个玩具", 1], ["很贵", 3]] },
+      { "t": "This bag is too expensive for me.", "zh": "这个包对我来说太贵了。", "g": 2, "cz": [["这个包", 1], ["对我来说", 6], ["太贵了", 4]] },
+      { "t": "Diamond rings are expensive, so he saved money for a year.", "zh": "钻戒很贵，所以他攒了一年的钱。", "g": 3, "cz": [["钻戒", 1], ["很贵", 3], ["所以他", 5], ["攒了", 6], ["一年的钱", 8]] }
+    ] },
+  { "word": "cheap", "zh": "便宜的", "syllables": ["cheap"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "These apples are cheap.", "zh": "这些苹果很便宜。", "g": 1, "cz": [["这些", 0], ["苹果", 1], ["很便宜", 3]] },
+      { "t": "I found cheap tickets for the train.", "zh": "我找到了便宜的火车票。", "g": 2, "cz": [["我找到了", 1], ["便宜的", 2], ["火车票", 6]] },
+      { "t": "The store sells cheap but useful school things near my home.", "zh": "我家附近的店卖便宜又实用的学习用品。", "g": 3, "cz": [["我家附近的", 9], ["店", 1], ["卖", 2], ["便宜", 3], ["又实用的", 5], ["学习用品", 7]] }
+    ] },
+  { "word": "nice", "zh": "好的", "syllables": ["nice"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "You look nice today.", "zh": "你今天真好看。", "g": 1, "cz": [["你", 0], ["今天", 3], ["真好看", 2]] },
+      { "t": "She is nice to all her classmates.", "zh": "她对所有同学都很好。", "g": 2, "cz": [["她", 0], ["对所有", 3], ["同学", 6], ["都很好", 2]] },
+      { "t": "It was nice of Tom to share his lunch with me.", "zh": "汤姆把午餐分给我，人真好。", "g": 3, "cz": [["汤姆", 4], ["把午餐", 8], ["分给我", 10], ["人真好", 2]] }
+    ] },
+  { "word": "too", "zh": "太", "syllables": ["too"], "tones": [3], "lv": 1,
+    "sents": [
+      { "t": "The box is too heavy.", "zh": "这个箱子太重了。", "g": 1, "cz": [["这个箱子", 1], ["太重了", 3]] },
+      { "t": "This soup is too hot to drink.", "zh": "这汤太烫，没法喝。", "g": 2, "cz": [["这汤", 1], ["太烫", 3], ["没法喝", 6]] },
+      { "t": "The shirt is too small for my big brother now.", "zh": "这件衬衫对哥哥来说现在太小了。", "g": 3, "cz": [["这件衬衫", 1], ["对哥哥来说", 7], ["现在太小了", 3]] }
+    ] },
+  { "word": "just", "zh": "正好", "syllables": ["just"], "tones": [3], "lv": 1,
+    "sents": [
+      { "t": "I just finished my homework.", "zh": "我刚写完作业。", "g": 1, "cz": [["我", 0], ["刚写完", 1], ["作业", 4]] },
+      { "t": "She just left, so run and catch her.", "zh": "她刚走，快跑去追上她。", "g": 2, "cz": [["她", 0], ["刚走", 1], ["快跑去", 4], ["追上她", 6]] },
+      { "t": "We just moved to this town, so everything feels new.", "zh": "我们刚搬来这个镇，所以一切都很新鲜。", "g": 3, "cz": [["我们", 0], ["刚搬来", 1], ["这个镇", 5], ["所以", 6], ["一切", 7], ["都很新鲜", 9]] }
+    ] },
+  { "word": "eighty", "zh": "八十", "syllables": ["eigh", "ty"], "tones": [2, 5], "lv": 1,
+    "sents": [
+      { "t": "My grandpa is eighty.", "zh": "我爷爷八十岁了。", "g": 1, "cz": [["我爷爷", 1], ["八十岁了", 3]] },
+      { "t": "The new book has eighty pages of animals.", "zh": "新书有八十页动物图案。", "g": 2, "cz": [["新书", 1], ["有", 3], ["八十页", 4], ["动物图案", 7]] },
+      { "t": "About eighty students joined our school sports day this year.", "zh": "今年大约八十名学生参加了学校运动会。", "g": 3, "cz": [["今年", 8], ["大约", 0], ["八十名", 1], ["学生", 2], ["参加了", 3], ["学校运动会", 6]] }
+    ] },
+  { "word": "dollar", "zh": "美元", "syllables": ["dol", "lar"], "tones": [3, 5], "lv": 1,
+    "sents": [
+      { "t": "This pen costs one dollar.", "zh": "这支笔一美元。", "g": 1, "cz": [["这支笔", 1], ["一美元", 4]] },
+      { "t": "I saved five dollars in my piggy bank.", "zh": "我存钱罐里存了五美元。", "g": 2, "cz": [["我", 0], ["存钱罐里", 5], ["存了", 1], ["五美元", 3]] },
+      { "t": "The comic book costs three dollars at the small shop.", "zh": "这家小店的漫画书卖三美元。", "g": 3, "cz": [["这家小店", 9], ["漫画书", 2], ["卖", 3], ["三美元", 5]] }
+    ] },
+  { "word": "sale", "zh": "特价销售", "syllables": ["sale"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "The store has a sale.", "zh": "商店在特价销售。", "g": 1, "cz": [["商店", 1], ["在特价销售", 4]] },
+      { "t": "These shoes are on sale this week.", "zh": "这些鞋本周特价销售。", "g": 2, "cz": [["这些鞋", 1], ["本周", 5], ["特价销售", 4]] },
+      { "t": "Mom bought three shirts because they were on sale yesterday.", "zh": "因为昨天特价，妈妈买了三件衬衫。", "g": 3, "cz": [["因为", 4], ["昨天", 9], ["特价", 8], ["妈妈", 0], ["买了", 1], ["三件衬衫", 3]] }
+    ] },
+  { "word": "more", "zh": "更多的", "syllables": ["more"], "tones": [3], "lv": 1,
+    "sents": [
+      { "t": "Can I have more rice?", "zh": "我能再要些米饭吗？", "g": 1, "cz": [["我", 1], ["再要些", 3], ["米饭", 4]] },
+      { "t": "Please add more water to the soup.", "zh": "请往汤里再加点水。", "g": 2, "cz": [["请", 0], ["往汤里", 6], ["再加点", 2], ["水", 3]] },
+      { "t": "The story was so good that we wanted more chapters.", "zh": "故事太好听了，我们还想读更多章节。", "g": 3, "cz": [["故事", 1], ["太好听了", 4], ["我们", 6], ["还想读", 7], ["更多章节", 8]] }
+    ] }
+]

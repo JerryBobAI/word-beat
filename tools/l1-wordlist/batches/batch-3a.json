@@ -1,0 +1,152 @@
+[
+  { "word": "warm", "zh": "温暖的", "syllables": ["warm"], "tones": [3], "lv": 1,
+    "sents": [
+      { "t": "The soup is warm.", "zh": "汤是温的。", "g": 1, "cz": [["汤", 1], ["是温的", 3]] },
+      { "t": "Wear a warm coat on cold days.", "zh": "冷天要穿暖和的外套。", "g": 2, "cz": [["冷天", 5], ["要穿", 0], ["暖和的", 2], ["外套", 3]] },
+      { "t": "The cat sleeps in a warm spot by the window.", "zh": "猫睡在窗边温暖的地方。", "g": 3, "cz": [["猫", 0], ["睡在", 1], ["窗边", 7], ["温暖的", 2], ["地方", 5]] }
+    ] },
+  { "word": "sunny", "zh": "晴朗的", "syllables": ["sun", "ny"], "tones": [3, 5], "lv": 1,
+    "sents": [
+      { "t": "It is sunny today.", "zh": "今天天气晴朗。", "g": 1, "cz": [["今天", 3], ["天气晴朗", 2]] },
+      { "t": "Let us play outside on this sunny day.", "zh": "这么晴朗的天我们去外面玩吧。", "g": 2, "cz": [["这么晴朗的天", 6], ["我们", 1], ["去外面玩", 2], ["吧", 7]] },
+      { "t": "The sunny weather makes everyone happy at the beach today.", "zh": "今天晴朗的天气让沙滩上每个人都很开心。", "g": 3, "cz": [["今天", 9], ["晴朗的天气", 1], ["让沙滩上", 8], ["每个人", 3], ["都很开心", 4]] }
+    ] },
+  { "word": "windy", "zh": "多风的", "syllables": ["win", "dy"], "tones": [3, 5], "lv": 1,
+    "sents": [
+      { "t": "It is windy outside.", "zh": "外面风很大。", "g": 1, "cz": [["外面", 3], ["风很大", 2]] },
+      { "t": "Hold your hat on windy days.", "zh": "刮风的日子要按住帽子。", "g": 2, "cz": [["刮风的日子", 4], ["要按住", 0], ["帽子", 2]] },
+      { "t": "The kite flies very high because it is windy today.", "zh": "因为今天风大，风筝飞得很高。", "g": 3, "cz": [["因为", 5], ["今天", 9], ["风大", 8], ["风筝", 0], ["飞得很高", 3]] }
+    ] },
+  { "word": "cloudy", "zh": "多云的", "syllables": ["cloud", "y"], "tones": [2, 5], "lv": 1,
+    "sents": [
+      { "t": "The sky is cloudy.", "zh": "天空多云。", "g": 1, "cz": [["天空", 1], ["多云", 3]] },
+      { "t": "It looks cloudy, so take an umbrella.", "zh": "天看起来多云，带把伞吧。", "g": 2, "cz": [["天", 0], ["看起来多云", 2], ["带把伞", 4], ["吧", 6]] },
+      { "t": "We cannot see the stars because the sky is cloudy tonight.", "zh": "因为今晚天空多云，我们看不见星星。", "g": 3, "cz": [["因为", 7], ["今晚", 9], ["天空", 8], ["多云", 10], ["我们", 0], ["看不见", 3], ["星星", 4]] }
+    ] },
+  { "word": "snowy", "zh": "下雪的", "syllables": ["snow", "y"], "tones": [2, 5], "lv": 1,
+    "sents": [
+      { "t": "It is snowy today.", "zh": "今天下雪了。", "g": 1, "cz": [["今天", 3], ["下雪了", 2]] },
+      { "t": "The children play in the snowy yard.", "zh": "孩子们在下雪的院子里玩。", "g": 2, "cz": [["孩子们", 1], ["在下雪的", 5], ["院子里", 6], ["玩", 2]] },
+      { "t": "On snowy mornings, the whole world turns white and quiet.", "zh": "下雪的早晨，整个世界变得洁白又安静。", "g": 3, "cz": [["下雪的", 1], ["早晨", 2], ["整个", 4], ["世界", 5], ["变得", 6], ["洁白", 7], ["又", 8], ["安静", 9]] }
+    ] },
+  { "word": "rainy", "zh": "下雨的", "syllables": ["rain", "y"], "tones": [2, 5], "lv": 1,
+    "sents": [
+      { "t": "It is a rainy day.", "zh": "今天是雨天。", "g": 1, "cz": [["今天", 1], ["是雨天", 3]] },
+      { "t": "Take your boots on rainy days.", "zh": "下雨天要穿你的雨靴。", "g": 2, "cz": [["下雨天", 4], ["要穿", 0], ["你的", 1], ["雨靴", 2]] },
+      { "t": "We stay inside and read funny books on rainy afternoons.", "zh": "下雨的下午我们待在家里读有趣的书。", "g": 3, "cz": [["下雨的下午", 8], ["我们", 0], ["待在家里", 1], ["读有趣的书", 5]] }
+    ] },
+  { "word": "outside", "zh": "在户外", "syllables": ["out", "side"], "tones": [3, 5], "lv": 1,
+    "sents": [
+      { "t": "Let us go outside.", "zh": "我们去外面吧。", "g": 1, "cz": [["我们", 1], ["去外面吧", 3]] },
+      { "t": "The dog waits for a walk outside the door.", "zh": "狗在门外等着散步。", "g": 2, "cz": [["狗", 0], ["在门外", 6], ["等着", 1], ["散步", 8]] },
+      { "t": "After dinner, the family likes to sit outside and watch the sunset.", "zh": "晚饭后，一家人喜欢坐在户外看日落。", "g": 3, "cz": [["晚饭后", 1], ["一家人", 3], ["喜欢", 4], ["坐在户外", 7], ["看日落", 11]] }
+    ] },
+  { "word": "degree", "zh": "度", "syllables": ["de", "gree"], "tones": [3, 5], "lv": 1,
+    "sents": [
+      { "t": "It is thirty degrees today.", "zh": "今天是三十度。", "g": 1, "cz": [["今天", 1], ["是三十度", 3]] },
+      { "t": "Water freezes at zero degrees in winter.", "zh": "冬天水在零度结冰。", "g": 2, "cz": [["冬天", 6], ["水", 0], ["在零度", 4], ["结冰", 1]] },
+      { "t": "The temperature dropped twenty degrees, so we wore heavy jackets.", "zh": "气温下降了二十度，所以我们穿上厚夹克。", "g": 3, "cz": [["气温", 0], ["下降了", 1], ["二十度", 3], ["所以", 4], ["我们", 5], ["穿上", 6], ["厚夹克", 8]] }
+    ] },
+  { "word": "world", "zh": "世界", "syllables": ["world"], "tones": [3], "lv": 1,
+    "sents": [
+      { "t": "The world is big.", "zh": "世界很大。", "g": 1, "cz": [["世界", 1], ["很大", 3]] },
+      { "t": "There are many countries in the world.", "zh": "世界上有许多国家。", "g": 2, "cz": [["世界上", 6], ["有", 0], ["许多", 2], ["国家", 3]] },
+      { "t": "People all over the world love good music and old stories.", "zh": "全世界的人都喜爱好听的音乐和古老的故事。", "g": 3, "cz": [["全世界的人", 4], ["都", 1], ["喜爱", 5], ["好听的音乐", 7], ["和", 8], ["古老的", 9], ["故事", 10]] }
+    ] },
+  { "word": "fly", "zh": "放（风筝）", "syllables": ["fly"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "Let us fly a kite.", "zh": "我们去放风筝吧。", "g": 1, "cz": [["我们", 1], ["去放风筝吧", 2]] },
+      { "t": "Birds fly south when winter comes.", "zh": "冬天来时鸟飞去南方。", "g": 2, "cz": [["冬天", 4], ["来时", 5], ["鸟", 0], ["飞去", 1], ["南方", 3]] },
+      { "t": "On windy afternoons, we fly our kite in the big park.", "zh": "起风的下午，我们在大公园放风筝。", "g": 3, "cz": [["起风的下午", 1], ["我们", 4], ["在", 5], ["大公园", 6], ["放风筝", 3]] }
+    ] },
+  { "word": "love", "zh": "爱", "syllables": ["love"], "tones": [3], "lv": 1,
+    "sents": [
+      { "t": "I love my family.", "zh": "我爱我的家人。", "g": 1, "cz": [["我", 0], ["爱", 1], ["我的家人", 2]] },
+      { "t": "Grandma loves to tell us stories.", "zh": "奶奶喜欢给我们讲故事。", "g": 2, "cz": [["奶奶", 0], ["喜欢", 1], ["给我们", 2], ["讲故事", 4]] },
+      { "t": "The little girl loves her dog more than any toy.", "zh": "小女孩爱她的狗胜过任何玩具。", "g": 3, "cz": [["小女孩", 0], ["爱", 3], ["她的狗", 4], ["胜过", 6], ["任何", 7], ["玩具", 8]] }
+    ] },
+  { "word": "tomato", "zh": "西红柿", "syllables": ["to", "ma", "to"], "tones": [3, 5, 3], "lv": 1,
+    "sents": [
+      { "t": "This tomato is red.", "zh": "这个西红柿是红的。", "g": 1, "cz": [["这个西红柿", 1], ["是红的", 3]] },
+      { "t": "We add tomato to the salad.", "zh": "我们把西红柿加进沙拉。", "g": 2, "cz": [["我们", 0], ["把西红柿", 2], ["加进", 1], ["沙拉", 5]] },
+      { "t": "Mom cuts a ripe tomato for my sandwich at lunch.", "zh": "午饭时妈妈切了一个熟西红柿放到我的三明治里。", "g": 3, "cz": [["午饭时", 9], ["妈妈", 0], ["切了", 1], ["一个", 2], ["熟西红柿", 3], ["放到", 4], ["我的", 5], ["三明治", 7], ["里", 8]] }
+    ] },
+  { "word": "potato", "zh": "马铃薯", "syllables": ["po", "ta", "to"], "tones": [3, 5, 3], "lv": 1,
+    "sents": [
+      { "t": "The potato is big.", "zh": "这个马铃薯很大。", "g": 1, "cz": [["这个马铃薯", 1], ["很大", 3]] },
+      { "t": "We grow potatoes in the garden.", "zh": "我们在园子里种马铃薯。", "g": 2, "cz": [["我们", 0], ["在园子里", 4], ["种", 1], ["马铃薯", 2]] },
+      { "t": "Dad bakes golden potatoes with cheese for dinner every Friday night.", "zh": "爸爸每周五晚上烤金黄的奶酪马铃薯当晚餐。", "g": 3, "cz": [["爸爸", 0], ["每周五晚上", 9], ["烤", 1], ["金黄的", 2], ["奶酪马铃薯", 3], ["当晚餐", 7]] }
+    ] },
+  { "word": "carrot", "zh": "胡萝卜", "syllables": ["car", "rot"], "tones": [3, 5], "lv": 1,
+    "sents": [
+      { "t": "The rabbit eats a carrot.", "zh": "兔子吃胡萝卜。", "g": 1, "cz": [["兔子", 1], ["吃", 2], ["胡萝卜", 4]] },
+      { "t": "Carrots are good for your eyes.", "zh": "胡萝卜对你的眼睛有好处。", "g": 2, "cz": [["胡萝卜", 0], ["对", 1], ["你的", 2], ["眼睛", 3], ["有好处", 5]] },
+      { "t": "Bunnies love to munch crunchy orange carrots in the garden.", "zh": "小兔子爱在园子里咯吱咯吱嚼脆脆的橙色胡萝卜。", "g": 3, "cz": [["小兔子", 0], ["爱", 1], ["在园子里", 9], ["嚼", 3], ["脆脆的橙色", 4], ["胡萝卜", 6]] }
+    ] },
+  { "word": "horse", "zh": "马", "syllables": ["horse"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "The horse runs fast.", "zh": "这匹马跑得快。", "g": 1, "cz": [["这匹马", 1], ["跑得快", 3]] },
+      { "t": "We feed the horse fresh grass.", "zh": "我们喂马新鲜的草。", "g": 2, "cz": [["我们", 0], ["喂", 1], ["马", 2], ["新鲜的", 3], ["草", 5]] },
+      { "t": "The brown horse jumps over the tall wooden fence with ease.", "zh": "棕色的马轻松地跳过高高的木栅栏。", "g": 3, "cz": [["棕色的", 1], ["马", 2], ["轻松地", 9], ["跳过", 3], ["高高的", 6], ["木栅栏", 8]] }
+    ] },
+  { "word": "hen", "zh": "母鸡", "syllables": ["hen"], "tones": [3], "lv": 1,
+    "sents": [
+      { "t": "The hen lays eggs.", "zh": "母鸡下蛋。", "g": 1, "cz": [["母鸡", 1], ["下蛋", 2]] },
+      { "t": "A hen walks around the farm yard.", "zh": "一只母鸡在农场院子里走。", "g": 2, "cz": [["一只", 0], ["母鸡", 1], ["在农场院子里", 4], ["走", 6]] },
+      { "t": "Every morning, the noisy hen clucks loudly and asks for breakfast.", "zh": "每天早上，吵闹的母鸡咯咯大声叫着要早餐。", "g": 3, "cz": [["每天早上", 1], ["吵闹的", 3], ["母鸡", 4], ["咯咯", 5], ["大声叫着", 6], ["要早餐", 10]] }
+    ] },
+  { "word": "these", "zh": "这些", "syllables": ["these"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "These are my books.", "zh": "这些是我的书。", "g": 1, "cz": [["这些", 0], ["是我的书", 2]] },
+      { "t": "I like these red apples best.", "zh": "我最喜欢这些红苹果。", "g": 2, "cz": [["我", 0], ["最喜欢", 1], ["这些", 2], ["红苹果", 3]] },
+      { "t": "These little seeds will grow into tall sunflowers this summer.", "zh": "这些小种子今年夏天会长成高高的向日葵。", "g": 3, "cz": [["这些", 0], ["小种子", 1], ["今年夏天", 7], ["会长成", 4], ["高高的", 5], ["向日葵", 6]] }
+    ] },
+  { "word": "yum", "zh": "真好吃", "syllables": ["yum"], "tones": [3], "lv": 1,
+    "sents": [
+      { "t": "Yum! This cake is sweet.", "zh": "好吃！这个蛋糕很甜。", "g": 1, "cz": [["好吃", 0], ["这个蛋糕", 2], ["很甜", 4]] },
+      { "t": "Yum, the noodles smell so good.", "zh": "真香，这面条闻起来太香了。", "g": 2, "cz": [["真香", 0], ["这面条", 2], ["闻起来", 3], ["太香了", 5]] },
+      { "t": "Yum, fresh strawberries with cold cream are my favorite summer treat.", "zh": "好吃，新鲜草莓配冰奶油是我最爱的夏日零食。", "g": 3, "cz": [["好吃", 0], ["新鲜草莓", 1], ["配", 2], ["冰奶油", 5], ["是我最爱的", 8], ["夏日零食", 10]] }
+    ] },
+  { "word": "animal", "zh": "动物", "syllables": ["an", "i", "mal"], "tones": [3, 5, 2], "lv": 1,
+    "sents": [
+      { "t": "A panda is my favorite animal.", "zh": "熊猫是我最喜欢的动物。", "g": 1, "cz": [["熊猫", 1], ["是我最喜欢的", 3], ["动物", 5]] },
+      { "t": "Each animal needs food and water.", "zh": "每种动物都需要食物和水。", "g": 2, "cz": [["每种", 0], ["动物", 1], ["都需要", 2], ["食物", 3], ["和", 4], ["水", 5]] },
+      { "t": "The zoo has a new animal from Australia this month.", "zh": "这个月动物园来了一只来自澳大利亚的新动物。", "g": 3, "cz": [["这个月", 8], ["动物园", 0], ["来了", 1], ["一只", 2], ["来自澳大利亚的", 5], ["新动物", 7]] }
+    ] },
+  { "word": "those", "zh": "那些", "syllables": ["those"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "Those are big cows.", "zh": "那些是大奶牛。", "g": 1, "cz": [["那些", 0], ["是大奶牛", 2]] },
+      { "t": "Look at those stars in the sky.", "zh": "看天上那些星星。", "g": 2, "cz": [["看", 0], ["天上", 6], ["那些", 2], ["星星", 3]] },
+      { "t": "Those tall trees near the river are older than our school.", "zh": "河边那些高树比我们学校还老。", "g": 3, "cz": [["河边", 5], ["那些", 0], ["高树", 1], ["比我们学校", 8], ["还老", 10]] }
+    ] },
+  { "word": "farm", "zh": "农场", "syllables": ["farm"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "The farm has many cows.", "zh": "农场有很多奶牛。", "g": 1, "cz": [["农场", 1], ["有", 2], ["很多", 3], ["奶牛", 4]] },
+      { "t": "We visit Uncle Lee's farm every spring.", "zh": "我们每年春天去看李叔叔的农场。", "g": 2, "cz": [["我们", 0], ["每年春天", 5], ["去看", 1], ["李叔叔的", 2], ["农场", 4]] },
+      { "t": "Early in the morning, the farmer milks the cows on his farm.", "zh": "清晨，农夫在他的农场里挤牛奶。", "g": 3, "cz": [["清晨", 3], ["农夫", 5], ["在他的", 10], ["农场", 11], ["挤牛奶", 7]] }
+    ] },
+  { "word": "goat", "zh": "山羊", "syllables": ["goat"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "The goat eats grass.", "zh": "山羊吃草。", "g": 1, "cz": [["山羊", 1], ["吃草", 2]] },
+      { "t": "A little goat climbs on the rocks.", "zh": "一只小山羊爬上岩石。", "g": 2, "cz": [["一只", 0], ["小山羊", 1], ["爬上", 2], ["岩石", 4]] },
+      { "t": "The hungry goat tries to eat the red scarf on the line.", "zh": "饿山羊想吃晾绳上的红围巾。", "g": 3, "cz": [["饿山羊", 1], ["想吃", 2], ["晾绳上的", 5], ["红围巾", 7]] }
+    ] },
+  { "word": "clothes", "zh": "服装", "syllables": ["clothes"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "Put on your warm clothes.", "zh": "穿上你的暖和衣服。", "g": 1, "cz": [["穿上", 0], ["你的", 2], ["暖和", 3], ["衣服", 4]] },
+      { "t": "Mom washes our clothes on Sundays.", "zh": "妈妈每周日洗我们的衣服。", "g": 2, "cz": [["妈妈", 0], ["每周日", 5], ["洗", 1], ["我们的", 2], ["衣服", 3]] },
+      { "t": "The shop near my school sells cute clothes for children.", "zh": "我学校附近的店卖可爱的童装。", "g": 3, "cz": [["我学校附近的", 0], ["店", 4], ["卖", 5], ["可爱的", 6], ["童装", 7]] }
+    ] },
+  { "word": "pants", "zh": "裤子", "syllables": ["pants"], "tones": [3], "lv": 1,
+    "sents": [
+      { "t": "My pants are blue.", "zh": "我的裤子是蓝色的。", "g": 1, "cz": [["我的", 0], ["裤子", 1], ["是蓝色的", 3]] },
+      { "t": "He wears long pants in winter.", "zh": "他冬天穿长裤。", "g": 2, "cz": [["他", 0], ["冬天", 5], ["穿", 1], ["长裤", 3]] },
+      { "t": "These new pants have four big pockets for rocks and shells.", "zh": "这条新裤子有四个大口袋，能装石头和贝壳。", "g": 3, "cz": [["这条", 0], ["新裤子", 2], ["有四个", 4], ["大口袋", 6], ["能装", 7], ["石头", 8], ["和", 9], ["贝壳", 10]] }
+    ] },
+  { "word": "dress", "zh": "连衣裙", "syllables": ["dress"], "tones": [2], "lv": 1,
+    "sents": [
+      { "t": "Her dress is pink.", "zh": "她的连衣裙是粉色的。", "g": 1, "cz": [["她的", 0], ["连衣裙", 1], ["是粉色的", 3]] },
+      { "t": "The princess wears a shiny dress.", "zh": "公主穿着闪亮的连衣裙。", "g": 2, "cz": [["公主", 1], ["穿着", 2], ["闪亮的", 4], ["连衣裙", 5]] },
+      { "t": "Grandma sewed a flower dress for my sister's birthday this year.", "zh": "今年奶奶为妹妹的生日缝了一条花连衣裙。", "g": 3, "cz": [["今年", 10], ["奶奶", 0], ["为妹妹的生日", 6], ["缝了", 1], ["一条花连衣裙", 4]] }
+    ] }
+]
