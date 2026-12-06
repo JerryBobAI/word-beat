@@ -1,0 +1,122 @@
+[
+  {
+    "word": "delicious",
+    "zh": "美味的",
+    "syllables": ["de", "li", "cious"],
+    "tones": [3, 1, 5],
+    "lv": 1,
+    "sents": [
+      { "t": "The cake is delicious!", "zh": "蛋糕太美味了！", "g": 1, "cz": [["蛋糕", 1], ["太美味了", 3]] },
+      { "t": "Grandma makes delicious dumplings for the new year.", "zh": "奶奶为新年做美味的饺子。", "g": 2, "cz": [["奶奶", 0], ["为新年", 5], ["做美味的饺子", 2]] },
+      { "t": "Everything at the night market smells delicious, from hot noodles to sweet cakes.", "zh": "夜市上每样东西闻起来都美味，从热面条到甜蛋糕。", "g": 3, "cz": [["夜市上每样东西", 2], ["闻起来都美味", 6], ["从热面条到甜蛋糕", 9]] }
+    ]
+  },
+  {
+    "word": "sweet",
+    "zh": "甜的",
+    "syllables": ["sweet"],
+    "tones": [2],
+    "lv": 1,
+    "sents": [
+      { "t": "This mango is so sweet.", "zh": "这个芒果好甜。", "g": 1, "cz": [["这个芒果", 2], ["好甜", 4]] },
+      { "t": "The sweet smell of flowers fills the garden.", "zh": "花儿甜甜的香气飘满花园。", "g": 2, "cz": [["花儿甜甜的香气", 1], ["飘满花园", 5]] },
+      { "t": "Bees fly from flower to flower to make sweet honey for the winter.", "zh": "蜜蜂在花间飞来飞去，为冬天酿甜甜的蜂蜜。", "g": 3, "cz": [["蜜蜂", 1], ["在花间飞来飞去", 3], ["为冬天酿甜甜的蜂蜜", 8]] }
+    ]
+  },
+  {
+    "word": "drink",
+    "zh": "喝",
+    "syllables": ["drink"],
+    "tones": [4],
+    "lv": 1,
+    "sents": [
+      { "t": "Drink some water, please.", "zh": "请喝点水。", "g": 1, "cz": [["请喝点水", 0]] },
+      { "t": "What do you like to drink with lunch?", "zh": "午饭你想喝什么？", "g": 2, "cz": [["午饭", 6], ["你", 2], ["想喝什么", 5]] },
+      { "t": "In winter we drink hot milk before bed to keep warm on cold nights.", "zh": "冬天我们睡前喝热牛奶，在寒冷的夜里保暖。", "g": 3, "cz": [["冬天", 1], ["我们睡前喝热牛奶", 3], ["在寒冷的夜里保暖", 11]] }
+    ]
+  },
+  {
+    "word": "thirsty",
+    "zh": "渴的",
+    "syllables": ["thirst", "y"],
+    "tones": [1, 3],
+    "lv": 1,
+    "sents": [
+      { "t": "The thirsty boy asks for juice.", "zh": "口渴的男孩要果汁。", "g": 1, "cz": [["口渴的男孩", 1], ["要果汁", 3]] },
+      { "t": "After the football game, everyone feels thirsty.", "zh": "足球比赛之后，每个人都觉得渴。", "g": 2, "cz": [["足球比赛之后", 2], ["每个人都觉得渴", 6]] },
+      { "t": "Camels can walk a long way in the sun without feeling thirsty.", "zh": "骆驼能在太阳下走很长的路也不觉得渴。", "g": 3, "cz": [["骆驼", 0], ["能在太阳下走很长的路", 2], ["也不觉得渴", 11]] }
+    ]
+  },
+  {
+    "word": "favourite",
+    "zh": "特别喜欢的",
+    "syllables": ["fa", "vou", "rite"],
+    "tones": [2, 3, 1],
+    "lv": 1,
+    "sents": [
+      { "t": "Blue is my favourite colour.", "zh": "蓝色是我特别喜欢的颜色。", "g": 1, "cz": [["蓝色", 1], ["是我特别喜欢的颜色", 3]] },
+      { "t": "What is your favourite animal in the zoo?", "zh": "动物园里你特别喜欢的动物是什么？", "g": 2, "cz": [["动物园里", 5], ["你特别喜欢的动物", 3], ["是什么", 7]] },
+      { "t": "Saturday is our favourite day because the whole family stays at home together.", "zh": "星期六是我们特别喜欢的日子，因为全家都待在一起。", "g": 3, "cz": [["星期六", 0], ["是我们特别喜欢的日子", 3], ["因为全家都待在一起", 6]] }
+    ]
+  },
+  {
+    "word": "food",
+    "zh": "食物",
+    "syllables": ["food"],
+    "tones": [5],
+    "lv": 1,
+    "sents": [
+      { "t": "The food smells good.", "zh": "食物闻起来很香。", "g": 1, "cz": [["食物", 1], ["闻起来很香", 2]] },
+      { "t": "We bring our own food to the picnic.", "zh": "我们带自己的食物去野餐。", "g": 2, "cz": [["我们", 0], ["带自己的食物", 4], ["去野餐", 5]] },
+      { "t": "Pandas spend most of the day eating their favourite food, green bamboo.", "zh": "熊猫一天大部分时间都在吃它们特别喜欢的食物，绿色的竹子。", "g": 3, "cz": [["熊猫", 0], ["一天大部分时间", 4], ["都在吃它们特别喜欢的食物", 9], ["绿色的竹子", 10]] }
+    ]
+  },
+  {
+    "word": "dear",
+    "zh": "亲爱的",
+    "syllables": ["dear"],
+    "tones": [1],
+    "lv": 1,
+    "sents": [
+      { "t": "Dear Mom, I miss you.", "zh": "亲爱的妈妈，我想你。", "g": 1, "cz": [["亲爱的妈妈", 0], ["我想你", 2]] },
+      { "t": "She wrote a letter to her dear friend.", "zh": "她给亲爱的朋友写了一封信。", "g": 2, "cz": [["她", 0], ["给亲爱的朋友写了一封信", 6]] },
+      { "t": "The teacher smiled and said, my dear children, well done!", "zh": "老师微笑着说，亲爱的孩子们，做得好！", "g": 3, "cz": [["老师", 0], ["微笑着说", 4], ["亲爱的孩子们", 6], ["做得好", 8]] }
+    ]
+  },
+  {
+    "word": "onion",
+    "zh": "洋葱",
+    "syllables": ["on", "ion"],
+    "tones": [2, 1],
+    "lv": 1,
+    "sents": [
+      { "t": "The onion made me cry.", "zh": "洋葱让我流泪了。", "g": 1, "cz": [["洋葱", 1], ["让我流泪了", 2]] },
+      { "t": "Cut the onion into small pieces for the soup.", "zh": "把洋葱切成小块放进汤里。", "g": 2, "cz": [["把洋葱切成小块", 2], ["放进汤里", 6]] },
+      { "t": "Mom fries the onion first, and the whole kitchen smells wonderful.", "zh": "妈妈先炒洋葱，整个厨房都香极了。", "g": 3, "cz": [["妈妈", 0], ["先炒洋葱", 3], ["整个厨房都香极了", 5]] }
+    ]
+  },
+  {
+    "word": "song",
+    "zh": "歌曲",
+    "syllables": ["song"],
+    "tones": [3],
+    "lv": 1,
+    "sents": [
+      { "t": "I like this song.", "zh": "我喜欢这首歌曲。", "g": 1, "cz": [["我", 0], ["喜欢这首歌曲", 3]] },
+      { "t": "The students sing a happy song in music class.", "zh": "学生们在音乐课上唱一首欢快的歌曲。", "g": 2, "cz": [["学生们", 1], ["在音乐课上", 6], ["唱一首欢快的歌曲", 5]] },
+      { "t": "Our teacher teaches us a new song about the four seasons every month.", "zh": "我们老师每个月教我们一首关于四季的新歌曲。", "g": 3, "cz": [["我们老师", 0], ["每个月", 11], ["教我们一首关于四季的新歌曲", 6]] }
+    ]
+  },
+  {
+    "word": "draw",
+    "zh": "画",
+    "syllables": ["draw"],
+    "tones": [4],
+    "lv": 1,
+    "sents": [
+      { "t": "Draw a cat for me.", "zh": "给我画一只猫。", "g": 1, "cz": [["给我画一只猫", 0]] },
+      { "t": "She can draw beautiful flowers with chalk.", "zh": "她能用粉笔画出漂亮的花。", "g": 2, "cz": [["她", 0], ["能用粉笔画出漂亮的花", 2]] },
+      { "t": "In art class we draw our families and put the pictures on the wall.", "zh": "美术课上我们画自己的家人，把画贴在墙上。", "g": 3, "cz": [["美术课上", 1], ["我们画自己的家人", 4], ["把画贴在墙上", 7]] }
+    ]
+  }
+]

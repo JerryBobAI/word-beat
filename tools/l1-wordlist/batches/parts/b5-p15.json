@@ -1,0 +1,14 @@
+[
+{"word":"usually","zh":"通常","syllables":["u","su","al","ly"],"tones":[2,1,3,4],"lv":1,"sents":[
+{"t":"I usually walk to school.","zh":"我通常走路去上学。","g":1,"cz":[["我",0],["通常",1],["走路去上学",2]]},
+{"t":"Dad usually cooks noodles on Friday nights.","zh":"爸爸通常在周五晚上做面条。","g":2,"cz":[["爸爸",0],["通常",1],["在周五晚上",4],["做面条",2]]},
+{"t":"The shop is usually quiet in the morning but busy after four.","zh":"这家店早上通常很安静，但四点后就很忙。","g":3,"cz":[["这家店",1],["早上",6],["通常",3],["很安静",4],["但",8],["四点后就很忙",10]]}]},
+{"word":"late","zh":"晚的","syllables":["late"],"tones":[2],"lv":1,"sents":[
+{"t":"Sorry, I am late.","zh":"对不起，我迟到了。","g":1,"cz":[["对不起",0],["我",1],["迟到了",3]]},
+{"t":"The bus arrives late on rainy days.","zh":"下雨天公交车到得晚。","g":2,"cz":[["下雨天",4],["公交车",1],["到得晚",3]]},
+{"t":"Ben stayed up late reading comics, so he felt sleepy in class.","zh":"本看漫画看到很晚，所以上课时很困。","g":3,"cz":[["本",0],["看漫画",4],["看到很晚",3],["所以",6],["上课时",10],["很困",8]]}]},
+{"word":"why","zh":"为什么","syllables":["why"],"tones":[2],"lv":1,"sents":[
+{"t":"Why is the sky blue?","zh":"天空为什么是蓝色的？","g":1,"cz":[["天空",3],["为什么",0],["是蓝色的",1]]},
+{"t":"Please tell me why you are sad.","zh":"请告诉我你为什么难过。","g":2,"cz":[["请告诉我",2],["你",4],["为什么",3],["难过",5]]},
+{"t":"The teacher asked why we were late, and we told her the truth.","zh":"老师问我们为什么迟到，我们告诉了她实情。","g":3,"cz":[["老师问我们",1],["为什么",3],["迟到",6],["我们",8],["告诉了她实情",9]]}]}
+]

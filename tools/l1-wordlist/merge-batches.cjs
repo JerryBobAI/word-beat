@@ -31,3 +31,12 @@ all.forEach((e, i) => {
 if (errs.length) { console.log(`\nMERGE: ${errs.length} ERRORS\n` + errs.join('\n')); process.exit(1); }
 fs.writeFileSync(path.join(__dirname, 'words-400.json'), JSON.stringify(all, null, 1));
 console.log(`\nMERGED: words-400.json — ${all.length} words, ${all.length * 3} sents, all checks green`);
+
+// append into the game's words.json — idempotent: only words not already present get added
+const game = JSON.parse(fs.readFileSync(path.join(__dirname, '../../words.json'), 'utf8'));
+const have = new Set(game.map(w => w.word));
+const fresh = all.filter(e => !have.has(e.word));
+const dup = all.length - fresh.length;
+game.push(...fresh);
+fs.writeFileSync(path.join(__dirname, '../../words.json'), JSON.stringify(game, null, 1));
+console.log(`words.json: ${game.length - fresh.length} -> ${game.length} (+${fresh.length}${dup ? `, ${dup} already present, skipped` : ''})`);

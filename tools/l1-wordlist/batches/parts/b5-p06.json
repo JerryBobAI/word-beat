@@ -1,0 +1,14 @@
+[
+{"word":"beside","zh":"在旁边","syllables":["be","side"],"tones":[2,4],"lv":1,"sents":[
+{"t":"Come and sit beside me.","zh":"过来坐在我旁边。","g":1,"cz":[["过来",0],["坐在我旁边",3]]},
+{"t":"The cat sleeps beside the warm window.","zh":"猫睡在温暖的窗户旁边。","g":2,"cz":[["猫",1],["睡在",2],["温暖的窗户旁边",3]]},
+{"t":"On the trip, an old man sat beside me and told funny stories.","zh":"旅途中，一位老人坐在我旁边，讲了有趣的故事。","g":3,"cz":[["旅途中",2],["一位老人",3],["坐在我旁边",7],["讲了",9],["有趣的故事",10]]}]},
+{"word":"behind","zh":"在后面","syllables":["be","hind"],"tones":[2,3],"lv":1,"sents":[
+{"t":"The ball is behind you.","zh":"球在你后面。","g":1,"cz":[["球",1],["在你后面",3]]},
+{"t":"A small garden hides behind the old house.","zh":"老房子后面藏着一座小花园。","g":2,"cz":[["老房子后面",4],["藏着",3],["一座小花园",2]]},
+{"t":"Don't worry, the moon goes behind the clouds but it always comes back out.","zh":"别担心，月亮会躲到云后面，但总会再出来。","g":3,"cz":[["别担心",1],["月亮会躲到云后面",5],["但",8],["总会再出来",10]]}]},
+{"word":"there","zh":"有","syllables":["there"],"tones":[3],"lv":1,"sents":[
+{"t":"There is a ball.","zh":"有一个球。","g":1,"cz":[["有",0],["一个球",3]]},
+{"t":"There are five apples on the plate.","zh":"盘子上有五个苹果。","g":2,"cz":[["盘子上",5],["有",0],["五个苹果",3]]},
+{"t":"There is a big tree in the park where children love to play.","zh":"公园里有一棵大树，孩子们都喜欢在那里玩。","g":3,"cz":[["公园里",6],["有一棵大树",0],["孩子们",9],["都喜欢",10],["在那里玩",11]]}]}
+]

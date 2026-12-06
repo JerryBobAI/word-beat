@@ -1,0 +1,14 @@
+[
+{"word":"email","zh":"邮件","syllables":["e","mail"],"tones":[1,3],"lv":1,"sents":[
+{"t":"Check your email now.","zh":"现在查看你的邮件。","g":1,"cz":[["现在",3],["查看",0],["你的邮件",2]]},
+{"t":"Dad writes an email to his teacher.","zh":"爸爸给他的老师写电子邮件。","g":2,"cz":[["爸爸",0],["给他的老师",6],["写",1],["电子邮件",3]]},
+{"t":"You can send me an email if you cannot come to the party.","zh":"如果你不能来参加聚会，可以给我发电子邮件。","g":3,"cz":[["如果",6],["你",7],["不能来参加聚会",11],["可以",1],["给我",3],["发",2],["电子邮件",5]]}]},
+{"word":"at","zh":"在","syllables":["at"],"tones":[2],"lv":1,"sents":[
+{"t":"Meet me at the gate.","zh":"在大门口和我见面。","g":1,"cz":[["在大门口",2],["和我",1],["见面",0]]},
+{"t":"She is waiting for you at the bus stop.","zh":"她正在公交车站等你。","g":2,"cz":[["她",0],["正在",1],["公交车站",5],["等你",4]]},
+{"t":"The children are playing games at home because it is raining outside today.","zh":"因为今天外面正在下雨，孩子们在家里玩游戏。","g":3,"cz":[["因为",7],["今天",12],["外面",11],["正在下雨",10],["孩子们",1],["在家里",5],["玩游戏",3]]}]},
+{"word":"bottle","zh":"瓶子","syllables":["bot","tle"],"tones":[1,4],"lv":1,"sents":[
+{"t":"This bottle is empty.","zh":"这个瓶子空了。","g":1,"cz":[["这个瓶子",1],["空了",2]]},
+{"t":"Please fill the bottle with clean water.","zh":"请把瓶子装满干净的水。","g":2,"cz":[["请",0],["把瓶子",3],["装满",1],["干净的水",5]]},
+{"t":"He drinks two bottles of water every day to stay healthy and strong.","zh":"为了保持健康强壮，他每天喝两瓶水。","g":3,"cz":[["为了保持健康强壮",8],["他",0],["每天",6],["喝",1],["两瓶",3],["水",5]]}]}
+]

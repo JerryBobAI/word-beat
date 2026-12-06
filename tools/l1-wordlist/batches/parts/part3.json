@@ -1,0 +1,122 @@
+[
+  {
+    "word": "saturday",
+    "zh": "星期六",
+    "syllables": ["sat", "ur", "day"],
+    "tones": [3, 1, 4],
+    "lv": 1,
+    "sents": [
+      { "t": "I ride my bike on Saturday.", "zh": "我星期六骑自行车。", "g": 1, "cz": [["我", 0], ["星期六", 5], ["骑自行车", 1]] },
+      { "t": "The swimming pool is free on Saturday morning.", "zh": "游泳池星期六上午免费。", "g": 2, "cz": [["游泳池", 2], ["星期六上午", 6], ["免费", 4]] },
+      { "t": "Last Saturday we flew a kite on the hill until the sun went down.", "zh": "上个星期六我们在山上放风筝，一直放到太阳下山。", "g": 3, "cz": [["上个星期六", 1], ["我们在山上放风筝", 5], ["一直放到太阳下山", 9]] }
+    ]
+  },
+  {
+    "word": "sunday",
+    "zh": "星期日",
+    "syllables": ["sun", "day"],
+    "tones": [1, 4],
+    "lv": 1,
+    "sents": [
+      { "t": "We rest on Sunday.", "zh": "我们星期日休息。", "g": 1, "cz": [["我们", 0], ["星期日", 3], ["休息", 1]] },
+      { "t": "Grandpa cooks a big dinner every Sunday.", "zh": "爷爷每个星期日做一顿丰盛的晚饭。", "g": 2, "cz": [["爷爷", 0], ["每个星期日", 6], ["做一顿丰盛的晚饭", 2]] },
+      { "t": "On Sunday morning the whole family goes to the park and has a picnic.", "zh": "星期日上午全家去公园野餐。", "g": 3, "cz": [["星期日上午", 1], ["全家去公园野餐", 4]] }
+    ]
+  },
+  {
+    "word": "wash",
+    "zh": "洗",
+    "syllables": ["wash"],
+    "tones": [4],
+    "lv": 1,
+    "sents": [
+      { "t": "Wash your hands first.", "zh": "先洗你的手。", "g": 1, "cz": [["先洗你的手", 0]] },
+      { "t": "I wash my face with warm water every morning.", "zh": "我每天早晨用温水洗脸。", "g": 2, "cz": [["我", 0], ["每天早晨", 7], ["用温水洗脸", 1]] },
+      { "t": "After playing in the mud, we washed our shoes in the yard.", "zh": "在泥里玩过之后，我们在院子里洗鞋。", "g": 3, "cz": [["在泥里玩过之后", 0], ["我们", 6], ["在院子里", 9], ["洗鞋", 6]] }
+    ]
+  },
+  {
+    "word": "play",
+    "zh": "玩",
+    "syllables": ["play"],
+    "tones": [3],
+    "lv": 1,
+    "sents": [
+      { "t": "Come out and play.", "zh": "出来玩吧。", "g": 1, "cz": [["出来玩吧", 3]] },
+      { "t": "The children play hide and seek in the garden.", "zh": "孩子们在花园里玩捉迷藏。", "g": 2, "cz": [["孩子们", 1], ["在花园里", 6], ["玩捉迷藏", 2]] },
+      { "t": "On sunny days we play badminton outside and drink juice when we rest.", "zh": "晴天我们在外面打羽毛球，休息时喝果汁。", "g": 3, "cz": [["晴天", 1], ["我们在外面打羽毛球", 4], ["休息时", 10], ["喝果汁", 8]] }
+    ]
+  },
+  {
+    "word": "watch",
+    "zh": "看",
+    "syllables": ["watch"],
+    "tones": [2],
+    "lv": 1,
+    "sents": [
+      { "t": "Let's watch the fish.", "zh": "我们看鱼去吧。", "g": 1, "cz": [["我们看鱼去吧", 1]] },
+      { "t": "We watch the stars from the balcony at night.", "zh": "晚上我们在阳台上看星星。", "g": 2, "cz": [["晚上", 7], ["我们", 0], ["在阳台上", 5], ["看星星", 1]] },
+      { "t": "My little brother likes to watch the trains go by from the bridge.", "zh": "我的小弟弟喜欢在桥上看火车开过去。", "g": 3, "cz": [["我的小弟弟", 2], ["喜欢", 3], ["在桥上看火车开过去", 5]] }
+    ]
+  },
+  {
+    "word": "live",
+    "zh": "住",
+    "syllables": ["live"],
+    "tones": [1],
+    "lv": 1,
+    "sents": [
+      { "t": "Where do you live?", "zh": "你住在哪里？", "g": 1, "cz": [["你", 2], ["住在哪里", 3]] },
+      { "t": "My uncle lives on a farm with many sheep.", "zh": "我叔叔住在有许多羊的农场里。", "g": 2, "cz": [["我叔叔", 0], ["住在", 2], ["有许多羊的农场里", 4]] },
+      { "t": "Swallows live in warm places in winter and fly back to us in spring.", "zh": "燕子冬天住在温暖的地方，春天飞回我们这里。", "g": 3, "cz": [["燕子", 1], ["冬天住在温暖的地方", 6], ["春天飞回我们这里", 12]] }
+    ]
+  },
+  {
+    "word": "do",
+    "zh": "做",
+    "syllables": ["do"],
+    "tones": [5],
+    "lv": 1,
+    "sents": [
+      { "t": "What can I do?", "zh": "我能做什么？", "g": 1, "cz": [["我", 2], ["能做什么", 3]] },
+      { "t": "What do you do on Sunday morning?", "zh": "星期日上午你做什么？", "g": 2, "cz": [["星期日上午", 4], ["你", 2], ["做什么", 3]] },
+      { "t": "At school we do maths in the morning and do art after lunch.", "zh": "在学校我们上午做数学题，午饭后上美术课。", "g": 3, "cz": [["在学校", 1], ["我们", 2], ["上午做数学题", 3], ["午饭后", 11], ["上美术课", 9]] }
+    ]
+  },
+  {
+    "word": "often",
+    "zh": "时常",
+    "syllables": ["of", "ten"],
+    "tones": [2, 4],
+    "lv": 1,
+    "sents": [
+      { "t": "We often swim in summer.", "zh": "夏天我们时常游泳。", "g": 1, "cz": [["夏天", 3], ["我们时常游泳", 1]] },
+      { "t": "My mother often bakes bread on cold days.", "zh": "冷天里我妈妈时常烤面包。", "g": 2, "cz": [["冷天里", 5], ["我妈妈", 0], ["时常烤面包", 2]] },
+      { "t": "Birds often build their nests in that tall tree near the school gate.", "zh": "鸟儿时常在学校门口那棵大树筑巢。", "g": 3, "cz": [["鸟儿", 0], ["时常", 1], ["在学校门口那棵大树筑巢", 5]] }
+    ]
+  },
+  {
+    "word": "park",
+    "zh": "公园",
+    "syllables": ["park"],
+    "tones": [3],
+    "lv": 1,
+    "sents": [
+      { "t": "The park is big.", "zh": "公园很大。", "g": 1, "cz": [["公园", 1], ["很大", 3]] },
+      { "t": "We ride bikes around the lake in the park.", "zh": "我们在公园里绕着湖骑自行车。", "g": 2, "cz": [["我们", 0], ["在公园里", 8], ["绕着湖骑自行车", 4]] },
+      { "t": "A small park near our home is full of flowers in spring.", "zh": "我们家附近的小公园春天开满了花。", "g": 3, "cz": [["我们家附近的", 4], ["小公园", 2], ["春天开满了花", 10]] }
+    ]
+  },
+  {
+    "word": "tired",
+    "zh": "疲倦的",
+    "syllables": ["tired"],
+    "tones": [2],
+    "lv": 1,
+    "sents": [
+      { "t": "The baby is tired.", "zh": "宝宝疲倦了。", "g": 1, "cz": [["宝宝", 2], ["疲倦了", 3]] },
+      { "t": "After the long walk, we all felt tired.", "zh": "走了很长的路之后，我们都觉得疲倦。", "g": 2, "cz": [["走了很长的路之后", 2], ["我们都觉得疲倦", 7]] },
+      { "t": "Climbing the mountain made everyone tired, but the view was wonderful.", "zh": "爬山让每个人都很疲倦，但风景美极了。", "g": 3, "cz": [["爬山", 1], ["让每个人都很疲倦", 5], ["但风景美极了", 7]] }
+    ]
+  }
+]

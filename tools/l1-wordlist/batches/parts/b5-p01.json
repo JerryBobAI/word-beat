@@ -1,0 +1,14 @@
+[
+{"word":"cartoon","zh":"漫画","syllables":["car","toon"],"tones":[2,4],"lv":1,"sents":[
+{"t":"I like this cartoon.","zh":"我喜欢这部漫画。","g":1,"cz":[["我",0],["喜欢",1],["这部漫画",3]]},
+{"t":"The cartoon makes everyone laugh loudly.","zh":"这部漫画让大家大笑。","g":2,"cz":[["这部漫画",1],["让大家",3],["大笑",5]]},
+{"t":"This cartoon tells a story about two friends and their happy school days.","zh":"这部漫画讲了两个朋友和他们快乐校园生活的故事。","g":3,"cz":[["这部漫画",1],["讲了",2],["两个朋友",6],["和",8],["他们快乐校园生活的",9],["故事",4]]}]},
+{"word":"plant","zh":"植物","syllables":["plant"],"tones":[3],"lv":1,"sents":[
+{"t":"This plant needs water.","zh":"这株植物需要水。","g":1,"cz":[["这株植物",1],["需要水",2]]},
+{"t":"Grandma grows a green plant on the balcony.","zh":"奶奶在阳台上种了一株绿植。","g":2,"cz":[["奶奶",0],["在阳台上",5],["种了",1],["一株绿植",4]]},
+{"t":"A small plant can turn sunlight and water into food for itself.","zh":"一株小植物能把阳光和水变成自己的食物。","g":3,"cz":[["一株小植物",2],["能把",3],["阳光",5],["和",6],["水",7],["变成",4],["自己的食物",9]]}]},
+{"word":"next","zh":"下一个","syllables":["next"],"tones":[4],"lv":1,"sents":[
+{"t":"See you next week.","zh":"下周见。","g":1,"cz":[["下周",2],["见",3]]},
+{"t":"The next bus comes in five minutes.","zh":"下一班公交车五分钟后到。","g":2,"cz":[["下一班",1],["公交车",2],["五分钟后到",4]]},
+{"t":"We will visit the museum next Sunday and then have lunch in the park.","zh":"下周日我们要参观博物馆，然后去公园吃午饭。","g":3,"cz":[["下周日",5],["我们",0],["要参观",2],["博物馆",4],["然后",8],["去公园",12],["吃午饭",9]]}]}
+]

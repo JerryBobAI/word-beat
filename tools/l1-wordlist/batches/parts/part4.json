@@ -1,0 +1,122 @@
+[
+  {
+    "word": "sport",
+    "zh": "体育运动",
+    "syllables": ["sport"],
+    "tones": [4],
+    "lv": 1,
+    "sents": [
+      { "t": "Running is my favourite sport.", "zh": "跑步是我最喜欢的运动。", "g": 1, "cz": [["跑步", 1], ["是我最喜欢的运动", 4]] },
+      { "t": "Table tennis is a popular sport in China.", "zh": "乒乓球在中国是一项流行的体育运动。", "g": 2, "cz": [["乒乓球", 2], ["在中国是一项流行的体育运动", 5]] },
+      { "t": "Doing sport every week keeps your body strong and helps you sleep well.", "zh": "每周做运动能让身体强壮，还能帮你睡得好。", "g": 3, "cz": [["每周做运动", 1], ["能让身体强壮", 4], ["还能帮你睡得好", 8]] }
+    ]
+  },
+  {
+    "word": "should",
+    "zh": "应该",
+    "syllables": ["should"],
+    "tones": [2],
+    "lv": 1,
+    "sents": [
+      { "t": "You should say sorry.", "zh": "你应该说对不起。", "g": 1, "cz": [["你", 0], ["应该说对不起", 1]] },
+      { "t": "We should wash our hands before every meal.", "zh": "我们应该每次饭前洗手。", "g": 2, "cz": [["我们", 0], ["应该", 1], ["每次饭前洗手", 4]] },
+      { "t": "You should drink more water when the weather is hot and you play outside.", "zh": "天气热又在户外玩的时候，你应该多喝水。", "g": 3, "cz": [["天气热又在户外玩的时候", 5], ["你", 11], ["应该多喝水", 1]] }
+    ]
+  },
+  {
+    "word": "every",
+    "zh": "每一个",
+    "syllables": ["ev", "ery"],
+    "tones": [1, 3],
+    "lv": 1,
+    "sents": [
+      { "t": "I water the flowers every day.", "zh": "我每天给花浇水。", "g": 1, "cz": [["我", 0], ["每天给花浇水", 4]] },
+      { "t": "Every student in our class has a green bag.", "zh": "我们班每一个学生都有一个绿色的书包。", "g": 2, "cz": [["我们班", 2], ["每一个学生", 0], ["都有一个绿色的书包", 5]] },
+      { "t": "The zoo keeper feeds every animal at a different time of the day.", "zh": "动物园饲养员在一天中不同的时间喂养每一个动物。", "g": 3, "cz": [["动物园饲养员", 2], ["在一天中不同的时间", 6], ["喂养", 3], ["每一个动物", 4]] }
+    ]
+  },
+  {
+    "word": "day",
+    "zh": "一天",
+    "syllables": ["day"],
+    "tones": [2],
+    "lv": 1,
+    "sents": [
+      { "t": "Have a nice day!", "zh": "祝你今天愉快！", "g": 1, "cz": [["祝你今天愉快", 3]] },
+      { "t": "The sun shines almost every day in summer.", "zh": "夏天几乎每一天都有阳光。", "g": 2, "cz": [["夏天", 7], ["几乎每一天都有阳光", 5]] },
+      { "t": "The day the first snow fell, all the children ran outside.", "zh": "下第一场雪的那一天，所有孩子都跑到外面。", "g": 3, "cz": [["下第一场雪的那一天", 1], ["所有孩子都跑到外面", 8]] }
+    ]
+  },
+  {
+    "word": "schedule",
+    "zh": "时间表",
+    "syllables": ["sched", "ule"],
+    "tones": [2, 1],
+    "lv": 1,
+    "sents": [
+      { "t": "Check the schedule, please.", "zh": "请看一下时间表。", "g": 1, "cz": [["请看一下时间表", 2]] },
+      { "t": "Our class schedule is on the wall.", "zh": "我们班的时间表贴在墙上。", "g": 2, "cz": [["我们班的时间表", 2], ["贴在墙上", 4]] },
+      { "t": "The train schedule shows that the next train leaves at half past nine.", "zh": "火车时间表显示下一班车九点半开。", "g": 3, "cz": [["火车时间表", 2], ["显示", 3], ["下一班车九点半开", 5]] }
+    ]
+  },
+  {
+    "word": "sandwich",
+    "zh": "三明治",
+    "syllables": ["sand", "wich"],
+    "tones": [3, 2],
+    "lv": 1,
+    "sents": [
+      { "t": "I made a sandwich.", "zh": "我做了一个三明治。", "g": 1, "cz": [["我", 0], ["做了一个三明治", 3]] },
+      { "t": "She puts cheese and eggs in her sandwich.", "zh": "她在三明治里放了奶酪和鸡蛋。", "g": 2, "cz": [["她", 0], ["在三明治里", 7], ["放了奶酪和鸡蛋", 1]] },
+      { "t": "For the picnic, Dad cuts the big sandwich into eight small pieces for everyone.", "zh": "野餐时爸爸把大三明治切成八小块，分给大家。", "g": 3, "cz": [["野餐时", 1], ["爸爸", 3], ["把大三明治", 7], ["切成八小块", 8], ["分给大家", 12]] }
+    ]
+  },
+  {
+    "word": "salad",
+    "zh": "沙拉",
+    "syllables": ["sal", "ad"],
+    "tones": [4, 2],
+    "lv": 1,
+    "sents": [
+      { "t": "The salad looks fresh.", "zh": "这份沙拉看起来很新鲜。", "g": 1, "cz": [["这份沙拉", 1], ["看起来很新鲜", 2]] },
+      { "t": "We make a fruit salad with apples and bananas.", "zh": "我们用苹果和香蕉做水果沙拉。", "g": 2, "cz": [["我们", 0], ["用苹果和香蕉", 6], ["做水果沙拉", 4]] },
+      { "t": "Grandma grows the tomatoes and cucumbers for her salad in a small garden.", "zh": "奶奶在小菜园里种做沙拉用的西红柿和黄瓜。", "g": 3, "cz": [["奶奶", 0], ["在小菜园里种做沙拉用的西红柿和黄瓜", 8]] }
+    ]
+  },
+  {
+    "word": "tea",
+    "zh": "茶",
+    "syllables": ["tea"],
+    "tones": [3],
+    "lv": 1,
+    "sents": [
+      { "t": "Grandma drinks hot tea.", "zh": "奶奶喝热茶。", "g": 1, "cz": [["奶奶", 0], ["喝热茶", 3]] },
+      { "t": "Would you like a cup of green tea?", "zh": "你想喝一杯绿茶吗？", "g": 2, "cz": [["你", 1], ["想喝一杯绿茶吗", 7]] },
+      { "t": "In the afternoon people sit in the garden and drink tea together.", "zh": "下午人们坐在花园里一起喝茶。", "g": 3, "cz": [["下午", 2], ["人们坐在花园里", 3], ["一起喝茶", 10]] }
+    ]
+  },
+  {
+    "word": "fresh",
+    "zh": "新鲜的",
+    "syllables": ["fresh"],
+    "tones": [1],
+    "lv": 1,
+    "sents": [
+      { "t": "Fresh bread smells so good!", "zh": "新鲜的面包闻起来真香！", "g": 1, "cz": [["新鲜的面包", 0], ["闻起来真香", 3]] },
+      { "t": "Mom buys fresh vegetables at the morning market.", "zh": "妈妈在早市买新鲜的蔬菜。", "g": 2, "cz": [["妈妈", 0], ["在早市", 5], ["买新鲜的蔬菜", 2]] },
+      { "t": "The air near the sea is fresh, so many families go there on holiday.", "zh": "海边的空气很新鲜，所以许多家庭去那里度假。", "g": 3, "cz": [["海边的空气", 2], ["很新鲜", 6], ["所以", 7], ["许多家庭去那里度假", 8]] }
+    ]
+  },
+  {
+    "word": "healthy",
+    "zh": "健康的",
+    "syllables": ["health", "y"],
+    "tones": [2, 4],
+    "lv": 1,
+    "sents": [
+      { "t": "Carrots are healthy food.", "zh": "胡萝卜是健康的食物。", "g": 1, "cz": [["胡萝卜", 0], ["是健康的食物", 2]] },
+      { "t": "Eating an apple a day keeps you healthy.", "zh": "每天吃一个苹果让你保持健康。", "g": 2, "cz": [["每天吃一个苹果", 3], ["让你保持健康", 7]] },
+      { "t": "Sport, sleep and fresh food all help children grow strong and stay healthy.", "zh": "运动、睡眠和新鲜的食物都能帮助孩子长得强壮、保持健康。", "g": 3, "cz": [["运动、睡眠和新鲜的食物", 3], ["都能帮助孩子长得强壮", 5], ["保持健康", 12]] }
+    ]
+  }
+]
