@@ -2831,7 +2831,8 @@ function panelMetrics() {              // short screens squeeze the panel: never
 }
 function panelBox() {
   var m = panelMetrics(), h = m.headH + m.tabH + MAX_TAB_ROWS * m.rowH + m.pad;
-  return { x: W / 2 - PANEL.w / 2, y: H / 2 - h / 2, w: PANEL.w, h: h, m: m };
+  var w = Math.min(PANEL.w, W - 12);   // phones: fill the viewport minus a sliver of backdrop each side — 480 fixed blew past 390pt screens (user call, 2026-12-06)
+  return { x: W / 2 - w / 2, y: H / 2 - h / 2, w: w, h: h, m: m };
 }
 function openSettings() {              // opening mid-play pauses the run; closing hands it back
   if (state === 'play' && !paused) {
