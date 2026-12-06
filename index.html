@@ -1783,7 +1783,7 @@ function update() {
       confettiRain();
       rings.push({ x: W / 2, y: H * 0.35, t: t, rainbow: true });   // sentence chart done: same ring as the word chart
       say(curSent.t, 1);                   // fluent repeat after playing it
-                                           // no sentence float here: the title already shows this exact sentence — a second copy read as clutter and overflowed phones (user call, 2026-12-06)
+      floats.push({ txt: curSent.t, x: W / 2, y: H * 0.35, t: t, col: '#4ecdc4', big: true, life: 2.8 });   // EN only — the zh would repeat the title's subtitle and crowd phones (user call, 2026-12-06)
       after(2800, function () {            // then type the sentence you just played — the echo stage follows it
         if (state !== 'play') return;
         if (settings.typeDrill) startTyping();
