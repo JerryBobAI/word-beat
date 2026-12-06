@@ -1947,7 +1947,7 @@ function draw() {
       if (u) { u.x = hX0; u.w = hWs[hu]; }               // banner slots the flyers home into
       var pop = u && u.popAt ? Math.max(0, 1 - (t - u.popAt) / 0.4) : 0;
       cx.font = '600 ' + (heroFs * (1 + pop * 0.3)) + 'px ' + FONT;
-      if (!(u && u.flying)) {
+      if (!(u && u.flying) && !sentFly) {   // gliding home: the flying sentence IS the title — drawing the hero copy too would double it
         if (u && u.col) {
           var fp = chartFadeAt > 0 ? Math.min(1, Math.max(0, (t - chartFadeAt - hu * 0.07) / 0.35)) : 0;   // the fade sweeps left-to-right, a wave not a switch
           var wob = fp > 0 && fp < 1 ? Math.sin(fp * Math.PI) * -7 : 0;   // each letter lifts as the wave passes through it
@@ -1961,7 +1961,8 @@ function draw() {
       }
       hX0 += hWs[hu] + hGap;
     }
-    if (phase !== 'word') {
+    if (sentFly) {                           // gliding home: the flying copy owns the whole title line — neither en nor zh nor the word's zh may echo it
+  } else if (phase !== 'word') {    // same rule for the zh line under it — one sentence on screen, never two
       cx.font = '20px ' + FONT;
       if (czUnits.length) {              // zh drawn per word, each wearing its English word's lane colour live
         var cg = 8, cw0 = [], ctot = -cg;
