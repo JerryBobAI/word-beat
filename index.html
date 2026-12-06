@@ -1027,7 +1027,7 @@ function buildChart(labels, mode, tones) {
 }
 function buildWord(i) {
   if (phase === 'sentence' && curSent)   // the sentence just finished its echo chain — glide its hero copy out instead of a cut
-    heroOut = { t0: now(), en: curSent.t, zh: curSent.zh };
+    heroOut = { t0: now(), en: curSent.t, zh: curSent.zh, lay: layoutSent(curSent.t) };
   var wd = WORDS[i];
   if (wd) {                                          // mark it met: this tier's deck will lead with fresh words next run
     var seen = prog[settings.difficulty] || (prog[settings.difficulty] = []);
@@ -1049,7 +1049,7 @@ function startSentenceIntro() {          // after the word repeat-confirm: read 
   var tones = ws.map(function (_, k) { return (base + k) % PENTA.length; });
   after(1800, function () {
     if (state !== 'play') return;
-    sentFly = { t0: now(), en: curSent.t, zh: curSent.zh, fs0: curSent.t.length > 16 ? 30 : 44 };   // the panel's last frame hands off to this glide
+    sentFly = { t0: now(), en: curSent.t, zh: curSent.zh, lay: layoutSent(curSent.t) };   // the panel's last frame hands off to this glide — same layout, so nothing reflows
     sentIntro = null;
     buildChart(ws, 'sentence', tones);   // then the sentence itself is the chart
   });
@@ -1261,6 +1261,57 @@ function boom() {                      // explosion: low sine drop + muffled noi
 function easeOutBack(p) {              // overshoot past the slot, settle back — the Q in the bounce
   var s = 1.70158;
   return --p * p * ((s + 1) * p + s) + 1;
+}
+function layoutSent(text) {            // the hero title's fit+wrap as a pure function — panel, glider and banner all render THIS layout, so the handoffs never reflow (user call, 2026-12-06)
+  var hy = W < 560 ? 118 : 84;
+  cx.font = '600 34px ' + FONT;
+  var fs = 34, gap = cx.measureText(' ').width, maxW = W - 140, minFs = 22;
+  var toks = text.split(' '), ws = [], tot = -gap;
+  for (var i = 0; i < toks.length; i++) { var w0 = cx.measureText(toks[i]).width; ws.push(w0); tot += w0 + gap; }
+  var rows = 1;
+  if (tot > maxW && tot > 0) {
+    var s = maxW / tot;
+    if (fs * s >= minFs) {             // single row survives: shrink only to the floor
+      fs *= s; gap *= s; tot = 0;
+      for (i = 0; i < ws.length; i++) { ws[i] *= s; tot += ws[i] + gap; }
+    } else {                           // wrap: floor font, rows split at the word break nearest mid-width — same as the banner
+      fs = minFs;
+      gap = cx.measureText(' ').width;
+      ws = []; tot = 0;
+      for (i = 0; i < toks.length; i++) { var w9 = cx.measureText(toks[i]).width; ws.push(w9); tot += w9; }
+      tot += gap * (ws.length - 1);
+      rows = 2;
+    }
+  }
+  var lineH = Math.round(fs * 1.3), ik = fs / 44;
+  var rowX = [W / 2 - tot / 2 + 35 * ik, 0], rowOf = ws.map(function () { return 0; });   // every token gets a row — a sparse [0] would drop tokens 1..n from drawSentLayout
+  if (rows === 2) {
+    var halfT = tot / 2, acc = 0, cur = 0, rw = [0, 0];
+    for (i = 0; i < ws.length; i++) {
+      if (cur === 0 && acc > halfT && i > 0) cur = 1;
+      rowOf[i] = cur;
+      rw[cur] += (rw[cur] > 0 ? gap : 0) + ws[i];
+      acc += ws[i] + gap;
+    }
+    rowX[0] = W / 2 - rw[0] / 2 + 35 * ik;   // row 0 pairs with the icon, row 1 centres plain — the banner's exact rule
+    rowX[1] = W / 2 - rw[1] / 2;
+  }
+  return { fs: fs, gap: gap, ws: ws, toks: toks, rows: rows, rowOf: rowOf, rowX: rowX, lineH: lineH,
+           zhY: rows === 2 ? hy + 2 * lineH + 8 : hy + 42 };
+}
+function drawSentLayout(L, baseY, fs) {  // paint a sentence in its layout: token-per-row centring, optional scale (the glider shrinks rows in flight)
+  var k = fs / L.fs, g = L.gap * k;
+  cx.font = '600 ' + fs + 'px ' + FONT;
+  for (var r = 0; r < L.rows; r++) {
+    var rw = 0, i;
+    for (i = 0; i < L.ws.length; i++) if (L.rowOf[i] === r) rw += (rw > 0 ? g : 0) + L.ws[i] * k;
+    var rx = W / 2 - rw / 2 + (r === 0 ? 35 * (fs / 44) : 0);
+    var uy = baseY + r * Math.round(fs * 1.3);
+    for (i = 0; i < L.ws.length; i++) if (L.rowOf[i] === r) {
+      cx.fillText(L.toks[i], rx + L.ws[i] * k / 2, uy);
+      rx += L.ws[i] * k + g;
+    }
+  }
 }
 function launchFlyers(n) {             // the hit unit's letters spring back to their banner slots
   var r = chartMap[n.idx];
@@ -2191,31 +2242,25 @@ function draw() {
   }
   // sentence intro panel: up while the sentence reads — no empty screen
   if (sentIntro && phase === 'word') {
-    var siFs = sentIntro.t.length > 16 ? 30 : 44;
-    cx.font = '600 ' + siFs + 'px ' + FONT;
-    var siW = cx.measureText(sentIntro.t).width;
-    if (siW > W - 32) siFs = Math.max(14, siFs * (W - 32) / siW);   // narrow screen: shrink to fit, never clip the sentence
+    var siL = sentIntro.lay || (sentIntro.lay = layoutSent(sentIntro.t));   // the panel, the glide and the banner share ONE layout — nothing reflows between them (user call, 2026-12-06)
     cx.fillStyle = 'rgba(255,255,255,0.9)';
-    cx.font = '600 ' + siFs + 'px ' + FONT;
-    cx.fillText(sentIntro.t, W / 2, H * 0.42);      // same line rule as the echo/replay overlays — one sentence, one place
+    drawSentLayout(siL, H * 0.42, siL.fs);          // already the title's final shape: the size and row count it will land in
     cx.fillStyle = 'rgba(255,255,255,0.5)';
     cx.font = '24px ' + FONT;
-    cx.fillText(sentIntro.zh, W / 2, H * 0.50);
+    cx.fillText(sentIntro.zh, W / 2, H * 0.42 + siL.rows * siL.lineH + 26);   // zh clears the wrapped rows
   }
   if (sentFly) {                                   // the read sentence glides up into the hero slot as the drop starts — a handoff, not a cut
     var fp2 = Math.min(1, (t - sentFly.t0) / 0.6);
     if (fp2 >= 1) sentFly = null;
     else {
       var fe = fp2 < 0.5 ? 2 * fp2 * fp2 : 1 - Math.pow(-2 * fp2 + 2, 2) / 2;   // easeInOutQuad: lifts off soft, lands soft
+      var L7 = sentFly.lay;
       cx.fillStyle = 'rgba(255,255,255,0.9)';
-      cx.font = '600 ' + (sentFly.fs0 + (34 - sentFly.fs0) * fe) + 'px ' + FONT;
-      var fw = cx.measureText(sentFly.en).width;
-      var fc = fw > W - 32 ? (W - 32) / fw : 1;    // narrow screen: the glider shrinks too, landing at the same fitted size as the hero
-      cx.font = '600 ' + ((sentFly.fs0 + (34 - sentFly.fs0) * fe) * fc) + 'px ' + FONT;
-      cx.fillText(sentFly.en, W / 2, H * 0.42 + (heroY - H * 0.42) * fe);
+      drawSentLayout(L7, H * 0.42 + (heroY - H * 0.42) * fe, L7.fs);   // rows are final from frame one — only y travels (user call, 2026-12-06)
       cx.fillStyle = 'rgba(255,255,255,0.5)';
+      var z0 = H * 0.42 + L7.rows * L7.lineH + 26;
       cx.font = '600 ' + (24 + (20 - 24) * fe) + 'px ' + FONT;
-      cx.fillText(sentFly.zh, W / 2, H * 0.50 + (heroZhY - H * 0.50) * fe);
+      cx.fillText(sentFly.zh, W / 2, z0 + (heroZhY - z0) * fe);
     }
   }
   if (heroOut) {                                   // the old sentence lifts out of the title as the next word takes over — a relay, not a swap
@@ -2223,15 +2268,12 @@ function draw() {
     if (fo >= 1) heroOut = null;
     else {
       var oe = 1 - Math.pow(1 - fo, 2);            // easeOutQuad: quick lift, gentle fade
-      cx.font = '600 34px ' + FONT;
-      var ow = cx.measureText(heroOut.en).width;
-      var oc = ow > W - 32 ? (W - 32) / ow : 1;
-      cx.font = '600 ' + (34 * oc) + 'px ' + FONT;
+      var L6 = heroOut.lay;
       cx.fillStyle = 'rgba(255,255,255,' + (0.9 * (1 - fo)) + ')';
-      cx.fillText(heroOut.en, W / 2, heroY - 30 * oe);
+      drawSentLayout(L6, heroY - 30 * oe, L6.fs);  // lifts out in the exact shape it sat in — the relay is seamless
       cx.fillStyle = 'rgba(255,255,255,' + (0.5 * (1 - fo)) + ')';
       cx.font = '600 20px ' + FONT;
-      cx.fillText(heroOut.zh, W / 2, heroZhY - 22 * oe);
+      cx.fillText(heroOut.zh, W / 2, L6.zhY - 22 * oe);
     }
   }
   // typing stage: the sentence you just played, now spelled out letter by letter
@@ -3644,7 +3686,7 @@ if (SHOT) {
     var base10 = 1 + ((Math.random() * 3) | 0);
     var tones10 = ws10.map(function (_, k) { return (base10 + k) % PENTA.length; });
     buildChart(ws10, 'sentence', tones10);
-    sentFly = { t0: (SHOTCL || 2.3) - 0.3, en: curSent.t, zh: curSent.zh, fs0: curSent.t.length > 16 ? 30 : 44 };   // pinned to the frozen shot clock: 0.3/0.6 = the midpoint frame
+    sentFly = { t0: (SHOTCL || 2.3) - 0.3, en: curSent.t, zh: curSent.zh, lay: layoutSent(curSent.t) };   // pinned to the frozen shot clock: 0.3/0.6 = the midpoint frame
   }
   else if (/[?&]shot=11/.test(location.search)) {   // sentence banner staging: plain hero row, no overlays — portrait fit checks
     state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
@@ -3666,7 +3708,7 @@ if (SHOT) {
     state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
     phase = 'word';
     curSent = WORDS[2].sents[1];
-    heroOut = { t0: 2.08, en: curSent.t, zh: curSent.zh };   // frozen clock is 2.3 — fo≈0.49, mid-lift
+    heroOut = { t0: 2.08, en: curSent.t, zh: curSent.zh, lay: layoutSent(curSent.t) };   // frozen clock is 2.3 — fo≈0.49, mid-lift
     buildChart(WORDS[2].syllables, 'word', WORDS[2].tones);
   }
   else if (/[?&]shot=15/.test(location.search)) {   // virtual keyboard staging: typing stage with the on-canvas QWERTY up
@@ -3674,6 +3716,13 @@ if (SHOT) {
     phase = 'sentence';
     curSent = WORDS[2].sents[1];
     startTyping();
+  }
+  else if (/[?&]shot=16/.test(location.search)) {   // intro panel staging: the panel already in the title's final layout (panel→glide→banner share one layout)
+    state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
+    phase = 'word';
+    curSent = WORDS[2].sents[1];
+    sentIntro = curSent;
+    buildChart(WORDS[2].syllables, 'word', WORDS[2].tones);   // the previous word's stage stays behind the panel, like the real hand-off
   }
   else if (/[?&]shot=2/.test(location.search)) {   // result-screen staging: full card book
     state = 'result'; wordIx = WORDS.length;
