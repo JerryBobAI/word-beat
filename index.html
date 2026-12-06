@@ -2328,8 +2328,13 @@ function draw() {
     var r0end = 0;
     if (heroRows > 1) for (var r9 = 0; r9 < rowOf.length; r9++) if (!rowOf[r9]) r0end = r9 + 1;   // wrapped: the icon pairs with row 0's ink only
     var pairTxt = heroUnits.slice(0, heroRows > 1 ? r0end : heroUnits.length).join('');
-    var hm0 = cx.measureText(pairTxt);                     // centre on the WHOLE string's ink — the first glyph's ascender alone hangs the icon high (user call 2026-12-06)
-    var optMid = heroY + ((hm0.actualBoundingBoxDescent || 0) - (hm0.actualBoundingBoxAscent || heroFs * 0.7)) / 2;
+    var asc = 0, dsc = 0;                                  // per-char max ink — the whole-string bbox semantics drift on iOS Safari and hung the icon low on harmony (user shot 2026-12-06); per-glyph boxes are unambiguous on every engine
+    for (var pi = 0; pi < (heroRows > 1 ? r0end : heroUnits.length); pi++) {
+      var pm = cx.measureText(heroUnits[pi]);
+      if (pm.actualBoundingBoxAscent != null && pm.actualBoundingBoxAscent > asc) asc = pm.actualBoundingBoxAscent;
+      if (pm.actualBoundingBoxDescent != null && pm.actualBoundingBoxDescent > dsc) dsc = pm.actualBoundingBoxDescent;
+    }
+    var optMid = heroY + ((dsc || 0) - (asc || heroFs * 0.7)) / 2;
     drawWordIcon(wd.word, Math.max(rowX[0] - 46 * ik, 26 * ik), optMid, 2.0 * ik, wmGlow > 0.25 ? '#ffffff' : LANE_COLORS[wordIx % 4], 1.1);   // pairs with row 0, at its optical middle — clamped: ink centring moves rowX[0] per word, the heart keeps ≥7px off the edge (kindness had 0 to spare)
     var curX = rowX[0], curR = 0;
     for (hu = 0; hu < heroUnits.length; hu++) {
