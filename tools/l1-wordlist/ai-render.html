@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>AI 图标成色检查</title>
+<style>
+  body { margin: 0; background: #12121e; color: #e8eaf2; font-family: "PingFang SC", sans-serif; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 30px 24px; }
+  h1 { font-size: 22px; margin: 0 0 18px; }
+  .grid { display: grid; grid-template-columns: repeat(9, 1fr); gap: 14px; }
+  .card { background: #1a1a2c; border: 1px solid #2a2a42; border-radius: 12px; padding: 12px 6px 8px; text-align: center; }
+  .w { font-weight: 700; font-size: 14px; margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>AI 直出图标 · 渲染参数与游戏一致（24×24 · stroke 1.6 · round）</h1>
+  <div class="grid" id="grid"></div>
+</div>
+<script>
+const ICONS = {};   // filled by fetch
+async function load() {
+  const groups = await Promise.all(['ai-icons-food.json', 'ai-icons-people.json', 'ai-icons-things.json'].map(f => fetch(f).then(r => r.json())));
+  groups.forEach(g => Object.assign(ICONS, g));
+  const grid = document.getElementById('grid');
+  for (const [name, e] of Object.entries(ICONS)) {
+    const card = document.createElement('div');
+    card.className = 'card';
+    const cv = document.createElement('canvas');
+    const s = 3.4;
+    cv.width = Math.round(24 * s); cv.height = Math.round(24 * s);
+    const c = cv.getContext('2d');
+    c.scale(s, s); c.lineJoin = 'round'; c.lineCap = 'round'; c.lineWidth = 1.6;
+    c.strokeStyle = '#e8eaf2'; c.globalAlpha = 0.95;
+    for (const d of e.paths) c.stroke(new Path2D(d));
+    card.appendChild(cv);
+    const lbl = document.createElement('div');
+    lbl.className = 'w'; lbl.textContent = name;
+    card.appendChild(lbl);
+    grid.appendChild(card);
+  }
+}
+load();
+</script>
+</body>
+</html>
