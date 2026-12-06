@@ -1400,10 +1400,10 @@ function layoutSent(text) {            // the hero title's fit+wrap as a pure fu
       var fitW = W - 80, tries = 0, gRows;
       do {
         rows = Math.max(1, Math.ceil(tot / fitW));
-        var cuts = [], ci;
-        for (ci = 0; ci < rows; ci++) {          // word boundary nearest the i-th equal division — balanced rows, no ragged widow
-          var tgt = ci * tot / rows, best = 1, bd = 1e9, acc2 = -gap;
-          for (var k2 = 0; k2 < ws.length; k2++) { acc2 += ws[k2]; if (Math.abs(acc2 - tgt) < bd) { bd = Math.abs(acc2 - tgt); best = k2 + 1; } acc2 += gap; }
+        var cuts = [0], ci;                      // row 0 starts at token 0 — cuts[0]=1 hid row 0's first word from its own width, drifting the row half a word right (user shot 2026-12-06)
+        for (ci = 1; ci < rows; ci++) {          // word boundary nearest the i-th equal division — balanced rows, no ragged widow
+          var tgt = ci * tot / rows, best = cuts[ci - 1] + 1, bd = 1e9, acc2 = -gap;
+          for (var k2 = 0; k2 < ws.length; k2++) { acc2 += ws[k2]; if (k2 + 1 > cuts[ci - 1] && Math.abs(acc2 - tgt) < bd) { bd = Math.abs(acc2 - tgt); best = k2 + 1; } acc2 += gap; }
           cuts.push(best);
         }
         gRows = cuts;
@@ -2262,10 +2262,10 @@ function draw() {
       var hFit = W - 80, hTries = 0;
       do {
         heroRows = Math.max(1, Math.ceil(hTot / hFit));
-        hCuts = [];
-        for (var hc = 0; hc < heroRows; hc++) {
-          var hTgt = hc * hTot / heroRows, hBest = 1, hBd = 1e9, hAcc = -hGap;
-          for (var hk = 0; hk < hWs.length; hk++) { hAcc += hWs[hk]; if (Math.abs(hAcc - hTgt) < hBd) { hBd = Math.abs(hAcc - hTgt); hBest = hk + 1; } hAcc += hGap; }
+        hCuts = [0];                                       // row 0 starts at token 0 — hCuts[0]=1 hid row 0's first word from its width calc, drifting the row half a word right (user shot 2026-12-06)
+        for (var hc = 1; hc < heroRows; hc++) {
+          var hTgt = hc * hTot / heroRows, hBest = hCuts[hc - 1] + 1, hBd = 1e9, hAcc = -hGap;
+          for (var hk = 0; hk < hWs.length; hk++) { hAcc += hWs[hk]; if (hk + 1 > hCuts[hc - 1] && Math.abs(hAcc - hTgt) < hBd) { hBd = Math.abs(hAcc - hTgt); hBest = hk + 1; } hAcc += hGap; }
           hCuts.push(hBest);
         }
         var hWorst = 0, hEnd;
