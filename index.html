@@ -3784,16 +3784,25 @@ function drawResult() {
   cx.fillText(dateStr + ' · L' + (settings.difficulty + 1) + ' · 第 ' + ACH.games + ' 局', W / 2, H * 0.228);
   cx.font = '700 58px ' + FONT; cx.fillStyle = '#ffe14d';
   cx.fillText(score, W / 2, H * 0.285);                        // the score finally headlines the result screen
-  cx.font = '17px ' + FONT; cx.fillStyle = '#ccc';
+  cx.font = '17px ' + FONT;
+  var segLine = function (segs, y) {           // coloured stat line — grey labels, each stat wears its badge hue (user call, 2026-12-06)
+    var wsum = 0, ws = [];
+    for (var i = 0; i < segs.length; i++) { ws.push(cx.measureText(segs[i].t).width); wsum += ws[i]; }
+    var x = W / 2 - wsum / 2;
+    cx.textAlign = 'left';
+    for (i = 0; i < segs.length; i++) { cx.fillStyle = segs[i].c; cx.fillText(segs[i].t, x, y); x += ws[i]; }
+    cx.textAlign = 'center';
+  };
+  var accSegs = [{ t: 'accuracy ', c: '#ccc' }, { t: acc + '%', c: '#ffe14d' }, { t: ' · max combo ', c: '#ccc' }, { t: '' + maxCombo, c: '#ff9d4d' }];
+  var statSegs = [{ t: 'perfect ', c: '#ccc' }, { t: '' + perfectN, c: '#3dffc0' }, { t: ' / good ', c: '#ccc' }, { t: '' + goodN, c: '#ffe14d' }, { t: ' / miss ', c: '#ccc' }, { t: '' + missN, c: '#ff5e9c' }];
   var accLine = 'accuracy ' + acc + '% · max combo ' + maxCombo + ' · perfect ' + perfectN + ' / good ' + goodN + ' / miss ' + missN;
   if (cx.measureText(accLine).width > W - 24) {                // phone: split into two lines instead of shrinking past readability
-    cx.fillText('accuracy ' + acc + '% · max combo ' + maxCombo, W / 2, H * 0.345);
-    cx.fillText('perfect ' + perfectN + ' / good ' + goodN + ' / miss ' + missN, W / 2, H * 0.345 + 24);
+    segLine(accSegs, H * 0.345);
+    segLine(statSegs, H * 0.345 + 24);
   } else {
-    cx.fillText(accLine, W / 2, H * 0.345);
+    segLine(accSegs.concat([{ t: ' · ', c: '#ccc' }], statSegs), H * 0.345);
   }
   drawBadgeRow(cx, W / 2, H * 0.415, Math.min(28, (W - 48 - 160) / 10));   // five coins at gap 2r+40 = 10r+160 wide — squeeze r on phones so the row stays inside (drawBadgeRow's own tight-squeeze formula)
-  // card book: every played word becomes a tilted polaroid — v1's collection loop, seeded here
   // card book: every played word becomes a tilted polaroid — v1's collection loop, seeded here
   cx.fillStyle = '#8a93ad'; cx.font = '600 16px ' + FONT;
   cx.fillText(wordIx > 15 ? '词卡收集 · CARD BOOK · ' + wordIx + ' 张' : '词卡收集 · CARD BOOK', W / 2, H * 0.55);
@@ -3803,7 +3812,8 @@ function drawResult() {
   }
   var cgrid = ccols * cw + (ccols - 1) * cgx;
   var ccx0 = W / 2 - cgrid / 2, cy0 = H * 0.60;
-  var showN = ccols * 3;                         // three rows cap the wall on every width — phone shows 12, desktop 15; the counter keeps the total
+  var rowsCap = W < 560 ? 2 : 3;                 // phone caps the wall at two rows — three pushed the share pill under Safari's URL bar on a ~745pt viewport (user call, 2026-12-06)
+  var showN = ccols * rowsCap;                   // phone shows 8, desktop 15; the counter line keeps the played total
   var cfrom = Math.max(0, wordIx - showN);
   for (var ci = cfrom; ci < wordIx; ci++) {
     var cwd = WORDS[ci];
@@ -3830,6 +3840,7 @@ function drawResult() {
   var a = 0.5 + 0.5 * Math.sin(t * 3);
   var drawnRows = Math.ceil(Math.min(wordIx - cfrom, showN) / ccols);
   var tapY = cy0 + drawnRows * (ch + cgy) + 40;                 // hugs the wall's DRAWN rows — wordIx alone counts rows the grid never shows
+  tapY = Math.min(tapY, H - 90);                                 // the pill's floor never crosses Safari's bottom bar, even when content runs tall
   if (W < 560) {                                                // phone: stack the restart line and the pill — side by side ran 83px off-screen (review 2026-12-06)
     savePill = { x: W / 2 - 107, y: tapY + 22, w: 214, h: 46 };
     cx.fillStyle = 'rgba(255,255,255,' + (0.35 + 0.4 * a) + ')';
