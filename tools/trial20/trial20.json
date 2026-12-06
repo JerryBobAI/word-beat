@@ -1,0 +1,102 @@
+[
+ { "word": "water", "zh": "水", "syllables": ["wa", "ter"], "tones": [3, 5],
+  "sents": [
+   { "t": "I drink water every day.", "zh": "我每天喝水。", "g": 1, "cz": [["我", 0], ["每天", 3], ["喝", 1], ["水", 2]] },
+   { "t": "The water in the river is clean.", "zh": "河里的水很干净。", "g": 2, "cz": [["河里的", 4], ["水", 1], ["很干净", 6]] },
+   { "t": "Water boils at one hundred degrees and turns into steam.", "zh": "水在一百度沸腾，变成蒸汽。", "g": 3, "cz": [["水", 0], ["在一百度", 4], ["沸腾", 1], ["变成", 7], ["蒸汽", 9]] }] },
+ { "word": "fire", "zh": "火", "syllables": ["fire"], "tones": [2],
+  "sents": [
+   { "t": "The fire is warm.", "zh": "火很暖和。", "g": 1, "cz": [["火", 1], ["很暖和", 3]] },
+   { "t": "We cook food over the fire.", "zh": "我们在火上做饭。", "g": 2, "cz": [["我们", 0], ["在火上", 5], ["做饭", 1]] },
+   { "t": "Fire can be dangerous, so never play with matches alone.", "zh": "火很危险，别独自玩火柴。", "g": 3, "cz": [["火", 0], ["很危险", 3], ["别独自", 9], ["玩", 6], ["火柴", 8]] }] },
+ { "word": "wind", "zh": "风", "syllables": ["wind"], "tones": [3],
+  "sents": [
+   { "t": "The wind blows hard today.", "zh": "今天风很大。", "g": 1, "cz": [["今天", 4], ["风", 1], ["很大", 3]] },
+   { "t": "Wind makes the leaves dance.", "zh": "风让树叶跳舞。", "g": 2, "cz": [["风", 0], ["让", 1], ["树叶", 3], ["跳舞", 4]] },
+   { "t": "A cold wind from the north brought the first snow.", "zh": "北方吹来的冷风带来了第一场雪。", "g": 3, "cz": [["北方吹来的", 5], ["冷风", 2], ["带来了", 6], ["第一场雪", 9]] }] },
+ { "word": "mountain", "zh": "山", "syllables": ["moun", "tain"], "tones": [2, 4],
+  "sents": [
+   { "t": "The mountain is very tall.", "zh": "山非常高。", "g": 1, "cz": [["山", 1], ["非常高", 4]] },
+   { "t": "Snow covers the top of the mountain.", "zh": "山顶覆盖着雪。", "g": 2, "cz": [["山顶", 6], ["覆盖着", 1], ["雪", 0]] },
+   { "t": "Climbing the mountain takes three hours, so we start early.", "zh": "爬这座山要三小时，所以我们早点出发。", "g": 3, "cz": [["爬这座山", 2], ["要", 3], ["三小时", 5], ["所以", 6], ["早点出发", 9]] }] },
+ { "word": "river", "zh": "河", "syllables": ["ri", "ver"], "tones": [4, 2],
+  "sents": [
+   { "t": "The river runs slowly.", "zh": "河水流得很慢。", "g": 1, "cz": [["河水", 1], ["流得很慢", 3]] },
+   { "t": "Ducks swim in the river.", "zh": "鸭子在河里游泳。", "g": 2, "cz": [["鸭子", 0], ["在河里", 4], ["游泳", 1]] },
+   { "t": "The old bridge across the river was built long ago.", "zh": "河上的老桥是很久以前建的。", "g": 3, "cz": [["河上的", 5], ["老桥", 2], ["是很久以前建的", 7]] }] },
+ { "word": "grass", "zh": "草", "syllables": ["grass"], "tones": [1],
+  "sents": [
+   { "t": "The grass is green.", "zh": "草是绿色的。", "g": 1, "cz": [["草", 1], ["是绿色的", 3]] },
+   { "t": "Sheep eat grass on the hill.", "zh": "羊在山上吃草。", "g": 2, "cz": [["羊", 0], ["在山上", 5], ["吃草", 2]] },
+   { "t": "Dew drops shine on the grass in the early morning.", "zh": "清晨露珠在草上闪光。", "g": 3, "cz": [["清晨", 9], ["露珠", 1], ["在草上", 5], ["闪光", 2]] }] },
+ { "word": "door", "zh": "门", "syllables": ["door"], "tones": [5],
+  "sents": [
+   { "t": "Open the door, please.", "zh": "请开门。", "g": 1, "cz": [["请", 3], ["开门", 2]] },
+   { "t": "Someone is knocking on the door.", "zh": "有人在敲门。", "g": 2, "cz": [["有人", 0], ["在敲门", 5]] },
+   { "t": "The door creaked open, and a cold wind rushed in.", "zh": "门吱呀一声开了，冷风灌了进来。", "g": 3, "cz": [["门", 1], ["吱呀一声开了", 3], ["冷风", 7], ["灌了进来", 9]] }] },
+ { "word": "window", "zh": "窗", "syllables": ["win", "dow"], "tones": [2, 3],
+  "sents": [
+   { "t": "Look out of the window.", "zh": "看看窗外。", "g": 1, "cz": [["看看窗外", 4]] },
+   { "t": "Sunlight comes through the window.", "zh": "阳光透过窗户照进来。", "g": 2, "cz": [["阳光", 0], ["透过", 2], ["窗户", 4], ["照进来", 1]] },
+   { "t": "She opened the window to let the fresh air in.", "zh": "她打开窗户让新鲜空气进来。", "g": 3, "cz": [["她", 0], ["打开", 1], ["窗户", 3], ["让", 5], ["新鲜空气", 8], ["进来", 9]] }] },
+ { "word": "bed", "zh": "床", "syllables": ["bed"], "tones": [4],
+  "sents": [
+   { "t": "The cat sleeps on the bed.", "zh": "猫在床上睡觉。", "g": 1, "cz": [["猫", 1], ["在床上", 5], ["睡觉", 2]] },
+   { "t": "I make my bed after I get up.", "zh": "我起床后整理床铺。", "g": 2, "cz": [["我", 0], ["起床后", 7], ["整理床铺", 3]] },
+   { "t": "A good story before bed helps you sleep well.", "zh": "睡前一个好故事帮你睡得香。", "g": 3, "cz": [["睡前", 4], ["一个好故事", 2], ["帮你", 5], ["睡得香", 8]] }] },
+ { "word": "key", "zh": "钥匙", "syllables": ["key"], "tones": [2],
+  "sents": [
+   { "t": "Where is my key?", "zh": "我的钥匙在哪？", "g": 1, "cz": [["我的钥匙", 3], ["在哪", 0]] },
+   { "t": "The key does not fit the lock.", "zh": "这把钥匙打不开这把锁。", "g": 2, "cz": [["这把钥匙", 1], ["打不开", 4], ["这把锁", 6]] },
+   { "t": "Grandma keeps the spare key under the flower pot.", "zh": "奶奶把备用钥匙藏在花盆下面。", "g": 3, "cz": [["奶奶", 0], ["把备用钥匙", 4], ["藏在", 5], ["花盆下面", 8]] }] },
+ { "word": "cup", "zh": "杯子", "syllables": ["cup"], "tones": [1],
+  "sents": [
+   { "t": "This is my cup.", "zh": "这是我的杯子。", "g": 1, "cz": [["这是", 1], ["我的杯子", 3]] },
+   { "t": "The cup is full of hot tea.", "zh": "杯子里装满热茶。", "g": 2, "cz": [["杯子里", 1], ["装满", 3], ["热茶", 6]] },
+   { "t": "She filled the cup with juice and gave it to the guest.", "zh": "她把杯子倒满果汁，递给客人。", "g": 3, "cz": [["她", 0], ["把杯子倒满", 3], ["果汁", 5], ["递给", 7], ["客人", 11]] }] },
+ { "word": "box", "zh": "盒子", "syllables": ["box"], "tones": [3],
+  "sents": [
+   { "t": "The box is big.", "zh": "盒子很大。", "g": 1, "cz": [["盒子", 1], ["很大", 3]] },
+   { "t": "What is inside the box?", "zh": "盒子里面是什么？", "g": 2, "cz": [["盒子里面", 4], ["是什么", 0]] },
+   { "t": "He hid the birthday present in a small red box.", "zh": "他把生日礼物藏在一个红色小盒子里。", "g": 3, "cz": [["他", 0], ["把", 1], ["生日礼物", 4], ["藏在", 5], ["一个红色小盒子里", 9]] }] },
+ { "word": "gift", "zh": "礼物", "syllables": ["gift"], "tones": [5],
+  "sents": [
+   { "t": "I have a gift for you.", "zh": "我有一个礼物给你。", "g": 1, "cz": [["我", 0], ["有一个礼物", 3], ["给你", 5]] },
+   { "t": "The gift is wrapped in blue paper.", "zh": "礼物用蓝色纸包着。", "g": 2, "cz": [["礼物", 1], ["用蓝色纸", 5], ["包着", 3]] },
+   { "t": "The best gift is the time we spend together.", "zh": "最好的礼物是我们一起度过的时光。", "g": 3, "cz": [["最好的礼物", 2], ["是", 3], ["我们一起度过的时光", 8]] }] },
+ { "word": "hat", "zh": "帽子", "syllables": ["hat"], "tones": [2],
+  "sents": [
+   { "t": "Put on your hat.", "zh": "戴上你的帽子。", "g": 1, "cz": [["戴上", 0], ["你的帽子", 3]] },
+   { "t": "The magician has a magic hat.", "zh": "魔术师有一顶魔法帽。", "g": 2, "cz": [["魔术师", 1], ["有一顶", 2], ["魔法帽", 5]] },
+   { "t": "The wind blew his hat right off his head.", "zh": "风把他的帽子一下子吹跑了。", "g": 3, "cz": [["风", 1], ["把他的帽子", 4], ["一下子吹跑了", 5]] }] },
+ { "word": "bike", "zh": "自行车", "syllables": ["bike"], "tones": [4],
+  "sents": [
+   { "t": "I ride my bike to school.", "zh": "我骑自行车上学。", "g": 1, "cz": [["我", 0], ["骑自行车", 3], ["上学", 5]] },
+   { "t": "My new bike is light blue.", "zh": "我的新自行车是浅蓝色的。", "g": 2, "cz": [["我的", 0], ["新自行车", 2], ["是浅蓝色的", 5]] },
+   { "t": "We rode our bikes along the river all afternoon.", "zh": "我们沿着河骑了一下午自行车。", "g": 3, "cz": [["我们", 0], ["沿着", 4], ["河", 6], ["骑了一下午自行车", 3]] }] },
+ { "word": "plane", "zh": "飞机", "syllables": ["plane"], "tones": [2],
+  "sents": [
+   { "t": "The plane flies high.", "zh": "飞机飞得很高。", "g": 1, "cz": [["飞机", 1], ["飞得很高", 3]] },
+   { "t": "Our plane lands at six.", "zh": "我们的飞机六点落地。", "g": 2, "cz": [["我们的", 0], ["飞机", 1], ["六点", 4], ["落地", 2]] },
+   { "t": "From the plane, the city lights look like stars.", "zh": "从飞机上看，城市的灯火像星星。", "g": 3, "cz": [["从飞机上", 2], ["看", 6], ["城市的灯火", 5], ["像", 7], ["星星", 8]] }] },
+ { "word": "phone", "zh": "电话", "syllables": ["phone"], "tones": [3],
+  "sents": [
+   { "t": "My phone is ringing.", "zh": "我的电话响了。", "g": 1, "cz": [["我的电话", 1], ["响了", 3]] },
+   { "t": "She talks on the phone with her friend.", "zh": "她在和朋友打电话。", "g": 2, "cz": [["她", 0], ["在", 1], ["和朋友", 7], ["打电话", 4]] },
+   { "t": "Grandpa learned to make video calls on his new phone.", "zh": "爷爷学会了用新手机打视频电话。", "g": 3, "cz": [["爷爷", 0], ["学会了", 1], ["用", 6], ["新手机", 9], ["打视频电话", 5]] }] },
+ { "word": "look", "zh": "看", "syllables": ["look"], "tones": [1],
+  "sents": [
+   { "t": "Look at the bird!", "zh": "看那只鸟！", "g": 1, "cz": [["看", 0], ["那只鸟", 3]] },
+   { "t": "The children look happy at the park.", "zh": "孩子们在公园里看起来很开心。", "g": 2, "cz": [["孩子们", 1], ["在公园里", 6], ["看起来", 2], ["很开心", 3]] },
+   { "t": "If you look closely, you will find the four-leaf clover.", "zh": "如果你仔细看，就会找到四叶草。", "g": 3, "cz": [["如果你", 0], ["仔细", 3], ["看", 2], ["就会找到", 6], ["四叶草", 9]] }] },
+ { "word": "panda", "zh": "熊猫", "syllables": ["pan", "da"], "tones": [3, 1],
+  "sents": [
+   { "t": "The panda eats bamboo.", "zh": "熊猫吃竹子。", "g": 1, "cz": [["熊猫", 1], ["吃竹子", 2]] },
+   { "t": "The baby panda rolls on the grass.", "zh": "熊猫宝宝在草地上打滚。", "g": 2, "cz": [["熊猫宝宝", 2], ["在草地上", 6], ["打滚", 3]] },
+   { "t": "Pandas spend most of their day eating bamboo shoots.", "zh": "熊猫一天的大部分时间都在吃竹笋。", "g": 3, "cz": [["熊猫", 0], ["一天的大部分时间", 5], ["都在吃", 6], ["竹笋", 8]] }] },
+ { "word": "wolf", "zh": "狼", "syllables": ["wolf"], "tones": [2],
+  "sents": [
+   { "t": "The wolf howls at night.", "zh": "狼在夜里嚎叫。", "g": 1, "cz": [["狼", 1], ["在夜里嚎叫", 4]] },
+   { "t": "A young wolf is called a cub.", "zh": "小狼崽叫作幼狼。", "g": 2, "cz": [["小狼崽", 2], ["叫作", 4], ["幼狼", 6]] },
+   { "t": "In the story, the wolf wore grandma's clothes.", "zh": "故事里，狼穿上了奶奶的衣服。", "g": 3, "cz": [["故事里", 2], ["狼", 4], ["穿上了", 5], ["奶奶的衣服", 7]] }] }
+]
