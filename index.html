@@ -646,6 +646,20 @@ function say(text, rate, onWord, onEnd) {
   utterPin.push(u); if (utterPin.length > 8) utterPin.shift();
   speechSynthesis.speak(u);
 }
+var ttsUnlockAt = 0;
+function ttsUnlock(force) {              // the voice engine needs one real playback from inside a gesture to un-mute — iOS accepts the utterance but never starts it otherwise (say N, start 0 on device). A near-silent space does the job without a sound.
+  if (SHOT || !('speechSynthesis' in window)) return;
+  var now2 = Date.now();
+  if (!force && (speechSynthesis.speaking || speechSynthesis.pending)) return;   // never barge into a live queue
+  if (!force && now2 - ttsUnlockAt < 5000) return;                               // throttle: one attempt per 5s
+  ttsUnlockAt = now2;
+  try {
+    var w = new SpeechSynthesisUtterance(' ');
+    w.volume = 0.01; w.rate = 2;
+    var v = voice || pickVoice(); if (v) w.voice = v;
+    speechSynthesis.speak(w);
+  } catch (e) {}
+}
 function ktvSay(text, rate, view) {      // speak; word-boundary events light up the view's tokens
   say(text, rate, function (ci) {
     if (replayView !== view) return;
@@ -845,7 +859,7 @@ function playMine(view, url, wordsN, onDone, ttsFallback, fallbackMs) {   // rea
 var nextTick = 0, tickN = 0;
 function ensureAudio() {
   if (SHOT || PAUSETEST) return;
-  if (actx) { if (actx.state === 'suspended') actx.resume(); return; }   // a gesture also revives a suspended context
+  if (actx) { if (actx.state === 'suspended' || actx.state === 'interrupted') actx.resume(); return; }   // a gesture revives a suspended OR interrupted context — iOS backgrounds land in 'interrupted' and nothing else clears it (user call, 2026-12-06)
   try {
     actx = new (window.AudioContext || window.webkitAudioContext)();
     nextTick = actx.currentTime + 0.1;
@@ -1282,30 +1296,46 @@ function layoutSent(text) {            // the hero title's fit+wrap as a pure fu
     if (fs * s >= minFs) {             // single row survives: shrink only to the floor
       fs *= s; gap *= s; tot = 0;
       for (i = 0; i < ws.length; i++) { ws[i] *= s; tot += ws[i] + gap; }
-    } else {                           // wrap: floor font, rows split at the word break nearest mid-width — same as the banner
+    } else {                           // floor font, then split into the FEWEST rows that each fit the screen — cuts at the word bounds nearest equal division (user call 2026-12-06)
       fs = minFs;
       gap = cx.measureText(' ').width;
       ws = []; tot = 0;
       for (i = 0; i < toks.length; i++) { var w9 = cx.measureText(toks[i]).width; ws.push(w9); tot += w9; }
       tot += gap * (ws.length - 1);
-      rows = 2;
+      var fitW = W - 80, tries = 0, gRows;
+      do {
+        rows = Math.max(1, Math.ceil(tot / fitW));
+        var cuts = [], ci;
+        for (ci = 0; ci < rows; ci++) {          // word boundary nearest the i-th equal division — balanced rows, no ragged widow
+          var tgt = ci * tot / rows, best = 1, bd = 1e9, acc2 = -gap;
+          for (var k2 = 0; k2 < ws.length; k2++) { acc2 += ws[k2]; if (Math.abs(acc2 - tgt) < bd) { bd = Math.abs(acc2 - tgt); best = k2 + 1; } acc2 += gap; }
+          cuts.push(best);
+        }
+        gRows = cuts;
+        var worst = 0;
+        for (ci = 0; ci < rows; ci++) {
+          var wR = -gap;
+          for (var k3 = cuts[ci]; k3 < (ci + 1 < rows ? cuts[ci + 1] : ws.length); k3++) wR += ws[k3] + gap;
+          if (wR > worst) worst = wR;
+        }
+        if (worst <= W - 40) break;              // fit gates, balance styles: any row past the screen edges widens the budget and retries
+        fitW = worst; tries++;
+      } while (tries < 4);
     }
   }
   var lineH = Math.round(fs * 1.3), ik = fs / 44;
-  var rowX = [W / 2 - tot / 2 + 35 * ik, 0], rowOf = ws.map(function () { return 0; });   // every token gets a row — a sparse [0] would drop tokens 1..n from drawSentLayout
-  if (rows === 2) {
-    var halfT = tot / 2, acc = 0, cur = 0, rw = [0, 0];
-    for (i = 0; i < ws.length; i++) {
-      if (cur === 0 && acc > halfT && i > 0) cur = 1;
-      rowOf[i] = cur;
-      rw[cur] += (rw[cur] > 0 ? gap : 0) + ws[i];
-      acc += ws[i] + gap;
-    }
-    rowX[0] = W / 2 - rw[0] / 2 + 35 * ik;   // row 0 pairs with the icon, row 1 centres plain — the banner's exact rule
-    rowX[1] = W / 2 - rw[1] / 2;
+  var rowOf = ws.map(function () { return 0; }), rowX = [];   // every token gets a row — a sparse [0] would drop tokens 1..n from drawSentLayout
+  if (rows > 1) {                    // greedy row-starts → per-token row index
+    var si = 0;
+    for (i = 0; i < ws.length; i++) { if (si + 1 < gRows.length && i >= gRows[si + 1]) si++; rowOf[i] = si; }
+  }
+  for (var r3 = 0; r3 < rows; r3++) {
+    var rw3 = 0;
+    for (i = 0; i < ws.length; i++) if (rowOf[i] === r3) rw3 += (rw3 > 0 ? gap : 0) + ws[i];
+    rowX.push(W / 2 - rw3 / 2 + (r3 === 0 ? 35 * ik : 0));   // row 0 pairs with the icon, the rest centre plain — the banner's exact rule
   }
   return { fs: fs, gap: gap, ws: ws, toks: toks, rows: rows, rowOf: rowOf, rowX: rowX, lineH: lineH,
-           zhY: rows === 2 ? hy + 2 * lineH + 8 : hy + 42 };
+           zhY: rows > 1 ? hy + rows * lineH + 8 : hy + 42 };
 }
 function drawSentLayout(L, baseY, fs) {  // paint a sentence in its layout: token-per-row centring, optional scale (the glider shrinks rows in flight)
   var k = fs / L.fs, g = L.gap * k;
@@ -1679,7 +1709,7 @@ function tap(x, y) {
   var lane = Math.max(0, Math.min(LANES - 1, (x / W * LANES) | 0));
   judge(lane);
 }
-cv.addEventListener('pointerdown', function (e) { e.preventDefault(); tap(e.clientX, e.clientY); });
+cv.addEventListener('pointerdown', function (e) { e.preventDefault(); ttsUnlock(false); tap(e.clientX, e.clientY); });
 window.addEventListener('pointerup', function (e) {   // staged row changes land on release — a physical-switch feel with real press feedback
   if (settingsOpen && setPress >= 0 && panelHit(e.clientX, e.clientY) === setPress) settingsTap(e.clientX, e.clientY);
   setPress = -9;
@@ -1742,9 +1772,9 @@ function autoPause() {                   // focus lost / tab hidden: freeze ever
 function autoResume() {                  // back: resume, and re-arm a mic that never started or was dropped
   if (!paused || !autoPaused) return;
   autoPaused = false;
-  if (actx && actx.state === 'suspended') ensureAudio();   // iOS suspends the context in background — same unlock recipe as a gesture
+  if (actx && (actx.state === 'suspended' || actx.state === 'interrupted')) ensureAudio();   // iOS lands in 'interrupted' after backgrounding — resume here, the gesture path re-checks anyway
   try { speechSynthesis.cancel(); } catch (e) {}           // the background killed any queued utterances — drop the corpses
-  if (!SHOT && 'speechSynthesis' in window) { try { var w = new SpeechSynthesisUtterance('ok'); w.volume = 0.01; w.rate = 2; speechSynthesis.speak(w); } catch (e) {} }   // re-warm the engine: backgrounded TTS stays silent until spoken to (user call, 2026-12-06)
+  ttsUnlock(true);                                         // re-arm the voice engine — warm from a visibility callback never plays (not in a gesture stack)
   togglePause();
   if (awaitRepeat && !recProc) { awaitRepeat.hi = 0; startRec(); }
 }
@@ -2121,52 +2151,69 @@ function draw() {
   var hWs = [], hTot = -hGap;
   for (var hu = 0; hu < heroUnits.length; hu++) { var hw0 = cx.measureText(heroUnits[hu]).width; hWs.push(hw0); hTot += hw0 + hGap; }
   var hMaxW = W - 140;                                   // keep the banner icon (46px lane) and edge margin even on phones
-  var heroMin = 22, heroRows = 1;                        // sentence title's floor font — below it wraps to two rows instead of shrinking further (user call, 2026-12-06)
+  var heroMin = 22, heroRows = 1, hCuts = null;          // sentence title's floor font — below it wraps, as many balanced rows as fit the screen (user call, 2026-12-06)
   if (hTot > hMaxW && hTot > 0) {
     var hs = hMaxW / hTot;
     if (phase === 'word' || heroFs * hs >= heroMin) {    // words stay single-row; sentences shrink only to the floor
       heroFs *= hs; hGap *= hs; hTot = 0;
       for (hu = 0; hu < hWs.length; hu++) { hWs[hu] *= hs; hTot += hWs[hu] + hGap; }
-    } else {                                             // wrap: re-measure at the floor font, rows split at the word break nearest mid-width
+    } else {                                             // floor font, then the FEWEST rows that each clear the screen — cuts at the word bounds nearest equal division (same rule as layoutSent, 2026-12-06)
       heroFs = heroMin;
       hGap = cx.measureText(' ').width;
       hWs = []; hTot = 0;
       for (hu = 0; hu < heroUnits.length; hu++) { var hw9 = cx.measureText(heroUnits[hu]).width; hWs.push(hw9); hTot += hw9; }
       hTot += hGap * (hWs.length - 1);
-      heroRows = 2;
+      var hFit = W - 80, hTries = 0;
+      do {
+        heroRows = Math.max(1, Math.ceil(hTot / hFit));
+        hCuts = [];
+        for (var hc = 0; hc < heroRows; hc++) {
+          var hTgt = hc * hTot / heroRows, hBest = 1, hBd = 1e9, hAcc = -hGap;
+          for (var hk = 0; hk < hWs.length; hk++) { hAcc += hWs[hk]; if (Math.abs(hAcc - hTgt) < hBd) { hBd = Math.abs(hAcc - hTgt); hBest = hk + 1; } hAcc += hGap; }
+          hCuts.push(hBest);
+        }
+        var hWorst = 0, hEnd;
+        for (hc = 0; hc < heroRows; hc++) {
+          var hWR = -hGap; hEnd = hc + 1 < heroRows ? hCuts[hc + 1] : hWs.length;
+          for (hk = hCuts[hc]; hk < hEnd; hk++) hWR += hWs[hk] + hGap;
+          if (hWR > hWorst) hWorst = hWR;
+        }
+        if (hWorst <= W - 40) break;                     // fit gates, balance styles — any row past the edges widens the budget and retries
+        hFit = hWorst; hTries++;
+      } while (hTries < 4);
     }
   }
   var ik = heroFs / 44;                                  // icon scale tracks the fitted font — the pair centring below needs it
   heroLineH = Math.round(heroFs * 1.3);                  // row pitch when wrapped — global: launchFlyers reads it
   heroFsCur = heroFs;                                    // flyers land at the live banner font
   var rowX = [W / 2 - hTot / 2 + 35 * ik, 0];            // row 0: centre the icon+text PAIR (icon rides 46ik left, 24ik half-width — glyphs alone centred shoved the pair right, user call 2026-12-06)
-  var rowOf = [0];                                       // per-unit row index; two-row mode fills it below
-  if (heroRows === 2) {
-    var halfT = hTot / 2, acc9 = 0, cur9 = 0, rw = [0, 0];
-    for (hu = 0; hu < hWs.length; hu++) {
-      if (cur9 === 0 && acc9 > halfT && hu > 0) cur9 = 1;
-      rowOf[hu] = cur9;
-      rw[cur9] += (rw[cur9] > 0 ? hGap : 0) + hWs[hu];
-      acc9 += hWs[hu] + hGap;
+  var rowOf = [0];                                       // per-unit row index; wrap mode fills it below
+  if (heroRows > 1 && hCuts) {
+    var hsi = 0, hrw = [];
+    for (hu = 0; hu < hWs.length; hu++) { if (hsi + 1 < hCuts.length && hu >= hCuts[hsi + 1]) hsi++; rowOf[hu] = hsi; }
+    for (var hr = 0; hr < heroRows; hr++) {
+      var hwr2 = 0, hEnd2 = hr + 1 < heroRows ? hCuts[hr + 1] : hWs.length;
+      for (hu = hCuts[hr]; hu < hEnd2; hu++) hwr2 += (hwr2 > 0 ? hGap : 0) + hWs[hu];
+      hrw.push(hwr2);
     }
-    rowX[0] = W / 2 - rw[0] / 2 + 35 * ik;               // row 0 still pairs with the icon
-    rowX[1] = W / 2 - rw[1] / 2;                         // row 1 centres plain
-    heroZhY = heroY2 + 2 * heroLineH + 8;                // the zh subtitle drops below row 1
+    rowX = [];
+    for (hr = 0; hr < heroRows; hr++) rowX.push(W / 2 - hrw[hr] / 2 + (hr === 0 ? 35 * ik : 0));   // row 0 still pairs with the icon, the rest centre plain
+    heroZhY = heroY2 + heroRows * heroLineH + 8;         // the zh subtitle drops below the last row
   } else {
     heroZhY = heroY2 + 42;
   }
   var hX0 = rowX[0];
   if (!(awaitRepeat || replayView || typing)) {
     var r0end = 0;
-    if (heroRows === 2) for (var r9 = 0; r9 < rowOf.length; r9++) if (!rowOf[r9]) r0end = r9 + 1;   // two rows: the icon pairs with row 0's ink only
-    var pairTxt = heroUnits.slice(0, heroRows === 2 ? r0end : heroUnits.length).join('');
+    if (heroRows > 1) for (var r9 = 0; r9 < rowOf.length; r9++) if (!rowOf[r9]) r0end = r9 + 1;   // wrapped: the icon pairs with row 0's ink only
+    var pairTxt = heroUnits.slice(0, heroRows > 1 ? r0end : heroUnits.length).join('');
     var hm0 = cx.measureText(pairTxt);                     // centre on the WHOLE string's ink — the first glyph's ascender alone hangs the icon high (user call 2026-12-06)
     var optMid = heroY + ((hm0.actualBoundingBoxDescent || 0) - (hm0.actualBoundingBoxAscent || heroFs * 0.7)) / 2;
     drawWordIcon(wd.word, rowX[0] - 46 * ik, optMid, 2.0 * ik, wmGlow > 0.25 ? '#ffffff' : LANE_COLORS[wordIx % 4], 1.1);   // pairs with row 0, at its optical middle
     var curX = rowX[0], curR = 0;
     for (hu = 0; hu < heroUnits.length; hu++) {
       var u = chartUnits[hu];
-      var uRow = heroRows === 2 ? (rowOf[hu] || 0) : 0;
+      var uRow = heroRows > 1 ? (rowOf[hu] || 0) : 0;
       if (uRow !== curR) { curR = uRow; curX = rowX[curR]; }   // wrapped: jump the cursor to the next row's start
       var uy = heroY + curR * heroLineH;
       if (u) { u.x = curX; u.w = hWs[hu]; u.row = curR; }    // banner slots the flyers home into
@@ -2592,7 +2639,7 @@ function draw() {
     var t9 = [
       'voices ' + vs9 + ' · pick ' + (voice ? voice.name.slice(0, 20) : 'NONE'),
       'say ' + ttsDbg.sayN + ' · start ' + ttsDbg.startN + ' · err ' + ttsDbg.errN + (ttsDbg.lastErr ? ' · ' + ttsDbg.lastErr : ''),
-      'paused ' + !!paused + ' · actx ' + (actx ? actx.state : 'none')
+      'q ' + (('speechSynthesis' in window && (speechSynthesis.speaking || speechSynthesis.pending)) ? 'busy' : 'idle') + ' · paused ' + !!paused + ' · actx ' + (actx ? actx.state : 'none')
     ];
     for (var ti9 = 0; ti9 < t9.length; ti9++) {
       cx.fillStyle = 'rgba(255,220,120,' + (0.5 + 0.5 * (ti9 + 1) / t9.length) + ')';
