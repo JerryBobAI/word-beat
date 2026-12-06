@@ -1399,6 +1399,10 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
     if (!bookDrag.moved) {
       var bx = e.clientX, by = e.clientY, bk = bookBack();
       if (bx >= bk.x && bx <= bk.x + bk.w && by >= bk.y && by <= bk.y + bk.h) state = 'start';
+      else if (hitBox(bx, by, bookSeg().all)) { bookView = -1; bookScroll = 0; }
+      else if (hitBox(bx, by, bookSeg().lvl)) { bookView = settings.difficulty; bookScroll = 0; }
+      else if (hitBox(bx, by, bookSave())) doSaveBook();
+      else if (hitBox(bx, by, bookShare())) doShareBook();
       else {
         var card = cardAt(bx, by);
         if (card) {                                    // lit/met cards read the word + float the zh; silhouettes stay silent
@@ -2545,6 +2549,7 @@ var SETTING_ROWS = [
   { key: 'chunkFirst', label: '句子先分块', en: 'CHUNK FIRST', needs: 'echoSent', tab: 2 },
   { key: 'bombs',      label: '炸弹关卡',   en: 'BOMBS', tab: 0 },
   { key: 'tick',       label: '节拍底音',   en: 'METRONOME', tab: 1 },
+  { key: 'book',   label: '词卡册',             en: 'CARD BOOK', tab: 4, nav: true },
   { key: 'author', label: '作者 JerryBobAI',    en: 'AUTHOR',    tab: 4, link: 'https://github.com/JerryBobAI' },
   { key: 'site',   label: '个人网站 jerrybob.com', en: 'WEBSITE',  tab: 4, link: 'https://jerrybob.com' },
   { key: 'onemac', label: '造物站 onemac.fun',  en: 'CREATIONS', tab: 4, link: 'https://onemac.fun' },
@@ -2691,7 +2696,7 @@ function drawSettingsPanel() {
       cx.fillText(r.en, b.x + 62, ry + 13);
     }
     if (r.info) { /* display-only row: no control on the right */ }
-    else if (r.link) {                                 // about rows: outward-arrow glyph instead of a control
+    else if (r.link || r.nav) {                        // outward-arrow glyph: about rows leave the app, nav rows open a page inside it
       cx.strokeStyle = 'rgba(78,205,196,0.65)'; cx.lineWidth = 2.5; cx.lineCap = 'round'; cx.lineJoin = 'round';
       var ax = b.x + b.w - 46;
       cx.beginPath();
@@ -2797,6 +2802,7 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
   for (var i = 0; i < rows.length; i++) {
     var r = rows[i], ry = b.y + b.m.headH + b.m.tabH + i * b.m.rowH + b.m.rowH / 2;
     if (Math.abs(y - ry) > b.m.rowH / 2 - 6) continue;
+    if (r.nav) { closeSettings(); state = 'book'; bookScroll = 0; return; }   // in-app page: panel hands off to the card book
     if (r.link) { window.open(r.link, '_blank'); return; }   // about rows jump out — a tap is a user gesture, so no popup block
     if (r.info) return;                               // display-only: version row ignores taps
     if (r.tone) {
@@ -2847,6 +2853,7 @@ function startPill() {                                    // the start button's 
 // 词卡册收集页（docs/2026-12-06-词卡册收集页-实现计划.md）：四态卡（掌握/救援/见过/未见过），
 // 错词以「待救援」乌云贴出现，不做错误清单、不做进度图表——收集循环是长线钩子，家长只看一行摘要。
 var bookScroll = 0, bookDrag = null;    // scroll offset + pending pointer drag (moved=true means it was a scroll, not a tap)
+var bookView = -1;                      // -1 = every level · settings.difficulty = this level only — the two views the parent asked for (2026-12-06)
 function bookPill() {                                     // the card-book door on the start page — drawStart paints it, tap() hits it, one truth
   var S = startScale(), BY = H * 0.52 + 150 * S;
   return { x: W / 2 - 100 * S, y: BY + 84 * S, w: 200 * S, h: 36 * S };
@@ -2854,24 +2861,45 @@ function bookPill() {                                     // the card-book door 
 function bookBack() {                                     // the ← pill inside the book page, same shared-box pattern
   return { x: 14, y: 14, w: 74, h: 40 };
 }
+function bookSeg() {                                      // the 全部/本档 view switch — two pills centred under the summary line
+  var w2 = 118, h2 = 32, gap = 12, tot = w2 * 2 + gap;
+  return {
+    h: h2,
+    all: { x: W / 2 - tot / 2, y: 88, w: w2, h: h2 },
+    lvl: { x: W / 2 - tot / 2 + w2 + gap, y: 88, w: w2, h: h2 }
+  };
+}
+function bookSave() {                                     // export button hit-box — bottom bar, left of share
+  return { x: W / 2 - 125, y: H - 58, w: 118, h: 40 };
+}
+function bookShare() {                                    // share button hit-box — bottom bar, right of save
+  return { x: W / 2 + 7, y: H - 58, w: 118, h: 40 };
+}
 function bookGrid() {                                     // card book layout — drawBook and cardAt share one truth
   var phone = W < 560;
   var cols = phone ? 4 : 5;
   var cw = phone ? Math.min(80, (W - 32 - 3 * 10) / 4) : 88;
   var ch = phone ? 76 : 86;
   var gridW = cols * cw + (cols - 1) * 10;
-  return { cols: cols, cw: cw, ch: ch, cgx: 10, cgy: 12, x0: W / 2 - gridW / 2, y0: 84 };
+  return { cols: cols, cw: cw, ch: ch, cgx: 10, cgy: 12, x0: W / 2 - gridW / 2, y0: 132 };
 }
-function bookPool() { return WORDS_ALL ? WORDS_ALL.filter(function (w) { return (w.lv || 1) === settings.difficulty + 1; }) : []; }
+function bookPool() {                                     // the words the open view collects: -1 shows every level, else just the playing level
+  if (!WORDS_ALL) return [];
+  return bookView < 0 ? WORDS_ALL : WORDS_ALL.filter(function (w) { return (w.lv || 1) === bookView + 1; });
+}
 function bookScrollMax() {
   var g = bookGrid();
-  return Math.max(0, Math.ceil(bookPool().length / g.cols) * (g.ch + g.cgy) - (H - g.y0 - 14));
+  return Math.max(0, Math.ceil(bookPool().length / g.cols) * (g.ch + g.cgy) - (H - g.y0 - 78));   // 78 = bottom bar keeps the last row clear
 }
 function bookCardState(w) {            // 0 mastered · 1 rescuing (in the Ebbinghaus queue) · 2 met-but-unfinished · 3 never seen
   if (REVIEW[w.word]) return 1;        // REVIEW first: a missed word also finished its chain, so it's in ACH.words too
   if (ACH.words[w.word]) return 0;
-  var seen = prog[settings.difficulty] || [];
-  return seen.indexOf(w.word) >= 0 ? 2 : 3;
+  if (bookView >= 0) {                 // level view: only the playing level's chain counts as "met"
+    var seen = prog[bookView] || [];
+    return seen.indexOf(w.word) >= 0 ? 2 : 3;
+  }
+  for (var lv in prog) if (prog[lv].indexOf(w.word) >= 0) return 2;   // all-levels view: any level's chain says "met"
+  return 3;
 }
 function drawCloud(x, y, s) {                             // the rescue badge: a small grey cloud pinned to the card corner — it leaves when the word passes its due date
   cx.save();
@@ -2920,6 +2948,11 @@ function drawBookCard(w, x, y, st, i) {   // st 0/1 lit polaroid (1 wears the cl
     cx.font = '700 28px ' + FONT;
     cx.fillText('?', 0, 2);
   }
+  if (st <= 2 && bookView < 0) {       // all-levels view pins the level tag — which tier this word calls home
+    cx.fillStyle = st === 2 ? 'rgba(255,255,255,0.30)' : 'rgba(32,32,58,0.45)';   // lit cards take dark ink; the grey "met" card takes white
+    cx.font = '600 9px ' + FONT;
+    cx.fillText('L' + (w.lv || 1), -cw / 2 + 14, -ch / 2 + 10);
+  }
   cx.restore();
 }
 function cardAt(x, y) {                  // which card sits under the pointer — same layout drawBook paints; silhouette cards answer nothing
@@ -2945,7 +2978,7 @@ function drawBook() {
   cx.fillStyle = 'rgba(255,255,255,0.85)'; cx.font = '600 15px ' + FONT;
   cx.fillText('← 返回', bk.x + bk.w / 2 + 4, bk.y + bk.h / 2);
   cx.fillStyle = '#fff'; cx.font = '600 22px ' + FONT;
-  cx.fillText('词卡册 · CARD BOOK', W / 2, 34);
+  cx.fillText('词卡册 · CARD BOOK', W / 2, 44);
   var pool = bookPool(), t0 = todayStr(), owned = 0, resc = 0, dueN = 0;
   for (var i = 0; i < pool.length; i++) {
     var rv = REVIEW[pool[i].word];
@@ -2953,16 +2986,45 @@ function drawBook() {
     else if (ACH.words[pool[i].word]) owned++;
   }
   cx.fillStyle = '#8a93ad'; cx.font = '13px ' + FONT;
-  cx.fillText('L' + (settings.difficulty + 1) + ' 掌握 ' + owned + ' · 救援中 ' + resc + ' · 今日到期 ' + dueN, W / 2, 62);
+  cx.fillText((bookView >= 0 ? 'L' + (bookView + 1) + ' ' : '') + '掌握 ' + owned + ' · 救援中 ' + resc + ' · 今日到期 ' + dueN, W / 2, 76);
+  var seg = bookSeg();                   // the 全部/本档 view switch — teal fill marks the open view
+  var views = [seg.all, seg.lvl];
+  var labels = [['全部', 'ALL'], ['本档', 'L' + (settings.difficulty + 1)]];
+  for (i = 0; i < 2; i++) {
+    var on = (i === 0) === (bookView < 0);
+    var v = views[i];
+    if (on) { cx.fillStyle = 'rgba(78,205,196,0.20)'; roundRect(v.x, v.y, v.w, v.h, v.h / 2); cx.fill(); }
+    cx.strokeStyle = on ? 'rgba(78,205,196,0.85)' : 'rgba(255,255,255,0.20)'; cx.lineWidth = 1.5;
+    roundRect(v.x, v.y, v.w, v.h, v.h / 2); cx.stroke();
+    cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.55)';
+    cx.font = '600 14px ' + FONT;
+    cx.fillText(labels[i][0] + ' · ' + labels[i][1], v.x + v.w / 2, v.y + v.h / 2);
+  }
   var g = bookGrid();
-  var viewH = H - g.y0 - 14;
-  if (bookScroll > Math.max(0, Math.ceil(pool.length / g.cols) * (g.ch + g.cgy) - viewH)) bookScroll = Math.max(0, Math.ceil(pool.length / g.cols) * (g.ch + g.cgy) - viewH);
+  bookScroll = Math.min(bookScroll, bookScrollMax());
+  var clipTop = g.y0 - g.ch / 2 - 10, clipBot = H - 68;   // cards roll under the bottom bar, not through it (iPad overlap, 2026-12-06)
+  cx.save();
+  cx.beginPath();
+  cx.rect(0, clipTop, W, clipBot - clipTop);
+  cx.clip();
   for (i = 0; i < pool.length; i++) {
     var r = (i / g.cols) | 0, c = i % g.cols;
     var x = g.x0 + c * (g.cw + g.cgx) + g.cw / 2;
     var y = g.y0 + r * (g.ch + g.cgy) + g.ch / 2 - bookScroll;
-    if (y < g.y0 - g.ch / 2 - 10 || y > H + g.ch / 2 + 10) continue;   // viewport cull
+    if (y < clipTop - g.ch / 2 || y > clipBot + g.ch / 2) continue;   // viewport cull
     drawBookCard(pool[i], x, y, bookCardState(pool[i]), i);
+  }
+  cx.restore();
+  var bs = bookSave(), bsh = bookShare();    // bottom bar: the album leaves through one door or the other
+  var bar = [[bs, '保存 PNG'], [bsh, '分享']];
+  for (i = 0; i < 2; i++) {
+    var bb = bar[i][0];
+    cx.fillStyle = 'rgba(255,255,255,0.10)';
+    roundRect(bb.x, bb.y, bb.w, bb.h, bb.h / 2); cx.fill();
+    cx.strokeStyle = 'rgba(255,255,255,0.28)'; cx.lineWidth = 1.5;
+    roundRect(bb.x, bb.y, bb.w, bb.h, bb.h / 2); cx.stroke();
+    cx.fillStyle = 'rgba(255,255,255,0.88)'; cx.font = '600 15px ' + FONT;
+    cx.fillText(bar[i][1], bb.x + bb.w / 2, bb.y + bb.h / 2);
   }
   for (i = floats.length - 1; i >= 0; i--) {             // the tapped word's zh drifting up — expiry splice happens in the shared loop
     var fl = floats[i], life = fl.life || 0.8, pr = (t - fl.t) / life;
@@ -2973,6 +3035,62 @@ function drawBook() {
     cx.globalAlpha = 1;
   }
   drawMark();
+}
+function hitBox(x, y, b) { return x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h; }   // the shared-box pattern's tiny sibling
+function bookFloat(txt) {                              // feedback above the bottom bar — same drift language as the word zh
+  floats.push({ txt: txt, x: W / 2, y: H - 72, t: now(), col: '#ffe14d', life: 1.4, fs: 16 });
+}
+function bookExportCanvas() {                          // a clean album sheet, rebuilt offscreen — got cards only, silhouettes stay out
+  var pool = bookPool(), got = [];
+  for (var i = 0; i < pool.length; i++) if (bookCardState(pool[i]) <= 2) got.push({ w: pool[i], i: i, st: bookCardState(pool[i]) });
+  var pad = 40, headH = 110, footH = 58, ex = 560;
+  var rows = Math.max(1, Math.ceil(got.length / 5));
+  var oc = document.createElement('canvas');
+  oc.width = ex; oc.height = pad + headH + rows * (86 + 12) - 12 + footH;
+  var old = cx; cx = oc.getContext('2d');              // drawBookCard and friends paint the global cx — lend them the offscreen one
+  cx.fillStyle = '#141428'; cx.fillRect(0, 0, ex, oc.height);
+  cx.textAlign = 'center'; cx.textBaseline = 'middle';
+  cx.fillStyle = '#fff'; cx.font = '600 26px ' + FONT;
+  cx.fillText('词卡册 · CARD BOOK', ex / 2, pad + 26);
+  var t0 = todayStr(), owned = 0, resc = 0, dueN = 0;
+  for (i = 0; i < pool.length; i++) { var rv = REVIEW[pool[i].word]; if (rv) { resc++; if (rv.due <= t0) dueN++; } else if (ACH.words[pool[i].word]) owned++; }
+  cx.fillStyle = '#8a93ad'; cx.font = '14px ' + FONT;
+  cx.fillText((bookView >= 0 ? 'L' + (bookView + 1) + ' ' : '') + '掌握 ' + owned + ' · 救援中 ' + resc + ' · 今日到期 ' + dueN, ex / 2, pad + 60);
+  for (i = 0; i < got.length; i++) {
+    var r = (i / 5) | 0, c = i % 5;
+    drawBookCard(got[i].w, ex / 2 - 240 + c * 98 + 44, pad + headH + r * 98 + 43, got[i].st, got[i].i);
+  }
+  if (!got.length) { cx.fillStyle = 'rgba(255,255,255,0.4)'; cx.font = '15px ' + FONT; cx.fillText('还没有收集到词卡，先去玩一局吧！', ex / 2, pad + headH + 40); }
+  cx.fillStyle = 'rgba(255,255,255,0.30)'; cx.font = '12px ' + FONT;
+  cx.fillText('word-beat · onemac.fun · ' + t0, ex / 2, oc.height - footH / 2);
+  cx = old;
+  return oc;
+}
+function dataURLtoFile(durl, name) {                   // sync File build — navigator.share needs the gesture, so no async blob step
+  var arr = durl.split(','), mime = arr[0].match(/:(.*?);/)[1], bstr = atob(arr[1]), n = bstr.length, u8 = new Uint8Array(n);
+  while (n--) u8[n] = bstr.charCodeAt(n);
+  return new File([u8], name, { type: mime });
+}
+function doSaveBook() {                                // album → download; iOS Safari files it under Downloads, desktop saves it straight
+  try {
+    var oc = bookExportCanvas();
+    var a = document.createElement('a');
+    a.download = 'word-beat-词卡册-' + todayStr() + '.png';
+    a.href = oc.toDataURL('image/png');
+    document.body.appendChild(a); a.click(); a.remove();
+    bookFloat('已生成相册图 ✓');
+  } catch (err) { bookFloat('保存失败…'); }
+}
+function doShareBook() {                               // native share sheet first (files), plain save when the browser can't
+  var oc = bookExportCanvas(), durl = oc.toDataURL('image/png');
+  try {
+    var file = dataURLtoFile(durl, 'word-beat-词卡册-' + todayStr() + '.png');
+    if (navigator.canShare && navigator.canShare({ files: [file] })) {
+      navigator.share({ files: [file], title: 'word-beat 词卡册' }).then(function () { bookFloat('已分享 ✓'); }).catch(function (err) { if (err && err.name !== 'AbortError') doSaveBook(); });
+      return;
+    }
+  } catch (err) { /* fall through to save */ }
+  doSaveBook();
 }
 function drawStart() {
   var t = now();
@@ -3013,15 +3131,15 @@ function drawStart() {
     cx.fillText('键盘 D F J K  ·  空格 确认 / 暂停', W / 2, BY + 58 * S);
   }
   var bp = bookPill();                                   // card-book door: the collection loop gets its own page
-  var bOwn = 0, bPool = bookPool();
-  for (var bo = 0; bo < bPool.length; bo++) if (ACH.words[bPool[bo].word]) bOwn++;
+  var bOwn = 0;
+  if (WORDS_ALL) for (var bo = 0; bo < WORDS_ALL.length; bo++) if (ACH.words[WORDS_ALL[bo].word]) bOwn++;   // always the whole collection, whatever view the book was left in
   var bpa = 0.5 + 0.5 * Math.sin(t * 2.2);
   cx.strokeStyle = 'rgba(255,255,255,' + (0.16 + 0.14 * bpa) + ')';
   cx.lineWidth = 2;
   roundRect(bp.x, bp.y, bp.w, bp.h, bp.h / 2); cx.stroke();
   cx.fillStyle = 'rgba(255,255,255,' + (0.45 + 0.3 * bpa) + ')';
   cx.font = '600 ' + Math.round(14 * S) + 'px ' + FONT;
-  cx.fillText('词卡册 · CARD BOOK · ' + bOwn + ' / ' + bPool.length, W / 2, bp.y + bp.h / 2);
+  cx.fillText('词卡册 · CARD BOOK · ' + (WORDS_ALL ? bOwn + ' / ' + WORDS_ALL.length : '…'), W / 2, bp.y + bp.h / 2);
   drawMark();                                          // provenance stamp: survives screenshots and reuploads
 }
 function drawMark() {                  // bottom-right provenance: quiet enough to ignore, persistent enough to trace
