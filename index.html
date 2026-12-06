@@ -1175,7 +1175,8 @@ function judge(lane) {
   combo++; maxCombo = Math.max(maxCombo, combo);
   if (combo >= 20) unlockBadge('combo');
   if (perf) { perfectN++; score += 100 + combo * 5; } else { goodN++; score += 50 + combo * 2; }
-  say(syllSay(best.s), 1);   // hit sound: the chunk as it sounds INSIDE the word, never the isolated spelling
+  var curW = WORDS[wordIx];
+  say(syllSay(best.s, curW && curW.word), 1);   // hit sound: the chunk as it sounds INSIDE the word, never the isolated spelling
   pianoNote(PENTA[best.tone], actx.currentTime, 1); // the word's own motif — every word sounds different
   keyThump();                                          // the keycap's own thud — impact you feel
   launchFlyers(best);                                  // hit letters spring home into the banner
@@ -2994,11 +2995,24 @@ var SYLL_SAY = {       // chunk -> respelling: spoken alone a chunk reads differ
   ger: 'gur',          // tiger / hamburger: hard-g gur, not "jer"
   ise: 'eyes',         // promise: prom-eyes ≈ /aɪz/
   dy: 'dee',           // candy: can-dee
+  ty: 'tee',           // city / party / curiosity: the weak -y is /i/, never "tai"
+  by: 'bee',           // baby: ba-bee, not the preposition "by"
+  ly: 'lee',           // family: fam-i-lee
+  ny: 'nee',           // harmony: har-mo-nee
+  py: 'pee',           // happy: hap-pee
+  ry: 'ree',           // memory: me-mo-ree
   age: 'idge',         // encourage: encour-idge ≈ /ɪdʒ/
   ci: 'she',           // appreciate: ap-pre-she-ate
   trol: 'troll'        // control: con-troll, not "trawl"
 };
-function syllSay(s) { return SYLL_SAY[s] || s; }
+var SYLL_SAY_WORD = {  // per-word overrides: same spelling, different in-word sound than the global table assumes
+  society: { ci: 'sigh' },     // so-CI-e-ty: /saɪ/ — appreciate's "she" would be wrong here
+  curiosity: { si: 'see' }     // cu-ri-o-SI-ty: /si/, not "sigh"
+};
+function syllSay(s, word) {
+  var o = word && SYLL_SAY_WORD[word];
+  return (o && o[s]) || SYLL_SAY[s] || s;
+}
 function tryLogoTap(x, y) {            // a tapped letter says its name, via plain-word spelling
   var ly = H * 0.315;
   for (var i = 0; i < LOGO_BLOCKS.length; i++) {
