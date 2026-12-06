@@ -938,7 +938,7 @@ var TONES = [                                        // hit voices, warm to brig
   { name: '木琴',   en: 'XYLOPHONE', partials: [[1, 0.55], [6.3, 0.18], [10.7, 0.06]],         decay: 0.32, type: 'triangle' },
   { name: '八音盒', en: 'MUSIC BOX', partials: [[1, 0.5], [3.9, 0.2], [9.2, 0.08]],            decay: 1.5,  type: 'sine' }
 ];
-var curSent = null, sentIntro = null;   // sentIntro: sentence panel up while it reads
+var curSent = null, sentIntro = null, sentFly = null;   // sentIntro: sentence panel up while it reads; sentFly: it gliding home into the title
 var awaitRepeat = null;                 // {kind:'word'} | {kind:'chunk',idx,chunks} — repeat-after-me
 var replayView = null;                  // KTV playback view: tokens fill as the replay speaks
 var confirmAt = -1e9;                   // last repeat-confirm time — guards space against double-fire pause
@@ -1037,6 +1037,8 @@ function startSentenceIntro() {          // after the word repeat-confirm: read 
   var tones = ws.map(function (_, k) { return (base + k) % PENTA.length; });
   after(1800, function () {
     if (state !== 'play') return;
+    sentFly = { t0: now(), en: curSent.t, zh: curSent.zh, fs0: curSent.t.length > 16 ? 30 : 44 };   // the panel's last frame hands off to this glide
+    sentIntro = null;
     buildChart(ws, 'sentence', tones);   // then the sentence itself is the chart
   });
 }
@@ -1509,7 +1511,11 @@ function tap(x, y) {
     setPress = hit;
     return;
   }
-  if (paused) return;                    // paused without the panel: taps stay inert
+  if (paused) {                          // frozen: the gear still answers, any other tap resumes — touch-only kids have no spacebar
+    if (Math.abs(x - (W - 40)) < 30 && Math.abs(y - 32) < 30) { openSettings(); return; }
+    togglePause();
+    return;
+  }
   if (Math.abs(x - (W - 40)) < 30 && Math.abs(y - 32) < 30) { openSettings(); return; }   // the gear, on any screen
   if (awaitRepeat) { confirmRepeat(); return; }
   if (state === 'start') { tryLogoTap(x, y); return; }   // start waits for space; letters still answer a tap
@@ -1521,7 +1527,7 @@ function tap(x, y) {
   var lane = Math.max(0, Math.min(LANES - 1, (x / W * LANES) | 0));
   judge(lane);
 }
-cv.addEventListener('pointerdown', function (e) { e.preventDefault(); if (!paused || settingsOpen) tap(e.clientX, e.clientY); });
+cv.addEventListener('pointerdown', function (e) { e.preventDefault(); tap(e.clientX, e.clientY); });
 window.addEventListener('pointerup', function (e) {   // staged row changes land on release — a physical-switch feel with real press feedback
   if (settingsOpen && setPress >= 0 && panelHit(e.clientX, e.clientY) === setPress) settingsTap(e.clientX, e.clientY);
   setPress = -9;
@@ -2024,6 +2030,19 @@ function draw() {
     cx.font = '24px ' + FONT;
     cx.fillText(sentIntro.zh, W / 2, H * 0.50);
   }
+  if (sentFly) {                                   // the read sentence glides up into the hero slot as the drop starts — a handoff, not a cut
+    var fp2 = Math.min(1, (t - sentFly.t0) / 0.6);
+    if (fp2 >= 1) sentFly = null;
+    else {
+      var fe = fp2 < 0.5 ? 2 * fp2 * fp2 : 1 - Math.pow(-2 * fp2 + 2, 2) / 2;   // easeInOutQuad: lifts off soft, lands soft
+      cx.fillStyle = 'rgba(255,255,255,0.9)';
+      cx.font = '600 ' + (sentFly.fs0 + (34 - sentFly.fs0) * fe) + 'px ' + FONT;
+      cx.fillText(sentFly.en, W / 2, H * 0.42 + (84 - H * 0.42) * fe);
+      cx.fillStyle = 'rgba(255,255,255,0.5)';
+      cx.font = '600 ' + (24 + (20 - 24) * fe) + 'px ' + FONT;
+      cx.fillText(sentFly.zh, W / 2, H * 0.50 + (126 - H * 0.50) * fe);
+    }
+  }
   // typing stage: the sentence you just played, now spelled out letter by letter
   if (typing) {
     var tyFs = typing.text.length > 24 ? 26 : typing.text.length > 16 ? 32 : 40;
@@ -2235,7 +2254,7 @@ function draw() {
     cx.font = '600 54px ' + FONT;
     cx.fillText('PAUSED', W / 2, H * 0.45);
     cx.font = '20px ' + FONT; cx.fillStyle = 'rgba(255,255,255,0.65)';
-    cx.fillText('SPACE to resume · 按空格继续', W / 2, H * 0.45 + 48);
+    cx.fillText('点按继续 · 右上角齿轮进设置', W / 2, H * 0.45 + 48);
     cx.textBaseline = 'alphabetic';
     cx.globalAlpha = 1;                  // never leak the veil's alpha into what draws after it
   }
@@ -2616,7 +2635,7 @@ var LEVELS = [                         // vocab tiers on the 1368-word spine, th
   { name: '4500 词', en: 'COLLEGE' },
   { name: '6000 词', en: 'MASTER' }
 ];
-var TABS = [ { name: '玩法', en: 'PLAY' }, { name: '声音', en: 'SOUND' }, { name: '跟读', en: 'ECHO' }, { name: '关于', en: 'ABOUT' } ];   // settings tabs: play / sound / echo trio / about
+var TABS = [ { name: '玩法', en: 'PLAY' }, { name: '声音', en: 'SOUND' }, { name: '跟读', en: 'ECHO' }, { name: '成绩', en: 'SCORE' }, { name: '关于', en: 'ABOUT' } ];   // settings tabs: play / sound / echo trio / score wall / about
 var settingsTab = 0;
 function tabRows() { return SETTING_ROWS.filter(function (r) { return r.tab === settingsTab; }); }
 var SETTING_ROWS = [
@@ -2631,10 +2650,10 @@ var SETTING_ROWS = [
   { key: 'chunkFirst', label: '句子先分块', en: 'CHUNK FIRST', needs: 'echoSent', tab: 2 },
   { key: 'bombs',      label: '炸弹关卡',   en: 'BOMBS', tab: 0 },
   { key: 'tick',       label: '节拍底音',   en: 'METRONOME', tab: 1 },
-  { key: 'author', label: '作者 JerryBobAI',    en: 'AUTHOR',    tab: 3, link: 'https://github.com/JerryBobAI' },
-  { key: 'site',   label: '个人网站 jerrybob.com', en: 'WEBSITE',  tab: 3, link: 'https://jerrybob.com' },
-  { key: 'onemac', label: '造物站 onemac.fun',  en: 'CREATIONS', tab: 3, link: 'https://onemac.fun' },
-  { key: 'version', label: '版本',              en: 'BUILD',     tab: 3, info: true }
+  { key: 'author', label: '作者 JerryBobAI',    en: 'AUTHOR',    tab: 4, link: 'https://github.com/JerryBobAI' },
+  { key: 'site',   label: '个人网站 jerrybob.com', en: 'WEBSITE',  tab: 4, link: 'https://jerrybob.com' },
+  { key: 'onemac', label: '造物站 onemac.fun',  en: 'CREATIONS', tab: 4, link: 'https://onemac.fun' },
+  { key: 'version', label: '版本',              en: 'BUILD',     tab: 4, info: true }
 ];
 SETTING_ROWS.forEach(function (r) {    // self-heal stale saved values: an out-of-range tier (saved before the list shrank) reads undefined at draw time and blanks the row
   if (!r.tone) return;
@@ -2757,9 +2776,25 @@ function drawSettingsPanel() {
     } else if (r.tone) drawToneRow(b.x + b.w - 30, ry, r);
     else drawToggle(b.x + b.w - 30, ry, settings[r.key], dim);
   }
+  if (settingsTab === 3) drawScoreTab(b, m);   // badge wall + lifetime counters + how scoring works — read-only, no rows
   cx.textAlign = 'center';
   cx.fillStyle = 'rgba(255,255,255,0.4)'; cx.font = '13px ' + FONT;
   cx.fillText('点开关切换 · 点空白处关闭', W / 2, b.y + b.h + 18);   // outside the panel: never crowds the last row on squeezed screens
+}
+function drawScoreTab(b, m) {            // the run's trophies and the rules that earn them — a kid (or parent) checking score mid-pause
+  var top = b.y + m.headH + m.tabH, ch = b.h - m.headH - m.tabH - m.pad;
+  var r = Math.min(26, ch * 0.11);
+  drawBadgeRow(cx, W / 2, top + ch * 0.26, r);
+  var learned = Object.keys(ACH.words).length;
+  cx.fillStyle = 'rgba(255,255,255,0.6)'; cx.font = '600 15px ' + FONT;
+  cx.fillText('第 ' + ACH.games + ' 局 · 累计拆雷 ' + ACH.defuseTotal + ' · 学会 ' + learned + ' / 100 词', W / 2, top + ch * 0.50);
+  cx.strokeStyle = 'rgba(255,255,255,0.12)'; cx.lineWidth = 1;
+  cx.beginPath(); cx.moveTo(b.x + 60, top + ch * 0.61); cx.lineTo(b.x + b.w - 60, top + ch * 0.61); cx.stroke();
+  cx.fillStyle = 'rgba(255,255,255,0.42)'; cx.font = '600 13px ' + FONT;
+  cx.fillText('—— 得分规则 SCORING ——', W / 2, top + ch * 0.72);
+  cx.fillStyle = 'rgba(255,255,255,0.72)'; cx.font = '14px ' + FONT;
+  cx.fillText('PERFECT +100 + 连击×5 · GOOD +50 + 连击×2', W / 2, top + ch * 0.84);
+  cx.fillText('拆雷 +25 · 整词完成 +300 · miss 清零连击', W / 2, top + ch * 0.94);
 }
 function drawToggle(xRight, cy, on, dim) {
   var w2 = 56, h2 = 30, x0 = xRight - w2, y0 = cy - h2 / 2;
@@ -3203,6 +3238,15 @@ if (SHOT) {
     state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
     curSent = WORDS[2].sents[1];
     replayView = { words: 'The little robot cleans our floor'.split(' '), hi: 2, t0: now(), per: 0.45, zh: czChunkTxt(curSent.cz, 0) || curSent.zh };
+  } else if (/[?&]shot=10/.test(location.search)) {  // sentence→title handoff frozen mid-glide (shot clock pins the easing)
+    state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
+    curSent = WORDS[2].sents[1];
+    phase = 'sentence';
+    var ws10 = sentenceWords(curSent.t);
+    var base10 = 1 + ((Math.random() * 3) | 0);
+    var tones10 = ws10.map(function (_, k) { return (base10 + k) % PENTA.length; });
+    buildChart(ws10, 'sentence', tones10);
+    sentFly = { t0: (SHOTCL || 2.3) - 0.3, en: curSent.t, zh: curSent.zh, fs0: curSent.t.length > 16 ? 30 : 44 };   // pinned to the frozen shot clock: 0.3/0.6 = the midpoint frame
   }
   else if (/[?&]shot=2/.test(location.search)) {   // result-screen staging: full card book
     state = 'result'; wordIx = WORDS.length;
