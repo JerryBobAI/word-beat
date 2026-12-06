@@ -1,0 +1,152 @@
+[
+{ "word": "unit", "zh": "单元", "syllables": ["u", "nit"], "tones": [3, 1], "lv": 2,
+  "sents": [
+    { "t": "Unit four is about animals.", "zh": "第四单元是关于动物的。", "g": 1, "cz": [["第四单元", 0], ["是关于动物的", 2]] },
+    { "t": "This math unit has ten fun lessons.", "zh": "这个数学单元有十节有趣的课。", "g": 2, "cz": [["这个数学单元", 2], ["有", 3], ["十节有趣的课", 4]] },
+    { "t": "The teacher said we will start a new unit about space next Monday.", "zh": "老师说下周一我们要开始一个关于太空的新单元。", "g": 3, "cz": [["老师说", 1], ["下周一我们要开始", 3], ["一个关于太空的", 6], ["新单元", 8]] }
+] },
+{ "word": "meter", "zh": "米", "syllables": ["me", "ter"], "tones": [2, 5], "lv": 2,
+  "sents": [
+    { "t": "The rope is one meter long.", "zh": "这根绳子有一米长。", "g": 1, "cz": [["这根绳子", 0], ["有一米长", 4]] },
+    { "t": "Swimmers race in a fifty meter pool.", "zh": "游泳运动员在五十米长的泳池里比赛。", "g": 2, "cz": [["游泳运动员", 0], ["在五十", 3], ["米长的泳池里比赛", 5]] },
+    { "t": "The jumper leaped more than two meters and broke the school record.", "zh": "那位跳远选手跳了两米多，打破了学校纪录。", "g": 3, "cz": [["那位跳远选手", 1], ["跳了", 2], ["两米多", 6], ["打破了", 8], ["学校纪录", 10]] }
+] },
+{ "word": "inch", "zh": "英寸", "syllables": ["inch"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "The seedling grew one inch.", "zh": "幼苗长了一英寸。", "g": 1, "cz": [["幼苗", 1], ["长了一英寸", 4]] },
+    { "t": "Six inches of snow fell overnight.", "zh": "一夜之间下了六英寸厚的雪。", "g": 2, "cz": [["一夜之间下了", 4], ["六英寸厚的雪", 1]] },
+    { "t": "The little turtle moved forward inch by inch across the garden path.", "zh": "小乌龟一寸一寸地慢慢爬过花园小路。", "g": 3, "cz": [["小乌龟", 2], ["一寸一寸地慢慢爬过花园小路", 5]] }
+] },
+{ "word": "pound", "zh": "磅", "syllables": ["pound"], "tones": [3], "lv": 2,
+  "sents": [
+    { "t": "The watermelon weighs ten pounds.", "zh": "这个西瓜重十磅。", "g": 1, "cz": [["这个西瓜", 1], ["重十磅", 4]] },
+    { "t": "One pound equals about four hundred fifty grams.", "zh": "一磅大约等于四百五十克。", "g": 2, "cz": [["一磅大约等于四百五十克", 1]] },
+    { "t": "The giant pumpkin at the fair weighed more than a hundred pounds.", "zh": "集市上的巨型南瓜重达一百多磅。", "g": 3, "cz": [["集市上的巨型南瓜", 2], ["重达", 6], ["一百多磅", 11]] }
+] },
+{ "word": "gram", "zh": "克", "syllables": ["gram"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "This cookie weighs twenty grams.", "zh": "这块饼干重二十克。", "g": 1, "cz": [["这块饼干", 1], ["重二十克", 4]] },
+    { "t": "A paper clip weighs about one gram.", "zh": "一枚回形针大约重一克。", "g": 2, "cz": [["一枚回形针", 2], ["大约重一克", 6]] },
+    { "t": "The label says every serving has less than five grams of sugar.", "zh": "标签上写着每份的糖都不到五克。", "g": 3, "cz": [["标签上写着", 2], ["每份的糖都不到", 5], ["五克", 9]] }
+] },
+{ "word": "piece", "zh": "片", "syllables": ["piece"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "May I have a piece?", "zh": "我可以来一片吗？", "g": 1, "cz": [["我", 1], ["可以来", 2], ["一片", 4]] },
+    { "t": "The puzzle has one hundred small pieces.", "zh": "这个拼图有一百小块。", "g": 2, "cz": [["这个拼图", 1], ["有一百", 2], ["小块", 6]] },
+    { "t": "Grandma cut the apple pie into eight equal pieces for us.", "zh": "奶奶把苹果派切成了八块一样大的。", "g": 3, "cz": [["奶奶", 0], ["把苹果派切成了", 1], ["八块一样大的", 8]] }
+] },
+{ "word": "issue", "zh": "问题", "syllables": ["is", "sue"], "tones": [2, 5], "lv": 2,
+  "sents": [
+    { "t": "We can fix this issue.", "zh": "我们能解决这个问题。", "g": 1, "cz": [["我们", 0], ["能解决这个", 1], ["问题", 4]] },
+    { "t": "The teacher raised an important issue at the meeting.", "zh": "老师在会上提出了一个重要问题。", "g": 2, "cz": [["老师", 1], ["在会上", 6], ["提出了一个重要问题", 5]] },
+    { "t": "Every issue of the school magazine has a drawing contest for kids.", "zh": "学校的杂志每一期都有一个给孩子们的绘画比赛。", "g": 3, "cz": [["学校的杂志", 4], ["每一期", 1], ["都有一个给孩子们的绘画比赛", 6]] }
+] },
+{ "word": "matter", "zh": "事情", "syllables": ["mat", "ter"], "tones": [3, 5], "lv": 2,
+  "sents": [
+    { "t": "What is the matter?", "zh": "你怎么了？", "g": 1, "cz": [["你", 0], ["怎么了", 3]] },
+    { "t": "Tell me about the matter with your bike.", "zh": "跟我说说你自行车的事情。", "g": 2, "cz": [["跟我说说", 0], ["你自行车的事情", 4]] },
+    { "t": "It does not matter if you lose the game as long as you try.", "zh": "只要你尽力了，输掉比赛也没关系。", "g": 3, "cz": [["只要你尽力了", 5], ["输掉比赛", 6], ["也没关系", 3]] }
+] },
+{ "word": "stuff", "zh": "东西", "syllables": ["stuff"], "tones": [1], "lv": 2,
+  "sents": [
+    { "t": "Put your stuff away now.", "zh": "现在把你的东西收好。", "g": 1, "cz": [["现在", 4], ["把你的", 1], ["东西收好", 2]] },
+    { "t": "The mover carried our stuff into the new house.", "zh": "搬运工把我们的东西搬进了新房子。", "g": 2, "cz": [["搬运工", 1], ["把我们的东西搬进了新房子", 4]] },
+    { "t": "Before the trip, she packed all her stuff into one small blue suitcase.", "zh": "出发之前，她把她的全部东西装进了一个小蓝箱子。", "g": 3, "cz": [["出发之前", 1], ["她把她的全部东西装进了一个小蓝箱子", 7]] }
+] },
+{ "word": "object", "zh": "物体", "syllables": ["ob", "ject"], "tones": [1, 2], "lv": 2,
+  "sents": [
+    { "t": "What is that shiny object?", "zh": "那个闪闪发光的物体是什么？", "g": 1, "cz": [["那个闪闪发光的物体", 4], ["是什么", 1]] },
+    { "t": "Every object falls at the same speed.", "zh": "每个物体下落的速度都一样。", "g": 2, "cz": [["每个物体", 1], ["下落的速度都一样", 2]] },
+    { "t": "Scientists use special tools to study objects floating in space far away.", "zh": "科学家用特殊的工具研究漂浮在遥远太空中的物体。", "g": 3, "cz": [["科学家", 0], ["用特殊的工具", 1], ["研究漂浮在遥远太空中的物体", 6]] }
+] },
+{ "word": "event", "zh": "活动", "syllables": ["e", "vent"], "tones": [4, 1], "lv": 2,
+  "sents": [
+    { "t": "The sports event starts soon.", "zh": "体育活动马上开始。", "g": 1, "cz": [["体育活动", 2], ["马上开始", 3]] },
+    { "t": "Our school hosts a big event every spring.", "zh": "我们学校每年春天都办一场大型活动。", "g": 2, "cz": [["我们学校", 0], ["每年春天", 5], ["都办一场大型活动", 5]] },
+    { "t": "The charity event raised enough money to buy new books for the library.", "zh": "这场慈善活动筹到了足够的钱，给图书馆买了新书。", "g": 3, "cz": [["这场慈善活动", 2], ["筹到了足够的钱", 3], ["给图书馆买了新书", 7]] }
+] },
+{ "word": "parent", "zh": "父母", "syllables": ["par", "ent"], "tones": [3, 1], "lv": 2,
+  "sents": [
+    { "t": "My parents drive me to school.", "zh": "我的父母开车送我上学。", "g": 1, "cz": [["我的父母开车送我上学", 1]] },
+    { "t": "Every parent wants their child to be happy.", "zh": "每个父母都希望自己的孩子快乐。", "g": 2, "cz": [["每个父母", 0], ["都希望自己的孩子快乐", 1]] },
+    { "t": "The teacher invited each parent to watch the class play on Friday afternoon.", "zh": "老师邀请每位家长周五下午来看班级话剧。", "g": 3, "cz": [["老师", 1], ["邀请每位家长", 4], ["周五下午来看班级话剧", 10]] }
+] },
+{ "word": "daughter", "zh": "女儿", "syllables": ["daugh", "ter"], "tones": [3, 5], "lv": 2,
+  "sents": [
+    { "t": "Their daughter loves painting pictures.", "zh": "他们的女儿喜欢画画。", "g": 1, "cz": [["他们的女儿", 1], ["喜欢画画", 2]] },
+    { "t": "The queen's daughter wears a small golden crown.", "zh": "王后的女儿戴着一顶小小的金冠。", "g": 2, "cz": [["王后的女儿", 1], ["戴着一顶小小的金冠", 2]] },
+    { "t": "Grandma tells everyone that her daughter cooks the best noodles in town.", "zh": "奶奶告诉所有人，她女儿做的面条是全城最好吃的。", "g": 3, "cz": [["奶奶", 0], ["告诉所有人", 1], ["她", 4], ["女儿", 5], ["做的面条是全城最好吃的", 6]] }
+] },
+{ "word": "son", "zh": "儿子", "syllables": ["son"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "Their son plays the drums.", "zh": "他们的儿子会打架子鼓。", "g": 1, "cz": [["他们的儿子", 1], ["会打架子鼓", 2]] },
+    { "t": "The farmer's son helps feed the chickens.", "zh": "农夫的儿子帮忙喂鸡。", "g": 2, "cz": [["农夫的儿子", 1], ["帮忙喂鸡", 2]] },
+    { "t": "The old king asked his son to bring back a feather from the mountain.", "zh": "老国王让他的儿子去山上带回一根羽毛。", "g": 3, "cz": [["老国王", 1], ["让他的", 3], ["儿子", 5], ["去山上带回一根羽毛", 6]] }
+] },
+{ "word": "husband", "zh": "丈夫", "syllables": ["hus", "band"], "tones": [3, 2], "lv": 2,
+  "sents": [
+    { "t": "Her husband cooks dinner tonight.", "zh": "她丈夫今晚做饭。", "g": 1, "cz": [["她丈夫", 1], ["今晚做饭", 4]] },
+    { "t": "Aunt Lily and her husband grow vegetables together.", "zh": "莉莉姑姑和姑父一起种蔬菜。", "g": 2, "cz": [["莉莉姑姑", 1], ["和姑父", 4], ["一起种蔬菜", 5]] },
+    { "t": "The princess married a kind farmer, and her husband kept the palace garden.", "zh": "公主嫁给了一位善良的农夫，她丈夫打理着王宫的花园。", "g": 3, "cz": [["公主", 1], ["嫁给了一位善良的农夫", 2], ["她丈夫", 8], ["打理着王宫的花园", 9]] }
+] },
+{ "word": "wife", "zh": "妻子", "syllables": ["wife"], "tones": [5], "lv": 2,
+  "sents": [
+    { "t": "My wife makes great pancakes.", "zh": "我妻子做的煎饼特别好吃。", "g": 1, "cz": [["我妻子", 1], ["做的煎饼特别好吃", 2]] },
+    { "t": "The fisherman and his wife lived by the sea.", "zh": "渔夫和他的妻子住在海边。", "g": 2, "cz": [["渔夫", 1], ["和他的妻子", 4], ["住在海边", 5]] },
+    { "t": "Every evening the baker's wife fills the shop with the smell of fresh bread.", "zh": "每天晚上，面包师妻子都让店里充满新鲜面包的香味。", "g": 3, "cz": [["每天晚上", 0], ["面包师妻子", 4], ["都让店里充满新鲜面包的香味", 5]] }
+] },
+{ "word": "role", "zh": "角色", "syllables": ["role"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "She plays the lead role.", "zh": "她演的是主角。", "g": 1, "cz": [["她演的是", 1], ["主角", 4]] },
+    { "t": "He got the role of a brave knight.", "zh": "他得到了勇敢骑士的角色。", "g": 2, "cz": [["他得到了", 0], ["勇敢骑士", 5], ["的角色", 3]] },
+    { "t": "Everyone wanted the role of the fairy godmother in the school play.", "zh": "每个人都想要学校话剧里仙女教母这个角色。", "g": 3, "cz": [["每个人都想要", 0], ["学校话剧里", 9], ["仙女教母", 6], ["这个角色", 3]] }
+] },
+{ "word": "lady", "zh": "女士", "syllables": ["la", "dy"], "tones": [3, 1], "lv": 2,
+  "sents": [
+    { "t": "That lady helps lost dogs.", "zh": "那位女士帮助走失的狗。", "g": 1, "cz": [["那位女士", 1], ["帮助走失的狗", 2]] },
+    { "t": "A kind lady gave us warm cookies.", "zh": "一位和善的女士给了我们热乎乎的饼干。", "g": 2, "cz": [["一位和善的女士", 2], ["给了我们", 3], ["热乎乎的饼干", 5]] },
+    { "t": "The old lady next door grows the tallest sunflowers on our street.", "zh": "隔壁的老太太种着我们街上最高的向日葵。", "g": 3, "cz": [["隔壁的老太太", 2], ["种着我们街上最高的向日葵", 5]] }
+] },
+{ "word": "gentleman", "zh": "绅士", "syllables": ["gen", "tle", "man"], "tones": [1, 3, 2], "lv": 2,
+  "sents": [
+    { "t": "The gentleman opened the door.", "zh": "那位绅士打开了门。", "g": 1, "cz": [["那位绅士", 1], ["打开了门", 2]] },
+    { "t": "A tall gentleman tipped his hat politely.", "zh": "一位高个子绅士礼貌地举了举帽子。", "g": 2, "cz": [["一位高个子绅士", 2], ["礼貌地举了举帽子", 3]] },
+    { "t": "In the fairy tale, a mysterious gentleman gives the girl three golden apples.", "zh": "在童话里，一位神秘的绅士送给女孩三个金苹果。", "g": 3, "cz": [["在童话里", 1], ["一位神秘的", 4], ["绅士", 6], ["送给女孩", 7], ["三个金苹果", 9]] }
+] },
+{ "word": "boss", "zh": "老板", "syllables": ["boss"], "tones": [5], "lv": 2,
+  "sents": [
+    { "t": "The dog is the boss.", "zh": "狗才是老板。", "g": 1, "cz": [["狗才是", 1], ["老板", 4]] },
+    { "t": "A kind boss gives everyone a holiday treat.", "zh": "善良的老板给每个人发节日礼物。", "g": 2, "cz": [["善良的老板", 2], ["给每个人发节日礼物", 3]] },
+    { "t": "Her bakery boss hired my sister because the cinnamon rolls smelled amazing.", "zh": "她的面包店老板雇了我姐姐，因为肉桂卷香极了。", "g": 3, "cz": [["她的面包店老板", 2], ["雇了我姐姐", 3], ["因为肉桂卷香极了", 7]] }
+] },
+{ "word": "customer", "zh": "顾客", "syllables": ["cus", "tom", "er"], "tones": [3, 1, 2], "lv": 2,
+  "sents": [
+    { "t": "The customer wants two buns.", "zh": "这位顾客要两个面包。", "g": 1, "cz": [["这位顾客", 1], ["要两个面包", 2]] },
+    { "t": "Every customer left the shop with a smile.", "zh": "每位顾客都笑着离开了商店。", "g": 2, "cz": [["每位顾客", 0], ["都笑着离开了商店", 1]] },
+    { "t": "The friendly customer tipped the young waiter for his quick and careful service.", "zh": "那位友好的顾客给了年轻的服务员小费，感谢他快捷又周到的服务。", "g": 3, "cz": [["那位友好的顾客", 2], ["给了年轻的服务员小费", 3], ["感谢他快捷又周到的服务", 7]] }
+] },
+{ "word": "neighbor", "zh": "邻居", "syllables": ["neigh", "bor"], "tones": [3, 4], "lv": 2,
+  "sents": [
+    { "t": "Our neighbor has a pony.", "zh": "我们的邻居有一匹小马。", "g": 1, "cz": [["我们的邻居", 1], ["有一匹小马", 2]] },
+    { "t": "The friendly neighbor waters our flowers when we travel.", "zh": "我们出门旅行时，友好的邻居帮我们浇花。", "g": 2, "cz": [["我们出门旅行时", 6], ["友好的", 1], ["邻居", 2], ["帮我们浇花", 4]] },
+    { "t": "Good neighbors share vegetables from their gardens all through the warm summer.", "zh": "好邻居们整个温暖的夏天都分享菜园里的蔬菜。", "g": 3, "cz": [["好邻居们", 1], ["整个温暖的夏天", 7], ["都分享菜园里的蔬菜", 2]] }
+] },
+{ "word": "person", "zh": "人", "syllables": ["per", "son"], "tones": [5, 2], "lv": 2,
+  "sents": [
+    { "t": "You are a kind person.", "zh": "你是个善良的人。", "g": 1, "cz": [["你", 0], ["是个", 1], ["善良的人", 4]] },
+    { "t": "Each person painted a tile for the wall.", "zh": "每个人都为这面墙画了一块瓷砖。", "g": 2, "cz": [["每个人", 0], ["都为这面墙画了一块瓷砖", 1]] },
+    { "t": "The first person to reach the top of the hill wins a sticker.", "zh": "第一个爬到山顶的人能得到一张贴纸。", "g": 3, "cz": [["第一个爬到山顶的人", 2], ["能得到一张贴纸", 10]] }
+] },
+{ "word": "volunteer", "zh": "志愿者", "syllables": ["vol", "un", "teer"], "tones": [2, 3, 5], "lv": 2,
+  "sents": [
+    { "t": "The volunteer wears a red vest.", "zh": "志愿者穿着红背心。", "g": 1, "cz": [["志愿者", 1], ["穿着红背心", 2]] },
+    { "t": "A volunteer reads stories at the library on Saturdays.", "zh": "一位志愿者每周六在图书馆读故事。", "g": 2, "cz": [["一位志愿者", 1], ["每周六在图书馆读故事", 2]] },
+    { "t": "Kind volunteers helped clean the beach until every piece of trash was gone.", "zh": "善良的志愿者们帮忙清理海滩，直到垃圾全部清完。", "g": 3, "cz": [["善良的志愿者们", 1], ["帮忙清理海滩", 2], ["直到垃圾全部清完", 6]] }
+] },
+{ "word": "sir", "zh": "先生", "syllables": ["sir"], "tones": [3], "lv": 2,
+  "sents": [
+    { "t": "Excuse me, sir. You dropped this.", "zh": "打扰了，先生，您掉了东西。", "g": 1, "cz": [["打扰了", 0], ["先生", 2], ["您掉了东西", 3]] },
+    { "t": "Thank you, sir, for helping my cat.", "zh": "先生，谢谢您帮了我的猫。", "g": 2, "cz": [["先生", 0], ["谢谢您帮了我的猫", 2]] },
+    { "t": "May I help you carry those heavy bags, kind sir?", "zh": "善良的先生，我可以帮您提那些重重的袋子吗？", "g": 3, "cz": [["善良的", 8], ["先生", 9], ["我可以帮您提那些重重的袋子吗", 0]] }
+] }
+]

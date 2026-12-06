@@ -1,0 +1,2184 @@
+[
+ {
+  "word": "bill",
+  "zh": "账单",
+  "syllables": [
+   "bill"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Please pay the bill first.",
+    "zh": "请先付账单。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "先付",
+      1
+     ],
+     [
+      "账单",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad checked the bill at the restaurant.",
+    "zh": "爸爸在餐厅核对了账单。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "在餐厅",
+      6
+     ],
+     [
+      "核对了",
+      1
+     ],
+     [
+      "账单",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The bill was too high, so Mom asked the waiter about it.",
+    "zh": "账单太高了，所以妈妈向服务员询问。",
+    "g": 3,
+    "cz": [
+     [
+      "账单",
+      1
+     ],
+     [
+      "太高了",
+      4
+     ],
+     [
+      "所以",
+      5
+     ],
+     [
+      "妈妈",
+      6
+     ],
+     [
+      "向服务员询问",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "budget",
+  "zh": "预算",
+  "syllables": [
+   "budg",
+   "et"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Our budget for snacks is small.",
+    "zh": "我们买零食的预算很少。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "买零食的",
+      2
+     ],
+     [
+      "预算",
+      1
+     ],
+     [
+      "很少",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The school made a budget for new books.",
+    "zh": "学校为新书做了预算。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "为",
+      5
+     ],
+     [
+      "新书",
+      6
+     ],
+     [
+      "做了",
+      2
+     ],
+     [
+      "预算",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Keeping a budget helps you save money for something big later.",
+    "zh": "做预算能帮你为以后的大目标攒钱。",
+    "g": 3,
+    "cz": [
+     [
+      "做预算",
+      2
+     ],
+     [
+      "能帮",
+      3
+     ],
+     [
+      "你",
+      4
+     ],
+     [
+      "为",
+      7
+     ],
+     [
+      "以后的大目标",
+      8
+     ],
+     [
+      "攒钱",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "activity",
+  "zh": "活动",
+  "syllables": [
+   "ac",
+   "tiv",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "What activity do you like?",
+    "zh": "你喜欢什么活动？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      3
+     ],
+     [
+      "喜欢",
+      4
+     ],
+     [
+      "什么",
+      0
+     ],
+     [
+      "活动",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Our class joined a fun activity outside.",
+    "zh": "我们班参加了一个有趣的户外活动。",
+    "g": 2,
+    "cz": [
+     [
+      "我们班",
+      1
+     ],
+     [
+      "参加了",
+      2
+     ],
+     [
+      "一个有趣的",
+      4
+     ],
+     [
+      "户外活动",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The teacher planned a science activity for the whole class today.",
+    "zh": "老师今天为全班安排了一个科学活动。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "今天",
+      10
+     ],
+     [
+      "为全班",
+      7
+     ],
+     [
+      "安排了",
+      2
+     ],
+     [
+      "一个",
+      3
+     ],
+     [
+      "科学活动",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "discipline",
+  "zh": "纪律",
+  "syllables": [
+   "dis",
+   "ci",
+   "pline"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Good discipline helps us learn.",
+    "zh": "好的纪律帮助我们学习。",
+    "g": 1,
+    "cz": [
+     [
+      "好的",
+      0
+     ],
+     [
+      "纪律",
+      1
+     ],
+     [
+      "帮助",
+      2
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "学习",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The coach teaches discipline every morning.",
+    "zh": "教练每天早上训练纪律。",
+    "g": 2,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "每天早上",
+      4
+     ],
+     [
+      "训练",
+      2
+     ],
+     [
+      "纪律",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Soldiers show great discipline by waking up early every single day.",
+    "zh": "士兵们通过每天早早起床表现出极强的纪律。",
+    "g": 3,
+    "cz": [
+     [
+      "士兵们",
+      0
+     ],
+     [
+      "通过",
+      4
+     ],
+     [
+      "每天早早起床",
+      5
+     ],
+     [
+      "表现出",
+      1
+     ],
+     [
+      "极强的纪律",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crime",
+  "zh": "犯罪",
+  "syllables": [
+   "crime"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Stealing is a crime.",
+    "zh": "偷东西是犯罪。",
+    "g": 1,
+    "cz": [
+     [
+      "偷东西",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "犯罪",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The police officer stops crime in our town.",
+    "zh": "警察在我们镇上制止犯罪。",
+    "g": 2,
+    "cz": [
+     [
+      "警察",
+      1
+     ],
+     [
+      "在我们镇上",
+      6
+     ],
+     [
+      "制止",
+      3
+     ],
+     [
+      "犯罪",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the detective chased the crime and found clues fast.",
+    "zh": "故事里，侦探追查这起犯罪，很快找到了线索。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "侦探",
+      4
+     ],
+     [
+      "追查",
+      5
+     ],
+     [
+      "这起犯罪",
+      7
+     ],
+     [
+      "很快找到了线索",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "trade",
+  "zh": "贸易",
+  "syllables": [
+   "trade"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Countries trade goods with each other.",
+    "zh": "国家之间互相贸易。",
+    "g": 1,
+    "cz": [
+     [
+      "国家之间",
+      0
+     ],
+     [
+      "互相",
+      4
+     ],
+     [
+      "贸易",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The two towns trade fruit for fish.",
+    "zh": "这两个城镇用水果换鱼。",
+    "g": 2,
+    "cz": [
+     [
+      "这两个城镇",
+      2
+     ],
+     [
+      "用水果",
+      4
+     ],
+     [
+      "换",
+      3
+     ],
+     [
+      "鱼",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, people traveled far to trade silk and tea with other lands.",
+    "zh": "很久以前，人们走得很远，去别的地方贸易丝绸和茶叶。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "人们",
+      2
+     ],
+     [
+      "走得很远",
+      4
+     ],
+     [
+      "去别的地方",
+      11
+     ],
+     [
+      "贸易",
+      6
+     ],
+     [
+      "丝绸和茶叶",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "economy",
+  "zh": "经济",
+  "syllables": [
+   "e",
+   "con",
+   "o",
+   "my"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The economy is getting better.",
+    "zh": "经济正在变好。",
+    "g": 1,
+    "cz": [
+     [
+      "经济",
+      1
+     ],
+     [
+      "正在",
+      2
+     ],
+     [
+      "变好",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Farms and shops are part of the economy.",
+    "zh": "农场和商店是经济的一部分。",
+    "g": 2,
+    "cz": [
+     [
+      "农场和商店",
+      2
+     ],
+     [
+      "是",
+      3
+     ],
+     [
+      "经济",
+      7
+     ],
+     [
+      "的一部分",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "When people buy more things, the whole economy of the town grows stronger.",
+    "zh": "当人们买更多东西时，整个镇的经济就变得更强。",
+    "g": 3,
+    "cz": [
+     [
+      "当人们",
+      1
+     ],
+     [
+      "买更多东西",
+      2
+     ],
+     [
+      "时",
+      0
+     ],
+     [
+      "整个镇的",
+      6
+     ],
+     [
+      "经济",
+      7
+     ],
+     [
+      "就变得更强",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "politics",
+  "zh": "政治",
+  "syllables": [
+   "pol",
+   "i",
+   "tics"
+  ],
+  "tones": [
+   3,
+   2,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Dad reads politics news daily.",
+    "zh": "爸爸每天读政治新闻。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "每天",
+      4
+     ],
+     [
+      "读",
+      1
+     ],
+     [
+      "政治",
+      2
+     ],
+     [
+      "新闻",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Some students study politics at big universities.",
+    "zh": "有些学生在大学里学习政治。",
+    "g": 2,
+    "cz": [
+     [
+      "有些学生",
+      1
+     ],
+     [
+      "在大学里",
+      6
+     ],
+     [
+      "学习",
+      2
+     ],
+     [
+      "政治",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The mayor said good politics means listening carefully to the people.",
+    "zh": "市长说，好的政治意味着认真倾听人民。",
+    "g": 3,
+    "cz": [
+     [
+      "市长",
+      1
+     ],
+     [
+      "说",
+      2
+     ],
+     [
+      "好的",
+      3
+     ],
+     [
+      "政治",
+      4
+     ],
+     [
+      "意味着",
+      5
+     ],
+     [
+      "认真倾听人民",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fashion",
+  "zh": "时尚",
+  "syllables": [
+   "fash",
+   "ion"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Old clothes come back into fashion.",
+    "zh": "旧衣服重新变得时尚。",
+    "g": 1,
+    "cz": [
+     [
+      "旧衣服",
+      1
+     ],
+     [
+      "重新变得",
+      2
+     ],
+     [
+      "时尚",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My sister loves fashion and pretty dresses.",
+    "zh": "我姐姐喜欢时尚和漂亮的裙子。",
+    "g": 2,
+    "cz": [
+     [
+      "我姐姐",
+      1
+     ],
+     [
+      "喜欢",
+      2
+     ],
+     [
+      "时尚",
+      3
+     ],
+     [
+      "和",
+      4
+     ],
+     [
+      "漂亮的裙子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the magic shoes became the hottest fashion in the whole kingdom.",
+    "zh": "故事里，魔法鞋成了整个王国最热门的时尚。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "魔法鞋",
+      5
+     ],
+     [
+      "成了",
+      6
+     ],
+     [
+      "整个王国",
+      13
+     ],
+     [
+      "最热门的",
+      8
+     ],
+     [
+      "时尚",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "industry",
+  "zh": "工业",
+  "syllables": [
+   "in",
+   "dus",
+   "try"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This town has a steel industry.",
+    "zh": "这个镇有钢铁工业。",
+    "g": 1,
+    "cz": [
+     [
+      "这个镇",
+      1
+     ],
+     [
+      "有",
+      2
+     ],
+     [
+      "钢铁",
+      4
+     ],
+     [
+      "工业",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The clothing industry makes many shirts here.",
+    "zh": "这里的服装工业生产许多衬衫。",
+    "g": 2,
+    "cz": [
+     [
+      "这里的",
+      6
+     ],
+     [
+      "服装",
+      1
+     ],
+     [
+      "工业",
+      2
+     ],
+     [
+      "生产",
+      3
+     ],
+     [
+      "许多衬衫",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, most people worked on farms before the machine industry changed everything.",
+    "zh": "很久以前，大多数人务农，后来机器工业改变了一切。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "大多数人",
+      2
+     ],
+     [
+      "务农",
+      6
+     ],
+     [
+      "后来",
+      7
+     ],
+     [
+      "机器",
+      9
+     ],
+     [
+      "工业",
+      10
+     ],
+     [
+      "改变了一切",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sports",
+  "zh": "运动",
+  "syllables": [
+   "sports"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Sports keep my body strong.",
+    "zh": "运动让我的身体强壮。",
+    "g": 1,
+    "cz": [
+     [
+      "运动",
+      0
+     ],
+     [
+      "让",
+      1
+     ],
+     [
+      "我的身体",
+      3
+     ],
+     [
+      "强壮",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our school has sports every Friday afternoon.",
+    "zh": "我们学校每周五下午都有运动时间。",
+    "g": 2,
+    "cz": [
+     [
+      "我们学校",
+      1
+     ],
+     [
+      "每周五下午",
+      5
+     ],
+     [
+      "都有",
+      2
+     ],
+     [
+      "运动时间",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Running, swimming, and ball games are all sports that make children healthy and happy.",
+    "zh": "跑步、游泳和球类游戏都是有益健康的运动。",
+    "g": 3,
+    "cz": [
+     [
+      "跑步",
+      0
+     ],
+     [
+      "游泳",
+      1
+     ],
+     [
+      "和",
+      2
+     ],
+     [
+      "球类游戏",
+      4
+     ],
+     [
+      "都是有益健康的",
+      6
+     ],
+     [
+      "运动",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "soccer",
+  "zh": "足球",
+  "syllables": [
+   "soc",
+   "cer"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "We play soccer at recess.",
+    "zh": "课间休息时我们踢足球。",
+    "g": 1,
+    "cz": [
+     [
+      "课间休息时",
+      4
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "踢足球",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My best friend joined the soccer team.",
+    "zh": "我最好的朋友加入了足球队。",
+    "g": 2,
+    "cz": [
+     [
+      "我最好的朋友",
+      2
+     ],
+     [
+      "加入了",
+      3
+     ],
+     [
+      "足球",
+      5
+     ],
+     [
+      "队",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Every Saturday morning, the children practice soccer together in the park near their homes.",
+    "zh": "每周六早上，孩子们在家附近的公园一起练习足球。",
+    "g": 3,
+    "cz": [
+     [
+      "每周六早上",
+      2
+     ],
+     [
+      "孩子们",
+      4
+     ],
+     [
+      "在家附近的",
+      11
+     ],
+     [
+      "公园",
+      10
+     ],
+     [
+      "一起",
+      7
+     ],
+     [
+      "练习",
+      5
+     ],
+     [
+      "足球",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "football",
+  "zh": "橄榄球",
+  "syllables": [
+   "foot",
+   "ball"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Dad watches football on Sundays.",
+    "zh": "爸爸周日看橄榄球比赛。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "周日",
+      4
+     ],
+     [
+      "看橄榄球比赛",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The football game was exciting yesterday.",
+    "zh": "昨天的橄榄球赛很精彩。",
+    "g": 2,
+    "cz": [
+     [
+      "昨天的",
+      5
+     ],
+     [
+      "橄榄球",
+      1
+     ],
+     [
+      "赛很精彩",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The coach taught the boys how to throw the football far and safely.",
+    "zh": "教练教男孩们怎样把橄榄球扔得又远又安全。",
+    "g": 3,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "教",
+      2
+     ],
+     [
+      "男孩们",
+      4
+     ],
+     [
+      "怎样把",
+      5
+     ],
+     [
+      "橄榄球",
+      9
+     ],
+     [
+      "扔得",
+      7
+     ],
+     [
+      "又远又安全",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "golf",
+  "zh": "高尔夫",
+  "syllables": [
+   "golf"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Grandpa plays golf every week.",
+    "zh": "爷爷每周都打高尔夫。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "每周",
+      3
+     ],
+     [
+      "都打",
+      1
+     ],
+     [
+      "高尔夫",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The golf course is next to the sea.",
+    "zh": "高尔夫球场在海的旁边。",
+    "g": 2,
+    "cz": [
+     [
+      "高尔夫",
+      1
+     ],
+     [
+      "球场",
+      2
+     ],
+     [
+      "在海的旁边",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In the cartoon, the little rabbit hit the golf ball into a big flower.",
+    "zh": "动画里，小兔子把高尔夫球打进了一朵大花里。",
+    "g": 3,
+    "cz": [
+     [
+      "动画里",
+      2
+     ],
+     [
+      "小兔子",
+      5
+     ],
+     [
+      "把",
+      3
+     ],
+     [
+      "高尔夫",
+      8
+     ],
+     [
+      "球打进了一朵大花里",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "race",
+  "zh": "赛跑",
+  "syllables": [
+   "race"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Who won the race today?",
+    "zh": "今天谁赢了赛跑？",
+    "g": 1,
+    "cz": [
+     [
+      "今天",
+      4
+     ],
+     [
+      "谁",
+      0
+     ],
+     [
+      "赢了",
+      1
+     ],
+     [
+      "赛跑",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The rabbit and the turtle had a race.",
+    "zh": "兔子和乌龟进行了一场赛跑。",
+    "g": 2,
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "和",
+      2
+     ],
+     [
+      "乌龟",
+      4
+     ],
+     [
+      "进行了",
+      5
+     ],
+     [
+      "一场赛跑",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "At the school sports day, every child in our class ran one race.",
+    "zh": "学校运动会上，我们班每个孩子都参加了一场赛跑。",
+    "g": 3,
+    "cz": [
+     [
+      "学校运动会上",
+      4
+     ],
+     [
+      "我们班",
+      9
+     ],
+     [
+      "每个孩子",
+      6
+     ],
+     [
+      "都参加了",
+      10
+     ],
+     [
+      "一场赛跑",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "thought",
+  "zh": "想法",
+  "syllables": [
+   "thought"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Share your thought with us.",
+    "zh": "和我们分享你的想法。",
+    "g": 1,
+    "cz": [
+     [
+      "和我们",
+      4
+     ],
+     [
+      "分享",
+      0
+     ],
+     [
+      "你的想法",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A funny thought made her smile.",
+    "zh": "一个有趣的想法让她笑了。",
+    "g": 2,
+    "cz": [
+     [
+      "一个有趣的想法",
+      2
+     ],
+     [
+      "让她",
+      3
+     ],
+     [
+      "笑了",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Late at night, a warm thought about Grandma helped the boy fall asleep.",
+    "zh": "深夜，一个关于奶奶的温暖想法帮男孩入睡了。",
+    "g": 3,
+    "cz": [
+     [
+      "深夜",
+      2
+     ],
+     [
+      "一个关于奶奶的",
+      6
+     ],
+     [
+      "温暖想法",
+      5
+     ],
+     [
+      "帮",
+      8
+     ],
+     [
+      "男孩",
+      10
+     ],
+     [
+      "入睡了",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "idea",
+  "zh": "主意",
+  "syllables": [
+   "i",
+   "de",
+   "a"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I have a great idea!",
+    "zh": "我有一个好主意！",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "有一个",
+      1
+     ],
+     [
+      "好主意",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her idea saved the school picnic.",
+    "zh": "她的主意救了学校的野餐活动。",
+    "g": 2,
+    "cz": [
+     [
+      "她的主意",
+      1
+     ],
+     [
+      "救了",
+      2
+     ],
+     [
+      "学校的野餐活动",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Nobody knew how to open the door until Tim had a bright idea.",
+    "zh": "没人知道怎么开门，直到蒂姆想到一个好主意。",
+    "g": 3,
+    "cz": [
+     [
+      "没人知道怎么开门",
+      6
+     ],
+     [
+      "直到",
+      7
+     ],
+     [
+      "蒂姆",
+      8
+     ],
+     [
+      "想到一个",
+      9
+     ],
+     [
+      "好主意",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "view",
+  "zh": "观点",
+  "syllables": [
+   "view"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Tell me your view.",
+    "zh": "告诉我你的观点。",
+    "g": 1,
+    "cz": [
+     [
+      "告诉我",
+      0
+     ],
+     [
+      "你的观点",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My view on homework is simple.",
+    "zh": "我对家庭作业的观点很简单。",
+    "g": 2,
+    "cz": [
+     [
+      "我对家庭作业的",
+      3
+     ],
+     [
+      "观点",
+      1
+     ],
+     [
+      "很简单",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In class today, we shared a different view about the ending of the story.",
+    "zh": "今天课上，我们分享了对故事结局的不同观点。",
+    "g": 3,
+    "cz": [
+     [
+      "今天课上",
+      2
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "分享了",
+      4
+     ],
+     [
+      "对故事结局的",
+      10
+     ],
+     [
+      "不同观点",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "theory",
+  "zh": "理论",
+  "syllables": [
+   "the",
+   "o",
+   "ry"
+  ],
+  "tones": [
+   4,
+   2,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That is an old theory.",
+    "zh": "那是一个旧理论。",
+    "g": 1,
+    "cz": [
+     [
+      "那",
+      0
+     ],
+     [
+      "是一个",
+      1
+     ],
+     [
+      "旧理论",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The scientist explained her theory clearly.",
+    "zh": "科学家清楚地解释了她的理论。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "清楚地",
+      5
+     ],
+     [
+      "解释了",
+      2
+     ],
+     [
+      "她的",
+      3
+     ],
+     [
+      "理论",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher used water and cups to show us the theory of floating things.",
+    "zh": "老师用水和杯子向我们展示了物体漂浮的理论。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "用水和杯子",
+      5
+     ],
+     [
+      "向我们",
+      8
+     ],
+     [
+      "展示了",
+      7
+     ],
+     [
+      "物体漂浮的",
+      12
+     ],
+     [
+      "理论",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "religion",
+  "zh": "宗教",
+  "syllables": [
+   "re",
+   "li",
+   "gion"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "People follow many religions.",
+    "zh": "人们信奉不同的宗教。",
+    "g": 1,
+    "cz": [
+     [
+      "人们",
+      0
+     ],
+     [
+      "信奉不同的",
+      1
+     ],
+     [
+      "宗教",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Books about religion sit in this library.",
+    "zh": "关于宗教的书放在这个图书馆里。",
+    "g": 2,
+    "cz": [
+     [
+      "关于宗教的",
+      2
+     ],
+     [
+      "书",
+      0
+     ],
+     [
+      "放在",
+      3
+     ],
+     [
+      "这个图书馆里",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Around the world, religion plays an important part in festivals, music, and old stories.",
+    "zh": "在世界各地，宗教在节日、音乐和古老故事中扮演重要角色。",
+    "g": 3,
+    "cz": [
+     [
+      "在世界各地",
+      2
+     ],
+     [
+      "宗教",
+      3
+     ],
+     [
+      "在",
+      8
+     ],
+     [
+      "节日",
+      9
+     ],
+     [
+      "音乐",
+      10
+     ],
+     [
+      "和",
+      11
+     ],
+     [
+      "古老故事中",
+      13
+     ],
+     [
+      "扮演重要角色",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "plan",
+  "zh": "计划",
+  "syllables": [
+   "plan"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "What is your plan?",
+    "zh": "你的计划是什么？",
+    "g": 1,
+    "cz": [
+     [
+      "你的计划",
+      3
+     ],
+     [
+      "是什么",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We made a plan for the trip.",
+    "zh": "我们为旅行做了一个计划。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "为旅行",
+      6
+     ],
+     [
+      "做了",
+      1
+     ],
+     [
+      "一个计划",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "If the rain ruins our plan, we will watch a movie at home instead.",
+    "zh": "如果雨打乱我们的计划，我们就改在家看电影。",
+    "g": 3,
+    "cz": [
+     [
+      "如果雨打乱我们的计划",
+      5
+     ],
+     [
+      "我们",
+      6
+     ],
+     [
+      "就改",
+      7
+     ],
+     [
+      "在家看电影",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "strategy",
+  "zh": "策略",
+  "syllables": [
+   "strat",
+   "e",
+   "gy"
+  ],
+  "tones": [
+   1,
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Our strategy is to stay quiet.",
+    "zh": "我们的策略是保持安静。",
+    "g": 1,
+    "cz": [
+     [
+      "我们的策略",
+      1
+     ],
+     [
+      "是保持安静",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Good teamwork was their best strategy.",
+    "zh": "好的团队配合是他们最好的策略。",
+    "g": 2,
+    "cz": [
+     [
+      "好的团队配合",
+      1
+     ],
+     [
+      "是他们最好的",
+      4
+     ],
+     [
+      "策略",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The chess master used a clever strategy and won in ten moves.",
+    "zh": "棋手用聪明的策略十步就赢了。",
+    "g": 3,
+    "cz": [
+     [
+      "棋手",
+      2
+     ],
+     [
+      "用",
+      3
+     ],
+     [
+      "聪明的策略",
+      6
+     ],
+     [
+      "十步",
+      10
+     ],
+     [
+      "就赢了",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "policy",
+  "zh": "政策",
+  "syllables": [
+   "pol",
+   "i",
+   "cy"
+  ],
+  "tones": [
+   3,
+   2,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The new policy starts today.",
+    "zh": "新政策今天开始。",
+    "g": 1,
+    "cz": [
+     [
+      "新政策",
+      2
+     ],
+     [
+      "今天",
+      4
+     ],
+     [
+      "开始",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our school has a policy about phones.",
+    "zh": "我们学校有关于手机的政策。",
+    "g": 2,
+    "cz": [
+     [
+      "我们学校",
+      1
+     ],
+     [
+      "有关于手机的政策",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The city made a policy to keep every park clean for kids.",
+    "zh": "市里制定了政策，让每个公园为孩子保持干净。",
+    "g": 3,
+    "cz": [
+     [
+      "市里",
+      1
+     ],
+     [
+      "制定了政策",
+      4
+     ],
+     [
+      "让每个公园",
+      8
+     ],
+     [
+      "为孩子",
+      11
+     ],
+     [
+      "保持干净",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "program",
+  "zh": "节目",
+  "syllables": [
+   "pro",
+   "gram"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "My favorite program starts soon.",
+    "zh": "我最喜欢的节目马上开始。",
+    "g": 1,
+    "cz": [
+     [
+      "我最喜欢的节目",
+      2
+     ],
+     [
+      "马上",
+      4
+     ],
+     [
+      "开始",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The school program begins at seven tonight.",
+    "zh": "学校节目今晚七点开始。",
+    "g": 2,
+    "cz": [
+     [
+      "学校节目",
+      2
+     ],
+     [
+      "今晚",
+      6
+     ],
+     [
+      "七点",
+      5
+     ],
+     [
+      "开始",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma and I watched an animal program and learned many facts about pandas together.",
+    "zh": "奶奶和我一起看动物节目，学到了许多熊猫知识。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶和我",
+      2
+     ],
+     [
+      "一起",
+      13
+     ],
+     [
+      "看动物节目",
+      6
+     ],
+     [
+      "学到了",
+      8
+     ],
+     [
+      "许多熊猫知识",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "network",
+  "zh": "网络",
+  "syllables": [
+   "net",
+   "work"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The network is down again.",
+    "zh": "网络又断了。",
+    "g": 1,
+    "cz": [
+     [
+      "网络",
+      1
+     ],
+     [
+      "又断了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Ten computers share one network at school.",
+    "zh": "学校十台电脑共享一个网络。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      6
+     ],
+     [
+      "十台电脑",
+      1
+     ],
+     [
+      "共享",
+      2
+     ],
+     [
+      "一个网络",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A railway works like a network, connecting many cities with hundreds of shining lines.",
+    "zh": "铁路像一个网络，用数百条闪亮的线连接许多城市。",
+    "g": 3,
+    "cz": [
+     [
+      "铁路",
+      1
+     ],
+     [
+      "像一个网络",
+      5
+     ],
+     [
+      "用数百条",
+      10
+     ],
+     [
+      "闪亮的线连接许多城市",
+      6
+     ]
+    ]
+   }
+  ]
+ }
+]

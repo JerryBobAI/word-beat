@@ -1,0 +1,1836 @@
+[
+  {
+    "word": "reach",
+    "zh": "到达",
+    "syllables": [
+      "reach"
+    ],
+    "tones": [
+      2
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "I can reach the shelf.",
+        "zh": "我够得到那个架子。",
+        "g": 1,
+        "cz": [
+          [
+            "我",
+            0
+          ],
+          [
+            "够得到",
+            2
+          ],
+          [
+            "那个架子",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The cat tries to reach the bowl of fish.",
+        "zh": "猫试着去够碗里的鱼。",
+        "g": 2,
+        "cz": [
+          [
+            "猫",
+            0
+          ],
+          [
+            "试着",
+            2
+          ],
+          [
+            "去够",
+            4
+          ],
+          [
+            "碗里的鱼",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Stand on a chair if you cannot reach the top shelf of the bookcase.",
+        "zh": "如果够不到书架的顶层，就站在椅子上。",
+        "g": 3,
+        "cz": [
+          [
+            "如果够不到",
+            7
+          ],
+          [
+            "书架的顶层",
+            9
+          ],
+          [
+            "就站在椅子上",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "fix",
+    "zh": "修理",
+    "syllables": [
+      "fix"
+    ],
+    "tones": [
+      1
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Can you fix my bike?",
+        "zh": "你能修好我的自行车吗？",
+        "g": 1,
+        "cz": [
+          [
+            "你能",
+            1
+          ],
+          [
+            "修好",
+            2
+          ],
+          [
+            "我的自行车吗",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Dad will fix the broken chair this weekend.",
+        "zh": "爸爸周末会修好那把坏椅子。",
+        "g": 2,
+        "cz": [
+          [
+            "爸爸",
+            0
+          ],
+          [
+            "周末",
+            6
+          ],
+          [
+            "会修好",
+            2
+          ],
+          [
+            "那把坏椅子",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "My uncle can fix old clocks, so I take mine to him.",
+        "zh": "叔叔会修旧钟表，所以我把我的拿去给他。",
+        "g": 3,
+        "cz": [
+          [
+            "叔叔",
+            1
+          ],
+          [
+            "会修",
+            3
+          ],
+          [
+            "旧钟表",
+            4
+          ],
+          [
+            "所以",
+            6
+          ],
+          [
+            "我把我的拿去给他",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "set",
+    "zh": "放置",
+    "syllables": [
+      "set"
+    ],
+    "tones": [
+      5
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Set the cup on the table.",
+        "zh": "把杯子放到桌上。",
+        "g": 1,
+        "cz": [
+          [
+            "把杯子",
+            2
+          ],
+          [
+            "放",
+            0
+          ],
+          [
+            "到桌上",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Mom sets the bowls on the table for dinner.",
+        "zh": "妈妈把碗摆在桌上准备吃晚饭。",
+        "g": 2,
+        "cz": [
+          [
+            "妈妈",
+            0
+          ],
+          [
+            "把碗摆",
+            1
+          ],
+          [
+            "在桌上",
+            5
+          ],
+          [
+            "准备吃晚饭",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Before the guests arrive, we set the table with plates, cups and napkins.",
+        "zh": "客人来之前，我们摆好盘子、杯子和餐巾。",
+        "g": 3,
+        "cz": [
+          [
+            "客人来之前",
+            2
+          ],
+          [
+            "我们摆好",
+            5
+          ],
+          [
+            "盘子",
+            9
+          ],
+          [
+            "杯子",
+            10
+          ],
+          [
+            "和餐巾",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "begin",
+    "zh": "开始",
+    "syllables": [
+      "be",
+      "gin"
+    ],
+    "tones": [
+      3,
+      1
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "School begins at eight.",
+        "zh": "学校八点开始上课。",
+        "g": 1,
+        "cz": [
+          [
+            "学校",
+            0
+          ],
+          [
+            "八点",
+            2
+          ],
+          [
+            "开始上课",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The movie will begin after the short cartoon.",
+        "zh": "短动画片结束后电影就开始。",
+        "g": 2,
+        "cz": [
+          [
+            "短动画片结束后",
+            5
+          ],
+          [
+            "电影就",
+            1
+          ],
+          [
+            "开始",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "When the music begins, all the children stand up and sing together.",
+        "zh": "音乐一响起，孩子们就起立一起唱歌。",
+        "g": 3,
+        "cz": [
+          [
+            "音乐一响起",
+            3
+          ],
+          [
+            "孩子们",
+            6
+          ],
+          [
+            "就起立一起唱歌",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "happen",
+    "zh": "发生",
+    "syllables": [
+      "hap",
+      "pen"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "What will happen next?",
+        "zh": "接下来会发生什么？",
+        "g": 1,
+        "cz": [
+          [
+            "接下来",
+            3
+          ],
+          [
+            "会发生",
+            2
+          ],
+          [
+            "什么",
+            0
+          ]
+        ]
+      },
+      {
+        "t": "Something strange is happening in the old house.",
+        "zh": "那座老房子里正发生怪事。",
+        "g": 2,
+        "cz": [
+          [
+            "那座老房子里",
+            5
+          ],
+          [
+            "正发生",
+            3
+          ],
+          [
+            "怪事",
+            0
+          ]
+        ]
+      },
+      {
+        "t": "Nobody knows exactly what happened, but the ground near the river is wet.",
+        "zh": "没有人确切知道发生了什么，但河边地面是湿的。",
+        "g": 3,
+        "cz": [
+          [
+            "没有人确切知道",
+            1
+          ],
+          [
+            "发生了什么",
+            4
+          ],
+          [
+            "但河边地面是湿的",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "break",
+    "zh": "打破",
+    "syllables": [
+      "break"
+    ],
+    "tones": [
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Be careful, don't break it.",
+        "zh": "小心别打破它。",
+        "g": 1,
+        "cz": [
+          [
+            "小心别打破",
+            3
+          ],
+          [
+            "它",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The little ball may break the window glass.",
+        "zh": "小球可能会打破窗玻璃。",
+        "g": 2,
+        "cz": [
+          [
+            "小球",
+            2
+          ],
+          [
+            "可能会打破",
+            4
+          ],
+          [
+            "窗玻璃",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "If you drop the plate on the floor, it will break into many pieces.",
+        "zh": "盘子掉在地板上会摔成碎片。",
+        "g": 3,
+        "cz": [
+          [
+            "盘子",
+            4
+          ],
+          [
+            "掉在地板上",
+            7
+          ],
+          [
+            "会摔成碎片",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "crack",
+    "zh": "裂开",
+    "syllables": [
+      "crack"
+    ],
+    "tones": [
+      2
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "The egg starts to crack.",
+        "zh": "蛋开始裂开了。",
+        "g": 1,
+        "cz": [
+          [
+            "蛋",
+            1
+          ],
+          [
+            "开始",
+            2
+          ],
+          [
+            "裂开了",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Ice cracks loudly when it gets warm.",
+        "zh": "天气变暖时冰会咔咔裂开。",
+        "g": 2,
+        "cz": [
+          [
+            "天气变暖时",
+            4
+          ],
+          [
+            "冰",
+            0
+          ],
+          [
+            "会咔咔裂开",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The old wall cracks more every year, so workers must repair it soon.",
+        "zh": "老墙每年都裂得更多，工人必须尽快修补。",
+        "g": 3,
+        "cz": [
+          [
+            "老墙",
+            2
+          ],
+          [
+            "每年都裂得更多",
+            3
+          ],
+          [
+            "工人必须尽快修补",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "split",
+    "zh": "分开",
+    "syllables": [
+      "split"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Split the apple in half.",
+        "zh": "把苹果分开成两半。",
+        "g": 1,
+        "cz": [
+          [
+            "把苹果",
+            2
+          ],
+          [
+            "分开",
+            0
+          ],
+          [
+            "成两半",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The river splits into two small streams here.",
+        "zh": "这条河在这里分成两条小溪。",
+        "g": 2,
+        "cz": [
+          [
+            "这条河",
+            1
+          ],
+          [
+            "在这里",
+            7
+          ],
+          [
+            "分成",
+            2
+          ],
+          [
+            "两条小溪",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "At the end of the game, the two teams split the prize money fairly.",
+        "zh": "游戏结束时，两队公平地分了奖金。",
+        "g": 3,
+        "cz": [
+          [
+            "游戏结束时",
+            5
+          ],
+          [
+            "两队",
+            8
+          ],
+          [
+            "公平地分了",
+            9
+          ],
+          [
+            "奖金",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "tear",
+    "zh": "撕",
+    "syllables": [
+      "tear"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Do not tear the book.",
+        "zh": "不要撕书。",
+        "g": 1,
+        "cz": [
+          [
+            "不要撕",
+            2
+          ],
+          [
+            "书",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "My little sister may tear the paper into pieces.",
+        "zh": "我妹妹可能会把纸撕成碎片。",
+        "g": 2,
+        "cz": [
+          [
+            "我妹妹",
+            2
+          ],
+          [
+            "可能会把纸撕成碎片",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Be gentle with the gift wrap, or you will tear it open early.",
+        "zh": "拆礼物包装要轻一点，不然会提前把它撕开。",
+        "g": 3,
+        "cz": [
+          [
+            "拆礼物包装要轻一点",
+            4
+          ],
+          [
+            "不然会提前把它撕开",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "divide",
+    "zh": "分",
+    "syllables": [
+      "di",
+      "vide"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Divide ten by two.",
+        "zh": "十除以二。",
+        "g": 1,
+        "cz": [
+          [
+            "十",
+            1
+          ],
+          [
+            "除以",
+            0
+          ],
+          [
+            "二",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Please divide the cake into six equal pieces.",
+        "zh": "请把蛋糕分成六等份。",
+        "g": 2,
+        "cz": [
+          [
+            "请",
+            0
+          ],
+          [
+            "把蛋糕",
+            3
+          ],
+          [
+            "分成",
+            1
+          ],
+          [
+            "六等份",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The teacher asks us to divide into groups of four for the science project.",
+        "zh": "老师让我们分成四人一组做科学项目。",
+        "g": 3,
+        "cz": [
+          [
+            "老师让我们",
+            3
+          ],
+          [
+            "分成",
+            5
+          ],
+          [
+            "四人一组",
+            7
+          ],
+          [
+            "做科学项目",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "cut",
+    "zh": "切",
+    "syllables": [
+      "cut"
+    ],
+    "tones": [
+      2
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "I cut the cake.",
+        "zh": "我切蛋糕。",
+        "g": 1,
+        "cz": [
+          [
+            "我",
+            0
+          ],
+          [
+            "切",
+            1
+          ],
+          [
+            "蛋糕",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Grandma cuts vegetables with a sharp knife.",
+        "zh": "奶奶用锋利的刀切菜。",
+        "g": 2,
+        "cz": [
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "用锋利的刀",
+            4
+          ],
+          [
+            "切菜",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "In art class, we cut paper shapes and glue them onto our cards.",
+        "zh": "美术课上，我们剪出纸的形状并粘到卡片上。",
+        "g": 3,
+        "cz": [
+          [
+            "美术课上",
+            2
+          ],
+          [
+            "我们剪出",
+            4
+          ],
+          [
+            "纸的形状",
+            5
+          ],
+          [
+            "并粘到卡片上",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "bend",
+    "zh": "弯曲",
+    "syllables": [
+      "bend"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Bend your knees, please.",
+        "zh": "请弯曲你的膝盖。",
+        "g": 1,
+        "cz": [
+          [
+            "请",
+            3
+          ],
+          [
+            "弯曲",
+            0
+          ],
+          [
+            "你的膝盖",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The tall grass bends in the strong wind.",
+        "zh": "高高的草在强风中弯下腰。",
+        "g": 2,
+        "cz": [
+          [
+            "高高的草",
+            2
+          ],
+          [
+            "在强风中",
+            6
+          ],
+          [
+            "弯下腰",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The old bridge bends a little when heavy trucks drive across it.",
+        "zh": "重卡车开过时，老桥会微微弯曲。",
+        "g": 3,
+        "cz": [
+          [
+            "重卡车开过时",
+            7
+          ],
+          [
+            "老桥",
+            2
+          ],
+          [
+            "会微微弯曲",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "fold",
+    "zh": "折叠",
+    "syllables": [
+      "fold"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Fold the paper in two.",
+        "zh": "把纸对折。",
+        "g": 1,
+        "cz": [
+          [
+            "把纸",
+            2
+          ],
+          [
+            "对折",
+            0
+          ]
+        ]
+      },
+      {
+        "t": "Mom helps me fold the clean clothes.",
+        "zh": "妈妈帮我叠干净的衣服。",
+        "g": 2,
+        "cz": [
+          [
+            "妈妈",
+            0
+          ],
+          [
+            "帮我叠",
+            3
+          ],
+          [
+            "干净的衣服",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "First fold the corners of the letter, then put it into the small envelope.",
+        "zh": "先把信的角落折起来，再放进小信封。",
+        "g": 3,
+        "cz": [
+          [
+            "先把信的角落",
+            3
+          ],
+          [
+            "折起来",
+            1
+          ],
+          [
+            "再放进小信封",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "twist",
+    "zh": "拧",
+    "syllables": [
+      "twist"
+    ],
+    "tones": [
+      4
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Twist the cap off.",
+        "zh": "把盖子拧开。",
+        "g": 1,
+        "cz": [
+          [
+            "把盖子",
+            2
+          ],
+          [
+            "拧开",
+            0
+          ]
+        ]
+      },
+      {
+        "t": "The dancer twists her body to the music.",
+        "zh": "舞者随音乐扭转身体。",
+        "g": 2,
+        "cz": [
+          [
+            "舞者",
+            1
+          ],
+          [
+            "随音乐",
+            6
+          ],
+          [
+            "扭转",
+            2
+          ],
+          [
+            "身体",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Hold the jar tight and twist the lid as hard as you can.",
+        "zh": "抓紧罐子，用尽全力拧盖子。",
+        "g": 3,
+        "cz": [
+          [
+            "抓紧罐子",
+            2
+          ],
+          [
+            "用尽全力",
+            11
+          ],
+          [
+            "拧",
+            5
+          ],
+          [
+            "盖子",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "stretch",
+    "zh": "伸展",
+    "syllables": [
+      "stretch"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "The cat wakes and stretches.",
+        "zh": "猫醒来伸了个懒腰。",
+        "g": 1,
+        "cz": [
+          [
+            "猫",
+            1
+          ],
+          [
+            "醒来",
+            2
+          ],
+          [
+            "伸了个懒腰",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "We stretch our arms before the running race.",
+        "zh": "赛跑前我们伸展手臂。",
+        "g": 2,
+        "cz": [
+          [
+            "赛跑前",
+            4
+          ],
+          [
+            "我们",
+            0
+          ],
+          [
+            "伸展",
+            1
+          ],
+          [
+            "手臂",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "After sitting for a long time, stand up and stretch your legs slowly.",
+        "zh": "坐了很久之后，站起来慢慢伸展双腿。",
+        "g": 3,
+        "cz": [
+          [
+            "坐了很久之后",
+            1
+          ],
+          [
+            "站起来",
+            6
+          ],
+          [
+            "慢慢伸展",
+            9
+          ],
+          [
+            "双腿",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "spread",
+    "zh": "展开",
+    "syllables": [
+      "spread"
+    ],
+    "tones": [
+      2
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "The bird spreads its wings.",
+        "zh": "鸟展开翅膀。",
+        "g": 1,
+        "cz": [
+          [
+            "鸟",
+            1
+          ],
+          [
+            "展开",
+            2
+          ],
+          [
+            "翅膀",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Grandma spreads a big blanket on the grass.",
+        "zh": "奶奶在草地上铺开大毯子。",
+        "g": 2,
+        "cz": [
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "在草地上",
+            6
+          ],
+          [
+            "铺开",
+            1
+          ],
+          [
+            "大毯子",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Good news spreads quickly through the small town, and soon everyone knows about it.",
+        "zh": "好消息迅速在小镇传开，不久人人皆知。",
+        "g": 3,
+        "cz": [
+          [
+            "好消息",
+            1
+          ],
+          [
+            "迅速",
+            3
+          ],
+          [
+            "在小镇传开",
+            2
+          ],
+          [
+            "不久人人皆知",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "grow",
+    "zh": "生长",
+    "syllables": [
+      "grow"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Plants grow in spring.",
+        "zh": "植物在春天生长。",
+        "g": 1,
+        "cz": [
+          [
+            "植物",
+            0
+          ],
+          [
+            "在春天",
+            2
+          ],
+          [
+            "生长",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The puppy grows bigger every single month.",
+        "zh": "小狗每个月都长得更大。",
+        "g": 2,
+        "cz": [
+          [
+            "小狗",
+            1
+          ],
+          [
+            "每个月都",
+            4
+          ],
+          [
+            "长得更大",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "If you water the seeds every day, tall sunflowers will grow in your garden.",
+        "zh": "如果每天浇种子，花园里会长出高高的向日葵。",
+        "g": 3,
+        "cz": [
+          [
+            "如果每天浇种子",
+            4
+          ],
+          [
+            "花园里会长出",
+            10
+          ],
+          [
+            "高高的向日葵",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "look",
+    "zh": "看",
+    "syllables": [
+      "look"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Look at that rainbow!",
+        "zh": "看那道彩虹！",
+        "g": 1,
+        "cz": [
+          [
+            "看",
+            0
+          ],
+          [
+            "那道彩虹",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The owl looks around quietly at night.",
+        "zh": "猫头鹰夜里安静地四处看。",
+        "g": 2,
+        "cz": [
+          [
+            "猫头鹰",
+            1
+          ],
+          [
+            "夜里",
+            5
+          ],
+          [
+            "安静地",
+            4
+          ],
+          [
+            "四处看",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "When you look both ways before crossing, the busy street becomes much safer.",
+        "zh": "过马路前两边都看看，繁忙的街道就安全多了。",
+        "g": 3,
+        "cz": [
+          [
+            "过马路前",
+            5
+          ],
+          [
+            "两边都看看",
+            2
+          ],
+          [
+            "繁忙的街道",
+            8
+          ],
+          [
+            "就安全多了",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "see",
+    "zh": "看见",
+    "syllables": [
+      "see"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "I can see the moon.",
+        "zh": "我能看见月亮。",
+        "g": 1,
+        "cz": [
+          [
+            "我",
+            0
+          ],
+          [
+            "能看见",
+            2
+          ],
+          [
+            "月亮",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "From the hill we see the whole city.",
+        "zh": "从山上我们看见整座城市。",
+        "g": 2,
+        "cz": [
+          [
+            "从山上",
+            2
+          ],
+          [
+            "我们",
+            3
+          ],
+          [
+            "看见",
+            4
+          ],
+          [
+            "整座城市",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Wear these glasses and you will see the small words clearly.",
+        "zh": "戴上这副眼镜，你就能看清小字了。",
+        "g": 3,
+        "cz": [
+          [
+            "戴上这副眼镜",
+            2
+          ],
+          [
+            "你就能看清",
+            6
+          ],
+          [
+            "小字了",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "listen",
+    "zh": "听",
+    "syllables": [
+      "lis",
+      "ten"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Listen to the teacher now.",
+        "zh": "现在听老师讲。",
+        "g": 1,
+        "cz": [
+          [
+            "现在",
+            4
+          ],
+          [
+            "听",
+            0
+          ],
+          [
+            "老师讲",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "We listen to stories before bedtime every night.",
+        "zh": "我们每晚睡前听故事。",
+        "g": 2,
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "每晚睡前",
+            6
+          ],
+          [
+            "听",
+            1
+          ],
+          [
+            "故事",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Close your eyes, listen carefully, and guess which bird is singing in the tree.",
+        "zh": "闭上眼睛仔细听，猜猜树上哪只鸟在唱歌。",
+        "g": 3,
+        "cz": [
+          [
+            "闭上眼睛",
+            2
+          ],
+          [
+            "仔细听",
+            3
+          ],
+          [
+            "猜猜树上哪只鸟在唱歌",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hear",
+    "zh": "听见",
+    "syllables": [
+      "hear"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "I hear the doorbell ring.",
+        "zh": "我听见门铃响。",
+        "g": 1,
+        "cz": [
+          [
+            "我",
+            0
+          ],
+          [
+            "听见",
+            1
+          ],
+          [
+            "门铃响",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "In the forest you hear many strange sounds.",
+        "zh": "在森林里你会听见许多怪声。",
+        "g": 2,
+        "cz": [
+          [
+            "在森林里",
+            2
+          ],
+          [
+            "你会",
+            3
+          ],
+          [
+            "听见",
+            4
+          ],
+          [
+            "许多怪声",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Grandma cannot hear well, so we speak slowly and clearly to her.",
+        "zh": "奶奶听不清，所以我们对她说话又慢又清楚。",
+        "g": 3,
+        "cz": [
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "听不清",
+            2
+          ],
+          [
+            "所以我们对",
+            5
+          ],
+          [
+            "她说话又慢又清楚",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "talk",
+    "zh": "交谈",
+    "syllables": [
+      "talk"
+    ],
+    "tones": [
+      2
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "May I talk to you?",
+        "zh": "我能和你谈谈吗？",
+        "g": 1,
+        "cz": [
+          [
+            "我能和你",
+            4
+          ],
+          [
+            "谈谈",
+            2
+          ],
+          [
+            "吗",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The two friends talk about their favorite games.",
+        "zh": "两个朋友谈论他们喜欢的游戏。",
+        "g": 2,
+        "cz": [
+          [
+            "两个朋友",
+            2
+          ],
+          [
+            "谈论",
+            3
+          ],
+          [
+            "他们喜欢的游戏",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "During the long trip, we talk, sing and count the red cars we pass.",
+        "zh": "长途旅行中，我们聊天、唱歌，还数经过的红车。",
+        "g": 3,
+        "cz": [
+          [
+            "长途旅行中",
+            3
+          ],
+          [
+            "我们聊天",
+            5
+          ],
+          [
+            "唱歌",
+            6
+          ],
+          [
+            "还数经过的红车",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "tell",
+    "zh": "告诉",
+    "syllables": [
+      "tell"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Tell me a story.",
+        "zh": "给我讲个故事。",
+        "g": 1,
+        "cz": [
+          [
+            "给我讲",
+            0
+          ],
+          [
+            "个故事",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Please tell me the way to the station.",
+        "zh": "请告诉我去车站的路。",
+        "g": 2,
+        "cz": [
+          [
+            "请",
+            0
+          ],
+          [
+            "告诉",
+            1
+          ],
+          [
+            "我",
+            2
+          ],
+          [
+            "去车站的路",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The police officer asks the boy to tell the truth about the lost dog.",
+        "zh": "警察让男孩说出关于走失的狗的真相。",
+        "g": 3,
+        "cz": [
+          [
+            "警察",
+            1
+          ],
+          [
+            "让男孩",
+            5
+          ],
+          [
+            "说出",
+            7
+          ],
+          [
+            "关于走失的狗的真相",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ask",
+    "zh": "问",
+    "syllables": [
+      "ask"
+    ],
+    "tones": [
+      2
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Ask your teacher for help.",
+        "zh": "有困难就问老师。",
+        "g": 1,
+        "cz": [
+          [
+            "有困难就",
+            3
+          ],
+          [
+            "问",
+            0
+          ],
+          [
+            "老师",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The reporter asks the singer many funny questions.",
+        "zh": "记者问歌手许多有趣的问题。",
+        "g": 2,
+        "cz": [
+          [
+            "记者",
+            1
+          ],
+          [
+            "问",
+            2
+          ],
+          [
+            "歌手",
+            4
+          ],
+          [
+            "许多有趣的问题",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "If you don't know the answer, just raise your hand and ask politely.",
+        "zh": "如果不知道答案，就举手礼貌地问。",
+        "g": 3,
+        "cz": [
+          [
+            "如果不知道答案",
+            5
+          ],
+          [
+            "就举手",
+            7
+          ],
+          [
+            "礼貌地问",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "think",
+    "zh": "思考",
+    "syllables": [
+      "think"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Think before you answer.",
+        "zh": "回答前先思考。",
+        "g": 1,
+        "cz": [
+          [
+            "回答前",
+            2
+          ],
+          [
+            "先思考",
+            0
+          ]
+        ]
+      },
+      {
+        "t": "The fox thinks hard before jumping over the fence.",
+        "zh": "狐狸跳篱笆前认真思考。",
+        "g": 2,
+        "cz": [
+          [
+            "狐狸",
+            1
+          ],
+          [
+            "跳篱笆前",
+            4
+          ],
+          [
+            "认真思考",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Good readers think about the story and ask questions while they read each page.",
+        "zh": "会读书的人一边读一边思考故事并提出问题。",
+        "g": 3,
+        "cz": [
+          [
+            "会读书的人",
+            1
+          ],
+          [
+            "一边读一边思考故事",
+            2
+          ],
+          [
+            "并提出问题",
+            7
+          ]
+        ]
+      }
+    ]
+  }
+]

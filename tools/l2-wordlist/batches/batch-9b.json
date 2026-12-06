@@ -1,0 +1,1998 @@
+[
+ {
+  "word": "screw",
+  "zh": "拧紧",
+  "syllables": [
+   "screw"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Screw the cap on tightly.",
+    "zh": "把瓶盖拧紧。",
+    "g": 1,
+    "cz": [
+     [
+      "把瓶盖",
+      2
+     ],
+     [
+      "拧紧",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Dad screws a shelf to the wall.",
+    "zh": "爸爸把架子拧在墙上。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "把架子",
+      3
+     ],
+     [
+      "拧在墙上",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa screws four legs onto the new wooden table in the garage.",
+    "zh": "爷爷在车库里把四条腿拧到新木桌上。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "在车库里",
+      11
+     ],
+     [
+      "把四条腿",
+      3
+     ],
+     [
+      "拧到",
+      1
+     ],
+     [
+      "新木桌上",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rush",
+  "zh": "冲",
+  "syllables": [
+   "rush"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Don't rush in the hall.",
+    "zh": "不要在走廊里奔跑。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "在走廊里",
+      4
+     ],
+     [
+      "奔跑",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We rush home when it starts to rain.",
+    "zh": "开始下雨时我们赶忙回家。",
+    "g": 2,
+    "cz": [
+     [
+      "开始下雨时",
+      5
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "赶忙",
+      1
+     ],
+     [
+      "回家",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The mother duck rushes across the road to gather her ducklings.",
+    "zh": "鸭妈妈冲过马路去把小鸭子们聚拢。",
+    "g": 3,
+    "cz": [
+     [
+      "鸭妈妈",
+      2
+     ],
+     [
+      "冲过",
+      3
+     ],
+     [
+      "马路",
+      6
+     ],
+     [
+      "去把小鸭子们",
+      10
+     ],
+     [
+      "聚拢",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hurry",
+  "zh": "赶快",
+  "syllables": [
+   "hur",
+   "ry"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Hurry up, or we'll be late.",
+    "zh": "快点，不然我们要迟到了。",
+    "g": 1,
+    "cz": [
+     [
+      "快点",
+      0
+     ],
+     [
+      "不然",
+      2
+     ],
+     [
+      "我们要迟到了",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She hurries to catch the school bus.",
+    "zh": "她赶快去赶校车。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "赶快",
+      1
+     ],
+     [
+      "去赶",
+      3
+     ],
+     [
+      "校车",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The rabbit hurries back to the burrow before the fox comes near.",
+    "zh": "狐狸靠近之前，兔子赶快跑回洞穴。",
+    "g": 3,
+    "cz": [
+     [
+      "狐狸",
+      9
+     ],
+     [
+      "靠近之前",
+      7
+     ],
+     [
+      "兔子",
+      1
+     ],
+     [
+      "赶快",
+      2
+     ],
+     [
+      "跑回",
+      3
+     ],
+     [
+      "洞穴",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "touch",
+  "zh": "触摸",
+  "syllables": [
+   "touch"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Don't touch the wet paint.",
+    "zh": "别碰未干的油漆。",
+    "g": 1,
+    "cz": [
+     [
+      "别碰",
+      1
+     ],
+     [
+      "未干的",
+      3
+     ],
+     [
+      "油漆",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The baby touches everything in the room.",
+    "zh": "小宝宝摸房间里的每样东西。",
+    "g": 2,
+    "cz": [
+     [
+      "小宝宝",
+      1
+     ],
+     [
+      "摸",
+      2
+     ],
+     [
+      "房间里的",
+      6
+     ],
+     [
+      "每样东西",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Blind people read special books by touching the raised dots.",
+    "zh": "盲人通过触摸凸起的点来读特殊的书。",
+    "g": 3,
+    "cz": [
+     [
+      "盲人",
+      0
+     ],
+     [
+      "通过",
+      5
+     ],
+     [
+      "触摸",
+      6
+     ],
+     [
+      "凸起的点",
+      9
+     ],
+     [
+      "来读",
+      2
+     ],
+     [
+      "特殊的书",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hit",
+  "zh": "击打",
+  "syllables": [
+   "hit"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Hit the drum with me.",
+    "zh": "和我一起敲鼓。",
+    "g": 1,
+    "cz": [
+     [
+      "和我一起",
+      4
+     ],
+     [
+      "敲",
+      0
+     ],
+     [
+      "鼓",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Baseball players hit the ball far.",
+    "zh": "棒球手把球打得很远。",
+    "g": 2,
+    "cz": [
+     [
+      "棒球手",
+      1
+     ],
+     [
+      "把球",
+      4
+     ],
+     [
+      "打得",
+      2
+     ],
+     [
+      "很远",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The woodpecker hits the tree again and again looking for bugs.",
+    "zh": "啄木鸟一次又一次敲击树木找虫子。",
+    "g": 3,
+    "cz": [
+     [
+      "啄木鸟",
+      1
+     ],
+     [
+      "一次又一次",
+      5
+     ],
+     [
+      "敲击",
+      2
+     ],
+     [
+      "树木",
+      4
+     ],
+     [
+      "找虫子",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "knock",
+  "zh": "敲",
+  "syllables": [
+   "knock"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Knock on the door first.",
+    "zh": "先敲一下门。",
+    "g": 1,
+    "cz": [
+     [
+      "先",
+      4
+     ],
+     [
+      "敲一下",
+      0
+     ],
+     [
+      "门",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Someone knocks on the door at night.",
+    "zh": "夜里有人敲门。",
+    "g": 2,
+    "cz": [
+     [
+      "夜里",
+      6
+     ],
+     [
+      "有人",
+      0
+     ],
+     [
+      "敲门",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The woodpecker knocks on the trunk like a little drummer.",
+    "zh": "啄木鸟像小鼓手一样敲着树干。",
+    "g": 3,
+    "cz": [
+     [
+      "啄木鸟",
+      1
+     ],
+     [
+      "像小鼓手一样",
+      9
+     ],
+     [
+      "敲着",
+      2
+     ],
+     [
+      "树干",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crash",
+  "zh": "撞击",
+  "syllables": [
+   "crash"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Be careful, don't crash.",
+    "zh": "小心，别撞到。",
+    "g": 1,
+    "cz": [
+     [
+      "小心",
+      1
+     ],
+     [
+      "别撞到",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Two toy cars crash into each other.",
+    "zh": "两辆玩具汽车撞在一起。",
+    "g": 2,
+    "cz": [
+     [
+      "两辆",
+      0
+     ],
+     [
+      "玩具汽车",
+      2
+     ],
+     [
+      "撞在",
+      3
+     ],
+     [
+      "一起",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The big wave crashes against the rocks and splashes everyone nearby.",
+    "zh": "大浪拍打礁石，溅了旁边所有人一身水。",
+    "g": 3,
+    "cz": [
+     [
+      "大浪",
+      2
+     ],
+     [
+      "拍打",
+      3
+     ],
+     [
+      "礁石",
+      6
+     ],
+     [
+      "溅了旁边所有人一身水",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "throw",
+  "zh": "扔",
+  "syllables": [
+   "throw"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Throw the ball to dad.",
+    "zh": "把球扔给爸爸。",
+    "g": 1,
+    "cz": [
+     [
+      "把球",
+      2
+     ],
+     [
+      "扔给",
+      0
+     ],
+     [
+      "爸爸",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Monkeys throw nuts from the tall tree.",
+    "zh": "猴子从高高的树上扔坚果。",
+    "g": 2,
+    "cz": [
+     [
+      "猴子",
+      0
+     ],
+     [
+      "从高高的树上",
+      6
+     ],
+     [
+      "扔",
+      1
+     ],
+     [
+      "坚果",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The fisherman throws his net into the sea at sunrise every day.",
+    "zh": "渔夫每天日出时把渔网撒进大海。",
+    "g": 3,
+    "cz": [
+     [
+      "渔夫",
+      1
+     ],
+     [
+      "每天日出时",
+      9
+     ],
+     [
+      "把渔网",
+      4
+     ],
+     [
+      "撒进",
+      2
+     ],
+     [
+      "大海",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rub",
+  "zh": "揉",
+  "syllables": [
+   "rub"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Rub your hands to get warm.",
+    "zh": "搓搓手取暖。",
+    "g": 1,
+    "cz": [
+     [
+      "搓搓手",
+      0
+     ],
+     [
+      "取暖",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The cat rubs against my legs.",
+    "zh": "小猫在我腿上蹭来蹭去。",
+    "g": 2,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "在我腿上",
+      5
+     ],
+     [
+      "蹭来蹭去",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Aladdin rubs the old lamp and a friendly genie appears.",
+    "zh": "阿拉丁擦了擦旧油灯，一位友好的精灵出现了。",
+    "g": 3,
+    "cz": [
+     [
+      "阿拉丁",
+      0
+     ],
+     [
+      "擦了擦",
+      1
+     ],
+     [
+      "旧油灯",
+      4
+     ],
+     [
+      "一位友好的精灵",
+      8
+     ],
+     [
+      "出现了",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pull",
+  "zh": "拉",
+  "syllables": [
+   "pull"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Pull the rope, please.",
+    "zh": "请拉绳子。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      3
+     ],
+     [
+      "拉",
+      0
+     ],
+     [
+      "绳子",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The dog pulls its leash toward the park.",
+    "zh": "小狗拉着牵引绳往公园走。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "拉着",
+      2
+     ],
+     [
+      "牵引绳",
+      4
+     ],
+     [
+      "往公园走",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa pulls a little cart full of fresh vegetables to the market.",
+    "zh": "爷爷拉着装满新鲜蔬菜的小车去市场。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "拉着",
+      1
+     ],
+     [
+      "装满新鲜蔬菜的",
+      8
+     ],
+     [
+      "小车",
+      4
+     ],
+     [
+      "去市场",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "push",
+  "zh": "推",
+  "syllables": [
+   "push"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Push the swing for me.",
+    "zh": "帮我推秋千。",
+    "g": 1,
+    "cz": [
+     [
+      "帮我",
+      4
+     ],
+     [
+      "推",
+      0
+     ],
+     [
+      "秋千",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We push the cart through the muddy road.",
+    "zh": "我们推着小车穿过泥泞的路。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "推着",
+      1
+     ],
+     [
+      "小车",
+      3
+     ],
+     [
+      "穿过",
+      4
+     ],
+     [
+      "泥泞的路",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The wind pushes the little sailboat across the quiet lake.",
+    "zh": "风推着小帆船穿过安静的湖面。",
+    "g": 3,
+    "cz": [
+     [
+      "风",
+      1
+     ],
+     [
+      "推着",
+      2
+     ],
+     [
+      "小帆船",
+      5
+     ],
+     [
+      "穿过",
+      6
+     ],
+     [
+      "安静的湖面",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "press",
+  "zh": "按压",
+  "syllables": [
+   "press"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Press the big red button.",
+    "zh": "按下红色大按钮。",
+    "g": 1,
+    "cz": [
+     [
+      "按下",
+      0
+     ],
+     [
+      "红色",
+      3
+     ],
+     [
+      "大按钮",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom presses the stamps onto the letter.",
+    "zh": "妈妈把邮票按在信封上。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "把邮票",
+      3
+     ],
+     [
+      "按在",
+      1
+     ],
+     [
+      "信封上",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The children press autumn leaves inside a heavy book to keep them flat.",
+    "zh": "孩子们把秋叶压进厚厚的书里，让它们保持平整。",
+    "g": 3,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "把秋叶",
+      4
+     ],
+     [
+      "压进",
+      2
+     ],
+     [
+      "厚厚的书里",
+      8
+     ],
+     [
+      "让它们保持平整",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "close",
+  "zh": "关上",
+  "syllables": [
+   "close"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Close your eyes and dream.",
+    "zh": "闭上眼睛做梦吧。",
+    "g": 1,
+    "cz": [
+     [
+      "闭上",
+      0
+     ],
+     [
+      "眼睛",
+      2
+     ],
+     [
+      "做梦吧",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Flowers close their petals at night.",
+    "zh": "花在夜里合拢花瓣。",
+    "g": 2,
+    "cz": [
+     [
+      "花",
+      0
+     ],
+     [
+      "在夜里",
+      5
+     ],
+     [
+      "合拢",
+      1
+     ],
+     [
+      "花瓣",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Librarians close all the windows before the storm arrives at dusk.",
+    "zh": "黄昏暴风雨来临前，图书管理员关上所有的窗户。",
+    "g": 3,
+    "cz": [
+     [
+      "黄昏暴风雨",
+      7
+     ],
+     [
+      "来临前",
+      5
+     ],
+     [
+      "图书管理员",
+      0
+     ],
+     [
+      "关上",
+      1
+     ],
+     [
+      "所有的",
+      2
+     ],
+     [
+      "窗户",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "shut",
+  "zh": "关闭",
+  "syllables": [
+   "shut"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Shut the gate behind you.",
+    "zh": "关上你身后的门。",
+    "g": 1,
+    "cz": [
+     [
+      "关上",
+      0
+     ],
+     [
+      "你身后的",
+      4
+     ],
+     [
+      "门",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The shop shuts at nine every evening.",
+    "zh": "店铺每天晚上九点关门。",
+    "g": 2,
+    "cz": [
+     [
+      "店铺",
+      1
+     ],
+     [
+      "每天晚上",
+      6
+     ],
+     [
+      "九点",
+      4
+     ],
+     [
+      "关门",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The old owl shuts both eyes and sleeps through the bright morning.",
+    "zh": "老猫头鹰闭上双眼，睡过明亮的早晨。",
+    "g": 3,
+    "cz": [
+     [
+      "老猫头鹰",
+      2
+     ],
+     [
+      "闭上",
+      3
+     ],
+     [
+      "双眼",
+      5
+     ],
+     [
+      "睡过",
+      7
+     ],
+     [
+      "明亮的",
+      10
+     ],
+     [
+      "早晨",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fit",
+  "zh": "合适",
+  "syllables": [
+   "fit"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Do these shoes fit?",
+    "zh": "这双鞋合适吗？",
+    "g": 1,
+    "cz": [
+     [
+      "这双鞋",
+      2
+     ],
+     [
+      "合适",
+      3
+     ],
+     [
+      "吗",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "All the puzzle pieces fit together nicely.",
+    "zh": "所有拼图碎片都能正好拼在一起。",
+    "g": 2,
+    "cz": [
+     [
+      "所有",
+      0
+     ],
+     [
+      "拼图碎片",
+      3
+     ],
+     [
+      "都能",
+      4
+     ],
+     [
+      "正好拼在一起",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The little snail fits perfectly inside its round shell home.",
+    "zh": "小蜗牛正好装进圆圆的壳里。",
+    "g": 3,
+    "cz": [
+     [
+      "小蜗牛",
+      2
+     ],
+     [
+      "正好",
+      4
+     ],
+     [
+      "装进",
+      3
+     ],
+     [
+      "圆圆的壳里",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "enter",
+  "zh": "进入",
+  "syllables": [
+   "en",
+   "ter"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Enter the classroom quietly.",
+    "zh": "安静地走进教室。",
+    "g": 1,
+    "cz": [
+     [
+      "安静地",
+      3
+     ],
+     [
+      "走进",
+      0
+     ],
+     [
+      "教室",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The knight enters the castle with a torch.",
+    "zh": "骑士举着火把进入城堡。",
+    "g": 2,
+    "cz": [
+     [
+      "骑士",
+      1
+     ],
+     [
+      "举着火把",
+      7
+     ],
+     [
+      "进入",
+      2
+     ],
+     [
+      "城堡",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Alice enters a strange world through the little wooden door.",
+    "zh": "爱丽丝穿过那扇小木门，进入一个奇妙的世界。",
+    "g": 3,
+    "cz": [
+     [
+      "爱丽丝",
+      0
+     ],
+     [
+      "穿过那扇小木门",
+      9
+     ],
+     [
+      "进入",
+      1
+     ],
+     [
+      "一个奇妙的",
+      3
+     ],
+     [
+      "世界",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fill",
+  "zh": "装满",
+  "syllables": [
+   "fill"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Fill the cup with juice.",
+    "zh": "把杯子装满果汁。",
+    "g": 1,
+    "cz": [
+     [
+      "把杯子",
+      2
+     ],
+     [
+      "装满",
+      0
+     ],
+     [
+      "果汁",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Rain fills the little pond quickly.",
+    "zh": "雨水很快灌满小池塘。",
+    "g": 2,
+    "cz": [
+     [
+      "雨水",
+      0
+     ],
+     [
+      "很快",
+      5
+     ],
+     [
+      "灌满",
+      1
+     ],
+     [
+      "小池塘",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The baker fills warm bread with sweet red bean paste.",
+    "zh": "面包师把热面包灌满甜甜的红豆沙。",
+    "g": 3,
+    "cz": [
+     [
+      "面包师",
+      1
+     ],
+     [
+      "把热面包",
+      4
+     ],
+     [
+      "灌满",
+      2
+     ],
+     [
+      "甜甜的",
+      6
+     ],
+     [
+      "红豆沙",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pump",
+  "zh": "打气",
+  "syllables": [
+   "pump"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Pump air into the ball.",
+    "zh": "给球打气。",
+    "g": 1,
+    "cz": [
+     [
+      "给球",
+      4
+     ],
+     [
+      "打气",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Dad pumps air into the bike tires.",
+    "zh": "爸爸给自行车轮胎打气。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "给自行车轮胎",
+      6
+     ],
+     [
+      "打气",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The farmer pumps water from the deep well to his rice field.",
+    "zh": "农夫从深井里抽水去浇稻田。",
+    "g": 3,
+    "cz": [
+     [
+      "农夫",
+      1
+     ],
+     [
+      "从深井里",
+      7
+     ],
+     [
+      "抽水",
+      2
+     ],
+     [
+      "去浇",
+      8
+     ],
+     [
+      "稻田",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spill",
+  "zh": "洒出",
+  "syllables": [
+   "spill"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Don't spill the milk.",
+    "zh": "别把牛奶洒了。",
+    "g": 1,
+    "cz": [
+     [
+      "别把牛奶",
+      3
+     ],
+     [
+      "洒了",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Be careful or the soup spills.",
+    "zh": "小心，不然汤会洒出来。",
+    "g": 2,
+    "cz": [
+     [
+      "小心",
+      1
+     ],
+     [
+      "不然",
+      2
+     ],
+     [
+      "汤会",
+      4
+     ],
+     [
+      "洒出来",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The clumsy bear spills honey all over his fur while eating breakfast.",
+    "zh": "笨拙的熊吃早餐时把蜂蜜洒得全身都是。",
+    "g": 3,
+    "cz": [
+     [
+      "笨拙的熊",
+      2
+     ],
+     [
+      "吃早餐时",
+      11
+     ],
+     [
+      "把蜂蜜",
+      4
+     ],
+     [
+      "洒得全身都是",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spray",
+  "zh": "喷洒",
+  "syllables": [
+   "spray"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Spray water on the flowers.",
+    "zh": "给花喷点水。",
+    "g": 1,
+    "cz": [
+     [
+      "给花",
+      4
+     ],
+     [
+      "喷点水",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Gardeners spray the plants every morning.",
+    "zh": "园丁每天早上给植物喷水。",
+    "g": 2,
+    "cz": [
+     [
+      "园丁",
+      0
+     ],
+     [
+      "每天早上",
+      5
+     ],
+     [
+      "给植物",
+      3
+     ],
+     [
+      "喷水",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The little skunk sprays a bad smell to scare away the fox.",
+    "zh": "小臭鼬喷出臭味吓跑狐狸。",
+    "g": 3,
+    "cz": [
+     [
+      "小臭鼬",
+      2
+     ],
+     [
+      "喷出",
+      3
+     ],
+     [
+      "臭味",
+      6
+     ],
+     [
+      "吓跑",
+      8
+     ],
+     [
+      "狐狸",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "clear",
+  "zh": "清理",
+  "syllables": [
+   "clear"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Clear the blocks away, please.",
+    "zh": "请把积木收走。",
+    "g": 1,
+    "cz": [
+     [
+      "请把积木",
+      2
+     ],
+     [
+      "收走",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Workers clear the snow from the road.",
+    "zh": "工人把路上的雪清除干净。",
+    "g": 2,
+    "cz": [
+     [
+      "工人",
+      0
+     ],
+     [
+      "把路上的雪",
+      3
+     ],
+     [
+      "清除干净",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The farmer clears dry leaves from the garden before winter comes.",
+    "zh": "冬天来之前，农夫把花园里的干落叶清理掉。",
+    "g": 3,
+    "cz": [
+     [
+      "冬天来之前",
+      8
+     ],
+     [
+      "农夫",
+      1
+     ],
+     [
+      "把花园里的",
+      7
+     ],
+     [
+      "干落叶",
+      4
+     ],
+     [
+      "清理掉",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wipe",
+  "zh": "擦拭",
+  "syllables": [
+   "wipe"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Wipe your mouth after eating.",
+    "zh": "吃完后擦擦嘴。",
+    "g": 1,
+    "cz": [
+     [
+      "吃完后",
+      4
+     ],
+     [
+      "擦擦嘴",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Mom wipes the table with a towel.",
+    "zh": "妈妈用毛巾擦桌子。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "用毛巾",
+      6
+     ],
+     [
+      "擦",
+      1
+     ],
+     [
+      "桌子",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The elephant wipes his big ears with a bundle of leaves.",
+    "zh": "大象用一束叶子擦自己的大耳朵。",
+    "g": 3,
+    "cz": [
+     [
+      "大象",
+      1
+     ],
+     [
+      "用一束叶子",
+      10
+     ],
+     [
+      "擦自己的",
+      2
+     ],
+     [
+      "大耳朵",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "leave",
+  "zh": "离开",
+  "syllables": [
+   "leave"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Time to leave the park.",
+    "zh": "该离开公园了。",
+    "g": 1,
+    "cz": [
+     [
+      "该离开",
+      2
+     ],
+     [
+      "公园了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Birds leave the cold north in autumn.",
+    "zh": "秋天鸟儿离开寒冷的北方。",
+    "g": 2,
+    "cz": [
+     [
+      "秋天",
+      6
+     ],
+     [
+      "鸟儿",
+      0
+     ],
+     [
+      "离开",
+      1
+     ],
+     [
+      "寒冷的",
+      3
+     ],
+     [
+      "北方",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The lost kitten leaves the warm shop and follows the boy home.",
+    "zh": "迷路的小猫离开温暖的小店，跟着男孩回家。",
+    "g": 3,
+    "cz": [
+     [
+      "迷路的小猫",
+      2
+     ],
+     [
+      "离开",
+      3
+     ],
+     [
+      "温暖的",
+      5
+     ],
+     [
+      "小店",
+      6
+     ],
+     [
+      "跟着男孩",
+      10
+     ],
+     [
+      "回家",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quit",
+  "zh": "放弃",
+  "syllables": [
+   "quit"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Don't quit now, keep trying.",
+    "zh": "现在别放弃，继续试。",
+    "g": 1,
+    "cz": [
+     [
+      "现在别放弃",
+      1
+     ],
+     [
+      "继续试",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He never quits when the game gets hard.",
+    "zh": "游戏变难时他从不放弃。",
+    "g": 2,
+    "cz": [
+     [
+      "游戏",
+      5
+     ],
+     [
+      "变难时",
+      7
+     ],
+     [
+      "他",
+      0
+     ],
+     [
+      "从不放弃",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The tiny snail never quits climbing the tall garden wall.",
+    "zh": "小蜗牛从不放弃爬上高高的花园墙。",
+    "g": 3,
+    "cz": [
+     [
+      "小蜗牛",
+      2
+     ],
+     [
+      "从不放弃爬上",
+      4
+     ],
+     [
+      "高高的",
+      7
+     ],
+     [
+      "花园墙",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "arrive",
+  "zh": "到达",
+  "syllables": [
+   "ar",
+   "rive"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "We arrive at grandma's house.",
+    "zh": "我们到达奶奶家。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "到达",
+      1
+     ],
+     [
+      "奶奶家",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The school bus arrives at eight sharp.",
+    "zh": "校车八点整到达。",
+    "g": 2,
+    "cz": [
+     [
+      "校车",
+      2
+     ],
+     [
+      "八点整",
+      6
+     ],
+     [
+      "到达",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "When the circus train finally arrives, all the children cheer loudly.",
+    "zh": "马戏团火车终于到达时，孩子们都大声欢呼。",
+    "g": 3,
+    "cz": [
+     [
+      "马戏团火车",
+      3
+     ],
+     [
+      "终于",
+      4
+     ],
+     [
+      "到达时",
+      5
+     ],
+     [
+      "孩子们",
+      8
+     ],
+     [
+      "都大声欢呼",
+      9
+     ]
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,6626 @@
+{
+ "meta": {
+  "source": "《1368个单词就够了》王乐平 · ~/Projects/1368",
+  "generated": "2026-12-06",
+  "decisions": [
+   "全收 952（D1）",
+   "按书章节切档（D2）：具体名词+构成/属性名词+单纯动词=L2，其余=L3",
+   "剔 9 词（D3）：damn/beer/wine/drug/jail/war/blood/kill/hang"
+  ],
+  "counts": {
+   "2": 396,
+   "3": 548
+  },
+  "total": 944
+ },
+ "words": [
+  {
+   "word": "time",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "morning",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "afternoon",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "noon",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "night",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "tonight",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "tomorrow",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "yesterday",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "date",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "moment",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "period",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "history",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "future",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "age",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "wind",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "mountain",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "air",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "water",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "fire",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "ice",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "smoke",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "heat",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "ground",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "sky",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "river",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "field",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "stone",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "grass",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "crop",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "bull",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "reptile",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "insect",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "bee",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "butterfly",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "spider",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "bacteria",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "place",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "restaurant",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "hotel",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "university",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "factory",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "store",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "club",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "bar",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "court",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "market",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "town",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "city",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "organization",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "company",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "charity",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "voice",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "music",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "meat",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "steak",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "dessert",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "noodle",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "pie",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "sauce",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "meal",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "lettuce",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "bean",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "ingredient",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "oil",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "sugar",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "salt",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "butter",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "cream",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "coffee",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "alcohol",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "nutrient",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "mineral",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "vitamin",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "protein",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "disease",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "fever",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "flu",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "cancer",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "office",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "room",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "window",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "door",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "roof",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "furniture",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "bed",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "seat",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "couch",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "shoes",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "hat",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "uniform",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "suits",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "underwear",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "pocket",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "jeans",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "button",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "zip",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "jewelry",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "diamond",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "ring",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "cosmetics",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "perfume",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "lipstick",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "powder",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "transport",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "bicycle",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "plane",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "vehicle",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "motorcycle",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "truck",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "brake",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "engine",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "gear",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "tire",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "wheel",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "road",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "street",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "station",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "device",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "lock",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "key",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "bell",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "scale",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "tap",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "equipment",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "shower",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "radio",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "telephone",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "camera",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "video",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "container",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "box",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "cup",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "dish",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "basket",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "tub",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "sink",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "pot",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "pan",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "material",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "cloth",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "paper",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "glass",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "plastic",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "gold",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "chemical",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "brush",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "mirror",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "chain",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "board",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "handle",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "wood",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "album",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "menu",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "card",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "envelope",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "ticket",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "pipe",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "tube",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "wire",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "belt",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "web",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "screen",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "gift",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "channel",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "alarm",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "electricity",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "towel",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "carpet",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "tool",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "junk",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "medicine",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "pill",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "couple",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "double",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "load",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "unit",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "meter",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "inch",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "pound",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "gram",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "piece",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "issue",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "matter",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "stuff",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "object",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "event",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "parent",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "daughter",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "son",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "husband",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "wife",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "role",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "lady",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "gentleman",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "boss",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "customer",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "neighbor",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "person",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "volunteer",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "sir",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "madam",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "professor",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "lawyer",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "engineer",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "coach",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "guard",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "judge",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "group",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "team",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "human",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "staff",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "generation",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "army",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "government",
+   "zh": "",
+   "lv": 2,
+   "pos": "具体名词",
+   "sub": ""
+  },
+  {
+   "word": "words",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "topic",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "subject",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "question",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "suggestion",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "instruction",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "permission",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "document",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "story",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "report",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "note",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "text",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "list",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "novel",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "blog",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "rule",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "law",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "grammar",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "principle",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "information",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "message",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "fact",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "detail",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "evidence",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "clue",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "background",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "data",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "sign",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "news",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "update",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "notice",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "state",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "condition",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "situation",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "mess",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "peace",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "emergency",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "act",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "test",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "lesson",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "focus",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "step",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "education",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "advertisement",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "trick",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "habit",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "business",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "bath",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "security",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "treatment",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "service",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "task",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "project",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "duty",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "fault",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "performance",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "concert",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "drama",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "opera",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "math",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "art",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "psychology",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "philosophy",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "arrangement",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "deal",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "insurance",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "account",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "engagement",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "occasion",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "wedding",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "funeral",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "barbecue",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "ceremony",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "meeting",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "interview",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "money",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "profit",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "income",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "salary",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "loan",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "cash",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "cost",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "credit",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "deposit",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "price",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "tax",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "bill",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "budget",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "activity",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "discipline",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "crime",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "trade",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "economy",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "politics",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "fashion",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "industry",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "sports",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "soccer",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "football",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "golf",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "race",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "thought",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "idea",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "view",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "theory",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "religion",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "plan",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "strategy",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "policy",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "program",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "network",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "internet",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "series",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "career",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "system",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "language",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "favor",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "privilege",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "mistake",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "risk",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "advantage",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "trouble",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "surprise",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "award",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "prize",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "diet",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "property",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "case",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "example",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "sample",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "score",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "limit",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "energy",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "figure",
+   "zh": "",
+   "lv": 3,
+   "pos": "抽象名词",
+   "sub": ""
+  },
+  {
+   "word": "part",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "base",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "core",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "tooth",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "tongue",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "neck",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "shoulder",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "breast",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "chest",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "stomach",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "finger",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "nail",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "knee",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "throat",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "brain",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "heart",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "lung",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "muscle",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "bone",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "nerve",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "skin",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "sweat",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "mind",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "spirit",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "soul",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "emotion",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "feeling",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "shame",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "stress",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "respect",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "desire",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "pain",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "sense",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "strength",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "force",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "power",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "authority",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "ability",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "sight",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "intelligence",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "skill",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "wing",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "root",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "branch",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "whole",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "rest",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "half",
+   "zh": "",
+   "lv": 2,
+   "pos": "构成类名词",
+   "sub": ""
+  },
+  {
+   "word": "appearance",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "space",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "position",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "point",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "line",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "end",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "center",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "direction",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "east",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "west",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "north",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "south",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "quality",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "feature",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "character",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "personality",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "weight",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "tone",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "structure",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "amount",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "number",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "measurement",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "distance",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "volume",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "angle",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "level",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "grade",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "rank",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "standard",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "rate",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "percentage",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "type",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "form",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "behavior",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "mood",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "logic",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "style",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "pattern",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "relation",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "manner",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "cause",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "reason",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "source",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "factor",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "goal",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "course",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "process",
+   "zh": "",
+   "lv": 2,
+   "pos": "属性类名词",
+   "sub": ""
+  },
+  {
+   "word": "be",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "go",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "come",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "make",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "have",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "get",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "give",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "put",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "lay",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "bring",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "hold",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "stay",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "settle",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "cover",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "support",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "mix",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "switch",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "link",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "join",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "connect",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "stick",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "tie",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "cross",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "shift",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "raise",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "lift",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "rise",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "drop",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "follow",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "lead",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "carry",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "bounce",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "shake",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "screw",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "rush",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "hurry",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "touch",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "hit",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "knock",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "crash",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "throw",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "rub",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "pull",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "push",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "press",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "close",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "shut",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "fit",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "enter",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "fill",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "pump",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "spill",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "spray",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "clear",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "wipe",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "leave",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "quit",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "arrive",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "reach",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "fix",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "set",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "begin",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "happen",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "break",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "crack",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "split",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "tear",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "divide",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "cut",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "bend",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "fold",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "twist",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "stretch",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "spread",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "grow",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "look",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "see",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "listen",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "hear",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "talk",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "tell",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "ask",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "think",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "become",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "seem",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "feel",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "smell",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "taste",
+   "zh": "",
+   "lv": 2,
+   "pos": "单纯型动词",
+   "sub": ""
+  },
+  {
+   "word": "observe",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "ignore",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "search",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "cancel",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "let",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "allow",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "introduce",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "confirm",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "beg",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "charge",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "order",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "argue",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "blame",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "praise",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "insist",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "shout",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "threat",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "answer",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "call",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "count",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "pronounce",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "guess",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "offer",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "doubt",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "suspect",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "forget",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "remember",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "mean",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "understand",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "wonder",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "expect",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "shall",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "might",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "can",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "dare",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "impress",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "attract",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "enjoy",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "suffer",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "care",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "hate",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "worry",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "thank",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "welcome",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "bless",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "thrill",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "freak",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "shock",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "bother",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "annoy",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "disturb",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "die",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "burn",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "boil",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "ride",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "lie",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "climb",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "beat",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "hug",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "sit",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "stand",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "kick",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "skip",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "cry",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "kiss",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "suck",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "lick",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "blow",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "cough",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "breathe",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "bleed",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "wake",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "relax",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "hurt",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "injure",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "cure",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "inject",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "bake",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "fry",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "drive",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "measure",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "tape",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "record",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "post",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "dig",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "hide",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "mark",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "sell",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "pay",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "spend",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "waste",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "invite",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "rent",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "fight",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "steal",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "cheat",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "invest",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "rob",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "marry",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "divorce",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "borrow",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "lend",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "owe",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "vote",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "bet",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "celebrate",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "direct",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "entertain",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "interrupt",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "distract",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "design",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "build",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "invent",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "copy",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "prepare",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "organize",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "manage",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "treat",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "use",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "apply",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "save",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "choose",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "collect",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "fail",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "miss",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "lose",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "check",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "examine",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "compare",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "solve",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "analyze",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "skate",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "shoot",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "hire",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "compete",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "retire",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "spell",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "translate",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "match",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "qualify",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "equal",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "share",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "include",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "separate",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "belong",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "depend",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "involve",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "change",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "develop",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "reduce",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "add",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "promote",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "damage",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "spoil",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "ruin",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "affect",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "attack",
+   "zh": "",
+   "lv": 3,
+   "pos": "世故型动词",
+   "sub": ""
+  },
+  {
+   "word": "huge",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "medium",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "low",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "shallow",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "thick",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "slim",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "wide",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "curved",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "round",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "square",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "far",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "full",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "empty",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "blank",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "bare",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "extra",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "only",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "single",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "poor",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "rich",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "slight",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "total",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "tough",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "tender",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "smooth",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "rough",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "sharp",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "blunt",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "raw",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "pure",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "plain",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "even",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "weak",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "firm",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "tense",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "liquid",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "gas",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "solid",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "dry",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "wet",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "dark",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "dull",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "bitter",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "sour",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "spicy",
+   "zh": "",
+   "lv": 3,
+   "pos": "物的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "hungry",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "ill",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "sick",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "blind",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "sore",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "born",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "pregnant",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "alive",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "violent",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "wild",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "ugly",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "sexy",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "smart",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "stupid",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "confused",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "awake",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "asleep",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "familiar",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "lazy",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "rude",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "aggressive",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "interested",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "proud",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "confident",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "glad",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "upset",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "sorry",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "guilty",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "calm",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "afraid",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "angry",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "crazy",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "mad",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "bored",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "disappointed",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "jealous",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "lonely",
+   "zh": "",
+   "lv": 3,
+   "pos": "人的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "easy",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "difficult",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "due",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "urgent",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "efficient",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "possible",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "available",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "dangerous",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "safe",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "wrong",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "correct",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "proper",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "lucky",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "fair",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "successful",
+   "zh": "",
+   "lv": 3,
+   "pos": "事的属性与构成",
+   "sub": ""
+  },
+  {
+   "word": "good",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "fine",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "great",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "perfect",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "amazing",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "excellent",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "bad",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "terrible",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "awful",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "real",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "true",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "false",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "fake",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "complete",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "exact",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "specific",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "complicated",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "simple",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "fun",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "horrible",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "weird",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "strange",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "comfortable",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "incredible",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "gross",
+   "zh": "",
+   "lv": 3,
+   "pos": "综合属性",
+   "sub": ""
+  },
+  {
+   "word": "regular",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "same",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "different",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "typical",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "normal",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "common",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "general",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "popular",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "average",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "particular",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "own",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "serious",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "casual",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "important",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "main",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "formal",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "professional",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "necessary",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "free",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "relative",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "legal",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "physical",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "mental",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "local",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "native",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "international",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "public",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "worth",
+   "zh": "",
+   "lv": 3,
+   "pos": "事物关系",
+   "sub": ""
+  },
+  {
+   "word": "across",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "along",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "past",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "up",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "through",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "off",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "out",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "against",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "from",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "to",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "toward",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "for",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "about",
+   "zh": "",
+   "lv": 3,
+   "pos": "动态位置",
+   "sub": ""
+  },
+  {
+   "word": "before",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "around",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "beyond",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "below",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "inside",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "within",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "of",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "with",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "without",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "during",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "since",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "till",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "instead",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "than",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "as",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "besides",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "among",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "except",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "including",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "according",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "despite",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "per",
+   "zh": "",
+   "lv": 3,
+   "pos": "静态位置",
+   "sub": ""
+  },
+  {
+   "word": "then",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "recently",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "ago",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "already",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "yet",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "ever",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "never",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "forever",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "here",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "away",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "forth",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "apart",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "together",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "aside",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "alone",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "quite",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "much",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "very",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "well",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "extremely",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "almost",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "enough",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "actually",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "especially",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "absolutely",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "certainly",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "soon",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "suddenly",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "immediately",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "gradually",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "again",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "finally",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "eventually",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "otherwise",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "probably",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "perhaps",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "maybe",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "either",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "neither",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "where",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "how",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "what",
+   "zh": "",
+   "lv": 3,
+   "pos": "副词",
+   "sub": ""
+  },
+  {
+   "word": "though",
+   "zh": "",
+   "lv": 3,
+   "pos": "连词",
+   "sub": ""
+  },
+  {
+   "word": "if",
+   "zh": "",
+   "lv": 3,
+   "pos": "连词",
+   "sub": ""
+  },
+  {
+   "word": "unless",
+   "zh": "",
+   "lv": 3,
+   "pos": "连词",
+   "sub": ""
+  },
+  {
+   "word": "while",
+   "zh": "",
+   "lv": 3,
+   "pos": "连词",
+   "sub": ""
+  },
+  {
+   "word": "whether",
+   "zh": "",
+   "lv": 3,
+   "pos": "连词",
+   "sub": ""
+  },
+  {
+   "word": "some",
+   "zh": "",
+   "lv": 3,
+   "pos": "限定词",
+   "sub": ""
+  },
+  {
+   "word": "both",
+   "zh": "",
+   "lv": 3,
+   "pos": "限定词",
+   "sub": ""
+  },
+  {
+   "word": "many",
+   "zh": "",
+   "lv": 3,
+   "pos": "限定词",
+   "sub": ""
+  },
+  {
+   "word": "this",
+   "zh": "",
+   "lv": 3,
+   "pos": "限定词",
+   "sub": ""
+  },
+  {
+   "word": "that",
+   "zh": "",
+   "lv": 3,
+   "pos": "限定词",
+   "sub": ""
+  },
+  {
+   "word": "another",
+   "zh": "",
+   "lv": 3,
+   "pos": "限定词",
+   "sub": ""
+  },
+  {
+   "word": "such",
+   "zh": "",
+   "lv": 3,
+   "pos": "限定词",
+   "sub": ""
+  },
+  {
+   "word": "you",
+   "zh": "",
+   "lv": 3,
+   "pos": "代词",
+   "sub": ""
+  },
+  {
+   "word": "we",
+   "zh": "",
+   "lv": 3,
+   "pos": "代词",
+   "sub": ""
+  },
+  {
+   "word": "they",
+   "zh": "",
+   "lv": 3,
+   "pos": "代词",
+   "sub": ""
+  },
+  {
+   "word": "it",
+   "zh": "",
+   "lv": 3,
+   "pos": "代词",
+   "sub": ""
+  },
+  {
+   "word": "who",
+   "zh": "",
+   "lv": 3,
+   "pos": "疑问代词",
+   "sub": ""
+  },
+  {
+   "word": "a",
+   "zh": "",
+   "lv": 3,
+   "pos": "冠词",
+   "sub": ""
+  },
+  {
+   "word": "an",
+   "zh": "",
+   "lv": 3,
+   "pos": "冠词",
+   "sub": ""
+  },
+  {
+   "word": "the",
+   "zh": "",
+   "lv": 3,
+   "pos": "冠词",
+   "sub": ""
+  },
+  {
+   "word": "bye",
+   "zh": "",
+   "lv": 3,
+   "pos": "感叹词",
+   "sub": ""
+  },
+  {
+   "word": "hello",
+   "zh": "",
+   "lv": 3,
+   "pos": "感叹词",
+   "sub": ""
+  },
+  {
+   "word": "yes",
+   "zh": "",
+   "lv": 3,
+   "pos": "感叹词",
+   "sub": ""
+  },
+  {
+   "word": "pardon",
+   "zh": "",
+   "lv": 3,
+   "pos": "感叹词",
+   "sub": ""
+  },
+  {
+   "word": "please",
+   "zh": "",
+   "lv": 3,
+   "pos": "感叹词",
+   "sub": ""
+  },
+  {
+   "word": "zero",
+   "zh": "",
+   "lv": 3,
+   "pos": "数词",
+   "sub": ""
+  },
+  {
+   "word": "hundred",
+   "zh": "",
+   "lv": 3,
+   "pos": "数词",
+   "sub": ""
+  },
+  {
+   "word": "thousand",
+   "zh": "",
+   "lv": 3,
+   "pos": "数词",
+   "sub": ""
+  },
+  {
+   "word": "million",
+   "zh": "",
+   "lv": 3,
+   "pos": "数词",
+   "sub": ""
+  },
+  {
+   "word": "billion",
+   "zh": "",
+   "lv": 3,
+   "pos": "数词",
+   "sub": ""
+  }
+ ]
+}

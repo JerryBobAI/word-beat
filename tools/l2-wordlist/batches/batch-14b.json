@@ -1,0 +1,2026 @@
+[
+ {
+  "word": "dry",
+  "zh": "干的",
+  "syllables": [
+   "dry"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "My throat feels very dry.",
+    "zh": "我的喉咙很干。",
+    "g": 1,
+    "cz": [
+     [
+      "我的喉咙",
+      1
+     ],
+     [
+      "很干",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Hang the wet clothes under the sun to dry.",
+    "zh": "把湿衣服挂到太阳下晒干。",
+    "g": 2,
+    "cz": [
+     [
+      "把湿衣服",
+      3
+     ],
+     [
+      "挂到",
+      0
+     ],
+     [
+      "太阳下",
+      6
+     ],
+     [
+      "晒干",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The hot wind dried the small pond until only cracked mud was left.",
+    "zh": "热风把小池塘吹干了。只剩龟裂的泥。",
+    "g": 3,
+    "cz": [
+     [
+      "热风",
+      2
+     ],
+     [
+      "把小池塘",
+      6
+     ],
+     [
+      "吹干了",
+      3
+     ],
+     [
+      "只剩",
+      8
+     ],
+     [
+      "龟裂的泥",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wet",
+  "zh": "湿的",
+  "syllables": [
+   "wet"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "My shoes are all wet.",
+    "zh": "我的鞋全湿了。",
+    "g": 1,
+    "cz": [
+     [
+      "我的鞋",
+      1
+     ],
+     [
+      "全湿了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The dog shook its wet fur everywhere.",
+    "zh": "小狗把湿湿的毛甩得到处都是。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗把",
+      1
+     ],
+     [
+      "湿湿的",
+      4
+     ],
+     [
+      "毛",
+      5
+     ],
+     [
+      "甩得到处都是",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Take an umbrella or your schoolbag will get wet on the way home.",
+    "zh": "带上伞。不然回家路上书包会淋湿。",
+    "g": 3,
+    "cz": [
+     [
+      "带上伞",
+      2
+     ],
+     [
+      "不然",
+      3
+     ],
+     [
+      "回家路上",
+      11
+     ],
+     [
+      "书包会淋湿",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dark",
+  "zh": "黑暗的",
+  "syllables": [
+   "dark"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The cave is cold and dark.",
+    "zh": "这个山洞又冷又黑暗。",
+    "g": 1,
+    "cz": [
+     [
+      "这个山洞",
+      1
+     ],
+     [
+      "又冷",
+      3
+     ],
+     [
+      "又黑暗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The room gets dark when night falls.",
+    "zh": "夜晚来临。房间变得一片黑暗。",
+    "g": 2,
+    "cz": [
+     [
+      "夜晚",
+      5
+     ],
+     [
+      "来临",
+      6
+     ],
+     [
+      "房间",
+      1
+     ],
+     [
+      "变得一片黑暗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Owls can see clearly in the dark forest while other birds cannot.",
+    "zh": "猫头鹰在黑暗的森林里能看清。别的鸟却不能。",
+    "g": 3,
+    "cz": [
+     [
+      "猫头鹰",
+      0
+     ],
+     [
+      "在黑暗的",
+      6
+     ],
+     [
+      "森林里能看清",
+      7
+     ],
+     [
+      "别的鸟",
+      9
+     ],
+     [
+      "却不能",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dull",
+  "zh": "枯燥的",
+  "syllables": [
+   "dull"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This book is really dull.",
+    "zh": "这本书真枯燥。",
+    "g": 1,
+    "cz": [
+     [
+      "这本书",
+      1
+     ],
+     [
+      "真枯燥",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The lecture was so dull that kids yawned.",
+    "zh": "讲座太枯燥了。孩子们都打起了哈欠。",
+    "g": 2,
+    "cz": [
+     [
+      "讲座",
+      1
+     ],
+     [
+      "太枯燥了",
+      4
+     ],
+     [
+      "孩子们都",
+      6
+     ],
+     [
+      "打起了哈欠",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The rainy afternoon felt dull, so we told funny stories to each other.",
+    "zh": "下雨的下午很枯燥。我们就互相讲好玩的故事。",
+    "g": 3,
+    "cz": [
+     [
+      "下雨的",
+      1
+     ],
+     [
+      "下午",
+      2
+     ],
+     [
+      "很枯燥",
+      4
+     ],
+     [
+      "我们就",
+      6
+     ],
+     [
+      "互相讲",
+      7
+     ],
+     [
+      "好玩的故事",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bitter",
+  "zh": "苦的",
+  "syllables": [
+   "bit",
+   "ter"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This medicine tastes bitter.",
+    "zh": "这个药很苦。",
+    "g": 1,
+    "cz": [
+     [
+      "这个药",
+      1
+     ],
+     [
+      "很苦",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The bitter melon grows on the vine.",
+    "zh": "苦瓜长在藤蔓上。",
+    "g": 2,
+    "cz": [
+     [
+      "苦瓜",
+      1
+     ],
+     [
+      "长在",
+      3
+     ],
+     [
+      "藤蔓上",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The dark chocolate was so bitter that grandpa smiled and drank his tea.",
+    "zh": "黑巧克力太苦了。爷爷笑着喝起了茶。",
+    "g": 3,
+    "cz": [
+     [
+      "黑巧克力",
+      2
+     ],
+     [
+      "太苦了",
+      5
+     ],
+     [
+      "爷爷",
+      7
+     ],
+     [
+      "笑着喝起了茶",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sour",
+  "zh": "酸的",
+  "syllables": [
+   "sour"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The lemon is very sour.",
+    "zh": "柠檬非常酸。",
+    "g": 1,
+    "cz": [
+     [
+      "柠檬",
+      1
+     ],
+     [
+      "非常酸",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The milk turned sour in the heat.",
+    "zh": "牛奶在天热时变酸了。",
+    "g": 2,
+    "cz": [
+     [
+      "牛奶",
+      1
+     ],
+     [
+      "在天热时",
+      4
+     ],
+     [
+      "变酸了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Make a funny face when you taste something sour like a green plum.",
+    "zh": "尝到青梅这样的酸东西时。做个鬼脸吧。",
+    "g": 3,
+    "cz": [
+     [
+      "尝到",
+      6
+     ],
+     [
+      "青梅",
+      11
+     ],
+     [
+      "这样的酸东西",
+      8
+     ],
+     [
+      "时",
+      4
+     ],
+     [
+      "做个鬼脸吧",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spicy",
+  "zh": "辣的",
+  "syllables": [
+   "spi",
+   "cy"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The hot pot is too spicy.",
+    "zh": "火锅太辣了。",
+    "g": 1,
+    "cz": [
+     [
+      "火锅",
+      2
+     ],
+     [
+      "太辣了",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad loves spicy noodles for dinner.",
+    "zh": "爸爸晚餐爱吃辣面条。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "晚餐爱吃",
+      4
+     ],
+     [
+      "辣",
+      2
+     ],
+     [
+      "面条",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She drank lots of water because the spicy chicken made her mouth burn.",
+    "zh": "辣子鸡把她嘴巴辣得发烧。她喝了很多水。",
+    "g": 3,
+    "cz": [
+     [
+      "辣子鸡",
+      8
+     ],
+     [
+      "把她嘴巴",
+      10
+     ],
+     [
+      "辣得发烧",
+      7
+     ],
+     [
+      "她",
+      0
+     ],
+     [
+      "喝了很多水",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hungry",
+  "zh": "饥饿的",
+  "syllables": [
+   "hun",
+   "gry"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The pandas look very hungry.",
+    "zh": "熊猫们看起来很饿。",
+    "g": 1,
+    "cz": [
+     [
+      "熊猫们",
+      1
+     ],
+     [
+      "看起来",
+      2
+     ],
+     [
+      "很饿",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After swimming, I always feel hungry.",
+    "zh": "游泳之后我总是觉得饿。",
+    "g": 2,
+    "cz": [
+     [
+      "游泳之后",
+      1
+     ],
+     [
+      "我",
+      2
+     ],
+     [
+      "总是觉得",
+      4
+     ],
+     [
+      "饿",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The hungry little mouse searched every corner of the kitchen for cheese.",
+    "zh": "饿肚子的老鼠在厨房每个角落找奶酪。",
+    "g": 3,
+    "cz": [
+     [
+      "饿肚子的",
+      1
+     ],
+     [
+      "老鼠",
+      3
+     ],
+     [
+      "在厨房",
+      9
+     ],
+     [
+      "每个角落",
+      5
+     ],
+     [
+      "找奶酪",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ill",
+  "zh": "生病的",
+  "syllables": [
+   "ill"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "My grandpa fell ill last week.",
+    "zh": "我爷爷上周病倒了。",
+    "g": 1,
+    "cz": [
+     [
+      "我爷爷",
+      1
+     ],
+     [
+      "上周",
+      4
+     ],
+     [
+      "病倒了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The ill kitten could not play outside.",
+    "zh": "生病的小猫不能出去玩了。",
+    "g": 2,
+    "cz": [
+     [
+      "生病的",
+      1
+     ],
+     [
+      "小猫",
+      2
+     ],
+     [
+      "不能出去玩了",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Wash your hands often so that you will not fall ill in winter.",
+    "zh": "经常洗手。冬天就不容易得病。",
+    "g": 3,
+    "cz": [
+     [
+      "经常洗手",
+      2
+     ],
+     [
+      "冬天就不容易",
+      11
+     ],
+     [
+      "得病",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sick",
+  "zh": "生病的",
+  "syllables": [
+   "sick"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I feel sick today.",
+    "zh": "我今天生病了。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "今天",
+      3
+     ],
+     [
+      "生病了",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A sick seagull rested on our balcony.",
+    "zh": "一只生病的海鸥停在我们阳台休息。",
+    "g": 2,
+    "cz": [
+     [
+      "一只",
+      0
+     ],
+     [
+      "生病的",
+      1
+     ],
+     [
+      "海鸥",
+      2
+     ],
+     [
+      "停在我们阳台",
+      4
+     ],
+     [
+      "休息",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Drink warm water and sleep well when you are sick with a cold.",
+    "zh": "感冒不舒服时。要多喝热水睡好觉。",
+    "g": 3,
+    "cz": [
+     [
+      "感冒",
+      11
+     ],
+     [
+      "不舒服时",
+      9
+     ],
+     [
+      "要多喝热水",
+      0
+     ],
+     [
+      "睡好觉",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "blind",
+  "zh": "失明的",
+  "syllables": [
+   "blind"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The old dog is almost blind.",
+    "zh": "这只老狗几乎失明了。",
+    "g": 1,
+    "cz": [
+     [
+      "这只老狗",
+      2
+     ],
+     [
+      "几乎失明了",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A blind painter draws with her fingers.",
+    "zh": "失明的画家用手指画画。",
+    "g": 2,
+    "cz": [
+     [
+      "失明的",
+      1
+     ],
+     [
+      "画家",
+      2
+     ],
+     [
+      "用手指",
+      4
+     ],
+     [
+      "画画",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Helen Keller was blind and deaf, but she learned to read and write.",
+    "zh": "海伦凯勒又盲又聋。却学会了阅读和写字。",
+    "g": 3,
+    "cz": [
+     [
+      "海伦凯勒",
+      0
+     ],
+     [
+      "又盲又聋",
+      3
+     ],
+     [
+      "却学会了",
+      8
+     ],
+     [
+      "阅读",
+      10
+     ],
+     [
+      "和",
+      11
+     ],
+     [
+      "写字",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sore",
+  "zh": "酸痛的",
+  "syllables": [
+   "sore"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "My legs are sore today.",
+    "zh": "我的腿今天酸痛。",
+    "g": 1,
+    "cz": [
+     [
+      "我的腿",
+      1
+     ],
+     [
+      "今天",
+      4
+     ],
+     [
+      "酸痛",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He has a sore throat and a cough.",
+    "zh": "他喉咙痛还咳嗽。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "喉咙痛",
+      3
+     ],
+     [
+      "还",
+      5
+     ],
+     [
+      "咳嗽",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Rub the sore shoulder gently after carrying the heavy backpack uphill.",
+    "zh": "背着沉重书包爬山后。轻轻揉一揉酸痛的肩膀。",
+    "g": 3,
+    "cz": [
+     [
+      "背着",
+      6
+     ],
+     [
+      "沉重书包",
+      8
+     ],
+     [
+      "爬山后",
+      5
+     ],
+     [
+      "轻轻揉一揉",
+      4
+     ],
+     [
+      "酸痛的",
+      2
+     ],
+     [
+      "肩膀",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "born",
+  "zh": "出生",
+  "syllables": [
+   "born"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "My cousin was born yesterday.",
+    "zh": "我的表弟昨天出生了。",
+    "g": 1,
+    "cz": [
+     [
+      "我的表弟",
+      1
+     ],
+     [
+      "昨天",
+      4
+     ],
+     [
+      "出生了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The panda cub was born in a quiet den.",
+    "zh": "熊猫幼崽出生在安静的巢穴里。",
+    "g": 2,
+    "cz": [
+     [
+      "熊猫幼崽",
+      1
+     ],
+     [
+      "出生在",
+      4
+     ],
+     [
+      "安静的",
+      7
+     ],
+     [
+      "巢穴里",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The famous scientist was born in a small village near the sea.",
+    "zh": "这位著名的科学家出生在海边的小村庄。",
+    "g": 3,
+    "cz": [
+     [
+      "这位著名的",
+      1
+     ],
+     [
+      "科学家",
+      2
+     ],
+     [
+      "出生在",
+      4
+     ],
+     [
+      "海边的小村庄",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pregnant",
+  "zh": "怀孕的",
+  "syllables": [
+   "preg",
+   "nant"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Our cat is pregnant again.",
+    "zh": "我们家的猫又怀孕了。",
+    "g": 1,
+    "cz": [
+     [
+      "我们家的",
+      1
+     ],
+     [
+      "猫",
+      2
+     ],
+     [
+      "又怀孕了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The pregnant elephant walks slowly and rests often.",
+    "zh": "怀孕的大象走得很慢。还常常休息。",
+    "g": 2,
+    "cz": [
+     [
+      "怀孕的",
+      1
+     ],
+     [
+      "大象",
+      2
+     ],
+     [
+      "走得很慢",
+      3
+     ],
+     [
+      "还常常休息",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Aunt Lily is pregnant, so the whole family is preparing a small crib.",
+    "zh": "莉莉阿姨怀孕了。全家人都在准备一张小婴儿床。",
+    "g": 3,
+    "cz": [
+     [
+      "莉莉阿姨",
+      1
+     ],
+     [
+      "怀孕了",
+      3
+     ],
+     [
+      "全家人都",
+      7
+     ],
+     [
+      "在准备",
+      9
+     ],
+     [
+      "一张",
+      10
+     ],
+     [
+      "小婴儿床",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "alive",
+  "zh": "活着的",
+  "syllables": [
+   "a",
+   "live"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The little fish is still alive.",
+    "zh": "这条小鱼还活着。",
+    "g": 1,
+    "cz": [
+     [
+      "这条小鱼",
+      2
+     ],
+     [
+      "还活着",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Only a few flowers stayed alive in the heat.",
+    "zh": "只有几朵花在酷热中活了下来。",
+    "g": 2,
+    "cz": [
+     [
+      "只有",
+      0
+     ],
+     [
+      "几朵花",
+      3
+     ],
+     [
+      "在酷热中",
+      6
+     ],
+     [
+      "活了下来",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old tortoise in our school garden is alive and well at one hundred.",
+    "zh": "学校花园里的老乌龟一百岁了。还活得好好的。",
+    "g": 3,
+    "cz": [
+     [
+      "学校花园里的",
+      5
+     ],
+     [
+      "老乌龟",
+      2
+     ],
+     [
+      "一百岁了",
+      11
+     ],
+     [
+      "还活得好好的",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "violent",
+  "zh": "猛烈的",
+  "syllables": [
+   "vi",
+   "o",
+   "lent"
+  ],
+  "tones": [
+   3,
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The storm grew violent at night.",
+    "zh": "风暴在夜里变得猛烈。",
+    "g": 1,
+    "cz": [
+     [
+      "风暴",
+      1
+     ],
+     [
+      "在夜里变得",
+      4
+     ],
+     [
+      "猛烈",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A violent wave crashed over the little ship.",
+    "zh": "一个巨浪猛烈地拍打着小船。",
+    "g": 2,
+    "cz": [
+     [
+      "一个巨浪",
+      2
+     ],
+     [
+      "猛烈地",
+      1
+     ],
+     [
+      "拍打着",
+      3
+     ],
+     [
+      "小船",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The violent thunder scared the puppy so much that it hid under the bed.",
+    "zh": "猛烈的雷声吓得小狗躲到了床底下。",
+    "g": 3,
+    "cz": [
+     [
+      "猛烈的",
+      1
+     ],
+     [
+      "雷声",
+      2
+     ],
+     [
+      "吓得",
+      3
+     ],
+     [
+      "小狗",
+      5
+     ],
+     [
+      "躲到了",
+      10
+     ],
+     [
+      "床底下",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wild",
+  "zh": "野生的",
+  "syllables": [
+   "wild"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Wild rabbits hid in the grass.",
+    "zh": "野兔子躲进了草丛里。",
+    "g": 1,
+    "cz": [
+     [
+      "野兔子",
+      0
+     ],
+     [
+      "躲进了",
+      2
+     ],
+     [
+      "草丛里",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The wild horses ran free across the grassland.",
+    "zh": "野马在草原上自由地奔跑。",
+    "g": 2,
+    "cz": [
+     [
+      "野马",
+      1
+     ],
+     [
+      "在草原上",
+      6
+     ],
+     [
+      "自由地",
+      4
+     ],
+     [
+      "奔跑",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Never feed wild monkeys at the park because they may grab your snacks.",
+    "zh": "不要在公园里喂野生猴子。它们可能会抢你的零食。",
+    "g": 3,
+    "cz": [
+     [
+      "不要在公园里喂",
+      1
+     ],
+     [
+      "野生猴子",
+      2
+     ],
+     [
+      "它们",
+      8
+     ],
+     [
+      "可能会抢",
+      9
+     ],
+     [
+      "你的零食",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ugly",
+  "zh": "丑的",
+  "syllables": [
+   "ug",
+   "ly"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The ugly duckling felt sad.",
+    "zh": "丑小鸭感到难过。",
+    "g": 1,
+    "cz": [
+     [
+      "丑小鸭",
+      1
+     ],
+     [
+      "感到难过",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A troll in the story looks ugly but kind.",
+    "zh": "故事里的怪物看着丑。心地却善良。",
+    "g": 2,
+    "cz": [
+     [
+      "故事里的",
+      4
+     ],
+     [
+      "怪物",
+      1
+     ],
+     [
+      "看着丑",
+      6
+     ],
+     [
+      "心地却",
+      8
+     ],
+     [
+      "善良",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The witch's ugly pet frog turned into a handsome prince at midnight.",
+    "zh": "女巫的丑青蛙宠物在午夜变成了英俊的王子。",
+    "g": 3,
+    "cz": [
+     [
+      "女巫的",
+      1
+     ],
+     [
+      "丑青蛙",
+      2
+     ],
+     [
+      "宠物",
+      3
+     ],
+     [
+      "在午夜",
+      10
+     ],
+     [
+      "变成了",
+      5
+     ],
+     [
+      "英俊的王子",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sexy",
+  "zh": "性感的",
+  "syllables": [
+   "sex",
+   "y"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Her red dress looked sexy.",
+    "zh": "她的红裙子很性感。",
+    "g": 1,
+    "cz": [
+     [
+      "她的",
+      0
+     ],
+     [
+      "红裙子",
+      2
+     ],
+     [
+      "很性感",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The singer performed a sexy jazz song on stage.",
+    "zh": "歌手在舞台上唱了首性感的爵士歌。",
+    "g": 2,
+    "cz": [
+     [
+      "歌手",
+      1
+     ],
+     [
+      "在舞台上",
+      8
+     ],
+     [
+      "唱了首",
+      2
+     ],
+     [
+      "性感的",
+      4
+     ],
+     [
+      "爵士歌",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In the movie, the clever spy wore a sexy black suit and saved everyone.",
+    "zh": "电影里。聪明的间谍穿着性感的黑西装救了所有人。",
+    "g": 3,
+    "cz": [
+     [
+      "电影里",
+      2
+     ],
+     [
+      "聪明的间谍",
+      4
+     ],
+     [
+      "穿着",
+      6
+     ],
+     [
+      "性感的",
+      8
+     ],
+     [
+      "黑西装",
+      10
+     ],
+     [
+      "救了所有人",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "smart",
+  "zh": "聪明的",
+  "syllables": [
+   "smart"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "My little sister is very smart.",
+    "zh": "我妹妹非常聪明。",
+    "g": 1,
+    "cz": [
+     [
+      "我妹妹",
+      2
+     ],
+     [
+      "非常聪明",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Smart crows can use small sticks as tools.",
+    "zh": "聪明的乌鸦会把小树枝当工具用。",
+    "g": 2,
+    "cz": [
+     [
+      "聪明的",
+      0
+     ],
+     [
+      "乌鸦",
+      1
+     ],
+     [
+      "会把小树枝",
+      4
+     ],
+     [
+      "当工具用",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The smart fox tricked the hungry wolf and safely crossed the frozen river.",
+    "zh": "聪明的狐狸骗过了饿狼。安全地过了结冰的河。",
+    "g": 3,
+    "cz": [
+     [
+      "聪明的",
+      1
+     ],
+     [
+      "狐狸",
+      2
+     ],
+     [
+      "骗过了",
+      3
+     ],
+     [
+      "饿狼",
+      6
+     ],
+     [
+      "安全地过了",
+      9
+     ],
+     [
+      "结冰的河",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "stupid",
+  "zh": "愚蠢的",
+  "syllables": [
+   "stu",
+   "pid"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That was a stupid mistake.",
+    "zh": "那是一个愚蠢的错误。",
+    "g": 1,
+    "cz": [
+     [
+      "那是一个",
+      0
+     ],
+     [
+      "愚蠢的",
+      3
+     ],
+     [
+      "错误",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "It would be stupid to swim in the storm.",
+    "zh": "在暴风雨里游泳是很愚蠢的。",
+    "g": 2,
+    "cz": [
+     [
+      "在暴风雨里游泳",
+      5
+     ],
+     [
+      "是很愚蠢的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Don't call your friend stupid just because he answered the question wrong.",
+    "zh": "别因为朋友答错了题。就说人家愚蠢。",
+    "g": 3,
+    "cz": [
+     [
+      "别因为",
+      6
+     ],
+     [
+      "朋友",
+      3
+     ],
+     [
+      "答错了题",
+      10
+     ],
+     [
+      "就说人家愚蠢",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "confused",
+  "zh": "困惑的",
+  "syllables": [
+   "con",
+   "fused"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The math problem made me confused.",
+    "zh": "这道数学题让我困惑。",
+    "g": 1,
+    "cz": [
+     [
+      "这道数学题",
+      2
+     ],
+     [
+      "让我",
+      4
+     ],
+     [
+      "困惑",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The lost tourist looked confused at the crossing.",
+    "zh": "迷路的游客在路口一脸困惑。",
+    "g": 2,
+    "cz": [
+     [
+      "迷路的",
+      1
+     ],
+     [
+      "游客",
+      2
+     ],
+     [
+      "在路口",
+      6
+     ],
+     [
+      "一脸困惑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Everyone got confused when the two twins swapped their seats before class.",
+    "zh": "双胞胎上课前换了座位。大家都困惑了。",
+    "g": 3,
+    "cz": [
+     [
+      "双胞胎",
+      5
+     ],
+     [
+      "上课前",
+      10
+     ],
+     [
+      "换了座位",
+      7
+     ],
+     [
+      "大家都",
+      0
+     ],
+     [
+      "困惑了",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "awake",
+  "zh": "醒着的",
+  "syllables": [
+   "a",
+   "wake"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The baby is still awake.",
+    "zh": "宝宝还醒着。",
+    "g": 1,
+    "cz": [
+     [
+      "宝宝",
+      1
+     ],
+     [
+      "还醒着",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "I stayed awake reading until midnight.",
+    "zh": "我一直醒着看书到半夜。",
+    "g": 2,
+    "cz": [
+     [
+      "我一直醒着",
+      2
+     ],
+     [
+      "看书",
+      3
+     ],
+     [
+      "到半夜",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The loud thunder kept the whole family awake for most of the night.",
+    "zh": "响亮的雷声让全家人大半夜都睡不着。",
+    "g": 3,
+    "cz": [
+     [
+      "响亮的雷声",
+      2
+     ],
+     [
+      "让全家人",
+      6
+     ],
+     [
+      "大半夜都",
+      10
+     ],
+     [
+      "睡不着",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "asleep",
+  "zh": "睡着的",
+  "syllables": [
+   "a",
+   "sleep"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The kitten fell asleep quickly.",
+    "zh": "小猫很快就睡着了。",
+    "g": 1,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "很快就",
+      4
+     ],
+     [
+      "睡着了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Half of the class fell asleep during the movie.",
+    "zh": "看电影时班上一半人都睡着了。",
+    "g": 2,
+    "cz": [
+     [
+      "看电影时",
+      6
+     ],
+     [
+      "班上一半人",
+      3
+     ],
+     [
+      "都睡着了",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The tired traveler was fast asleep before the train even left the station.",
+    "zh": "疲惫的旅客火车还没出站就睡熟了。",
+    "g": 3,
+    "cz": [
+     [
+      "疲惫的",
+      1
+     ],
+     [
+      "旅客",
+      2
+     ],
+     [
+      "火车",
+      8
+     ],
+     [
+      "还没出站",
+      10
+     ],
+     [
+      "就睡熟了",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "familiar",
+  "zh": "熟悉的",
+  "syllables": [
+   "fa",
+   "mil",
+   "iar"
+  ],
+  "tones": [
+   3,
+   3,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This song sounds familiar to me.",
+    "zh": "这首歌我听着很熟悉。",
+    "g": 1,
+    "cz": [
+     [
+      "这首歌",
+      1
+     ],
+     [
+      "我听着",
+      5
+     ],
+     [
+      "很熟悉",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The path behind grandma's house looks familiar.",
+    "zh": "奶奶家后面的小路看起来很熟悉。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶家",
+      3
+     ],
+     [
+      "后面的",
+      2
+     ],
+     [
+      "小路",
+      1
+     ],
+     [
+      "看起来",
+      5
+     ],
+     [
+      "很熟悉",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The smell of fresh bread is familiar because the bakery is near our school.",
+    "zh": "新鲜面包的气味很熟悉。因为面包房就在我们学校附近。",
+    "g": 3,
+    "cz": [
+     [
+      "新鲜面包的",
+      4
+     ],
+     [
+      "气味",
+      1
+     ],
+     [
+      "很熟悉",
+      6
+     ],
+     [
+      "因为",
+      7
+     ],
+     [
+      "面包房",
+      9
+     ],
+     [
+      "就在我们学校附近",
+      11
+     ]
+    ]
+   }
+  ]
+ }
+]

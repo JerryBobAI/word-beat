@@ -1,0 +1,1912 @@
+[
+ {
+  "word": "available",
+  "zh": "可用的",
+  "syllables": [
+   "a",
+   "vail",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   1,
+   3,
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Is this seat available?",
+    "zh": "这个座位空着吗？",
+    "g": 1,
+    "cz": [
+     [
+      "这个座位",
+      2
+     ],
+     [
+      "空着吗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad is available to read stories after dinner.",
+    "zh": "晚饭后爸爸有空读故事。",
+    "g": 2,
+    "cz": [
+     [
+      "晚饭后",
+      6
+     ],
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "有空",
+      2
+     ],
+     [
+      "读故事",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Two tickets were still available, so the happy family watched the panda movie together.",
+    "zh": "还有两张票可以买，开心的一家人一起看了熊猫电影。",
+    "g": 3,
+    "cz": [
+     [
+      "还有两张票",
+      1
+     ],
+     [
+      "可以买",
+      4
+     ],
+     [
+      "开心的一家人",
+      8
+     ],
+     [
+      "一起看了熊猫电影",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dangerous",
+  "zh": "危险的",
+  "syllables": [
+   "dan",
+   "ger",
+   "ous"
+  ],
+  "tones": [
+   4,
+   2,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Fire is dangerous for kids.",
+    "zh": "火对小孩很危险。",
+    "g": 1,
+    "cz": [
+     [
+      "火",
+      0
+     ],
+     [
+      "对小孩",
+      4
+     ],
+     [
+      "很危险",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The sign says swimming here is dangerous.",
+    "zh": "牌子上写着这里游泳很危险。",
+    "g": 2,
+    "cz": [
+     [
+      "牌子上写着",
+      1
+     ],
+     [
+      "这里游泳",
+      3
+     ],
+     [
+      "很危险",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The old bridge looked dangerous, so the three goats took another road home.",
+    "zh": "旧桥看起来很危险，所以三只山羊走另一条路回家。",
+    "g": 3,
+    "cz": [
+     [
+      "旧桥",
+      2
+     ],
+     [
+      "看起来很危险",
+      4
+     ],
+     [
+      "所以",
+      5
+     ],
+     [
+      "三只山羊",
+      8
+     ],
+     [
+      "走另一条路回家",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "safe",
+  "zh": "安全的",
+  "syllables": [
+   "safe"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "You are safe with me.",
+    "zh": "跟我在一起你很安全。",
+    "g": 1,
+    "cz": [
+     [
+      "跟我在一起",
+      3
+     ],
+     [
+      "你",
+      4
+     ],
+     [
+      "很安全",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The hen kept her chicks safe from the hawk.",
+    "zh": "母鸡让小鸡们很安全，远离老鹰。",
+    "g": 2,
+    "cz": [
+     [
+      "母鸡",
+      1
+     ],
+     [
+      "让小鸡们",
+      4
+     ],
+     [
+      "很安全",
+      5
+     ],
+     [
+      "远离老鹰",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Inside the warm burrow, the baby rabbits were safe from the cold winter wind.",
+    "zh": "在温暖的洞穴里，小兔子们很安全，不怕冬天寒冷的风。",
+    "g": 3,
+    "cz": [
+     [
+      "在温暖的洞穴里",
+      3
+     ],
+     [
+      "小兔子们",
+      6
+     ],
+     [
+      "很安全",
+      8
+     ],
+     [
+      "不怕冬天寒冷的风",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wrong",
+  "zh": "错误的",
+  "syllables": [
+   "wrong"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That answer is wrong.",
+    "zh": "那个答案是错的。",
+    "g": 1,
+    "cz": [
+     [
+      "那个答案",
+      1
+     ],
+     [
+      "是错的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "I took the wrong bus to school today.",
+    "zh": "今天我坐错了上学的公交车。",
+    "g": 2,
+    "cz": [
+     [
+      "今天",
+      7
+     ],
+     [
+      "我坐错了",
+      3
+     ],
+     [
+      "上学的公交车",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The map showed the wrong path, so the lost hikers asked a ranger.",
+    "zh": "地图显示的路线错了，迷路的远足者向护林员求助。",
+    "g": 3,
+    "cz": [
+     [
+      "地图显示的",
+      1
+     ],
+     [
+      "路线",
+      2
+     ],
+     [
+      "错了",
+      4
+     ],
+     [
+      "迷路的远足者",
+      9
+     ],
+     [
+      "向护林员求助",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "correct",
+  "zh": "正确的",
+  "syllables": [
+   "cor",
+   "rect"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Your answer is correct.",
+    "zh": "你的答案正确。",
+    "g": 1,
+    "cz": [
+     [
+      "你的答案",
+      1
+     ],
+     [
+      "正确",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Only one student gave the correct answer.",
+    "zh": "只有一个学生给出了正确的答案。",
+    "g": 2,
+    "cz": [
+     [
+      "只有一个学生",
+      2
+     ],
+     [
+      "给出了",
+      3
+     ],
+     [
+      "正确的",
+      5
+     ],
+     [
+      "答案",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Check each sum twice to make sure every number is in the correct place.",
+    "zh": "每道算式检查两遍，确保每个数字都放在正确的位置。",
+    "g": 3,
+    "cz": [
+     [
+      "每道算式检查两遍",
+      3
+     ],
+     [
+      "确保每个数字",
+      8
+     ],
+     [
+      "都放在",
+      9
+     ],
+     [
+      "正确的位置",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "proper",
+  "zh": "合适的",
+  "syllables": [
+   "prop",
+   "er"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Wear proper shoes for running.",
+    "zh": "跑步要穿合适的鞋子。",
+    "g": 1,
+    "cz": [
+     [
+      "跑步",
+      4
+     ],
+     [
+      "要穿",
+      0
+     ],
+     [
+      "合适的鞋子",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Wash your hands in the proper way before eating.",
+    "zh": "吃饭前要用正确的方法洗手。",
+    "g": 2,
+    "cz": [
+     [
+      "吃饭前",
+      7
+     ],
+     [
+      "要用",
+      0
+     ],
+     [
+      "正确的方法",
+      5
+     ],
+     [
+      "洗手",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The butler taught the guest the proper way to greet the queen.",
+    "zh": "男管家教客人向女王问好的合适方式。",
+    "g": 3,
+    "cz": [
+     [
+      "男管家",
+      1
+     ],
+     [
+      "教客人",
+      4
+     ],
+     [
+      "向女王问好的",
+      9
+     ],
+     [
+      "合适方式",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lucky",
+  "zh": "幸运的",
+  "syllables": [
+   "luck",
+   "y"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Today is my lucky day.",
+    "zh": "今天是幸运的一天。",
+    "g": 1,
+    "cz": [
+     [
+      "今天是",
+      1
+     ],
+     [
+      "幸运的",
+      3
+     ],
+     [
+      "一天",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The lucky fisherman caught a big fish.",
+    "zh": "幸运的渔夫钓到了一条大鱼。",
+    "g": 2,
+    "cz": [
+     [
+      "幸运的",
+      1
+     ],
+     [
+      "渔夫",
+      2
+     ],
+     [
+      "钓到了",
+      3
+     ],
+     [
+      "一条大鱼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Finding a four-leaf clover in the garden made the little girl feel very lucky.",
+    "zh": "在花园里找到四叶草，小女孩觉得非常幸运。",
+    "g": 3,
+    "cz": [
+     [
+      "在花园里找到四叶草",
+      6
+     ],
+     [
+      "小女孩",
+      10
+     ],
+     [
+      "觉得非常幸运",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fair",
+  "zh": "公平的",
+  "syllables": [
+   "fair"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Sharing the cake is fair.",
+    "zh": "分蛋糕要公平。",
+    "g": 1,
+    "cz": [
+     [
+      "分蛋糕",
+      2
+     ],
+     [
+      "要公平",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The referee made a fair call in the game.",
+    "zh": "裁判在比赛中做出了公平的判罚。",
+    "g": 2,
+    "cz": [
+     [
+      "裁判",
+      1
+     ],
+     [
+      "在比赛中",
+      6
+     ],
+     [
+      "做出了",
+      2
+     ],
+     [
+      "公平的判罚",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma cut the pie into equal pieces so every grandchild got a fair share.",
+    "zh": "奶奶把派切成一样大的块，每个孙辈都得到公平的一份。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶把派切成一样大的块",
+      3
+     ],
+     [
+      "每个孙辈",
+      8
+     ],
+     [
+      "都得到公平的一份",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "successful",
+  "zh": "成功的",
+  "syllables": [
+   "suc",
+   "cess",
+   "ful"
+  ],
+  "tones": [
+   5,
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The show was very successful.",
+    "zh": "演出非常成功。",
+    "g": 1,
+    "cz": [
+     [
+      "演出",
+      1
+     ],
+     [
+      "非常成功",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She was successful in training her puppy.",
+    "zh": "她成功训练好了她的小狗。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "成功",
+      2
+     ],
+     [
+      "训练好了",
+      4
+     ],
+     [
+      "她的小狗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After many tries, the successful rocket finally flew over the tall mountains safely.",
+    "zh": "经过多次尝试，成功的火箭终于安全飞越高山。",
+    "g": 3,
+    "cz": [
+     [
+      "经过多次尝试",
+      1
+     ],
+     [
+      "成功的火箭",
+      4
+     ],
+     [
+      "终于",
+      6
+     ],
+     [
+      "安全飞越高山",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "good",
+  "zh": "好的",
+  "syllables": [
+   "good"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "You did a good job.",
+    "zh": "你做得很好。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "做得很好",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Fresh vegetables are good for your body.",
+    "zh": "新鲜蔬菜对身体有好处。",
+    "g": 2,
+    "cz": [
+     [
+      "新鲜蔬菜",
+      1
+     ],
+     [
+      "对身体",
+      5
+     ],
+     [
+      "有好处",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The good fairy gave the kind woodcutter three wishes for helping her that evening.",
+    "zh": "善良的仙女给好心的樵夫三个愿望，感谢他那晚的帮助。",
+    "g": 3,
+    "cz": [
+     [
+      "善良的",
+      1
+     ],
+     [
+      "仙女",
+      2
+     ],
+     [
+      "给好心的樵夫三个愿望",
+      6
+     ],
+     [
+      "感谢他那晚的帮助",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fine",
+  "zh": "很好的",
+  "syllables": [
+   "fine"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I am fine, thank you.",
+    "zh": "我很好，谢谢。",
+    "g": 1,
+    "cz": [
+     [
+      "我很好",
+      2
+     ],
+     [
+      "谢谢",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The doctor said my leg is fine now.",
+    "zh": "医生说我的腿现在没事了。",
+    "g": 2,
+    "cz": [
+     [
+      "医生说",
+      2
+     ],
+     [
+      "我的腿",
+      4
+     ],
+     [
+      "现在没事了",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Do not worry about the small scratch; the kitten's paw will be fine soon.",
+    "zh": "别担心那个小划痕，小猫的爪子很快就会没事。",
+    "g": 3,
+    "cz": [
+     [
+      "别担心",
+      2
+     ],
+     [
+      "那个小划痕",
+      6
+     ],
+     [
+      "小猫的爪子",
+      9
+     ],
+     [
+      "很快就会没事",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "great",
+  "zh": "很棒的",
+  "syllables": [
+   "great"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That was a great game.",
+    "zh": "那是一场很棒的比赛。",
+    "g": 1,
+    "cz": [
+     [
+      "那",
+      0
+     ],
+     [
+      "是一场",
+      1
+     ],
+     [
+      "很棒的比赛",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma makes great noodles with thick soup.",
+    "zh": "奶奶做的面条汤浓味道很棒。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶做的",
+      0
+     ],
+     [
+      "面条",
+      3
+     ],
+     [
+      "汤浓",
+      6
+     ],
+     [
+      "味道很棒",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The great wall of stones kept the flood water away from the little village.",
+    "zh": "巨大的石墙把洪水挡在小村庄外面。",
+    "g": 3,
+    "cz": [
+     [
+      "巨大的",
+      1
+     ],
+     [
+      "石墙",
+      2
+     ],
+     [
+      "把洪水",
+      8
+     ],
+     [
+      "挡在小村庄外面",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "perfect",
+  "zh": "完美的",
+  "syllables": [
+   "per",
+   "fect"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Your drawing is perfect.",
+    "zh": "你的画很完美。",
+    "g": 1,
+    "cz": [
+     [
+      "你的画",
+      1
+     ],
+     [
+      "很完美",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Today is a perfect day for a picnic.",
+    "zh": "今天是野餐的完美日子。",
+    "g": 2,
+    "cz": [
+     [
+      "今天是",
+      1
+     ],
+     [
+      "野餐的",
+      7
+     ],
+     [
+      "完美日子",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "After weeks of practice, her piano performance at the school show was simply perfect.",
+    "zh": "练习了几个星期后，她在学校演出中的钢琴表演简直完美。",
+    "g": 3,
+    "cz": [
+     [
+      "练习了几个星期后",
+      3
+     ],
+     [
+      "她在学校演出中的",
+      10
+     ],
+     [
+      "钢琴表演",
+      6
+     ],
+     [
+      "简直完美",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "amazing",
+  "zh": "神奇的",
+  "syllables": [
+   "a",
+   "maz",
+   "ing"
+  ],
+  "tones": [
+   1,
+   4,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The magic show was amazing.",
+    "zh": "魔术表演太神奇了。",
+    "g": 1,
+    "cz": [
+     [
+      "魔术表演",
+      2
+     ],
+     [
+      "太神奇了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "An amazing eagle flew higher than the clouds.",
+    "zh": "一只神奇的鹰飞得比云还高。",
+    "g": 2,
+    "cz": [
+     [
+      "一只",
+      0
+     ],
+     [
+      "神奇的",
+      1
+     ],
+     [
+      "鹰",
+      2
+     ],
+     [
+      "飞得比云还高",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The caterpillar made an amazing change and came out as a beautiful butterfly.",
+    "zh": "毛毛虫发生了神奇的变化，变成了一只漂亮的蝴蝶。",
+    "g": 3,
+    "cz": [
+     [
+      "毛毛虫",
+      1
+     ],
+     [
+      "发生了",
+      2
+     ],
+     [
+      "神奇的变化",
+      4
+     ],
+     [
+      "变成了",
+      7
+     ],
+     [
+      "一只漂亮的蝴蝶",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "excellent",
+  "zh": "优秀的",
+  "syllables": [
+   "ex",
+   "cel",
+   "lent"
+  ],
+  "tones": [
+   1,
+   4,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Your handwriting looks excellent.",
+    "zh": "你的书写看起来很优秀。",
+    "g": 1,
+    "cz": [
+     [
+      "你的书写",
+      1
+     ],
+     [
+      "看起来",
+      2
+     ],
+     [
+      "很优秀",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She got an excellent grade on the spelling test.",
+    "zh": "她拼写测验得了优秀的好成绩。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "拼写测验",
+      7
+     ],
+     [
+      "得了",
+      1
+     ],
+     [
+      "优秀的好成绩",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The young chef received an excellent review for her tasty homemade soup.",
+    "zh": "年轻厨师的家常美味汤获得了优秀的好评。",
+    "g": 3,
+    "cz": [
+     [
+      "年轻厨师的",
+      1
+     ],
+     [
+      "家常美味汤",
+      8
+     ],
+     [
+      "获得了优秀的好评",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bad",
+  "zh": "坏的",
+  "syllables": [
+   "bad"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This milk smells really bad.",
+    "zh": "这牛奶闻起来坏了。",
+    "g": 1,
+    "cz": [
+     [
+      "这牛奶",
+      1
+     ],
+     [
+      "闻起来坏了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A bad storm knocked down the old fence.",
+    "zh": "一场恶劣的暴风雨刮倒了旧篱笆。",
+    "g": 2,
+    "cz": [
+     [
+      "一场",
+      0
+     ],
+     [
+      "恶劣的",
+      1
+     ],
+     [
+      "暴风雨",
+      2
+     ],
+     [
+      "刮倒了",
+      3
+     ],
+     [
+      "旧篱笆",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Eating too much candy before dinner is a bad habit for your health.",
+    "zh": "晚饭前吃太多糖果是对健康不好的习惯。",
+    "g": 3,
+    "cz": [
+     [
+      "晚饭前吃太多糖果",
+      3
+     ],
+     [
+      "是对健康",
+      11
+     ],
+     [
+      "不好的习惯",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "terrible",
+  "zh": "糟糕的",
+  "syllables": [
+   "ter",
+   "ri",
+   "ble"
+  ],
+  "tones": [
+   4,
+   2,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The storm sounds terrible outside.",
+    "zh": "外面的暴风雨听起来很糟糕。",
+    "g": 1,
+    "cz": [
+     [
+      "外面的",
+      4
+     ],
+     [
+      "暴风雨",
+      1
+     ],
+     [
+      "听起来很糟糕",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He felt terrible after eating ten candies.",
+    "zh": "吃了十颗糖之后他觉得很难受。",
+    "g": 2,
+    "cz": [
+     [
+      "吃了十颗糖之后",
+      3
+     ],
+     [
+      "他",
+      0
+     ],
+     [
+      "觉得",
+      1
+     ],
+     [
+      "很难受",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A terrible dragon burned the fields until a brave knight stopped it.",
+    "zh": "一条可怕的恶龙烧了田地，直到一位勇敢的骑士阻止了它。",
+    "g": 3,
+    "cz": [
+     [
+      "一条",
+      0
+     ],
+     [
+      "可怕的",
+      1
+     ],
+     [
+      "恶龙",
+      2
+     ],
+     [
+      "烧了田地",
+      4
+     ],
+     [
+      "直到",
+      6
+     ],
+     [
+      "一位勇敢的骑士",
+      9
+     ],
+     [
+      "阻止了它",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "awful",
+  "zh": "很差的",
+  "syllables": [
+   "aw",
+   "ful"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This smells really awful.",
+    "zh": "闻起来这味道真的很差。",
+    "g": 1,
+    "cz": [
+     [
+      "闻起来",
+      1
+     ],
+     [
+      "这味道",
+      3
+     ],
+     [
+      "真的很差",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The broken toy made my sister feel awful.",
+    "zh": "玩具坏了，妹妹觉得心情很差。",
+    "g": 2,
+    "cz": [
+     [
+      "玩具",
+      2
+     ],
+     [
+      "坏了",
+      1
+     ],
+     [
+      "妹妹",
+      5
+     ],
+     [
+      "觉得心情很差",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The awful smell from the trash made the puppy cover its little nose.",
+    "zh": "垃圾桶传来的难闻气味让小狗捂住了小鼻子。",
+    "g": 3,
+    "cz": [
+     [
+      "垃圾桶传来的",
+      3
+     ],
+     [
+      "难闻气味",
+      1
+     ],
+     [
+      "让小狗",
+      8
+     ],
+     [
+      "捂住了小鼻子",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "real",
+  "zh": "真实的",
+  "syllables": [
+   "real"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Is this diamond real?",
+    "zh": "这颗钻石是真的吗？",
+    "g": 1,
+    "cz": [
+     [
+      "这颗钻石",
+      2
+     ],
+     [
+      "是真的吗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The dinosaur bones in the museum are real.",
+    "zh": "博物馆里的恐龙骨头是真实的。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆里的",
+      3
+     ],
+     [
+      "恐龙骨头",
+      1
+     ],
+     [
+      "是真实的",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "A real rabbit hopped into the picture book and met the surprised painter.",
+    "zh": "一只真实的兔子跳进图画书里，见到了惊讶的画家。",
+    "g": 3,
+    "cz": [
+     [
+      "一只",
+      3
+     ],
+     [
+      "真实的",
+      1
+     ],
+     [
+      "兔子跳进图画书里",
+      2
+     ],
+     [
+      "见到了",
+      9
+     ],
+     [
+      "惊讶的画家",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "true",
+  "zh": "真的",
+  "syllables": [
+   "true"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The story is really true.",
+    "zh": "这个故事是真的。",
+    "g": 1,
+    "cz": [
+     [
+      "这个故事",
+      1
+     ],
+     [
+      "是真的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A true friend helps you when you need it.",
+    "zh": "真正的朋友在你需要时帮你。",
+    "g": 2,
+    "cz": [
+     [
+      "真正的",
+      1
+     ],
+     [
+      "朋友",
+      2
+     ],
+     [
+      "在你需要时帮你",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old map showed a true path to the treasure under the tower.",
+    "zh": "旧地图显示了一条通往塔下宝藏的真实路径。",
+    "g": 3,
+    "cz": [
+     [
+      "旧地图",
+      2
+     ],
+     [
+      "显示了",
+      3
+     ],
+     [
+      "一条通往塔下宝藏的",
+      9
+     ],
+     [
+      "真实路径",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "false",
+  "zh": "不真实的",
+  "syllables": [
+   "false"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That rumor is completely false.",
+    "zh": "那个传言完全不真实。",
+    "g": 1,
+    "cz": [
+     [
+      "那个传言",
+      1
+     ],
+     [
+      "完全不真实",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The fox told a false story to the crow.",
+    "zh": "狐狸对乌鸦讲了一个不真实的故事。",
+    "g": 2,
+    "cz": [
+     [
+      "狐狸",
+      1
+     ],
+     [
+      "对乌鸦",
+      7
+     ],
+     [
+      "讲了",
+      2
+     ],
+     [
+      "一个",
+      3
+     ],
+     [
+      "不真实的故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The wolf's false smile fooled nobody, and all the sheep ran away quickly.",
+    "zh": "狼不真实的笑容骗不了谁，所有羊都迅速跑开了。",
+    "g": 3,
+    "cz": [
+     [
+      "狼",
+      1
+     ],
+     [
+      "不真实的笑容",
+      2
+     ],
+     [
+      "骗不了谁",
+      5
+     ],
+     [
+      "所有羊都迅速跑开了",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fake",
+  "zh": "假的",
+  "syllables": [
+   "fake"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That fur is fake.",
+    "zh": "那毛皮是假的。",
+    "g": 1,
+    "cz": [
+     [
+      "那毛皮",
+      1
+     ],
+     [
+      "是假的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The monkey used fake bananas to trick his friend.",
+    "zh": "猴子用假香蕉捉弄了他的朋友。",
+    "g": 2,
+    "cz": [
+     [
+      "猴子",
+      1
+     ],
+     [
+      "用",
+      2
+     ],
+     [
+      "假香蕉",
+      3
+     ],
+     [
+      "捉弄了他的朋友",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The detective discovered the fake painting hanging in the museum and called the police.",
+    "zh": "侦探发现了挂在博物馆里的假画，报了警。",
+    "g": 3,
+    "cz": [
+     [
+      "侦探",
+      1
+     ],
+     [
+      "发现了挂在博物馆里的",
+      5
+     ],
+     [
+      "假画",
+      4
+     ],
+     [
+      "报了警",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "complete",
+  "zh": "完整的",
+  "syllables": [
+   "com",
+   "plete"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "My puzzle is now complete.",
+    "zh": "我的拼图现在完整了。",
+    "g": 1,
+    "cz": [
+     [
+      "我的拼图",
+      1
+     ],
+     [
+      "现在完整了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The team needed one more player to be complete.",
+    "zh": "球队还需要一名队员才完整。",
+    "g": 2,
+    "cz": [
+     [
+      "球队",
+      1
+     ],
+     [
+      "还需要一名队员",
+      5
+     ],
+     [
+      "才完整",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Each shell she found made the necklace for the contest almost complete.",
+    "zh": "她找到的每个贝壳都让参赛项链更加接近完整。",
+    "g": 3,
+    "cz": [
+     [
+      "她找到的每个贝壳",
+      2
+     ],
+     [
+      "都让参赛项链",
+      6
+     ],
+     [
+      "更加接近完整",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "exact",
+  "zh": "确切的",
+  "syllables": [
+   "ex",
+   "act"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Give me the exact change.",
+    "zh": "给我确切的零钱。",
+    "g": 1,
+    "cz": [
+     [
+      "给我",
+      1
+     ],
+     [
+      "确切的零钱",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Please tell me the exact time of the show.",
+    "zh": "请告诉我演出的确切时间。",
+    "g": 2,
+    "cz": [
+     [
+      "请告诉我",
+      1
+     ],
+     [
+      "演出的",
+      8
+     ],
+     [
+      "确切时间",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The parrot repeated the pirate's words in his exact voice, surprising everyone.",
+    "zh": "鹦鹉用一模一样的声音重复了海盗的话，让大家都吃惊。",
+    "g": 3,
+    "cz": [
+     [
+      "鹦鹉",
+      1
+     ],
+     [
+      "用一模一样的声音",
+      8
+     ],
+     [
+      "重复了海盗的话",
+      4
+     ],
+     [
+      "让大家都吃惊",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "specific",
+  "zh": "具体的",
+  "syllables": [
+   "spe",
+   "cif",
+   "ic"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Give a specific example, please.",
+    "zh": "请给一个具体的例子。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "给一个",
+      4
+     ],
+     [
+      "具体的例子",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked for one specific color.",
+    "zh": "老师要一种具体的颜色。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "要",
+      3
+     ],
+     [
+      "一种",
+      2
+     ],
+     [
+      "具体的颜色",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Order pizza with a specific topping so every family member gets a favorite slice.",
+    "zh": "点披萨时说一个具体的配料，让每个家人都吃到喜欢的口味。",
+    "g": 3,
+    "cz": [
+     [
+      "点披萨时",
+      0
+     ],
+     [
+      "说一个",
+      3
+     ],
+     [
+      "具体的配料",
+      4
+     ],
+     [
+      "让每个家人都吃到喜欢的口味",
+      9
+     ]
+    ]
+   }
+  ]
+ }
+]

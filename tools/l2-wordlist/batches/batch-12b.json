@@ -1,0 +1,2076 @@
+[
+ {
+  "word": "cheat",
+  "zh": "作弊",
+  "syllables": [
+   "cheat"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Don't cheat in the exam.",
+    "zh": "考试不要作弊。",
+    "g": 1,
+    "cz": [
+     [
+      "考试",
+      3
+     ],
+     [
+      "不要",
+      1
+     ],
+     [
+      "作弊",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "He never cheats when playing cards with grandpa.",
+    "zh": "和爷爷玩牌时他从不作弊。",
+    "g": 2,
+    "cz": [
+     [
+      "和爷爷玩牌时",
+      6
+     ],
+     [
+      "他",
+      0
+     ],
+     [
+      "从不作弊",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The teacher says students who cheat on tests only fool themselves in the end.",
+    "zh": "老师说考试作弊的学生最后只会骗了自己。",
+    "g": 3,
+    "cz": [
+     [
+      "老师说",
+      1
+     ],
+     [
+      "考试",
+      6
+     ],
+     [
+      "作弊的学生",
+      5
+     ],
+     [
+      "最后只会骗了自己",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "invest",
+  "zh": "投资",
+  "syllables": [
+   "in",
+   "vest"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Dad wants to invest money.",
+    "zh": "爸爸想拿钱投资。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "想拿钱",
+      4
+     ],
+     [
+      "投资",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The company invests in a new robot factory.",
+    "zh": "这家公司投资一家新的机器人工厂。",
+    "g": 2,
+    "cz": [
+     [
+      "这家公司",
+      1
+     ],
+     [
+      "投资",
+      2
+     ],
+     [
+      "一家新的机器人工厂",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa invests some of his savings each year and watches them grow slowly.",
+    "zh": "爷爷每年把一部分积蓄用于投资，看着它们慢慢增长。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "每年把一部分积蓄",
+      7
+     ],
+     [
+      "用于投资",
+      1
+     ],
+     [
+      "看着它们慢慢增长",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rob",
+  "zh": "抢劫",
+  "syllables": [
+   "rob"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Pirates rob ships at sea.",
+    "zh": "海盗在海上抢劫船只。",
+    "g": 1,
+    "cz": [
+     [
+      "海盗",
+      0
+     ],
+     [
+      "在海上",
+      4
+     ],
+     [
+      "抢劫",
+      1
+     ],
+     [
+      "船只",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A masked man tries to rob the store.",
+    "zh": "一个蒙面人企图抢劫商店。",
+    "g": 2,
+    "cz": [
+     [
+      "一个蒙面人",
+      4
+     ],
+     [
+      "企图",
+      3
+     ],
+     [
+      "抢劫商店",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the movie, police officers catch the gang that robs banks in the city.",
+    "zh": "电影里，警察抓住了在城里抢劫银行的团伙。",
+    "g": 3,
+    "cz": [
+     [
+      "电影里",
+      2
+     ],
+     [
+      "警察",
+      4
+     ],
+     [
+      "抓住了",
+      6
+     ],
+     [
+      "在城里",
+      11
+     ],
+     [
+      "抢劫银行的团伙",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "marry",
+  "zh": "结婚",
+  "syllables": [
+   "mar",
+   "ry"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Will you marry me?",
+    "zh": "你愿意和我结婚吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "愿意和我",
+      2
+     ],
+     [
+      "结婚",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The prince marries the kind girl at last.",
+    "zh": "王子最后和善良的姑娘结婚了。",
+    "g": 2,
+    "cz": [
+     [
+      "王子",
+      1
+     ],
+     [
+      "最后",
+      6
+     ],
+     [
+      "和善良的姑娘",
+      3
+     ],
+     [
+      "结婚了",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Next month, my favorite aunt will marry a doctor from the nearby town.",
+    "zh": "下个月，我最喜欢的姑姑要和附近镇上的一位医生结婚。",
+    "g": 3,
+    "cz": [
+     [
+      "下个月",
+      1
+     ],
+     [
+      "我最喜欢的姑姑",
+      4
+     ],
+     [
+      "要和",
+      5
+     ],
+     [
+      "附近镇上的一位医生",
+      9
+     ],
+     [
+      "结婚",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "divorce",
+  "zh": "离婚",
+  "syllables": [
+   "di",
+   "vorce"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Sadly, some parents divorce.",
+    "zh": "很遗憾，有些父母会离婚。",
+    "g": 1,
+    "cz": [
+     [
+      "很遗憾",
+      0
+     ],
+     [
+      "有些父母",
+      2
+     ],
+     [
+      "会离婚",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The couple decides not to divorce after talking.",
+    "zh": "这对夫妻谈过后决定不离婚。",
+    "g": 2,
+    "cz": [
+     [
+      "这对夫妻",
+      1
+     ],
+     [
+      "谈过后",
+      6
+     ],
+     [
+      "决定不",
+      2
+     ],
+     [
+      "离婚",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the king wants to divorce the queen, but they make peace.",
+    "zh": "故事里，国王想和王后离婚，但他们最终和好了。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "国王",
+      3
+     ],
+     [
+      "想和王后",
+      9
+     ],
+     [
+      "离婚",
+      7
+     ],
+     [
+      "但他们最终和好了",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "borrow",
+  "zh": "借入",
+  "syllables": [
+   "bor",
+   "row"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "May I borrow your pen?",
+    "zh": "我能借用你的钢笔吗？",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      1
+     ],
+     [
+      "能借用",
+      2
+     ],
+     [
+      "你的钢笔吗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He goes to the library to borrow books.",
+    "zh": "他去图书馆借书。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "去图书馆",
+      4
+     ],
+     [
+      "借书",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "If you borrow three books from the library, please return them on time.",
+    "zh": "如果你从图书馆借三本书，请按时归还。",
+    "g": 3,
+    "cz": [
+     [
+      "如果你",
+      1
+     ],
+     [
+      "从图书馆",
+      6
+     ],
+     [
+      "借",
+      2
+     ],
+     [
+      "三本书",
+      3
+     ],
+     [
+      "请按时归还",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lend",
+  "zh": "借出",
+  "syllables": [
+   "lend"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Please lend me your ruler.",
+    "zh": "请把尺子借给我。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "把尺子",
+      3
+     ],
+     [
+      "借给我",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The kind man lends umbrellas on rainy days.",
+    "zh": "好心人在雨天借伞给路人。",
+    "g": 2,
+    "cz": [
+     [
+      "好心人",
+      2
+     ],
+     [
+      "在雨天",
+      4
+     ],
+     [
+      "借伞",
+      3
+     ],
+     [
+      "给路人",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "When a friend forgets his lunch, Tom is happy to lend him some money.",
+    "zh": "朋友忘了带午饭时，汤姆很乐意借钱给他。",
+    "g": 3,
+    "cz": [
+     [
+      "朋友",
+      1
+     ],
+     [
+      "忘了带午饭时",
+      3
+     ],
+     [
+      "汤姆",
+      6
+     ],
+     [
+      "很乐意",
+      8
+     ],
+     [
+      "借钱给他",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "owe",
+  "zh": "欠",
+  "syllables": [
+   "owe"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I still owe you ten yuan.",
+    "zh": "我还欠你十元钱。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "还",
+      1
+     ],
+     [
+      "欠",
+      2
+     ],
+     [
+      "你十元钱",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He owes the shopkeeper fifty dollars now.",
+    "zh": "他现在欠店主五十美元。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "现在",
+      6
+     ],
+     [
+      "欠",
+      1
+     ],
+     [
+      "店主五十美元",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "After buying the comic books, Jack owes his brother twenty yuan until next Friday.",
+    "zh": "买了漫画书后，杰克欠哥哥二十元，要到下周五还。",
+    "g": 3,
+    "cz": [
+     [
+      "买了漫画书后",
+      4
+     ],
+     [
+      "杰克",
+      5
+     ],
+     [
+      "欠",
+      6
+     ],
+     [
+      "哥哥二十元",
+      8
+     ],
+     [
+      "要到下周五还",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vote",
+  "zh": "投票",
+  "syllables": [
+   "vote"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Let's vote for a leader.",
+    "zh": "我们来投票选领队。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "来投票",
+      1
+     ],
+     [
+      "选领队",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The class votes for the best picture today.",
+    "zh": "全班今天投票选出最好的画。",
+    "g": 2,
+    "cz": [
+     [
+      "全班",
+      1
+     ],
+     [
+      "今天",
+      7
+     ],
+     [
+      "投票",
+      2
+     ],
+     [
+      "选出",
+      4
+     ],
+     [
+      "最好的画",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Every student raises a hand to vote for the name of the class rabbit.",
+    "zh": "每个学生举手为班级兔子的名字投票。",
+    "g": 3,
+    "cz": [
+     [
+      "每个学生",
+      2
+     ],
+     [
+      "举手",
+      2
+     ],
+     [
+      "为班级兔子的名字",
+      13
+     ],
+     [
+      "投票",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bet",
+  "zh": "打赌",
+  "syllables": [
+   "bet"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I bet it rains soon.",
+    "zh": "我打赌很快会下雨。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "打赌",
+      1
+     ],
+     [
+      "很快会下雨",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The boys bet on which team wins the game.",
+    "zh": "男孩们打赌哪队会赢比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "男孩们",
+      1
+     ],
+     [
+      "打赌",
+      2
+     ],
+     [
+      "哪队",
+      4
+     ],
+     [
+      "会赢",
+      6
+     ],
+     [
+      "比赛",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa often bets a candy that he can guess the ending of the show.",
+    "zh": "爷爷常打赌一颗糖，说他能猜中节目的结局。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "常",
+      1
+     ],
+     [
+      "打赌一颗糖",
+      2
+     ],
+     [
+      "说他",
+      7
+     ],
+     [
+      "能猜中节目的结局",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "celebrate",
+  "zh": "庆祝",
+  "syllables": [
+   "cel",
+   "e",
+   "brate"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "We celebrate my birthday.",
+    "zh": "我们庆祝我的生日。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "庆祝",
+      1
+     ],
+     [
+      "我的生日",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The town celebrates the harvest with a big parade.",
+    "zh": "镇上用大游行庆祝丰收。",
+    "g": 2,
+    "cz": [
+     [
+      "镇上",
+      1
+     ],
+     [
+      "用大游行",
+      6
+     ],
+     [
+      "庆祝",
+      2
+     ],
+     [
+      "丰收",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After the final exam, the whole class celebrates with ice cream in the park.",
+    "zh": "期末考试结束后，全班在公园里吃冰淇淋庆祝。",
+    "g": 3,
+    "cz": [
+     [
+      "期末考试结束后",
+      3
+     ],
+     [
+      "全班",
+      5
+     ],
+     [
+      "在公园里",
+      11
+     ],
+     [
+      "吃冰淇淋",
+      8
+     ],
+     [
+      "庆祝",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "direct",
+  "zh": "导演",
+  "syllables": [
+   "di",
+   "rect"
+  ],
+  "tones": [
+   4,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "She will direct the school play.",
+    "zh": "她将导演校园剧。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "将",
+      1
+     ],
+     [
+      "导演",
+      2
+     ],
+     [
+      "校园剧",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mr. Lee directs a short film about pandas.",
+    "zh": "李先生导演一部关于熊猫的短片。",
+    "g": 2,
+    "cz": [
+     [
+      "李先生",
+      1
+     ],
+     [
+      "导演",
+      2
+     ],
+     [
+      "一部",
+      3
+     ],
+     [
+      "关于熊猫的短片",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The famous director directs every scene carefully so the movie looks exciting.",
+    "zh": "著名导演仔细指导每个场景，让电影看起来精彩。",
+    "g": 3,
+    "cz": [
+     [
+      "著名导演",
+      2
+     ],
+     [
+      "仔细",
+      6
+     ],
+     [
+      "指导",
+      3
+     ],
+     [
+      "每个场景",
+      5
+     ],
+     [
+      "让电影看起来精彩",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "entertain",
+  "zh": "使快乐",
+  "syllables": [
+   "en",
+   "ter",
+   "tain"
+  ],
+  "tones": [
+   2,
+   1,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Clowns entertain the children.",
+    "zh": "小丑使孩子们快乐。",
+    "g": 1,
+    "cz": [
+     [
+      "小丑",
+      0
+     ],
+     [
+      "使",
+      1
+     ],
+     [
+      "孩子们快乐",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa tells funny stories to entertain the guests.",
+    "zh": "爷爷讲有趣的故事逗客人们开心。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "讲有趣的故事",
+      1
+     ],
+     [
+      "逗",
+      5
+     ],
+     [
+      "客人们开心",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "At the school party, students sing and dance to entertain their parents and teachers.",
+    "zh": "在学校晚会上，学生们唱歌跳舞给家长和老师助兴。",
+    "g": 3,
+    "cz": [
+     [
+      "在学校晚会上",
+      3
+     ],
+     [
+      "学生们",
+      4
+     ],
+     [
+      "唱歌跳舞",
+      6
+     ],
+     [
+      "给",
+      8
+     ],
+     [
+      "家长和老师助兴",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "interrupt",
+  "zh": "打断",
+  "syllables": [
+   "in",
+   "ter",
+   "rupt"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Please don't interrupt me.",
+    "zh": "请不要打断我。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "不要",
+      2
+     ],
+     [
+      "打断",
+      2
+     ],
+     [
+      "我",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Never interrupt when grandpa is talking.",
+    "zh": "爷爷说话时千万别插嘴。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      2
+     ],
+     [
+      "说话时",
+      4
+     ],
+     [
+      "千万别",
+      0
+     ],
+     [
+      "插嘴",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "It is polite to wait quietly and never interrupt others while they are speaking.",
+    "zh": "安静等待是礼貌的，别人说话时永远不要打断。",
+    "g": 3,
+    "cz": [
+     [
+      "安静等待是礼貌的",
+      4
+     ],
+     [
+      "别人",
+      9
+     ],
+     [
+      "说话时",
+      11
+     ],
+     [
+      "永远不要打断",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "distract",
+  "zh": "使分心",
+  "syllables": [
+   "dis",
+   "tract"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Noise can distract you.",
+    "zh": "噪音会使你分心。",
+    "g": 1,
+    "cz": [
+     [
+      "噪音",
+      0
+     ],
+     [
+      "会使",
+      1
+     ],
+     [
+      "你分心",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Phones distract students during homework time.",
+    "zh": "手机在写作业时间使学生分心。",
+    "g": 2,
+    "cz": [
+     [
+      "手机",
+      0
+     ],
+     [
+      "在写作业时间",
+      4
+     ],
+     [
+      "使学生分心",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The little cat distracts the boy from his book by playing with his pencil.",
+    "zh": "小猫玩他的铅笔，让男孩从书本上分了心。",
+    "g": 3,
+    "cz": [
+     [
+      "小猫",
+      2
+     ],
+     [
+      "玩他的铅笔",
+      11
+     ],
+     [
+      "让男孩",
+      4
+     ],
+     [
+      "从书本上",
+      8
+     ],
+     [
+      "分了心",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "design",
+  "zh": "设计",
+  "syllables": [
+   "de",
+   "sign"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I design a paper plane.",
+    "zh": "我设计一架纸飞机。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "设计",
+      1
+     ],
+     [
+      "一架纸飞机",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The artists design colorful posters for the show.",
+    "zh": "艺术家们为演出设计彩色海报。",
+    "g": 2,
+    "cz": [
+     [
+      "艺术家们",
+      1
+     ],
+     [
+      "为演出",
+      6
+     ],
+     [
+      "设计",
+      2
+     ],
+     [
+      "彩色海报",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The young engineer designs a small bridge that both people and bikes can cross.",
+    "zh": "年轻工程师设计一座人和自行车都能通过的小桥。",
+    "g": 3,
+    "cz": [
+     [
+      "年轻工程师",
+      2
+     ],
+     [
+      "设计",
+      3
+     ],
+     [
+      "一座",
+      4
+     ],
+     [
+      "人和自行车都能通过的小桥",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "build",
+  "zh": "建造",
+  "syllables": [
+   "build"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Let's build a sandcastle.",
+    "zh": "我们来建一座沙堡。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "来建",
+      1
+     ],
+     [
+      "一座沙堡",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Beavers build dams in the river.",
+    "zh": "河狸在河里筑水坝。",
+    "g": 2,
+    "cz": [
+     [
+      "河狸",
+      0
+     ],
+     [
+      "在河里",
+      4
+     ],
+     [
+      "筑水坝",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "With blocks and boxes, the children build a tall tower in the playroom.",
+    "zh": "孩子们用积木和纸箱在游戏室里建了一座高塔。",
+    "g": 3,
+    "cz": [
+     [
+      "孩子们",
+      5
+     ],
+     [
+      "用积木和纸箱",
+      0
+     ],
+     [
+      "在游戏室里",
+      10
+     ],
+     [
+      "建了",
+      6
+     ],
+     [
+      "一座高塔",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "invent",
+  "zh": "发明",
+  "syllables": [
+   "in",
+   "vent"
+  ],
+  "tones": [
+   2,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Who invented the light bulb?",
+    "zh": "谁发明了电灯泡？",
+    "g": 1,
+    "cz": [
+     [
+      "谁",
+      0
+     ],
+     [
+      "发明了",
+      1
+     ],
+     [
+      "电灯泡",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Scientists invent new robots to help people.",
+    "zh": "科学家发明新机器人来帮助人们。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "发明",
+      1
+     ],
+     [
+      "新机器人",
+      2
+     ],
+     [
+      "来帮助人们",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, the Chinese people invented paper, and it changed the whole world.",
+    "zh": "很久以前，中国人发明了纸，它改变了整个世界。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      4
+     ],
+     [
+      "中国人",
+      4
+     ],
+     [
+      "发明了",
+      5
+     ],
+     [
+      "纸",
+      7
+     ],
+     [
+      "它改变了整个世界",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "copy",
+  "zh": "模仿",
+  "syllables": [
+   "cop",
+   "y"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Copy the picture carefully.",
+    "zh": "仔细模仿这幅画。",
+    "g": 1,
+    "cz": [
+     [
+      "仔细",
+      3
+     ],
+     [
+      "模仿",
+      0
+     ],
+     [
+      "这幅画",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The parrot copies every word that people say.",
+    "zh": "鹦鹉模仿人说的每个词。",
+    "g": 2,
+    "cz": [
+     [
+      "鹦鹉",
+      1
+     ],
+     [
+      "模仿",
+      2
+     ],
+     [
+      "人说的每个词",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In art class, students copy famous paintings and learn how the artists used colors.",
+    "zh": "美术课上，学生模仿名画，学习画家如何用色。",
+    "g": 3,
+    "cz": [
+     [
+      "美术课上",
+      2
+     ],
+     [
+      "学生",
+      3
+     ],
+     [
+      "模仿",
+      4
+     ],
+     [
+      "名画",
+      6
+     ],
+     [
+      "学习画家如何用色",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prepare",
+  "zh": "准备",
+  "syllables": [
+   "pre",
+   "pare"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Prepare your bag tonight.",
+    "zh": "今晚准备好书包。",
+    "g": 1,
+    "cz": [
+     [
+      "今晚",
+      3
+     ],
+     [
+      "准备好",
+      0
+     ],
+     [
+      "书包",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom prepares a big lunch for us.",
+    "zh": "妈妈为我们准备丰盛的午餐。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "为我们",
+      6
+     ],
+     [
+      "准备",
+      1
+     ],
+     [
+      "丰盛的午餐",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Before the school trip, the students prepare water, hats and snacks the night before.",
+    "zh": "学校出游前，学生们前一晚准备水、帽子和零食。",
+    "g": 3,
+    "cz": [
+     [
+      "学校出游前",
+      2
+     ],
+     [
+      "学生们",
+      5
+     ],
+     [
+      "前一晚",
+      11
+     ],
+     [
+      "准备",
+      6
+     ],
+     [
+      "水",
+      7
+     ],
+     [
+      "帽子和零食",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "organize",
+  "zh": "组织",
+  "syllables": [
+   "or",
+   "ga",
+   "nize"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Let's organize a class party.",
+    "zh": "我们来组织一次班级聚会。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "来组织",
+      1
+     ],
+     [
+      "一次班级聚会",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We organize our desks every Friday afternoon.",
+    "zh": "我们每周五下午整理课桌。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "每周五下午",
+      6
+     ],
+     [
+      "整理",
+      1
+     ],
+     [
+      "课桌",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asks the students to organize the books by subject on the shelf.",
+    "zh": "老师让学生们把书按科目在书架上归类整理。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "让学生们",
+      4
+     ],
+     [
+      "把书按科目",
+      9
+     ],
+     [
+      "在书架上",
+      11
+     ],
+     [
+      "归类整理",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "manage",
+  "zh": "管理",
+  "syllables": [
+   "man",
+   "age"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I can manage my time.",
+    "zh": "我能管理我的时间。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "能管理",
+      2
+     ],
+     [
+      "我的时间",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The head cook manages a busy kitchen.",
+    "zh": "主厨管理着忙碌的厨房。",
+    "g": 2,
+    "cz": [
+     [
+      "主厨",
+      2
+     ],
+     [
+      "管理着",
+      3
+     ],
+     [
+      "忙碌的厨房",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The wise shepherd manages two hundred sheep and never loses one on the hill.",
+    "zh": "聪明的牧羊人管理两百只羊，在山上从不丢一只。",
+    "g": 3,
+    "cz": [
+     [
+      "聪明的牧羊人",
+      4
+     ],
+     [
+      "管理",
+      3
+     ],
+     [
+      "两百只羊",
+      5
+     ],
+     [
+      "在山上",
+      13
+     ],
+     [
+      "从不丢一只",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "treat",
+  "zh": "对待",
+  "syllables": [
+   "treat"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Treat others with kindness.",
+    "zh": "友好地对待他人。",
+    "g": 1,
+    "cz": [
+     [
+      "友好地",
+      2
+     ],
+     [
+      "对待",
+      0
+     ],
+     [
+      "他人",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Always treat animals gently and with respect.",
+    "zh": "请温和地对待小动物。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "温和地",
+      3
+     ],
+     [
+      "对待",
+      1
+     ],
+     [
+      "小动物",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa treats every guest like family and offers them tea and fruit.",
+    "zh": "爷爷把每位客人当家人对待，请他们喝茶吃水果。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "把每位客人",
+      3
+     ],
+     [
+      "当家人",
+      3
+     ],
+     [
+      "对待",
+      1
+     ],
+     [
+      "请他们喝茶吃水果",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "use",
+  "zh": "使用",
+  "syllables": [
+   "use"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "May I use your eraser?",
+    "zh": "我能用一下你的橡皮吗？",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      1
+     ],
+     [
+      "能用一下",
+      2
+     ],
+     [
+      "你的橡皮吗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We use a map to find the park.",
+    "zh": "我们用地图找公园。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "用",
+      1
+     ],
+     [
+      "地图",
+      3
+     ],
+     [
+      "找公园",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The art teacher shows how to use scissors and glue safely during craft time.",
+    "zh": "美术老师示范手工课上如何安全地使用剪刀和胶水。",
+    "g": 3,
+    "cz": [
+     [
+      "美术老师",
+      2
+     ],
+     [
+      "示范",
+      3
+     ],
+     [
+      "手工课上",
+      12
+     ],
+     [
+      "如何",
+      5
+     ],
+     [
+      "安全地使用",
+      6
+     ],
+     [
+      "剪刀和胶水",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "apply",
+  "zh": "涂抹",
+  "syllables": [
+   "ap",
+   "ply"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Apply the cream to your hands.",
+    "zh": "请把乳霜涂抹在手上。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "把乳霜",
+      1
+     ],
+     [
+      "涂抹在",
+      0
+     ],
+     [
+      "手上",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom applies sunscreen to my arms at the beach.",
+    "zh": "在沙滩上，妈妈把防晒霜涂抹在我胳膊上。",
+    "g": 2,
+    "cz": [
+     [
+      "在沙滩上",
+      7
+     ],
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "把防晒霜",
+      2
+     ],
+     [
+      "涂抹在我胳膊上",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Before dinner, everyone must wash hands and apply soap well before rinsing them.",
+    "zh": "晚饭前，每个人都要洗手，并在冲洗前好好涂抹肥皂。",
+    "g": 3,
+    "cz": [
+     [
+      "晚饭前",
+      1
+     ],
+     [
+      "每个人",
+      2
+     ],
+     [
+      "都要洗手",
+      5
+     ],
+     [
+      "并在冲洗前",
+      10
+     ],
+     [
+      "好好涂抹肥皂",
+      7
+     ]
+    ]
+   }
+  ]
+ }
+]

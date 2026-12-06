@@ -1,0 +1,1642 @@
+[
+ {
+  "word": "fever",
+  "zh": "发烧",
+  "syllables": [
+   "fe",
+   "ver"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "You have a fever.",
+    "zh": "你发烧了。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "发烧了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The boy stayed in bed with a high fever.",
+    "zh": "男孩因为发高烧一直待在床上。",
+    "g": 2,
+    "cz": [
+     [
+      "男孩",
+      1
+     ],
+     [
+      "因为发高烧",
+      8
+     ],
+     [
+      "一直待在床上",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom checked my temperature, gave me water, and the fever went down by morning.",
+    "zh": "妈妈量了我的体温，给我喝水，到早上烧就退了。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "量了我的体温",
+      3
+     ],
+     [
+      "给我喝水",
+      6
+     ],
+     [
+      "到早上烧就退了",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "flu",
+  "zh": "流感",
+  "syllables": [
+   "flu"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "I caught the flu.",
+    "zh": "我得了流感。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "得了流感",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Half the class stayed home during the flu season.",
+    "zh": "流感季节班里一半同学待在家里。",
+    "g": 2,
+    "cz": [
+     [
+      "流感季节",
+      7
+     ],
+     [
+      "班里一半同学",
+      2
+     ],
+     [
+      "待在家里",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma got her flu shot early so winter would not knock her down again.",
+    "zh": "奶奶早早打了流感疫苗，这样冬天就不会再被击倒。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "早早打了流感疫苗",
+      3
+     ],
+     [
+      "这样冬天就不会再被击倒",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cancer",
+  "zh": "癌症",
+  "syllables": [
+   "can",
+   "cer"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Doctors treat cancer now.",
+    "zh": "现在医生能治疗癌症。",
+    "g": 1,
+    "cz": [
+     [
+      "现在",
+      3
+     ],
+     [
+      "医生",
+      0
+     ],
+     [
+      "能治疗癌症",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Hospitals help people fight cancer with new medicines.",
+    "zh": "医院用新药物帮助人们对抗癌症。",
+    "g": 2,
+    "cz": [
+     [
+      "医院",
+      0
+     ],
+     [
+      "用新药物",
+      7
+     ],
+     [
+      "帮助人们对抗癌症",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Scientists around the world work together every day to find ways to beat cancer.",
+    "zh": "全世界的科学家每天一起努力，寻找战胜癌症的新方法。",
+    "g": 3,
+    "cz": [
+     [
+      "全世界的科学家",
+      3
+     ],
+     [
+      "每天一起努力",
+      5
+     ],
+     [
+      "寻找战胜癌症的新方法",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "office",
+  "zh": "办公室",
+  "syllables": [
+   "of",
+   "fice"
+  ],
+  "tones": [
+   5,
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Mom works in an office.",
+    "zh": "妈妈在办公室工作。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "在办公室工作",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad forgot his keys at the office again today.",
+    "zh": "爸爸今天又把钥匙忘在办公室了。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "今天",
+      8
+     ],
+     [
+      "又把钥匙忘在办公室了",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The principal's office door was open, so the student walked in and said sorry.",
+    "zh": "校长办公室的门开着，于是那个学生走进去道了歉。",
+    "g": 3,
+    "cz": [
+     [
+      "校长办公室的门开着",
+      2
+     ],
+     [
+      "于是那个学生走进去道了歉",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "room",
+  "zh": "房间",
+  "syllables": [
+   "room"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Your room is tidy today.",
+    "zh": "你今天房间很整齐。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "今天",
+      4
+     ],
+     [
+      "房间很整齐",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "My little sister shares a room with me.",
+    "zh": "妹妹和我共用一个房间。",
+    "g": 2,
+    "cz": [
+     [
+      "妹妹",
+      2
+     ],
+     [
+      "和我共用一个房间",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The explorer pushed the door open and found a secret room full of coins.",
+    "zh": "探险家推开门，发现了一个装满金币的秘密房间。",
+    "g": 3,
+    "cz": [
+     [
+      "探险家",
+      1
+     ],
+     [
+      "推开门",
+      4
+     ],
+     [
+      "发现了一个装满金币的秘密房间",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "window",
+  "zh": "窗户",
+  "syllables": [
+   "win",
+   "dow"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Close the window, please.",
+    "zh": "请关上窗户。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      3
+     ],
+     [
+      "关上窗户",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Snowflakes danced past the frosted window all afternoon.",
+    "zh": "整个下午雪花都在结霜的窗户外面跳舞。",
+    "g": 2,
+    "cz": [
+     [
+      "整个下午",
+      7
+     ],
+     [
+      "雪花",
+      0
+     ],
+     [
+      "都在结霜的窗户外面跳舞",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The cat sat on the windowsill watching birds through the window all morning.",
+    "zh": "整个早上，猫都坐在窗台上透过窗户看鸟。",
+    "g": 3,
+    "cz": [
+     [
+      "整个早上",
+      12
+     ],
+     [
+      "猫",
+      1
+     ],
+     [
+      "都坐在窗台上透过窗户看鸟",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "door",
+  "zh": "门",
+  "syllables": [
+   "door"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Open the door slowly.",
+    "zh": "慢慢地打开门。",
+    "g": 1,
+    "cz": [
+     [
+      "慢慢地",
+      3
+     ],
+     [
+      "打开门",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Someone is knocking softly on our front door.",
+    "zh": "有人在轻轻敲我们家的大门。",
+    "g": 2,
+    "cz": [
+     [
+      "有人",
+      0
+     ],
+     [
+      "在轻轻敲我们家的大门",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In the tale, a small wooden door in the tree hid the elves' home.",
+    "zh": "故事里，树上的一扇小木门藏着精灵的家。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "树上的一扇小木门",
+      6
+     ],
+     [
+      "藏着精灵的家",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "roof",
+  "zh": "屋顶",
+  "syllables": [
+   "roof"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The roof is red.",
+    "zh": "屋顶是红色的。",
+    "g": 1,
+    "cz": [
+     [
+      "屋顶",
+      1
+     ],
+     [
+      "是红色的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Rain drums loudly on the old roof at night.",
+    "zh": "夜里雨点敲打旧屋顶，声音很响。",
+    "g": 2,
+    "cz": [
+     [
+      "夜里",
+      8
+     ],
+     [
+      "雨点敲打旧屋顶",
+      6
+     ],
+     [
+      "声音很响",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "From the hilltop we saw smoke rising from the stone roof of the cottage.",
+    "zh": "从山顶望去，我们看见小屋的石屋顶上升起了炊烟。",
+    "g": 3,
+    "cz": [
+     [
+      "从山顶望去",
+      2
+     ],
+     [
+      "我们看见小屋的石屋顶上升起了炊烟",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "furniture",
+  "zh": "家具",
+  "syllables": [
+   "fur",
+   "ni",
+   "ture"
+  ],
+  "tones": [
+   5,
+   3,
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "This furniture looks new.",
+    "zh": "这家具看着很新。",
+    "g": 1,
+    "cz": [
+     [
+      "这家具",
+      1
+     ],
+     [
+      "看着很新",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa builds small wooden furniture in his workshop.",
+    "zh": "爷爷在工作室里做小件木头家具。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "在工作室里",
+      7
+     ],
+     [
+      "做小件木头家具",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every piece of old furniture was carried out by four strong men.",
+    "zh": "每件旧家具都由四个壮汉抬了出去。",
+    "g": 3,
+    "cz": [
+     [
+      "每件旧家具",
+      4
+     ],
+     [
+      "都由四个壮汉抬了出去",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bed",
+  "zh": "床",
+  "syllables": [
+   "bed"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Go to bed now.",
+    "zh": "快去睡觉！",
+    "g": 1,
+    "cz": [
+     [
+      "快",
+      3
+     ],
+     [
+      "去睡觉",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The warm bed felt soft after the long trip.",
+    "zh": "长途旅行后，温暖的床睡起来软软的。",
+    "g": 2,
+    "cz": [
+     [
+      "长途旅行后",
+      7
+     ],
+     [
+      "温暖的床",
+      2
+     ],
+     [
+      "睡起来软软的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The princess could not sleep because a pea under twenty beds kept her awake.",
+    "zh": "公主睡不着，因为二十张床下面的一颗豌豆让她一直醒着。",
+    "g": 3,
+    "cz": [
+     [
+      "公主",
+      1
+     ],
+     [
+      "睡不着",
+      3
+     ],
+     [
+      "因为二十张床下面的一颗豌豆让她一直醒着",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "seat",
+  "zh": "座位",
+  "syllables": [
+   "seat"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Take your seat quickly.",
+    "zh": "快坐到你的座位上。",
+    "g": 1,
+    "cz": [
+     [
+      "快",
+      3
+     ],
+     [
+      "坐到你的座位上",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandma's seat on the train faces the tall mountains.",
+    "zh": "奶奶在火车上的座位朝着高山。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "在火车上的座位",
+      1
+     ],
+     [
+      "朝着高山",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The cinema was full, but we found one last empty seat near the front.",
+    "zh": "电影院满座了，不过我们在前面找到了最后一个空座位。",
+    "g": 3,
+    "cz": [
+     [
+      "电影院满座了",
+      3
+     ],
+     [
+      "不过我们在前面找到了最后一个空座位",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "couch",
+  "zh": "沙发",
+  "syllables": [
+   "couch"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "The kitten sleeps on the couch.",
+    "zh": "小猫睡在沙发上。",
+    "g": 1,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "睡在沙发上",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad naps on the soft couch after Sunday lunch.",
+    "zh": "爸爸周日午餐后在软沙发上打盹。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "周日午餐后",
+      8
+     ],
+     [
+      "在软沙发上打盹",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Three friends squeezed onto one old couch to watch the movie on Friday night.",
+    "zh": "周五晚上，三个朋友挤在一张旧沙发上看电影。",
+    "g": 3,
+    "cz": [
+     [
+      "周五晚上",
+      12
+     ],
+     [
+      "三个朋友",
+      1
+     ],
+     [
+      "挤在一张旧沙发上看电影",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "shoes",
+  "zh": "鞋子",
+  "syllables": [
+   "shoes"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Put on your shoes.",
+    "zh": "穿上你的鞋子。",
+    "g": 1,
+    "cz": [
+     [
+      "穿上",
+      1
+     ],
+     [
+      "你的鞋子",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "These running shoes fit me perfectly now.",
+    "zh": "这双跑鞋现在正合我的脚。",
+    "g": 2,
+    "cz": [
+     [
+      "这双跑鞋",
+      2
+     ],
+     [
+      "现在正合我的脚",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Before the race started, the runner tied the laces of her new shoes carefully.",
+    "zh": "比赛开始前，赛跑者仔细地系好新鞋子的鞋带。",
+    "g": 3,
+    "cz": [
+     [
+      "比赛开始前",
+      2
+     ],
+     [
+      "赛跑者",
+      5
+     ],
+     [
+      "仔细地系好新鞋子的鞋带",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hat",
+  "zh": "帽子",
+  "syllables": [
+   "hat"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "What a funny hat!",
+    "zh": "多有趣的帽子啊！",
+    "g": 1,
+    "cz": [
+     [
+      "多有趣的",
+      2
+     ],
+     [
+      "帽子啊",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa wears a straw hat while watering the garden.",
+    "zh": "爷爷浇园子的时候戴着一顶草帽。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "浇园子的时候",
+      8
+     ],
+     [
+      "戴着一顶草帽",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The magician lifted his tall black hat, and a rabbit jumped out of it.",
+    "zh": "魔术师掀起高高的黑帽子，一只兔子从里面跳了出来。",
+    "g": 3,
+    "cz": [
+     [
+      "魔术师",
+      1
+     ],
+     [
+      "掀起高高的黑帽子",
+      6
+     ],
+     [
+      "一只兔子从里面跳了出来",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "uniform",
+  "zh": "校服",
+  "syllables": [
+   "u",
+   "ni",
+   "form"
+  ],
+  "tones": [
+   2,
+   5,
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "I like my school uniform.",
+    "zh": "我喜欢我的校服。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢我的校服",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "All students wear a clean uniform on Monday morning.",
+    "zh": "周一早上所有学生都穿干净的校服。",
+    "g": 2,
+    "cz": [
+     [
+      "周一早上",
+      8
+     ],
+     [
+      "所有学生都穿干净的校服",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The young firefighter put on his heavy uniform and rushed to the burning building.",
+    "zh": "年轻的消防员穿上厚重的制服，冲向燃烧的大楼。",
+    "g": 3,
+    "cz": [
+     [
+      "年轻的消防员",
+      2
+     ],
+     [
+      "穿上厚重的制服",
+      7
+     ],
+     [
+      "冲向燃烧的大楼",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "suits",
+  "zh": "西装",
+  "syllables": [
+   "suits"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Dad wears suits to work.",
+    "zh": "爸爸穿西装上班。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "穿西装上班",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The shop cleans suits for the theater every week.",
+    "zh": "那家店每周为剧院清洗西装。",
+    "g": 2,
+    "cz": [
+     [
+      "那家店",
+      1
+     ],
+     [
+      "每周为剧院清洗西装",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "At the wedding, all the grandfathers wore dark suits and looked extremely handsome together.",
+    "zh": "婚礼上，爷爷们都穿着深色西装，看起来特别英俊。",
+    "g": 3,
+    "cz": [
+     [
+      "婚礼上",
+      2
+     ],
+     [
+      "爷爷们都穿着深色西装",
+      8
+     ],
+     [
+      "看起来特别英俊",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "underwear",
+  "zh": "内衣",
+  "syllables": [
+   "un",
+   "der",
+   "wear"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Change your underwear daily.",
+    "zh": "每天要换内衣。",
+    "g": 1,
+    "cz": [
+     [
+      "每天",
+      3
+     ],
+     [
+      "要换内衣",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom packs clean underwear for our camping trip.",
+    "zh": "妈妈为露营之行打包干净内衣。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "为露营之行打包干净内衣",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the emperor walked proudly though he wore no underwear at all.",
+    "zh": "故事里，皇帝一点内衣都没穿，还骄傲地走着。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "皇帝",
+      4
+     ],
+     [
+      "一点内衣都没穿",
+      11
+     ],
+     [
+      "还骄傲地走着",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pocket",
+  "zh": "口袋",
+  "syllables": [
+   "pock",
+   "et"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "My pocket has a hole.",
+    "zh": "我的口袋破了个洞。",
+    "g": 1,
+    "cz": [
+     [
+      "我的口袋",
+      1
+     ],
+     [
+      "破了个洞",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little kangaroo keeps candy in its front pocket.",
+    "zh": "小袋鼠把糖放在前面的口袋里。",
+    "g": 2,
+    "cz": [
+     [
+      "小袋鼠",
+      2
+     ],
+     [
+      "把糖",
+      4
+     ],
+     [
+      "放在前面的口袋里",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Tom reached into his pocket and pulled out a shiny stone from the beach.",
+    "zh": "汤姆伸手进口袋，掏出一块在海滩捡的亮石头。",
+    "g": 3,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "伸手进口袋",
+      4
+     ],
+     [
+      "掏出一块在海滩捡的亮石头",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "jeans",
+  "zh": "牛仔裤",
+  "syllables": [
+   "jeans"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "My jeans are too long.",
+    "zh": "我的牛仔裤太长了。",
+    "g": 1,
+    "cz": [
+     [
+      "我的牛仔裤",
+      1
+     ],
+     [
+      "太长了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Kids wear jeans when riding bikes in the park.",
+    "zh": "孩子们在公园骑车时穿牛仔裤。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      0
+     ],
+     [
+      "在公园骑车时",
+      8
+     ],
+     [
+      "穿牛仔裤",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandma sewed a small flower patch onto the knee of my torn jeans yesterday.",
+    "zh": "昨天奶奶在我破了的牛仔裤膝盖上缝了一朵小花。",
+    "g": 3,
+    "cz": [
+     [
+      "昨天",
+      13
+     ],
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "在我破了的牛仔裤膝盖上",
+      12
+     ],
+     [
+      "缝了一朵小花",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "button",
+  "zh": "纽扣",
+  "syllables": [
+   "but",
+   "ton"
+  ],
+  "tones": [
+   5,
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "This button is loose.",
+    "zh": "这颗纽扣松了。",
+    "g": 1,
+    "cz": [
+     [
+      "这颗纽扣",
+      1
+     ],
+     [
+      "松了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Sew the missing button back on my coat.",
+    "zh": "把掉了的纽扣缝回我外套上。",
+    "g": 2,
+    "cz": [
+     [
+      "把掉了的纽扣",
+      3
+     ],
+     [
+      "缝回我外套上",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The robot pressed the big red button and the whole toy shop lit up.",
+    "zh": "机器人按下大红按钮，整个玩具店都亮了起来。",
+    "g": 3,
+    "cz": [
+     [
+      "机器人",
+      1
+     ],
+     [
+      "按下大红按钮",
+      6
+     ],
+     [
+      "整个玩具店都亮了起来",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "zip",
+  "zh": "拉链",
+  "syllables": [
+   "zip"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Zip up your jacket.",
+    "zh": "把你夹克的拉链拉上。",
+    "g": 1,
+    "cz": [
+     [
+      "把你夹克的",
+      3
+     ],
+     [
+      "拉链拉上",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "The old zip on my bag broke this morning.",
+    "zh": "我包上的旧拉链今天早上坏了。",
+    "g": 2,
+    "cz": [
+     [
+      "我包上的旧拉链",
+      2
+     ],
+     [
+      "今天早上坏了",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The dragon could not open the zip of the magic sleeping bag at camp.",
+    "zh": "露营时，小龙打不开魔法睡袋的拉链。",
+    "g": 3,
+    "cz": [
+     [
+      "露营时",
+      13
+     ],
+     [
+      "小龙",
+      1
+     ],
+     [
+      "打不开魔法睡袋的拉链",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "jewelry",
+  "zh": "首饰",
+  "syllables": [
+   "jew",
+   "el",
+   "ry"
+  ],
+  "tones": [
+   3,
+   5,
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Mom keeps her jewelry here.",
+    "zh": "妈妈把首饰放在这里。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "把首饰放在这里",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The museum shows ancient golden jewelry from long ago.",
+    "zh": "博物馆展出很久以前的古代黄金首饰。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "展出",
+      2
+     ],
+     [
+      "很久以前的古代黄金首饰",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The pirate chest was full of silver coins, rings, and jewelry shining in torchlight.",
+    "zh": "海盗箱里满是银币、戒指和火光下闪亮的首饰。",
+    "g": 3,
+    "cz": [
+     [
+      "海盗箱里",
+      2
+     ],
+     [
+      "满是银币、戒指和火光下闪亮的首饰",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "diamond",
+  "zh": "钻石",
+  "syllables": [
+   "dia",
+   "mond"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "That diamond shines bright.",
+    "zh": "那颗钻石闪着亮光。",
+    "g": 1,
+    "cz": [
+     [
+      "那颗钻石",
+      1
+     ],
+     [
+      "闪着亮光",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A tiny diamond costs more than a big car.",
+    "zh": "一颗小钻石比一辆大汽车还贵。",
+    "g": 2,
+    "cz": [
+     [
+      "一颗小钻石",
+      2
+     ],
+     [
+      "比一辆大汽车还贵",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Snowflakes looked like tiny diamonds when the morning sun hit the cold garden.",
+    "zh": "晨光照进寒冷的花园时，雪花像小钻石一样。",
+    "g": 3,
+    "cz": [
+     [
+      "晨光照进寒冷的花园时",
+      9
+     ],
+     [
+      "雪花像小钻石一样",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ring",
+  "zh": "戒指",
+  "syllables": [
+   "ring"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "This is Mom's ring.",
+    "zh": "这是妈妈的戒指。",
+    "g": 1,
+    "cz": [
+     [
+      "这是",
+      1
+     ],
+     [
+      "妈妈的戒指",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The gold ring glowed when the full moon rose.",
+    "zh": "满月升起时，金戒指亮了起来。",
+    "g": 2,
+    "cz": [
+     [
+      "满月升起时",
+      8
+     ],
+     [
+      "金戒指",
+      2
+     ],
+     [
+      "亮了起来",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In the legend, the owner of the magic ring understands what animals are saying.",
+    "zh": "传说中，魔法戒指的主人能听懂动物们说的话。",
+    "g": 3,
+    "cz": [
+     [
+      "传说中",
+      2
+     ],
+     [
+      "魔法戒指的主人",
+      8
+     ],
+     [
+      "能听懂动物们说的话",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cosmetics",
+  "zh": "化妆品",
+  "syllables": [
+   "cos",
+   "met",
+   "ics"
+  ],
+  "tones": [
+   5,
+   3,
+   2
+  ],
+  "lv": 2,
+  "sents": [
+   {
+    "t": "Grandma buys natural cosmetics.",
+    "zh": "奶奶买天然化妆品。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "买天然化妆品",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The cosmetics shop on our street smells like roses.",
+    "zh": "我们街上那家化妆品店闻起来像玫瑰。",
+    "g": 2,
+    "cz": [
+     [
+      "我们街上那家化妆品店",
+      1
+     ],
+     [
+      "闻起来像玫瑰",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, people made simple cosmetics from flowers and plant oils for special festivals.",
+    "zh": "很久以前，人们用花朵和植物油做简单的化妆品来过特别节日。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "人们用花朵和植物油做简单的化妆品",
+      5
+     ],
+     [
+      "来过特别节日",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

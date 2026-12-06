@@ -1,0 +1,1864 @@
+[
+  {
+    "word": "become",
+    "zh": "变成",
+    "syllables": [
+      "be",
+      "come"
+    ],
+    "tones": [
+      3,
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "The caterpillar becomes a butterfly.",
+        "zh": "毛虫变成蝴蝶。",
+        "g": 1,
+        "cz": [
+          [
+            "毛虫",
+            1
+          ],
+          [
+            "变成",
+            2
+          ],
+          [
+            "蝴蝶",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Water can become ice in the cold freezer.",
+        "zh": "水在冰冷的冰箱里会变成冰。",
+        "g": 2,
+        "cz": [
+          [
+            "水",
+            0
+          ],
+          [
+            "在冰冷的冰箱里",
+            5
+          ],
+          [
+            "会变成",
+            2
+          ],
+          [
+            "冰",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "After many years of practice, the shy girl becomes a confident piano player.",
+        "zh": "经过多年练习，害羞的女孩变成自信的钢琴手。",
+        "g": 3,
+        "cz": [
+          [
+            "经过多年练习",
+            4
+          ],
+          [
+            "害羞的女孩",
+            7
+          ],
+          [
+            "变成",
+            8
+          ],
+          [
+            "自信的钢琴手",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "seem",
+    "zh": "好像",
+    "syllables": [
+      "seem"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "You seem happy today.",
+        "zh": "你今天好像很开心。",
+        "g": 1,
+        "cz": [
+          [
+            "你",
+            0
+          ],
+          [
+            "今天",
+            3
+          ],
+          [
+            "好像",
+            1
+          ],
+          [
+            "很开心",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The old tree seems tired in the winter wind.",
+        "zh": "老树在冬风中好像累了。",
+        "g": 2,
+        "cz": [
+          [
+            "老树",
+            2
+          ],
+          [
+            "在冬风中",
+            6
+          ],
+          [
+            "好像累了",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "At first the math problem seems difficult, but it becomes easy after you try.",
+        "zh": "这道数学题起初好像很难，但你试过就变容易。",
+        "g": 3,
+        "cz": [
+          [
+            "这道数学题",
+            3
+          ],
+          [
+            "起初",
+            1
+          ],
+          [
+            "好像很难",
+            5
+          ],
+          [
+            "但你试过就变容易",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "feel",
+    "zh": "感觉",
+    "syllables": [
+      "feel"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "I feel so happy now.",
+        "zh": "我现在感觉很开心。",
+        "g": 1,
+        "cz": [
+          [
+            "我",
+            0
+          ],
+          [
+            "现在",
+            4
+          ],
+          [
+            "感觉",
+            1
+          ],
+          [
+            "很开心",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The soft blanket feels warm on cold nights.",
+        "zh": "冷夜里软毯子摸起来很暖。",
+        "g": 2,
+        "cz": [
+          [
+            "冷夜里",
+            6
+          ],
+          [
+            "软毯子",
+            2
+          ],
+          [
+            "摸起来很暖",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Close your eyes and feel the smooth surface of the seashell.",
+        "zh": "闭上眼睛，感受贝壳光滑的表面。",
+        "g": 3,
+        "cz": [
+          [
+            "闭上眼睛",
+            2
+          ],
+          [
+            "感受",
+            4
+          ],
+          [
+            "贝壳光滑的表面",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "smell",
+    "zh": "闻",
+    "syllables": [
+      "smell"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "I smell fresh bread.",
+        "zh": "我闻到新鲜面包。",
+        "g": 1,
+        "cz": [
+          [
+            "我",
+            0
+          ],
+          [
+            "闻到",
+            1
+          ],
+          [
+            "新鲜面包",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The flowers smell sweet in the warm spring garden.",
+        "zh": "春日暖园里花香很甜。",
+        "g": 2,
+        "cz": [
+          [
+            "春日暖园里",
+            6
+          ],
+          [
+            "花香",
+            2
+          ],
+          [
+            "很甜",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Past the bakery, the lovely smell of cakes fills the whole street.",
+        "zh": "经过面包店，蛋糕的香味飘满整条街。",
+        "g": 3,
+        "cz": [
+          [
+            "经过面包店",
+            2
+          ],
+          [
+            "蛋糕的",
+            7
+          ],
+          [
+            "香味",
+            5
+          ],
+          [
+            "飘满整条街",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "taste",
+    "zh": "尝",
+    "syllables": [
+      "taste"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 2,
+    "sents": [
+      {
+        "t": "Taste the sweet mango.",
+        "zh": "尝尝甜芒果。",
+        "g": 1,
+        "cz": [
+          [
+            "尝尝",
+            0
+          ],
+          [
+            "甜芒果",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The soup tastes salty, so Mom adds water.",
+        "zh": "汤尝起来咸，妈妈就加水。",
+        "g": 2,
+        "cz": [
+          [
+            "汤",
+            1
+          ],
+          [
+            "尝起来咸",
+            2
+          ],
+          [
+            "妈妈就加水",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Before the cooking contest, each judge must taste every dish on the long table.",
+        "zh": "烹饪比赛前，每位评委必须尝遍长桌上的每道菜。",
+        "g": 3,
+        "cz": [
+          [
+            "烹饪比赛前",
+            3
+          ],
+          [
+            "每位评委",
+            5
+          ],
+          [
+            "必须尝遍",
+            7
+          ],
+          [
+            "长桌上的每道菜",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "observe",
+    "zh": "观察",
+    "syllables": [
+      "ob",
+      "serve"
+    ],
+    "tones": [
+      3,
+      2
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "We observe ants today.",
+        "zh": "我们今天观察蚂蚁。",
+        "g": 1,
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "今天",
+            3
+          ],
+          [
+            "观察",
+            1
+          ],
+          [
+            "蚂蚁",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The scientist observes birds with a small telescope.",
+        "zh": "科学家用小望远镜观察鸟。",
+        "g": 2,
+        "cz": [
+          [
+            "科学家",
+            1
+          ],
+          [
+            "用小望远镜",
+            6
+          ],
+          [
+            "观察",
+            2
+          ],
+          [
+            "鸟",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "In the nature club, we observe how tadpoles slowly change into young frogs.",
+        "zh": "自然社团里，我们观察蝌蚪如何慢慢变成小青蛙。",
+        "g": 3,
+        "cz": [
+          [
+            "自然社团里",
+            3
+          ],
+          [
+            "我们观察",
+            5
+          ],
+          [
+            "蝌蚪如何慢慢变成小青蛙",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ignore",
+    "zh": "不理",
+    "syllables": [
+      "ig",
+      "nore"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "Don't ignore the red light.",
+        "zh": "别忽视红灯。",
+        "g": 1,
+        "cz": [
+          [
+            "别忽视",
+            1
+          ],
+          [
+            "红灯",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The cat ignores my new toy and sleeps on.",
+        "zh": "猫不理我的新玩具，继续睡。",
+        "g": 2,
+        "cz": [
+          [
+            "猫",
+            1
+          ],
+          [
+            "不理",
+            2
+          ],
+          [
+            "我的新玩具",
+            4
+          ],
+          [
+            "继续睡",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "A good listener never ignores a friend who wants to share a sad story.",
+        "zh": "好的倾听者从不忽视想倾诉伤心事的朋友。",
+        "g": 3,
+        "cz": [
+          [
+            "好的倾听者",
+            2
+          ],
+          [
+            "从不忽视",
+            4
+          ],
+          [
+            "想倾诉伤心事的朋友",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "search",
+    "zh": "搜寻",
+    "syllables": [
+      "search"
+    ],
+    "tones": [
+      2
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "Search under the bed.",
+        "zh": "搜寻床底下。",
+        "g": 1,
+        "cz": [
+          [
+            "搜寻",
+            0
+          ],
+          [
+            "床底下",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The dogs search the field for the lost keys.",
+        "zh": "狗在田野里搜寻丢失的钥匙。",
+        "g": 2,
+        "cz": [
+          [
+            "狗",
+            1
+          ],
+          [
+            "在田野里",
+            4
+          ],
+          [
+            "搜寻",
+            2
+          ],
+          [
+            "丢失的钥匙",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The pirates dig and search every corner of the island for the hidden gold.",
+        "zh": "海盗为找藏金挖遍并搜寻岛上每个角落。",
+        "g": 3,
+        "cz": [
+          [
+            "海盗",
+            1
+          ],
+          [
+            "为找藏金挖遍并搜寻",
+            4
+          ],
+          [
+            "岛上每个角落",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "cancel",
+    "zh": "取消",
+    "syllables": [
+      "can",
+      "cel"
+    ],
+    "tones": [
+      3,
+      3
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "They cancel the picnic.",
+        "zh": "他们取消野餐。",
+        "g": 1,
+        "cz": [
+          [
+            "他们",
+            0
+          ],
+          [
+            "取消",
+            1
+          ],
+          [
+            "野餐",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The school cancels the trip because of heavy rain.",
+        "zh": "学校因大雨取消远足。",
+        "g": 2,
+        "cz": [
+          [
+            "学校",
+            1
+          ],
+          [
+            "因大雨",
+            7
+          ],
+          [
+            "取消",
+            2
+          ],
+          [
+            "远足",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "If the storm does not stop, the airline will cancel all evening flights.",
+        "zh": "如果风暴不停，航空公司将取消所有晚间航班。",
+        "g": 3,
+        "cz": [
+          [
+            "如果风暴不停",
+            4
+          ],
+          [
+            "航空公司",
+            7
+          ],
+          [
+            "将取消",
+            9
+          ],
+          [
+            "所有晚间航班",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "let",
+    "zh": "让",
+    "syllables": [
+      "let"
+    ],
+    "tones": [
+      4
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "Let me try once.",
+        "zh": "让我试一次。",
+        "g": 1,
+        "cz": [
+          [
+            "让",
+            0
+          ],
+          [
+            "我试一次",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Mom lets me pick one small toy.",
+        "zh": "妈妈让我挑一个小玩具。",
+        "g": 2,
+        "cz": [
+          [
+            "妈妈",
+            0
+          ],
+          [
+            "让我",
+            1
+          ],
+          [
+            "挑一个小玩具",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Grandpa lets the children feed the chickens before breakfast every sunny morning.",
+        "zh": "晴朗的早晨，爷爷让孩子们在早饭前喂鸡。",
+        "g": 3,
+        "cz": [
+          [
+            "晴朗的早晨",
+            10
+          ],
+          [
+            "爷爷",
+            0
+          ],
+          [
+            "让孩子们",
+            1
+          ],
+          [
+            "在早饭前喂鸡",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "allow",
+    "zh": "允许",
+    "syllables": [
+      "al",
+      "low"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "Pool rules allow no running.",
+        "zh": "泳池规则不允许奔跑。",
+        "g": 1,
+        "cz": [
+          [
+            "泳池规则",
+            1
+          ],
+          [
+            "不允许",
+            2
+          ],
+          [
+            "奔跑",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The library allows quiet talking, but no eating.",
+        "zh": "图书馆允许安静交谈，但不许吃东西。",
+        "g": 2,
+        "cz": [
+          [
+            "图书馆",
+            1
+          ],
+          [
+            "允许",
+            2
+          ],
+          [
+            "安静交谈",
+            4
+          ],
+          [
+            "但不许吃东西",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Only members with special cards are allowed to enter the secret garden gate.",
+        "zh": "只有持专用卡的会员才被允许走进秘密花园的门。",
+        "g": 3,
+        "cz": [
+          [
+            "只有持专用卡的会员",
+            4
+          ],
+          [
+            "才被允许走进",
+            6
+          ],
+          [
+            "秘密花园的门",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "introduce",
+    "zh": "介绍",
+    "syllables": [
+      "in",
+      "tro",
+      "duce"
+    ],
+    "tones": [
+      2,
+      3,
+      4
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "Let me introduce my friend.",
+        "zh": "让我介绍我的朋友。",
+        "g": 1,
+        "cz": [
+          [
+            "让我",
+            0
+          ],
+          [
+            "介绍",
+            2
+          ],
+          [
+            "我的朋友",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The teacher introduces a new student to the class.",
+        "zh": "老师向全班介绍新同学。",
+        "g": 2,
+        "cz": [
+          [
+            "老师",
+            1
+          ],
+          [
+            "向全班",
+            7
+          ],
+          [
+            "介绍",
+            2
+          ],
+          [
+            "新同学",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "At the show, the host will introduce each performer with a short funny story.",
+        "zh": "演出时主持人会用简短有趣的故事介绍每位表演者。",
+        "g": 3,
+        "cz": [
+          [
+            "演出时",
+            2
+          ],
+          [
+            "主持人",
+            4
+          ],
+          [
+            "会用简短有趣的故事介绍",
+            6
+          ],
+          [
+            "每位表演者",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "confirm",
+    "zh": "确认",
+    "syllables": [
+      "con",
+      "firm"
+    ],
+    "tones": [
+      3,
+      2
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "Please confirm your seat.",
+        "zh": "请确认你的座位。",
+        "g": 1,
+        "cz": [
+          [
+            "请",
+            0
+          ],
+          [
+            "确认",
+            1
+          ],
+          [
+            "你的座位",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Mom calls to confirm the time of the party.",
+        "zh": "妈妈打电话确认聚会时间。",
+        "g": 2,
+        "cz": [
+          [
+            "妈妈",
+            0
+          ],
+          [
+            "打电话",
+            1
+          ],
+          [
+            "确认",
+            3
+          ],
+          [
+            "聚会时间",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Before the rocket launches, the crew must confirm that every switch works well.",
+        "zh": "火箭发射前，机组必须确认每个开关都正常。",
+        "g": 3,
+        "cz": [
+          [
+            "火箭发射前",
+            3
+          ],
+          [
+            "机组",
+            5
+          ],
+          [
+            "必须确认",
+            7
+          ],
+          [
+            "每个开关都正常",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "beg",
+    "zh": "恳求",
+    "syllables": [
+      "beg"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "I beg you, stay.",
+        "zh": "我求你留下。",
+        "g": 1,
+        "cz": [
+          [
+            "我",
+            0
+          ],
+          [
+            "求",
+            1
+          ],
+          [
+            "你留下",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The puppy begs for another tasty treat.",
+        "zh": "小狗恳求再要一份好吃的。",
+        "g": 2,
+        "cz": [
+          [
+            "小狗",
+            1
+          ],
+          [
+            "恳求",
+            2
+          ],
+          [
+            "再要一份好吃的",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The hungry fox begs the farmer to give it just one small fish.",
+        "zh": "饿狐狸恳求农夫给它一条小鱼。",
+        "g": 3,
+        "cz": [
+          [
+            "饿狐狸",
+            2
+          ],
+          [
+            "恳求农夫",
+            3
+          ],
+          [
+            "给它一条小鱼",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "charge",
+    "zh": "充电",
+    "syllables": [
+      "charge"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "Charge my tablet, please.",
+        "zh": "请给我的平板充电。",
+        "g": 1,
+        "cz": [
+          [
+            "请",
+            3
+          ],
+          [
+            "给我的平板",
+            2
+          ],
+          [
+            "充电",
+            0
+          ]
+        ]
+      },
+      {
+        "t": "The robot stops when it needs a charge.",
+        "zh": "机器人需要充电时就停下。",
+        "g": 2,
+        "cz": [
+          [
+            "机器人",
+            1
+          ],
+          [
+            "需要充电时",
+            7
+          ],
+          [
+            "就停下",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Dad buys a long cable so he can charge his phone in the car.",
+        "zh": "爸爸买了根长线，好在车里给手机充电。",
+        "g": 3,
+        "cz": [
+          [
+            "爸爸买了根长线",
+            4
+          ],
+          [
+            "好在车里",
+            11
+          ],
+          [
+            "给手机",
+            9
+          ],
+          [
+            "充电",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "order",
+    "zh": "点餐",
+    "syllables": [
+      "or",
+      "der"
+    ],
+    "tones": [
+      2,
+      2
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "We order pizza tonight.",
+        "zh": "我们今晚点披萨。",
+        "g": 1,
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "今晚",
+            2
+          ],
+          [
+            "点",
+            1
+          ],
+          [
+            "披萨",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The family orders noodles from the shop nearby.",
+        "zh": "一家人从附近小店点面条。",
+        "g": 2,
+        "cz": [
+          [
+            "一家人",
+            1
+          ],
+          [
+            "从附近小店",
+            6
+          ],
+          [
+            "点",
+            2
+          ],
+          [
+            "面条",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "At the restaurant, Dad helps my little brother order his first bowl of soup.",
+        "zh": "在餐厅，爸爸帮弟弟点了他的第一碗汤。",
+        "g": 3,
+        "cz": [
+          [
+            "在餐厅",
+            2
+          ],
+          [
+            "爸爸",
+            3
+          ],
+          [
+            "帮弟弟点了",
+            8
+          ],
+          [
+            "他的第一碗汤",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "argue",
+    "zh": "争论",
+    "syllables": [
+      "ar",
+      "gue"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "Don't argue with me.",
+        "zh": "别和我争论。",
+        "g": 1,
+        "cz": [
+          [
+            "别和我争论",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The two goats argue about the narrow bridge.",
+        "zh": "两只山羊为窄桥争论。",
+        "g": 2,
+        "cz": [
+          [
+            "两只山羊",
+            2
+          ],
+          [
+            "为窄桥",
+            6
+          ],
+          [
+            "争论",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "My cousins often argue over the TV remote, so Dad sets a fair schedule.",
+        "zh": "表哥们常为电视遥控器争论，爸爸定了公平的时刻表。",
+        "g": 3,
+        "cz": [
+          [
+            "表哥们",
+            1
+          ],
+          [
+            "常为电视遥控器争论",
+            3
+          ],
+          [
+            "爸爸定了公平的时刻表",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "blame",
+    "zh": "责怪",
+    "syllables": [
+      "blame"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "Don't blame the cat.",
+        "zh": "别责怪猫。",
+        "g": 1,
+        "cz": [
+          [
+            "别责怪",
+            1
+          ],
+          [
+            "猫",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Nobody blames the little boy for the spill.",
+        "zh": "没有人为打翻的事责怪小男孩。",
+        "g": 2,
+        "cz": [
+          [
+            "没有人",
+            0
+          ],
+          [
+            "为打翻的事",
+            6
+          ],
+          [
+            "责怪",
+            1
+          ],
+          [
+            "小男孩",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "When the window breaks, the twins blame each other before finding the real cause.",
+        "zh": "窗户破后，双胞胎互相责怪，后来才发现真正原因。",
+        "g": 3,
+        "cz": [
+          [
+            "窗户破后",
+            3
+          ],
+          [
+            "双胞胎",
+            5
+          ],
+          [
+            "互相责怪",
+            6
+          ],
+          [
+            "后来才发现真正原因",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "praise",
+    "zh": "表扬",
+    "syllables": [
+      "praise"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "My dad will praise my drawing.",
+        "zh": "爸爸会表扬我的画。",
+        "g": 1,
+        "cz": [
+          [
+            "爸爸",
+            1
+          ],
+          [
+            "会表扬",
+            3
+          ],
+          [
+            "我的画",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The coach will praise the team for honest play.",
+        "zh": "教练会为诚实的比赛表扬球队。",
+        "g": 2,
+        "cz": [
+          [
+            "教练",
+            1
+          ],
+          [
+            "会为诚实的比赛",
+            6
+          ],
+          [
+            "表扬",
+            3
+          ],
+          [
+            "球队",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Grandma will praise the twins because they share toys without arguing.",
+        "zh": "双胞胎毫无争执地分享玩具时，奶奶会表扬他们。",
+        "g": 3,
+        "cz": [
+          [
+            "双胞胎毫无争执地分享玩具时",
+            4
+          ],
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "会表扬他们",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "insist",
+    "zh": "坚持",
+    "syllables": [
+      "in",
+      "sist"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "We insist on the truth.",
+        "zh": "我们坚持要真相。",
+        "g": 1,
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "坚持",
+            1
+          ],
+          [
+            "要真相",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Mom insists that I wear my warm hat.",
+        "zh": "妈妈坚持要我戴暖帽。",
+        "g": 2,
+        "cz": [
+          [
+            "妈妈",
+            0
+          ],
+          [
+            "坚持",
+            1
+          ],
+          [
+            "要我戴暖帽",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The girl insists on walking to school alone, so Dad watches from afar.",
+        "zh": "女孩坚持独自走路上学，爸爸远远看着。",
+        "g": 3,
+        "cz": [
+          [
+            "女孩",
+            1
+          ],
+          [
+            "坚持",
+            2
+          ],
+          [
+            "独自走路上学",
+            5
+          ],
+          [
+            "爸爸远远看着",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "shout",
+    "zh": "喊",
+    "syllables": [
+      "shout"
+    ],
+    "tones": [
+      4
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "Don't shout in class.",
+        "zh": "课上别大喊。",
+        "g": 1,
+        "cz": [
+          [
+            "课上别",
+            2
+          ],
+          [
+            "大喊",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The lifeguard shouts at the swimmers to come back.",
+        "zh": "救生员朝游泳者大喊快回来。",
+        "g": 2,
+        "cz": [
+          [
+            "救生员",
+            1
+          ],
+          [
+            "朝游泳者",
+            4
+          ],
+          [
+            "大喊",
+            2
+          ],
+          [
+            "快回来",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "When the lost child shouts loudly in the market, kind people quickly help him.",
+        "zh": "走失的孩子在市场大声喊叫，好心人很快帮他。",
+        "g": 3,
+        "cz": [
+          [
+            "走失的孩子",
+            3
+          ],
+          [
+            "在市场",
+            7
+          ],
+          [
+            "大声喊叫",
+            4
+          ],
+          [
+            "好心人很快帮他",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "threat",
+    "zh": "威胁",
+    "syllables": [
+      "threat"
+    ],
+    "tones": [
+      2
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "The storm is a threat.",
+        "zh": "风暴是一种威胁。",
+        "g": 1,
+        "cz": [
+          [
+            "风暴",
+            1
+          ],
+          [
+            "是一种威胁",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Pollution is a big threat to sea animals.",
+        "zh": "污染对海洋动物是很大的威胁。",
+        "g": 2,
+        "cz": [
+          [
+            "污染",
+            0
+          ],
+          [
+            "对海洋动物",
+            5
+          ],
+          [
+            "是很大的威胁",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The wolf's growl is a clear threat, so the sheep run away.",
+        "zh": "狼的低吼是明显威胁，羊群跑开了。",
+        "g": 3,
+        "cz": [
+          [
+            "狼的低吼",
+            2
+          ],
+          [
+            "是明显威胁",
+            6
+          ],
+          [
+            "羊群跑开了",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "answer",
+    "zh": "回答",
+    "syllables": [
+      "an",
+      "swer"
+    ],
+    "tones": [
+      2,
+      2
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "I know the answer.",
+        "zh": "我知道答案。",
+        "g": 1,
+        "cz": [
+          [
+            "我",
+            0
+          ],
+          [
+            "知道",
+            1
+          ],
+          [
+            "答案",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The student answers every question with a smile.",
+        "zh": "学生微笑着回答每个问题。",
+        "g": 2,
+        "cz": [
+          [
+            "学生",
+            1
+          ],
+          [
+            "微笑着",
+            6
+          ],
+          [
+            "回答",
+            2
+          ],
+          [
+            "每个问题",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Please wait until the teacher finishes, then answer in a clear, loud voice.",
+        "zh": "请等老师讲完，再用清晰响亮的声音回答。",
+        "g": 3,
+        "cz": [
+          [
+            "请等老师讲完",
+            4
+          ],
+          [
+            "再用清晰响亮的声音回答",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "call",
+    "zh": "打电话",
+    "syllables": [
+      "call"
+    ],
+    "tones": [
+      2
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "I call my grandma.",
+        "zh": "我给奶奶打电话。",
+        "g": 1,
+        "cz": [
+          [
+            "我",
+            0
+          ],
+          [
+            "给奶奶",
+            3
+          ],
+          [
+            "打电话",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "Mom calls the doctor when the fever rises.",
+        "zh": "发烧加重时妈妈给医生打电话。",
+        "g": 2,
+        "cz": [
+          [
+            "发烧加重时",
+            4
+          ],
+          [
+            "妈妈",
+            0
+          ],
+          [
+            "给医生",
+            2
+          ],
+          [
+            "打电话",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "From the hill, we call Dad and tell him the wonderful view.",
+        "zh": "在山上我们给爸爸打电话，告诉他美景。",
+        "g": 3,
+        "cz": [
+          [
+            "在山上",
+            2
+          ],
+          [
+            "我们给爸爸",
+            5
+          ],
+          [
+            "打电话",
+            4
+          ],
+          [
+            "告诉他美景",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "count",
+    "zh": "数数",
+    "syllables": [
+      "count"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 3,
+    "sents": [
+      {
+        "t": "Count the stars with me.",
+        "zh": "和我一起数星星。",
+        "g": 1,
+        "cz": [
+          [
+            "和我一起数",
+            0
+          ],
+          [
+            "星星",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The shepherd counts his sheep every evening.",
+        "zh": "牧羊人每晚数他的羊。",
+        "g": 2,
+        "cz": [
+          [
+            "牧羊人",
+            1
+          ],
+          [
+            "每晚",
+            5
+          ],
+          [
+            "数",
+            2
+          ],
+          [
+            "他的羊",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "In music class we count the beats aloud before the drummer starts the song.",
+        "zh": "音乐课上鼓手开始前我们大声数拍子。",
+        "g": 3,
+        "cz": [
+          [
+            "音乐课上",
+            2
+          ],
+          [
+            "鼓手开始前",
+            10
+          ],
+          [
+            "我们大声数拍子",
+            4
+          ]
+        ]
+      }
+    ]
+  }
+]

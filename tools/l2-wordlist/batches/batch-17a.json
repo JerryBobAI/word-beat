@@ -1,0 +1,1932 @@
+[
+ {
+  "word": "before",
+  "zh": "在……之前",
+  "syllables": [
+   "be",
+   "fore"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Wash your hands before dinner.",
+    "zh": "晚饭前要洗手。",
+    "g": 1,
+    "cz": [
+     [
+      "晚饭前",
+      3
+     ],
+     [
+      "要洗手",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "The rabbit hides before the fox comes.",
+    "zh": "狐狸来之前，兔子先躲好。",
+    "g": 2,
+    "cz": [
+     [
+      "狐狸",
+      5
+     ],
+     [
+      "来之前",
+      3
+     ],
+     [
+      "兔子",
+      1
+     ],
+     [
+      "先躲好",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Always look both ways before you cross the busy road.",
+    "zh": "过马路前，总要两边看一看。",
+    "g": 3,
+    "cz": [
+     [
+      "过马路前",
+      4
+     ],
+     [
+      "总要两边看一看",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "around",
+  "zh": "在周围",
+  "syllables": [
+   "a",
+   "round"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The kids sat around the fire.",
+    "zh": "孩子们围坐在火堆旁。",
+    "g": 1,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "围坐",
+      2
+     ],
+     [
+      "在火堆旁",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Birds fly around the tall tree every morning.",
+    "zh": "每天早上，鸟儿都绕着大树飞。",
+    "g": 2,
+    "cz": [
+     [
+      "每天早上",
+      6
+     ],
+     [
+      "鸟儿",
+      0
+     ],
+     [
+      "都",
+      1
+     ],
+     [
+      "绕着",
+      2
+     ],
+     [
+      "大树",
+      5
+     ],
+     [
+      "飞",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We walked slowly around the lake to see the little ducks.",
+    "zh": "我们绕着湖慢慢地走，去看小鸭子。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "绕着湖慢慢地走",
+      3
+     ],
+     [
+      "去看",
+      7
+     ],
+     [
+      "小鸭子",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "beyond",
+  "zh": "在……那边",
+  "syllables": [
+   "be",
+   "yond"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The farm is beyond the hill.",
+    "zh": "农场在小山那边。",
+    "g": 1,
+    "cz": [
+     [
+      "农场",
+      1
+     ],
+     [
+      "在小山那边",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "You can see the sea beyond those houses.",
+    "zh": "你能看见那些房子那边的大海。",
+    "g": 2,
+    "cz": [
+     [
+      "你能看见",
+      2
+     ],
+     [
+      "那些房子",
+      6
+     ],
+     [
+      "那边的",
+      5
+     ],
+     [
+      "大海",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The path goes beyond the river into the deep woods.",
+    "zh": "小路越过河，一直通向深深的树林。",
+    "g": 3,
+    "cz": [
+     [
+      "小路",
+      1
+     ],
+     [
+      "越过河",
+      3
+     ],
+     [
+      "一直通向",
+      6
+     ],
+     [
+      "深深的树林",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "below",
+  "zh": "在下面",
+  "syllables": [
+   "be",
+   "low"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The fish swim below the boat.",
+    "zh": "鱼在船下面游。",
+    "g": 1,
+    "cz": [
+     [
+      "鱼",
+      1
+     ],
+     [
+      "在船下面游",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Please write your name below the line.",
+    "zh": "请把名字写在线的下面。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "把名字写在",
+      1
+     ],
+     [
+      "线的下面",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "From the top of the tower, the town looks small below.",
+    "zh": "从塔顶往下看，下面的城镇显得很小。",
+    "g": 3,
+    "cz": [
+     [
+      "从塔顶往下看",
+      2
+     ],
+     [
+      "下面的",
+      10
+     ],
+     [
+      "城镇",
+      7
+     ],
+     [
+      "显得很小",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "inside",
+  "zh": "在里面",
+  "syllables": [
+   "in",
+   "side"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Come inside, it is raining.",
+    "zh": "下雨了，快进来。",
+    "g": 1,
+    "cz": [
+     [
+      "下雨了",
+      4
+     ],
+     [
+      "快进来",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The cat sleeps inside the warm box.",
+    "zh": "猫睡在暖和的箱子里。",
+    "g": 2,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "睡在",
+      2
+     ],
+     [
+      "暖和的箱子里",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "There are many old black-and-white photos inside grandma's big book.",
+    "zh": "奶奶的大书里夹着许多黑白老照片。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶的大书里",
+      6
+     ],
+     [
+      "夹着",
+      1
+     ],
+     [
+      "许多黑白老照片",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "within",
+  "zh": "在……之内",
+  "syllables": [
+   "with",
+   "in"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Finish your homework within one hour.",
+    "zh": "一小时内做完作业。",
+    "g": 1,
+    "cz": [
+     [
+      "一小时内",
+      3
+     ],
+     [
+      "做完",
+      0
+     ],
+     [
+      "作业",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The shop is within walking distance of school.",
+    "zh": "商店离学校只有几步路。",
+    "g": 2,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "离学校",
+      3
+     ],
+     [
+      "只有几步路",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The seeds will sprout within a week if you water them.",
+    "zh": "浇水的话，种子一周内就会发芽。",
+    "g": 3,
+    "cz": [
+     [
+      "浇水的话",
+      9
+     ],
+     [
+      "种子",
+      1
+     ],
+     [
+      "一周内",
+      4
+     ],
+     [
+      "就会发芽",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "of",
+  "zh": "……的",
+  "syllables": [
+   "of"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "A cup of milk, please.",
+    "zh": "请给我一杯牛奶。",
+    "g": 1,
+    "cz": [
+     [
+      "请给我",
+      4
+     ],
+     [
+      "一杯",
+      2
+     ],
+     [
+      "牛奶",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This is the house of my best friend.",
+    "zh": "这是我最好朋友的房子。",
+    "g": 2,
+    "cz": [
+     [
+      "这是",
+      0
+     ],
+     [
+      "我最好朋友",
+      7
+     ],
+     [
+      "的房子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The tail of the monkey is longer than its body.",
+    "zh": "猴子的尾巴比它的身体还长。",
+    "g": 3,
+    "cz": [
+     [
+      "猴子的尾巴",
+      2
+     ],
+     [
+      "比",
+      7
+     ],
+     [
+      "它的身体",
+      9
+     ],
+     [
+      "还长",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "with",
+  "zh": "和……一起",
+  "syllables": [
+   "with"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I play chess with Dad.",
+    "zh": "我和爸爸下棋。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "和",
+      3
+     ],
+     [
+      "爸爸",
+      4
+     ],
+     [
+      "下棋",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "She draws a cat with a long tail.",
+    "zh": "她画一只长尾巴的猫。",
+    "g": 2,
+    "cz": [
+     [
+      "她画",
+      1
+     ],
+     [
+      "一只",
+      2
+     ],
+     [
+      "长尾巴的",
+      4
+     ],
+     [
+      "猫",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma makes sweet cakes with the apples we picked yesterday.",
+    "zh": "奶奶用我们昨天摘的苹果做甜蛋糕。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "用",
+      4
+     ],
+     [
+      "我们昨天摘的苹果",
+      6
+     ],
+     [
+      "做",
+      1
+     ],
+     [
+      "甜蛋糕",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "without",
+  "zh": "没有",
+  "syllables": [
+   "with",
+   "out"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Do not run without shoes.",
+    "zh": "别光脚跑。",
+    "g": 1,
+    "cz": [
+     [
+      "别",
+      1
+     ],
+     [
+      "光脚",
+      3
+     ],
+     [
+      "跑",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "You cannot make a cake without eggs.",
+    "zh": "没有鸡蛋就做不了蛋糕。",
+    "g": 2,
+    "cz": [
+     [
+      "没有",
+      5
+     ],
+     [
+      "鸡蛋",
+      6
+     ],
+     [
+      "就做不了",
+      1
+     ],
+     [
+      "蛋糕",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little bear went out quietly without telling his mother at all.",
+    "zh": "小熊悄悄地出门了，完全没告诉妈妈。",
+    "g": 3,
+    "cz": [
+     [
+      "小熊",
+      2
+     ],
+     [
+      "悄悄地出门了",
+      3
+     ],
+     [
+      "完全没告诉妈妈",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "during",
+  "zh": "在……期间",
+  "syllables": [
+   "dur",
+   "ing"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "We sang songs during the trip.",
+    "zh": "旅途中我们唱歌。",
+    "g": 1,
+    "cz": [
+     [
+      "旅途中",
+      3
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "唱歌",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The baby slept during the whole movie.",
+    "zh": "整个电影期间，宝宝都在睡。",
+    "g": 2,
+    "cz": [
+     [
+      "整个电影期间",
+      3
+     ],
+     [
+      "宝宝",
+      1
+     ],
+     [
+      "都在睡",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Please stay quiet during the school show, or the actors will hear you.",
+    "zh": "校演期间请保持安静，不然演员会听到你。",
+    "g": 3,
+    "cz": [
+     [
+      "校演期间",
+      3
+     ],
+     [
+      "请保持安静",
+      1
+     ],
+     [
+      "不然",
+      7
+     ],
+     [
+      "演员",
+      9
+     ],
+     [
+      "会听到你",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "since",
+  "zh": "自从",
+  "syllables": [
+   "since"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I have been here since nine.",
+    "zh": "从九点起我就在这儿。",
+    "g": 1,
+    "cz": [
+     [
+      "从九点起",
+      4
+     ],
+     [
+      "我就在这儿",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He has loved drawing since he was three.",
+    "zh": "他三岁起就喜欢画画。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "三岁起",
+      4
+     ],
+     [
+      "就喜欢画画",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The old tree has stood here since the town was born.",
+    "zh": "这棵老树从建镇起就一直站在这里。",
+    "g": 3,
+    "cz": [
+     [
+      "这棵老树",
+      2
+     ],
+     [
+      "从建镇起",
+      6
+     ],
+     [
+      "就一直站在这里",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "till",
+  "zh": "直到",
+  "syllables": [
+   "till"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Play outside till six o'clock.",
+    "zh": "在外面玩到六点。",
+    "g": 1,
+    "cz": [
+     [
+      "在外面",
+      1
+     ],
+     [
+      "玩到",
+      2
+     ],
+     [
+      "六点",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The library stays open till nine at night.",
+    "zh": "图书馆一直开到晚上九点。",
+    "g": 2,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "一直开到",
+      4
+     ],
+     [
+      "晚上",
+      7
+     ],
+     [
+      "九点",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We waited at the station till the last train arrived.",
+    "zh": "我们在车站一直等到末班车到站。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "在车站",
+      4
+     ],
+     [
+      "一直等到",
+      5
+     ],
+     [
+      "末班车到站",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "instead",
+  "zh": "代替",
+  "syllables": [
+   "in",
+   "stead"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Drink juice instead of cola.",
+    "zh": "喝果汁，别喝可乐。",
+    "g": 1,
+    "cz": [
+     [
+      "喝果汁",
+      0
+     ],
+     [
+      "别喝",
+      2
+     ],
+     [
+      "可乐",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "It rained, so we played chess instead.",
+    "zh": "下雨了，我们就改下棋。",
+    "g": 2,
+    "cz": [
+     [
+      "下雨了",
+      1
+     ],
+     [
+      "我们就",
+      3
+     ],
+     [
+      "改下棋",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The bus was full, so we walked home instead of waiting.",
+    "zh": "公交满了，我们没等车，改为走回家。",
+    "g": 3,
+    "cz": [
+     [
+      "公交满了",
+      3
+     ],
+     [
+      "我们没等车",
+      10
+     ],
+     [
+      "改为走回家",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "than",
+  "zh": "比",
+  "syllables": [
+   "than"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Whales are bigger than buses.",
+    "zh": "鲸比公交车还大。",
+    "g": 1,
+    "cz": [
+     [
+      "鲸",
+      0
+     ],
+     [
+      "比",
+      3
+     ],
+     [
+      "公交车还大",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My sister runs faster than I do.",
+    "zh": "我妹妹跑得比我快。",
+    "g": 2,
+    "cz": [
+     [
+      "我妹妹",
+      1
+     ],
+     [
+      "跑得",
+      2
+     ],
+     [
+      "比我快",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This mountain is much higher than the hill near our school.",
+    "zh": "这座山比学校附近的小山高得多。",
+    "g": 3,
+    "cz": [
+     [
+      "这座山",
+      1
+     ],
+     [
+      "比",
+      5
+     ],
+     [
+      "学校附近的小山",
+      7
+     ],
+     [
+      "高得多",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "as",
+  "zh": "像；如同",
+  "syllables": [
+   "as"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Hold the rope as I do.",
+    "zh": "像我这样抓绳子。",
+    "g": 1,
+    "cz": [
+     [
+      "像我这样",
+      3
+     ],
+     [
+      "抓绳子",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "The snow was as soft as a pillow.",
+    "zh": "雪像枕头一样软。",
+    "g": 2,
+    "cz": [
+     [
+      "雪",
+      1
+     ],
+     [
+      "像枕头一样",
+      3
+     ],
+     [
+      "软",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old man told the story as his father once told him.",
+    "zh": "老人讲故事的方式和他父亲当年讲给他时一样。",
+    "g": 3,
+    "cz": [
+     [
+      "老人",
+      2
+     ],
+     [
+      "讲故事的方式",
+      5
+     ],
+     [
+      "和",
+      6
+     ],
+     [
+      "他父亲",
+      8
+     ],
+     [
+      "当年讲给他时",
+      10
+     ],
+     [
+      "一样",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "besides",
+  "zh": "除……之外还",
+  "syllables": [
+   "be",
+   "sides"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Who else is coming besides Tom?",
+    "zh": "除了汤姆还有谁来？",
+    "g": 1,
+    "cz": [
+     [
+      "除了",
+      4
+     ],
+     [
+      "汤姆",
+      5
+     ],
+     [
+      "还有谁来",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Besides apples, we also picked some pears.",
+    "zh": "除了苹果，我们还摘了些梨。",
+    "g": 2,
+    "cz": [
+     [
+      "除了",
+      0
+     ],
+     [
+      "苹果",
+      1
+     ],
+     [
+      "我们还摘了些",
+      4
+     ],
+     [
+      "梨",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Besides doing homework, I help Mom water the flowers every day.",
+    "zh": "除了写作业，我每天还帮妈妈浇花。",
+    "g": 3,
+    "cz": [
+     [
+      "除了写作业",
+      0
+     ],
+     [
+      "我",
+      3
+     ],
+     [
+      "每天",
+      9
+     ],
+     [
+      "还帮妈妈浇花",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "among",
+  "zh": "在……中间",
+  "syllables": [
+   "a",
+   "mong"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "She sat among her friends.",
+    "zh": "她坐在朋友中间。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "坐在朋友中间",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The red ball is hidden among the yellow balls.",
+    "zh": "红球藏在黄球中间。",
+    "g": 2,
+    "cz": [
+     [
+      "红球",
+      1
+     ],
+     [
+      "藏在",
+      4
+     ],
+     [
+      "黄球中间",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The lost lamb found itself among a group of kind goats.",
+    "zh": "迷路的小羊发现自己在一群和善的山羊中间。",
+    "g": 3,
+    "cz": [
+     [
+      "迷路的小羊",
+      2
+     ],
+     [
+      "发现自己在",
+      3
+     ],
+     [
+      "一群和善的山羊中间",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "except",
+  "zh": "除……之外",
+  "syllables": [
+   "ex",
+   "cept"
+  ],
+  "tones": [
+   4,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Everyone came except Ben.",
+    "zh": "除了本，大家都来了。",
+    "g": 1,
+    "cz": [
+     [
+      "除了",
+      2
+     ],
+     [
+      "本",
+      3
+     ],
+     [
+      "大家都来了",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "The shop opens every day except Monday.",
+    "zh": "商店每天开门，除了周一。",
+    "g": 2,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "每天开门",
+      2
+     ],
+     [
+      "除了",
+      5
+     ],
+     [
+      "周一",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "All the students passed the test except the sleepy panda.",
+    "zh": "除了打瞌睡的熊猫，所有学生都通过了测试。",
+    "g": 3,
+    "cz": [
+     [
+      "除了",
+      6
+     ],
+     [
+      "打瞌睡的熊猫",
+      9
+     ],
+     [
+      "所有学生",
+      0
+     ],
+     [
+      "都通过了测试",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "including",
+  "zh": "包括",
+  "syllables": [
+   "in",
+   "clud",
+   "ing"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Six of us went, including me.",
+    "zh": "我们去了六个，包括我。",
+    "g": 1,
+    "cz": [
+     [
+      "我们去了六个",
+      0
+     ],
+     [
+      "包括",
+      4
+     ],
+     [
+      "我",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The basket holds ten fruits, including two lemons.",
+    "zh": "篮子里有十个水果，包括两个柠檬。",
+    "g": 2,
+    "cz": [
+     [
+      "篮子里有",
+      2
+     ],
+     [
+      "十个水果",
+      4
+     ],
+     [
+      "包括",
+      5
+     ],
+     [
+      "两个柠檬",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The zoo keeps many animals, including lions, pandas and tall giraffes.",
+    "zh": "动物园养着许多动物，包括狮子、熊猫和高高的长颈鹿。",
+    "g": 3,
+    "cz": [
+     [
+      "动物园",
+      1
+     ],
+     [
+      "养着",
+      2
+     ],
+     [
+      "许多动物",
+      4
+     ],
+     [
+      "包括",
+      5
+     ],
+     [
+      "狮子",
+      6
+     ],
+     [
+      "熊猫",
+      7
+     ],
+     [
+      "和",
+      8
+     ],
+     [
+      "高高的长颈鹿",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "according",
+  "zh": "根据",
+  "syllables": [
+   "ac",
+   "cord",
+   "ing"
+  ],
+  "tones": [
+   3,
+   2,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Sit according to your numbers.",
+    "zh": "按号码就座。",
+    "g": 1,
+    "cz": [
+     [
+      "按号码",
+      1
+     ],
+     [
+      "就座",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Line up according to height, from short to tall.",
+    "zh": "按个子高矮排队，从矮到高。",
+    "g": 2,
+    "cz": [
+     [
+      "按个子",
+      2
+     ],
+     [
+      "高矮排队",
+      0
+     ],
+     [
+      "从矮到高",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "According to the map, the treasure is buried under the old bridge.",
+    "zh": "根据地图，宝藏埋在老桥下。",
+    "g": 3,
+    "cz": [
+     [
+      "根据地图",
+      0
+     ],
+     [
+      "宝藏",
+      5
+     ],
+     [
+      "埋在",
+      7
+     ],
+     [
+      "老桥下",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "despite",
+  "zh": "尽管",
+  "syllables": [
+   "de",
+   "spite"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "He smiled despite the pain.",
+    "zh": "尽管疼，他还是笑了。",
+    "g": 1,
+    "cz": [
+     [
+      "尽管",
+      2
+     ],
+     [
+      "疼",
+      4
+     ],
+     [
+      "他还是笑了",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Despite the rain, the game went on.",
+    "zh": "尽管下雨，比赛照样进行。",
+    "g": 2,
+    "cz": [
+     [
+      "尽管",
+      0
+     ],
+     [
+      "下雨",
+      2
+     ],
+     [
+      "比赛",
+      4
+     ],
+     [
+      "照样进行",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Despite being very tired, Mia finished her long book at night.",
+    "zh": "尽管很累，米娅晚上还是读完了那本长书。",
+    "g": 3,
+    "cz": [
+     [
+      "尽管",
+      0
+     ],
+     [
+      "很累",
+      3
+     ],
+     [
+      "米娅",
+      4
+     ],
+     [
+      "晚上",
+      10
+     ],
+     [
+      "还是读完了",
+      5
+     ],
+     [
+      "那本长书",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "per",
+  "zh": "每",
+  "syllables": [
+   "per"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "One apple per child.",
+    "zh": "每个孩子一个苹果。",
+    "g": 1,
+    "cz": [
+     [
+      "每个",
+      2
+     ],
+     [
+      "孩子",
+      3
+     ],
+     [
+      "一个苹果",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The bus runs twice per hour.",
+    "zh": "公共汽车每小时开两班。",
+    "g": 2,
+    "cz": [
+     [
+      "公共汽车",
+      1
+     ],
+     [
+      "每小时",
+      4
+     ],
+     [
+      "开两班",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "You may borrow three books per week from this small library.",
+    "zh": "你可以每周从这个小图书馆借三本书。",
+    "g": 3,
+    "cz": [
+     [
+      "你可以",
+      0
+     ],
+     [
+      "每周",
+      5
+     ],
+     [
+      "从这个小图书馆",
+      7
+     ],
+     [
+      "借",
+      2
+     ],
+     [
+      "三本书",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "then",
+  "zh": "然后",
+  "syllables": [
+   "then"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Wash the rice, then cook it.",
+    "zh": "先洗米，然后煮。",
+    "g": 1,
+    "cz": [
+     [
+      "先洗米",
+      0
+     ],
+     [
+      "然后",
+      3
+     ],
+     [
+      "煮",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "First we read, then we write.",
+    "zh": "我们先读，然后写。",
+    "g": 2,
+    "cz": [
+     [
+      "我们先读",
+      2
+     ],
+     [
+      "然后",
+      3
+     ],
+     [
+      "写",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mix the flour and eggs, then pour them into the hot pan.",
+    "zh": "把面粉和鸡蛋混合，然后倒进热锅。",
+    "g": 3,
+    "cz": [
+     [
+      "把面粉和鸡蛋混合",
+      0
+     ],
+     [
+      "然后",
+      5
+     ],
+     [
+      "倒进热锅",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "recently",
+  "zh": "最近",
+  "syllables": [
+   "re",
+   "cent",
+   "ly"
+  ],
+  "tones": [
+   3,
+   3,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I recently got a new bike.",
+    "zh": "我最近买了一辆新自行车。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "最近",
+      1
+     ],
+     [
+      "买了一辆",
+      2
+     ],
+     [
+      "新自行车",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The zoo recently welcomed two baby pandas.",
+    "zh": "动物园最近迎来了两只熊猫宝宝。",
+    "g": 2,
+    "cz": [
+     [
+      "动物园",
+      1
+     ],
+     [
+      "最近迎来了",
+      2
+     ],
+     [
+      "两只熊猫宝宝",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Recently our class started a small garden near the gate.",
+    "zh": "最近我们班在大门附近开了一个小花园。",
+    "g": 3,
+    "cz": [
+     [
+      "最近",
+      0
+     ],
+     [
+      "我们班",
+      2
+     ],
+     [
+      "在大门附近",
+      7
+     ],
+     [
+      "开了一个小花园",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ago",
+  "zh": "以前",
+  "syllables": [
+   "a",
+   "go"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Dinosaurs died out long ago.",
+    "zh": "恐龙很久以前就灭绝了。",
+    "g": 1,
+    "cz": [
+     [
+      "恐龙",
+      0
+     ],
+     [
+      "很久以前",
+      4
+     ],
+     [
+      "就灭绝了",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We moved to this town three years ago.",
+    "zh": "我们三年前搬到了这个镇。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "三年前",
+      7
+     ],
+     [
+      "搬到了这个镇",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, people told stories under the stars at night.",
+    "zh": "很久以前，人们晚上在星空下讲故事。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "人们",
+      2
+     ],
+     [
+      "晚上",
+      9
+     ],
+     [
+      "在星空下",
+      7
+     ],
+     [
+      "讲故事",
+      4
+     ]
+    ]
+   }
+  ]
+ }
+]

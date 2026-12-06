@@ -1,0 +1,2022 @@
+[
+ {
+  "word": "lazy",
+  "zh": "懒的",
+  "syllables": [
+   "la",
+   "zy"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The panda is so lazy.",
+    "zh": "这只熊猫太懒了。",
+    "g": 1,
+    "cz": [
+     [
+      "这只熊猫",
+      1
+     ],
+     [
+      "太懒了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My lazy cat sleeps on the sofa all day.",
+    "zh": "我那只懒猫整天睡在沙发上。",
+    "g": 2,
+    "cz": [
+     [
+      "我那只",
+      0
+     ],
+     [
+      "懒",
+      1
+     ],
+     [
+      "猫",
+      2
+     ],
+     [
+      "整天",
+      7
+     ],
+     [
+      "睡在沙发上",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A lazy lion sleeps under a big tree while other animals run and play.",
+    "zh": "一头懒狮子在大树下睡觉，其他动物跑来跑去玩耍。",
+    "g": 3,
+    "cz": [
+     [
+      "一头",
+      0
+     ],
+     [
+      "懒",
+      1
+     ],
+     [
+      "狮子",
+      2
+     ],
+     [
+      "在大树下",
+      4
+     ],
+     [
+      "睡觉",
+      3
+     ],
+     [
+      "其他动物",
+      9
+     ],
+     [
+      "跑来跑去",
+      11
+     ],
+     [
+      "玩耍",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rude",
+  "zh": "粗鲁的",
+  "syllables": [
+   "rude"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "It is rude to shout.",
+    "zh": "大喊大叫很粗鲁。",
+    "g": 1,
+    "cz": [
+     [
+      "大喊大叫",
+      4
+     ],
+     [
+      "很粗鲁",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "That rude boy never says thank you.",
+    "zh": "那个粗鲁的男孩从来不说谢谢。",
+    "g": 2,
+    "cz": [
+     [
+      "那个",
+      0
+     ],
+     [
+      "粗鲁的",
+      1
+     ],
+     [
+      "男孩",
+      2
+     ],
+     [
+      "从来不说",
+      3
+     ],
+     [
+      "谢谢",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The rude prince laughed at the old woman, so a spell changed him.",
+    "zh": "粗鲁的王子嘲笑老妇人，于是魔法把他变了样。",
+    "g": 3,
+    "cz": [
+     [
+      "粗鲁的",
+      1
+     ],
+     [
+      "王子",
+      2
+     ],
+     [
+      "嘲笑",
+      3
+     ],
+     [
+      "老妇人",
+      7
+     ],
+     [
+      "于是",
+      8
+     ],
+     [
+      "魔法",
+      10
+     ],
+     [
+      "把他变了样",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "aggressive",
+  "zh": "好斗的",
+  "syllables": [
+   "ag",
+   "gres",
+   "sive"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That dog looks aggressive.",
+    "zh": "那只狗看起来很好斗。",
+    "g": 1,
+    "cz": [
+     [
+      "那只狗",
+      1
+     ],
+     [
+      "看起来",
+      2
+     ],
+     [
+      "很好斗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "An aggressive goose chased the little ducks away.",
+    "zh": "一只好斗的大鹅把小鸭子们赶跑了。",
+    "g": 2,
+    "cz": [
+     [
+      "一只",
+      0
+     ],
+     [
+      "好斗的",
+      1
+     ],
+     [
+      "大鹅",
+      2
+     ],
+     [
+      "把小鸭子们",
+      6
+     ],
+     [
+      "赶跑了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Do not be aggressive with your friends; talking nicely works much better.",
+    "zh": "不要对朋友那么好斗，好好说话效果好得多。",
+    "g": 3,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "对朋友",
+      5
+     ],
+     [
+      "那么好斗",
+      3
+     ],
+     [
+      "好好说话",
+      7
+     ],
+     [
+      "效果好得多",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "interested",
+  "zh": "感兴趣的",
+  "syllables": [
+   "in",
+   "ter",
+   "est",
+   "ed"
+  ],
+  "tones": [
+   2,
+   4,
+   3,
+   5
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I am interested in bugs.",
+    "zh": "我对昆虫感兴趣。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "对昆虫",
+      4
+     ],
+     [
+      "感兴趣",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "She is interested in drawing cartoon animals.",
+    "zh": "她对画卡通动物很感兴趣。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "对",
+      3
+     ],
+     [
+      "画卡通动物",
+      4
+     ],
+     [
+      "很感兴趣",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The curious fox was interested in the shiny watch and picked it up.",
+    "zh": "好奇的狐狸对那块亮闪闪的手表很感兴趣，把它捡了起来。",
+    "g": 3,
+    "cz": [
+     [
+      "好奇的",
+      1
+     ],
+     [
+      "狐狸",
+      2
+     ],
+     [
+      "对",
+      5
+     ],
+     [
+      "那块",
+      6
+     ],
+     [
+      "亮闪闪的",
+      7
+     ],
+     [
+      "手表",
+      8
+     ],
+     [
+      "很感兴趣",
+      4
+     ],
+     [
+      "把它捡了起来",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "proud",
+  "zh": "自豪的",
+  "syllables": [
+   "proud"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Dad is proud of me.",
+    "zh": "爸爸为我自豪。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "为我",
+      4
+     ],
+     [
+      "自豪",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom felt proud when I helped grandma.",
+    "zh": "我帮奶奶的时候，妈妈很自豪。",
+    "g": 2,
+    "cz": [
+     [
+      "我帮奶奶的时候",
+      4
+     ],
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "很自豪",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The little ant carried the heavy seed home and felt very proud of itself.",
+    "zh": "小蚂蚁把重重的种子搬回家，为自己感到非常自豪。",
+    "g": 3,
+    "cz": [
+     [
+      "小蚂蚁",
+      2
+     ],
+     [
+      "把重重的种子",
+      5
+     ],
+     [
+      "搬回家",
+      7
+     ],
+     [
+      "为自己",
+      13
+     ],
+     [
+      "感到非常自豪",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "confident",
+  "zh": "自信的",
+  "syllables": [
+   "con",
+   "fi",
+   "dent"
+  ],
+  "tones": [
+   1,
+   3,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Be confident in yourself.",
+    "zh": "对自己要有自信。",
+    "g": 1,
+    "cz": [
+     [
+      "对自己",
+      3
+     ],
+     [
+      "要有自信",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The confident singer walked onto the big stage.",
+    "zh": "自信的歌手走上了大舞台。",
+    "g": 2,
+    "cz": [
+     [
+      "自信的",
+      1
+     ],
+     [
+      "歌手",
+      2
+     ],
+     [
+      "走上了",
+      3
+     ],
+     [
+      "大舞台",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After practicing every day, she felt confident enough to speak in front of class.",
+    "zh": "每天练习之后，她自信满满，敢在全班面前发言了。",
+    "g": 3,
+    "cz": [
+     [
+      "每天练习之后",
+      2
+     ],
+     [
+      "她",
+      4
+     ],
+     [
+      "自信满满",
+      6
+     ],
+     [
+      "敢在全班面前发言了",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "glad",
+  "zh": "高兴的",
+  "syllables": [
+   "glad"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I am glad you came.",
+    "zh": "你来了我很高兴。",
+    "g": 1,
+    "cz": [
+     [
+      "你来了",
+      4
+     ],
+     [
+      "我很高兴",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Glad to see you again, my friend.",
+    "zh": "很高兴再见到你，我的朋友。",
+    "g": 2,
+    "cz": [
+     [
+      "很高兴",
+      0
+     ],
+     [
+      "再见到",
+      2
+     ],
+     [
+      "你",
+      3
+     ],
+     [
+      "我的朋友",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The farmer was glad that the rain finally came to his dry field.",
+    "zh": "农夫很高兴雨水终于来到了他干旱的田里。",
+    "g": 3,
+    "cz": [
+     [
+      "农夫",
+      1
+     ],
+     [
+      "很高兴",
+      3
+     ],
+     [
+      "雨水",
+      6
+     ],
+     [
+      "终于",
+      7
+     ],
+     [
+      "来到了",
+      8
+     ],
+     [
+      "他干旱的田里",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "upset",
+  "zh": "难过的",
+  "syllables": [
+   "up",
+   "set"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Don't be upset, little bear.",
+    "zh": "小熊别难过。",
+    "g": 1,
+    "cz": [
+     [
+      "小熊",
+      3
+     ],
+     [
+      "别难过",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "He was upset because his kite broke.",
+    "zh": "因为风筝坏了，他很难过。",
+    "g": 2,
+    "cz": [
+     [
+      "因为风筝坏了",
+      5
+     ],
+     [
+      "他",
+      0
+     ],
+     [
+      "很难过",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The upset kitten sat in a corner until its mother came to comfort it.",
+    "zh": "难过的小猫坐在角落里，一直等到妈妈来安慰它。",
+    "g": 3,
+    "cz": [
+     [
+      "难过的",
+      1
+     ],
+     [
+      "小猫",
+      2
+     ],
+     [
+      "坐在角落里",
+      6
+     ],
+     [
+      "一直等到",
+      7
+     ],
+     [
+      "妈妈来安慰它",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sorry",
+  "zh": "抱歉的",
+  "syllables": [
+   "sor",
+   "ry"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I am so sorry.",
+    "zh": "我非常抱歉。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "非常抱歉",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He said sorry for breaking the window.",
+    "zh": "他为打碎窗户说抱歉。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "为打碎窗户",
+      4
+     ],
+     [
+      "说抱歉",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The girl felt sorry for the lost puppy, so she took it home.",
+    "zh": "女孩很心疼走丢的小狗，于是把它带回了家。",
+    "g": 3,
+    "cz": [
+     [
+      "女孩",
+      1
+     ],
+     [
+      "很心疼",
+      3
+     ],
+     [
+      "走丢的小狗",
+      6
+     ],
+     [
+      "于是",
+      8
+     ],
+     [
+      "把它带回了家",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "guilty",
+  "zh": "内疚的",
+  "syllables": [
+   "guil",
+   "ty"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I feel guilty about it.",
+    "zh": "我为这事感到内疚。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "为这事",
+      4
+     ],
+     [
+      "感到内疚",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The boy felt guilty after eating all the cake.",
+    "zh": "吃完整个蛋糕后，男孩很内疚。",
+    "g": 2,
+    "cz": [
+     [
+      "吃完整个蛋糕后",
+      4
+     ],
+     [
+      "男孩",
+      1
+     ],
+     [
+      "很内疚",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Telling a lie made Pinocchio feel guilty and his nose grew longer.",
+    "zh": "说谎让匹诺曹很内疚，他的鼻子也变长了。",
+    "g": 3,
+    "cz": [
+     [
+      "说谎",
+      0
+     ],
+     [
+      "让",
+      3
+     ],
+     [
+      "匹诺曹",
+      4
+     ],
+     [
+      "很内疚",
+      6
+     ],
+     [
+      "他的鼻子也变长了",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "calm",
+  "zh": "平静的",
+  "syllables": [
+   "calm"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Stay calm and count slowly.",
+    "zh": "保持平静，慢慢数数。",
+    "g": 1,
+    "cz": [
+     [
+      "保持平静",
+      1
+     ],
+     [
+      "慢慢数数",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The lake was calm in the early morning.",
+    "zh": "清晨的湖面很平静。",
+    "g": 2,
+    "cz": [
+     [
+      "清晨的",
+      5
+     ],
+     [
+      "湖面",
+      1
+     ],
+     [
+      "很平静",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Take a deep breath and stay calm when the test feels too hard.",
+    "zh": "考试觉得太难时，深呼吸，保持平静。",
+    "g": 3,
+    "cz": [
+     [
+      "考试觉得太难时",
+      9
+     ],
+     [
+      "深呼吸",
+      2
+     ],
+     [
+      "保持平静",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "afraid",
+  "zh": "害怕的",
+  "syllables": [
+   "a",
+   "fraid"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The mouse is afraid of cats.",
+    "zh": "老鼠怕猫。",
+    "g": 1,
+    "cz": [
+     [
+      "老鼠",
+      1
+     ],
+     [
+      "怕",
+      3
+     ],
+     [
+      "猫",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Don't be afraid of the dark hallway.",
+    "zh": "不要害怕黑黑的走廊。",
+    "g": 2,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "害怕",
+      2
+     ],
+     [
+      "黑黑的走廊",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The little rabbit was afraid of thunder, so it hid under the warm blanket.",
+    "zh": "小兔子害怕打雷，就躲进暖暖的被子下面。",
+    "g": 3,
+    "cz": [
+     [
+      "小兔子",
+      2
+     ],
+     [
+      "害怕",
+      4
+     ],
+     [
+      "打雷",
+      6
+     ],
+     [
+      "就躲进",
+      9
+     ],
+     [
+      "暖暖的被子下面",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "angry",
+  "zh": "生气的",
+  "syllables": [
+   "an",
+   "gry"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The bear looks angry today.",
+    "zh": "那只熊今天看起来很生气。",
+    "g": 1,
+    "cz": [
+     [
+      "那只熊",
+      1
+     ],
+     [
+      "今天",
+      4
+     ],
+     [
+      "看起来",
+      2
+     ],
+     [
+      "很生气",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad got angry when I broke his cup.",
+    "zh": "我打碎了爸爸的杯子，爸爸很生气。",
+    "g": 2,
+    "cz": [
+     [
+      "我打碎了爸爸的杯子",
+      5
+     ],
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "很生气",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The angry bee buzzed until a kind girl gave it a bright flower.",
+    "zh": "生气的蜜蜂嗡嗡叫，直到一个好心的女孩送给它一朵亮丽的花。",
+    "g": 3,
+    "cz": [
+     [
+      "生气的",
+      1
+     ],
+     [
+      "蜜蜂",
+      2
+     ],
+     [
+      "嗡嗡叫",
+      3
+     ],
+     [
+      "直到",
+      4
+     ],
+     [
+      "一个好心的女孩",
+      7
+     ],
+     [
+      "送给它",
+      8
+     ],
+     [
+      "一朵亮丽的花",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crazy",
+  "zh": "疯狂的",
+  "syllables": [
+   "cra",
+   "zy"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The monkeys went totally crazy.",
+    "zh": "猴子们完全疯掉了。",
+    "g": 1,
+    "cz": [
+     [
+      "猴子们",
+      1
+     ],
+     [
+      "完全疯掉了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma thinks the crazy squirrel hid her glasses.",
+    "zh": "奶奶觉得是那只疯狂的松鼠藏了她的眼镜。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "觉得",
+      1
+     ],
+     [
+      "是那只",
+      2
+     ],
+     [
+      "疯狂的",
+      3
+     ],
+     [
+      "松鼠",
+      4
+     ],
+     [
+      "藏了她的眼镜",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "On crazy hair day at school, everyone styled their hair in funny shapes.",
+    "zh": "学校疯狂发型日那天，大家都把头发弄成搞笑的造型。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      4
+     ],
+     [
+      "疯狂",
+      1
+     ],
+     [
+      "发型日那天",
+      2
+     ],
+     [
+      "大家",
+      6
+     ],
+     [
+      "都把头发弄成搞笑的造型",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mad",
+  "zh": "愤怒的",
+  "syllables": [
+   "mad"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Why are you mad at me?",
+    "zh": "你为什么对我生气？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      2
+     ],
+     [
+      "为什么",
+      0
+     ],
+     [
+      "对我生气",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The mad bull stamped its heavy feet loudly.",
+    "zh": "愤怒的公牛重重地跺着蹄子。",
+    "g": 2,
+    "cz": [
+     [
+      "愤怒的",
+      1
+     ],
+     [
+      "公牛",
+      2
+     ],
+     [
+      "重重地跺着蹄子",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma got mad when the goat ate the vegetables in her small garden.",
+    "zh": "山羊吃了奶奶小菜园里的蔬菜，奶奶很愤怒。",
+    "g": 3,
+    "cz": [
+     [
+      "山羊",
+      5
+     ],
+     [
+      "吃了",
+      6
+     ],
+     [
+      "奶奶小菜园里的蔬菜",
+      8
+     ],
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "很愤怒",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bored",
+  "zh": "无聊的",
+  "syllables": [
+   "bored"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "I feel bored on rainy days.",
+    "zh": "下雨天我觉得很无聊。",
+    "g": 1,
+    "cz": [
+     [
+      "下雨天",
+      3
+     ],
+     [
+      "我",
+      0
+     ],
+     [
+      "觉得很无聊",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The bored penguin stared at the same old ice.",
+    "zh": "无聊的企鹅盯着同一块旧冰看。",
+    "g": 2,
+    "cz": [
+     [
+      "无聊的",
+      1
+     ],
+     [
+      "企鹅",
+      2
+     ],
+     [
+      "盯着",
+      3
+     ],
+     [
+      "同一块旧冰看",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "With no books and no toys, the long train ride made Tim feel bored.",
+    "zh": "没有书也没有玩具，长长的火车旅程让蒂姆觉得很无聊。",
+    "g": 3,
+    "cz": [
+     [
+      "没有书也没有玩具",
+      1
+     ],
+     [
+      "长长的火车旅程",
+      9
+     ],
+     [
+      "让蒂姆觉得很无聊",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disappointed",
+  "zh": "失望的",
+  "syllables": [
+   "dis",
+   "ap",
+   "point",
+   "ed"
+  ],
+  "tones": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "He was disappointed about the rain.",
+    "zh": "他对下雨很失望。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "对下雨",
+      4
+     ],
+     [
+      "很失望",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom looked disappointed when I forgot my homework.",
+    "zh": "我忘了带作业，妈妈看起来很失望。",
+    "g": 2,
+    "cz": [
+     [
+      "我忘了带作业",
+      4
+     ],
+     [
+      "妈妈看起来",
+      1
+     ],
+     [
+      "很失望",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The team felt disappointed after losing the match, but coach promised more practice.",
+    "zh": "输掉比赛后球队很失望，但教练答应多练。",
+    "g": 3,
+    "cz": [
+     [
+      "输掉比赛后",
+      6
+     ],
+     [
+      "球队",
+      1
+     ],
+     [
+      "很失望",
+      3
+     ],
+     [
+      "但教练答应多练",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "jealous",
+  "zh": "嫉妒的",
+  "syllables": [
+   "jeal",
+   "ous"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "My brother gets jealous easily.",
+    "zh": "我哥哥很容易嫉妒。",
+    "g": 1,
+    "cz": [
+     [
+      "我哥哥",
+      1
+     ],
+     [
+      "很容易嫉妒",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The jealous crow wanted the peacock's shiny feathers.",
+    "zh": "嫉妒的乌鸦想要孔雀闪亮的羽毛。",
+    "g": 2,
+    "cz": [
+     [
+      "嫉妒的",
+      1
+     ],
+     [
+      "乌鸦",
+      2
+     ],
+     [
+      "想要",
+      3
+     ],
+     [
+      "孔雀闪亮的羽毛",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Feeling jealous of her friend's new bike, Anna saved money to buy one too.",
+    "zh": "安娜很嫉妒朋友的新自行车，于是攒钱也买了一辆。",
+    "g": 3,
+    "cz": [
+     [
+      "安娜很嫉妒",
+      1
+     ],
+     [
+      "朋友的新自行车",
+      6
+     ],
+     [
+      "于是攒钱也买了一辆",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lonely",
+  "zh": "孤独的",
+  "syllables": [
+   "lone",
+   "ly"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "The old dog feels lonely.",
+    "zh": "那只老狗感到很孤独。",
+    "g": 1,
+    "cz": [
+     [
+      "那只老狗",
+      2
+     ],
+     [
+      "感到",
+      3
+     ],
+     [
+      "很孤独",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Nobody played with the lonely new student.",
+    "zh": "没有人跟那个孤独的新同学玩。",
+    "g": 2,
+    "cz": [
+     [
+      "没有人",
+      0
+     ],
+     [
+      "跟",
+      2
+     ],
+     [
+      "那个孤独的新同学",
+      4
+     ],
+     [
+      "玩",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "On the empty island, the lighthouse keeper felt lonely but wrote letters every night.",
+    "zh": "在空荡荡的小岛上，灯塔守护人很孤独，但每晚都写信。",
+    "g": 3,
+    "cz": [
+     [
+      "在空荡荡的小岛上",
+      2
+     ],
+     [
+      "灯塔守护人",
+      5
+     ],
+     [
+      "很孤独",
+      8
+     ],
+     [
+      "但每晚都写信",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "easy",
+  "zh": "容易的",
+  "syllables": [
+   "ea",
+   "sy"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This math problem is easy.",
+    "zh": "这道数学题很容易。",
+    "g": 1,
+    "cz": [
+     [
+      "这道数学题",
+      1
+     ],
+     [
+      "很容易",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Riding a bike was easy after practice.",
+    "zh": "练习之后骑自行车变得容易了。",
+    "g": 2,
+    "cz": [
+     [
+      "练习之后",
+      5
+     ],
+     [
+      "骑自行车",
+      2
+     ],
+     [
+      "变得容易了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little pig found an easy way to carry three apples home at once.",
+    "zh": "小猪找到了一次就把三个苹果带回家的容易办法。",
+    "g": 3,
+    "cz": [
+     [
+      "小猪",
+      2
+     ],
+     [
+      "找到了",
+      3
+     ],
+     [
+      "一次就把三个苹果带回家的",
+      8
+     ],
+     [
+      "容易办法",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "difficult",
+  "zh": "困难的",
+  "syllables": [
+   "dif",
+   "fi",
+   "cult"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "That question is really difficult.",
+    "zh": "那个问题真的很难。",
+    "g": 1,
+    "cz": [
+     [
+      "那个问题",
+      1
+     ],
+     [
+      "真的很难",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Climbing the tall tree was difficult for the puppy.",
+    "zh": "爬那棵高树对小狗来说很困难。",
+    "g": 2,
+    "cz": [
+     [
+      "爬那棵高树",
+      3
+     ],
+     [
+      "对小狗来说",
+      8
+     ],
+     [
+      "很困难",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Whistling is difficult at first, but you can learn it step by step.",
+    "zh": "吹口哨一开始很难，但你可以一步一步学会。",
+    "g": 3,
+    "cz": [
+     [
+      "吹口哨",
+      0
+     ],
+     [
+      "一开始很难",
+      2
+     ],
+     [
+      "但",
+      5
+     ],
+     [
+      "你可以",
+      7
+     ],
+     [
+      "一步一步学会",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "due",
+  "zh": "到期的",
+  "syllables": [
+   "due"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "My library book is due.",
+    "zh": "我借的书到期了。",
+    "g": 1,
+    "cz": [
+     [
+      "我借的书",
+      2
+     ],
+     [
+      "到期了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The homework is due on Friday morning.",
+    "zh": "作业在周五早上要交。",
+    "g": 2,
+    "cz": [
+     [
+      "作业",
+      1
+     ],
+     [
+      "在周五早上",
+      5
+     ],
+     [
+      "要交",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our library book was due yesterday, so Dad paid a small fine.",
+    "zh": "我们借的书昨天到期了，所以爸爸付了一点罚款。",
+    "g": 3,
+    "cz": [
+     [
+      "我们借的书",
+      2
+     ],
+     [
+      "昨天",
+      5
+     ],
+     [
+      "到期了",
+      4
+     ],
+     [
+      "所以",
+      6
+     ],
+     [
+      "爸爸付了一点罚款",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "urgent",
+  "zh": "紧急的",
+  "syllables": [
+   "ur",
+   "gent"
+  ],
+  "tones": [
+   5,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "This call is urgent.",
+    "zh": "这个电话很紧急。",
+    "g": 1,
+    "cz": [
+     [
+      "这个电话",
+      1
+     ],
+     [
+      "很紧急",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The vet received an urgent call this morning.",
+    "zh": "兽医今天早上接到一个紧急电话。",
+    "g": 2,
+    "cz": [
+     [
+      "兽医",
+      1
+     ],
+     [
+      "今天早上",
+      6
+     ],
+     [
+      "接到一个",
+      2
+     ],
+     [
+      "紧急电话",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "An urgent letter told the king that a dragon was coming toward the castle.",
+    "zh": "一封紧急的信告诉国王，一条龙正朝城堡过来。",
+    "g": 3,
+    "cz": [
+     [
+      "一封",
+      2
+     ],
+     [
+      "紧急的信",
+      1
+     ],
+     [
+      "告诉",
+      3
+     ],
+     [
+      "国王",
+      5
+     ],
+     [
+      "一条龙正朝城堡过来",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "efficient",
+  "zh": "高效的",
+  "syllables": [
+   "ef",
+   "fi",
+   "cient"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Bees are efficient workers.",
+    "zh": "蜜蜂是高效的工人。",
+    "g": 1,
+    "cz": [
+     [
+      "蜜蜂",
+      0
+     ],
+     [
+      "是高效的",
+      2
+     ],
+     [
+      "工人",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The efficient squirrel stored nuts for winter quickly.",
+    "zh": "高效的松鼠很快储存好了过冬的坚果。",
+    "g": 2,
+    "cz": [
+     [
+      "高效的",
+      1
+     ],
+     [
+      "松鼠",
+      2
+     ],
+     [
+      "很快",
+      7
+     ],
+     [
+      "储存好了",
+      3
+     ],
+     [
+      "过冬的坚果",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "An efficient way to clean your room is putting every toy back in place.",
+    "zh": "打扫房间的高效办法是把每个玩具放回原处。",
+    "g": 3,
+    "cz": [
+     [
+      "打扫房间的",
+      4
+     ],
+     [
+      "高效办法",
+      1
+     ],
+     [
+      "是把每个玩具",
+      10
+     ],
+     [
+      "放回原处",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "possible",
+  "zh": "可能的",
+  "syllables": [
+   "pos",
+   "si",
+   "ble"
+  ],
+  "tones": [
+   3,
+   5,
+   1
+  ],
+  "lv": 3,
+  "sents": [
+   {
+    "t": "Anything is possible with practice.",
+    "zh": "只要练习一切皆有可能。",
+    "g": 1,
+    "cz": [
+     [
+      "只要练习",
+      3
+     ],
+     [
+      "一切皆有可能",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "It is possible to finish the puzzle tonight.",
+    "zh": "今晚拼好这个拼图是可能的。",
+    "g": 2,
+    "cz": [
+     [
+      "今晚拼好这个拼图",
+      7
+     ],
+     [
+      "是可能的",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "With his friends' help, the little mouse found it possible to move the pumpkin.",
+    "zh": "在朋友们帮助下，小老鼠发现搬动南瓜是可能的。",
+    "g": 3,
+    "cz": [
+     [
+      "在朋友们帮助下",
+      3
+     ],
+     [
+      "小老鼠",
+      6
+     ],
+     [
+      "发现",
+      7
+     ],
+     [
+      "搬动南瓜",
+      12
+     ],
+     [
+      "是可能的",
+      9
+     ]
+    ]
+   }
+  ]
+ }
+]

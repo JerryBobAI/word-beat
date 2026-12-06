@@ -1,0 +1,152 @@
+[
+{ "word": "radio", "zh": "收音机", "syllables": ["ra", "di", "o"], "tones": [2, 3, 1], "lv": 2,
+  "sents": [
+    { "t": "Grandpa listens to his radio.", "zh": "爷爷在听收音机。", "g": 1, "cz": [["爷爷", 0], ["在听", 1], ["收音机", 4]] },
+    { "t": "Old songs played softly on the kitchen radio.", "zh": "旧歌在厨房的收音机里轻轻播放。", "g": 2, "cz": [["旧歌", 1], ["在厨房的", 6], ["收音机里", 7], ["轻轻播放", 3]] },
+    { "t": "Before television, families sat together and listened to stories on the radio.", "zh": "在电视出现之前，一家人坐在收音机前一起听故事。", "g": 3, "cz": [["在电视", 1], ["出现之前", 1], ["一家人", 2], ["坐在", 3], ["收音机前", 11], ["一起听故事", 8]] }
+] },
+{ "word": "telephone", "zh": "电话", "syllables": ["tel", "e", "phone"], "tones": [2, 1, 4], "lv": 2,
+  "sents": [
+    { "t": "The telephone is ringing.", "zh": "电话在响。", "g": 1, "cz": [["电话", 1], ["在响", 3]] },
+    { "t": "Grandma called us on her old telephone.", "zh": "奶奶用她的旧电话给我们打电话。", "g": 2, "cz": [["奶奶", 0], ["用她的", 4], ["旧电话", 6], ["给我们打电话", 2]] },
+    { "t": "Alexander Bell invented the telephone, which changed how people talk to each other.", "zh": "贝尔发明了电话，改变了人们互相交谈的方式。", "g": 3, "cz": [["贝尔", 1], ["发明了", 2], ["电话", 4], ["改变了", 6], ["人们", 8], ["互相交谈的方式", 9]] }
+] },
+{ "word": "camera", "zh": "照相机", "syllables": ["cam", "er", "a"], "tones": [3, 1, 2], "lv": 2,
+  "sents": [
+    { "t": "Smile for the camera!", "zh": "对照相机笑一笑！", "g": 1, "cz": [["对照相机", 3], ["笑一笑", 0]] },
+    { "t": "Dad takes his camera everywhere on trips.", "zh": "爸爸旅行时到处带着照相机。", "g": 2, "cz": [["爸爸", 0], ["旅行时", 6], ["到处", 4], ["带着", 1], ["照相机", 3]] },
+    { "t": "The photographer hid behind a tree and pointed her camera at the birds.", "zh": "摄影师躲在树后，把照相机对准鸟儿。", "g": 3, "cz": [["摄影师", 1], ["躲在", 2], ["树后", 5], ["把", 7], ["照相机", 9], ["对准", 7], ["鸟儿", 12]] }
+] },
+{ "word": "video", "zh": "视频", "syllables": ["vid", "e", "o"], "tones": [2, 4, 3], "lv": 2,
+  "sents": [
+    { "t": "Watch this funny video.", "zh": "看这个搞笑视频。", "g": 1, "cz": [["看", 0], ["这个", 1], ["搞笑", 2], ["视频", 3]] },
+    { "t": "The panda video made the whole class laugh.", "zh": "熊猫视频逗得全班哈哈大笑。", "g": 2, "cz": [["熊猫", 1], ["视频", 2], ["逗得", 3], ["全班", 6], ["哈哈大笑", 7]] },
+    { "t": "She recorded a short video of the sunset and sent it to her friend.", "zh": "她录了一段日落的短视频，发给朋友。", "g": 3, "cz": [["她", 0], ["录了", 1], ["一段", 2], ["日落的", 7], ["短视频", 4], ["发给", 9], ["朋友", 13]] }
+] },
+{ "word": "container", "zh": "容器", "syllables": ["con", "tain", "er"], "tones": [1, 2, 3], "lv": 2,
+  "sents": [
+    { "t": "This container holds rice.", "zh": "这个容器装米。", "g": 1, "cz": [["这个", 0], ["容器", 1], ["装米", 3]] },
+    { "t": "Pour the juice into a plastic container.", "zh": "把果汁倒进塑料容器里。", "g": 2, "cz": [["把果汁", 2], ["倒进", 3], ["塑料", 5], ["容器里", 6]] },
+    { "t": "Each container in the science lab holds a different kind of liquid.", "zh": "科学实验室里的每个容器都装着不同的液体。", "g": 3, "cz": [["科学实验室里的", 5], ["每个", 0], ["容器", 1], ["都装着", 6], ["不同的", 8], ["液体", 11]] }
+] },
+{ "word": "box", "zh": "盒子", "syllables": ["box"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "Open the surprise box.", "zh": "打开惊喜盒子。", "g": 1, "cz": [["打开", 0], ["惊喜", 2], ["盒子", 3]] },
+    { "t": "The cat loves sleeping in empty boxes.", "zh": "猫喜欢睡在空盒子里。", "g": 2, "cz": [["猫", 1], ["喜欢", 2], ["睡在", 3], ["空", 5], ["盒子里", 6]] },
+    { "t": "We packed our toys into a cardboard box before moving to the new house.", "zh": "搬去新家之前，我们把玩具装进一个纸板盒。", "g": 3, "cz": [["搬去新家之前", 13], ["我们", 0], ["把玩具", 3], ["装进", 4], ["一个纸板盒", 7]] }
+] },
+{ "word": "cup", "zh": "杯子", "syllables": ["cup"], "tones": [3], "lv": 2,
+  "sents": [
+    { "t": "My cup is empty.", "zh": "我的杯子空了。", "g": 1, "cz": [["我的", 0], ["杯子", 1], ["空了", 3]] },
+    { "t": "She filled her cup with warm milk.", "zh": "她给自己的杯子倒满温牛奶。", "g": 2, "cz": [["她", 0], ["给自己的", 2], ["杯子", 3], ["倒满", 1], ["温牛奶", 6]] },
+    { "t": "Be careful not to spill juice from your cup on the library books.", "zh": "小心别把杯子里的果汁洒在图书馆的书上。", "g": 3, "cz": [["小心", 1], ["别把", 2], ["杯子里的", 8], ["果汁", 5], ["洒在", 4], ["图书馆的书上", 11]] }
+] },
+{ "word": "dish", "zh": "盘子", "syllables": ["dish"], "tones": [1], "lv": 2,
+  "sents": [
+    { "t": "Wash this dish, please.", "zh": "请洗这个盘子。", "g": 1, "cz": [["请", 3], ["洗", 0], ["这个", 1], ["盘子", 2]] },
+    { "t": "Mom cooked a tasty fish dish for dinner.", "zh": "妈妈为晚餐做了一道好吃的菜。", "g": 2, "cz": [["妈妈", 0], ["为晚餐", 7], ["做了", 1], ["一道", 2], ["好吃的", 3], ["菜", 5]] },
+    { "t": "After the picnic, we stacked each dirty dish and carried them to the sink.", "zh": "野餐后，我们把每个脏盘子叠好，端到水槽。", "g": 3, "cz": [["野餐后", 2], ["我们", 3], ["把每个", 5], ["脏", 6], ["盘子", 7], ["叠好", 4], ["端到", 9], ["水槽", 13]] }
+] },
+{ "word": "basket", "zh": "篮子", "syllables": ["bas", "ket"], "tones": [2, 4], "lv": 2,
+  "sents": [
+    { "t": "The basket is full.", "zh": "篮子装满了。", "g": 1, "cz": [["篮子", 1], ["装满了", 3]] },
+    { "t": "Grandma carries vegetables home in a bamboo basket.", "zh": "奶奶用竹篮子把蔬菜带回家。", "g": 2, "cz": [["奶奶", 0], ["用竹", 6], ["篮子", 7], ["把蔬菜", 2], ["带回家", 3]] },
+    { "t": "The player threw the ball and it landed in the tall basket.", "zh": "球员扔出球，球落进了高高的篮筐。", "g": 3, "cz": [["球员", 1], ["扔出球", 2], ["球", 4], ["落进了", 7], ["高高的", 10], ["篮筐", 11]] }
+] },
+{ "word": "tub", "zh": "浴盆", "syllables": ["tub"], "tones": [4], "lv": 2,
+  "sents": [
+    { "t": "Fill the tub with water.", "zh": "把浴盆装满水。", "g": 1, "cz": [["把浴盆", 2], ["装满", 0], ["水", 4]] },
+    { "t": "The little ducks swam around in the tub.", "zh": "小鸭子们在浴盆里游来游去。", "g": 2, "cz": [["小鸭子们", 2], ["在", 5], ["浴盆里", 7], ["游来游去", 3]] },
+    { "t": "The muddy puppy splashed happily during his bath in the big tub.", "zh": "洗澡时，浑身泥浆的小狗在大浴盆里开心地拍水。", "g": 3, "cz": [["洗澡时", 7], ["浑身泥浆的", 1], ["小狗", 2], ["在", 8], ["大", 10], ["浴盆里", 11], ["开心地拍水", 4]] }
+] },
+{ "word": "sink", "zh": "水槽", "syllables": ["sink"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "Water fills the sink.", "zh": "水槽里积满了水。", "g": 1, "cz": [["水槽里", 3], ["积满了水", 0]] },
+    { "t": "Please put the dirty plate in the sink.", "zh": "请把脏盘子放进水槽。", "g": 2, "cz": [["请", 0], ["把脏盘子", 4], ["放进", 1], ["水槽", 7]] },
+    { "t": "A clever plumber fixed the leaky pipe under the kitchen sink quickly.", "zh": "聪明的管道工很快修好了厨房水槽下面漏水的管子。", "g": 3, "cz": [["聪明的", 1], ["管道工", 2], ["很快", 11], ["修好了", 3], ["厨房", 9], ["水槽下面", 10], ["漏水的管子", 6]] }
+] },
+{ "word": "pot", "zh": "锅", "syllables": ["pot"], "tones": [5], "lv": 2,
+  "sents": [
+    { "t": "The soup is in the pot.", "zh": "汤在锅里。", "g": 1, "cz": [["汤", 1], ["在", 3], ["锅里", 5]] },
+    { "t": "Grandma stirred the hot pot of soup.", "zh": "奶奶搅动着热汤锅。", "g": 2, "cz": [["奶奶", 0], ["搅动着", 1], ["热汤锅", 4]] },
+    { "t": "The witch in the story mixed strange things in her big black pot.", "zh": "故事里的女巫在她的黑色大锅里搅拌奇怪的东西。", "g": 3, "cz": [["故事里的", 4], ["女巫", 1], ["在她的", 9], ["黑色", 11], ["大锅", 12], ["里搅拌", 5], ["奇怪的东西", 7]] }
+] },
+{ "word": "pan", "zh": "平底锅", "syllables": ["pan"], "tones": [1], "lv": 2,
+  "sents": [
+    { "t": "Eggs sizzle in the pan.", "zh": "鸡蛋在平底锅里滋滋响。", "g": 1, "cz": [["鸡蛋", 0], ["在", 2], ["平底锅里", 4], ["滋滋响", 1]] },
+    { "t": "Mom fried pancakes in a big pan.", "zh": "妈妈用一口大平底锅煎饼。", "g": 2, "cz": [["妈妈", 0], ["用一口", 4], ["大", 5], ["平底锅", 6], ["煎饼", 2]] },
+    { "t": "The chef tossed the vegetables high above the shining pan at the restaurant.", "zh": "餐馆里，厨师把蔬菜抛到闪亮的平底锅上方。", "g": 3, "cz": [["餐馆里", 12], ["厨师", 1], ["把蔬菜", 4], ["抛到", 2], ["闪亮的", 8], ["平底锅上方", 9]] }
+] },
+{ "word": "material", "zh": "材料", "syllables": ["ma", "te", "ri", "al"], "tones": [2, 3, 1, 4], "lv": 2,
+  "sents": [
+    { "t": "Cloth is a soft material.", "zh": "布是一种柔软的材料。", "g": 1, "cz": [["布", 0], ["是", 1], ["一种", 2], ["柔软的", 3], ["材料", 4]] },
+    { "t": "This bag is made from recycled material.", "zh": "这个包是用回收材料做的。", "g": 2, "cz": [["这个包", 1], ["是用", 2], ["回收", 5], ["材料", 6], ["做的", 3]] },
+    { "t": "The art teacher brought many kinds of material for us to build bird houses.", "zh": "美术老师带来了许多种材料，供我们搭建鸟屋。", "g": 3, "cz": [["美术老师", 2], ["带来了", 3], ["许多种", 5], ["材料", 7], ["供我们", 9], ["搭建", 11], ["鸟屋", 12]] }
+] },
+{ "word": "cloth", "zh": "布", "syllables": ["cloth"], "tones": [3], "lv": 2,
+  "sents": [
+    { "t": "Wipe the table with this cloth.", "zh": "用这块布擦桌子。", "g": 1, "cz": [["用", 3], ["这块", 4], ["布", 5], ["擦桌子", 0]] },
+    { "t": "She cut the red cloth into strips.", "zh": "她把红布剪成细条。", "g": 2, "cz": [["她", 0], ["把", 1], ["红布", 4], ["剪成", 1], ["细条", 6]] },
+    { "t": "The tailor measured the beautiful silk cloth before sewing a dress for the bride.", "zh": "裁缝在为新娘缝裙子之前，量了那块漂亮的丝绸布。", "g": 3, "cz": [["裁缝", 1], ["在为新娘", 13], ["缝裙子之前", 8], ["量了", 2], ["那块", 3], ["漂亮的", 4], ["丝绸布", 6]] }
+] },
+{ "word": "paper", "zh": "纸", "syllables": ["pa", "per"], "tones": [2, 1], "lv": 2,
+  "sents": [
+    { "t": "Fold the paper in half.", "zh": "把纸对折。", "g": 1, "cz": [["把纸", 2], ["对折", 0]] },
+    { "t": "The artist drew a dragon on white paper.", "zh": "画家在白纸上画了一条龙。", "g": 2, "cz": [["画家", 1], ["在", 5], ["白纸", 7], ["上画了", 2], ["一条龙", 4]] },
+    { "t": "Recycled paper becomes new notebooks, so please put used paper in the green bin.", "zh": "回收纸会变成新本子，所以请把用过的纸放进绿色垃圾箱。", "g": 3, "cz": [["回收纸", 1], ["会变成", 2], ["新本子", 4], ["所以", 5], ["请", 7], ["把用过的", 8], ["纸", 9], ["放进绿色垃圾箱", 12]] }
+] },
+{ "word": "glass", "zh": "玻璃", "syllables": ["glass"], "tones": [4], "lv": 2,
+  "sents": [
+    { "t": "Be careful with the glass.", "zh": "小心玻璃。", "g": 1, "cz": [["小心", 1], ["玻璃", 4]] },
+    { "t": "Light shines through the clear glass window.", "zh": "光透过透明的玻璃窗照进来。", "g": 2, "cz": [["光", 0], ["透过", 2], ["透明的", 4], ["玻璃窗", 5], ["照进来", 1]] },
+    { "t": "The glass slipper fit Cinderella perfectly, and everyone at the ball was amazed.", "zh": "玻璃鞋正好合灰姑娘的脚，舞会上人人惊叹。", "g": 3, "cz": [["玻璃", 1], ["鞋正好合", 3], ["灰姑娘", 4], ["的脚", 5], ["舞会上", 10], ["人人惊叹", 12]] }
+] },
+{ "word": "plastic", "zh": "塑料", "syllables": ["plas", "tic"], "tones": [1, 3], "lv": 2,
+  "sents": [
+    { "t": "This toy is hard plastic.", "zh": "这个玩具是硬塑料。", "g": 1, "cz": [["这个玩具", 1], ["是", 2], ["硬", 3], ["塑料", 4]] },
+    { "t": "Please recycle the empty plastic bottles.", "zh": "请回收空塑料瓶。", "g": 2, "cz": [["请", 0], ["回收", 1], ["空", 3], ["塑料", 4], ["瓶", 5]] },
+    { "t": "Too much plastic waste harms ocean animals, so we bring cloth bags when shopping.", "zh": "太多塑料垃圾伤害海洋动物，所以我们购物时自带布袋。", "g": 3, "cz": [["太多", 1], ["塑料", 2], ["垃圾", 3], ["伤害", 4], ["海洋动物", 6], ["所以我们", 8], ["购物时", 13], ["自带布袋", 11]] }
+] },
+{ "word": "gold", "zh": "金子", "syllables": ["gold"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "The ring is real gold.", "zh": "这枚戒指是真金子。", "g": 1, "cz": [["这枚戒指", 1], ["是", 2], ["真", 3], ["金子", 4]] },
+    { "t": "Leprechauns hide gold at the rainbow's end.", "zh": "小矮妖把金子藏在彩虹尽头。", "g": 2, "cz": [["小矮妖", 0], ["把金子", 2], ["藏在", 3], ["彩虹尽头", 6]] },
+    { "t": "Long ago, miners traveled far west hoping to find gold in the rivers.", "zh": "很久以前，矿工们远走西部，盼望在河里找到金子。", "g": 3, "cz": [["很久以前", 1], ["矿工们", 2], ["远走西部", 5], ["盼望", 6], ["在河里", 12], ["找到", 8], ["金子", 9]] }
+] },
+{ "word": "chemical", "zh": "化学品", "syllables": ["chem", "i", "cal"], "tones": [3, 2, 1], "lv": 2,
+  "sents": [
+    { "t": "This chemical smells funny.", "zh": "这种化学品闻起来怪怪的。", "g": 1, "cz": [["这种", 0], ["化学品", 1], ["闻起来", 2], ["怪怪的", 3]] },
+    { "t": "The scientist wore gloves before touching the chemical.", "zh": "科学家碰化学品之前戴上了手套。", "g": 2, "cz": [["科学家", 1], ["碰", 5], ["化学品", 7], ["之前", 4], ["戴上了手套", 3]] },
+    { "t": "In science class, we learned how a chemical change turns milk into yogurt.", "zh": "科学课上，我们学了化学变化怎样把牛奶变成酸奶。", "g": 3, "cz": [["科学课上", 2], ["我们", 3], ["学了", 4], ["化学", 7], ["变化", 8], ["怎样把牛奶", 5], ["变成酸奶", 9]] }
+] },
+{ "word": "brush", "zh": "刷子", "syllables": ["brush"], "tones": [5], "lv": 2,
+  "sents": [
+    { "t": "This brush paints wide lines.", "zh": "这把刷子画的线很宽。", "g": 1, "cz": [["这把", 0], ["刷子", 1], ["画的线", 2], ["很宽", 3]] },
+    { "t": "She dipped her brush into blue paint.", "zh": "她把刷子蘸进蓝色颜料。", "g": 2, "cz": [["她", 0], ["把刷子", 3], ["蘸进", 1], ["蓝色", 5], ["颜料", 6]] },
+    { "t": "The painter rinsed each brush carefully so the colors would stay bright and clean.", "zh": "画家仔细冲洗每一把刷子，好让颜色保持鲜亮干净。", "g": 3, "cz": [["画家", 1], ["仔细", 5], ["冲洗", 2], ["每一把", 3], ["刷子", 4], ["好让颜色", 8], ["保持", 10], ["鲜亮干净", 11]] }
+] },
+{ "word": "mirror", "zh": "镜子", "syllables": ["mir", "ror"], "tones": [2, 4], "lv": 2,
+  "sents": [
+    { "t": "Look in the mirror.", "zh": "照照镜子。", "g": 1, "cz": [["照照", 0], ["镜子", 3]] },
+    { "t": "The queen asked her magic mirror a question.", "zh": "王后问她的魔镜子一个问题。", "g": 2, "cz": [["王后", 1], ["问", 2], ["她的", 3], ["魔", 4], ["镜子", 5], ["一个问题", 6]] },
+    { "t": "In the fairy tale, the magic mirror always told the queen the truth.", "zh": "在童话里，魔镜子总是把真话告诉王后。", "g": 3, "cz": [["在童话里", 3], ["魔", 5], ["镜子", 6], ["总是", 7], ["把真话", 12], ["告诉", 8], ["王后", 10]] }
+] },
+{ "word": "chain", "zh": "链条", "syllables": ["chain"], "tones": [3], "lv": 2,
+  "sents": [
+    { "t": "The chain holds the dog.", "zh": "链条拴住了狗。", "g": 1, "cz": [["链条", 1], ["拴住了", 2], ["狗", 4]] },
+    { "t": "A gold chain hung around her neck.", "zh": "一条金链条挂在她脖子上。", "g": 2, "cz": [["一条", 0], ["金", 1], ["链条", 2], ["挂在她脖子上", 5]] },
+    { "t": "The gate was shut tight with a heavy iron chain and a big lock.", "zh": "大门被一条沉重的铁链条和一把大锁拴得紧紧的。", "g": 3, "cz": [["大门", 1], ["被一条", 6], ["沉重的", 7], ["铁", 8], ["链条", 9], ["和一把大锁", 13], ["拴得紧紧的", 4]] }
+] },
+{ "word": "board", "zh": "木板", "syllables": ["board"], "tones": [1], "lv": 2,
+  "sents": [
+    { "t": "Nail the board here.", "zh": "把木板钉在这里。", "g": 1, "cz": [["把木板", 2], ["钉在这里", 1]] },
+    { "t": "The carpenter smoothed each wooden board with sandpaper.", "zh": "木匠用砂纸把每块木板磨平。", "g": 2, "cz": [["木匠", 1], ["用砂纸", 7], ["把每块", 3], ["木板", 5], ["磨平", 2]] },
+    { "t": "The children built a little birdhouse out of thin boards behind the garden.", "zh": "孩子们在花园后面用薄木板搭了一个小鸟屋。", "g": 3, "cz": [["孩子们", 1], ["在花园后面", 12], ["用薄", 8], ["木板", 9], ["搭了", 2], ["一个小鸟屋", 5]] }
+] },
+{ "word": "handle", "zh": "把手", "syllables": ["han", "dle"], "tones": [2, 3], "lv": 2,
+  "sents": [
+    { "t": "Hold the door handle.", "zh": "握住门把手。", "g": 1, "cz": [["握住", 0], ["门", 2], ["把手", 3]] },
+    { "t": "The brass handle on the old door felt cold.", "zh": "旧门上的铜把手摸起来很凉。", "g": 2, "cz": [["旧门上的", 6], ["铜", 1], ["把手", 2], ["摸起来很凉", 8]] },
+    { "t": "Turn the shiny handle gently, or the fragile glass in the door might rattle.", "zh": "轻轻转动闪亮的把手，不然门上易碎的玻璃会哗哗响。", "g": 3, "cz": [["轻轻转动", 0], ["闪亮的", 2], ["把手", 3], ["不然", 5], ["门上", 11], ["易碎的", 7], ["玻璃", 8], ["会哗哗响", 13]] }
+] }
+]

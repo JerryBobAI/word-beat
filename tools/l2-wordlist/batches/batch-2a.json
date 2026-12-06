@@ -1,0 +1,152 @@
+[
+{ "word": "perfume", "zh": "香水", "syllables": ["per", "fume"], "tones": [2, 5], "lv": 2,
+  "sents": [
+    { "t": "Mom wears nice perfume.", "zh": "妈妈喷了好闻的香水。", "g": 1, "cz": [["妈妈", 0], ["喷了", 1], ["好闻的", 2], ["香水", 3]] },
+    { "t": "The perfume bottle on the shelf is empty.", "zh": "架子上的香水瓶空了。", "g": 2, "cz": [["架子上的", 5], ["香水", 1], ["瓶", 2], ["空了", 7]] },
+    { "t": "Grandma keeps her favorite perfume in the drawer by her bed.", "zh": "奶奶把她最喜欢的香水放在床边的抽屉里。", "g": 3, "cz": [["奶奶", 0], ["把", 1], ["她最喜欢的", 3], ["香水", 4], ["放在", 5], ["床边的", 8], ["抽屉里", 7]] }
+] },
+{ "word": "lipstick", "zh": "口红", "syllables": ["lip", "stick"], "tones": [3, 2], "lv": 2,
+  "sents": [
+    { "t": "The clown wears red lipstick.", "zh": "小丑涂着红口红。", "g": 1, "cz": [["小丑", 1], ["涂着", 2], ["红", 3], ["口红", 4]] },
+    { "t": "Mom put on lipstick before going to the party.", "zh": "妈妈参加聚会前涂了口红。", "g": 2, "cz": [["妈妈", 0], ["参加聚会前", 8], ["涂了", 1], ["口红", 3]] },
+    { "t": "She looked in the mirror and drew her lipstick carefully before school.", "zh": "上学前她照着镜子仔细涂好口红。", "g": 3, "cz": [["上学前", 10], ["她", 0], ["照着镜子", 4], ["仔细", 9], ["涂好", 6], ["口红", 8]] }
+] },
+{ "word": "powder", "zh": "粉末", "syllables": ["pow", "der"], "tones": [1, 3], "lv": 2,
+  "sents": [
+    { "t": "Baby powder smells soft.", "zh": "爽身粉闻起来香香的。", "g": 1, "cz": [["爽身粉", 1], ["闻起来", 2], ["香香的", 3]] },
+    { "t": "The chemist mixed white powder into the water.", "zh": "化学家把白色粉末混进水里。", "g": 2, "cz": [["化学家", 1], ["把", 2], ["白色", 3], ["粉末", 4], ["混进", 5], ["水里", 7]] },
+    { "t": "The magician shook some magic powder and a rabbit appeared.", "zh": "魔术师撒了一些魔法粉末，一只兔子就出现了。", "g": 3, "cz": [["魔术师", 1], ["撒了", 2], ["一些", 3], ["魔法", 4], ["粉末", 5], ["一只兔子", 8], ["就出现了", 9]] }
+] },
+{ "word": "transport", "zh": "运输", "syllables": ["trans", "port"], "tones": [3, 1], "lv": 2,
+  "sents": [
+    { "t": "Trucks transport goods everywhere.", "zh": "卡车把货物运到各地。", "g": 1, "cz": [["卡车", 0], ["把货物", 2], ["运到各地", 1]] },
+    { "t": "The city uses buses to transport students to school.", "zh": "城市用公交车运送学生上学。", "g": 2, "cz": [["城市", 1], ["用公交车", 3], ["运送", 5], ["学生", 6], ["上学", 8]] },
+    { "t": "Camels carried goods across the desert before modern transport was invented.", "zh": "在现代运输工具发明之前，骆驼驮着货物穿过沙漠。", "g": 3, "cz": [["在", 6], ["现代", 7], ["运输工具", 8], ["发明之前", 10], ["骆驼", 0], ["驮着", 1], ["货物", 2], ["穿过", 3], ["沙漠", 5]] }
+] },
+{ "word": "bicycle", "zh": "自行车", "syllables": ["bi", "cy", "cle"], "tones": [2, 4, 1], "lv": 2,
+  "sents": [
+    { "t": "My bicycle has two wheels.", "zh": "我的自行车有两个轮子。", "g": 1, "cz": [["我的", 0], ["自行车", 1], ["有两个", 2], ["轮子", 4]] },
+    { "t": "She rides her bicycle to school every morning.", "zh": "她每天早上骑自行车上学。", "g": 2, "cz": [["她", 0], ["每天早上", 6], ["骑", 1], ["自行车", 3], ["上学", 5]] },
+    { "t": "Dad taught me how to ride a bicycle when I was five.", "zh": "我五岁时，爸爸教我怎样骑自行车。", "g": 3, "cz": [["我五岁时", 9], ["爸爸", 0], ["教", 1], ["我怎样", 4], ["骑", 5], ["自行车", 7]] }
+] },
+{ "word": "plane", "zh": "飞机", "syllables": ["plane"], "tones": [5], "lv": 2,
+  "sents": [
+    { "t": "The plane flies very high.", "zh": "飞机飞得很高。", "g": 1, "cz": [["飞机", 1], ["飞得", 2], ["很高", 4]] },
+    { "t": "We watched a plane land at the airport.", "zh": "我们在机场看飞机降落。", "g": 2, "cz": [["我们", 0], ["在机场", 6], ["看", 1], ["飞机", 3], ["降落", 4]] },
+    { "t": "It takes only three hours to fly from Beijing to Shanghai by plane.", "zh": "从北京坐飞机到上海只要三个小时。", "g": 3, "cz": [["从北京", 7], ["坐", 11], ["飞机", 12], ["到", 5], ["上海", 10], ["只要", 2], ["三个小时", 4]] }
+] },
+{ "word": "vehicle", "zh": "车辆", "syllables": ["ve", "hi", "cle"], "tones": [2, 3, 1], "lv": 2,
+  "sents": [
+    { "t": "Every vehicle must stop.", "zh": "所有车辆都要停下。", "g": 1, "cz": [["所有", 0], ["车辆", 1], ["都要", 2], ["停下", 3]] },
+    { "t": "A fire truck is a big red vehicle.", "zh": "消防车是一种红色的大车辆。", "g": 2, "cz": [["消防车", 2], ["是", 3], ["一种", 4], ["红色的", 6], ["大", 5], ["车辆", 7]] },
+    { "t": "Police officers ride a special vehicle with loud sirens and flashing lights.", "zh": "警察开一种特殊的车辆，警笛响亮，灯光闪烁。", "g": 3, "cz": [["警察", 0], ["开", 2], ["一种特殊的", 4], ["车辆", 5], ["警笛", 8], ["响亮", 7], ["灯光闪烁", 10]] }
+] },
+{ "word": "motorcycle", "zh": "摩托车", "syllables": ["mo", "tor", "cy", "cle"], "tones": [1, 3, 2, 5], "lv": 2,
+  "sents": [
+    { "t": "Dad rides a motorcycle.", "zh": "爸爸骑摩托车。", "g": 1, "cz": [["爸爸", 0], ["骑", 1], ["摩托车", 3]] },
+    { "t": "The motorcycle zoomed past us on the highway.", "zh": "摩托车在公路上呼啸着超过我们。", "g": 2, "cz": [["摩托车", 1], ["在公路上", 6], ["呼啸着", 2], ["超过", 3], ["我们", 4]] },
+    { "t": "The rider wears a strong helmet on his fast motorcycle.", "zh": "骑手骑快速的摩托车时戴着结实的头盔。", "g": 3, "cz": [["骑手", 1], ["骑", 6], ["快速的", 8], ["摩托车", 9], ["时", 6], ["戴着", 2], ["结实的", 4], ["头盔", 5]] }
+] },
+{ "word": "truck", "zh": "卡车", "syllables": ["truck"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "The big truck rumbles by.", "zh": "大卡车隆隆开过。", "g": 1, "cz": [["大", 1], ["卡车", 2], ["隆隆", 3], ["开过", 4]] },
+    { "t": "A heavy truck carried hay to the farm.", "zh": "一辆载重卡车把干草运到农场。", "g": 2, "cz": [["一辆载重", 1], ["卡车", 2], ["把干草", 4], ["运到", 3], ["农场", 7]] },
+    { "t": "The driver loaded boxes onto the truck and drove to the city.", "zh": "司机把箱子装上卡车，开车去了城里。", "g": 3, "cz": [["司机", 1], ["把箱子", 3], ["装上", 2], ["卡车", 6], ["开车去了", 8], ["城里", 11]] }
+] },
+{ "word": "brake", "zh": "刹车", "syllables": ["brake"], "tones": [4], "lv": 2,
+  "sents": [
+    { "t": "Press the brake, please.", "zh": "请踩刹车。", "g": 1, "cz": [["请", 3], ["踩", 0], ["刹车", 2]] },
+    { "t": "The driver hit the brake at the red light.", "zh": "司机在红灯处踩了刹车。", "g": 2, "cz": [["司机", 1], ["在红灯处", 8], ["踩了", 2], ["刹车", 4]] },
+    { "t": "Squeaking brakes often mean the pads are old and need replacing.", "zh": "刹车发出吱吱声，通常说明刹车片旧了该换了。", "g": 3, "cz": [["刹车", 1], ["发出吱吱声", 0], ["通常", 2], ["说明", 3], ["刹车片", 5], ["旧了该换了", 7]] }
+] },
+{ "word": "engine", "zh": "发动机", "syllables": ["en", "gine"], "tones": [2, 1], "lv": 2,
+  "sents": [
+    { "t": "The engine sounds loud.", "zh": "发动机声音很响。", "g": 1, "cz": [["发动机", 1], ["声音", 2], ["很响", 3]] },
+    { "t": "Smoke rose from the old engine of the boat.", "zh": "烟从船的旧发动机里冒出来。", "g": 2, "cz": [["烟", 0], ["从", 2], ["船的", 8], ["旧", 4], ["发动机里", 5], ["冒出来", 1]] },
+    { "t": "Mechanics check the engine carefully before the big race begins.", "zh": "在大赛开始前，机械师仔细检查发动机。", "g": 3, "cz": [["在大赛", 8], ["开始前", 9], ["机械师", 0], ["仔细", 4], ["检查", 1], ["发动机", 3]] }
+] },
+{ "word": "gear", "zh": "齿轮", "syllables": ["gear"], "tones": [3], "lv": 2,
+  "sents": [
+    { "t": "Turn the gear slowly.", "zh": "慢慢转动齿轮。", "g": 1, "cz": [["慢慢", 1], ["转动", 0], ["齿轮", 2]] },
+    { "t": "The bicycle chain moved each metal gear.", "zh": "自行车链条带动每一个金属齿轮。", "g": 2, "cz": [["自行车", 1], ["链条", 2], ["带动", 3], ["每一个", 4], ["金属", 5], ["齿轮", 6]] },
+    { "t": "Inside the old clock, small gears turn to move the hands.", "zh": "在旧钟里面，小齿轮转动，带动指针走动。", "g": 3, "cz": [["在旧钟", 3], ["里面", 0], ["小", 4], ["齿轮", 5], ["转动", 6], ["带动", 6], ["指针", 10], ["走动", 6]] }
+] },
+{ "word": "tire", "zh": "轮胎", "syllables": ["tire"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "The tire needs more air.", "zh": "轮胎需要再打点气。", "g": 1, "cz": [["轮胎", 1], ["需要", 2], ["再打点气", 3]] },
+    { "t": "A sharp rock put a hole in the tire.", "zh": "一块尖石头把轮胎扎了个洞。", "g": 2, "cz": [["一块尖石头", 2], ["把", 3], ["轮胎", 8], ["扎了个洞", 5]] },
+    { "t": "The mechanic checked each tire before our long trip to the mountains.", "zh": "在我们去山区的长途旅行前，机修工检查了每个轮胎。", "g": 3, "cz": [["在我们去山区的", 6], ["长途旅行前", 8], ["机修工", 1], ["检查了", 2], ["每个", 3], ["轮胎", 4]] }
+] },
+{ "word": "wheel", "zh": "车轮", "syllables": ["wheel"], "tones": [1], "lv": 2,
+  "sents": [
+    { "t": "A wheel has spokes.", "zh": "车轮上有辐条。", "g": 1, "cz": [["车轮", 1], ["上有", 2], ["辐条", 3]] },
+    { "t": "One wheel of the cart fell off.", "zh": "手推车的一个轮子掉了。", "g": 2, "cz": [["手推车的", 4], ["一个", 0], ["轮子", 1], ["掉了", 5]] },
+    { "t": "Inventors first used the wheel thousands of years ago to move heavy things.", "zh": "几千年前，发明家首次用轮子来搬运重物。", "g": 3, "cz": [["几千年前", 7], ["发明家", 0], ["首次", 1], ["用", 2], ["轮子", 4], ["来", 9], ["搬运", 10], ["重物", 11]] }
+] },
+{ "word": "road", "zh": "马路", "syllables": ["road"], "tones": [3], "lv": 2,
+  "sents": [
+    { "t": "Cross the road carefully.", "zh": "小心过马路。", "g": 1, "cz": [["小心", 1], ["过", 0], ["马路", 2]] },
+    { "t": "Workers are fixing the bumpy road near our school.", "zh": "工人们正在修学校附近坑坑洼洼的马路。", "g": 2, "cz": [["工人们", 0], ["正在修", 2], ["学校附近", 8], ["坑坑洼洼的", 4], ["马路", 5]] },
+    { "t": "The winding road through the forest leads to grandma's little village house.", "zh": "蜿蜒的马路穿过森林，通向奶奶村庄里的小房子。", "g": 3, "cz": [["蜿蜒的", 1], ["马路", 2], ["穿过", 3], ["森林", 5], ["通向", 6], ["奶奶村庄里的", 8], ["小房子", 9]] }
+] },
+{ "word": "street", "zh": "街道", "syllables": ["street"], "tones": [5], "lv": 2,
+  "sents": [
+    { "t": "The street is quiet now.", "zh": "街道现在很安静。", "g": 1, "cz": [["街道", 1], ["现在", 4], ["很安静", 3]] },
+    { "t": "Vendors sell sweet fruit on the busy street.", "zh": "小贩在热闹的街道上卖甜甜的水果。", "g": 2, "cz": [["小贩", 0], ["在", 4], ["热闹的", 6], ["街道上", 7], ["卖", 1], ["甜甜的", 2], ["水果", 3]] },
+    { "t": "During the festival, colorful lanterns hang above the narrow street.", "zh": "节日期间，彩色灯笼挂在狭窄的街道上方。", "g": 3, "cz": [["节日期间", 2], ["彩色", 3], ["灯笼", 4], ["挂在", 5], ["狭窄的", 8], ["街道上方", 9]] }
+] },
+{ "word": "station", "zh": "车站", "syllables": ["sta", "tion"], "tones": [1, 4], "lv": 2,
+  "sents": [
+    { "t": "The train left the station.", "zh": "火车离开了车站。", "g": 1, "cz": [["火车", 1], ["离开了", 2], ["车站", 4]] },
+    { "t": "We waited for Dad at the bus station.", "zh": "我们在公交车站等爸爸。", "g": 2, "cz": [["我们", 0], ["在公交车站", 7], ["等", 1], ["爸爸", 3]] },
+    { "t": "Lost travelers asked the kind woman at the station for directions.", "zh": "迷路的旅客向车站里善良的女士问路。", "g": 3, "cz": [["迷路的", 0], ["旅客", 1], ["向", 6], ["车站里", 8], ["善良的", 4], ["女士", 5], ["问路", 10]] }
+] },
+{ "word": "device", "zh": "设备", "syllables": ["de", "vice"], "tones": [2, 5], "lv": 2,
+  "sents": [
+    { "t": "This device plays music.", "zh": "这个设备能放音乐。", "g": 1, "cz": [["这个", 0], ["设备", 1], ["能放音乐", 3]] },
+    { "t": "Grandpa bought a small device for measuring steps.", "zh": "爷爷买了一个测量步数的小设备。", "g": 2, "cz": [["爷爷", 0], ["买了", 1], ["一个", 2], ["测量", 6], ["步数", 7], ["的小", 3], ["设备", 4]] },
+    { "t": "The clever device can translate your words into another language quickly.", "zh": "这个聪明的设备能快速把你的话翻译成另一种语言。", "g": 3, "cz": [["这个聪明的", 1], ["设备", 2], ["能快速", 3], ["把你的话", 5], ["翻译成", 4], ["另一种语言", 8]] }
+] },
+{ "word": "lock", "zh": "锁", "syllables": ["lock"], "tones": [3], "lv": 2,
+  "sents": [
+    { "t": "Please lock the door.", "zh": "请把门锁上。", "g": 1, "cz": [["请", 0], ["把门", 2], ["锁上", 1]] },
+    { "t": "The old lock on the gate is rusty.", "zh": "大门上的旧锁生锈了。", "g": 2, "cz": [["大门上的", 5], ["旧", 1], ["锁", 2], ["生锈了", 7]] },
+    { "t": "She forgot her key, so the little lock kept the treasure box shut.", "zh": "她忘了钥匙，所以小锁把宝箱关住了。", "g": 3, "cz": [["她", 0], ["忘了钥匙", 3], ["所以", 4], ["小", 6], ["锁", 7], ["把宝箱", 11], ["关住了", 8]] }
+] },
+{ "word": "key", "zh": "钥匙", "syllables": ["key"], "tones": [2], "lv": 2,
+  "sents": [
+    { "t": "I lost my key.", "zh": "我丢了钥匙。", "g": 1, "cz": [["我", 0], ["丢了", 1], ["钥匙", 3]] },
+    { "t": "The golden key opens the magic door.", "zh": "金钥匙能打开魔法门。", "g": 2, "cz": [["金", 1], ["钥匙", 2], ["能打开", 3], ["魔法门", 5]] },
+    { "t": "Under the flower pot, Grandma hides a spare key for emergencies.", "zh": "奶奶在花盆底下藏着一把应急的备用钥匙。", "g": 3, "cz": [["奶奶", 4], ["在花盆底下", 3], ["藏着", 5], ["一把", 6], ["应急的", 9], ["备用钥匙", 8]] }
+] },
+{ "word": "bell", "zh": "铃铛", "syllables": ["bell"], "tones": [1], "lv": 2,
+  "sents": [
+    { "t": "The bell rings loudly.", "zh": "铃铛响得很大声。", "g": 1, "cz": [["铃铛", 1], ["响得", 2], ["很大声", 3]] },
+    { "t": "A small bell hung around the cat's neck.", "zh": "小铃铛挂在猫的脖子上。", "g": 2, "cz": [["小", 1], ["铃铛", 2], ["挂在", 3], ["猫的", 6], ["脖子上", 7]] },
+    { "t": "When the school bell rings, all the children run out to play.", "zh": "学校铃铛一响，孩子们都跑出去玩了。", "g": 3, "cz": [["学校", 2], ["铃铛", 3], ["一响", 4], ["孩子们", 7], ["都", 5], ["跑出去", 8], ["玩了", 11]] }
+] },
+{ "word": "scale", "zh": "秤", "syllables": ["scale"], "tones": [4], "lv": 2,
+  "sents": [
+    { "t": "Weigh it on the scale.", "zh": "把它放在秤上称一称。", "g": 1, "cz": [["把它", 1], ["放在", 2], ["秤上", 4], ["称一称", 0]] },
+    { "t": "The farmer weighs tomatoes on a big scale.", "zh": "农民在大秤上称西红柿。", "g": 2, "cz": [["农民", 1], ["在大", 6], ["秤上", 7], ["称西红柿", 2]] },
+    { "t": "At the market, the seller checks her scale to weigh the fish fairly.", "zh": "在市场上，卖家检查她的秤来公平称鱼。", "g": 3, "cz": [["在市场上", 2], ["卖家", 4], ["检查", 5], ["她的", 6], ["秤", 7], ["来公平称鱼", 9]] }
+] },
+{ "word": "tap", "zh": "水龙头", "syllables": ["tap"], "tones": [3], "lv": 2,
+  "sents": [
+    { "t": "Turn off the tap.", "zh": "把水龙头关上。", "g": 1, "cz": [["把水龙头", 3], ["关上", 1]] },
+    { "t": "Water dripped from the broken tap all night.", "zh": "破了的水龙头滴了一整夜水。", "g": 2, "cz": [["破了的水龙头", 5], ["滴了", 1], ["一整夜", 6], ["水", 0]] },
+    { "t": "Remember to close the tap tightly so no water is wasted at home.", "zh": "记得把水龙头拧紧，家里就不会浪费水。", "g": 3, "cz": [["记得", 0], ["把水龙头", 4], ["拧紧", 5], ["家里", 12], ["就不会", 9], ["浪费水", 8]] }
+] },
+{ "word": "equipment", "zh": "器材", "syllables": ["e", "quip", "ment"], "tones": [1, 3, 2], "lv": 2,
+  "sents": [
+    { "t": "Bring your sports equipment.", "zh": "带上你的运动器材。", "g": 1, "cz": [["带上", 0], ["你的", 1], ["运动", 2], ["器材", 3]] },
+    { "t": "The gym bought new equipment for the children.", "zh": "体育馆给孩子们买了新器材。", "g": 2, "cz": [["体育馆", 1], ["给", 5], ["孩子们", 7], ["买了", 2], ["新", 3], ["器材", 4]] },
+    { "t": "Before the camping trip, we packed all our equipment into two big bags.", "zh": "露营出发前，我们把所有器材装进两个大包里。", "g": 3, "cz": [["露营出发前", 3], ["我们", 4], ["把", 5], ["所有", 6], ["器材", 8], ["装进", 9], ["两个", 10], ["大包里", 11]] }
+] },
+{ "word": "shower", "zh": "淋浴", "syllables": ["show", "er"], "tones": [4, 1], "lv": 2,
+  "sents": [
+    { "t": "I take a quick shower.", "zh": "我快速冲了个淋浴。", "g": 1, "cz": [["我", 0], ["快速", 3], ["冲了个", 1], ["淋浴", 4]] },
+    { "t": "Hot water filled the shower with steam.", "zh": "热水让淋浴间充满了蒸汽。", "g": 2, "cz": [["热水", 1], ["让", 2], ["淋浴间", 4], ["充满了", 2], ["蒸汽", 6]] },
+    { "t": "After the game, the muddy players took a long shower together.", "zh": "比赛结束后，满身泥浆的队员们一起冲了个长长的淋浴。", "g": 3, "cz": [["比赛结束后", 2], ["满身泥浆的", 4], ["队员们", 5], ["一起", 10], ["冲了个", 6], ["长长的", 8], ["淋浴", 9]] }
+] }
+]
