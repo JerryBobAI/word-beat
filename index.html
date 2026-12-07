@@ -528,6 +528,7 @@ function wordChord(tones) { // arpeggio the word's own motif, then chord — eac
 // ---------------------------------------------------------------- game state
 var state = 'start';                    // start | play | result
 var wordIx = 0, notes = [], wordStart = 0, wordDone = false, wordEndAt = 0;
+var runDeck = [];                        // the shuffled tier pool this run was dealt from — mid-run length changes pull/trim here (user call 2026-12-07)
 var wordMissed = false;                 // the just-finished word's chart had a miss — drives the Ebbinghaus queue in nextWord()
 var combo = 0, maxCombo = 0, perfectN = 0, goodN = 0, missN = 0, score = 0;
 var runDefuses = 0, savePill = null, resultAt = 0;    // per-run defuses feed the score card; savePill is the result screen's export hitbox; resultAt gates restart clicks
@@ -586,6 +587,13 @@ function saveRun() {
   try { localStorage.setItem('wb-run', JSON.stringify(runSave)); } catch (e) {}
 }
 function clearRun() { runSave = null; try { localStorage.removeItem('wb-run'); } catch (e) {} }
+function retuneRun() {                  // mid-run length change lands at once — shrink trims the tail, growth pulls the next words off the same shuffled deck (user call 2026-12-07)
+  if (state !== 'play' || !runDeck.length) return;
+  var n = Math.max(RUN_LENS[settings.runLen].n, wordIx + 1);   // the word on screen always stays — a shrink below it takes effect once this word is done
+  if (n === WORDS.length) return;
+  WORDS = runDeck.slice(0, n);
+  saveRun();
+}
 function todayStr(offsetDays) {                         // local-timezone YYYY-MM-DD — toISOString would drift a late-evening session into tomorrow
   var d = new Date();
   if (offsetDays) d.setDate(d.getDate() + offsetDays);
@@ -855,6 +863,7 @@ function startGame() {
     wordIx = 0;
     WORDS = deck.slice(0, RUN_LENS[settings.runLen].n);   // the run deals a slice of the tier pool — unseen words still lead (user call, 2026-12-06); the run ends wherever WORDS.length lands, badges and counters follow
   }
+  runDeck = deck.slice();               // kept for mid-run length retunes — growth pulls unseen words off this exact order
   saveRun();
   state = 'play';
   uiSnd('go');
@@ -2851,8 +2860,8 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
       var xr = b.x + b.w - 30, list = r.voices || TONES;
       ensureAudio();                                 // panel taps are user gestures — legal to create the context here
       var lk = r.lockedFrom != null ? r.lockedFrom : list.length;   // the last entry is a real stop, not a locked tier
-      if (x > xr - 206 && x < xr - 166) { if (settings[r.key] > 0) { settings[r.key]--; saveSet(); } else { uiSnd('deny'); return; } }            // ‹ walks down; the wall answers with its deny alone — no close tick or preview stacked on top
-      else if (x > xr - 26 && x < xr + 14) { if (settings[r.key] + 1 < lk) { settings[r.key]++; saveSet(); } else { uiSnd('deny'); return; } }    // › stops at the first locked tier — the wall answers too
+      if (x > xr - 206 && x < xr - 166) { if (settings[r.key] > 0) { settings[r.key]--; saveSet(); if (r.key === 'runLen') retuneRun(); } else { uiSnd('deny'); return; } }            // ‹ walks down; the wall answers with its deny alone — no close tick or preview stacked on top
+      else if (x > xr - 26 && x < xr + 14) { if (settings[r.key] + 1 < lk) { settings[r.key]++; saveSet(); if (r.key === 'runLen') retuneRun(); } else { uiSnd('deny'); return; } }    // › stops at the first locked tier — the wall answers too
       else if (!(x > xr - 166 && x < xr - 26)) return;   // tapping the voice name re-previews the current pick
       if (r.key === 'difficulty') { settings.keycaps = settings.difficulty >= 2 ? 1 : 0; GRADE = settings.difficulty + 1; saveSet(); uiSnd('close'); return; }   // level pick: soft click; keycaps follow the deck — DFJK for the ≤1000 starters, initials from 1368 on; sentences scale with it too
       if (actx) {                                    // preview: the voice you just picked speaks at once
