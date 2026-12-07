@@ -540,7 +540,7 @@ var shake = 0, bgShake = 0, pulse = 0, punch = 0, overlayA = 0;   // bgShake: bo
 var hitFlashLane = -1, hitFlashAt = -9;
 
 var phase = 'word';                     // 'word' | 'sentence'
-var settings = { difficulty: 0, runLen: 0, echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0 };   // difficulty 0 = starter 500; runLen 0 = 10 words a run — the default shrank from 20, the small sitters finish a run (user call, 2026-12-07); bombs are opt-in; keycaps 0 = D F J K for keyboard beginners
+var settings = { difficulty: 0, runLen: 1, echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0 };   // difficulty 0 = starter 500; runLen 1 = 10 words a run — the default held at 10 while the ladder grew a 5-word MINI bottom (user call, 2026-12-07); bombs are opt-in; keycaps 0 = D F J K for keyboard beginners
 var IS_TOUCH = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);   // coarse pointer ONLY — 'ontouchstart' in window is always true on desktop Chrome and mis-fired every touch downgrade on Macs (fonts, copy, pads all shrank)
 if (/[?&]touch/.test(location.search)) IS_TOUCH = true;   // staging: audit the touch-only path on a desktop
 function saveSet() { try { localStorage.setItem('wb-settings', JSON.stringify(settings)); } catch (e) {} }
@@ -1470,9 +1470,8 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
       else if (hitBox(bx, by, bookShare())) doShareBook();
       else {
         var card = cardAt(bx, by);
-        if (card) {                                    // lit/met cards read the word + float the zh; silhouettes stay silent
+        if (card) {                                    // lit/met cards speak the word — the zh float was noise: the card already prints it (user call, 2026-12-07)
           say(card.word, 0.85);
-          floats.push({ txt: card.zh, x: Math.min(Math.max(bx, 40), W - 40), y: by - 34, t: now(), col: '#ffe14d', life: 1.3, fs: 17 });
         }
       }
     }
@@ -2618,11 +2617,11 @@ var LEVELS = [                         // vocab tiers on the 1368-word spine, th
   { name: '4500 词', en: 'COLLEGE' },
   { name: '6000 词', en: 'MASTER' }
 ];
-var RUN_LENS = [                       // words dealt per run — short decks for the small sitters; the tier's pool always leads with unseen words (user call, 2026-12-06)
+var RUN_LENS = [                       // words dealt per run — 5..20, the small sitters finish a run; the tier's pool always leads with unseen words (user call, 2026-12-07: 5-20, 25+ was too long)
+  { n: 5, name: '5 词', en: 'MINI' },
   { n: 10, name: '10 词', en: 'QUICK' },
   { n: 15, name: '15 词', en: 'SHORT' },
-  { n: 20, name: '20 词', en: 'COZY' },
-  { n: 25, name: '25 词', en: 'FULL' }
+  { n: 20, name: '20 词', en: 'FULL' }
 ];
 var TABS = [ { name: '玩法', en: 'PLAY' }, { name: '声音', en: 'SOUND' }, { name: '跟读', en: 'ECHO' }, { name: '成绩', en: 'SCORE' }, { name: '历史', en: 'HISTORY' }, { name: '关于', en: 'ABOUT' } ];   // settings tabs: play / sound / echo trio / score wall / run history / about
 var settingsTab = 0;
@@ -3044,7 +3043,7 @@ function bookGrid() {                                     // card book layout �
   var cw = phone ? Math.min(80, (W - 32 - 3 * 10) / 4) : 88;
   var ch = phone ? 76 : 86;
   var gridW = cols * cw + (cols - 1) * 10;
-  return { cols: cols, cw: cw, ch: ch, cgx: 10, cgy: 12, x0: W / 2 - gridW / 2, y0: 140 };
+  return { cols: cols, cw: cw, ch: ch, cgx: 10, cgy: 12, x0: W / 2 - gridW / 2, y0: 152 };
 }
 function bookPool() {                                     // the words the open view collects: -1 shows every level, else just the playing level
   if (!WORDS_ALL) return [];
@@ -3172,6 +3171,8 @@ function drawBook() {
   }
   cx.fillStyle = '#8a93ad'; cx.font = (W < 560 ? 11 : 13) + 'px ' + FONT;   // the counts line grew a total — phones step down to keep one line
   cx.fillText(bookSummary(pool), W / 2, 118);
+  cx.fillStyle = 'rgba(138,147,173,0.75)'; cx.font = (W < 560 ? 10 : 11.5) + 'px ' + FONT;   // card-state legend — the cloud/grey/silhouette states had no on-page reading (user call, 2026-12-07)
+  cx.fillText('云朵 = 救援中 · 灰卡 = 见过没掌握 · ？ = 还没见过', W / 2, 134);
   var g = bookGrid();
   bookScroll = Math.min(bookScroll, bookScrollMax());
   var clipTop = g.y0, clipBot = H - 68;   // cards roll in at the grid top and under the bottom bar — never through the header (iPad scroll-through, 2026-12-06)
