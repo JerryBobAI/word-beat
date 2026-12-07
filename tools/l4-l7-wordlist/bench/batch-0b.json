@@ -1,0 +1,954 @@
+[
+ {
+  "word": "advice",
+  "zh": "建议",
+  "syllables": [
+   "ad",
+   "vice"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My teacher gave me good advice.",
+    "zh": "我的老师给了我很好的建议。",
+    "g": 1,
+    "cz": [
+     [
+      "我的老师",
+      0
+     ],
+     [
+      "给了",
+      2
+     ],
+     [
+      "很好的",
+      4
+     ],
+     [
+      "建议",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My mom always gives me useful advice about school.",
+    "zh": "妈妈总是给我关于学习的有用建议。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      1
+     ],
+     [
+      "总是",
+      2
+     ],
+     [
+      "给我",
+      4
+     ],
+     [
+      "关于学习的",
+      7
+     ],
+     [
+      "有用建议",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Before the big game, our coach gave us clear advice about teamwork.",
+    "zh": "大赛之前，教练给了我们关于团队合作的清晰建议。",
+    "g": 3,
+    "cz": [
+     [
+      "大赛之前",
+      3
+     ],
+     [
+      "教练",
+      5
+     ],
+     [
+      "给了我们",
+      7
+     ],
+     [
+      "关于团队合作的",
+      10
+     ],
+     [
+      "清晰建议",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "advise",
+  "zh": "劝告",
+  "syllables": [
+   "ad",
+   "vise"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Doctors advise us to rest well.",
+    "zh": "医生建议我们好好休息。",
+    "g": 1,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "建议",
+      1
+     ],
+     [
+      "我们",
+      2
+     ],
+     [
+      "好好休息",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Teachers often advise us to read more books.",
+    "zh": "老师常常劝我们多读书。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "常常",
+      1
+     ],
+     [
+      "劝",
+      2
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "多读书",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The doctor advised him to drink more water and sleep early every day.",
+    "zh": "医生劝他每天多喝水，早点睡觉。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "劝",
+      2
+     ],
+     [
+      "他",
+      3
+     ],
+     [
+      "每天",
+      11
+     ],
+     [
+      "多喝水",
+      5
+     ],
+     [
+      "早点睡觉",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "afford",
+  "zh": "买得起",
+  "syllables": [
+   "af",
+   "ford"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We can afford a new bike.",
+    "zh": "我们买得起一辆新自行车。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "买得起",
+      2
+     ],
+     [
+      "一辆",
+      3
+     ],
+     [
+      "新自行车",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Now they can afford healthy food every day.",
+    "zh": "现在他们每天都能买得起健康的食物。",
+    "g": 2,
+    "cz": [
+     [
+      "现在",
+      0
+     ],
+     [
+      "他们",
+      1
+     ],
+     [
+      "每天",
+      6
+     ],
+     [
+      "都能",
+      2
+     ],
+     [
+      "买得起",
+      3
+     ],
+     [
+      "健康的食物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "With his new job, Dad can finally afford a holiday by the sea.",
+    "zh": "有了新工作，爸爸终于能负担得起一次海边度假了。",
+    "g": 3,
+    "cz": [
+     [
+      "有了新工作",
+      3
+     ],
+     [
+      "爸爸",
+      4
+     ],
+     [
+      "终于",
+      6
+     ],
+     [
+      "负担得起",
+      7
+     ],
+     [
+      "海边度假",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "agreement",
+  "zh": "协议",
+  "syllables": [
+   "a",
+   "gree",
+   "ment"
+  ],
+  "tones": [
+   5,
+   3,
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We finally reached an agreement.",
+    "zh": "我们终于达成了协议。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "终于",
+      1
+     ],
+     [
+      "达成了",
+      2
+     ],
+     [
+      "协议",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Both teams made an agreement to share the field.",
+    "zh": "两队达成协议，共用这个球场。",
+    "g": 2,
+    "cz": [
+     [
+      "两队",
+      1
+     ],
+     [
+      "达成协议",
+      4
+     ],
+     [
+      "共用",
+      6
+     ],
+     [
+      "这个球场",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After a long talk, the two schools signed an agreement to become friendly partners.",
+    "zh": "经过长谈，两所学校签署了协议，成为友好伙伴。",
+    "g": 3,
+    "cz": [
+     [
+      "经过长谈",
+      3
+     ],
+     [
+      "两所学校",
+      6
+     ],
+     [
+      "签署了",
+      7
+     ],
+     [
+      "协议",
+      9
+     ],
+     [
+      "成为友好伙伴",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "airline",
+  "zh": "航空公司",
+  "syllables": [
+   "air",
+   "line"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Which airline goes to Hainan?",
+    "zh": "哪家航空公司去海南？",
+    "g": 1,
+    "cz": [
+     [
+      "哪家",
+      0
+     ],
+     [
+      "航空公司",
+      1
+     ],
+     [
+      "去",
+      2
+     ],
+     [
+      "海南",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A new airline will fly to our city soon.",
+    "zh": "一家新航空公司很快会飞往我们的城市。",
+    "g": 2,
+    "cz": [
+     [
+      "一家",
+      0
+     ],
+     [
+      "新航空公司",
+      2
+     ],
+     [
+      "很快",
+      8
+     ],
+     [
+      "飞往",
+      4
+     ],
+     [
+      "我们的城市",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Because of the heavy fog, the airline moved our flight to the next morning.",
+    "zh": "因为大雾，航空公司把我们的航班改到了第二天早上。",
+    "g": 3,
+    "cz": [
+     [
+      "因为大雾",
+      4
+     ],
+     [
+      "航空公司",
+      6
+     ],
+     [
+      "把我们的航班",
+      9
+     ],
+     [
+      "改到了",
+      7
+     ],
+     [
+      "第二天早上",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "airplane",
+  "zh": "飞机",
+  "syllables": [
+   "air",
+   "plane"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The airplane flies very fast.",
+    "zh": "飞机飞得很快。",
+    "g": 1,
+    "cz": [
+     [
+      "飞机",
+      1
+     ],
+     [
+      "飞得",
+      2
+     ],
+     [
+      "很快",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The kids watched an airplane flying over the trees.",
+    "zh": "孩子们看着一架飞机飞过树林。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "看着",
+      2
+     ],
+     [
+      "一架",
+      3
+     ],
+     [
+      "飞机",
+      4
+     ],
+     [
+      "飞过",
+      5
+     ],
+     [
+      "树林",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "During the trip, my little brother drew the airplane wings in his notebook.",
+    "zh": "旅行途中，弟弟在笔记本上画了飞机的机翼。",
+    "g": 3,
+    "cz": [
+     [
+      "旅行途中",
+      2
+     ],
+     [
+      "弟弟",
+      5
+     ],
+     [
+      "在笔记本上",
+      12
+     ],
+     [
+      "画了",
+      6
+     ],
+     [
+      "飞机的机翼",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "airport",
+  "zh": "机场",
+  "syllables": [
+   "air",
+   "port"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad drives me to the airport.",
+    "zh": "爸爸开车送我去机场。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "开车送",
+      1
+     ],
+     [
+      "我",
+      2
+     ],
+     [
+      "去",
+      3
+     ],
+     [
+      "机场",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We got to the airport two hours early.",
+    "zh": "我们提前两小时到了机场。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "提前两小时",
+      5
+     ],
+     [
+      "到了",
+      1
+     ],
+     [
+      "机场",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "When we reached the airport, the friendly staff helped us carry our heavy bags.",
+    "zh": "当我们到达机场时，友好的工作人员帮我们搬沉重的行李。",
+    "g": 3,
+    "cz": [
+     [
+      "当我们",
+      1
+     ],
+     [
+      "到达",
+      2
+     ],
+     [
+      "机场",
+      4
+     ],
+     [
+      "友好的工作人员",
+      7
+     ],
+     [
+      "帮我们搬",
+      8
+     ],
+     [
+      "行李",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "aloud",
+  "zh": "大声地",
+  "syllables": [
+   "a",
+   "loud"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Please read the poem aloud.",
+    "zh": "请大声朗读这首诗。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "大声",
+      4
+     ],
+     [
+      "朗读",
+      1
+     ],
+     [
+      "这首诗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She asked us to think aloud in class.",
+    "zh": "她让我们在课堂上大声说出想法。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "让我们",
+      1
+     ],
+     [
+      "在课堂上",
+      6
+     ],
+     [
+      "大声",
+      5
+     ],
+     [
+      "说出想法",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma smiled when the little girl read her favorite story aloud to the family.",
+    "zh": "当小女孩把最喜欢的故事大声读给全家人听时，奶奶笑了。",
+    "g": 3,
+    "cz": [
+     [
+      "当",
+      2
+     ],
+     [
+      "小女孩",
+      5
+     ],
+     [
+      "最喜欢的故事",
+      9
+     ],
+     [
+      "大声",
+      10
+     ],
+     [
+      "读给全家人听",
+      6
+     ],
+     [
+      "奶奶笑了",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "although",
+  "zh": "虽然",
+  "syllables": [
+   "al",
+   "though"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "conj",
+  "sents": [
+   {
+    "t": "Although it rained, we had fun.",
+    "zh": "虽然下雨了，我们还是玩得很开心。",
+    "g": 1,
+    "cz": [
+     [
+      "虽然",
+      0
+     ],
+     [
+      "下雨了",
+      2
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "玩得很开心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Although he is young, he cooks delicious meals.",
+    "zh": "虽然他年纪小，却能做出美味的饭菜。",
+    "g": 2,
+    "cz": [
+     [
+      "虽然",
+      0
+     ],
+     [
+      "他",
+      1
+     ],
+     [
+      "年纪小",
+      3
+     ],
+     [
+      "却能",
+      4
+     ],
+     [
+      "做出美味的饭菜",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Although the trail was steep, the students kept walking and reached the top.",
+    "zh": "虽然山路陡峭，学生们仍然坚持行走，最终到达了山顶。",
+    "g": 3,
+    "cz": [
+     [
+      "虽然",
+      0
+     ],
+     [
+      "山路",
+      2
+     ],
+     [
+      "陡峭",
+      4
+     ],
+     [
+      "学生们",
+      6
+     ],
+     [
+      "仍然坚持行走",
+      7
+     ],
+     [
+      "到达了山顶",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "america",
+  "zh": "美国",
+  "syllables": [
+   "a",
+   "me",
+   "ri",
+   "ca"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My uncle lives in America.",
+    "zh": "我叔叔住在美国。",
+    "g": 1,
+    "cz": [
+     [
+      "我叔叔",
+      0
+     ],
+     [
+      "住在",
+      1
+     ],
+     [
+      "美国",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her dream is to visit America with her parents.",
+    "zh": "她的梦想是和父母一起游览美国。",
+    "g": 2,
+    "cz": [
+     [
+      "她的梦想",
+      0
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "和父母一起",
+      8
+     ],
+     [
+      "游览",
+      4
+     ],
+     [
+      "美国",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Last summer, our school band traveled to America and played music in three cities.",
+    "zh": "去年夏天，我们学校的乐队去了美国，在三个城市演奏了音乐。",
+    "g": 3,
+    "cz": [
+     [
+      "去年夏天",
+      1
+     ],
+     [
+      "我们学校的乐队",
+      4
+     ],
+     [
+      "去了",
+      5
+     ],
+     [
+      "美国",
+      7
+     ],
+     [
+      "在三个城市",
+      12
+     ],
+     [
+      "演奏了音乐",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]

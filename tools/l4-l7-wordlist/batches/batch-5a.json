@@ -1,0 +1,2029 @@
+[
+ {
+  "word": "nor",
+  "zh": "也不；也没有",
+  "syllables": [
+   "nor"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "conj",
+  "sents": [
+   {
+    "t": "He can't run, nor can I.",
+    "zh": "他不能跑，我也不能。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "跑",
+      2
+     ],
+     [
+      "我",
+      5
+     ],
+     [
+      "也不能",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She can't swim, nor can her brother.",
+    "zh": "她不会游泳，她哥哥也不会。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "游泳",
+      2
+     ],
+     [
+      "哥哥",
+      5
+     ],
+     [
+      "也不会",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The weather was not sunny, nor was it windy that calm afternoon.",
+    "zh": "那个安静的下午，天气不晴朗，也没有风。",
+    "g": 3,
+    "cz": [
+     [
+      "下午",
+      11
+     ],
+     [
+      "天气",
+      1
+     ],
+     [
+      "晴朗",
+      4
+     ],
+     [
+      "也没有",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "northern",
+  "zh": "北方的；北部的",
+  "syllables": [
+   "nor",
+   "thern"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We live in northern China.",
+    "zh": "我们住在华北。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "住在",
+      1
+     ],
+     [
+      "华北",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "They visited a small northern town last winter.",
+    "zh": "去年冬天他们参观了一个北方小镇。",
+    "g": 2,
+    "cz": [
+     [
+      "去年",
+      6
+     ],
+     [
+      "冬天",
+      7
+     ],
+     [
+      "他们",
+      0
+     ],
+     [
+      "参观",
+      1
+     ],
+     [
+      "北方",
+      4
+     ],
+     [
+      "小镇",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Many birds fly to the northern forests when summer comes.",
+    "zh": "夏天来临时，许多鸟飞到北方的森林。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天",
+      8
+     ],
+     [
+      "鸟",
+      1
+     ],
+     [
+      "飞",
+      2
+     ],
+     [
+      "北方",
+      5
+     ],
+     [
+      "森林",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "not",
+  "zh": "不；没有",
+  "syllables": [
+   "not"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "This is not my book.",
+    "zh": "这不是我的书。",
+    "g": 1,
+    "cz": [
+     [
+      "这",
+      0
+     ],
+     [
+      "不是",
+      2
+     ],
+     [
+      "书",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He is not afraid of the dark.",
+    "zh": "他不怕黑。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "不怕",
+      2
+     ],
+     [
+      "黑",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The little panda is not lazy because it climbs trees every day.",
+    "zh": "小熊猫不懒，因为它每天都爬树。",
+    "g": 3,
+    "cz": [
+     [
+      "熊猫",
+      2
+     ],
+     [
+      "不懒",
+      4
+     ],
+     [
+      "每天",
+      10
+     ],
+     [
+      "爬树",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nothing",
+  "zh": "没有什么；无",
+  "syllables": [
+   "no",
+   "thing"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "There is nothing in the box.",
+    "zh": "盒子里什么都没有。",
+    "g": 1,
+    "cz": [
+     [
+      "盒子",
+      0
+     ],
+     [
+      "里",
+      3
+     ],
+     [
+      "什么都没有",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "She said nothing about the surprise party.",
+    "zh": "关于惊喜派对，她什么都没说。",
+    "g": 2,
+    "cz": [
+     [
+      "关于",
+      3
+     ],
+     [
+      "惊喜派对",
+      5
+     ],
+     [
+      "她",
+      0
+     ],
+     [
+      "什么都没说",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "After the long race, nothing could stop the tired boy from smiling.",
+    "zh": "长跑结束后，没有什么能阻止疲惫的男孩微笑。",
+    "g": 3,
+    "cz": [
+     [
+      "长跑",
+      2
+     ],
+     [
+      "没有什么",
+      4
+     ],
+     [
+      "男孩",
+      9
+     ],
+     [
+      "微笑",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ocean",
+  "zh": "大海；海洋",
+  "syllables": [
+   "o",
+   "cean"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The ocean is very big.",
+    "zh": "大海是很大的。",
+    "g": 1,
+    "cz": [
+     [
+      "大海",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "很大",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We saw many fish near the ocean.",
+    "zh": "我们在大海附近看到许多鱼。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "大海",
+      6
+     ],
+     [
+      "看到",
+      1
+     ],
+     [
+      "鱼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The blue waves of the ocean sing to the sandy beach every morning.",
+    "zh": "大海的蓝色波浪每天早晨都对着沙滩歌唱。",
+    "g": 3,
+    "cz": [
+     [
+      "大海",
+      5
+     ],
+     [
+      "波浪",
+      2
+     ],
+     [
+      "早晨",
+      12
+     ],
+     [
+      "沙滩",
+      10
+     ],
+     [
+      "歌唱",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "officer",
+  "zh": "官员；警官",
+  "syllables": [
+   "of",
+   "fi",
+   "cer"
+  ],
+  "tones": [
+   3,
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The officer helped the old man.",
+    "zh": "这位官员帮助了老人。",
+    "g": 1,
+    "cz": [
+     [
+      "官员",
+      1
+     ],
+     [
+      "帮助",
+      3
+     ],
+     [
+      "老人",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My uncle is a police officer in our city.",
+    "zh": "我叔叔是我们市的一名警官。",
+    "g": 2,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "市",
+      8
+     ],
+     [
+      "警官",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The young officer walked across the busy street to help a lost child.",
+    "zh": "年轻的警官穿过繁忙的街道去帮助一个走失的孩子。",
+    "g": 3,
+    "cz": [
+     [
+      "警官",
+      2
+     ],
+     [
+      "穿过",
+      3
+     ],
+     [
+      "街道",
+      7
+     ],
+     [
+      "孩子",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "once",
+  "zh": "一次；曾经",
+  "syllables": [
+   "once"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "I read this book once.",
+    "zh": "这本书我读过一次。",
+    "g": 1,
+    "cz": [
+     [
+      "书",
+      2
+     ],
+     [
+      "读",
+      1
+     ],
+     [
+      "一次",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We once lived near the beautiful lake.",
+    "zh": "我们曾经住在这片美丽的湖附近。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "曾经",
+      1
+     ],
+     [
+      "住",
+      2
+     ],
+     [
+      "湖",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Once upon a time, a kind girl helped a bird in the cold snow.",
+    "zh": "从前，一个善良的女孩在寒冷的雪中帮助了一只小鸟。",
+    "g": 3,
+    "cz": [
+     [
+      "从前",
+      0
+     ],
+     [
+      "女孩",
+      6
+     ],
+     [
+      "帮助",
+      4
+     ],
+     [
+      "鸟",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "oneself",
+  "zh": "自己；亲自",
+  "syllables": [
+   "one",
+   "self"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "One must keep oneself clean.",
+    "zh": "人必须保持自己干净。",
+    "g": 1,
+    "cz": [
+     [
+      "人",
+      0
+     ],
+     [
+      "保持",
+      1
+     ],
+     [
+      "自己",
+      3
+     ],
+     [
+      "干净",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Believing in oneself is the first step to success.",
+    "zh": "相信自己才是成功的第一步。",
+    "g": 2,
+    "cz": [
+     [
+      "相信",
+      0
+     ],
+     [
+      "自己",
+      2
+     ],
+     [
+      "成功",
+      8
+     ],
+     [
+      "第一步",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "One can only truly grow when one learns to praise oneself for small wins.",
+    "zh": "只有学会为自己的小胜利赞美自己，人才能真正成长。",
+    "g": 3,
+    "cz": [
+     [
+      "学会",
+      2
+     ],
+     [
+      "自己",
+      10
+     ],
+     [
+      "小胜利",
+      6
+     ],
+     [
+      "赞美",
+      9
+     ],
+     [
+      "成长",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "operation",
+  "zh": "手术；操作",
+  "syllables": [
+   "op",
+   "er",
+   "a",
+   "tion"
+  ],
+  "tones": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The operation took two hours.",
+    "zh": "手术花了两个小时。",
+    "g": 1,
+    "cz": [
+     [
+      "手术",
+      1
+     ],
+     [
+      "花了",
+      2
+     ],
+     [
+      "两个小时",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa felt much better after his operation.",
+    "zh": "爷爷手术后感觉好多了。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "手术后",
+      6
+     ],
+     [
+      "感觉",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The doctors said the difficult operation was a great success last night.",
+    "zh": "医生们说昨晚那个困难的手术非常成功。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "昨晚",
+      10
+     ],
+     [
+      "手术",
+      5
+     ],
+     [
+      "非常成功",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ours",
+  "zh": "我们的（东西）",
+  "syllables": [
+   "ours"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "This red kite is ours.",
+    "zh": "这只红风筝是我们的。",
+    "g": 1,
+    "cz": [
+     [
+      "红",
+      1
+     ],
+     [
+      "风筝",
+      2
+     ],
+     [
+      "我们的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Their garden is small, but ours is big.",
+    "zh": "他们的花园很小，但我们的很大。",
+    "g": 2,
+    "cz": [
+     [
+      "花园",
+      1
+     ],
+     [
+      "小",
+      3
+     ],
+     [
+      "我们的",
+      5
+     ],
+     [
+      "大",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The house at the end of the street is ours, not theirs.",
+    "zh": "街尾的那座房子是我们的，不是他们的。",
+    "g": 3,
+    "cz": [
+     [
+      "街",
+      7
+     ],
+     [
+      "房子",
+      1
+     ],
+     [
+      "我们的",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ourselves",
+  "zh": "我们自己",
+  "syllables": [
+   "our",
+   "sel",
+   "ves"
+  ],
+  "tones": [
+   4,
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "We made this cake ourselves.",
+    "zh": "这个蛋糕是我们自己做的。",
+    "g": 1,
+    "cz": [
+     [
+      "蛋糕",
+      3
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "自己",
+      4
+     ],
+     [
+      "做",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We enjoyed ourselves at the school party yesterday.",
+    "zh": "我们昨天在学校派对上玩得很开心。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "昨天",
+      7
+     ],
+     [
+      "学校",
+      4
+     ],
+     [
+      "派对",
+      6
+     ],
+     [
+      "玩得很开心",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We taught ourselves how to swim in the clear river near our home.",
+    "zh": "我们在家附近清澈的河里自学了游泳。",
+    "g": 3,
+    "cz": [
+     [
+      "家",
+      11
+     ],
+     [
+      "河",
+      9
+     ],
+     [
+      "自学",
+      2
+     ],
+     [
+      "游泳",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "overcoat",
+  "zh": "大衣；外套",
+  "syllables": [
+   "o",
+   "ver",
+   "coat"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad wears a warm overcoat.",
+    "zh": "爸爸穿着一件暖和的大衣。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "穿着",
+      1
+     ],
+     [
+      "暖和的",
+      3
+     ],
+     [
+      "大衣",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She put on her long overcoat before going out.",
+    "zh": "她出门前穿上了她的长大衣。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "出门",
+      8
+     ],
+     [
+      "穿上",
+      1
+     ],
+     [
+      "大衣",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old man hung his heavy overcoat by the door on the snowy morning.",
+    "zh": "雪天的早晨，老人把他的厚大衣挂在门边。",
+    "g": 3,
+    "cz": [
+     [
+      "早晨",
+      13
+     ],
+     [
+      "老人",
+      2
+     ],
+     [
+      "大衣",
+      6
+     ],
+     [
+      "门",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "owner",
+  "zh": "主人；所有者",
+  "syllables": [
+   "own",
+   "er"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The owner loves this small dog.",
+    "zh": "主人爱这只小狗。",
+    "g": 1,
+    "cz": [
+     [
+      "主人",
+      1
+     ],
+     [
+      "爱",
+      2
+     ],
+     [
+      "狗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The owner of the shop is kind to us.",
+    "zh": "这家商店的主人对我们非常友好。",
+    "g": 2,
+    "cz": [
+     [
+      "商店",
+      4
+     ],
+     [
+      "主人",
+      1
+     ],
+     [
+      "友好",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The owner of the farm welcomed us with fresh milk and sweet apples.",
+    "zh": "农场的主人用新鲜的牛奶和甜苹果欢迎我们。",
+    "g": 3,
+    "cz": [
+     [
+      "农场",
+      3
+     ],
+     [
+      "主人",
+      1
+     ],
+     [
+      "牛奶",
+      9
+     ],
+     [
+      "苹果",
+      12
+     ],
+     [
+      "欢迎",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pacific",
+  "zh": "平静的；温和的",
+  "syllables": [
+   "pa",
+   "ci",
+   "fic"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Grandma has a pacific smile.",
+    "zh": "奶奶有着平和的笑容。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "平和",
+      3
+     ],
+     [
+      "笑容",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The pacific lake is a quiet place for fishing.",
+    "zh": "平静的湖是钓鱼的好地方。",
+    "g": 2,
+    "cz": [
+     [
+      "平静的",
+      1
+     ],
+     [
+      "湖",
+      2
+     ],
+     [
+      "钓鱼",
+      6
+     ],
+     [
+      "地方",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After the storm, the pacific sea welcomed the tired fishermen home.",
+    "zh": "暴风雨过后，平静的大海欢迎疲惫的渔民回家。",
+    "g": 3,
+    "cz": [
+     [
+      "暴风雨",
+      2
+     ],
+     [
+      "平静的",
+      4
+     ],
+     [
+      "大海",
+      5
+     ],
+     [
+      "渔民",
+      9
+     ],
+     [
+      "回家",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "package",
+  "zh": "包裹；包装",
+  "syllables": [
+   "pack",
+   "age"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A big package came today.",
+    "zh": "今天来了一个大包裹。",
+    "g": 1,
+    "cz": [
+     [
+      "今天",
+      3
+     ],
+     [
+      "大",
+      1
+     ],
+     [
+      "包裹",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom opened the package and found a warm scarf.",
+    "zh": "妈妈打开包裹，发现了一条温暖的围巾。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "打开",
+      1
+     ],
+     [
+      "包裹",
+      3
+     ],
+     [
+      "围巾",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Grandma sent us a package full of her famous cookies last week.",
+    "zh": "上周奶奶寄给我们一个装满她拿手饼干的包裹。",
+    "g": 3,
+    "cz": [
+     [
+      "上周",
+      10
+     ],
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "饼干",
+      9
+     ],
+     [
+      "包裹",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "page",
+  "zh": "页；页面",
+  "syllables": [
+   "page"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Open your book to page ten.",
+    "zh": "把你的书翻到第十页。",
+    "g": 1,
+    "cz": [
+     [
+      "书",
+      2
+     ],
+     [
+      "翻",
+      0
+     ],
+     [
+      "第十页",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She drew a cute cat on the first page.",
+    "zh": "她在第一页画了一只可爱的猫。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "第一页",
+      8
+     ],
+     [
+      "画",
+      1
+     ],
+     [
+      "猫",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old teacher wrote a kind note on the last page of my notebook.",
+    "zh": "老师在我的笔记本的最后一页写了暖心的话。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      2
+     ],
+     [
+      "笔记本",
+      13
+     ],
+     [
+      "最后一页",
+      10
+     ],
+     [
+      "写",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pair",
+  "zh": "一双；一对",
+  "syllables": [
+   "pair"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I need a pair of shoes.",
+    "zh": "我需要一双鞋。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "需要",
+      1
+     ],
+     [
+      "一双",
+      3
+     ],
+     [
+      "鞋",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma bought a warm pair of gloves for me.",
+    "zh": "奶奶给我买了一双暖和的手套。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "买",
+      1
+     ],
+     [
+      "一双",
+      4
+     ],
+     [
+      "手套",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The two doves flew across the sky like a happy pair of white clouds.",
+    "zh": "两只鸽子像一对快乐的白云一样飞过天空。",
+    "g": 3,
+    "cz": [
+     [
+      "鸽子",
+      2
+     ],
+     [
+      "一对",
+      10
+     ],
+     [
+      "飞",
+      3
+     ],
+     [
+      "天空",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "palace",
+  "zh": "宫殿；王宫",
+  "syllables": [
+   "pal",
+   "ace"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old palace is golden.",
+    "zh": "这座古老的宫殿是金色的。",
+    "g": 1,
+    "cz": [
+     [
+      "古老的",
+      1
+     ],
+     [
+      "宫殿",
+      2
+     ],
+     [
+      "金色",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We took photos in front of the famous palace.",
+    "zh": "我们在著名的宫殿前拍了照片。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "著名的",
+      3
+     ],
+     [
+      "宫殿",
+      8
+     ],
+     [
+      "照片",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The king invited all the children to a big party at his bright palace.",
+    "zh": "国王邀请所有的孩子去他明亮的宫殿参加盛大的聚会。",
+    "g": 3,
+    "cz": [
+     [
+      "国王",
+      1
+     ],
+     [
+      "孩子",
+      5
+     ],
+     [
+      "宫殿",
+      13
+     ],
+     [
+      "聚会",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pale",
+  "zh": "苍白的；浅色的",
+  "syllables": [
+   "pale"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Her face is a little pale.",
+    "zh": "她的脸色有点苍白。",
+    "g": 1,
+    "cz": [
+     [
+      "脸色",
+      1
+     ],
+     [
+      "有点",
+      3
+     ],
+     [
+      "苍白",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The sick boy looked pale this morning.",
+    "zh": "今天早上生病的男孩看起来很苍白。",
+    "g": 2,
+    "cz": [
+     [
+      "早上",
+      5
+     ],
+     [
+      "男孩",
+      2
+     ],
+     [
+      "苍白",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Under the pale moonlight, the small garden looked quiet and beautiful.",
+    "zh": "在苍白的月光下，小花园显得安静而美丽。",
+    "g": 3,
+    "cz": [
+     [
+      "苍白的",
+      2
+     ],
+     [
+      "月光",
+      3
+     ],
+     [
+      "花园",
+      5
+     ],
+     [
+      "安静",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pancake",
+  "zh": "薄煎饼；烙饼",
+  "syllables": [
+   "pan",
+   "cake"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I love sweet pancakes.",
+    "zh": "我爱吃甜的薄煎饼。",
+    "g": 1,
+    "cz": [
+     [
+      "爱",
+      1
+     ],
+     [
+      "甜的",
+      2
+     ],
+     [
+      "薄煎饼",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom makes golden pancakes every Sunday morning.",
+    "zh": "妈妈每周日早上都做金黄的薄煎饼。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "早上",
+      4
+     ],
+     [
+      "做",
+      1
+     ],
+     [
+      "薄煎饼",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We poured sweet honey over the warm pancakes at the happy family breakfast.",
+    "zh": "在欢乐的家庭早餐上，我们给温热的薄煎饼浇上甜蜂蜜。",
+    "g": 3,
+    "cz": [
+     [
+      "早餐",
+      12
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "薄煎饼",
+      7
+     ],
+     [
+      "蜂蜜",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "panda",
+  "zh": "熊猫",
+  "syllables": [
+   "pan",
+   "da"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The panda eats bamboo.",
+    "zh": "熊猫吃竹子。",
+    "g": 1,
+    "cz": [
+     [
+      "熊猫",
+      1
+     ],
+     [
+      "吃",
+      2
+     ],
+     [
+      "竹子",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We saw a cute baby panda at the zoo.",
+    "zh": "我们在动物园看到了一只可爱的熊猫宝宝。",
+    "g": 2,
+    "cz": [
+     [
+      "动物园",
+      7
+     ],
+     [
+      "可爱",
+      3
+     ],
+     [
+      "熊猫",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The gentle panda sat in the green forest, eating fresh bamboo all afternoon.",
+    "zh": "温顺的熊猫坐在绿色的森林里，一下午都在吃着新鲜的竹子。",
+    "g": 3,
+    "cz": [
+     [
+      "熊猫",
+      2
+     ],
+     [
+      "森林",
+      6
+     ],
+     [
+      "下午",
+      12
+     ],
+     [
+      "竹子",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "passage",
+  "zh": "一段文章；通道",
+  "syllables": [
+   "pas",
+   "sage"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Please read this passage again.",
+    "zh": "请再读一遍这个段落。",
+    "g": 1,
+    "cz": [
+     [
+      "读",
+      1
+     ],
+     [
+      "一遍",
+      2
+     ],
+     [
+      "段落",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The secret passage leads to the old castle.",
+    "zh": "这条秘密通道通向古老的城堡。",
+    "g": 2,
+    "cz": [
+     [
+      "秘密",
+      1
+     ],
+     [
+      "通道",
+      2
+     ],
+     [
+      "城堡",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "A narrow stone passage behind the bookshelf took us to a hidden garden.",
+    "zh": "书架后面一条狭窄的石通道把我们带到了一个隐秘的花园。",
+    "g": 3,
+    "cz": [
+     [
+      "书架",
+      5
+     ],
+     [
+      "通道",
+      3
+     ],
+     [
+      "花园",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "passenger",
+  "zh": "乘客；旅客",
+  "syllables": [
+   "pas",
+   "sen",
+   "ger"
+  ],
+  "tones": [
+   3,
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The passenger sat by the window.",
+    "zh": "乘客坐在窗边。",
+    "g": 1,
+    "cz": [
+     [
+      "乘客",
+      1
+     ],
+     [
+      "坐",
+      2
+     ],
+     [
+      "窗边",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Every passenger must show a ticket here.",
+    "zh": "这里每位乘客都必须出示车票。",
+    "g": 2,
+    "cz": [
+     [
+      "这里",
+      6
+     ],
+     [
+      "乘客",
+      1
+     ],
+     [
+      "出示",
+      3
+     ],
+     [
+      "车票",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The kind driver helped an old passenger carry her heavy bag to the bus.",
+    "zh": "好心的司机帮一位老乘客把她的重袋子提到公交车上。",
+    "g": 3,
+    "cz": [
+     [
+      "司机",
+      2
+     ],
+     [
+      "乘客",
+      6
+     ],
+     [
+      "公交车",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "passport",
+  "zh": "护照",
+  "syllables": [
+   "pass",
+   "port"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Where is my passport?",
+    "zh": "我的护照在哪里？",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      2
+     ],
+     [
+      "护照",
+      3
+     ],
+     [
+      "哪里",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "You need a passport to travel abroad.",
+    "zh": "你需要护照才能出国旅行。",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "护照",
+      3
+     ],
+     [
+      "旅行",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The excited family checked their passports at the airport before flying to Japan.",
+    "zh": "一家人在飞往日本前，兴奋地在机场检查了护照。",
+    "g": 3,
+    "cz": [
+     [
+      "一家人",
+      2
+     ],
+     [
+      "飞往",
+      10
+     ],
+     [
+      "机场",
+      8
+     ],
+     [
+      "护照",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "path",
+  "zh": "小路；小径",
+  "syllables": [
+   "path"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We walk on this path.",
+    "zh": "我们走这条小路。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "走",
+      1
+     ],
+     [
+      "小路",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A narrow path goes up to the mountain.",
+    "zh": "一条狭窄的小路通向山上。",
+    "g": 2,
+    "cz": [
+     [
+      "狭窄的",
+      1
+     ],
+     [
+      "小路",
+      2
+     ],
+     [
+      "通向",
+      6
+     ],
+     [
+      "山上",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Follow the stone path through the quiet forest and you will find the lake.",
+    "zh": "沿着石径穿过安静的森林，你就会找到那个湖。",
+    "g": 3,
+    "cz": [
+     [
+      "石径",
+      3
+     ],
+     [
+      "森林",
+      7
+     ],
+     [
+      "湖",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

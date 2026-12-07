@@ -1,0 +1,1925 @@
+[
+ {
+  "word": "handsome",
+  "zh": "英俊的",
+  "syllables": [
+   "hand",
+   "some"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He is a handsome boy.",
+    "zh": "他是一个英俊的男孩。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "英俊的",
+      3
+     ],
+     [
+      "男孩",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The handsome prince married the kind princess.",
+    "zh": "英俊的王子娶了善良的公主。",
+    "g": 2,
+    "cz": [
+     [
+      "英俊的",
+      1
+     ],
+     [
+      "王子",
+      2
+     ],
+     [
+      "公主",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Everyone says the young actor became very handsome after two years of exercise.",
+    "zh": "大家都说这位年轻演员经过两年的锻炼变得非常英俊。",
+    "g": 3,
+    "cz": [
+     [
+      "大家",
+      0
+     ],
+     [
+      "年轻演员",
+      3
+     ],
+     [
+      "英俊",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "handwriting",
+  "zh": "书写；笔迹",
+  "syllables": [
+   "hand",
+   "wri",
+   "ting"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her handwriting is very beautiful.",
+    "zh": "她的书写非常漂亮。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "书写",
+      1
+     ],
+     [
+      "漂亮",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher praised my neat handwriting in class.",
+    "zh": "老师在课堂上表扬了我工整的书写。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "表扬",
+      2
+     ],
+     [
+      "工整的",
+      4
+     ],
+     [
+      "书写",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa's handwriting on the old letter brought back many sweet memories of his youth.",
+    "zh": "爷爷在旧信上的笔迹唤起了许多他年轻时的甜蜜回忆。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "旧信",
+      4
+     ],
+     [
+      "笔迹",
+      1
+     ],
+     [
+      "回忆",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hang",
+  "zh": "悬挂；挂",
+  "syllables": [
+   "hang"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please hang your coat here.",
+    "zh": "请把你的外套挂在这里。",
+    "g": 1,
+    "cz": [
+     [
+      "外套",
+      3
+     ],
+     [
+      "挂",
+      1
+     ],
+     [
+      "这里",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We hang colorful lanterns during the Spring Festival.",
+    "zh": "春节期间我们悬挂彩色的灯笼。",
+    "g": 2,
+    "cz": [
+     [
+      "春节",
+      4
+     ],
+     [
+      "悬挂",
+      1
+     ],
+     [
+      "灯笼",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My mother taught me how to hang the wet clothes outside on sunny days.",
+    "zh": "妈妈教我如何在晴天把湿衣服挂到外面。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      1
+     ],
+     [
+      "教",
+      2
+     ],
+     [
+      "湿衣服",
+      9
+     ],
+     [
+      "挂",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hardly",
+  "zh": "几乎不",
+  "syllables": [
+   "hard",
+   "ly"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "He hardly eats breakfast.",
+    "zh": "他几乎不吃早餐。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "几乎不",
+      1
+     ],
+     [
+      "早餐",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She hardly ever watches TV on school nights.",
+    "zh": "上学日的晚上她几乎不看电视。",
+    "g": 2,
+    "cz": [
+     [
+      "上学日",
+      6
+     ],
+     [
+      "晚上",
+      7
+     ],
+     [
+      "几乎不",
+      1
+     ],
+     [
+      "看电视",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma could hardly hear the doorbell, so Grandpa bought a louder one.",
+    "zh": "奶奶几乎听不见门铃声，所以爷爷买了一个更响的。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "几乎",
+      2
+     ],
+     [
+      "门铃",
+      5
+     ],
+     [
+      "爷爷",
+      7
+     ],
+     [
+      "更响的",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "headache",
+  "zh": "头痛",
+  "syllables": [
+   "head",
+   "ache"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I have a headache today.",
+    "zh": "我今天头痛。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "今天",
+      4
+     ],
+     [
+      "头痛",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Too much screen time gives me a headache.",
+    "zh": "屏幕时间太长让我头痛。",
+    "g": 2,
+    "cz": [
+     [
+      "屏幕",
+      2
+     ],
+     [
+      "时间",
+      3
+     ],
+     [
+      "头痛",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "She stayed at home because a bad headache kept her from going to school.",
+    "zh": "她待在家里，因为严重的头痛让她无法去上学。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "家",
+      3
+     ],
+     [
+      "头痛",
+      7
+     ],
+     [
+      "上学",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "health",
+  "zh": "健康",
+  "syllables": [
+   "health"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Exercise is good for health.",
+    "zh": "锻炼有益健康。",
+    "g": 1,
+    "cz": [
+     [
+      "锻炼",
+      0
+     ],
+     [
+      "健康",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Eating vegetables every day improves your health.",
+    "zh": "每天吃蔬菜能改善你的健康。",
+    "g": 2,
+    "cz": [
+     [
+      "每天",
+      2
+     ],
+     [
+      "蔬菜",
+      1
+     ],
+     [
+      "改善",
+      4
+     ],
+     [
+      "健康",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Doctors say morning walks are one of the best ways to protect health.",
+    "zh": "医生说晨走是保护健康的最佳方式之一。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "晨走",
+      2
+     ],
+     [
+      "保护",
+      11
+     ],
+     [
+      "健康",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "heaven",
+  "zh": "天空；天堂",
+  "syllables": [
+   "heav",
+   "en"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandma said dogs go to heaven.",
+    "zh": "奶奶说狗狗会去天堂。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "狗狗",
+      2
+     ],
+     [
+      "天堂",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The quiet valley looked like a little heaven.",
+    "zh": "宁静的山谷看起来像一个小小的天堂。",
+    "g": 2,
+    "cz": [
+     [
+      "宁静的",
+      1
+     ],
+     [
+      "山谷",
+      2
+     ],
+     [
+      "天堂",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "On the mountain top, she felt as happy as if she were in heaven.",
+    "zh": "站在山顶上，她感觉自己仿佛置身天堂般快乐。",
+    "g": 3,
+    "cz": [
+     [
+      "山顶",
+      2
+     ],
+     [
+      "天堂",
+      13
+     ],
+     [
+      "快乐",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "height",
+  "zh": "高度；身高",
+  "syllables": [
+   "height"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "What is your height?",
+    "zh": "你的身高是多少？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      2
+     ],
+     [
+      "身高",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The doctor measured my height and weight.",
+    "zh": "医生测量了我的身高和体重。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "测量",
+      2
+     ],
+     [
+      "身高",
+      4
+     ],
+     [
+      "体重",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The tower reaches a height of three hundred metres, which amazes every visitor.",
+    "zh": "这座塔的高度达到三百米，令每位游客惊叹。",
+    "g": 3,
+    "cz": [
+     [
+      "塔",
+      1
+     ],
+     [
+      "高度",
+      4
+     ],
+     [
+      "游客",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hero",
+  "zh": "英雄",
+  "syllables": [
+   "he",
+   "ro"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My father is my hero.",
+    "zh": "我的爸爸是我的英雄。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      1
+     ],
+     [
+      "英雄",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Firefighters are heroes who save people every day.",
+    "zh": "消防员是每天拯救人们的英雄。",
+    "g": 2,
+    "cz": [
+     [
+      "消防员",
+      0
+     ],
+     [
+      "每天",
+      6
+     ],
+     [
+      "拯救",
+      4
+     ],
+     [
+      "英雄",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The story tells how an ordinary boy became a hero during the flood.",
+    "zh": "这个故事讲述一个普通男孩在洪水中如何成为英雄。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "男孩",
+      6
+     ],
+     [
+      "洪水",
+      12
+     ],
+     [
+      "英雄",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hers",
+  "zh": "她的",
+  "syllables": [
+   "hers"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "This red bag is hers.",
+    "zh": "这个红色的包是她的。",
+    "g": 1,
+    "cz": [
+     [
+      "红色",
+      1
+     ],
+     [
+      "包",
+      2
+     ],
+     [
+      "她的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "That blue bike is hers, not mine.",
+    "zh": "那辆蓝色的自行车是她的，不是我的。",
+    "g": 2,
+    "cz": [
+     [
+      "蓝色",
+      1
+     ],
+     [
+      "自行车",
+      2
+     ],
+     [
+      "她的",
+      4
+     ],
+     [
+      "我的",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The twins wore the same dress, so only Mum could tell which was hers.",
+    "zh": "双胞胎穿着相同的裙子，只有妈妈能分清哪件是她的。",
+    "g": 3,
+    "cz": [
+     [
+      "双胞胎",
+      1
+     ],
+     [
+      "裙子",
+      5
+     ],
+     [
+      "妈妈",
+      8
+     ],
+     [
+      "她的",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "herself",
+  "zh": "她自己",
+  "syllables": [
+   "her",
+   "self"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "She can dress herself now.",
+    "zh": "她现在能自己穿衣了。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "自己",
+      3
+     ],
+     [
+      "穿衣",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The little girl made the cake all by herself.",
+    "zh": "小女孩全靠自己做了蛋糕。",
+    "g": 2,
+    "cz": [
+     [
+      "小女孩",
+      2
+     ],
+     [
+      "自己",
+      8
+     ],
+     [
+      "蛋糕",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After weeks of practice, she taught herself to swim across the whole pool.",
+    "zh": "经过几周的练习，她自学游过了整个泳池。",
+    "g": 3,
+    "cz": [
+     [
+      "练习",
+      3
+     ],
+     [
+      "她",
+      4
+     ],
+     [
+      "自学",
+      6
+     ],
+     [
+      "泳池",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "himself",
+  "zh": "他自己",
+  "syllables": [
+   "him",
+   "self"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "He washed the dishes himself.",
+    "zh": "他自己洗了碗。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "自己",
+      4
+     ],
+     [
+      "洗",
+      1
+     ],
+     [
+      "碗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Tom fixed his broken bike all by himself.",
+    "zh": "汤姆全靠自己修好了坏自行车。",
+    "g": 2,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "自己",
+      7
+     ],
+     [
+      "修好",
+      1
+     ],
+     [
+      "自行车",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Though only ten, he cooked dinner for himself while his parents were away.",
+    "zh": "虽然只有十岁，父母不在时他还是自己做饭吃。",
+    "g": 3,
+    "cz": [
+     [
+      "十岁",
+      2
+     ],
+     [
+      "父母",
+      10
+     ],
+     [
+      "自己",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hobby",
+  "zh": "爱好",
+  "syllables": [
+   "hob",
+   "by"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My hobby is reading books.",
+    "zh": "我的爱好是读书。",
+    "g": 1,
+    "cz": [
+     [
+      "爱好",
+      1
+     ],
+     [
+      "读书",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Collecting stamps is a popular hobby among students.",
+    "zh": "集邮是学生中流行的爱好。",
+    "g": 2,
+    "cz": [
+     [
+      "集邮",
+      0
+     ],
+     [
+      "学生",
+      7
+     ],
+     [
+      "爱好",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She turned her favourite hobby, painting animals, into a small weekend class for kids.",
+    "zh": "她把自己最喜欢的爱好画动物变成了一个周末儿童小课堂。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "爱好",
+      4
+     ],
+     [
+      "儿童",
+      13
+     ],
+     [
+      "课堂",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hole",
+  "zh": "洞；孔",
+  "syllables": [
+   "hole"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The rabbit lives in a hole.",
+    "zh": "兔子住在一个洞里。",
+    "g": 1,
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "洞",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "There is a small hole in my pocket.",
+    "zh": "我的口袋上有一个小洞。",
+    "g": 2,
+    "cz": [
+     [
+      "口袋",
+      7
+     ],
+     [
+      "小洞",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He hit the ball so well that it rolled straight into the last hole.",
+    "zh": "他击球如此漂亮，球径直滚进了最后一个洞。",
+    "g": 3,
+    "cz": [
+     [
+      "击球",
+      1
+     ],
+     [
+      "球",
+      3
+     ],
+     [
+      "滚进",
+      8
+     ],
+     [
+      "洞",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "home",
+  "zh": "家",
+  "syllables": [
+   "home"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Welcome to my home.",
+    "zh": "欢迎来我家。",
+    "g": 1,
+    "cz": [
+     [
+      "欢迎",
+      0
+     ],
+     [
+      "我",
+      2
+     ],
+     [
+      "家",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "After the trip, everyone was happy to get home.",
+    "zh": "旅行结束后，大家都很高兴回到家。",
+    "g": 2,
+    "cz": [
+     [
+      "旅行",
+      1
+     ],
+     [
+      "大家",
+      3
+     ],
+     [
+      "回",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "No matter how far she travels, she always misses the warm feeling of home.",
+    "zh": "无论她走多远，她总是想念家的温暖感觉。",
+    "g": 3,
+    "cz": [
+     [
+      "走",
+      4
+     ],
+     [
+      "多远",
+      3
+     ],
+     [
+      "想念",
+      8
+     ],
+     [
+      "家",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hometown",
+  "zh": "家乡；故乡",
+  "syllables": [
+   "home",
+   "town"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I love my hometown.",
+    "zh": "我爱我的家乡。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "家乡",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Her hometown is a small town near the sea.",
+    "zh": "她的家乡是海边的一个小镇。",
+    "g": 2,
+    "cz": [
+     [
+      "家乡",
+      1
+     ],
+     [
+      "海边",
+      8
+     ],
+     [
+      "小镇",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Every Spring Festival, he travels back to his hometown to celebrate with his grandparents.",
+    "zh": "每年春节，他都回到家乡和祖父母一起庆祝。",
+    "g": 3,
+    "cz": [
+     [
+      "春节",
+      1
+     ],
+     [
+      "家乡",
+      8
+     ],
+     [
+      "祖父母",
+      13
+     ],
+     [
+      "庆祝",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "honour",
+  "zh": "荣誉；尊敬",
+  "syllables": [
+   "hon",
+   "our"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "It is a great honour.",
+    "zh": "这是一份巨大的荣誉。",
+    "g": 1,
+    "cz": [
+     [
+      "巨大的",
+      3
+     ],
+     [
+      "荣誉",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Winning the gold medal brought honour to her school.",
+    "zh": "赢得金牌为她的学校带来了荣誉。",
+    "g": 2,
+    "cz": [
+     [
+      "金牌",
+      2
+     ],
+     [
+      "学校",
+      8
+     ],
+     [
+      "荣誉",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old teacher was given a special honour for thirty years of devoted service.",
+    "zh": "这位老教师因三十年尽心尽力的服务被授予特殊荣誉。",
+    "g": 3,
+    "cz": [
+     [
+      "老教师",
+      2
+     ],
+     [
+      "三十年",
+      9
+     ],
+     [
+      "服务",
+      13
+     ],
+     [
+      "荣誉",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hotdog",
+  "zh": "热狗",
+  "syllables": [
+   "hot",
+   "dog"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I want a hotdog.",
+    "zh": "我想要一个热狗。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "想要",
+      1
+     ],
+     [
+      "热狗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We ate hotdogs and watched the baseball game.",
+    "zh": "我们一边吃热狗一边看棒球比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "热狗",
+      2
+     ],
+     [
+      "棒球",
+      6
+     ],
+     [
+      "比赛",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "At the school picnic, Dad grilled hotdogs until everyone had eaten at least two.",
+    "zh": "在学校野餐会上，爸爸烤热狗直到每人至少吃了两个。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      2
+     ],
+     [
+      "野餐",
+      3
+     ],
+     [
+      "爸爸",
+      4
+     ],
+     [
+      "热狗",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hour",
+  "zh": "小时",
+  "syllables": [
+   "hour"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The class lasts one hour.",
+    "zh": "这节课持续一小时。",
+    "g": 1,
+    "cz": [
+     [
+      "这节课",
+      1
+     ],
+     [
+      "持续",
+      2
+     ],
+     [
+      "一小时",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We waited almost an hour for the train.",
+    "zh": "我们等火车几乎等了一个小时。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "火车",
+      7
+     ],
+     [
+      "一个小时",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The museum is only an hour away, so we can visit it after lunch.",
+    "zh": "博物馆只有一小时的路程，所以我们可以午饭后去参观。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "一小时",
+      5
+     ],
+     [
+      "午饭",
+      13
+     ],
+     [
+      "参观",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "housework",
+  "zh": "家务",
+  "syllables": [
+   "house",
+   "work"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I help Mum with housework.",
+    "zh": "我帮妈妈做家务。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "妈妈",
+      2
+     ],
+     [
+      "家务",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Sharing the housework makes everyone in the family happier.",
+    "zh": "分担家务让家里的每个人都更快乐。",
+    "g": 2,
+    "cz": [
+     [
+      "分担",
+      0
+     ],
+     [
+      "家务",
+      2
+     ],
+     [
+      "家里",
+      7
+     ],
+     [
+      "快乐",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "At weekends the whole family does the housework together and finishes quickly.",
+    "zh": "周末全家人一起做家务，很快就完成了。",
+    "g": 3,
+    "cz": [
+     [
+      "周末",
+      1
+     ],
+     [
+      "全家",
+      4
+     ],
+     [
+      "一起",
+      8
+     ],
+     [
+      "家务",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "however",
+  "zh": "然而；不过",
+  "syllables": [
+   "how",
+   "ev",
+   "er"
+  ],
+  "tones": [
+   2,
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "However, we kept trying.",
+    "zh": "然而，我们继续尝试。",
+    "g": 1,
+    "cz": [
+     [
+      "然而",
+      0
+     ],
+     [
+      "我们",
+      1
+     ],
+     [
+      "继续",
+      2
+     ],
+     [
+      "尝试",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "However, she smiled and kept on singing.",
+    "zh": "然而，她微笑着继续唱歌。",
+    "g": 2,
+    "cz": [
+     [
+      "然而",
+      0
+     ],
+     [
+      "微笑",
+      2
+     ],
+     [
+      "继续",
+      4
+     ],
+     [
+      "唱歌",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "However hard the driver tried, the old bus would not start again.",
+    "zh": "司机再怎么努力，那辆旧公共汽车也无法重新发动。",
+    "g": 3,
+    "cz": [
+     [
+      "司机",
+      3
+     ],
+     [
+      "再怎么",
+      0
+     ],
+     [
+      "努力",
+      4
+     ],
+     [
+      "公共汽车",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "humorous",
+  "zh": "幽默的",
+  "syllables": [
+   "hu",
+   "mor",
+   "ous"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Our teacher is very humorous.",
+    "zh": "我们的老师非常幽默。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "幽默",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "His humorous stories always make the whole class laugh.",
+    "zh": "他幽默的故事总能逗得全班大笑。",
+    "g": 2,
+    "cz": [
+     [
+      "幽默",
+      1
+     ],
+     [
+      "故事",
+      2
+     ],
+     [
+      "全班",
+      7
+     ],
+     [
+      "大笑",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The humorous guide kept every tourist smiling during the long climb up the mountain.",
+    "zh": "这位幽默的导游让每位游客在漫长的登山途中都面带微笑。",
+    "g": 3,
+    "cz": [
+     [
+      "幽默的",
+      1
+     ],
+     [
+      "导游",
+      2
+     ],
+     [
+      "游客",
+      5
+     ],
+     [
+      "登山",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "i",
+  "zh": "我",
+  "syllables": [
+   "i"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "I am a student.",
+    "zh": "我是一名学生。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "学生",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Every morning I walk to school with my sister.",
+    "zh": "每天早上我和妹妹步行去上学。",
+    "g": 2,
+    "cz": [
+     [
+      "早上",
+      1
+     ],
+     [
+      "我",
+      2
+     ],
+     [
+      "妹妹",
+      8
+     ],
+     [
+      "上学",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Because I practiced every single day, I finally passed the difficult piano exam.",
+    "zh": "因为我每天坚持练习，我终于通过了困难的钢琴考试。",
+    "g": 3,
+    "cz": [
+     [
+      "我",
+      1
+     ],
+     [
+      "练习",
+      2
+     ],
+     [
+      "通过",
+      8
+     ],
+     [
+      "钢琴",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "illness",
+  "zh": "疾病",
+  "syllables": [
+   "ill",
+   "ness"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "His illness was not serious.",
+    "zh": "他的疾病不严重。",
+    "g": 1,
+    "cz": [
+     [
+      "疾病",
+      1
+     ],
+     [
+      "严重",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Rest and warm water help fight illness.",
+    "zh": "休息和温水有助于对抗疾病。",
+    "g": 2,
+    "cz": [
+     [
+      "休息",
+      0
+     ],
+     [
+      "温水",
+      2
+     ],
+     [
+      "对抗",
+      5
+     ],
+     [
+      "疾病",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Thanks to the doctor's careful treatment, grandpa recovered from his long illness last month.",
+    "zh": "多亏了医生细心的治疗，爷爷上个月从长期的疾病中康复了。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      3
+     ],
+     [
+      "治疗",
+      5
+     ],
+     [
+      "爷爷",
+      6
+     ],
+     [
+      "疾病",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "impossible",
+  "zh": "不可能的",
+  "syllables": [
+   "im",
+   "pos",
+   "si",
+   "ble"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "It seemed impossible at first.",
+    "zh": "起初这似乎不可能。",
+    "g": 1,
+    "cz": [
+     [
+      "起初",
+      3
+     ],
+     [
+      "不可能",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Climbing that tall tree seemed impossible for the cat.",
+    "zh": "爬上那棵高树对猫来说似乎不可能。",
+    "g": 2,
+    "cz": [
+     [
+      "爬上",
+      0
+     ],
+     [
+      "高树",
+      3
+     ],
+     [
+      "猫",
+      8
+     ],
+     [
+      "不可能",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "With enough practice and patience, what once seemed impossible slowly becomes possible.",
+    "zh": "有了足够的练习和耐心，曾经看似不可能的事慢慢变成可能。",
+    "g": 3,
+    "cz": [
+     [
+      "练习",
+      2
+     ],
+     [
+      "耐心",
+      4
+     ],
+     [
+      "不可能",
+      8
+     ],
+     [
+      "可能",
+      11
+     ]
+    ]
+   }
+  ]
+ }
+]

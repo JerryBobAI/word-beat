@@ -1,0 +1,57 @@
+[
+ {"word": "weekday", "zh": "工作日", "syllables": ["week","day"], "tones": [3,2], "lv": 4, "pos": "n", "sents": [
+  {"t": "Today is a weekday.", "zh": "今天是工作日。", "g": 1, "cz": [["今天",0],["工作日",3]]},
+  {"t": "We go to school on weekdays.", "zh": "我们工作日上学。", "g": 2, "cz": [["我们",0],["工作日",5],["上学",3]]},
+  {"t": "The library is quiet on a weekday morning, so I love reading there.", "zh": "工作日的早晨图书馆很安静，所以我喜欢在那里读书。", "g": 3, "cz": [["工作日",6],["图书馆",1],["安静",3],["读书",10]]}
+ ]},
+ {"word": "weigh", "zh": "称重；重达", "syllables": ["weigh"], "tones": [4], "lv": 4, "pos": "v", "sents": [
+  {"t": "Let me weigh it.", "zh": "让我称一下它。", "g": 1, "cz": [["让我",0],["称",2],["它",3]]},
+  {"t": "The baby weighs six kilograms now.", "zh": "宝宝现在重达六公斤。", "g": 2, "cz": [["宝宝",1],["重达",2],["六公斤",3]]},
+  {"t": "The farmer weighs the biggest pumpkin before the autumn festival every year.", "zh": "每年秋天节日前，农民都会称一称最大的南瓜。", "g": 3, "cz": [["秋天节日",8],["农民",1],["称",2],["南瓜",5]]}
+ ]},
+ {"word": "western", "zh": "西方的", "syllables": ["west","ern"], "tones": [2,4], "lv": 4, "pos": "adj", "sents": [
+  {"t": "I like western food.", "zh": "我喜欢西方食物。", "g": 1, "cz": [["我喜欢",0],["西方",2],["食物",3]]},
+  {"t": "This western town looks very old.", "zh": "这座西部小镇看起来很古老。", "g": 2, "cz": [["西部小镇",1],["看起来",3],["古老",5]]},
+  {"t": "In many western countries, families often gather together for a big meal at Christmas.", "zh": "在许多西方国家，家人常在圣诞节聚在一起吃大餐。", "g": 3, "cz": [["西方国家",2],["家人",4],["圣诞节",13],["大餐",10]]}
+ ]},
+ {"word": "whale", "zh": "鲸", "syllables": ["whale"], "tones": [3], "lv": 4, "pos": "n", "sents": [
+  {"t": "A whale is huge.", "zh": "鲸很大。", "g": 1, "cz": [["鲸",1],["很大",3]]},
+  {"t": "The blue whale eats small fish.", "zh": "蓝鲸吃小鱼。", "g": 2, "cz": [["蓝鲸",2],["吃",3],["小鱼",4]]},
+  {"t": "We watched a huge whale jump out of the sea during our summer trip.", "zh": "夏天旅行时，我们看到一头巨大的鲸跃出海面。", "g": 3, "cz": [["夏天旅行",12],["看到",1],["巨大的",3],["鲸",4],["海",9]]}
+ ]},
+ {"word": "whatever", "zh": "无论什么", "syllables": ["what","ev","er"], "tones": [2,5,3], "lv": 4, "pos": "pron", "sents": [
+  {"t": "Take whatever you like.", "zh": "无论什么都可以拿。", "g": 1, "cz": [["无论什么",1],["拿",0]]},
+  {"t": "You can eat whatever you want here.", "zh": "在这里你可以吃无论什么想吃的东西。", "g": 2, "cz": [["你",0],["吃",2],["无论什么",3]]},
+  {"t": "Whatever happens tomorrow, our family will always stay together and help each other.", "zh": "无论明天发生什么，我们一家人都会永远在一起互相帮助。", "g": 3, "cz": [["无论",0],["发生什么",1],["一家人",4],["互相帮助",10]]}
+ ]},
+ {"word": "wheat", "zh": "小麦", "syllables": ["wheat"], "tones": [5], "lv": 4, "pos": "n", "sents": [
+  {"t": "The wheat is gold.", "zh": "小麦是金色的。", "g": 1, "cz": [["小麦",1],["金色",3]]},
+  {"t": "Farmers grow wheat in this big field.", "zh": "农民在这块大田里种小麦。", "g": 2, "cz": [["农民",0],["大田",6],["种",1],["小麦",2]]},
+  {"t": "The golden wheat fields look beautiful when the autumn wind blows softly across them.", "zh": "当秋风吹过时，金黄的麦田看起来非常美丽。", "g": 3, "cz": [["秋风吹过",10],["金黄的",1],["麦田",2],["美丽",5]]}
+ ]},
+ {"word": "whenever", "zh": "无论何时", "syllables": ["when","ev","er"], "tones": [2,5,3], "lv": 4, "pos": "conj", "sents": [
+  {"t": "Come whenever you like.", "zh": "无论何时你想来就来。", "g": 1, "cz": [["无论何时",1],["来",0]]},
+  {"t": "I feel happy whenever I see you.", "zh": "无论何时我看到你都很开心。", "g": 2, "cz": [["无论何时",3],["看到",5],["开心",2]]},
+  {"t": "Whenever my grandmother visits us, she always brings delicious cookies from her little town.", "zh": "无论何时奶奶来看我们，她总会从小镇带来美味的饼干。", "g": 3, "cz": [["无论何时",0],["奶奶",2],["小镇",12],["饼干",9]]}
+ ]},
+ {"word": "whom", "zh": "谁", "syllables": ["whom"], "tones": [4], "lv": 4, "pos": "pron", "sents": [
+  {"t": "Whom did you meet?", "zh": "你见到谁了？", "g": 1, "cz": [["你",1],["见到",2],["谁",0]]},
+  {"t": "To whom did you give the book?", "zh": "你把书给了谁？", "g": 2, "cz": [["你",3],["书",6],["谁",1]]},
+  {"t": "The new student, whom everyone likes, comes from a beautiful town.", "zh": "大家都喜欢的那个新学生来自一个美丽的小镇。", "g": 3, "cz": [["喜欢的那个",3],["新学生",1],["小镇",10]]}
+ ]},
+ {"word": "wine", "zh": "葡萄酒", "syllables": ["wine"], "tones": [3], "lv": 4, "pos": "n", "sents": [
+  {"t": "This is grape wine.", "zh": "这是葡萄酒。", "g": 1, "cz": [["这是",0],["葡萄酒",3]]},
+  {"t": "Dad makes sweet wine from fresh grapes.", "zh": "爸爸用新鲜葡萄酿甜葡萄酒。", "g": 2, "cz": [["爸爸",0],["葡萄",6],["甜葡萄酒",3]]},
+  {"t": "The village is famous for its sweet wine, which visitors often taste every autumn.", "zh": "这个村庄以甜葡萄酒闻名，游客们常在每年秋天来品尝。", "g": 3, "cz": [["村庄",1],["葡萄酒",7],["游客",9],["秋天",13]]}
+ ]},
+ {"word": "winner", "zh": "获胜者", "syllables": ["win","ner"], "tones": [2,4], "lv": 4, "pos": "n", "sents": [
+  {"t": "She is the winner.", "zh": "她是获胜者。", "g": 1, "cz": [["她",0],["获胜者",3]]},
+  {"t": "The winner gets a gold medal.", "zh": "获胜者得到一枚金牌。", "g": 2, "cz": [["获胜者",1],["金牌",4]]},
+  {"t": "After the long race, the young winner thanked her coach and her friends.", "zh": "长跑结束后，年轻的获胜者感谢了教练和她的朋友们。", "g": 3, "cz": [["长跑",1],["获胜者",6],["教练",8],["朋友",12]]}
+ ]},
+ {"word": "wise", "zh": "明智的", "syllables": ["wise"], "tones": [3], "lv": 4, "pos": "adj", "sents": [
+  {"t": "My grandpa is wise.", "zh": "我爷爷很明智。", "g": 1, "cz": [["爷爷",1],["明智",3]]},
+  {"t": "That was a very wise choice.", "zh": "那是个非常明智的选择。", "g": 2, "cz": [["明智",4],["选择",5]]},
+  {"t": "The wise old teacher always knows how to help students solve their problems calmly.", "zh": "那位明智的老教师总是知道如何帮助学生冷静地解决问题。", "g": 3, "cz": [["明智",1],["教师",3],["帮助",8],["问题",12]]}
+ ]}
+]
