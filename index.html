@@ -2739,8 +2739,8 @@ if (!/^\s*file:/i.test(location.href)) fetch(location.href, { method: 'HEAD' }).
 }).catch(function () {});
 function drawSettingsPanel() {
   var b = panelBox(), m = b.m;
-  cx.fillStyle = 'rgba(8,10,22,0.72)'; cx.fillRect(0, 0, W, H);
-  cx.fillStyle = 'rgba(30,32,56,0.96)';
+  cx.fillStyle = 'rgba(8,10,22,0.86)'; cx.fillRect(0, 0, W, H);   // the start screen's giant watermark bled through 0.72 and read as clutter behind the card (user screenshot, 2026-12-07)
+  cx.fillStyle = 'rgba(30,32,56,0.98)';
   roundRect(b.x, b.y, b.w, b.h, 22); cx.fill();
   cx.strokeStyle = 'rgba(255,255,255,0.18)'; cx.lineWidth = 2;
   roundRect(b.x, b.y, b.w, b.h, 22); cx.stroke();
