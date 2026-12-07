@@ -2415,8 +2415,10 @@ function drawWordIcon(name, x, y, s, col, lw) { // centered at x,y; 24x24 units 
       thirteen: '13', fourteen: '14', fifteen: '15', sixteen: '16', seventeen: '17',
       eighteen: '18', nineteen: '19', twenty: '20',
       first: '1st', second: '2nd', third: '3rd', fourth: '4th', fifth: '5th',
-      twelfth: '12th', twentieth: '20th', thirtieth: '30th' };
-    var COLS = { red: '#ff6b6b', blue: '#4d96ff', green: '#3ecf8e', yellow: '#ffe14d', black: '#222228', white: '#f5f5f5', pink: '#ff9ecb', orange: '#ffa94d', brown: '#a97c50' };
+      sixth: '6th', seventh: '7th', eighth: '8th', ninth: '9th', tenth: '10th',
+      twelfth: '12th', twentieth: '20th', thirtieth: '30th',
+      fifty: '50', sixty: '60', seventy: '70', ninety: '90', quarter: '1/4', twice: '×2' };
+    var COLS = { red: '#ff6b6b', blue: '#4d96ff', green: '#3ecf8e', yellow: '#ffe14d', black: '#222228', white: '#f5f5f5', pink: '#ff9ecb', orange: '#ffa94d', brown: '#a97c50', purple: '#9b59d0', golden: '#f0c040' };
     if (COLS[name]) {                        // color words: the icon IS the color itself
       cx.fillStyle = COLS[name];
       cx.globalAlpha = 0.9;
