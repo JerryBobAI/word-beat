@@ -548,7 +548,9 @@ var ACH = { unlocked: {}, defuseTotal: 0, words: {}, games: 0, best: 0, total: 0
 var runRecFlag = null, runRecPrev = 0;                 // this run vs the lifetime best: 'new' broke it, 'first' is the maiden run — the result card reads these
 try {                                                   // only known shapes merge back; stale or foreign payloads can't poison it
   var achSaved = JSON.parse(localStorage.getItem('wb-achievements') || 'null');
-  if (achSaved) { ACH.unlocked = achSaved.unlocked || {}; ACH.defuseTotal = achSaved.defuseTotal | 0; ACH.words = achSaved.words || {}; ACH.games = achSaved.games | 0; ACH.hist = Array.isArray(achSaved.hist) ? achSaved.hist : []; }
+  if (achSaved) { ACH.unlocked = achSaved.unlocked || {}; ACH.defuseTotal = achSaved.defuseTotal | 0; ACH.words = achSaved.words || {}; ACH.games = achSaved.games | 0; ACH.best = achSaved.best | 0; ACH.total = achSaved.total | 0; ACH.hist = Array.isArray(achSaved.hist) ? achSaved.hist : [];
+    for (var ah = 0; ah < ACH.hist.length; ah++) if ((ACH.hist[ah].sc | 0) > ACH.best) ACH.best = ACH.hist[ah].sc | 0;   // heal: saves written before best/total joined the merge lost them on every reload — rebuild best from the run history (user catch 2026-12-07)
+  }
 } catch (e) {}
 function saveAch() { try { localStorage.setItem('wb-achievements', JSON.stringify(ACH)); } catch (e) {} }
 var BADGES = [                                          // v1 wall: five badges — the first lands within a sitting, that's the hook
@@ -825,9 +827,9 @@ function nextWord() {
     state = 'result'; resultAt = now(); uiSnd('finish');
     ACH.games++;
     ACH.total += score;                                  // lifetime scoreboard — every run's points keep accruing (pov-ride-world borrow, user call 2026-12-07)
-    runRecFlag = score <= 0 ? null : !ACH.best ? 'first' : score > ACH.best ? 'new' : null;
+    runRecFlag = score <= 0 ? null : score > ACH.best ? (ACH.best ? 'new' : 'first') : null;
     runRecPrev = ACH.best || 0;                          // captured BEFORE the best moves — the result card shows what the record was
-    if (runRecFlag === 'new') ACH.best = score;
+    if (runRecFlag) ACH.best = score;                    // 'first' writes best too — gated on 'new' a zero best re-flagged every run 'first' and the record never moved (user catch 2026-12-07)
     ACH.hist.unshift({ ts: Date.now(), sc: score, mc: maxCombo, pf: perfectN, gd: goodN, ms: missN, df: runDefuses, g: ACH.games, dl: settings.difficulty, rec: runRecFlag, pv: runRecPrev });   // the run's full snapshot — the history tab replays it verbatim (user call, 2026-12-07)
     if (ACH.hist.length > 20) ACH.hist.length = 20;      // newest 20 stay; older runs age out like pov-ride-world's cap-30 log
     saveAch();
@@ -3664,7 +3666,7 @@ function drawResult() {
   cx.strokeStyle = 'rgba(255,255,255,0.5)'; cx.lineWidth = 2; roundRect(replayPill.x, replayPill.y, pw, ph, 23); cx.stroke();
   cx.fillStyle = '#e8e8f0'; cx.font = '600 ' + pillFs + 'px ' + FONT;
   cx.fillText('再玩一局', replayPill.x + pw / 2 + (pillIc ? 11 : 0), rCy);
-  if (pillIc) drawPauseIcon(replayPill.x + pw / 2 - 40, rCy - 1, 9, t, false);
+  if (pillIc) drawPauseIcon(replayPill.x + pw / 2 - 40, rCy - 1, 9, t, true);   // isPaused=true borrows the ▶ branch — replay reads as play-again; the running-state ⏸ bars were wrong here (user catch 2026-12-07)
   cx.restore();
   cx.save();                                                    // save pill: teal like the defuse relief — the relief of a finished run
   cx.fillStyle = 'rgba(78,205,196,' + (0.16 + 0.1 * a) + ')';
