@@ -890,7 +890,7 @@ function judge(lane) {
     var byy = H * best.bombY;
     boomFlashAt = t; boom(); bgShake = 12;             // only the backdrop jolts — notes, lanes and HUD stay put
     defuseSnd();                                       // the rising clicks of relief
-    score += 25;                                       // defuse bonus; the note itself is still pending
+    score += 2;                                        // defuse bonus, word-first scale; the note itself is still pending
     runDefuses++; ACH.defuseTotal++;                   // lifetime mine count feeds the badge wall
     if (!ACH.unlocked.mines && ACH.defuseTotal >= 10) unlockBadge('mines'); else saveAch();
     floats.push({ txt: 'DEFUSED!', x: laneX(lane), y: byy - 46, t: t, col: '#4ecdc4', life: 1 });
@@ -909,7 +909,7 @@ function judge(lane) {
   best.judged = perf ? 'perfect' : 'good';
   combo++; maxCombo = Math.max(maxCombo, combo);
   if (combo >= 20) unlockBadge('combo');
-  if (perf) { perfectN++; score += 100 + combo * 5; } else { goodN++; score += 50 + combo * 2; }
+  if (perf) { perfectN++; score += 2; } else { goodN++; score += 1; }   // small, predictable numbers — a kid can guess the next note's worth (user call 2026-12-07, word-first scoring); combo now shows without paying into the score
   var curW = WORDS[wordIx];
   say(syllSay(best.s, curW && curW.word), 1);   // hit sound: the chunk as it sounds INSIDE the word, never the isolated spelling
   pianoNote(PENTA[best.tone], actx.currentTime, 1); // the word's own motif — every word sounds different
@@ -1621,8 +1621,10 @@ function update() {
     wordDone = true;
     wordMissed = notes.some(function (nn) { return nn.judged === 'miss'; });   // cached for nextWord()'s review bookkeeping
     chartFadeAt = wordMissed ? -1 : t;   // clean chart fades home; a miss keeps the colours
-    score += 300;
-    floats.push({ txt: '+300', x: W / 2, y: H * 0.45 - 64, t: t, col: '#ffe14d', life: 2.4, fs: 26, coin: true });   // payoff group starts below the title block — 0.35 put the coin on the subtitle (user call, 2026-12-06)
+    var hadGood = notes.some(function (nn) { return nn.judged === 'good'; });   // word-first scoring: the word itself is the coin — 10 clean / 7 wobbled / 3 scraped through (user call 2026-12-07)
+    var wordPts = wordMissed ? 3 : hadGood ? 7 : 10;
+    score += wordPts;
+    floats.push({ txt: '+' + wordPts, x: W / 2, y: H * 0.45 - 64, t: t, col: '#ffe14d', life: 2.4, fs: 26, coin: true });   // payoff group starts below the title block — 0.35 put the coin on the subtitle (user call, 2026-12-06)
     if (phase === 'word') {
       var wd = WORDS[wordIx];
       wordChord(wd.tones);                 // the word's own motif as payoff
@@ -2798,8 +2800,8 @@ function drawScoreTab(b, m) {            // the run's trophies and the rules tha
   var y3 = y2 + s2 + 8;
   tabCaption('得分规则 · SCORING', y3 + 12);                           // each rule's verb keeps its lane colour from play
   var dim = 'rgba(255,255,255,0.62)';
-  drawSegLine([{ txt: 'PERFECT ', col: '#ffe14d' }, { txt: '+100+连击×5', col: dim }, { txt: '    GOOD ', col: '#4ecdc4' }, { txt: '+50+连击×2', col: dim }], y3 + 40, tight ? 12 : 14);
-  drawSegLine([{ txt: '拆雷 ', col: '#3dffc0' }, { txt: '+25', col: dim }, { txt: '    整词 ', col: '#ff5e9c' }, { txt: '+300', col: dim }, { txt: '    miss ', col: 'rgba(255,107,107,0.9)' }, { txt: '清零连击', col: dim }], y3 + 40 + (tight ? 22 : 27), tight ? 12 : 14);
+  drawSegLine([{ txt: 'PERFECT ', col: '#ffe14d' }, { txt: '+2', col: dim }, { txt: '    GOOD ', col: '#4ecdc4' }, { txt: '+1', col: dim }], y3 + 40, tight ? 12 : 14);
+  drawSegLine([{ txt: '拆雷 ', col: '#3dffc0' }, { txt: '+2', col: dim }, { txt: '    整词 ', col: '#ff5e9c' }, { txt: '全对+10/有好+7/漏+3', col: dim }, { txt: '    miss ', col: 'rgba(255,107,107,0.9)' }, { txt: '清零连击', col: dim }], y3 + 40 + (tight ? 22 : 27), tight ? 12 : 14);
 }
 function drawToggle(xRight, cy, on, dim) {
   var w2 = 56, h2 = 30, x0 = xRight - w2, y0 = cy - h2 / 2;
@@ -3626,7 +3628,7 @@ if (SHOT) {
     wordStart = 1.2; wordEndAt = 99; combo = 3; score = 620;
   }
   else if (/[?&]shot=9/.test(location.search)) {   // result card staging: a finished run, two fresh badges, 97/100 learned
-    state = 'result'; wordIx = 25; score = 5867; maxCombo = 23; perfectN = 18; goodN = 5; missN = 2; runDefuses = 4; ACH.games = 12;
+    state = 'result'; wordIx = 25; score = 522; maxCombo = 23; perfectN = 18; goodN = 5; missN = 2; runDefuses = 4; ACH.games = 12;
     for (var wi9 = 0; wi9 < 97; wi9++) ACH.words['w' + wi9] = 1;
     ACH.unlocked = { clean: 1, combo: 1, mines: 1, tier: 1 };
     newBadges = ['combo', 'mines'];
@@ -3666,7 +3668,7 @@ if (SHOT) {
     notes = [{ s: 'ba', t: 3.57, lane: 1, done: false, judged: null }];
     rings.push({ x: W / 2, y: H * 0.45, t: 2.15, rainbow: true });
     floats.push({ txt: 'banana', x: W / 2, y: H * 0.45, t: 2.15, col: '#fff', big: true, life: 2.6 });
-    floats.push({ txt: '+300', x: W / 2, y: H * 0.45 - 64, t: 2.15, col: '#ffe14d', life: 2.4, fs: 26, coin: true });
+    floats.push({ txt: '+10', x: W / 2, y: H * 0.45 - 64, t: 2.15, col: '#ffe14d', life: 2.4, fs: 26, coin: true });
   }
   else if (/[?&]shot=14/.test(location.search)) {   // hero-out staging: the finished sentence gliding out as the next word's title lands
     state = 'play'; wordIx = 2; wordStart = 1.2; wordEndAt = 99;
@@ -3690,7 +3692,7 @@ if (SHOT) {
   }
   else if (/[?&]shot=2/.test(location.search)) {   // result-screen staging: full card book
     state = 'result'; wordIx = WORDS.length;
-    perfectN = 28; goodN = 9; missN = 2; maxCombo = 12; score = 4850;
+    perfectN = 28; goodN = 9; missN = 2; maxCombo = 12; score = 386;
   } else {
   state = 'play'; wordIx = 0;
   notes = [
