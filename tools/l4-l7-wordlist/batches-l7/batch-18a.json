@@ -1,0 +1,1909 @@
+[
+  {
+    "word": "linear",
+    "zh": "直线的",
+    "syllables": [
+      "lin",
+      "e",
+      "ar"
+    ],
+    "tones": [
+      2,
+      4,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Draw a linear line here.",
+        "zh": "在这里画一条直线。",
+        "g": 1,
+        "cz": [
+          [
+            "直线",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The graph shows a linear growth pattern.",
+        "zh": "图表显示线性的增长模式。",
+        "g": 2,
+        "cz": [
+          [
+            "图表",
+            1
+          ],
+          [
+            "线性",
+            4
+          ],
+          [
+            "增长",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The machine moves in a linear path from the start to the end.",
+        "zh": "机器沿一条直线从起点移动到终点。",
+        "g": 3,
+        "cz": [
+          [
+            "机器",
+            1
+          ],
+          [
+            "直线",
+            5
+          ],
+          [
+            "起点",
+            9
+          ],
+          [
+            "终点",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "linger",
+    "zh": "逗留",
+    "syllables": [
+      "lin",
+      "ger"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Don't linger in the hallway.",
+        "zh": "别在走廊逗留。",
+        "g": 1,
+        "cz": [
+          [
+            "走廊",
+            4
+          ],
+          [
+            "逗留",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The smell of fresh bread lingers in the kitchen.",
+        "zh": "新鲜面包的香味逗留在厨房里。",
+        "g": 2,
+        "cz": [
+          [
+            "面包",
+            4
+          ],
+          [
+            "香味",
+            1
+          ],
+          [
+            "逗留",
+            5
+          ],
+          [
+            "厨房",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The sweet melody lingered in the hall long after the concert ended.",
+        "zh": "甜美旋律在音乐会结束后仍逗留在厅中很久。",
+        "g": 3,
+        "cz": [
+          [
+            "旋律",
+            2
+          ],
+          [
+            "音乐会",
+            10
+          ],
+          [
+            "逗留",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "linguistic",
+    "zh": "语言的",
+    "syllables": [
+      "lin",
+      "guis",
+      "tic"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "She studies linguistic patterns.",
+        "zh": "她研究语言模式。",
+        "g": 1,
+        "cz": [
+          [
+            "语言",
+            2
+          ],
+          [
+            "模式",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Children learn linguistic skills by listening every day.",
+        "zh": "孩子们每天通过聆听学习语言技能。",
+        "g": 2,
+        "cz": [
+          [
+            "孩子",
+            0
+          ],
+          [
+            "语言",
+            2
+          ],
+          [
+            "技能",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The professor explained how linguistic differences between regions change the way people speak.",
+        "zh": "教授解释了地区间的语言差异如何改变人们的说话方式。",
+        "g": 3,
+        "cz": [
+          [
+            "教授",
+            1
+          ],
+          [
+            "地区",
+            7
+          ],
+          [
+            "语言",
+            4
+          ],
+          [
+            "差异",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "lining",
+    "zh": "衬里",
+    "syllables": [
+      "lin",
+      "ing"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The coat has a soft lining.",
+        "zh": "这件外套有柔软衬里。",
+        "g": 1,
+        "cz": [
+          [
+            "外套",
+            1
+          ],
+          [
+            "柔软衬里",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "My grandma sewed a warm lining into my jacket.",
+        "zh": "奶奶给我的夹克缝了温暖衬里。",
+        "g": 2,
+        "cz": [
+          [
+            "奶奶",
+            1
+          ],
+          [
+            "夹克",
+            8
+          ],
+          [
+            "温暖衬里",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The tailor replaced the torn lining so the old coat feels smooth again.",
+        "zh": "裁缝更换了破旧衬里，让旧外套重新变得光滑。",
+        "g": 3,
+        "cz": [
+          [
+            "裁缝",
+            1
+          ],
+          [
+            "衬里",
+            5
+          ],
+          [
+            "旧外套",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "literacy",
+    "zh": "读写能力",
+    "syllables": [
+      "lit",
+      "er",
+      "a",
+      "cy"
+    ],
+    "tones": [
+      2,
+      1,
+      3,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Reading books builds literacy.",
+        "zh": "读书培养读写能力。",
+        "g": 1,
+        "cz": [
+          [
+            "读书",
+            0
+          ],
+          [
+            "读写能力",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The new school program improves literacy in young children.",
+        "zh": "新的学校课程提高幼儿的读写能力。",
+        "g": 2,
+        "cz": [
+          [
+            "学校",
+            2
+          ],
+          [
+            "课程",
+            3
+          ],
+          [
+            "幼儿",
+            8
+          ],
+          [
+            "读写能力",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Teachers say strong literacy skills open doors to every other subject at school.",
+        "zh": "老师们说扎实的读写能力为学校里其他每门学科打开大门。",
+        "g": 3,
+        "cz": [
+          [
+            "老师",
+            0
+          ],
+          [
+            "读写能力",
+            3
+          ],
+          [
+            "学校",
+            12
+          ],
+          [
+            "学科",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "literal",
+    "zh": "字面的",
+    "syllables": [
+      "lit",
+      "er",
+      "al"
+    ],
+    "tones": [
+      2,
+      1,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Use the literal meaning here.",
+        "zh": "这里用字面意思。",
+        "g": 1,
+        "cz": [
+          [
+            "这里",
+            4
+          ],
+          [
+            "字面",
+            2
+          ],
+          [
+            "意思",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "His literal translation missed the joke completely.",
+        "zh": "他的字面翻译完全错过了笑点。",
+        "g": 2,
+        "cz": [
+          [
+            "字面",
+            1
+          ],
+          [
+            "翻译",
+            2
+          ],
+          [
+            "笑点",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "A literal reading gives one clear picture, but symbols invite deeper thought.",
+        "zh": "字面解读给出清晰的画面，而象征引人深思。",
+        "g": 3,
+        "cz": [
+          [
+            "字面",
+            1
+          ],
+          [
+            "画面",
+            6
+          ],
+          [
+            "象征",
+            8
+          ],
+          [
+            "深思",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "literally",
+    "zh": "字面上",
+    "syllables": [
+      "lit",
+      "er",
+      "al",
+      "ly"
+    ],
+    "tones": [
+      2,
+      1,
+      3,
+      1
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The word means literally that.",
+        "zh": "这个词字面上就是那个意思。",
+        "g": 1,
+        "cz": [
+          [
+            "词",
+            1
+          ],
+          [
+            "字面上",
+            3
+          ],
+          [
+            "那个",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The streets were literally covered in deep snow.",
+        "zh": "街道字面上被厚厚的积雪覆盖。",
+        "g": 2,
+        "cz": [
+          [
+            "街道",
+            1
+          ],
+          [
+            "字面上",
+            3
+          ],
+          [
+            "积雪",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The old bridge literally shakes when a heavy truck rumbles across its wooden deck.",
+        "zh": "旧桥字面上会在重型卡车隆隆驶过木桥面时晃动。",
+        "g": 3,
+        "cz": [
+          [
+            "旧桥",
+            2
+          ],
+          [
+            "字面上",
+            3
+          ],
+          [
+            "卡车",
+            8
+          ],
+          [
+            "桥面",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "lobby",
+    "zh": "大堂",
+    "syllables": [
+      "lob",
+      "by"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "We wait in the lobby.",
+        "zh": "我们在大堂等候。",
+        "g": 1,
+        "cz": [
+          [
+            "大堂",
+            4
+          ],
+          [
+            "等候",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "Guests rest on soft sofas in the hotel lobby.",
+        "zh": "客人们在酒店大堂的软沙发上休息。",
+        "g": 2,
+        "cz": [
+          [
+            "客人",
+            0
+          ],
+          [
+            "大堂",
+            8
+          ],
+          [
+            "沙发",
+            4
+          ],
+          [
+            "休息",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "Many visitors filled the bright marble lobby while the guide checked the tickets.",
+        "zh": "许多游客挤满了明亮的大理石大堂，导游核对门票。",
+        "g": 3,
+        "cz": [
+          [
+            "游客",
+            1
+          ],
+          [
+            "大堂",
+            6
+          ],
+          [
+            "门票",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "locality",
+    "zh": "地区",
+    "syllables": [
+      "lo",
+      "cal",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      3,
+      2,
+      1,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Our locality has two parks.",
+        "zh": "我们地区有两个公园。",
+        "g": 1,
+        "cz": [
+          [
+            "地区",
+            1
+          ],
+          [
+            "公园",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "This quiet locality is famous for its tasty fruit.",
+        "zh": "这个安静的地区以美味的水果闻名。",
+        "g": 2,
+        "cz": [
+          [
+            "地区",
+            2
+          ],
+          [
+            "水果",
+            8
+          ],
+          [
+            "闻名",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Every locality celebrates the harvest festival, yet each village adds its own music.",
+        "zh": "每个地区都庆祝丰收节，但每个村庄都加入自己的音乐。",
+        "g": 3,
+        "cz": [
+          [
+            "地区",
+            1
+          ],
+          [
+            "丰收节",
+            5
+          ],
+          [
+            "村庄",
+            8
+          ],
+          [
+            "音乐",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "lodging",
+    "zh": "住宿",
+    "syllables": [
+      "lodg",
+      "ing"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The inn offers cheap lodging.",
+        "zh": "这家旅店提供便宜住宿。",
+        "g": 1,
+        "cz": [
+          [
+            "旅店",
+            1
+          ],
+          [
+            "住宿",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Travelers look for clean lodging near the station.",
+        "zh": "旅行者寻找车站附近的干净住宿。",
+        "g": 2,
+        "cz": [
+          [
+            "旅行者",
+            0
+          ],
+          [
+            "车站",
+            7
+          ],
+          [
+            "住宿",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The mountain hut provides simple lodging for hikers who climb for two days.",
+        "zh": "山间小屋为徒步两天的人们提供简单住宿。",
+        "g": 3,
+        "cz": [
+          [
+            "山间小屋",
+            2
+          ],
+          [
+            "徒步",
+            7
+          ],
+          [
+            "住宿",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "lofty",
+    "zh": "崇高的",
+    "syllables": [
+      "lof",
+      "ty"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "He has lofty goals.",
+        "zh": "他有崇高的目标。",
+        "g": 1,
+        "cz": [
+          [
+            "崇高",
+            2
+          ],
+          [
+            "目标",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The lofty tower watches over the whole town.",
+        "zh": "高耸的塔俯瞰整座城镇。",
+        "g": 2,
+        "cz": [
+          [
+            "高耸",
+            1
+          ],
+          [
+            "塔",
+            2
+          ],
+          [
+            "城镇",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "She set a lofty goal and trained every morning until she ran faster.",
+        "zh": "她定下崇高的目标，每天早晨训练直到跑得更快。",
+        "g": 3,
+        "cz": [
+          [
+            "崇高",
+            3
+          ],
+          [
+            "目标",
+            4
+          ],
+          [
+            "训练",
+            6
+          ],
+          [
+            "更快",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "logistics",
+    "zh": "物流",
+    "syllables": [
+      "lo",
+      "gis",
+      "tics"
+    ],
+    "tones": [
+      3,
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Logistics moves goods fast.",
+        "zh": "物流快速运送货物。",
+        "g": 1,
+        "cz": [
+          [
+            "物流",
+            0
+          ],
+          [
+            "快速",
+            3
+          ],
+          [
+            "货物",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Good logistics keeps every store stocked with fresh milk.",
+        "zh": "良好的物流让每家商店摆满新鲜牛奶。",
+        "g": 2,
+        "cz": [
+          [
+            "物流",
+            1
+          ],
+          [
+            "商店",
+            4
+          ],
+          [
+            "牛奶",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "Heavy snow slowed the logistics network, so packages reached cities two days late.",
+        "zh": "大雪拖慢了物流网络，包裹晚两天到达城市。",
+        "g": 3,
+        "cz": [
+          [
+            "大雪",
+            0
+          ],
+          [
+            "物流",
+            4
+          ],
+          [
+            "包裹",
+            7
+          ],
+          [
+            "晚",
+            12
+          ],
+          [
+            "城市",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "longevity",
+    "zh": "长寿",
+    "syllables": [
+      "lon",
+      "gev",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Good habits bring longevity.",
+        "zh": "好习惯带来长寿。",
+        "g": 1,
+        "cz": [
+          [
+            "习惯",
+            1
+          ],
+          [
+            "长寿",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Scientists study why some people enjoy great longevity.",
+        "zh": "科学家研究为什么有些人享有长寿。",
+        "g": 2,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "研究",
+            1
+          ],
+          [
+            "长寿",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Doctors believe a balanced diet and daily walking both add years of healthy longevity.",
+        "zh": "医生相信均衡饮食和每天步行都能增添健康的长寿岁月。",
+        "g": 3,
+        "cz": [
+          [
+            "医生",
+            0
+          ],
+          [
+            "饮食",
+            4
+          ],
+          [
+            "步行",
+            7
+          ],
+          [
+            "长寿",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "longing",
+    "zh": "渴望",
+    "syllables": [
+      "long",
+      "ing"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "She felt a deep longing.",
+        "zh": "她感到深深的渴望。",
+        "g": 1,
+        "cz": [
+          [
+            "她",
+            0
+          ],
+          [
+            "渴望",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "His eyes were full of longing for home.",
+        "zh": "他的眼里满是对家的渴望。",
+        "g": 2,
+        "cz": [
+          [
+            "眼里",
+            1
+          ],
+          [
+            "家",
+            7
+          ],
+          [
+            "渴望",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The old song filled the room with longing for summers long ago.",
+        "zh": "古老的歌让房间充满对久远夏日的渴望。",
+        "g": 3,
+        "cz": [
+          [
+            "歌",
+            2
+          ],
+          [
+            "房间",
+            5
+          ],
+          [
+            "夏日",
+            9
+          ],
+          [
+            "渴望",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "longitude",
+    "zh": "经度",
+    "syllables": [
+      "lon",
+      "gi",
+      "tude"
+    ],
+    "tones": [
+      2,
+      1,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The map shows longitude lines.",
+        "zh": "地图显示经度线。",
+        "g": 1,
+        "cz": [
+          [
+            "地图",
+            1
+          ],
+          [
+            "经度",
+            3
+          ],
+          [
+            "线",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Sailors use longitude to find their way at sea.",
+        "zh": "水手用经度在海上找到方向。",
+        "g": 2,
+        "cz": [
+          [
+            "水手",
+            0
+          ],
+          [
+            "经度",
+            2
+          ],
+          [
+            "海上",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "Each degree of longitude shows how far east or west a place sits.",
+        "zh": "每度经度显示一个地方位于东西方向多远。",
+        "g": 3,
+        "cz": [
+          [
+            "经度",
+            3
+          ],
+          [
+            "地方",
+            11
+          ],
+          [
+            "东",
+            7
+          ],
+          [
+            "西",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "loosely",
+    "zh": "宽松地",
+    "syllables": [
+      "loose",
+      "ly"
+    ],
+    "tones": [
+      1,
+      5
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Tie it loosely, please.",
+        "zh": "请宽松地系它。",
+        "g": 1,
+        "cz": [
+          [
+            "请",
+            3
+          ],
+          [
+            "宽松地",
+            2
+          ],
+          [
+            "系",
+            0
+          ]
+        ]
+      },
+      {
+        "t": "The scarf hangs loosely around her neck.",
+        "zh": "围巾宽松地挂在她脖子上。",
+        "g": 2,
+        "cz": [
+          [
+            "围巾",
+            1
+          ],
+          [
+            "宽松地",
+            3
+          ],
+          [
+            "脖子",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The rope was tied loosely so the young horse could move its head freely.",
+        "zh": "绳子系得宽松，小马就能自由活动头部。",
+        "g": 3,
+        "cz": [
+          [
+            "绳子",
+            1
+          ],
+          [
+            "宽松",
+            4
+          ],
+          [
+            "小马",
+            8
+          ],
+          [
+            "头部",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "luminous",
+    "zh": "发光的",
+    "syllables": [
+      "lu",
+      "mi",
+      "nous"
+    ],
+    "tones": [
+      2,
+      1,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The clock has luminous hands.",
+        "zh": "时钟有发光的指针。",
+        "g": 1,
+        "cz": [
+          [
+            "发光",
+            3
+          ],
+          [
+            "指针",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Luminous paint glows softly in the dark room.",
+        "zh": "发光的油漆在黑暗房间里柔和地亮着。",
+        "g": 2,
+        "cz": [
+          [
+            "发光",
+            0
+          ],
+          [
+            "油漆",
+            1
+          ],
+          [
+            "黑暗",
+            6
+          ],
+          [
+            "亮",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Deep in the cave, tiny luminous worms lit the stone walls like green stars.",
+        "zh": "洞穴深处，微小的发光蠕虫像绿色星星照亮石壁。",
+        "g": 3,
+        "cz": [
+          [
+            "洞穴",
+            3
+          ],
+          [
+            "发光",
+            5
+          ],
+          [
+            "蠕虫",
+            6
+          ],
+          [
+            "星星",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "luncheon",
+    "zh": "午餐会",
+    "syllables": [
+      "lun",
+      "cheon"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The club hosts a luncheon.",
+        "zh": "俱乐部举办午餐会。",
+        "g": 1,
+        "cz": [
+          [
+            "俱乐部",
+            1
+          ],
+          [
+            "午餐会",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Grandma wore her best hat to the luncheon.",
+        "zh": "奶奶戴着最好的帽子去午餐会。",
+        "g": 2,
+        "cz": [
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "帽子",
+            4
+          ],
+          [
+            "午餐会",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The mayor thanked the volunteers during a warm luncheon in the town garden.",
+        "zh": "镇长在镇花园温暖的午餐会上感谢志愿者。",
+        "g": 3,
+        "cz": [
+          [
+            "镇长",
+            1
+          ],
+          [
+            "午餐会",
+            8
+          ],
+          [
+            "志愿者",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "luxurious",
+    "zh": "豪华的",
+    "syllables": [
+      "lu",
+      "xu",
+      "ri",
+      "ous"
+    ],
+    "tones": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "They stayed in a luxurious hotel.",
+        "zh": "他们住在豪华酒店。",
+        "g": 1,
+        "cz": [
+          [
+            "豪华",
+            4
+          ],
+          [
+            "酒店",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The luxurious car has soft seats and wide doors.",
+        "zh": "豪华汽车有柔软座椅和宽敞车门。",
+        "g": 2,
+        "cz": [
+          [
+            "豪华",
+            1
+          ],
+          [
+            "座椅",
+            5
+          ],
+          [
+            "车门",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The palace ballroom looked luxurious with golden lamps, red carpets, and fresh flowers everywhere.",
+        "zh": "宫殿舞厅处处金灯、红毯、鲜花，显得豪华。",
+        "g": 3,
+        "cz": [
+          [
+            "舞厅",
+            2
+          ],
+          [
+            "金灯",
+            7
+          ],
+          [
+            "红毯",
+            9
+          ],
+          [
+            "鲜花",
+            12
+          ],
+          [
+            "豪华",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "magician",
+    "zh": "魔术师",
+    "syllables": [
+      "ma",
+      "gi",
+      "cian"
+    ],
+    "tones": [
+      1,
+      2,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The magician shows a trick.",
+        "zh": "魔术师表演一个戏法。",
+        "g": 1,
+        "cz": [
+          [
+            "魔术师",
+            1
+          ],
+          [
+            "戏法",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The children laughed when the magician showed a rabbit.",
+        "zh": "魔术师拿出兔子时孩子们都笑了。",
+        "g": 2,
+        "cz": [
+          [
+            "魔术师",
+            5
+          ],
+          [
+            "兔子",
+            8
+          ],
+          [
+            "孩子",
+            1
+          ],
+          [
+            "笑",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "A skilled magician mixes practice with quick hands so nobody sees the secret.",
+        "zh": "熟练的魔术师把练习与快手结合，没人看见秘密。",
+        "g": 3,
+        "cz": [
+          [
+            "魔术师",
+            2
+          ],
+          [
+            "练习",
+            4
+          ],
+          [
+            "快手",
+            7
+          ],
+          [
+            "秘密",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "magistrate",
+    "zh": "地方法官",
+    "syllables": [
+      "mag",
+      "is",
+      "trate"
+    ],
+    "tones": [
+      2,
+      1,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The magistrate listens to cases.",
+        "zh": "地方法官听取案件。",
+        "g": 1,
+        "cz": [
+          [
+            "地方法官",
+            1
+          ],
+          [
+            "案件",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The kind magistrate gave the worker a fair chance.",
+        "zh": "善良的地方法官给工人公平的机会。",
+        "g": 2,
+        "cz": [
+          [
+            "地方法官",
+            2
+          ],
+          [
+            "工人",
+            5
+          ],
+          [
+            "公平",
+            7
+          ],
+          [
+            "机会",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "In the courtroom, the magistrate explained the new rule before hearing each side.",
+        "zh": "在法庭上，地方法官解释新规则后才听取双方陈述。",
+        "g": 3,
+        "cz": [
+          [
+            "法庭",
+            2
+          ],
+          [
+            "地方法官",
+            4
+          ],
+          [
+            "规则",
+            8
+          ],
+          [
+            "双方",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "magnetism",
+    "zh": "磁性",
+    "syllables": [
+      "mag",
+      "ne",
+      "tism"
+    ],
+    "tones": [
+      2,
+      1,
+      5
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "These magnets show strong magnetism.",
+        "zh": "这些磁铁显示强磁性。",
+        "g": 1,
+        "cz": [
+          [
+            "磁铁",
+            1
+          ],
+          [
+            "磁性",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The class tested magnetism with iron filings.",
+        "zh": "班级用铁屑测试磁性。",
+        "g": 2,
+        "cz": [
+          [
+            "班级",
+            1
+          ],
+          [
+            "铁屑",
+            6
+          ],
+          [
+            "磁性",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Earth's magnetism guides migrating birds across thousands of miles on their journey south.",
+        "zh": "地球磁性引导迁徙的鸟类跨越数千英里飞向南方。",
+        "g": 3,
+        "cz": [
+          [
+            "地球",
+            0
+          ],
+          [
+            "磁性",
+            1
+          ],
+          [
+            "鸟类",
+            4
+          ],
+          [
+            "南方",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "magnify",
+    "zh": "放大",
+    "syllables": [
+      "mag",
+      "ni",
+      "fy"
+    ],
+    "tones": [
+      2,
+      1,
+      1
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This lens can magnify things.",
+        "zh": "这个透镜能放大东西。",
+        "g": 1,
+        "cz": [
+          [
+            "透镜",
+            1
+          ],
+          [
+            "放大",
+            3
+          ],
+          [
+            "东西",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Use this glass to magnify the tiny print.",
+        "zh": "用这片玻璃放大细小的印刷字。",
+        "g": 2,
+        "cz": [
+          [
+            "玻璃",
+            2
+          ],
+          [
+            "放大",
+            4
+          ],
+          [
+            "印刷字",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The detective used a lens to magnify the small footprints beside the garden wall.",
+        "zh": "侦探用透镜放大花园墙边的小脚印。",
+        "g": 3,
+        "cz": [
+          [
+            "侦探",
+            1
+          ],
+          [
+            "透镜",
+            4
+          ],
+          [
+            "放大",
+            6
+          ],
+          [
+            "墙",
+            13
+          ],
+          [
+            "脚印",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "magnitude",
+    "zh": "震级",
+    "syllables": [
+      "mag",
+      "ni",
+      "tude"
+    ],
+    "tones": [
+      2,
+      1,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The quake had great magnitude.",
+        "zh": "地震有很大震级。",
+        "g": 1,
+        "cz": [
+          [
+            "地震",
+            1
+          ],
+          [
+            "震级",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Scientists measure the magnitude of every small tremor.",
+        "zh": "科学家测量每次小震动的震级。",
+        "g": 2,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "震动",
+            7
+          ],
+          [
+            "震级",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "High magnitude quakes can crack roads and knock over old houses nearby.",
+        "zh": "高震级地震能震裂道路，震倒附近的旧房屋。",
+        "g": 3,
+        "cz": [
+          [
+            "震级",
+            1
+          ],
+          [
+            "道路",
+            5
+          ],
+          [
+            "附近",
+            11
+          ],
+          [
+            "房屋",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "maiden",
+    "zh": "少女",
+    "syllables": [
+      "mai",
+      "den"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The maiden walks by the lake.",
+        "zh": "少女在湖边散步。",
+        "g": 1,
+        "cz": [
+          [
+            "少女",
+            1
+          ],
+          [
+            "湖",
+            5
+          ],
+          [
+            "散步",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "In the tale, a brave maiden saves the village.",
+        "zh": "在故事里，勇敢的少女拯救了村庄。",
+        "g": 2,
+        "cz": [
+          [
+            "故事",
+            2
+          ],
+          [
+            "少女",
+            5
+          ],
+          [
+            "拯救",
+            6
+          ],
+          [
+            "村庄",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The young maiden wove warm clothes for her family through the long winter nights.",
+        "zh": "年轻的少女在漫长冬夜里为家人织暖衣。",
+        "g": 3,
+        "cz": [
+          [
+            "少女",
+            2
+          ],
+          [
+            "冬夜",
+            13
+          ],
+          [
+            "家人",
+            8
+          ]
+        ]
+      }
+    ]
+  }
+]

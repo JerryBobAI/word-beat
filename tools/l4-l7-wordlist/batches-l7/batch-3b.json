@@ -1,0 +1,2024 @@
+[
+ {
+  "word": "chip",
+  "zh": "薯片",
+  "syllables": [
+   "chip"
+  ],
+  "tones": [
+   2
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I love eating potato chips.",
+    "zh": "我爱吃薯片。",
+    "g": 1,
+    "cz": [
+     [
+      "我爱",
+      0
+     ],
+     [
+      "薯片",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom bought a big bag of chips today.",
+    "zh": "妈妈今天买了一大袋薯片。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "今天",
+      7
+     ],
+     [
+      "一大袋",
+      2
+     ],
+     [
+      "薯片",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "My sister shared her chips with me while we watched a movie last night.",
+    "zh": "昨晚我们看电影时，姐姐把她的薯片分给了我。",
+    "g": 3,
+    "cz": [
+     [
+      "昨晚",
+      13
+     ],
+     [
+      "我们",
+      8
+     ],
+     [
+      "看电影",
+      9
+     ],
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "薯片",
+      4
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "chord",
+  "zh": "和弦",
+  "syllables": [
+   "chord"
+  ],
+  "tones": [
+   4
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He plays a sweet chord.",
+    "zh": "他弹出一个悦耳的和弦。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "和弦",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The song begins with one deep chord.",
+    "zh": "这首歌以一个深沉的和弦开始。",
+    "g": 2,
+    "cz": [
+     [
+      "这首歌",
+      1
+     ],
+     [
+      "和弦",
+      6
+     ],
+     [
+      "开始",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My brother learned to play a G chord on the guitar this weekend.",
+    "zh": "这个周末，我哥哥学会了在吉他上弹 G 和弦。",
+    "g": 3,
+    "cz": [
+     [
+      "这个周末",
+      12
+     ],
+     [
+      "我哥哥",
+      1
+     ],
+     [
+      "吉他",
+      10
+     ],
+     [
+      "和弦",
+      7
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "christ",
+  "zh": "基督",
+  "syllables": [
+   "christ"
+  ],
+  "tones": [
+   1
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We read about Christ today.",
+    "zh": "我们今天读了关于基督的内容。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "今天",
+      4
+     ],
+     [
+      "基督",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher told us a story about Christ.",
+    "zh": "老师给我们讲了一个关于基督的故事。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "讲了",
+      2
+     ],
+     [
+      "基督",
+      7
+     ],
+     [
+      "故事",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In history class we learned that many people wrote stories about Christ long ago.",
+    "zh": "在历史课上，我们了解到很久以前许多人写过关于基督的故事。",
+    "g": 3,
+    "cz": [
+     [
+      "历史课",
+      1
+     ],
+     [
+      "了解到",
+      4
+     ],
+     [
+      "很久以前",
+      13
+     ],
+     [
+      "许多人",
+      6
+     ],
+     [
+      "写过",
+      8
+     ],
+     [
+      "基督",
+      11
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "chronic",
+  "zh": "慢性的",
+  "syllables": [
+   "chron",
+   "ic"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Grandpa has a chronic cough.",
+    "zh": "爷爷有慢性咳嗽。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "慢性",
+      3
+     ],
+     [
+      "咳嗽",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her chronic earache made her visit the doctor again.",
+    "zh": "她的慢性耳痛让她又去看了医生。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "慢性",
+      1
+     ],
+     [
+      "耳痛",
+      2
+     ],
+     [
+      "又",
+      8
+     ],
+     [
+      "医生",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The doctor said my aunt's chronic back pain needs gentle exercise every single morning.",
+    "zh": "医生说我姑姑的慢性背痛每天早上都需要温和的锻炼。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "说",
+      2
+     ],
+     [
+      "我姑姑",
+      4
+     ],
+     [
+      "慢性",
+      5
+     ],
+     [
+      "背痛",
+      6
+     ],
+     [
+      "每天早上",
+      11
+     ],
+     [
+      "锻炼",
+      10
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "chronicle",
+  "zh": "编年史",
+  "syllables": [
+   "chron",
+   "i",
+   "cle"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This book is a chronicle.",
+    "zh": "这本书是一部编年史。",
+    "g": 1,
+    "cz": [
+     [
+      "这本书",
+      1
+     ],
+     [
+      "编年史",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old chronicle tells about our town's history.",
+    "zh": "这本古老的编年史讲述了我们镇的历史。",
+    "g": 2,
+    "cz": [
+     [
+      "编年史",
+      2
+     ],
+     [
+      "讲述",
+      3
+     ],
+     [
+      "我们镇",
+      6
+     ],
+     [
+      "历史",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The monk wrote a chronicle listing every big event in our village.",
+    "zh": "僧侣写了一部编年史，列出了我们村里的每件大事。",
+    "g": 3,
+    "cz": [
+     [
+      "僧侣",
+      1
+     ],
+     [
+      "写了",
+      2
+     ],
+     [
+      "编年史",
+      4
+     ],
+     [
+      "村",
+      11
+     ],
+     [
+      "大事",
+      8
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "circulation",
+  "zh": "循环",
+  "syllables": [
+   "cir",
+   "cu",
+   "la",
+   "tion"
+  ],
+  "tones": [
+   2,
+   5,
+   1,
+   5
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Exercise helps your blood circulation.",
+    "zh": "锻炼有助于你的血液循环。",
+    "g": 1,
+    "cz": [
+     [
+      "锻炼",
+      0
+     ],
+     [
+      "血液",
+      3
+     ],
+     [
+      "循环",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Running every day improves blood circulation in your body.",
+    "zh": "每天跑步能改善你身体的血液循环。",
+    "g": 2,
+    "cz": [
+     [
+      "每天跑步",
+      0
+     ],
+     [
+      "改善",
+      3
+     ],
+     [
+      "身体",
+      8
+     ],
+     [
+      "血液",
+      4
+     ],
+     [
+      "循环",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "When you sit for hours, moving your legs helps the blood circulation work well.",
+    "zh": "当你久坐几个小时后，活动双腿能让血液循环保持顺畅。",
+    "g": 3,
+    "cz": [
+     [
+      "久坐",
+      2
+     ],
+     [
+      "活动",
+      5
+     ],
+     [
+      "腿",
+      7
+     ],
+     [
+      "血液",
+      10
+     ],
+     [
+      "循环",
+      11
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "cite",
+  "zh": "引用",
+  "syllables": [
+   "cite"
+  ],
+  "tones": [
+   1
+  ],
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please cite your favorite book.",
+    "zh": "请引用你最喜欢的书。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "引用",
+      1
+     ],
+     [
+      "书",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Remember to cite the story in your report.",
+    "zh": "记得在报告里引用这个故事。",
+    "g": 2,
+    "cz": [
+     [
+      "记得",
+      0
+     ],
+     [
+      "报告",
+      7
+     ],
+     [
+      "引用",
+      2
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to cite two books in our animal reports.",
+    "zh": "老师要求我们在动物报告里引用两本书。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "要求",
+      2
+     ],
+     [
+      "动物",
+      10
+     ],
+     [
+      "引用",
+      5
+     ],
+     [
+      "两本书",
+      7
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "clamp",
+  "zh": "夹紧",
+  "syllables": [
+   "clamp"
+  ],
+  "tones": [
+   1
+  ],
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Clamp the board tightly.",
+    "zh": "把木板夹紧。",
+    "g": 1,
+    "cz": [
+     [
+      "木板",
+      2
+     ],
+     [
+      "夹紧",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Dad used a big tool to clamp the wood.",
+    "zh": "爸爸用一个大工具把木头夹住。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "大",
+      3
+     ],
+     [
+      "工具",
+      4
+     ],
+     [
+      "木头",
+      8
+     ],
+     [
+      "夹住",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "First clamp the two boards together, then wait for the glue to dry.",
+    "zh": "先把两块板子夹在一起，然后等胶水变干。",
+    "g": 3,
+    "cz": [
+     [
+      "先",
+      0
+     ],
+     [
+      "两块",
+      3
+     ],
+     [
+      "板子",
+      4
+     ],
+     [
+      "夹",
+      1
+     ],
+     [
+      "胶水",
+      10
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "clash",
+  "zh": "冲突",
+  "syllables": [
+   "clash"
+  ],
+  "tones": [
+   4
+  ],
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The two teams will clash.",
+    "zh": "这两支队伍将要交锋。",
+    "g": 1,
+    "cz": [
+     [
+      "这两支",
+      1
+     ],
+     [
+      "队伍",
+      2
+     ],
+     [
+      "交锋",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The red and blue teams will clash tomorrow.",
+    "zh": "红队和蓝队明天将要交锋。",
+    "g": 2,
+    "cz": [
+     [
+      "红队",
+      1
+     ],
+     [
+      "蓝队",
+      3
+     ],
+     [
+      "明天",
+      7
+     ],
+     [
+      "交锋",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Last month our school team clashed with the visitors, but everyone shook hands after.",
+    "zh": "上个月我们校队与客队交锋，但赛后大家都握了手。",
+    "g": 3,
+    "cz": [
+     [
+      "上个月",
+      0
+     ],
+     [
+      "校队",
+      4
+     ],
+     [
+      "客队",
+      8
+     ],
+     [
+      "交锋",
+      5
+     ],
+     [
+      "握了手",
+      11
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "clatter",
+  "zh": "咔嗒声",
+  "syllables": [
+   "clat",
+   "ter"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I heard a loud clatter.",
+    "zh": "我听到一声响亮的咔嗒声。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "听到",
+      1
+     ],
+     [
+      "响亮的",
+      3
+     ],
+     [
+      "咔嗒声",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The pot fell with a noisy clatter downstairs.",
+    "zh": "锅掉在楼下，发出很吵的咔嗒声。",
+    "g": 2,
+    "cz": [
+     [
+      "锅",
+      1
+     ],
+     [
+      "很吵的",
+      5
+     ],
+     [
+      "咔嗒声",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "A tray of dishes hit the floor with a huge clatter this morning.",
+    "zh": "今天早上，一托盘盘子掉在地板上，发出巨大的咔嗒声。",
+    "g": 3,
+    "cz": [
+     [
+      "今天早上",
+      12
+     ],
+     [
+      "托盘",
+      1
+     ],
+     [
+      "盘子",
+      3
+     ],
+     [
+      "地板",
+      6
+     ],
+     [
+      "巨大的",
+      9
+     ],
+     [
+      "咔嗒声",
+      10
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "cleanliness",
+  "zh": "整洁",
+  "syllables": [
+   "clean",
+   "li",
+   "ness"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Cleanliness matters in our classroom.",
+    "zh": "整洁在我们教室里很重要。",
+    "g": 1,
+    "cz": [
+     [
+      "整洁",
+      0
+     ],
+     [
+      "教室",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The school gives a prize for cleanliness every week.",
+    "zh": "学校每周为整洁颁发奖品。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "每周",
+      8
+     ],
+     [
+      "整洁",
+      6
+     ],
+     [
+      "奖品",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher says cleanliness at home starts with small habits like making your bed.",
+    "zh": "老师说家里的整洁从小习惯开始，比如每天整理床铺。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "说",
+      2
+     ],
+     [
+      "家里",
+      5
+     ],
+     [
+      "整洁",
+      3
+     ],
+     [
+      "小习惯",
+      9
+     ],
+     [
+      "床铺",
+      13
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "clearing",
+  "zh": "空地",
+  "syllables": [
+   "clear",
+   "ing"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We picnicked in a clearing.",
+    "zh": "我们在一片空地上野餐了。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "空地",
+      4
+     ],
+     [
+      "野餐",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The horses stopped to rest in a sunny clearing.",
+    "zh": "马匹停在阳光充足的空地上休息。",
+    "g": 2,
+    "cz": [
+     [
+      "马匹",
+      1
+     ],
+     [
+      "停",
+      2
+     ],
+     [
+      "阳光充足的",
+      7
+     ],
+     [
+      "空地",
+      8
+     ],
+     [
+      "休息",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the forest we found a wide clearing where deer drank from a stream.",
+    "zh": "在森林里，我们发现了一片开阔的空地，鹿在那里喝水。",
+    "g": 3,
+    "cz": [
+     [
+      "森林",
+      2
+     ],
+     [
+      "发现",
+      4
+     ],
+     [
+      "开阔的",
+      6
+     ],
+     [
+      "空地",
+      7
+     ],
+     [
+      "鹿",
+      9
+     ],
+     [
+      "喝水",
+      10
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "client",
+  "zh": "客户",
+  "syllables": [
+   "cli",
+   "ent"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad met an important client.",
+    "zh": "爸爸见了一位重要的客户。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "重要的",
+      3
+     ],
+     [
+      "客户",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom's bakery got a new client this week.",
+    "zh": "妈妈的面包店这周迎来了一位新客户。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "面包店",
+      1
+     ],
+     [
+      "这周",
+      7
+     ],
+     [
+      "新客户",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Uncle Li runs a small shop, and each client gets a hand-drawn card.",
+    "zh": "李叔叔开了一家小店，每位客户都会收到一张手绘卡片。",
+    "g": 3,
+    "cz": [
+     [
+      "李叔叔",
+      0
+     ],
+     [
+      "小店",
+      5
+     ],
+     [
+      "每位客户",
+      8
+     ],
+     [
+      "手绘卡片",
+      12
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "climax",
+  "zh": "高潮",
+  "syllables": [
+   "cli",
+   "max"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The story reached its climax.",
+    "zh": "故事达到了它的高潮。",
+    "g": 1,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "高潮",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The race reached its climax on the final lap.",
+    "zh": "赛跑在最后一圈达到了高潮。",
+    "g": 2,
+    "cz": [
+     [
+      "赛跑",
+      1
+     ],
+     [
+      "最后一圈",
+      7
+     ],
+     [
+      "高潮",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Everyone held their breath when the movie reached its exciting climax.",
+    "zh": "当电影到达激动人心的高潮时，大家都屏住了呼吸。",
+    "g": 3,
+    "cz": [
+     [
+      "电影",
+      6
+     ],
+     [
+      "高潮",
+      10
+     ],
+     [
+      "大家",
+      0
+     ],
+     [
+      "屏住了呼吸",
+      3
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "cling",
+  "zh": "紧抓",
+  "syllables": [
+   "cling"
+  ],
+  "tones": [
+   1
+  ],
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Baby monkeys cling tightly.",
+    "zh": "小猴子紧紧抓住。",
+    "g": 1,
+    "cz": [
+     [
+      "小猴子",
+      1
+     ],
+     [
+      "紧紧抓住",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The koala will cling to its mother all day.",
+    "zh": "考拉宝宝整天都会紧抱着妈妈。",
+    "g": 2,
+    "cz": [
+     [
+      "考拉",
+      1
+     ],
+     [
+      "整天",
+      8
+     ],
+     [
+      "紧抱着",
+      3
+     ],
+     [
+      "妈妈",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Wet clothes can cling to your skin, so pack a raincoat for the hike.",
+    "zh": "湿衣服会紧贴你的皮肤，所以远足时要带雨衣。",
+    "g": 3,
+    "cz": [
+     [
+      "湿衣服",
+      1
+     ],
+     [
+      "紧贴",
+      3
+     ],
+     [
+      "皮肤",
+      6
+     ],
+     [
+      "远足",
+      13
+     ],
+     [
+      "雨衣",
+      10
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "clinical",
+  "zh": "临床的",
+  "syllables": [
+   "clin",
+   "i",
+   "cal"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The doctor made clinical notes.",
+    "zh": "医生做了临床记录。",
+    "g": 1,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "临床",
+      3
+     ],
+     [
+      "记录",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Nurses learn clinical skills at the big hospital.",
+    "zh": "护士在大医院学习临床技能。",
+    "g": 2,
+    "cz": [
+     [
+      "护士",
+      0
+     ],
+     [
+      "大医院",
+      7
+     ],
+     [
+      "学习",
+      1
+     ],
+     [
+      "临床",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "During the clinical trial, doctors checked the new medicine to keep children safe.",
+    "zh": "在临床试验中，医生检查新药来保护儿童安全。",
+    "g": 3,
+    "cz": [
+     [
+      "临床试验",
+      2
+     ],
+     [
+      "医生",
+      4
+     ],
+     [
+      "检查",
+      5
+     ],
+     [
+      "新药",
+      8
+     ],
+     [
+      "儿童",
+      11
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "clip",
+  "zh": "夹子",
+  "syllables": [
+   "clip"
+  ],
+  "tones": [
+   4
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This clip holds my papers.",
+    "zh": "这个夹子夹着我的文件。",
+    "g": 1,
+    "cz": [
+     [
+      "这个",
+      0
+     ],
+     [
+      "夹子",
+      1
+     ],
+     [
+      "文件",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa used a metal clip on the bag.",
+    "zh": "爷爷用一个金属夹子封住袋子。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "金属夹子",
+      4
+     ],
+     [
+      "袋子",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My sister clipped her drawings to a string with a bright clip.",
+    "zh": "姐姐用亮色夹子把她的画夹到了绳子上。",
+    "g": 3,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "亮色夹子",
+      11
+     ],
+     [
+      "画",
+      4
+     ],
+     [
+      "夹到了",
+      2
+     ],
+     [
+      "绳子",
+      7
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "clockwise",
+  "zh": "顺时针",
+  "syllables": [
+   "clock",
+   "wise"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Turn the key clockwise.",
+    "zh": "顺时针转动钥匙。",
+    "g": 1,
+    "cz": [
+     [
+      "顺时针",
+      3
+     ],
+     [
+      "转动",
+      0
+     ],
+     [
+      "钥匙",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Stir the cake mix slowly in a clockwise circle.",
+    "zh": "按顺时针方向慢慢搅拌蛋糕糊。",
+    "g": 2,
+    "cz": [
+     [
+      "顺时针方向",
+      7
+     ],
+     [
+      "搅拌",
+      0
+     ],
+     [
+      "蛋糕糊",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The hands of the clock move clockwise around the face all day long.",
+    "zh": "钟的指针整天沿着表盘顺时针移动。",
+    "g": 3,
+    "cz": [
+     [
+      "钟的指针",
+      1
+     ],
+     [
+      "整天",
+      11
+     ],
+     [
+      "表盘",
+      9
+     ],
+     [
+      "顺时针",
+      6
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "closet",
+  "zh": "壁橱",
+  "syllables": [
+   "clo",
+   "set"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My coat is in the closet.",
+    "zh": "我的外套在壁橱里。",
+    "g": 1,
+    "cz": [
+     [
+      "我的外套",
+      1
+     ],
+     [
+      "壁橱",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She hid inside the closet during hide-and-seek.",
+    "zh": "玩捉迷藏时她藏在壁橱里。",
+    "g": 2,
+    "cz": [
+     [
+      "捉迷藏",
+      6
+     ],
+     [
+      "她",
+      0
+     ],
+     [
+      "藏",
+      1
+     ],
+     [
+      "壁橱",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We pushed the old boxes into the closet so the room looked tidy again.",
+    "zh": "我们把旧盒子推进壁橱，这样房间又显得整洁了。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "旧盒子",
+      4
+     ],
+     [
+      "壁橱",
+      7
+     ],
+     [
+      "房间",
+      10
+     ],
+     [
+      "整洁",
+      12
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "clown",
+  "zh": "小丑",
+  "syllables": [
+   "clown"
+  ],
+  "tones": [
+   1
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The funny clown made us laugh.",
+    "zh": "滑稽的小丑逗得我们大笑。",
+    "g": 1,
+    "cz": [
+     [
+      "滑稽的",
+      1
+     ],
+     [
+      "小丑",
+      2
+     ],
+     [
+      "我们",
+      4
+     ],
+     [
+      "大笑",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A clown juggled five balls at the party.",
+    "zh": "一位小丑在派对上抛接五个球。",
+    "g": 2,
+    "cz": [
+     [
+      "小丑",
+      1
+     ],
+     [
+      "派对",
+      7
+     ],
+     [
+      "五个",
+      3
+     ],
+     [
+      "球",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "At my cousin's birthday party, a kind clown painted butterflies on our faces.",
+    "zh": "在我表妹的生日派对上，一位和蔼的小丑在我们脸上画了蝴蝶。",
+    "g": 3,
+    "cz": [
+     [
+      "表妹",
+      2
+     ],
+     [
+      "生日派对",
+      4
+     ],
+     [
+      "小丑",
+      7
+     ],
+     [
+      "脸上",
+      12
+     ],
+     [
+      "蝴蝶",
+      9
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "cluster",
+  "zh": "一簇",
+  "syllables": [
+   "clus",
+   "ter"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I picked a grape cluster.",
+    "zh": "我摘了一簇葡萄。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "摘了",
+      1
+     ],
+     [
+      "一簇",
+      4
+     ],
+     [
+      "葡萄",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A bright cluster of stars hung above the lake.",
+    "zh": "一群明亮的星星挂在湖面上空。",
+    "g": 2,
+    "cz": [
+     [
+      "一群",
+      2
+     ],
+     [
+      "明亮的",
+      1
+     ],
+     [
+      "星星",
+      4
+     ],
+     [
+      "湖面",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The scientist showed us a cluster of frog eggs under the microscope.",
+    "zh": "科学家在显微镜下给我们看了一簇青蛙卵。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "显微镜",
+      11
+     ],
+     [
+      "一簇",
+      5
+     ],
+     [
+      "青蛙",
+      7
+     ],
+     [
+      "卵",
+      8
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "clutch",
+  "zh": "抓紧",
+  "syllables": [
+   "clutch"
+  ],
+  "tones": [
+   2
+  ],
+  "pos": "v",
+  "sents": [
+   {
+    "t": "She clutched her teddy bear.",
+    "zh": "她紧紧抓着她的泰迪熊。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "紧紧抓着",
+      1
+     ],
+     [
+      "泰迪熊",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The scared kitten clutched my sleeve with its claws.",
+    "zh": "受惊的小猫用爪子紧紧抓住我的袖子。",
+    "g": 2,
+    "cz": [
+     [
+      "受惊的",
+      1
+     ],
+     [
+      "小猫",
+      2
+     ],
+     [
+      "爪子",
+      8
+     ],
+     [
+      "紧紧抓住",
+      3
+     ],
+     [
+      "袖子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "During the scary movie, my little brother clutched my arm and closed his eyes.",
+    "zh": "看恐怖电影时，我的弟弟紧紧抓住我的胳膊，闭上了眼睛。",
+    "g": 3,
+    "cz": [
+     [
+      "恐怖电影",
+      3
+     ],
+     [
+      "弟弟",
+      6
+     ],
+     [
+      "紧紧抓住",
+      7
+     ],
+     [
+      "胳膊",
+      9
+     ],
+     [
+      "眼睛",
+      13
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "coalition",
+  "zh": "联盟",
+  "syllables": [
+   "co",
+   "a",
+   "li",
+   "tion"
+  ],
+  "tones": [
+   2,
+   5,
+   1,
+   5
+  ],
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our two classes formed a coalition.",
+    "zh": "我们两个班组成了一个联盟。",
+    "g": 1,
+    "cz": [
+     [
+      "我们两个班",
+      2
+     ],
+     [
+      "组成了",
+      3
+     ],
+     [
+      "联盟",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Three school clubs made a coalition for the fair.",
+    "zh": "三个学校社团为游园会组成了联盟。",
+    "g": 2,
+    "cz": [
+     [
+      "三个",
+      0
+     ],
+     [
+      "学校社团",
+      2
+     ],
+     [
+      "游园会",
+      8
+     ],
+     [
+      "联盟",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Several animal shelters joined a coalition to find safe homes for stray cats.",
+    "zh": "几家动物收容所组成了联盟，为流浪猫寻找安全的家。",
+    "g": 3,
+    "cz": [
+     [
+      "几家",
+      0
+     ],
+     [
+      "动物收容所",
+      2
+     ],
+     [
+      "联盟",
+      5
+     ],
+     [
+      "流浪猫",
+      12
+     ],
+     [
+      "安全的家",
+      9
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ },
+ {
+  "word": "coastal",
+  "zh": "沿海的",
+  "syllables": [
+   "coas",
+   "tal"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We visited a coastal town.",
+    "zh": "我们游览了一座沿海小镇。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "沿海",
+      3
+     ],
+     [
+      "小镇",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The coastal road follows the sea for many miles.",
+    "zh": "这条沿海公路沿着大海延伸许多英里。",
+    "g": 2,
+    "cz": [
+     [
+      "沿海公路",
+      1
+     ],
+     [
+      "大海",
+      5
+     ],
+     [
+      "许多英里",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Our coastal village gets many visitors in summer who love the sandy beaches.",
+    "zh": "我们的沿海村庄夏天迎来许多喜爱沙滩的游客。",
+    "g": 3,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "沿海村庄",
+      1
+     ],
+     [
+      "夏天",
+      7
+     ],
+     [
+      "许多",
+      4
+     ],
+     [
+      "沙滩",
+      12
+     ],
+     [
+      "游客",
+      5
+     ]
+    ]
+   }
+  ],
+  "lv": 7
+ }
+]

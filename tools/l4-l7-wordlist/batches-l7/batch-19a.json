@@ -1,0 +1,1843 @@
+[
+ {
+  "word": "mast",
+  "zh": "桅杆",
+  "syllables": [
+   "mast"
+  ],
+  "tones": [
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The ship has a tall mast.",
+    "zh": "船有一根高高的桅杆。",
+    "g": 1,
+    "cz": [
+     [
+      "船",
+      1
+     ],
+     [
+      "桅杆",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The sailors climbed the mast to fix the sail.",
+    "zh": "水手们爬上桅杆去修帆。",
+    "g": 2,
+    "cz": [
+     [
+      "水手们",
+      1
+     ],
+     [
+      "桅杆",
+      4
+     ],
+     [
+      "帆",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The storm bent the tall mast, but the sailors kept the old ship afloat.",
+    "zh": "风暴吹弯了高高的桅杆，但水手们让旧船保持漂浮。",
+    "g": 3,
+    "cz": [
+     [
+      "风暴",
+      1
+     ],
+     [
+      "桅杆",
+      5
+     ],
+     [
+      "水手们",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mastery",
+  "zh": "精通",
+  "syllables": [
+   "mas",
+   "ter",
+   "y"
+  ],
+  "tones": [
+   1,
+   4,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Her mastery of math is amazing.",
+    "zh": "她对数学的精通令人惊叹。",
+    "g": 1,
+    "cz": [
+     [
+      "数学",
+      3
+     ],
+     [
+      "精通",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The pianist played the song with great mastery.",
+    "zh": "钢琴家对乐曲的精通令人赞叹。",
+    "g": 2,
+    "cz": [
+     [
+      "钢琴家",
+      1
+     ],
+     [
+      "乐曲",
+      4
+     ],
+     [
+      "精通",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After years of practice, she gained complete mastery of the difficult piano piece.",
+    "zh": "经过多年练习，她已完全精通这首难的钢琴曲。",
+    "g": 3,
+    "cz": [
+     [
+      "练习",
+      3
+     ],
+     [
+      "精通",
+      7
+     ],
+     [
+      "钢琴曲",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "maternity",
+  "zh": "产科",
+  "syllables": [
+   "ma",
+   "ter",
+   "ni",
+   "ty"
+  ],
+  "tones": [
+   4,
+   1,
+   3,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The hospital has a maternity ward.",
+    "zh": "医院有一个产科病房。",
+    "g": 1,
+    "cz": [
+     [
+      "医院",
+      1
+     ],
+     [
+      "产科",
+      4
+     ],
+     [
+      "病房",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She is a nurse in the maternity ward.",
+    "zh": "她是产科病房的一名护士。",
+    "g": 2,
+    "cz": [
+     [
+      "产科",
+      6
+     ],
+     [
+      "病房",
+      7
+     ],
+     [
+      "护士",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The hospital built a new maternity ward, so mothers can stay close to home.",
+    "zh": "医院修建了新的产科病房，妈妈们可以离家近地待产。",
+    "g": 3,
+    "cz": [
+     [
+      "医院",
+      1
+     ],
+     [
+      "产科",
+      5
+     ],
+     [
+      "妈妈",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "maturation",
+  "zh": "成熟过程",
+  "syllables": [
+   "mat",
+   "u",
+   "ra",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The fruit needs time for maturation.",
+    "zh": "水果需要时间来完成成熟过程。",
+    "g": 1,
+    "cz": [
+     [
+      "水果",
+      1
+     ],
+     [
+      "时间",
+      3
+     ],
+     [
+      "成熟",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Warm sunshine speeds up the maturation of grapes.",
+    "zh": "温暖的阳光加快了葡萄的成熟过程。",
+    "g": 2,
+    "cz": [
+     [
+      "阳光",
+      1
+     ],
+     [
+      "葡萄",
+      7
+     ],
+     [
+      "成熟",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Scientists studied the maturation of young salmon swimming from the river to the sea.",
+    "zh": "科学家研究了游向大海的幼鲑鱼的成熟过程。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "鲑鱼",
+      6
+     ],
+     [
+      "成熟",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "maturity",
+  "zh": "成熟",
+  "syllables": [
+   "ma",
+   "tu",
+   "ri",
+   "ty"
+  ],
+  "tones": [
+   3,
+   1,
+   4,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The tomato reached full maturity.",
+    "zh": "番茄达到了完全成熟。",
+    "g": 1,
+    "cz": [
+     [
+      "番茄",
+      1
+     ],
+     [
+      "成熟",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This cheese has a rich taste after long maturity.",
+    "zh": "这奶酪经过长时间成熟后味道浓郁。",
+    "g": 2,
+    "cz": [
+     [
+      "奶酪",
+      1
+     ],
+     [
+      "成熟",
+      8
+     ],
+     [
+      "味道",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Farmers check the maturity of the wheat before they start the harvest each summer.",
+    "zh": "农民在每年夏天开始收割前检查小麦的成熟度。",
+    "g": 3,
+    "cz": [
+     [
+      "农民",
+      0
+     ],
+     [
+      "小麦",
+      6
+     ],
+     [
+      "成熟",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "meaningful",
+  "zh": "有意义的",
+  "syllables": [
+   "mean",
+   "ing",
+   "ful"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Grandpa gave me meaningful advice.",
+    "zh": "爷爷给了我很有意义的建议。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "有意义",
+      3
+     ],
+     [
+      "建议",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Helping others makes life feel truly meaningful.",
+    "zh": "帮助别人让生活感觉真正有意义。",
+    "g": 2,
+    "cz": [
+     [
+      "帮助",
+      0
+     ],
+     [
+      "生活",
+      3
+     ],
+     [
+      "有意义",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The teacher said a meaningful talk can teach us more than a whole chapter.",
+    "zh": "老师说一次有意义的谈话比整章课本教给我们的更多。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "有意义",
+      4
+     ],
+     [
+      "谈话",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mechanism",
+  "zh": "机械装置",
+  "syllables": [
+   "mech",
+   "an",
+   "ism"
+  ],
+  "tones": [
+   1,
+   4,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The clock has a clever mechanism.",
+    "zh": "这座钟有一个巧妙的机械装置。",
+    "g": 1,
+    "cz": [
+     [
+      "钟",
+      1
+     ],
+     [
+      "机械",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Each part of the mechanism moves with perfect timing.",
+    "zh": "机械装置的每个零件都精准地转动。",
+    "g": 2,
+    "cz": [
+     [
+      "机械",
+      4
+     ],
+     [
+      "零件",
+      1
+     ],
+     [
+      "转动",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Scientists designed a simple mechanism that turns wind into power for the small village.",
+    "zh": "科学家设计了一个把风变成能量的简易机械装置。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "风",
+      7
+     ],
+     [
+      "机械",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mediate",
+  "zh": "调解",
+  "syllables": [
+   "me",
+   "di",
+   "ate"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The teacher will mediate our argument.",
+    "zh": "老师会为我们的争吵调解。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "争吵",
+      5
+     ],
+     [
+      "调解",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A kind friend will mediate the quarrel between brothers.",
+    "zh": "一位善良的朋友会为兄弟间的争吵调解。",
+    "g": 2,
+    "cz": [
+     [
+      "朋友",
+      2
+     ],
+     [
+      "争吵",
+      6
+     ],
+     [
+      "调解",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The United Nations sends experts to mediate when two countries cannot settle their dispute.",
+    "zh": "当两个国家无法自行解决争端时，联合国会派专家调解。",
+    "g": 3,
+    "cz": [
+     [
+      "国家",
+      9
+     ],
+     [
+      "争端",
+      13
+     ],
+     [
+      "调解",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "medieval",
+  "zh": "中世纪的",
+  "syllables": [
+   "me",
+   "di",
+   "e",
+   "val"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "We visited an old medieval castle.",
+    "zh": "我们参观了一座古老的中世纪城堡。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "中世纪",
+      4
+     ],
+     [
+      "城堡",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Knights in medieval times wore heavy armor.",
+    "zh": "中世纪的骑士穿着沉重的盔甲。",
+    "g": 2,
+    "cz": [
+     [
+      "中世纪",
+      2
+     ],
+     [
+      "骑士",
+      0
+     ],
+     [
+      "盔甲",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The museum keeps medieval weapons that soldiers used in battles hundreds of years ago.",
+    "zh": "博物馆收藏了几百年前士兵在战斗中使用的中世纪武器。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "士兵",
+      6
+     ],
+     [
+      "中世纪",
+      3
+     ],
+     [
+      "武器",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "meditate",
+  "zh": "冥想",
+  "syllables": [
+   "med",
+   "i",
+   "tate"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Grandma likes to meditate quietly.",
+    "zh": "奶奶喜欢安静地冥想。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "安静",
+      4
+     ],
+     [
+      "冥想",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He sits still and meditates before every big test.",
+    "zh": "每次重大考试前他都静坐着冥想。",
+    "g": 2,
+    "cz": [
+     [
+      "考试",
+      8
+     ],
+     [
+      "冥想",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Monks in the mountain temple meditate for hours each morning before the sun rises.",
+    "zh": "山寺里的僧侣每天早晨在日出前冥想数小时。",
+    "g": 3,
+    "cz": [
+     [
+      "僧侣",
+      0
+     ],
+     [
+      "冥想",
+      5
+     ],
+     [
+      "小时",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "melancholy",
+  "zh": "忧郁",
+  "syllables": [
+   "mel",
+   "an",
+   "chol",
+   "y"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Rainy days make him feel melancholy.",
+    "zh": "下雨天让他感到忧郁。",
+    "g": 1,
+    "cz": [
+     [
+      "下雨天",
+      0
+     ],
+     [
+      "忧郁",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A sad song filled her heart with melancholy.",
+    "zh": "一首悲伤的歌让她心中充满忧郁。",
+    "g": 2,
+    "cz": [
+     [
+      "悲伤",
+      1
+     ],
+     [
+      "歌",
+      2
+     ],
+     [
+      "忧郁",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The old photograph brought a gentle melancholy as she remembered summers at the lake.",
+    "zh": "旧照片带来一丝淡淡的忧郁，让她想起在湖边的夏天。",
+    "g": 3,
+    "cz": [
+     [
+      "照片",
+      2
+     ],
+     [
+      "忧郁",
+      6
+     ],
+     [
+      "湖",
+      13
+     ],
+     [
+      "夏天",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "melody",
+  "zh": "旋律",
+  "syllables": [
+   "mel",
+   "o",
+   "dy"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "I love this pretty melody.",
+    "zh": "我喜欢这段好听的旋律。",
+    "g": 1,
+    "cz": [
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "旋律",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The singer hummed a gentle melody while walking home.",
+    "zh": "歌手哼着轻柔的旋律走回家。",
+    "g": 2,
+    "cz": [
+     [
+      "歌手",
+      1
+     ],
+     [
+      "旋律",
+      5
+     ],
+     [
+      "回家",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The composer wrote a melody that children everywhere could sing after hearing it once.",
+    "zh": "作曲家写了一段孩子们听一遍就能跟着唱的旋律。",
+    "g": 3,
+    "cz": [
+     [
+      "作曲家",
+      1
+     ],
+     [
+      "孩子",
+      6
+     ],
+     [
+      "旋律",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "membership",
+  "zh": "会员资格",
+  "syllables": [
+   "mem",
+   "ber",
+   "ship"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "My library membership is free.",
+    "zh": "我的图书馆会员资格免费。",
+    "g": 1,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "会员资格",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "She renewed her gym membership for another whole year.",
+    "zh": "她把健身会员资格又续了一年。",
+    "g": 2,
+    "cz": [
+     [
+      "健身",
+      3
+     ],
+     [
+      "会员资格",
+      4
+     ],
+     [
+      "一年",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The swimming club said its membership doubled since the new pool opened.",
+    "zh": "游泳俱乐部说自从新泳池开放后会员数量翻了一倍。",
+    "g": 3,
+    "cz": [
+     [
+      "游泳",
+      1
+     ],
+     [
+      "俱乐部",
+      2
+     ],
+     [
+      "泳池",
+      10
+     ],
+     [
+      "会员",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "menace",
+  "zh": "威胁",
+  "syllables": [
+   "me",
+   "nace"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "That big dog is a menace.",
+    "zh": "那只大狗是个威胁。",
+    "g": 1,
+    "cz": [
+     [
+      "狗",
+      2
+     ],
+     [
+      "威胁",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Drunk drivers are a menace on the road.",
+    "zh": "醉酒司机是道路上的威胁。",
+    "g": 2,
+    "cz": [
+     [
+      "司机",
+      1
+     ],
+     [
+      "道路",
+      7
+     ],
+     [
+      "威胁",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Careless fishing poses a serious menace to the survival of rare river dolphins.",
+    "zh": "粗心的捕捞对珍稀江豚的生存构成严重威胁。",
+    "g": 3,
+    "cz": [
+     [
+      "捕捞",
+      1
+     ],
+     [
+      "江豚",
+      12
+     ],
+     [
+      "威胁",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "merchandise",
+  "zh": "商品",
+  "syllables": [
+   "mer",
+   "chan",
+   "dise"
+  ],
+  "tones": [
+   1,
+   2,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The store sells cheap merchandise.",
+    "zh": "这家商店卖便宜的商品。",
+    "g": 1,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "商品",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "All the merchandise moved to the new shelf today.",
+    "zh": "所有商品今天都搬到了新货架上。",
+    "g": 2,
+    "cz": [
+     [
+      "商品",
+      2
+     ],
+     [
+      "货架",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Customs officers inspected the merchandise before allowing the ship to unload at the port.",
+    "zh": "海关官员检查商品后，才允许船只在港口卸货。",
+    "g": 3,
+    "cz": [
+     [
+      "海关",
+      0
+     ],
+     [
+      "官员",
+      1
+     ],
+     [
+      "商品",
+      4
+     ],
+     [
+      "船只",
+      8
+     ],
+     [
+      "港口",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "merge",
+  "zh": "合并",
+  "syllables": [
+   "merge"
+  ],
+  "tones": [
+   2
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The two roads merge ahead.",
+    "zh": "前面两条路合并了。",
+    "g": 1,
+    "cz": [
+     [
+      "前面",
+      4
+     ],
+     [
+      "路",
+      2
+     ],
+     [
+      "合并",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The small company will merge with its biggest rival.",
+    "zh": "这家小公司将与其最大的对手合并。",
+    "g": 2,
+    "cz": [
+     [
+      "公司",
+      2
+     ],
+     [
+      "对手",
+      8
+     ],
+     [
+      "合并",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "When the rivers merge, the water flows faster and carries more sand to sea.",
+    "zh": "河流合并后，水流更快，把更多泥沙带向大海。",
+    "g": 3,
+    "cz": [
+     [
+      "河流",
+      2
+     ],
+     [
+      "合并",
+      3
+     ],
+     [
+      "水流",
+      5
+     ],
+     [
+      "泥沙",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mesh",
+  "zh": "网眼",
+  "syllables": [
+   "mesh"
+  ],
+  "tones": [
+   3
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The net has a fine mesh.",
+    "zh": "这张网有细密的网眼。",
+    "g": 1,
+    "cz": [
+     [
+      "网",
+      1
+     ],
+     [
+      "网眼",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Wire mesh covers the window to keep insects outside.",
+    "zh": "窗上的金属网眼把虫子挡在外面。",
+    "g": 2,
+    "cz": [
+     [
+      "网眼",
+      1
+     ],
+     [
+      "虫子",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The drain is covered with strong mesh so leaves cannot block the pipes below.",
+    "zh": "排水口盖着结实的网眼，树叶就不会堵住下面的管道。",
+    "g": 3,
+    "cz": [
+     [
+      "排水口",
+      1
+     ],
+     [
+      "网眼",
+      6
+     ],
+     [
+      "树叶",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "metabolic",
+  "zh": "新陈代谢的",
+  "syllables": [
+   "met",
+   "a",
+   "bol",
+   "ic"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Exercise raises your metabolic rate.",
+    "zh": "锻炼会提高你的新陈代谢速度。",
+    "g": 1,
+    "cz": [
+     [
+      "锻炼",
+      0
+     ],
+     [
+      "新陈代谢",
+      3
+     ],
+     [
+      "速度",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A slow metabolic rate makes some people gain weight.",
+    "zh": "新陈代谢慢的人容易发胖。",
+    "g": 2,
+    "cz": [
+     [
+      "新陈代谢",
+      2
+     ],
+     [
+      "发胖",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Doctors say the metabolic rate drops during sleep, so late heavy meals are unwise.",
+    "zh": "医生说睡眠时新陈代谢会减慢，所以深夜吃大餐不明智。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "睡眠",
+      7
+     ],
+     [
+      "新陈代谢",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "metallic",
+  "zh": "金属的",
+  "syllables": [
+   "me",
+   "tal",
+   "lic"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "This spoon has a metallic taste.",
+    "zh": "这把勺子有股金属味。",
+    "g": 1,
+    "cz": [
+     [
+      "勺子",
+      1
+     ],
+     [
+      "金属",
+      4
+     ],
+     [
+      "味",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The car door made a sharp metallic sound.",
+    "zh": "车门关上时发出尖锐的金属声音。",
+    "g": 2,
+    "cz": [
+     [
+      "车门",
+      2
+     ],
+     [
+      "金属",
+      6
+     ],
+     [
+      "声音",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Workers painted the bridge with a shiny metallic finish to protect it from rust.",
+    "zh": "工人们给大桥涂上有光泽的金属漆面，防止生锈。",
+    "g": 3,
+    "cz": [
+     [
+      "工人",
+      0
+     ],
+     [
+      "大桥",
+      3
+     ],
+     [
+      "金属",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "metallurgy",
+  "zh": "冶金",
+  "syllables": [
+   "met",
+   "al",
+   "lur",
+   "gy"
+  ],
+  "tones": [
+   2,
+   4,
+   1,
+   3
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "My uncle works in metallurgy.",
+    "zh": "我叔叔从事冶金工作。",
+    "g": 1,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "冶金",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Ancient people used metallurgy to make stronger tools.",
+    "zh": "古代人利用冶金制造更坚固的工具。",
+    "g": 2,
+    "cz": [
+     [
+      "古代",
+      0
+     ],
+     [
+      "冶金",
+      3
+     ],
+     [
+      "工具",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The museum shows how metallurgy spread as people learned to mix metals into bronze.",
+    "zh": "博物馆展示了人们学会把金属混合成青铜后冶金如何传播。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "金属",
+      11
+     ],
+     [
+      "青铜",
+      13
+     ],
+     [
+      "冶金",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "meteorite",
+  "zh": "陨石",
+  "syllables": [
+   "me",
+   "te",
+   "or",
+   "ite"
+  ],
+  "tones": [
+   2,
+   4,
+   1,
+   3
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "A meteorite fell near our town.",
+    "zh": "一颗陨石落在我们镇附近。",
+    "g": 1,
+    "cz": [
+     [
+      "陨石",
+      1
+     ],
+     [
+      "镇",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The museum keeps a meteorite from the desert.",
+    "zh": "博物馆收藏着一块来自沙漠的陨石。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "沙漠",
+      7
+     ],
+     [
+      "陨石",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Scientists cut the meteorite into thin slices to study the early solar system.",
+    "zh": "科学家把陨石切成薄片来研究早期的太阳系。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "陨石",
+      3
+     ],
+     [
+      "太阳系",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "metropolitan",
+  "zh": "大都市的",
+  "syllables": [
+   "met",
+   "ro",
+   "pol",
+   "i",
+   "tan"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3,
+   2
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "We visited the metropolitan museum.",
+    "zh": "我们参观了大都市博物馆。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "大都市",
+      3
+     ],
+     [
+      "博物馆",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The metropolitan area has millions of people.",
+    "zh": "大都市地区有数百万人口。",
+    "g": 2,
+    "cz": [
+     [
+      "大都市",
+      1
+     ],
+     [
+      "人口",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Planners studied the metropolitan highway system because too many cars enter the city daily.",
+    "zh": "规划者研究大都市的高速公路系统，因为每天进城的车太多。",
+    "g": 3,
+    "cz": [
+     [
+      "规划者",
+      0
+     ],
+     [
+      "大都市",
+      3
+     ],
+     [
+      "高速公路",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "microprocessor",
+  "zh": "微处理器",
+  "syllables": [
+   "mi",
+   "cro",
+   "pro",
+   "ces",
+   "sor"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   4,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "This chip holds a tiny microprocessor.",
+    "zh": "这块芯片包含一个微处理器。",
+    "g": 1,
+    "cz": [
+     [
+      "芯片",
+      1
+     ],
+     [
+      "微处理器",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The microprocessor controls how the robot arm moves.",
+    "zh": "微处理器控制机械臂的动作。",
+    "g": 2,
+    "cz": [
+     [
+      "微处理器",
+      1
+     ],
+     [
+      "机械臂",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Engineers packed millions of tiny switches onto one microprocessor, so phones became far faster.",
+    "zh": "工程师把数百万个微型开关装进一个微处理器，手机因此快了很多。",
+    "g": 3,
+    "cz": [
+     [
+      "工程师",
+      0
+     ],
+     [
+      "微处理器",
+      8
+     ],
+     [
+      "手机",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "microscopic",
+  "zh": "微小的",
+  "syllables": [
+   "mi",
+   "cro",
+   "sco",
+   "pic"
+  ],
+  "tones": [
+   3,
+   1,
+   4,
+   2
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Pond water hides microscopic creatures.",
+    "zh": "池塘水里藏着微小的生物。",
+    "g": 1,
+    "cz": [
+     [
+      "池塘水",
+      0
+     ],
+     [
+      "微小",
+      3
+     ],
+     [
+      "生物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A microscope reveals microscopic life in one water drop.",
+    "zh": "显微镜能显现一滴水里的微小生命。",
+    "g": 2,
+    "cz": [
+     [
+      "显微镜",
+      1
+     ],
+     [
+      "微小",
+      3
+     ],
+     [
+      "生命",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The detective found a microscopic thread on the carpet, which became key evidence.",
+    "zh": "侦探在地毯上发现一根微小的纤维，后来成了关键证据。",
+    "g": 3,
+    "cz": [
+     [
+      "侦探",
+      1
+     ],
+     [
+      "微小",
+      4
+     ],
+     [
+      "纤维",
+      5
+     ],
+     [
+      "证据",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mighty",
+  "zh": "强大的",
+  "syllables": [
+   "migh",
+   "ty"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The mighty lion roared loudly.",
+    "zh": "强大的狮子大声吼叫。",
+    "g": 1,
+    "cz": [
+     [
+      "强大",
+      1
+     ],
+     [
+      "狮子",
+      2
+     ],
+     [
+      "吼叫",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A mighty storm knocked down many old trees.",
+    "zh": "一场强大的风暴刮倒了许多老树。",
+    "g": 2,
+    "cz": [
+     [
+      "强大",
+      1
+     ],
+     [
+      "风暴",
+      2
+     ],
+     [
+      "老树",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Legends tell of a mighty hero who lifted a huge stone to save villagers.",
+    "zh": "传说中有位强大的英雄举起巨石拯救了村民。",
+    "g": 3,
+    "cz": [
+     [
+      "传说",
+      0
+     ],
+     [
+      "强大",
+      4
+     ],
+     [
+      "英雄",
+      5
+     ]
+    ]
+   }
+  ]
+ }
+]

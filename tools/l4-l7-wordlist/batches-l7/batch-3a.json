@@ -1,0 +1,1803 @@
+[
+ {
+  "word": "buzz",
+  "zh": "嗡嗡声",
+  "syllables": [
+   "buzz"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Bees buzz around the flowers.",
+    "zh": "蜜蜂围着花朵嗡嗡叫。",
+    "g": 1,
+    "cz": [
+     [
+      "蜜蜂",
+      0
+     ],
+     [
+      "花朵",
+      4
+     ],
+     [
+      "嗡嗡",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "I hear a buzz near the beehive.",
+    "zh": "我听到蜂箱附近有嗡嗡声。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "听到",
+      1
+     ],
+     [
+      "蜂箱",
+      6
+     ],
+     [
+      "嗡嗡声",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The lazy fly made a soft buzz as it circled the sweet melon.",
+    "zh": "那只懒苍蝇围着甜瓜打转，发出轻轻的嗡嗡声。",
+    "g": 3,
+    "cz": [
+     [
+      "苍蝇",
+      2
+     ],
+     [
+      "甜瓜",
+      12
+     ],
+     [
+      "嗡嗡声",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bypass",
+  "zh": "旁路",
+  "syllables": [
+   "by",
+   "pass"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The water takes a bypass.",
+    "zh": "水流走了一条旁路。",
+    "g": 1,
+    "cz": [
+     [
+      "水流",
+      1
+     ],
+     [
+      "旁路",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Builders dug a bypass around the old town.",
+    "zh": "建设者在老城周围挖了一条旁路。",
+    "g": 2,
+    "cz": [
+     [
+      "建设者",
+      0
+     ],
+     [
+      "老城",
+      6
+     ],
+     [
+      "旁路",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The new road gives trucks a bypass, so they skip our quiet street.",
+    "zh": "新路给卡车修了一条旁路，让它们绕开我们安静的街道。",
+    "g": 3,
+    "cz": [
+     [
+      "新路",
+      2
+     ],
+     [
+      "卡车",
+      4
+     ],
+     [
+      "旁路",
+      6
+     ],
+     [
+      "街道",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "calculus",
+  "zh": "微积分",
+  "syllables": [
+   "cal",
+   "cu",
+   "lus"
+  ],
+  "tones": [
+   1,
+   5,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My cousin studies calculus.",
+    "zh": "我表哥学习微积分。",
+    "g": 1,
+    "cz": [
+     [
+      "表哥",
+      1
+     ],
+     [
+      "微积分",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Calculus helps engineers build strong bridges.",
+    "zh": "微积分帮助工程师建造坚固的桥。",
+    "g": 2,
+    "cz": [
+     [
+      "微积分",
+      0
+     ],
+     [
+      "工程师",
+      3
+     ],
+     [
+      "桥",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In high school, my sister learned calculus and said practice made it easy.",
+    "zh": "上高中时，姐姐学了微积分，她说练习让它变简单。",
+    "g": 3,
+    "cz": [
+     [
+      "高中",
+      2
+     ],
+     [
+      "姐姐",
+      4
+     ],
+     [
+      "微积分",
+      6
+     ],
+     [
+      "练习",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "calibration",
+  "zh": "校准",
+  "syllables": [
+   "cal",
+   "i",
+   "bra",
+   "tion"
+  ],
+  "tones": [
+   1,
+   5,
+   4,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The scale needs calibration.",
+    "zh": "这杆秤需要校准。",
+    "g": 1,
+    "cz": [
+     [
+      "秤",
+      1
+     ],
+     [
+      "校准",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The scientist checks the calibration of her thermometer.",
+    "zh": "科学家检查温度计的校准。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "温度计",
+      7
+     ],
+     [
+      "校准",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Before the race, the teacher did a careful calibration of the timer.",
+    "zh": "比赛前，老师对计时器做了仔细的校准。",
+    "g": 3,
+    "cz": [
+     [
+      "比赛前",
+      2
+     ],
+     [
+      "老师",
+      4
+     ],
+     [
+      "计时器",
+      10
+     ],
+     [
+      "校准",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cane",
+  "zh": "手杖",
+  "syllables": [
+   "cane"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandpa walks with a cane.",
+    "zh": "爷爷拄着手杖走路。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "手杖",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old man leans on his cane slowly.",
+    "zh": "老人慢慢地拄着手杖。",
+    "g": 2,
+    "cz": [
+     [
+      "老人",
+      1
+     ],
+     [
+      "慢慢地",
+      7
+     ],
+     [
+      "手杖",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "After hurting his knee, Uncle Lee used a wooden cane for a whole month.",
+    "zh": "膝盖受伤后，李叔叔用了一个月木手杖。",
+    "g": 3,
+    "cz": [
+     [
+      "膝盖",
+      3
+     ],
+     [
+      "叔叔",
+      4
+     ],
+     [
+      "木手杖",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "capability",
+  "zh": "能力",
+  "syllables": [
+   "ca",
+   "pa",
+   "bil",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   4,
+   5,
+   1,
+   5,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The robot shows great capability.",
+    "zh": "这个机器人展现出很强的能力。",
+    "g": 1,
+    "cz": [
+     [
+      "机器人",
+      1
+     ],
+     [
+      "能力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Each student has the capability to learn math.",
+    "zh": "每个学生都有学习数学的能力。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      1
+     ],
+     [
+      "数学",
+      7
+     ],
+     [
+      "能力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our robot dog has the capability to jump over boxes and fetch balls.",
+    "zh": "我们的机器狗有能力跳过箱子并捡回球。",
+    "g": 3,
+    "cz": [
+     [
+      "机器狗",
+      1
+     ],
+     [
+      "能力",
+      5
+     ],
+     [
+      "箱子",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "capacitance",
+  "zh": "电容量",
+  "syllables": [
+   "ca",
+   "pac",
+   "i",
+   "tance"
+  ],
+  "tones": [
+   4,
+   1,
+   5,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Capacitance stores electric charge.",
+    "zh": "电容量储存电荷。",
+    "g": 1,
+    "cz": [
+     [
+      "电容量",
+      0
+     ],
+     [
+      "电荷",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The capacitance of this part is very large.",
+    "zh": "这个零件的电容量非常大。",
+    "g": 2,
+    "cz": [
+     [
+      "零件",
+      4
+     ],
+     [
+      "电容量",
+      1
+     ],
+     [
+      "非常大",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In science class, we learned that capacitance shows how much charge a plate holds.",
+    "zh": "科学课上，我们学到电容量表示一块板能存多少电荷。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      1
+     ],
+     [
+      "电容量",
+      6
+     ],
+     [
+      "电荷",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "capacitor",
+  "zh": "电容器",
+  "syllables": [
+   "ca",
+   "pa",
+   "ci",
+   "tor"
+  ],
+  "tones": [
+   4,
+   5,
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The radio needs a capacitor.",
+    "zh": "收音机需要一个电容器。",
+    "g": 1,
+    "cz": [
+     [
+      "收音机",
+      1
+     ],
+     [
+      "电容器",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A capacitor stores energy for the flash light.",
+    "zh": "电容器为闪光灯储存能量。",
+    "g": 2,
+    "cz": [
+     [
+      "电容器",
+      1
+     ],
+     [
+      "闪光灯",
+      7
+     ],
+     [
+      "能量",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad replaced a broken capacitor inside the old radio, and music played again.",
+    "zh": "爸爸换掉了旧收音机里坏掉的电容器，音乐又响了起来。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "电容器",
+      4
+     ],
+     [
+      "音乐",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cape",
+  "zh": "海角",
+  "syllables": [
+   "cape"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The lighthouse stands on a cape.",
+    "zh": "灯塔立在海角上。",
+    "g": 1,
+    "cz": [
+     [
+      "灯塔",
+      1
+     ],
+     [
+      "海角",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our boat sailed around the rocky cape.",
+    "zh": "我们的船绕过了多岩石的海角。",
+    "g": 2,
+    "cz": [
+     [
+      "船",
+      1
+     ],
+     [
+      "多岩石的",
+      5
+     ],
+     [
+      "海角",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "From the high cape, we watched whales jump far below in the blue sea.",
+    "zh": "在高高的海角上，我们看到鲸鱼在下面的蓝色大海里跳跃。",
+    "g": 3,
+    "cz": [
+     [
+      "海角",
+      3
+     ],
+     [
+      "鲸鱼",
+      6
+     ],
+     [
+      "大海",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cartridge",
+  "zh": "墨盒",
+  "syllables": [
+   "car",
+   "tridge"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The printer needs a new cartridge.",
+    "zh": "打印机需要新墨盒。",
+    "g": 1,
+    "cz": [
+     [
+      "打印机",
+      1
+     ],
+     [
+      "墨盒",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad changed the ink cartridge in minutes.",
+    "zh": "爸爸几分钟就换好了墨盒。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "几分钟",
+      6
+     ],
+     [
+      "墨盒",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old game cartridge still works, so we can play it on rainy afternoons.",
+    "zh": "旧游戏卡带还能用，所以下雨的下午我们还能玩。",
+    "g": 3,
+    "cz": [
+     [
+      "游戏",
+      2
+     ],
+     [
+      "卡带",
+      3
+     ],
+     [
+      "下雨的下午",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "casualty",
+  "zh": "伤亡人员",
+  "syllables": [
+   "ca",
+   "su",
+   "al",
+   "ty"
+  ],
+  "tones": [
+   4,
+   5,
+   5,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The news reported one casualty.",
+    "zh": "新闻报道了一例伤亡。",
+    "g": 1,
+    "cz": [
+     [
+      "新闻",
+      1
+     ],
+     [
+      "伤亡",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The storm caused no casualty in our town.",
+    "zh": "这场风暴没有在我们镇造成伤亡。",
+    "g": 2,
+    "cz": [
+     [
+      "风暴",
+      1
+     ],
+     [
+      "镇",
+      7
+     ],
+     [
+      "伤亡",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Thankfully, quick help from firefighters meant the fire had only one casualty.",
+    "zh": "幸好消防员来得快，这场火灾只有一例伤亡。",
+    "g": 3,
+    "cz": [
+     [
+      "消防员",
+      4
+     ],
+     [
+      "火灾",
+      7
+     ],
+     [
+      "伤亡",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "catalyst",
+  "zh": "催化剂",
+  "syllables": [
+   "cat",
+   "a",
+   "lyst"
+  ],
+  "tones": [
+   1,
+   5,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The catalyst speeds up the reaction.",
+    "zh": "催化剂加快了反应。",
+    "g": 1,
+    "cz": [
+     [
+      "催化剂",
+      1
+     ],
+     [
+      "加快",
+      2
+     ],
+     [
+      "反应",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Students added a catalyst to the warm liquid.",
+    "zh": "学生们往温热的液体里加了催化剂。",
+    "g": 2,
+    "cz": [
+     [
+      "学生们",
+      0
+     ],
+     [
+      "液体",
+      7
+     ],
+     [
+      "催化剂",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In the lab, a little catalyst made the slow mixture bubble like soda.",
+    "zh": "在实验室里，一点点催化剂让慢腾腾的混合液像汽水一样冒泡。",
+    "g": 3,
+    "cz": [
+     [
+      "实验室",
+      2
+     ],
+     [
+      "催化剂",
+      5
+     ],
+     [
+      "汽水",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "causal",
+  "zh": "因果的",
+  "syllables": [
+   "cau",
+   "sal"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That is a causal link.",
+    "zh": "那是一条因果联系。",
+    "g": 1,
+    "cz": [
+     [
+      "因果",
+      3
+     ],
+     [
+      "联系",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The scientist looked for a causal reason.",
+    "zh": "科学家寻找因果上的原因。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "因果上的",
+      5
+     ],
+     [
+      "原因",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Less sleep has a causal effect on how sleepy we feel in class.",
+    "zh": "睡得少对我们上课有多困有因果影响。",
+    "g": 3,
+    "cz": [
+     [
+      "睡得少",
+      0
+     ],
+     [
+      "上课",
+      12
+     ],
+     [
+      "因果",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cavity",
+  "zh": "蛀洞",
+  "syllables": [
+   "cav",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The dentist found a cavity.",
+    "zh": "牙医发现了一个蛀洞。",
+    "g": 1,
+    "cz": [
+     [
+      "牙医",
+      1
+     ],
+     [
+      "蛀洞",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Too much candy gave him a cavity.",
+    "zh": "太多糖果让他有了蛀洞。",
+    "g": 2,
+    "cz": [
+     [
+      "糖果",
+      2
+     ],
+     [
+      "蛀洞",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Tim forgot to brush at night, so the dentist found a small cavity.",
+    "zh": "蒂姆晚上忘了刷牙，所以牙医发现了一个小蛀洞。",
+    "g": 3,
+    "cz": [
+     [
+      "刷牙",
+      3
+     ],
+     [
+      "牙医",
+      9
+     ],
+     [
+      "蛀洞",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "censor",
+  "zh": "审查员",
+  "syllables": [
+   "cen",
+   "sor"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The censor reads every letter.",
+    "zh": "审查员阅读每一封信。",
+    "g": 1,
+    "cz": [
+     [
+      "审查员",
+      1
+     ],
+     [
+      "信",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A censor checks stories before they print.",
+    "zh": "审查员在故事印刷前进行检查。",
+    "g": 2,
+    "cz": [
+     [
+      "审查员",
+      1
+     ],
+     [
+      "故事",
+      3
+     ],
+     [
+      "检查",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, the king's censor crossed out words he did not like in books.",
+    "zh": "很久以前，国王的审查员划掉了书里他不喜欢的词。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      0
+     ],
+     [
+      "审查员",
+      4
+     ],
+     [
+      "书里",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "centralize",
+  "zh": "集中",
+  "syllables": [
+   "cen",
+   "tral",
+   "ize"
+  ],
+  "tones": [
+   2,
+   5,
+   3
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They centralize all the books.",
+    "zh": "他们把书都集中起来。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "书",
+      4
+     ],
+     [
+      "集中",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The library will centralize maps from every room.",
+    "zh": "图书馆将把每个房间的地图集中起来。",
+    "g": 2,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "地图",
+      4
+     ],
+     [
+      "集中",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The school will centralize all sports gear in one big room near the gate.",
+    "zh": "学校将把所有运动器材集中到大门口的一个大房间里。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "集中",
+      3
+     ],
+     [
+      "大门口",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ceramic",
+  "zh": "陶瓷的",
+  "syllables": [
+   "ce",
+   "ram",
+   "ic"
+  ],
+  "tones": [
+   4,
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She painted a ceramic bowl.",
+    "zh": "她画了一个陶瓷碗。",
+    "g": 1,
+    "cz": [
+     [
+      "陶瓷",
+      3
+     ],
+     [
+      "碗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom keeps juice in a ceramic cup.",
+    "zh": "妈妈用陶瓷杯装果汁。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "陶瓷杯",
+      5
+     ],
+     [
+      "果汁",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "In art class, we shaped wet clay into ceramic mugs and painted them blue.",
+    "zh": "美术课上，我们把湿泥捏成陶瓷马克杯，并涂成蓝色。",
+    "g": 3,
+    "cz": [
+     [
+      "美术课",
+      2
+     ],
+     [
+      "陶瓷",
+      8
+     ],
+     [
+      "蓝色",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cereal",
+  "zh": "麦片",
+  "syllables": [
+   "ce",
+   "re",
+   "al"
+  ],
+  "tones": [
+   2,
+   5,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I eat cereal for breakfast.",
+    "zh": "我早餐吃麦片。",
+    "g": 1,
+    "cz": [
+     [
+      "早餐",
+      4
+     ],
+     [
+      "麦片",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "This cereal tastes sweet with cold milk.",
+    "zh": "这种麦片配冷牛奶很甜。",
+    "g": 2,
+    "cz": [
+     [
+      "麦片",
+      1
+     ],
+     [
+      "牛奶",
+      6
+     ],
+     [
+      "甜",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Every morning, Grandpa pours warm milk over his cereal and reads the paper.",
+    "zh": "每天早上，爷爷把温牛奶倒在麦片上，然后读报。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      2
+     ],
+     [
+      "牛奶",
+      6
+     ],
+     [
+      "麦片",
+      8
+     ],
+     [
+      "读报",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "charcoal",
+  "zh": "木炭",
+  "syllables": [
+   "char",
+   "coal"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad draws with charcoal.",
+    "zh": "爸爸用木炭画画。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "木炭",
+      3
+     ],
+     [
+      "画画",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The artist sketched a horse with charcoal.",
+    "zh": "画家用木炭画了一匹马。",
+    "g": 2,
+    "cz": [
+     [
+      "画家",
+      1
+     ],
+     [
+      "木炭",
+      6
+     ],
+     [
+      "马",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We toasted marshmallows over the hot charcoal until they turned golden brown.",
+    "zh": "我们在烧热的木炭上烤棉花糖，直到它们变成金棕色。",
+    "g": 3,
+    "cz": [
+     [
+      "木炭",
+      6
+     ],
+     [
+      "棉花糖",
+      2
+     ],
+     [
+      "金棕色",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "charm",
+  "zh": "魅力",
+  "syllables": [
+   "charm"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The puppy has great charm.",
+    "zh": "小狗很有魅力。",
+    "g": 1,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "魅力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Old towns have a quiet charm at night.",
+    "zh": "老城镇在夜晚有种安静的魅力。",
+    "g": 2,
+    "cz": [
+     [
+      "老城镇",
+      0
+     ],
+     [
+      "夜晚",
+      7
+     ],
+     [
+      "魅力",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My grandmother's warm smile is a charm that makes every visitor feel at home.",
+    "zh": "奶奶温暖的笑容有种魅力，让每位客人感到宾至如归。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      1
+     ],
+     [
+      "笑容",
+      3
+     ],
+     [
+      "魅力",
+      6
+     ],
+     [
+      "客人",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "charter",
+  "zh": "章程",
+  "syllables": [
+   "char",
+   "ter"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our club wrote a charter.",
+    "zh": "我们社团写了章程。",
+    "g": 1,
+    "cz": [
+     [
+      "社团",
+      1
+     ],
+     [
+      "章程",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The class charter lists our three rules.",
+    "zh": "班级章程列出了我们的三条规则。",
+    "g": 2,
+    "cz": [
+     [
+      "班级章程",
+      2
+     ],
+     [
+      "规则",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The new club charter says members must take turns feeding the class fish.",
+    "zh": "新的社团章程说，成员必须轮流喂班级的鱼。",
+    "g": 3,
+    "cz": [
+     [
+      "章程",
+      3
+     ],
+     [
+      "成员",
+      5
+     ],
+     [
+      "轮流",
+      8
+     ],
+     [
+      "鱼",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "chasm",
+  "zh": "深渊",
+  "syllables": [
+   "chasm"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A deep chasm split the ground.",
+    "zh": "地面裂出了一道深渊。",
+    "g": 1,
+    "cz": [
+     [
+      "地面",
+      5
+     ],
+     [
+      "深渊",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The old bridge fell into the rocky chasm.",
+    "zh": "旧桥掉进了多岩石的深渊。",
+    "g": 2,
+    "cz": [
+     [
+      "旧桥",
+      2
+     ],
+     [
+      "多岩石的",
+      6
+     ],
+     [
+      "深渊",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "We stood behind the fence and dropped pebbles into the dark chasm below.",
+    "zh": "我们站在栅栏后面，把小石子丢进下面黑暗的深渊。",
+    "g": 3,
+    "cz": [
+     [
+      "栅栏",
+      4
+     ],
+     [
+      "石子",
+      7
+     ],
+     [
+      "深渊",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "chatter",
+  "zh": "喋喋不休",
+  "syllables": [
+   "chat",
+   "ter"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The monkeys chatter all day.",
+    "zh": "猴子整天喋喋不休。",
+    "g": 1,
+    "cz": [
+     [
+      "猴子",
+      1
+     ],
+     [
+      "喋喋不休",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Parrots chatter loudly in the tall trees.",
+    "zh": "鹦鹉在高大的树上喋喋不休。",
+    "g": 2,
+    "cz": [
+     [
+      "鹦鹉",
+      0
+     ],
+     [
+      "树",
+      6
+     ],
+     [
+      "喋喋不休",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "During lunch break, my friends and I chatter about the funny movie we watched.",
+    "zh": "午休时，我和朋友们喋喋不休地聊我们看过的有趣电影。",
+    "g": 3,
+    "cz": [
+     [
+      "午休",
+      1
+     ],
+     [
+      "朋友们",
+      4
+     ],
+     [
+      "喋喋不休",
+      7
+     ],
+     [
+      "电影",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cherish",
+  "zh": "珍惜",
+  "syllables": [
+   "cher",
+   "ish"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I cherish my old teddy bear.",
+    "zh": "我珍惜我的旧泰迪熊。",
+    "g": 1,
+    "cz": [
+     [
+      "珍惜",
+      1
+     ],
+     [
+      "泰迪熊",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We cherish the photos from our trip.",
+    "zh": "我们珍惜旅行中拍的照片。",
+    "g": 2,
+    "cz": [
+     [
+      "珍惜",
+      1
+     ],
+     [
+      "旅行",
+      6
+     ],
+     [
+      "照片",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma says we should cherish time with family because the years pass so quickly.",
+    "zh": "奶奶说我们应该珍惜和家人在一起的时光，因为岁月流逝太快。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "珍惜",
+      4
+     ],
+     [
+      "家人",
+      7
+     ],
+     [
+      "时光",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "chestnut",
+  "zh": "板栗",
+  "syllables": [
+   "chest",
+   "nut"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I roasted a sweet chestnut.",
+    "zh": "我烤了一个香甜的板栗。",
+    "g": 1,
+    "cz": [
+     [
+      "烤",
+      1
+     ],
+     [
+      "板栗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Squirrels hide chestnuts before winter comes.",
+    "zh": "松鼠在冬天来临前藏好板栗。",
+    "g": 2,
+    "cz": [
+     [
+      "松鼠",
+      0
+     ],
+     [
+      "冬天",
+      4
+     ],
+     [
+      "板栗",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Each autumn, our family collects chestnuts under the big tree near the farm.",
+    "zh": "每年秋天，我们全家在农场附近的大树下捡板栗。",
+    "g": 3,
+    "cz": [
+     [
+      "秋天",
+      1
+     ],
+     [
+      "全家",
+      3
+     ],
+     [
+      "农场",
+      12
+     ],
+     [
+      "大树",
+      9
+     ],
+     [
+      "板栗",
+      5
+     ]
+    ]
+   }
+  ]
+ }
+]

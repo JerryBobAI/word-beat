@@ -1,0 +1,1955 @@
+[
+ {
+  "word": "divine",
+  "zh": "神圣的",
+  "syllables": [
+   "di",
+   "vine"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Ancient people built divine temples.",
+    "zh": "古人建造神圣的神殿。",
+    "g": 1,
+    "cz": [
+     [
+      "古人",
+      1
+     ],
+     [
+      "建造",
+      2
+     ],
+     [
+      "神圣的神殿",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old song tells of divine light.",
+    "zh": "这首古老的歌讲述神圣的光。",
+    "g": 2,
+    "cz": [
+     [
+      "古老的歌",
+      1
+     ],
+     [
+      "讲述",
+      3
+     ],
+     [
+      "神圣的光",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the kind girl believed divine power kept her family safe.",
+    "zh": "故事里，善良的女孩相信神圣的力量保护着她的家人。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "女孩",
+      5
+     ],
+     [
+      "相信",
+      6
+     ],
+     [
+      "神圣的力量",
+      7
+     ],
+     [
+      "家人",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "doctrine",
+  "zh": "学说；信条",
+  "syllables": [
+   "doc",
+   "trine"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The school teaches a simple doctrine.",
+    "zh": "这所学校教一个简单的学说。",
+    "g": 1,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "教",
+      2
+     ],
+     [
+      "学说",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher explained the old doctrine with a story.",
+    "zh": "老师用一个故事讲解这个古老的学说。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "故事",
+      8
+     ],
+     [
+      "古老的学说",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In history class, we learned that the old doctrine changed how people lived.",
+    "zh": "在历史课上，我们学到那个古老的学说改变了人们的生活。",
+    "g": 3,
+    "cz": [
+     [
+      "历史课",
+      1
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "学到",
+      4
+     ],
+     [
+      "古老的学说",
+      8
+     ],
+     [
+      "人们的生活",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "documentary",
+  "zh": "纪录片",
+  "syllables": [
+   "doc",
+   "u",
+   "men",
+   "ta",
+   "ry"
+  ],
+  "tones": [
+   1,
+   1,
+   3,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We watched a panda documentary.",
+    "zh": "我们看了一部熊猫纪录片。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "熊猫",
+      3
+     ],
+     [
+      "纪录片",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The documentary about dolphins starts at seven tonight.",
+    "zh": "关于海豚的纪录片今晚七点开始。",
+    "g": 2,
+    "cz": [
+     [
+      "海豚",
+      3
+     ],
+     [
+      "纪录片",
+      1
+     ],
+     [
+      "今晚",
+      7
+     ],
+     [
+      "七点",
+      6
+     ],
+     [
+      "开始",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My father and I watched a long documentary about wild animals in Africa.",
+    "zh": "我和爸爸看了一部关于非洲野生动物的长纪录片。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      1
+     ],
+     [
+      "非洲",
+      12
+     ],
+     [
+      "野生动物",
+      10
+     ],
+     [
+      "长纪录片",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "domain",
+  "zh": "领域",
+  "syllables": [
+   "do",
+   "main"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Math is his strongest domain.",
+    "zh": "数学是他最强的领域。",
+    "g": 1,
+    "cz": [
+     [
+      "数学",
+      0
+     ],
+     [
+      "最强的",
+      3
+     ],
+     [
+      "领域",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Cooking belongs to a different domain than science.",
+    "zh": "烹饪属于和科学不同的领域。",
+    "g": 2,
+    "cz": [
+     [
+      "烹饪",
+      0
+     ],
+     [
+      "科学",
+      7
+     ],
+     [
+      "领域",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My sister works in the domain of computer games and draws the characters.",
+    "zh": "我姐姐在电脑游戏领域工作，并绘制那些角色。",
+    "g": 3,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "电脑游戏",
+      7
+     ],
+     [
+      "领域",
+      5
+     ],
+     [
+      "绘制",
+      10
+     ],
+     [
+      "角色",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dome",
+  "zh": "圆顶",
+  "syllables": [
+   "dome"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The temple has a golden dome.",
+    "zh": "这座神庙有个金色的圆顶。",
+    "g": 1,
+    "cz": [
+     [
+      "神庙",
+      1
+     ],
+     [
+      "金色",
+      4
+     ],
+     [
+      "圆顶",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A huge glass dome covers the desert garden.",
+    "zh": "一个巨大的玻璃圆顶罩着沙漠花园。",
+    "g": 2,
+    "cz": [
+     [
+      "巨大",
+      1
+     ],
+     [
+      "玻璃",
+      2
+     ],
+     [
+      "圆顶",
+      3
+     ],
+     [
+      "沙漠花园",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The museum's new roof is a glass dome that glows at sunset.",
+    "zh": "博物馆的新屋顶是一个日落时会发光的玻璃圆顶。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "新屋顶",
+      3
+     ],
+     [
+      "日落",
+      11
+     ],
+     [
+      "发光",
+      9
+     ],
+     [
+      "玻璃圆顶",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dominant",
+  "zh": "主要的；占优的",
+  "syllables": [
+   "do",
+   "mi",
+   "nant"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Blue is the dominant color here.",
+    "zh": "蓝色是这里的主要颜色。",
+    "g": 1,
+    "cz": [
+     [
+      "蓝色",
+      0
+     ],
+     [
+      "主要",
+      3
+     ],
+     [
+      "颜色",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The tall tree is dominant in our garden.",
+    "zh": "那棵高树在我们花园里占主导。",
+    "g": 2,
+    "cz": [
+     [
+      "高树",
+      2
+     ],
+     [
+      "花园",
+      7
+     ],
+     [
+      "占主导",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the forest, one tall tree is dominant and its leaves block the light.",
+    "zh": "在森林里，一棵高树占主导，它的叶子挡住了下面的光。",
+    "g": 3,
+    "cz": [
+     [
+      "森林",
+      2
+     ],
+     [
+      "高树",
+      6
+     ],
+     [
+      "占主导",
+      7
+     ],
+     [
+      "叶子",
+      11
+     ],
+     [
+      "光",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "donate",
+  "zh": "捐赠",
+  "syllables": [
+   "do",
+   "nate"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We donate old books gladly.",
+    "zh": "我们乐意捐赠旧书。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "捐赠",
+      1
+     ],
+     [
+      "旧书",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My family will donate warm clothes this winter.",
+    "zh": "今年冬天我们家要捐赠暖和的衣服。",
+    "g": 2,
+    "cz": [
+     [
+      "今年冬天",
+      7
+     ],
+     [
+      "我们家",
+      1
+     ],
+     [
+      "捐赠",
+      3
+     ],
+     [
+      "衣服",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our class will donate the money from the school fair to the animal shelter.",
+    "zh": "我们班要把义卖会赚的钱捐赠给动物收容所。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班",
+      1
+     ],
+     [
+      "义卖会",
+      9
+     ],
+     [
+      "钱",
+      5
+     ],
+     [
+      "捐赠",
+      3
+     ],
+     [
+      "动物收容所",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "doom",
+  "zh": "厄运",
+  "syllables": [
+   "doom"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The ship sailed toward its doom.",
+    "zh": "那艘船驶向它的厄运。",
+    "g": 1,
+    "cz": [
+     [
+      "船",
+      1
+     ],
+     [
+      "驶向",
+      2
+     ],
+     [
+      "厄运",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The little boat met its doom in the storm.",
+    "zh": "小船在风暴中遭遇了厄运。",
+    "g": 2,
+    "cz": [
+     [
+      "小船",
+      2
+     ],
+     [
+      "风暴",
+      8
+     ],
+     [
+      "厄运",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the tale, a wise mouse warned the cat about its doom.",
+    "zh": "故事里，聪明的老鼠向猫警告了它即将到来的厄运。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "老鼠",
+      5
+     ],
+     [
+      "猫",
+      8
+     ],
+     [
+      "警告",
+      6
+     ],
+     [
+      "厄运",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dormant",
+  "zh": "休眠的",
+  "syllables": [
+   "dor",
+   "mant"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The volcano is still dormant.",
+    "zh": "火山仍然是休眠的。",
+    "g": 1,
+    "cz": [
+     [
+      "火山",
+      1
+     ],
+     [
+      "休眠的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Many seeds stay dormant until spring arrives.",
+    "zh": "许多种子保持休眠直到春天来临。",
+    "g": 2,
+    "cz": [
+     [
+      "种子",
+      1
+     ],
+     [
+      "休眠",
+      3
+     ],
+     [
+      "春天",
+      5
+     ],
+     [
+      "来临",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The old volcano looks quiet, but it is only dormant and may wake up.",
+    "zh": "这座老火山看起来很安静，但它只是休眠着，也许还会醒来。",
+    "g": 3,
+    "cz": [
+     [
+      "老火山",
+      2
+     ],
+     [
+      "安静",
+      4
+     ],
+     [
+      "休眠",
+      9
+     ],
+     [
+      "醒来",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dove",
+  "zh": "鸽子",
+  "syllables": [
+   "dove"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A white dove flew past.",
+    "zh": "一只白鸽飞过去了。",
+    "g": 1,
+    "cz": [
+     [
+      "一只",
+      0
+     ],
+     [
+      "白鸽",
+      2
+     ],
+     [
+      "飞过",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The dove built a nest on our balcony.",
+    "zh": "鸽子在我们阳台筑了一个巢。",
+    "g": 2,
+    "cz": [
+     [
+      "鸽子",
+      1
+     ],
+     [
+      "阳台",
+      7
+     ],
+     [
+      "巢",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the story, a small dove carries a green branch to show peace.",
+    "zh": "故事里，一只小鸽子衔着绿枝表示和平。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "小鸽子",
+      5
+     ],
+     [
+      "绿枝",
+      9
+     ],
+     [
+      "和平",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "downturn",
+  "zh": "低迷；下滑",
+  "syllables": [
+   "down",
+   "turn"
+  ],
+  "tones": [
+   4,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The toy market saw a downturn.",
+    "zh": "玩具市场出现了低迷。",
+    "g": 1,
+    "cz": [
+     [
+      "玩具市场",
+      2
+     ],
+     [
+      "低迷",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Ice cream sales hit a downturn in winter.",
+    "zh": "冬天冰淇淋销量遭遇下滑。",
+    "g": 2,
+    "cz": [
+     [
+      "冬天",
+      7
+     ],
+     [
+      "销量",
+      2
+     ],
+     [
+      "下滑",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The fruit farm had a downturn last summer because heavy rain kept visitors away.",
+    "zh": "去年夏天果园生意下滑，因为大雨赶走了游客。",
+    "g": 3,
+    "cz": [
+     [
+      "去年夏天",
+      7
+     ],
+     [
+      "果园",
+      2
+     ],
+     [
+      "下滑",
+      5
+     ],
+     [
+      "大雨",
+      10
+     ],
+     [
+      "游客",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "drainage",
+  "zh": "排水",
+  "syllables": [
+   "drain",
+   "age"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The field needs better drainage.",
+    "zh": "这块田需要更好的排水。",
+    "g": 1,
+    "cz": [
+     [
+      "田",
+      1
+     ],
+     [
+      "需要",
+      2
+     ],
+     [
+      "排水",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Good drainage keeps plant roots healthy and strong.",
+    "zh": "良好的排水让植物根系健康强壮。",
+    "g": 2,
+    "cz": [
+     [
+      "排水",
+      1
+     ],
+     [
+      "植物",
+      3
+     ],
+     [
+      "根系",
+      4
+     ],
+     [
+      "健康强壮",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After the rain, the new drainage system carried water away from the playground quickly.",
+    "zh": "雨后，新的排水系统很快把水从操场排走了。",
+    "g": 3,
+    "cz": [
+     [
+      "雨后",
+      2
+     ],
+     [
+      "排水系统",
+      5
+     ],
+     [
+      "水",
+      8
+     ],
+     [
+      "操场",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "drastic",
+  "zh": "激烈的",
+  "syllables": [
+   "dras",
+   "tic"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The team made drastic changes.",
+    "zh": "队伍做出了激烈的改变。",
+    "g": 1,
+    "cz": [
+     [
+      "队伍",
+      1
+     ],
+     [
+      "激烈",
+      3
+     ],
+     [
+      "改变",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Cutting all sweets at once is drastic.",
+    "zh": "一下子不吃所有糖果太激烈了。",
+    "g": 2,
+    "cz": [
+     [
+      "糖果",
+      2
+     ],
+     [
+      "激烈",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The coach said a drastic plan is bad, so small healthy steps work better.",
+    "zh": "教练说太激烈的计划有害，所以小小的健康步骤更有效。",
+    "g": 3,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "激烈",
+      4
+     ],
+     [
+      "计划",
+      5
+     ],
+     [
+      "健康步骤",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dreadful",
+  "zh": "可怕的",
+  "syllables": [
+   "dread",
+   "ful"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The storm was truly dreadful.",
+    "zh": "那场风暴真可怕。",
+    "g": 1,
+    "cz": [
+     [
+      "风暴",
+      1
+     ],
+     [
+      "可怕",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The monster in the story has a dreadful roar.",
+    "zh": "故事里的怪物有一声可怕的吼叫。",
+    "g": 2,
+    "cz": [
+     [
+      "怪物",
+      1
+     ],
+     [
+      "可怕的吼叫",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, people ran inside when they heard dreadful thunder over the mountains.",
+    "zh": "很久以前，人们一听到山上滚过的可怕雷声就跑进屋里。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      0
+     ],
+     [
+      "人们",
+      2
+     ],
+     [
+      "可怕雷声",
+      8
+     ],
+     [
+      "跑进屋里",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dubious",
+  "zh": "可疑的",
+  "syllables": [
+   "du",
+   "bi",
+   "ous"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That old map looks dubious.",
+    "zh": "那张旧地图看起来可疑。",
+    "g": 1,
+    "cz": [
+     [
+      "旧地图",
+      2
+     ],
+     [
+      "可疑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The fox gave a dubious excuse for stealing.",
+    "zh": "狐狸为偷窃找了个可疑的借口。",
+    "g": 2,
+    "cz": [
+     [
+      "狐狸",
+      1
+     ],
+     [
+      "可疑的借口",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The salesman made a dubious promise about a pen that never fails any test.",
+    "zh": "推销员做了一个可疑的承诺，说他的笔考试从不失败。",
+    "g": 3,
+    "cz": [
+     [
+      "推销员",
+      1
+     ],
+     [
+      "可疑的",
+      4
+     ],
+     [
+      "承诺",
+      5
+     ],
+     [
+      "笔",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "duke",
+  "zh": "公爵",
+  "syllables": [
+   "duke"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old duke loves horses.",
+    "zh": "老公爵喜爱马。",
+    "g": 1,
+    "cz": [
+     [
+      "公爵",
+      2
+     ],
+     [
+      "马",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A kind duke once ruled this small town.",
+    "zh": "一位善良的公爵曾统治这座小镇。",
+    "g": 2,
+    "cz": [
+     [
+      "公爵",
+      2
+     ],
+     [
+      "统治",
+      4
+     ],
+     [
+      "小镇",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In the history book, a young duke built a big library for village children.",
+    "zh": "历史书里，一位年轻的公爵为村里的孩子们建了一座大图书馆。",
+    "g": 3,
+    "cz": [
+     [
+      "历史书",
+      1
+     ],
+     [
+      "公爵",
+      6
+     ],
+     [
+      "村里的孩子们",
+      13
+     ],
+     [
+      "大图书馆",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dully",
+  "zh": "沉闷地",
+  "syllables": [
+   "dull",
+   "y"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The old bell rang dully.",
+    "zh": "旧钟沉闷地响着。",
+    "g": 1,
+    "cz": [
+     [
+      "旧钟",
+      2
+     ],
+     [
+      "沉闷地",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The tired student read the page dully.",
+    "zh": "疲倦的学生沉闷地读着那一页。",
+    "g": 2,
+    "cz": [
+     [
+      "疲倦的学生",
+      2
+     ],
+     [
+      "沉闷地",
+      6
+     ],
+     [
+      "那一页",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The kitten watched raindrops slide dully down the window all afternoon.",
+    "zh": "小猫整个下午看着雨滴沉闷地滑下窗户。",
+    "g": 3,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "整个下午",
+      10
+     ],
+     [
+      "雨滴",
+      3
+     ],
+     [
+      "沉闷地",
+      5
+     ],
+     [
+      "窗户",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "duplicate",
+  "zh": "复制",
+  "syllables": [
+   "du",
+   "pli",
+   "cate"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please duplicate this drawing for me.",
+    "zh": "请为我复制这幅画。",
+    "g": 1,
+    "cz": [
+     [
+      "复制",
+      1
+     ],
+     [
+      "画",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The copy machine can duplicate one page in seconds.",
+    "zh": "复印机几秒就能复制一页。",
+    "g": 2,
+    "cz": [
+     [
+      "复印机",
+      2
+     ],
+     [
+      "复制",
+      4
+     ],
+     [
+      "一页",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The art teacher asked us to duplicate the famous picture with crayons.",
+    "zh": "美术老师让我们用蜡笔复制那幅名画。",
+    "g": 3,
+    "cz": [
+     [
+      "美术老师",
+      2
+     ],
+     [
+      "蜡笔",
+      11
+     ],
+     [
+      "复制",
+      6
+     ],
+     [
+      "名画",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dwarf",
+  "zh": "小矮人",
+  "syllables": [
+   "dwarf"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The dwarf knows every mountain path.",
+    "zh": "小矮人认识每条山路。",
+    "g": 1,
+    "cz": [
+     [
+      "小矮人",
+      1
+     ],
+     [
+      "山路",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A friendly dwarf showed us the hidden door.",
+    "zh": "一个友好的小矮人给我们指了暗门。",
+    "g": 2,
+    "cz": [
+     [
+      "友好的",
+      1
+     ],
+     [
+      "小矮人",
+      2
+     ],
+     [
+      "暗门",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In the fairy tale, seven dwarfs guard the little house in the forest.",
+    "zh": "童话里，七个小矮人守护着森林里的小房子。",
+    "g": 3,
+    "cz": [
+     [
+      "童话里",
+      3
+     ],
+     [
+      "小矮人",
+      5
+     ],
+     [
+      "守护",
+      6
+     ],
+     [
+      "小房子",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dwell",
+  "zh": "居住",
+  "syllables": [
+   "dwell"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Owls dwell in old towers.",
+    "zh": "猫头鹰住在旧塔里。",
+    "g": 1,
+    "cz": [
+     [
+      "猫头鹰",
+      0
+     ],
+     [
+      "住",
+      1
+     ],
+     [
+      "旧塔",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Sea birds dwell on the rocky shore all year.",
+    "zh": "海鸟一年到头住在多岩石的海岸。",
+    "g": 2,
+    "cz": [
+     [
+      "海鸟",
+      1
+     ],
+     [
+      "住",
+      2
+     ],
+     [
+      "海岸",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, fishermen chose to dwell beside the lake and catch fish at sunrise.",
+    "zh": "很久以前，渔民们选择住在湖边，好在日出时捕鱼。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      0
+     ],
+     [
+      "渔民",
+      2
+     ],
+     [
+      "住",
+      5
+     ],
+     [
+      "湖边",
+      8
+     ],
+     [
+      "捕鱼",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dynamical",
+  "zh": "动力的；动态的",
+  "syllables": [
+   "dy",
+   "nam",
+   "i",
+   "cal"
+  ],
+  "tones": [
+   1,
+   3,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This machine shows dynamical balance.",
+    "zh": "这台机器展示动态平衡。",
+    "g": 1,
+    "cz": [
+     [
+      "机器",
+      1
+     ],
+     [
+      "展示",
+      2
+     ],
+     [
+      "动态",
+      3
+     ],
+     [
+      "平衡",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The dynamical model shows how the wind moves.",
+    "zh": "动态模型展示风如何移动。",
+    "g": 2,
+    "cz": [
+     [
+      "动态模型",
+      1
+     ],
+     [
+      "展示",
+      3
+     ],
+     [
+      "风",
+      6
+     ],
+     [
+      "移动",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In science club, we built a dynamical model of the solar system that spins.",
+    "zh": "在科学社，我们做了一个会转的太阳系动态模型。",
+    "g": 3,
+    "cz": [
+     [
+      "科学社",
+      1
+     ],
+     [
+      "太阳系",
+      10
+     ],
+     [
+      "动态模型",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dynamo",
+  "zh": "发电机",
+  "syllables": [
+   "dy",
+   "na",
+   "mo"
+  ],
+  "tones": [
+   1,
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old dynamo powers the lamps.",
+    "zh": "旧发电机给这些灯供电。",
+    "g": 1,
+    "cz": [
+     [
+      "发电机",
+      2
+     ],
+     [
+      "灯",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A small dynamo on the bike powers the headlight.",
+    "zh": "自行车上的小发电机给前灯供电。",
+    "g": 2,
+    "cz": [
+     [
+      "自行车",
+      5
+     ],
+     [
+      "小发电机",
+      2
+     ],
+     [
+      "前灯",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In science class, we turned a wheel and the little dynamo lit the bulb.",
+    "zh": "科学课上，我们转动轮子，小发电机就把灯泡点亮了。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      1
+     ],
+     [
+      "轮子",
+      6
+     ],
+     [
+      "小发电机",
+      10
+     ],
+     [
+      "灯泡",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "earnings",
+  "zh": "收入；赚的钱",
+  "syllables": [
+   "earn",
+   "ings"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "His paper route earnings grew.",
+    "zh": "他送报的收入增长了。",
+    "g": 1,
+    "cz": [
+     [
+      "送报的",
+      2
+     ],
+     [
+      "收入",
+      3
+     ],
+     [
+      "增长",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She saved all her earnings from the lemonade stand.",
+    "zh": "她攒下了柠檬水摊赚的全部收入。",
+    "g": 2,
+    "cz": [
+     [
+      "攒下了",
+      1
+     ],
+     [
+      "柠檬水摊",
+      7
+     ],
+     [
+      "收入",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The kind boy gave all his earnings from selling cookies to the animal shelter.",
+    "zh": "善良的男孩把卖饼干赚的全部收入给了动物收容所。",
+    "g": 3,
+    "cz": [
+     [
+      "男孩",
+      2
+     ],
+     [
+      "卖饼干赚的全部收入",
+      6
+     ],
+     [
+      "动物收容所",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "earthenware",
+  "zh": "陶器",
+  "syllables": [
+   "earth",
+   "en",
+   "ware"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandma keeps old earthenware jars.",
+    "zh": "奶奶收着旧陶器罐。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "旧",
+      2
+     ],
+     [
+      "陶器",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The museum shows earthenware pots made long ago.",
+    "zh": "博物馆展出很久以前做的陶器罐。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "很久以前",
+      7
+     ],
+     [
+      "陶器罐",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In art class, we shaped clay into small earthenware bowls and dried them.",
+    "zh": "美术课上，我们把黏土捏成小陶碗，再把它们晒干。",
+    "g": 3,
+    "cz": [
+     [
+      "美术课",
+      2
+     ],
+     [
+      "黏土",
+      6
+     ],
+     [
+      "陶碗",
+      8
+     ],
+     [
+      "晒干",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "eastward",
+  "zh": "向东",
+  "syllables": [
+   "east",
+   "ward"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The ducks flew eastward together.",
+    "zh": "鸭子们一起向东飞去。",
+    "g": 1,
+    "cz": [
+     [
+      "鸭子们",
+      1
+     ],
+     [
+      "向东",
+      3
+     ],
+     [
+      "飞",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The old road runs eastward from our school gate.",
+    "zh": "那条旧路从我们校门向东延伸。",
+    "g": 2,
+    "cz": [
+     [
+      "旧路",
+      2
+     ],
+     [
+      "校门",
+      8
+     ],
+     [
+      "向东",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "At sunrise, our family drove eastward along the coast to watch the waves.",
+    "zh": "日出时，我们一家沿着海岸向东开车去看海浪。",
+    "g": 3,
+    "cz": [
+     [
+      "日出时",
+      1
+     ],
+     [
+      "我们一家",
+      3
+     ],
+     [
+      "海岸",
+      8
+     ],
+     [
+      "向东",
+      5
+     ],
+     [
+      "海浪",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

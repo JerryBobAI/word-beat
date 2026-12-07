@@ -1,0 +1,2331 @@
+[
+  {
+    "word": "icy",
+    "zh": "冰冷的",
+    "syllables": [
+      "i",
+      "cy"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "lv": 7,
+    "pos": "adj",
+    "sents": [
+      {
+        "t": "The icy wind is cold.",
+        "zh": "那阵冰冷的寒风很冷。",
+        "g": 1,
+        "cz": [
+          [
+            "那阵",
+            0
+          ],
+          [
+            "冰冷的",
+            1
+          ],
+          [
+            "寒风",
+            2
+          ],
+          [
+            "冷",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Her hands felt icy after the snowball fight.",
+        "zh": "雪仗之后，她的双手感觉冰冷。",
+        "g": 2,
+        "cz": [
+          [
+            "雪仗",
+            6
+          ],
+          [
+            "之后",
+            4
+          ],
+          [
+            "她的",
+            0
+          ],
+          [
+            "双手",
+            1
+          ],
+          [
+            "感觉",
+            2
+          ],
+          [
+            "冰冷",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The brave swimmer crossed the icy river without stopping once to rest.",
+        "zh": "那位勇敢的游泳者游过了冰冷的河，没有停下来休息。",
+        "g": 3,
+        "cz": [
+          [
+            "那位",
+            0
+          ],
+          [
+            "勇敢的",
+            1
+          ],
+          [
+            "游泳者",
+            2
+          ],
+          [
+            "冰冷的",
+            5
+          ],
+          [
+            "河",
+            6
+          ],
+          [
+            "休息",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "idealism",
+    "zh": "理想主义",
+    "syllables": [
+      "i",
+      "de",
+      "al",
+      "ism"
+    ],
+    "tones": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "His idealism helps many people.",
+        "zh": "他的理想主义帮助了很多人。",
+        "g": 1,
+        "cz": [
+          [
+            "他的",
+            0
+          ],
+          [
+            "理想主义",
+            1
+          ],
+          [
+            "帮助",
+            2
+          ],
+          [
+            "很多",
+            3
+          ],
+          [
+            "人",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "She kept her idealism when work became hard.",
+        "zh": "当工作变难时，她保持着理想主义。",
+        "g": 2,
+        "cz": [
+          [
+            "工作",
+            5
+          ],
+          [
+            "她",
+            0
+          ],
+          [
+            "保持着",
+            1
+          ],
+          [
+            "理想主义",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "His idealism inspired the whole team to build a school for village children.",
+        "zh": "他的理想主义激励了整个团队去为村里的孩子建学校。",
+        "g": 3,
+        "cz": [
+          [
+            "他的",
+            0
+          ],
+          [
+            "理想主义",
+            1
+          ],
+          [
+            "激励",
+            2
+          ],
+          [
+            "整个",
+            4
+          ],
+          [
+            "团队",
+            5
+          ],
+          [
+            "孩子",
+            12
+          ],
+          [
+            "学校",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ideally",
+    "zh": "理想地",
+    "syllables": [
+      "i",
+      "de",
+      "al",
+      "ly"
+    ],
+    "tones": [
+      2,
+      3,
+      1,
+      1
+    ],
+    "lv": 7,
+    "pos": "adv",
+    "sents": [
+      {
+        "t": "Ideally, we should leave early.",
+        "zh": "理想地，我们应该早点出发。",
+        "g": 1,
+        "cz": [
+          [
+            "理想地",
+            0
+          ],
+          [
+            "我们",
+            1
+          ],
+          [
+            "应该",
+            2
+          ],
+          [
+            "早点",
+            4
+          ],
+          [
+            "出发",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Ideally, you finish your homework before dinner time.",
+        "zh": "理想地，你在晚饭之前完成作业。",
+        "g": 2,
+        "cz": [
+          [
+            "理想地",
+            0
+          ],
+          [
+            "你",
+            1
+          ],
+          [
+            "晚饭",
+            6
+          ],
+          [
+            "之前",
+            5
+          ],
+          [
+            "完成",
+            2
+          ],
+          [
+            "作业",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Ideally, every child would have a quiet room for reading and studying after school.",
+        "zh": "理想地，每个孩子都该有一间安静的房间用来阅读和学习。",
+        "g": 3,
+        "cz": [
+          [
+            "理想地",
+            0
+          ],
+          [
+            "每个",
+            1
+          ],
+          [
+            "孩子",
+            2
+          ],
+          [
+            "安静的",
+            6
+          ],
+          [
+            "房间",
+            7
+          ],
+          [
+            "阅读",
+            9
+          ],
+          [
+            "和",
+            10
+          ],
+          [
+            "学习",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ideology",
+    "zh": "意识形态",
+    "syllables": [
+      "i",
+      "de",
+      "ol",
+      "o",
+      "gy"
+    ],
+    "tones": [
+      2,
+      3,
+      4,
+      1,
+      4
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Their ideology values sharing.",
+        "zh": "他们的意识形态看重分享。",
+        "g": 1,
+        "cz": [
+          [
+            "他们的",
+            0
+          ],
+          [
+            "意识形态",
+            1
+          ],
+          [
+            "看重",
+            2
+          ],
+          [
+            "分享",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The party built its ideology on fairness.",
+        "zh": "这个政党把意识形态建立在公平之上。",
+        "g": 2,
+        "cz": [
+          [
+            "这个",
+            0
+          ],
+          [
+            "政党",
+            1
+          ],
+          [
+            "意识形态",
+            4
+          ],
+          [
+            "公平",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The old empire spread its ideology through schools, newspapers, and loud public speeches.",
+        "zh": "古老的帝国通过学校和报纸传播了它的意识形态。",
+        "g": 3,
+        "cz": [
+          [
+            "帝国",
+            1
+          ],
+          [
+            "通过",
+            2
+          ],
+          [
+            "学校",
+            7
+          ],
+          [
+            "和",
+            8
+          ],
+          [
+            "了",
+            3
+          ],
+          [
+            "它的",
+            4
+          ],
+          [
+            "意识形态",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "idiot",
+    "zh": "笨蛋",
+    "syllables": [
+      "id",
+      "i",
+      "ot"
+    ],
+    "tones": [
+      3,
+      2,
+      1
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Do not be an idiot.",
+        "zh": "别做一个笨蛋。",
+        "g": 1,
+        "cz": [
+          [
+            "别",
+            0
+          ],
+          [
+            "做",
+            2
+          ],
+          [
+            "一个",
+            3
+          ],
+          [
+            "笨蛋",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Only an idiot would swim in the frozen lake.",
+        "zh": "只有笨蛋才会在结冰的湖里游泳。",
+        "g": 2,
+        "cz": [
+          [
+            "只有",
+            0
+          ],
+          [
+            "笨蛋",
+            2
+          ],
+          [
+            "结冰的",
+            7
+          ],
+          [
+            "湖里",
+            8
+          ],
+          [
+            "游泳",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "He felt like an idiot when the keys were locked inside his car.",
+        "zh": "钥匙被锁在车里时，他觉得自己像个笨蛋。",
+        "g": 3,
+        "cz": [
+          [
+            "钥匙",
+            7
+          ],
+          [
+            "车里",
+            12
+          ],
+          [
+            "他",
+            0
+          ],
+          [
+            "觉得",
+            1
+          ],
+          [
+            "笨蛋",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "idleness",
+    "zh": "懒散",
+    "syllables": [
+      "i",
+      "dle",
+      "ness"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Idleness makes the day long.",
+        "zh": "懒散让日子变得漫长。",
+        "g": 1,
+        "cz": [
+          [
+            "懒散",
+            0
+          ],
+          [
+            "日子",
+            3
+          ],
+          [
+            "漫长",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "After a week of idleness, he returned to school.",
+        "zh": "懒散了一周后，他回到学校。",
+        "g": 2,
+        "cz": [
+          [
+            "懒散",
+            4
+          ],
+          [
+            "一周",
+            2
+          ],
+          [
+            "他",
+            5
+          ],
+          [
+            "学校",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The coach warned that idleness during the holidays would ruin the players' fitness.",
+        "zh": "教练警告说假期里的懒散会毁掉球员的体能。",
+        "g": 3,
+        "cz": [
+          [
+            "教练",
+            1
+          ],
+          [
+            "警告",
+            2
+          ],
+          [
+            "假期",
+            7
+          ],
+          [
+            "懒散",
+            4
+          ],
+          [
+            "毁掉",
+            9
+          ],
+          [
+            "球员",
+            11
+          ],
+          [
+            "体能",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ignite",
+    "zh": "点燃",
+    "syllables": [
+      "ig",
+      "nite"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "lv": 7,
+    "pos": "v",
+    "sents": [
+      {
+        "t": "Do not ignite the fire.",
+        "zh": "不要点燃火。",
+        "g": 1,
+        "cz": [
+          [
+            "不要",
+            0
+          ],
+          [
+            "点燃",
+            2
+          ],
+          [
+            "火",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "One small spark can ignite the dry leaves fast.",
+        "zh": "一点火星就能点燃干燥的叶子。",
+        "g": 2,
+        "cz": [
+          [
+            "一点",
+            0
+          ],
+          [
+            "火星",
+            2
+          ],
+          [
+            "点燃",
+            4
+          ],
+          [
+            "干燥的",
+            6
+          ],
+          [
+            "叶子",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "His brave speech was enough to ignite hope in the tired workers' hearts.",
+        "zh": "他勇敢的演讲足以点燃疲惫的工人心中的希望。",
+        "g": 3,
+        "cz": [
+          [
+            "他",
+            0
+          ],
+          [
+            "勇敢的",
+            1
+          ],
+          [
+            "演讲",
+            2
+          ],
+          [
+            "点燃",
+            6
+          ],
+          [
+            "疲惫的",
+            10
+          ],
+          [
+            "工人",
+            11
+          ],
+          [
+            "希望",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ignorance",
+    "zh": "无知",
+    "syllables": [
+      "ig",
+      "no",
+      "rance"
+    ],
+    "tones": [
+      4,
+      1,
+      4
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Ignorance is not a crime.",
+        "zh": "无知不是罪。",
+        "g": 1,
+        "cz": [
+          [
+            "无知",
+            0
+          ],
+          [
+            "不是",
+            1
+          ],
+          [
+            "罪",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "His ignorance of the rules caused much trouble.",
+        "zh": "他对规则的无知造成了很多麻烦。",
+        "g": 2,
+        "cz": [
+          [
+            "他",
+            0
+          ],
+          [
+            "规则的",
+            4
+          ],
+          [
+            "无知",
+            1
+          ],
+          [
+            "麻烦",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Fear often grows out of ignorance, because people fear what they do not understand.",
+        "zh": "恐惧常常源于无知，因为人们害怕自己不懂的东西。",
+        "g": 3,
+        "cz": [
+          [
+            "恐惧",
+            0
+          ],
+          [
+            "常常",
+            1
+          ],
+          [
+            "无知",
+            5
+          ],
+          [
+            "人们",
+            7
+          ],
+          [
+            "害怕",
+            8
+          ],
+          [
+            "不",
+            12
+          ],
+          [
+            "懂",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "illiterate",
+    "zh": "不识字的",
+    "syllables": [
+      "il",
+      "lit",
+      "er",
+      "ate"
+    ],
+    "tones": [
+      3,
+      1,
+      1,
+      2
+    ],
+    "lv": 7,
+    "pos": "adj",
+    "sents": [
+      {
+        "t": "The old man is illiterate.",
+        "zh": "那位老人不识字。",
+        "g": 1,
+        "cz": [
+          [
+            "那位",
+            0
+          ],
+          [
+            "老人",
+            2
+          ],
+          [
+            "不识字",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Many people were illiterate before free schools existed.",
+        "zh": "免费学校出现前，很多人不识字。",
+        "g": 2,
+        "cz": [
+          [
+            "免费",
+            5
+          ],
+          [
+            "学校",
+            6
+          ],
+          [
+            "很多",
+            0
+          ],
+          [
+            "人",
+            1
+          ],
+          [
+            "不识字",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "His grandmother stayed illiterate all her life, yet she remembered hundreds of old songs.",
+        "zh": "他的祖母一生不识字，却记得几百首古老的歌。",
+        "g": 3,
+        "cz": [
+          [
+            "他的",
+            0
+          ],
+          [
+            "祖母",
+            1
+          ],
+          [
+            "一生",
+            6
+          ],
+          [
+            "不识字",
+            3
+          ],
+          [
+            "记得",
+            9
+          ],
+          [
+            "古老的",
+            12
+          ],
+          [
+            "歌",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "illuminate",
+    "zh": "照亮",
+    "syllables": [
+      "il",
+      "lu",
+      "mi",
+      "nate"
+    ],
+    "tones": [
+      3,
+      2,
+      1,
+      4
+    ],
+    "lv": 7,
+    "pos": "v",
+    "sents": [
+      {
+        "t": "Bright lamps illuminate the room.",
+        "zh": "明亮的灯照亮房间。",
+        "g": 1,
+        "cz": [
+          [
+            "明亮的",
+            0
+          ],
+          [
+            "灯",
+            1
+          ],
+          [
+            "照亮",
+            2
+          ],
+          [
+            "房间",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The full moon will illuminate the quiet path tonight.",
+        "zh": "今晚满月将照亮安静的小路。",
+        "g": 2,
+        "cz": [
+          [
+            "今晚",
+            8
+          ],
+          [
+            "满月",
+            2
+          ],
+          [
+            "照亮",
+            4
+          ],
+          [
+            "安静的",
+            6
+          ],
+          [
+            "小路",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Thousands of colored lanterns illuminate the river during the night festival every spring.",
+        "zh": "每年春天的灯节上，成千上万的彩灯照亮了河。",
+        "g": 3,
+        "cz": [
+          [
+            "每年",
+            11
+          ],
+          [
+            "春天",
+            12
+          ],
+          [
+            "彩灯",
+            3
+          ],
+          [
+            "照亮",
+            4
+          ],
+          [
+            "河",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "imaginative",
+    "zh": "富于想象力的",
+    "syllables": [
+      "i",
+      "ma",
+      "gi",
+      "na",
+      "tive"
+    ],
+    "tones": [
+      3,
+      4,
+      2,
+      1,
+      3
+    ],
+    "lv": 7,
+    "pos": "adj",
+    "sents": [
+      {
+        "t": "She is an imaginative girl.",
+        "zh": "她是一个富于想象力的女孩。",
+        "g": 1,
+        "cz": [
+          [
+            "富于想象力的",
+            3
+          ],
+          [
+            "女孩",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The imaginative child turned a box into a spaceship.",
+        "zh": "那个富于想象力的孩子把箱子变成了飞船。",
+        "g": 2,
+        "cz": [
+          [
+            "那个",
+            0
+          ],
+          [
+            "富于想象力的",
+            1
+          ],
+          [
+            "孩子",
+            2
+          ],
+          [
+            "箱子",
+            5
+          ],
+          [
+            "变成了",
+            3
+          ],
+          [
+            "飞船",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The imaginative young artist painted a city floating in the clouds above the sea.",
+        "zh": "那位富于想象力的年轻画家画了一座漂浮在海上云朵里的城市。",
+        "g": 3,
+        "cz": [
+          [
+            "那位",
+            0
+          ],
+          [
+            "富于想象力的",
+            1
+          ],
+          [
+            "年轻",
+            2
+          ],
+          [
+            "画家",
+            3
+          ],
+          [
+            "海上",
+            13
+          ],
+          [
+            "云朵",
+            10
+          ],
+          [
+            "城市",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "imitation",
+    "zh": "模仿",
+    "syllables": [
+      "im",
+      "i",
+      "ta",
+      "tion"
+    ],
+    "tones": [
+      3,
+      1,
+      2,
+      4
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Learn speaking by imitation first.",
+        "zh": "先通过模仿来学说话。",
+        "g": 1,
+        "cz": [
+          [
+            "先",
+            4
+          ],
+          [
+            "模仿",
+            3
+          ],
+          [
+            "学",
+            0
+          ]
+        ]
+      },
+      {
+        "t": "The parrot learned every sound by close imitation.",
+        "zh": "鹦鹉通过近距离模仿学会了每个声音。",
+        "g": 2,
+        "cz": [
+          [
+            "鹦鹉",
+            1
+          ],
+          [
+            "模仿",
+            7
+          ],
+          [
+            "每个",
+            3
+          ],
+          [
+            "声音",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Children in many cultures learn their language almost completely through imitation of adults.",
+        "zh": "许多文化中的孩子几乎完全靠模仿大人学会语言。",
+        "g": 3,
+        "cz": [
+          [
+            "文化",
+            2
+          ],
+          [
+            "中",
+            3
+          ],
+          [
+            "孩子",
+            0
+          ],
+          [
+            "模仿",
+            10
+          ],
+          [
+            "大人",
+            12
+          ],
+          [
+            "语言",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "immerse",
+    "zh": "使浸没",
+    "syllables": [
+      "im",
+      "merse"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "lv": 7,
+    "pos": "v",
+    "sents": [
+      {
+        "t": "Immerse the pot in water.",
+        "zh": "把锅浸没在水里。",
+        "g": 1,
+        "cz": [
+          [
+            "锅",
+            2
+          ],
+          [
+            "浸没",
+            0
+          ],
+          [
+            "水里",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "She will immerse the dirty clothes in warm water.",
+        "zh": "她会把脏衣服浸没在温水里。",
+        "g": 2,
+        "cz": [
+          [
+            "她",
+            0
+          ],
+          [
+            "衣服",
+            5
+          ],
+          [
+            "浸没",
+            2
+          ],
+          [
+            "温",
+            7
+          ],
+          [
+            "水里",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The scientist chose to immerse the metal parts in salt water for a month.",
+        "zh": "科学家选择把金属部件浸没在盐水里一个月。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            1
+          ],
+          [
+            "金属",
+            6
+          ],
+          [
+            "部件",
+            7
+          ],
+          [
+            "浸没",
+            4
+          ],
+          [
+            "盐水",
+            9
+          ],
+          [
+            "一个月",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "immortal",
+    "zh": "不朽的",
+    "syllables": [
+      "im",
+      "mor",
+      "tal"
+    ],
+    "tones": [
+      3,
+      1,
+      4
+    ],
+    "lv": 7,
+    "pos": "adj",
+    "sents": [
+      {
+        "t": "The king wanted to be immortal.",
+        "zh": "国王想变得不朽。",
+        "g": 1,
+        "cz": [
+          [
+            "国王",
+            1
+          ],
+          [
+            "不朽",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Ancient stories tell of heroes who wanted immortal life.",
+        "zh": "古代故事讲想要不朽生命的英雄。",
+        "g": 2,
+        "cz": [
+          [
+            "古代",
+            0
+          ],
+          [
+            "故事",
+            1
+          ],
+          [
+            "不朽",
+            7
+          ],
+          [
+            "生命",
+            8
+          ],
+          [
+            "英雄",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Many poets believe great poems become immortal because readers keep reading them for centuries.",
+        "zh": "许多诗人相信伟大的诗篇能成为不朽之作，因为读者会一直读几个世纪。",
+        "g": 3,
+        "cz": [
+          [
+            "许多",
+            0
+          ],
+          [
+            "诗人",
+            1
+          ],
+          [
+            "诗篇",
+            4
+          ],
+          [
+            "不朽",
+            6
+          ],
+          [
+            "读者",
+            8
+          ],
+          [
+            "世纪",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "immune",
+    "zh": "免疫的",
+    "syllables": [
+      "im",
+      "mune"
+    ],
+    "tones": [
+      3,
+      2
+    ],
+    "lv": 7,
+    "pos": "adj",
+    "sents": [
+      {
+        "t": "She is immune to the flu.",
+        "zh": "她对流感免疫。",
+        "g": 1,
+        "cz": [
+          [
+            "她",
+            0
+          ],
+          [
+            "流感",
+            5
+          ],
+          [
+            "免疫",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "After the injection, most children were immune.",
+        "zh": "注射后，大多数孩子都免疫了。",
+        "g": 2,
+        "cz": [
+          [
+            "注射",
+            2
+          ],
+          [
+            "孩子",
+            4
+          ],
+          [
+            "免疫",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "People who recover from chickenpox usually stay immune to it for life.",
+        "zh": "水痘痊愈的人通常终身对它免疫。",
+        "g": 3,
+        "cz": [
+          [
+            "水痘",
+            4
+          ],
+          [
+            "人",
+            0
+          ],
+          [
+            "通常",
+            5
+          ],
+          [
+            "终身",
+            11
+          ],
+          [
+            "免疫",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "immunity",
+    "zh": "免疫力",
+    "syllables": [
+      "im",
+      "mu",
+      "ni",
+      "ty"
+    ],
+    "tones": [
+      3,
+      2,
+      1,
+      2
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "The vaccine gives you immunity.",
+        "zh": "疫苗给你免疫力。",
+        "g": 1,
+        "cz": [
+          [
+            "疫苗",
+            1
+          ],
+          [
+            "你",
+            3
+          ],
+          [
+            "免疫力",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Good food and sleep build strong immunity.",
+        "zh": "好的食物和睡眠能建立强免疫力。",
+        "g": 2,
+        "cz": [
+          [
+            "食物",
+            1
+          ],
+          [
+            "睡眠",
+            3
+          ],
+          [
+            "免疫力",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Doctors found that children playing outside often develop stronger immunity to common illnesses.",
+        "zh": "医生发现在户外玩耍的孩子常形成更强的免疫力。",
+        "g": 3,
+        "cz": [
+          [
+            "医生",
+            0
+          ],
+          [
+            "户外",
+            5
+          ],
+          [
+            "孩子",
+            3
+          ],
+          [
+            "免疫力",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "impair",
+    "zh": "损害",
+    "syllables": [
+      "im",
+      "pair"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "lv": 7,
+    "pos": "v",
+    "sents": [
+      {
+        "t": "Loud noise can impair hearing.",
+        "zh": "巨大的噪音会损害听力。",
+        "g": 1,
+        "cz": [
+          [
+            "噪音",
+            1
+          ],
+          [
+            "损害",
+            3
+          ],
+          [
+            "听力",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Drinking alcohol will impair your ability to drive.",
+        "zh": "喝酒会损害你开车的能力。",
+        "g": 2,
+        "cz": [
+          [
+            "喝酒",
+            0
+          ],
+          [
+            "损害",
+            3
+          ],
+          [
+            "开车",
+            7
+          ],
+          [
+            "能力",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Doctors warned that staring at bright screens all night could seriously impair teenage sleep.",
+        "zh": "医生警告整夜盯着明亮的屏幕会严重损害青少年的睡眠。",
+        "g": 3,
+        "cz": [
+          [
+            "医生",
+            0
+          ],
+          [
+            "警告",
+            1
+          ],
+          [
+            "屏幕",
+            6
+          ],
+          [
+            "损害",
+            11
+          ],
+          [
+            "睡眠",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "impart",
+    "zh": "传授",
+    "syllables": [
+      "im",
+      "part"
+    ],
+    "tones": [
+      3,
+      2
+    ],
+    "lv": 7,
+    "pos": "v",
+    "sents": [
+      {
+        "t": "Teachers impart knowledge daily.",
+        "zh": "老师每天传授知识。",
+        "g": 1,
+        "cz": [
+          [
+            "老师",
+            0
+          ],
+          [
+            "传授",
+            1
+          ],
+          [
+            "知识",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The old master agreed to impart his secret skills.",
+        "zh": "老大师同意传授他的秘密技能。",
+        "g": 2,
+        "cz": [
+          [
+            "大师",
+            2
+          ],
+          [
+            "同意",
+            3
+          ],
+          [
+            "传授",
+            5
+          ],
+          [
+            "技能",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "A good coach knows how to impart confidence to young players.",
+        "zh": "好教练懂得如何向年轻球员传授信心。",
+        "g": 3,
+        "cz": [
+          [
+            "教练",
+            2
+          ],
+          [
+            "球员",
+            10
+          ],
+          [
+            "传授",
+            6
+          ],
+          [
+            "信心",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "impartial",
+    "zh": "公正的",
+    "syllables": [
+      "im",
+      "par",
+      "tial"
+    ],
+    "tones": [
+      3,
+      1,
+      4
+    ],
+    "lv": 7,
+    "pos": "adj",
+    "sents": [
+      {
+        "t": "A fair judge stays impartial.",
+        "zh": "公正的法官保持公正。",
+        "g": 1,
+        "cz": [
+          [
+            "公正的",
+            4
+          ],
+          [
+            "法官",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The referee must stay impartial during the whole game.",
+        "zh": "裁判整场比赛都必须保持公正。",
+        "g": 2,
+        "cz": [
+          [
+            "裁判",
+            1
+          ],
+          [
+            "比赛",
+            8
+          ],
+          [
+            "保持",
+            3
+          ],
+          [
+            "公正",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Grandma listened to both sides carefully, then gave an impartial decision that satisfied everyone.",
+        "zh": "奶奶仔细听完双方的话，然后做出了让大家满意的公正决定。",
+        "g": 3,
+        "cz": [
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "双方",
+            3
+          ],
+          [
+            "满意",
+            12
+          ],
+          [
+            "公正",
+            9
+          ],
+          [
+            "决定",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "imperative",
+    "zh": "必要的",
+    "syllables": [
+      "im",
+      "per",
+      "a",
+      "tive"
+    ],
+    "tones": [
+      3,
+      1,
+      1,
+      3
+    ],
+    "lv": 7,
+    "pos": "adj",
+    "sents": [
+      {
+        "t": "It is imperative to be quiet.",
+        "zh": "保持安静是必要的。",
+        "g": 1,
+        "cz": [
+          [
+            "安静",
+            5
+          ],
+          [
+            "必要的",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "It is imperative that you drink water after running.",
+        "zh": "跑步之后喝水是必要的。",
+        "g": 2,
+        "cz": [
+          [
+            "跑步",
+            8
+          ],
+          [
+            "之后",
+            7
+          ],
+          [
+            "喝水",
+            5
+          ],
+          [
+            "必要的",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The doctor said daily exercise was imperative for the old patient to recover.",
+        "zh": "医生说每天锻炼对这位年老的病人恢复健康是必要的。",
+        "g": 3,
+        "cz": [
+          [
+            "医生",
+            1
+          ],
+          [
+            "每天",
+            3
+          ],
+          [
+            "锻炼",
+            4
+          ],
+          [
+            "病人",
+            10
+          ],
+          [
+            "恢复",
+            12
+          ],
+          [
+            "必要的",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "imperial",
+    "zh": "帝国的",
+    "syllables": [
+      "im",
+      "pe",
+      "rial"
+    ],
+    "tones": [
+      3,
+      1,
+      4
+    ],
+    "lv": 7,
+    "pos": "adj",
+    "sents": [
+      {
+        "t": "We visited the imperial palace.",
+        "zh": "我们参观了帝国的宫殿。",
+        "g": 1,
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "帝国",
+            3
+          ],
+          [
+            "宫殿",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The imperial garden opened to the public last year.",
+        "zh": "帝国的园林去年对公众开放了。",
+        "g": 2,
+        "cz": [
+          [
+            "帝国",
+            1
+          ],
+          [
+            "园林",
+            2
+          ],
+          [
+            "去年",
+            7
+          ],
+          [
+            "公众",
+            6
+          ],
+          [
+            "开放",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The museum shows imperial robes and golden cups used by emperors.",
+        "zh": "博物馆展出了皇帝用过的帝国长袍和金杯。",
+        "g": 3,
+        "cz": [
+          [
+            "博物馆",
+            1
+          ],
+          [
+            "皇帝",
+            10
+          ],
+          [
+            "帝国",
+            3
+          ],
+          [
+            "长袍",
+            4
+          ],
+          [
+            "金杯",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "impetus",
+    "zh": "推动力",
+    "syllables": [
+      "im",
+      "pe",
+      "tus"
+    ],
+    "tones": [
+      3,
+      1,
+      4
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Hope gave her fresh impetus.",
+        "zh": "希望给了她新的推动力。",
+        "g": 1,
+        "cz": [
+          [
+            "希望",
+            0
+          ],
+          [
+            "推动力",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The new law gave impetus to the fight.",
+        "zh": "新法律给了这场斗争推动力。",
+        "g": 2,
+        "cz": [
+          [
+            "法律",
+            2
+          ],
+          [
+            "斗争",
+            7
+          ],
+          [
+            "推动力",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Fear of losing their jobs was the impetus that pushed the workers.",
+        "zh": "害怕丢工作是促使工人行动的推动力。",
+        "g": 3,
+        "cz": [
+          [
+            "害怕",
+            0
+          ],
+          [
+            "工作",
+            4
+          ],
+          [
+            "工人",
+            11
+          ],
+          [
+            "推动力",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "implicit",
+    "zh": "含蓄的",
+    "syllables": [
+      "im",
+      "plic",
+      "it"
+    ],
+    "tones": [
+      3,
+      1,
+      2
+    ],
+    "lv": 7,
+    "pos": "adj",
+    "sents": [
+      {
+        "t": "She gave him implicit trust.",
+        "zh": "她给了他含蓄的信任。",
+        "g": 1,
+        "cz": [
+          [
+            "她",
+            0
+          ],
+          [
+            "含蓄",
+            3
+          ],
+          [
+            "信任",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "There was implicit criticism in the teacher's quiet look.",
+        "zh": "老师安静的眼神里藏着含蓄的批评。",
+        "g": 2,
+        "cz": [
+          [
+            "老师",
+            6
+          ],
+          [
+            "含蓄",
+            2
+          ],
+          [
+            "批评",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Though he never said it aloud, there was an implicit promise in his letter.",
+        "zh": "虽然他从没明说，但信里有含蓄的承诺。",
+        "g": 3,
+        "cz": [
+          [
+            "虽然",
+            0
+          ],
+          [
+            "他",
+            1
+          ],
+          [
+            "信",
+            13
+          ],
+          [
+            "含蓄",
+            9
+          ],
+          [
+            "承诺",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "implore",
+    "zh": "恳求",
+    "syllables": [
+      "im",
+      "plore"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "lv": 7,
+    "pos": "v",
+    "sents": [
+      {
+        "t": "We implore you to stay.",
+        "zh": "我们恳求你留下。",
+        "g": 1,
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "恳求",
+            1
+          ],
+          [
+            "你",
+            2
+          ],
+          [
+            "。",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The trapped climbers implored the rescue team to hurry.",
+        "zh": "被困的登山者恳求救援队抓紧。",
+        "g": 2,
+        "cz": [
+          [
+            "登山者",
+            2
+          ],
+          [
+            "恳求",
+            3
+          ],
+          [
+            "救援",
+            6
+          ],
+          [
+            "抓紧",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "She wrote a long letter to implore the company to save the old library.",
+        "zh": "她写了一封长信恳求公司救这座古老的图书馆。",
+        "g": 3,
+        "cz": [
+          [
+            "她",
+            0
+          ],
+          [
+            "长信",
+            4
+          ],
+          [
+            "恳求",
+            6
+          ],
+          [
+            "公司",
+            8
+          ],
+          [
+            "古老的",
+            12
+          ],
+          [
+            "图书馆",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "impoverish",
+    "zh": "使贫穷",
+    "syllables": [
+      "im",
+      "pov",
+      "er",
+      "ish"
+    ],
+    "tones": [
+      3,
+      1,
+      1,
+      4
+    ],
+    "lv": 7,
+    "pos": "v",
+    "sents": [
+      {
+        "t": "Wars can impoverish many families.",
+        "zh": "战争会使许多家庭贫穷。",
+        "g": 1,
+        "cz": [
+          [
+            "战争",
+            0
+          ],
+          [
+            "许多",
+            3
+          ],
+          [
+            "家庭",
+            4
+          ],
+          [
+            "贫穷",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Years of heavy taxes slowly impoverished the farmers.",
+        "zh": "沉重的赋税多年地使农民贫穷了。",
+        "g": 2,
+        "cz": [
+          [
+            "沉重",
+            2
+          ],
+          [
+            "赋税",
+            3
+          ],
+          [
+            "多年",
+            0
+          ],
+          [
+            "农民",
+            7
+          ],
+          [
+            "贫穷",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Historians explain endless wars and unfair trade rules together impoverished the rich southern towns.",
+        "zh": "历史学家解释无休止的战争和不公平的贸易规则一起使富裕的南方城镇变穷了。",
+        "g": 3,
+        "cz": [
+          [
+            "历史学家",
+            0
+          ],
+          [
+            "战争",
+            3
+          ],
+          [
+            "贸易",
+            6
+          ],
+          [
+            "规则",
+            7
+          ],
+          [
+            "城镇",
+            13
+          ],
+          [
+            "变穷",
+            9
+          ]
+        ]
+      }
+    ]
+  }
+]

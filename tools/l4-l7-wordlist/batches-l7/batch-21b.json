@@ -1,0 +1,1935 @@
+[
+  {
+    "word": "optimism",
+    "zh": "乐观",
+    "syllables": [
+      "op",
+      "ti",
+      "mism"
+    ],
+    "tones": [
+      1,
+      3,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Her optimism made everyone smile.",
+        "zh": "她的乐观让每个人微笑。",
+        "g": 1,
+        "cz": [
+          [
+            "乐观",
+            1
+          ],
+          [
+            "微笑",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Their optimism grew stronger after the good news.",
+        "zh": "好消息传来后，他们的乐观变得更坚定。",
+        "g": 2,
+        "cz": [
+          [
+            "乐观",
+            1
+          ],
+          [
+            "坚定",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Even when the team lost every game, the coach kept his optimism alive.",
+        "zh": "即使球队输掉了每一场比赛，教练仍保持着他的乐观。",
+        "g": 3,
+        "cz": [
+          [
+            "比赛",
+            6
+          ],
+          [
+            "教练",
+            8
+          ],
+          [
+            "乐观",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "optimum",
+    "zh": "最佳值",
+    "syllables": [
+      "op",
+      "ti",
+      "mum"
+    ],
+    "tones": [
+      1,
+      3,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Three hours is the optimum.",
+        "zh": "三小时是最佳值。",
+        "g": 1,
+        "cz": [
+          [
+            "三",
+            0
+          ],
+          [
+            "最佳值",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The optimum for this plant is warm light.",
+        "zh": "对这种植物来说，温暖的阳光是最佳值。",
+        "g": 2,
+        "cz": [
+          [
+            "植物",
+            4
+          ],
+          [
+            "温暖",
+            6
+          ],
+          [
+            "最佳值",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "Scientists tested many settings to find the optimum temperature for growing the delicate flowers.",
+        "zh": "科学家测试了许多设置，想找出培育这些娇嫩花卉的最佳温度。",
+        "g": 3,
+        "cz": [
+          [
+            "设置",
+            3
+          ],
+          [
+            "花卉",
+            13
+          ],
+          [
+            "最佳",
+            7
+          ],
+          [
+            "温度",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "orchard",
+    "zh": "果园",
+    "syllables": [
+      "or",
+      "chard"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "We picked apples in the orchard.",
+        "zh": "我们在果园里摘苹果。",
+        "g": 1,
+        "cz": [
+          [
+            "果园",
+            5
+          ],
+          [
+            "苹果",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The old orchard has fifty apple trees.",
+        "zh": "这座老果园有五十棵苹果树。",
+        "g": 2,
+        "cz": [
+          [
+            "果园",
+            2
+          ],
+          [
+            "五十",
+            4
+          ],
+          [
+            "苹果树",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Every autumn the children visit the orchard to collect fallen apples for their teacher.",
+        "zh": "每年秋天，孩子们都去果园捡落下的苹果送给老师。",
+        "g": 3,
+        "cz": [
+          [
+            "秋天",
+            1
+          ],
+          [
+            "果园",
+            6
+          ],
+          [
+            "苹果",
+            10
+          ],
+          [
+            "老师",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ordinarily",
+    "zh": "通常",
+    "syllables": [
+      "or",
+      "di",
+      "nar",
+      "i",
+      "ly"
+    ],
+    "tones": [
+      1,
+      2,
+      4,
+      1,
+      2
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "He ordinarily walks to school.",
+        "zh": "他通常走路去上学。",
+        "g": 1,
+        "cz": [
+          [
+            "通常",
+            1
+          ],
+          [
+            "上学",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "She ordinarily eats lunch at noon.",
+        "zh": "她通常在中午吃午饭。",
+        "g": 2,
+        "cz": [
+          [
+            "通常",
+            1
+          ],
+          [
+            "中午",
+            5
+          ],
+          [
+            "午饭",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The shop ordinarily closes at eight, but tonight it stays open for the festival.",
+        "zh": "这家店通常八点关门，但今晚为了节日一直营业。",
+        "g": 3,
+        "cz": [
+          [
+            "店",
+            1
+          ],
+          [
+            "通常",
+            2
+          ],
+          [
+            "关门",
+            3
+          ],
+          [
+            "节日",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "orientation",
+    "zh": "迎新培训",
+    "syllables": [
+      "o",
+      "ri",
+      "en",
+      "ta",
+      "tion"
+    ],
+    "tones": [
+      1,
+      2,
+      1,
+      4,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Today is my school orientation.",
+        "zh": "今天是我的学校迎新培训。",
+        "g": 1,
+        "cz": [
+          [
+            "学校",
+            3
+          ],
+          [
+            "迎新培训",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "New students attend orientation every September.",
+        "zh": "每年九月新生都要参加迎新培训。",
+        "g": 2,
+        "cz": [
+          [
+            "九月",
+            5
+          ],
+          [
+            "新生",
+            1
+          ],
+          [
+            "迎新培训",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "During orientation the new employees learned about company rules and met their future teammates.",
+        "zh": "在迎新培训中，新员工了解了公司规定，还见到了未来的队友。",
+        "g": 3,
+        "cz": [
+          [
+            "迎新培训",
+            1
+          ],
+          [
+            "新员工",
+            4
+          ],
+          [
+            "公司",
+            7
+          ],
+          [
+            "队友",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ornamental",
+    "zh": "装饰性的",
+    "syllables": [
+      "or",
+      "na",
+      "men",
+      "tal"
+    ],
+    "tones": [
+      2,
+      4,
+      1,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The garden has ornamental fish.",
+        "zh": "花园里有装饰性的鱼。",
+        "g": 1,
+        "cz": [
+          [
+            "装饰性的",
+            3
+          ],
+          [
+            "鱼",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "She planted ornamental flowers by the gate.",
+        "zh": "她在大门旁种了装饰性的花。",
+        "g": 2,
+        "cz": [
+          [
+            "大门",
+            6
+          ],
+          [
+            "装饰性的",
+            2
+          ],
+          [
+            "花",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The old temple walls were covered with ornamental patterns that visitors still admire today.",
+        "zh": "古老的寺庙墙上布满了装饰性的图案，游客至今仍很欣赏。",
+        "g": 3,
+        "cz": [
+          [
+            "寺庙",
+            2
+          ],
+          [
+            "装饰性的",
+            7
+          ],
+          [
+            "图案",
+            8
+          ],
+          [
+            "游客",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "orthodox",
+    "zh": "传统的",
+    "syllables": [
+      "or",
+      "tho",
+      "dox"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "His family keeps orthodox customs.",
+        "zh": "他的家庭保持着传统的习俗。",
+        "g": 1,
+        "cz": [
+          [
+            "家庭",
+            1
+          ],
+          [
+            "传统的",
+            3
+          ],
+          [
+            "习俗",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The orthodox method takes longer but works.",
+        "zh": "传统的方法耗时更长但有效。",
+        "g": 2,
+        "cz": [
+          [
+            "传统的",
+            1
+          ],
+          [
+            "方法",
+            2
+          ],
+          [
+            "有效",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Most doctors follow orthodox treatments, though a few are testing newer and bolder ideas.",
+        "zh": "大多数医生遵循传统的疗法，不过少数人正在试验更新更大胆的想法。",
+        "g": 3,
+        "cz": [
+          [
+            "医生",
+            1
+          ],
+          [
+            "传统的",
+            3
+          ],
+          [
+            "疗法",
+            4
+          ],
+          [
+            "想法",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "outbreak",
+    "zh": "爆发",
+    "syllables": [
+      "out",
+      "break"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The outbreak scared the whole village.",
+        "zh": "疫情爆发吓坏了整个村庄。",
+        "g": 1,
+        "cz": [
+          [
+            "爆发",
+            1
+          ],
+          [
+            "村庄",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Doctors worked day and night after the outbreak began.",
+        "zh": "疫情爆发后，医生们日夜工作。",
+        "g": 2,
+        "cz": [
+          [
+            "爆发",
+            7
+          ],
+          [
+            "医生",
+            0
+          ],
+          [
+            "日夜",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The sudden outbreak of fire forced hundreds of families to leave their homes quickly.",
+        "zh": "火灾的突然爆发迫使数以百计的家庭迅速离开家园。",
+        "g": 3,
+        "cz": [
+          [
+            "火灾",
+            4
+          ],
+          [
+            "爆发",
+            2
+          ],
+          [
+            "家庭",
+            8
+          ],
+          [
+            "家园",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "outcry",
+    "zh": "强烈抗议",
+    "syllables": [
+      "out",
+      "cry"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The plan caused a public outcry.",
+        "zh": "这项计划引发了公众的强烈抗议。",
+        "g": 1,
+        "cz": [
+          [
+            "计划",
+            1
+          ],
+          [
+            "公众",
+            4
+          ],
+          [
+            "强烈抗议",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "There was a national outcry over the news.",
+        "zh": "这则新闻引发了全国上下的强烈抗议。",
+        "g": 2,
+        "cz": [
+          [
+            "新闻",
+            7
+          ],
+          [
+            "全国",
+            3
+          ],
+          [
+            "强烈抗议",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The city closed the old park, and public outcry made officials rethink the decision.",
+        "zh": "市政府关闭了老公园，公众的强烈抗议让官员们重新考虑这一决定。",
+        "g": 3,
+        "cz": [
+          [
+            "公园",
+            5
+          ],
+          [
+            "强烈抗议",
+            8
+          ],
+          [
+            "官员",
+            10
+          ],
+          [
+            "决定",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "outermost",
+    "zh": "最外面的",
+    "syllables": [
+      "outer",
+      "most"
+    ],
+    "tones": [
+      4,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The outermost door was locked.",
+        "zh": "最外面那扇门是锁着的。",
+        "g": 1,
+        "cz": [
+          [
+            "最外面",
+            1
+          ],
+          [
+            "门",
+            2
+          ],
+          [
+            "锁",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Neptune is the outermost planet of the eight.",
+        "zh": "海王星是八大行星中最外面的一颗。",
+        "g": 2,
+        "cz": [
+          [
+            "海王星",
+            0
+          ],
+          [
+            "行星",
+            4
+          ],
+          [
+            "最外面",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The outermost layer of the onion made everyone cry, so Mom peeled it first.",
+        "zh": "洋葱最外面的一层让每个人流泪，所以妈妈先剥掉它。",
+        "g": 3,
+        "cz": [
+          [
+            "洋葱",
+            5
+          ],
+          [
+            "最外面",
+            1
+          ],
+          [
+            "层",
+            2
+          ],
+          [
+            "妈妈",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "outlaw",
+    "zh": "歹徒",
+    "syllables": [
+      "out",
+      "law"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The outlaw rode into town.",
+        "zh": "歹徒骑马进了镇子。",
+        "g": 1,
+        "cz": [
+          [
+            "歹徒",
+            1
+          ],
+          [
+            "镇子",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Stories about the brave outlaw spread quickly.",
+        "zh": "关于勇敢歹徒的故事传播得很快。",
+        "g": 2,
+        "cz": [
+          [
+            "歹徒",
+            4
+          ],
+          [
+            "故事",
+            0
+          ],
+          [
+            "传播",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "In old western tales, the kind outlaw helped poor farmers and fought greedy landlords.",
+        "zh": "在古老的西部传说里，善良的歹徒帮助穷苦农民，对抗贪婪的地主。",
+        "g": 3,
+        "cz": [
+          [
+            "传说",
+            3
+          ],
+          [
+            "歹徒",
+            6
+          ],
+          [
+            "农民",
+            9
+          ],
+          [
+            "地主",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "outrage",
+    "zh": "愤怒",
+    "syllables": [
+      "out",
+      "rage"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The bad decision caused outrage.",
+        "zh": "这个糟糕的决定引发了愤怒。",
+        "g": 1,
+        "cz": [
+          [
+            "决定",
+            2
+          ],
+          [
+            "愤怒",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "People expressed outrage at the unfair rule.",
+        "zh": "人们对这条不公平的规定表示愤怒。",
+        "g": 2,
+        "cz": [
+          [
+            "人们",
+            0
+          ],
+          [
+            "不公平",
+            5
+          ],
+          [
+            "规定",
+            6
+          ],
+          [
+            "愤怒",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "News of the new taxes spread quickly, and public outrage grew across the country.",
+        "zh": "新税收的消息迅速传开，公众的愤怒在全国各地不断增长。",
+        "g": 3,
+        "cz": [
+          [
+            "税收",
+            4
+          ],
+          [
+            "消息",
+            0
+          ],
+          [
+            "愤怒",
+            9
+          ],
+          [
+            "全国",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "overestimate",
+    "zh": "高估",
+    "syllables": [
+      "o",
+      "ver",
+      "es",
+      "ti",
+      "mate"
+    ],
+    "tones": [
+      4,
+      4,
+      1,
+      2,
+      3
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Do not overestimate your luck.",
+        "zh": "不要高估你的运气。",
+        "g": 1,
+        "cz": [
+          [
+            "高估",
+            2
+          ],
+          [
+            "运气",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Beginners often overestimate how fast they can learn.",
+        "zh": "初学者常常高估自己学习的速度。",
+        "g": 2,
+        "cz": [
+          [
+            "初学者",
+            0
+          ],
+          [
+            "高估",
+            2
+          ],
+          [
+            "学习",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Many players overestimate their skills, so the coach reminds them to stay humble.",
+        "zh": "许多球员高估自己的水平，所以教练提醒他们保持谦逊。",
+        "g": 3,
+        "cz": [
+          [
+            "球员",
+            1
+          ],
+          [
+            "高估",
+            2
+          ],
+          [
+            "教练",
+            7
+          ],
+          [
+            "谦逊",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "overflow",
+    "zh": "溢出",
+    "syllables": [
+      "o",
+      "ver",
+      "flow"
+    ],
+    "tones": [
+      4,
+      4,
+      1
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The river will overflow today.",
+        "zh": "今天河水会溢出。",
+        "g": 1,
+        "cz": [
+          [
+            "今天",
+            4
+          ],
+          [
+            "河水",
+            1
+          ],
+          [
+            "溢出",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Rain made the small pond overflow again.",
+        "zh": "大雨让小池塘再次溢出。",
+        "g": 2,
+        "cz": [
+          [
+            "大雨",
+            0
+          ],
+          [
+            "池塘",
+            4
+          ],
+          [
+            "溢出",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "When the bathtub overflowed, warm water spread across the bathroom floor quickly.",
+        "zh": "当浴缸溢出时，温水迅速流遍了浴室的地面。",
+        "g": 3,
+        "cz": [
+          [
+            "浴缸",
+            2
+          ],
+          [
+            "溢出",
+            3
+          ],
+          [
+            "温水",
+            5
+          ],
+          [
+            "地面",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "overhang",
+    "zh": "悬垂",
+    "syllables": [
+      "o",
+      "ver",
+      "hang"
+    ],
+    "tones": [
+      4,
+      4,
+      2
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Leaves overhang the garden path.",
+        "zh": "树叶悬垂在花园小径上。",
+        "g": 1,
+        "cz": [
+          [
+            "树叶",
+            0
+          ],
+          [
+            "悬垂",
+            1
+          ],
+          [
+            "小径",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Thick branches overhang the quiet country road.",
+        "zh": "粗壮的树枝悬垂在安静的乡间小路上。",
+        "g": 2,
+        "cz": [
+          [
+            "树枝",
+            1
+          ],
+          [
+            "悬垂",
+            2
+          ],
+          [
+            "乡间小路",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The roof overhangs the front door, so snow rarely blocks the steps in winter.",
+        "zh": "屋顶悬垂在前门上方，所以冬天积雪很少堵住台阶。",
+        "g": 3,
+        "cz": [
+          [
+            "屋顶",
+            1
+          ],
+          [
+            "悬垂",
+            2
+          ],
+          [
+            "门",
+            5
+          ],
+          [
+            "冬天",
+            13
+          ],
+          [
+            "台阶",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "overhear",
+    "zh": "偷听到",
+    "syllables": [
+      "o",
+      "ver",
+      "hear"
+    ],
+    "tones": [
+      4,
+      4,
+      1
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "We often overhear the neighbors.",
+        "zh": "我们经常偷听到邻居的谈话。",
+        "g": 1,
+        "cz": [
+          [
+            "偷听到",
+            2
+          ],
+          [
+            "邻居",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "She overhears her brother practicing the piano.",
+        "zh": "她偷听到哥哥在练习钢琴。",
+        "g": 2,
+        "cz": [
+          [
+            "偷听到",
+            1
+          ],
+          [
+            "哥哥",
+            3
+          ],
+          [
+            "钢琴",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Sitting near the window, Tom often overhears the secret plans his cousins whisper upstairs.",
+        "zh": "坐在窗边时，汤姆经常偷听到表哥们在楼上低声说的秘密计划。",
+        "g": 3,
+        "cz": [
+          [
+            "窗边",
+            3
+          ],
+          [
+            "汤姆",
+            4
+          ],
+          [
+            "偷听到",
+            6
+          ],
+          [
+            "秘密计划",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "overlap",
+    "zh": "重叠",
+    "syllables": [
+      "o",
+      "ver",
+      "lap"
+    ],
+    "tones": [
+      4,
+      4,
+      2
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The two circles overlap completely.",
+        "zh": "这两个圆完全重叠。",
+        "g": 1,
+        "cz": [
+          [
+            "圆",
+            2
+          ],
+          [
+            "完全",
+            4
+          ],
+          [
+            "重叠",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Our meeting times overlap after lunch.",
+        "zh": "我们的会议时间在午饭后有重叠。",
+        "g": 2,
+        "cz": [
+          [
+            "会议",
+            1
+          ],
+          [
+            "午饭",
+            5
+          ],
+          [
+            "重叠",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The two maps overlap along the border, so travelers can compare routes there easily.",
+        "zh": "这两张地图在边界处重叠，旅行者可以轻松地在那里比较路线。",
+        "g": 3,
+        "cz": [
+          [
+            "地图",
+            2
+          ],
+          [
+            "边界",
+            6
+          ],
+          [
+            "重叠",
+            3
+          ],
+          [
+            "路线",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "overload",
+    "zh": "超载",
+    "syllables": [
+      "o",
+      "ver",
+      "load"
+    ],
+    "tones": [
+      4,
+      4,
+      1
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Don't overload the small truck.",
+        "zh": "不要让小卡车超载。",
+        "g": 1,
+        "cz": [
+          [
+            "小卡车",
+            4
+          ],
+          [
+            "超载",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "Too many books can overload a weak shelf.",
+        "zh": "太多书会让脆弱的架子超载。",
+        "g": 2,
+        "cz": [
+          [
+            "书",
+            2
+          ],
+          [
+            "架子",
+            7
+          ],
+          [
+            "超载",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "If you overload the washing machine with heavy towels, it will stop working properly.",
+        "zh": "如果你往洗衣机里塞太多厚毛巾让它超载，它就不能正常运转。",
+        "g": 3,
+        "cz": [
+          [
+            "洗衣机",
+            5
+          ],
+          [
+            "毛巾",
+            8
+          ],
+          [
+            "超载",
+            2
+          ],
+          [
+            "正常运转",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "overt",
+    "zh": "公开的",
+    "syllables": [
+      "o",
+      "vert"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "His overt anger surprised us.",
+        "zh": "他公开的愤怒让我们吃惊。",
+        "g": 1,
+        "cz": [
+          [
+            "公开的",
+            1
+          ],
+          [
+            "愤怒",
+            2
+          ],
+          [
+            "吃惊",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The team made an overt effort to win.",
+        "zh": "这支队伍为获胜做出了公开的努力。",
+        "g": 2,
+        "cz": [
+          [
+            "队伍",
+            1
+          ],
+          [
+            "获胜",
+            7
+          ],
+          [
+            "公开的",
+            4
+          ],
+          [
+            "努力",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Her overt support gave the young singer confidence, and the crowd cheered loudly too.",
+        "zh": "她公开的支持给了年轻歌手信心，人群也大声欢呼起来。",
+        "g": 3,
+        "cz": [
+          [
+            "公开的",
+            1
+          ],
+          [
+            "歌手",
+            6
+          ],
+          [
+            "人群",
+            10
+          ],
+          [
+            "欢呼",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "overthrow",
+    "zh": "推翻",
+    "syllables": [
+      "o",
+      "ver",
+      "throw"
+    ],
+    "tones": [
+      4,
+      4,
+      1
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The people will overthrow the king.",
+        "zh": "人民将推翻国王。",
+        "g": 1,
+        "cz": [
+          [
+            "人民",
+            1
+          ],
+          [
+            "推翻",
+            3
+          ],
+          [
+            "国王",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The army tried to overthrow the government.",
+        "zh": "军队企图推翻政府。",
+        "g": 2,
+        "cz": [
+          [
+            "军队",
+            1
+          ],
+          [
+            "推翻",
+            4
+          ],
+          [
+            "政府",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "In many old stories, brave heroes overthrow cruel rulers and bring back peace.",
+        "zh": "在许多古老的故事里，勇敢的英雄推翻残暴的统治者，恢复和平。",
+        "g": 3,
+        "cz": [
+          [
+            "故事",
+            3
+          ],
+          [
+            "英雄",
+            5
+          ],
+          [
+            "推翻",
+            6
+          ],
+          [
+            "和平",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "overwhelm",
+    "zh": "压倒",
+    "syllables": [
+      "o",
+      "ver",
+      "whelm"
+    ],
+    "tones": [
+      4,
+      4,
+      3
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Strong feelings can overwhelm you.",
+        "zh": "强烈的情绪会压倒你。",
+        "g": 1,
+        "cz": [
+          [
+            "强烈",
+            0
+          ],
+          [
+            "情绪",
+            1
+          ],
+          [
+            "压倒",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Too much homework can overwhelm young students.",
+        "zh": "太多的作业会压倒年幼的学生。",
+        "g": 2,
+        "cz": [
+          [
+            "作业",
+            2
+          ],
+          [
+            "压倒",
+            4
+          ],
+          [
+            "年幼",
+            5
+          ],
+          [
+            "学生",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Sadness can overwhelm anyone after a great loss, so friends should stay close.",
+        "zh": "巨大的损失之后，悲伤会压倒任何人，所以朋友应该留在身边。",
+        "g": 3,
+        "cz": [
+          [
+            "损失",
+            7
+          ],
+          [
+            "悲伤",
+            0
+          ],
+          [
+            "压倒",
+            2
+          ],
+          [
+            "朋友",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "overwhelming",
+    "zh": "压倒性的",
+    "syllables": [
+      "o",
+      "ver",
+      "whel",
+      "ming"
+    ],
+    "tones": [
+      4,
+      4,
+      3,
+      2
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The team won an overwhelming victory.",
+        "zh": "这支队伍赢得了压倒性的胜利。",
+        "g": 1,
+        "cz": [
+          [
+            "队伍",
+            1
+          ],
+          [
+            "压倒性的",
+            4
+          ],
+          [
+            "胜利",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "She felt overwhelming joy at the reunion.",
+        "zh": "重聚时她感到压倒性的喜悦。",
+        "g": 2,
+        "cz": [
+          [
+            "重聚",
+            6
+          ],
+          [
+            "压倒性的",
+            2
+          ],
+          [
+            "喜悦",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The evidence against the plan was overwhelming, so the committee voted to cancel it.",
+        "zh": "反对该计划的证据是压倒性的，所以委员会投票取消了它。",
+        "g": 3,
+        "cz": [
+          [
+            "计划",
+            4
+          ],
+          [
+            "证据",
+            1
+          ],
+          [
+            "压倒性的",
+            6
+          ],
+          [
+            "委员会",
+            9
+          ],
+          [
+            "取消",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "oxide",
+    "zh": "氧化物",
+    "syllables": [
+      "ox",
+      "ide"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Rust is a common oxide.",
+        "zh": "铁锈是一种常见的氧化物。",
+        "g": 1,
+        "cz": [
+          [
+            "铁锈",
+            0
+          ],
+          [
+            "常见",
+            3
+          ],
+          [
+            "氧化物",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The metal surface was covered with oxide.",
+        "zh": "金属表面覆盖着一层氧化物。",
+        "g": 2,
+        "cz": [
+          [
+            "金属",
+            1
+          ],
+          [
+            "表面",
+            2
+          ],
+          [
+            "氧化物",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "When copper meets moist air, a green oxide slowly forms on the old statues.",
+        "zh": "当铜遇到潮湿的空气时，古旧雕像上会慢慢形成绿色的氧化物。",
+        "g": 3,
+        "cz": [
+          [
+            "铜",
+            1
+          ],
+          [
+            "空气",
+            4
+          ],
+          [
+            "雕像",
+            13
+          ],
+          [
+            "绿色",
+            6
+          ],
+          [
+            "氧化物",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "oxidize",
+    "zh": "氧化",
+    "syllables": [
+      "ox",
+      "i",
+      "dize"
+    ],
+    "tones": [
+      1,
+      1,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Old iron will oxidize quickly.",
+        "zh": "旧铁会很快氧化。",
+        "g": 1,
+        "cz": [
+          [
+            "铁",
+            1
+          ],
+          [
+            "很快",
+            4
+          ],
+          [
+            "氧化",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Cut apples oxidize and turn brown.",
+        "zh": "切开的苹果氧化后变成棕色。",
+        "g": 2,
+        "cz": [
+          [
+            "苹果",
+            1
+          ],
+          [
+            "氧化",
+            2
+          ],
+          [
+            "棕色",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Scientists watched the metal oxidize for weeks and recorded every small change in color.",
+        "zh": "科学家们观察金属氧化数周，并记录了颜色的每一个微小变化。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "金属",
+            3
+          ],
+          [
+            "氧化",
+            4
+          ],
+          [
+            "颜色",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "oyster",
+    "zh": "牡蛎",
+    "syllables": [
+      "oys",
+      "ter"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The oyster closed its shell.",
+        "zh": "牡蛎闭上了它的壳。",
+        "g": 1,
+        "cz": [
+          [
+            "牡蛎",
+            1
+          ],
+          [
+            "壳",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "We found a pearl inside an oyster.",
+        "zh": "我们在一只牡蛎里发现了一颗珍珠。",
+        "g": 2,
+        "cz": [
+          [
+            "牡蛎",
+            6
+          ],
+          [
+            "珍珠",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "At the seaside restaurant, Dad happily ate twelve fresh oysters with lemon juice.",
+        "zh": "在海滨餐厅，爸爸开心地就着柠檬汁吃了十二只新鲜牡蛎。",
+        "g": 3,
+        "cz": [
+          [
+            "餐厅",
+            3
+          ],
+          [
+            "爸爸",
+            4
+          ],
+          [
+            "柠檬",
+            11
+          ],
+          [
+            "牡蛎",
+            9
+          ]
+        ]
+      }
+    ]
+  }
+]

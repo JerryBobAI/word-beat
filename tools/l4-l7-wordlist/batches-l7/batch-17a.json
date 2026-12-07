@@ -1,0 +1,1933 @@
+[
+  {
+    "word": "irony",
+    "zh": "讽刺",
+    "syllables": [
+      "i",
+      "ro",
+      "ny"
+    ],
+    "tones": [
+      2,
+      3,
+      1
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "That is pure irony.",
+        "zh": "那是纯粹的讽刺。",
+        "g": 1,
+        "cz": [
+          [
+            "纯粹",
+            2
+          ],
+          [
+            "讽刺",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Her smile was full of quiet irony.",
+        "zh": "她的微笑充满安静的讽刺。",
+        "g": 2,
+        "cz": [
+          [
+            "微笑",
+            1
+          ],
+          [
+            "安静",
+            5
+          ],
+          [
+            "讽刺",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The critic used gentle irony to show the weakness in the new plan.",
+        "zh": "这位评论家用温和的讽刺指出了新计划中的弱点。",
+        "g": 3,
+        "cz": [
+          [
+            "评论家",
+            1
+          ],
+          [
+            "温和",
+            3
+          ],
+          [
+            "讽刺",
+            4
+          ],
+          [
+            "弱点",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "irregularity",
+    "zh": "不规则",
+    "syllables": [
+      "ir",
+      "re",
+      "gu",
+      "lar",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4,
+      2,
+      5
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "This line shows an irregularity.",
+        "zh": "这条线显示出不规则。",
+        "g": 1,
+        "cz": [
+          [
+            "线",
+            1
+          ],
+          [
+            "显示",
+            2
+          ],
+          [
+            "不规则",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The doctor found an irregularity in his heartbeat.",
+        "zh": "医生发现他的心跳有不规则。",
+        "g": 2,
+        "cz": [
+          [
+            "医生",
+            1
+          ],
+          [
+            "发现",
+            2
+          ],
+          [
+            "心跳",
+            7
+          ],
+          [
+            "不规则",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The inspector reported every irregularity she found in the factory records last month.",
+        "zh": "检查员报告了她上个月在工厂记录中发现的每一处不规则。",
+        "g": 3,
+        "cz": [
+          [
+            "检查员",
+            1
+          ],
+          [
+            "报告",
+            2
+          ],
+          [
+            "工厂",
+            9
+          ],
+          [
+            "记录",
+            10
+          ],
+          [
+            "不规则",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "irrespective",
+    "zh": "不论",
+    "syllables": [
+      "ir",
+      "re",
+      "spec",
+      "tive"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "lv": 7,
+    "pos": "prep",
+    "sents": [
+      {
+        "t": "Everyone can join, irrespective of age.",
+        "zh": "任何人都能参加，不论年龄。",
+        "g": 1,
+        "cz": [
+          [
+            "任何人",
+            0
+          ],
+          [
+            "参加",
+            2
+          ],
+          [
+            "不论",
+            3
+          ],
+          [
+            "年龄",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The school welcomes all families, irrespective of income.",
+        "zh": "这所学校欢迎所有家庭，不论收入。",
+        "g": 2,
+        "cz": [
+          [
+            "学校",
+            1
+          ],
+          [
+            "欢迎",
+            2
+          ],
+          [
+            "家庭",
+            4
+          ],
+          [
+            "不论",
+            5
+          ],
+          [
+            "收入",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The rule applies to every member, irrespective of how long they have been here.",
+        "zh": "这条规则适用于每位成员，不论他们来这里多久。",
+        "g": 3,
+        "cz": [
+          [
+            "规则",
+            1
+          ],
+          [
+            "成员",
+            5
+          ],
+          [
+            "不论",
+            6
+          ],
+          [
+            "多久",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "irritate",
+    "zh": "激怒",
+    "syllables": [
+      "ir",
+      "ri",
+      "tate"
+    ],
+    "tones": [
+      1,
+      2,
+      4
+    ],
+    "lv": 7,
+    "pos": "v",
+    "sents": [
+      {
+        "t": "Loud noises irritate me.",
+        "zh": "吵闹的声音激怒我。",
+        "g": 1,
+        "cz": [
+          [
+            "吵闹",
+            0
+          ],
+          [
+            "声音",
+            1
+          ],
+          [
+            "激怒",
+            2
+          ],
+          [
+            "我",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "His rude jokes always irritate the whole class.",
+        "zh": "他粗鲁的玩笑总是激怒全班。",
+        "g": 2,
+        "cz": [
+          [
+            "粗鲁",
+            1
+          ],
+          [
+            "玩笑",
+            2
+          ],
+          [
+            "总是",
+            3
+          ],
+          [
+            "激怒",
+            4
+          ],
+          [
+            "全班",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The constant noise outside began to irritate everyone in the quiet library.",
+        "zh": "外面持续的噪音开始激怒安静图书馆里的每个人。",
+        "g": 3,
+        "cz": [
+          [
+            "噪音",
+            2
+          ],
+          [
+            "开始",
+            4
+          ],
+          [
+            "激怒",
+            6
+          ],
+          [
+            "安静",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "islam",
+    "zh": "伊斯兰教",
+    "syllables": [
+      "is",
+      "lam"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Islam has many followers.",
+        "zh": "伊斯兰教有许多信徒。",
+        "g": 1,
+        "cz": [
+          [
+            "伊斯兰教",
+            0
+          ],
+          [
+            "信徒",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Many people around the world follow Islam peacefully.",
+        "zh": "世界各地许多人和平地信奉伊斯兰教。",
+        "g": 2,
+        "cz": [
+          [
+            "世界各地",
+            4
+          ],
+          [
+            "和平",
+            7
+          ],
+          [
+            "伊斯兰教",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Students learned that Islam is one of the major religions in the world today.",
+        "zh": "学生们了解到伊斯兰教是当今世界主要宗教之一。",
+        "g": 3,
+        "cz": [
+          [
+            "学生",
+            0
+          ],
+          [
+            "了解",
+            1
+          ],
+          [
+            "伊斯兰教",
+            3
+          ],
+          [
+            "世界",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ivory",
+    "zh": "象牙",
+    "syllables": [
+      "i",
+      "vo",
+      "ry"
+    ],
+    "tones": [
+      2,
+      4,
+      1
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "The key is made of ivory.",
+        "zh": "这把钥匙是象牙做的。",
+        "g": 1,
+        "cz": [
+          [
+            "钥匙",
+            1
+          ],
+          [
+            "象牙",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The chess pieces were carved from real ivory.",
+        "zh": "这些棋子是用真象牙雕刻的。",
+        "g": 2,
+        "cz": [
+          [
+            "棋子",
+            2
+          ],
+          [
+            "象牙",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Trading in elephant ivory has been banned in many countries to protect the animals.",
+        "zh": "许多国家已经禁止象牙贸易以保护大象。",
+        "g": 3,
+        "cz": [
+          [
+            "国家",
+            9
+          ],
+          [
+            "象牙",
+            3
+          ],
+          [
+            "保护",
+            11
+          ],
+          [
+            "大象",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "jack",
+    "zh": "千斤顶",
+    "syllables": [
+      "jack"
+    ],
+    "tones": [
+      3
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Dad used a jack.",
+        "zh": "爸爸用了一个千斤顶。",
+        "g": 1,
+        "cz": [
+          [
+            "爸爸",
+            0
+          ],
+          [
+            "千斤顶",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "He lifted the car with a strong jack safely.",
+        "zh": "他用一个坚固的千斤顶安全地顶起了汽车。",
+        "g": 2,
+        "cz": [
+          [
+            "坚固",
+            6
+          ],
+          [
+            "千斤顶",
+            7
+          ],
+          [
+            "汽车",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Keep a jack and a spare tyre in your car for emergencies.",
+        "zh": "在车里备一个千斤顶和一个备用轮胎以应急。",
+        "g": 3,
+        "cz": [
+          [
+            "车里",
+            9
+          ],
+          [
+            "千斤顶",
+            2
+          ],
+          [
+            "轮胎",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "jealousy",
+    "zh": "嫉妒",
+    "syllables": [
+      "jeal",
+      "ou",
+      "sy"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Jealousy hurts the heart.",
+        "zh": "嫉妒伤害心灵。",
+        "g": 1,
+        "cz": [
+          [
+            "嫉妒",
+            0
+          ],
+          [
+            "心灵",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "His jealousy made him say unkind words.",
+        "zh": "他的嫉妒让他说了不友善的话。",
+        "g": 2,
+        "cz": [
+          [
+            "嫉妒",
+            1
+          ],
+          [
+            "不友善",
+            5
+          ],
+          [
+            "话",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Deep jealousy between the two sisters slowly damaged their close relationship over many years.",
+        "zh": "两姐妹之间深深的嫉妒多年来慢慢损害了她们亲密的关系。",
+        "g": 3,
+        "cz": [
+          [
+            "姐妹",
+            5
+          ],
+          [
+            "嫉妒",
+            1
+          ],
+          [
+            "损害",
+            7
+          ],
+          [
+            "关系",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "jean",
+    "zh": "牛仔裤",
+    "syllables": [
+      "jean"
+    ],
+    "tones": [
+      2
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "My jeans are blue.",
+        "zh": "我的牛仔裤是蓝色的。",
+        "g": 1,
+        "cz": [
+          [
+            "牛仔裤",
+            1
+          ],
+          [
+            "蓝色",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "He wears old jeans when painting the fence.",
+        "zh": "他刷栅栏时穿旧牛仔裤。",
+        "g": 2,
+        "cz": [
+          [
+            "栅栏",
+            7
+          ],
+          [
+            "穿",
+            1
+          ],
+          [
+            "牛仔裤",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "She bought a new pair of jeans because her old pair was worn out.",
+        "zh": "她买了一条新牛仔裤，因为旧的已经穿破了。",
+        "g": 3,
+        "cz": [
+          [
+            "买",
+            1
+          ],
+          [
+            "牛仔裤",
+            6
+          ],
+          [
+            "旧",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "jelly",
+    "zh": "果冻",
+    "syllables": [
+      "jel",
+      "ly"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "I like red jelly.",
+        "zh": "我喜欢红色果冻。",
+        "g": 1,
+        "cz": [
+          [
+            "喜欢",
+            1
+          ],
+          [
+            "果冻",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The wobbly jelly slid right off the plate.",
+        "zh": "颤悠悠的果冻一下子滑出了盘子。",
+        "g": 2,
+        "cz": [
+          [
+            "果冻",
+            2
+          ],
+          [
+            "滑",
+            3
+          ],
+          [
+            "盘子",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Grandma made fresh strawberry jelly for the children after their walk in the park.",
+        "zh": "孩子们在公园散步后，奶奶给他们做了新鲜草莓果冻。",
+        "g": 3,
+        "cz": [
+          [
+            "孩子们",
+            7
+          ],
+          [
+            "公园",
+            13
+          ],
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "新鲜",
+            2
+          ],
+          [
+            "果冻",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "jeopardize",
+    "zh": "危及",
+    "syllables": [
+      "jeop",
+      "ard",
+      "ize"
+    ],
+    "tones": [
+      3,
+      1,
+      4
+    ],
+    "lv": 7,
+    "pos": "v",
+    "sents": [
+      {
+        "t": "Smoking can jeopardize health.",
+        "zh": "吸烟会危及健康。",
+        "g": 1,
+        "cz": [
+          [
+            "吸烟",
+            0
+          ],
+          [
+            "危及",
+            2
+          ],
+          [
+            "健康",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "One small mistake could jeopardize the whole team's chances.",
+        "zh": "一个小错就可能危及全队的机会。",
+        "g": 2,
+        "cz": [
+          [
+            "小错",
+            2
+          ],
+          [
+            "危及",
+            4
+          ],
+          [
+            "机会",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The budget cuts will jeopardize the research project the team has built for years.",
+        "zh": "预算削减将危及团队多年来建立的研究项目。",
+        "g": 3,
+        "cz": [
+          [
+            "预算",
+            1
+          ],
+          [
+            "削减",
+            2
+          ],
+          [
+            "危及",
+            4
+          ],
+          [
+            "研究",
+            6
+          ],
+          [
+            "项目",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "jerk",
+    "zh": "猛拉",
+    "syllables": [
+      "jerk"
+    ],
+    "tones": [
+      1
+    ],
+    "lv": 7,
+    "pos": "v",
+    "sents": [
+      {
+        "t": "Don't jerk the rope.",
+        "zh": "不要猛拉绳子。",
+        "g": 1,
+        "cz": [
+          [
+            "猛拉",
+            1
+          ],
+          [
+            "绳子",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The bus jerked forward when the driver changed gears.",
+        "zh": "司机快速换挡时汽车猛地一颤。",
+        "g": 2,
+        "cz": [
+          [
+            "换挡",
+            7
+          ],
+          [
+            "猛地一颤",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The old elevator jerked suddenly between floors, which frightened everyone standing inside it.",
+        "zh": "旧电梯在楼层之间突然猛地一颤，吓坏了站在里面的每个人。",
+        "g": 3,
+        "cz": [
+          [
+            "电梯",
+            2
+          ],
+          [
+            "猛地一颤",
+            3
+          ],
+          [
+            "吓坏",
+            8
+          ],
+          [
+            "每个人",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "jesus",
+    "zh": "耶稣",
+    "syllables": [
+      "je",
+      "sus"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Christians believe in Jesus.",
+        "zh": "基督徒相信耶稣。",
+        "g": 1,
+        "cz": [
+          [
+            "基督徒",
+            0
+          ],
+          [
+            "相信",
+            1
+          ],
+          [
+            "耶稣",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Jesus is an important figure in the Christian faith.",
+        "zh": "耶稣是基督教信仰中的重要人物。",
+        "g": 2,
+        "cz": [
+          [
+            "耶稣",
+            0
+          ],
+          [
+            "重要",
+            3
+          ],
+          [
+            "人物",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "Stories about the life of Jesus have been told for two thousand years.",
+        "zh": "关于耶稣生平的故事已经流传了两千年。",
+        "g": 3,
+        "cz": [
+          [
+            "耶稣",
+            5
+          ],
+          [
+            "故事",
+            0
+          ],
+          [
+            "流传",
+            8
+          ],
+          [
+            "两千年",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "jewellery",
+    "zh": "珠宝",
+    "syllables": [
+      "jew",
+      "el",
+      "ler",
+      "y"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "She loves shiny jewellery.",
+        "zh": "她喜欢闪亮的珠宝。",
+        "g": 1,
+        "cz": [
+          [
+            "喜欢",
+            1
+          ],
+          [
+            "珠宝",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The shop sells beautiful handmade jewellery from local artists.",
+        "zh": "这家店出售本地艺术家的手工珠宝。",
+        "g": 2,
+        "cz": [
+          [
+            "店",
+            1
+          ],
+          [
+            "出售",
+            2
+          ],
+          [
+            "本地",
+            7
+          ],
+          [
+            "手工",
+            4
+          ],
+          [
+            "珠宝",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The museum displays gold jewellery buried with a queen three thousand years ago.",
+        "zh": "博物馆展出了三千年前与一位女王合葬的黄金珠宝。",
+        "g": 3,
+        "cz": [
+          [
+            "博物馆",
+            1
+          ],
+          [
+            "展出",
+            2
+          ],
+          [
+            "女王",
+            8
+          ],
+          [
+            "黄金",
+            3
+          ],
+          [
+            "珠宝",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "jingle",
+    "zh": "叮当声",
+    "syllables": [
+      "jin",
+      "gle"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "The little bells jingle.",
+        "zh": "小铃铛叮当作响。",
+        "g": 1,
+        "cz": [
+          [
+            "铃铛",
+            2
+          ],
+          [
+            "叮当作响",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "I heard the jingle of keys in the hallway.",
+        "zh": "我听到走廊里钥匙的叮当声。",
+        "g": 2,
+        "cz": [
+          [
+            "听到",
+            1
+          ],
+          [
+            "走廊",
+            8
+          ],
+          [
+            "钥匙",
+            5
+          ],
+          [
+            "叮当声",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The catchy jingle from the ad stayed in our heads all day.",
+        "zh": "广告里朗朗上口的叮当歌在我们脑中回荡了一整天。",
+        "g": 3,
+        "cz": [
+          [
+            "广告",
+            5
+          ],
+          [
+            "叮当歌",
+            2
+          ],
+          [
+            "脑中",
+            9
+          ],
+          [
+            "回荡",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "jug",
+    "zh": "壶",
+    "syllables": [
+      "jug"
+    ],
+    "tones": [
+      2
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Pour milk from the jug.",
+        "zh": "从壶里倒牛奶。",
+        "g": 1,
+        "cz": [
+          [
+            "壶",
+            4
+          ],
+          [
+            "牛奶",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "She filled the big jug with cold water.",
+        "zh": "她往大壶里装满了冷水。",
+        "g": 2,
+        "cz": [
+          [
+            "壶",
+            4
+          ],
+          [
+            "装满",
+            1
+          ],
+          [
+            "冷水",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The farmer carried a heavy jug of fresh milk from the barn each morning.",
+        "zh": "农民每天早晨从谷仓搬一壶新鲜牛奶。",
+        "g": 3,
+        "cz": [
+          [
+            "农民",
+            1
+          ],
+          [
+            "早晨",
+            13
+          ],
+          [
+            "谷仓",
+            11
+          ],
+          [
+            "壶",
+            5
+          ],
+          [
+            "新鲜",
+            7
+          ],
+          [
+            "牛奶",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "junction",
+    "zh": "交叉路口",
+    "syllables": [
+      "junc",
+      "tion"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Two roads meet at a junction.",
+        "zh": "两条路在一个交叉路口交汇。",
+        "g": 1,
+        "cz": [
+          [
+            "路",
+            1
+          ],
+          [
+            "交叉路口",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Traffic lights were installed at the busy junction.",
+        "zh": "繁忙的交叉路口上周安装了红绿灯。",
+        "g": 2,
+        "cz": [
+          [
+            "繁忙",
+            6
+          ],
+          [
+            "交叉路口",
+            7
+          ],
+          [
+            "安装",
+            3
+          ],
+          [
+            "红绿灯",
+            0
+          ]
+        ]
+      },
+      {
+        "t": "A flyover is being built at the junction where the two busiest roads meet.",
+        "zh": "城里两条最繁忙的道路交汇的交叉路口正在修建天桥。",
+        "g": 3,
+        "cz": [
+          [
+            "道路",
+            12
+          ],
+          [
+            "交叉路口",
+            7
+          ],
+          [
+            "修建",
+            4
+          ],
+          [
+            "天桥",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "jupiter",
+    "zh": "木星",
+    "syllables": [
+      "ju",
+      "pi",
+      "ter"
+    ],
+    "tones": [
+      1,
+      4,
+      2
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "Jupiter is the biggest planet.",
+        "zh": "木星是最大的行星。",
+        "g": 1,
+        "cz": [
+          [
+            "木星",
+            0
+          ],
+          [
+            "行星",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Jupiter has many moons that move around it slowly.",
+        "zh": "木星有许多卫星围绕它慢慢转动。",
+        "g": 2,
+        "cz": [
+          [
+            "木星",
+            0
+          ],
+          [
+            "卫星",
+            3
+          ],
+          [
+            "转动",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "Scientists study the giant storms on Jupiter to learn how weather works elsewhere.",
+        "zh": "科学家研究木星上的巨型风暴来了解其他地方天气如何运作。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "研究",
+            1
+          ],
+          [
+            "木星",
+            6
+          ],
+          [
+            "风暴",
+            4
+          ],
+          [
+            "天气",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "justification",
+    "zh": "正当理由",
+    "syllables": [
+      "jus",
+      "ti",
+      "fi",
+      "ca",
+      "tion"
+    ],
+    "tones": [
+      2,
+      4,
+      1,
+      3,
+      4
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "He gave a good justification.",
+        "zh": "他给出了正当理由。",
+        "g": 1,
+        "cz": [
+          [
+            "给出",
+            1
+          ],
+          [
+            "正当理由",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "There is no justification for being rude to others.",
+        "zh": "对别人粗鲁没有任何正当理由。",
+        "g": 2,
+        "cz": [
+          [
+            "粗鲁",
+            6
+          ],
+          [
+            "正当理由",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The manager asked for clear justification before approving extra money for the trip.",
+        "zh": "经理在批准旅行额外经费前要求给出明确正当理由。",
+        "g": 3,
+        "cz": [
+          [
+            "经理",
+            1
+          ],
+          [
+            "批准",
+            7
+          ],
+          [
+            "经费",
+            9
+          ],
+          [
+            "正当理由",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "kernel",
+    "zh": "果仁",
+    "syllables": [
+      "ker",
+      "nel"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "A walnut has a kernel.",
+        "zh": "核桃有果仁。",
+        "g": 1,
+        "cz": [
+          [
+            "核桃",
+            1
+          ],
+          [
+            "果仁",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Each corn seed holds a small golden kernel inside.",
+        "zh": "每粒玉米籽里面都有一颗金黄果仁。",
+        "g": 2,
+        "cz": [
+          [
+            "玉米",
+            1
+          ],
+          [
+            "金黄",
+            6
+          ],
+          [
+            "果仁",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The hard shell protects the soft kernel inside from birds and hungry animals.",
+        "zh": "坚硬的果壳保护里面柔软的果仁免受鸟类和饥饿动物的侵害。",
+        "g": 3,
+        "cz": [
+          [
+            "果壳",
+            2
+          ],
+          [
+            "保护",
+            3
+          ],
+          [
+            "柔软",
+            5
+          ],
+          [
+            "果仁",
+            6
+          ],
+          [
+            "鸟类",
+            9
+          ],
+          [
+            "动物",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "kidnap",
+    "zh": "绑架",
+    "syllables": [
+      "kid",
+      "nap"
+    ],
+    "tones": [
+      3,
+      2
+    ],
+    "lv": 7,
+    "pos": "v",
+    "sents": [
+      {
+        "t": "Pirates kidnap the captain.",
+        "zh": "海盗绑架了船长。",
+        "g": 1,
+        "cz": [
+          [
+            "海盗",
+            0
+          ],
+          [
+            "绑架",
+            1
+          ],
+          [
+            "船长",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "In the story, pirates try to kidnap the princess.",
+        "zh": "在故事里，海盗试图绑架公主。",
+        "g": 2,
+        "cz": [
+          [
+            "故事",
+            2
+          ],
+          [
+            "海盗",
+            3
+          ],
+          [
+            "绑架",
+            6
+          ],
+          [
+            "公主",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "Police rescued the kidnapped child within two days and returned her to her family.",
+        "zh": "警方两天内救出被绑架的孩子并把她送回家。",
+        "g": 3,
+        "cz": [
+          [
+            "警方",
+            0
+          ],
+          [
+            "救出",
+            1
+          ],
+          [
+            "绑架",
+            3
+          ],
+          [
+            "孩子",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "kidney",
+    "zh": "肾脏",
+    "syllables": [
+      "kid",
+      "ney"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "People have two kidneys.",
+        "zh": "人有两个肾脏。",
+        "g": 1,
+        "cz": [
+          [
+            "肾脏",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "These beans are shaped like a kidney.",
+        "zh": "这种豆形状像肾脏。",
+        "g": 2,
+        "cz": [
+          [
+            "豆",
+            1
+          ],
+          [
+            "形状",
+            3
+          ],
+          [
+            "肾脏",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "A healthy kidney filters waste from the blood every single minute of the day.",
+        "zh": "健康的肾脏每天每一分钟都在过滤血液中的废物。",
+        "g": 3,
+        "cz": [
+          [
+            "肾脏",
+            2
+          ],
+          [
+            "过滤",
+            3
+          ],
+          [
+            "血液",
+            7
+          ],
+          [
+            "废物",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "kilowatt",
+    "zh": "千瓦",
+    "syllables": [
+      "kil",
+      "o",
+      "watt"
+    ],
+    "tones": [
+      3,
+      1,
+      2
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "This heater uses one kilowatt.",
+        "zh": "这个电暖器功率一千瓦。",
+        "g": 1,
+        "cz": [
+          [
+            "电暖器",
+            1
+          ],
+          [
+            "一千瓦",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "A one kilowatt heater can warm a small room.",
+        "zh": "一千瓦的取暖器能温暖一个小房间。",
+        "g": 2,
+        "cz": [
+          [
+            "一千瓦",
+            2
+          ],
+          [
+            "温暖",
+            5
+          ],
+          [
+            "房间",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The new solar panels produce about three kilowatts of power at noon.",
+        "zh": "新的太阳能板在正午能发出约三千瓦的电力。",
+        "g": 3,
+        "cz": [
+          [
+            "太阳能板",
+            2
+          ],
+          [
+            "正午",
+            11
+          ],
+          [
+            "三千瓦",
+            7
+          ],
+          [
+            "电力",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "kin",
+    "zh": "亲属",
+    "syllables": [
+      "kin"
+    ],
+    "tones": [
+      1
+    ],
+    "lv": 7,
+    "pos": "n",
+    "sents": [
+      {
+        "t": "All his kin came.",
+        "zh": "他所有的亲人都来了。",
+        "g": 1,
+        "cz": [
+          [
+            "亲人",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "All their kin gathered at the old family house.",
+        "zh": "他们所有的亲人都聚在老宅。",
+        "g": 2,
+        "cz": [
+          [
+            "亲人",
+            2
+          ],
+          [
+            "聚",
+            3
+          ],
+          [
+            "老宅",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "In many villages, kin still help each other during the busy harvest season.",
+        "zh": "在许多村庄，亲人们在繁忙的收获季节仍互相帮忙。",
+        "g": 3,
+        "cz": [
+          [
+            "村庄",
+            2
+          ],
+          [
+            "亲人",
+            3
+          ],
+          [
+            "收获",
+            11
+          ],
+          [
+            "互相",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "kindle",
+    "zh": "点燃",
+    "syllables": [
+      "kin",
+      "dle"
+    ],
+    "tones": [
+      3,
+      1
+    ],
+    "lv": 7,
+    "pos": "v",
+    "sents": [
+      {
+        "t": "Kindle the campfire, please.",
+        "zh": "请点燃篝火。",
+        "g": 1,
+        "cz": [
+          [
+            "点燃",
+            0
+          ],
+          [
+            "篝火",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Dry leaves kindle quickly and help start the fire.",
+        "zh": "干树叶容易点燃，有助于起火。",
+        "g": 2,
+        "cz": [
+          [
+            "树叶",
+            1
+          ],
+          [
+            "点燃",
+            2
+          ],
+          [
+            "起火",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "Her kind words kindled new hope in the hearts of everyone listening.",
+        "zh": "她善意的话语点燃了每位听众心中的新希望。",
+        "g": 3,
+        "cz": [
+          [
+            "话语",
+            2
+          ],
+          [
+            "点燃",
+            3
+          ],
+          [
+            "听众",
+            11
+          ],
+          [
+            "希望",
+            5
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1979 @@
+[
+ {
+  "word": "redundant",
+  "zh": "多余的",
+  "syllables": [
+   "re",
+   "dun",
+   "dant"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This box is redundant now.",
+    "zh": "这个箱子现在多余了。",
+    "g": 1,
+    "cz": [
+     [
+      "箱子",
+      1
+     ],
+     [
+      "多余",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The report repeats the same idea and sounds redundant.",
+    "zh": "报告重复同一个观点，听起来很冗余。",
+    "g": 2,
+    "cz": [
+     [
+      "报告",
+      1
+     ],
+     [
+      "重复",
+      2
+     ],
+     [
+      "观点",
+      5
+     ],
+     [
+      "冗余",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Delete the redundant sentences so that the short essay becomes much clearer for readers.",
+    "zh": "删除冗余句子，让短文对读者来说更清晰。",
+    "g": 3,
+    "cz": [
+     [
+      "删除",
+      0
+     ],
+     [
+      "冗余",
+      2
+     ],
+     [
+      "句子",
+      3
+     ],
+     [
+      "短文",
+      8
+     ],
+     [
+      "读者",
+      13
+     ],
+     [
+      "清晰",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reef",
+  "zh": "珊瑚礁",
+  "syllables": [
+   "reef"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The reef hides many fish.",
+    "zh": "礁石下藏着许多鱼。",
+    "g": 1,
+    "cz": [
+     [
+      "礁石",
+      1
+     ],
+     [
+      "鱼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Colorful fish swim around the old coral reef.",
+    "zh": "彩色鱼群游过古老的珊瑚礁。",
+    "g": 2,
+    "cz": [
+     [
+      "彩色",
+      0
+     ],
+     [
+      "鱼",
+      1
+     ],
+     [
+      "珊瑚礁",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The ship avoided the hidden reef that lay just below the calm surface.",
+    "zh": "轮船避开了隐藏在平静海面下的礁石。",
+    "g": 3,
+    "cz": [
+     [
+      "轮船",
+      1
+     ],
+     [
+      "避开",
+      2
+     ],
+     [
+      "海面",
+      12
+     ],
+     [
+      "礁石",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "refinery",
+  "zh": "炼油厂",
+  "syllables": [
+   "re",
+   "fin",
+   "er",
+   "y"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The refinery produces clean fuel.",
+    "zh": "炼油厂生产清洁燃料。",
+    "g": 1,
+    "cz": [
+     [
+      "炼油厂",
+      1
+     ],
+     [
+      "燃料",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The oil refinery near the river employs many workers.",
+    "zh": "河边炼油厂雇用许多工人。",
+    "g": 2,
+    "cz": [
+     [
+      "河边",
+      5
+     ],
+     [
+      "炼油厂",
+      2
+     ],
+     [
+      "工人",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The old sugar refinery closed last year because sugar prices kept falling.",
+    "zh": "去年旧糖厂关闭，因为糖价持续下跌。",
+    "g": 3,
+    "cz": [
+     [
+      "去年",
+      5
+     ],
+     [
+      "糖厂",
+      3
+     ],
+     [
+      "下跌",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "refrain",
+  "zh": "克制",
+  "syllables": [
+   "re",
+   "frain"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please refrain from shouting here.",
+    "zh": "请在这里克制喊叫。",
+    "g": 1,
+    "cz": [
+     [
+      "克制",
+      1
+     ],
+     [
+      "喊叫",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Students must refrain from using phones during class time.",
+    "zh": "学生上课时间必须克制不使用手机。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      0
+     ],
+     [
+      "克制",
+      2
+     ],
+     [
+      "手机",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Doctors advise patients to refrain from coffee at night because it harms sleep.",
+    "zh": "医生建议病人晚上克制不喝咖啡，因为它损害睡眠。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "病人",
+      2
+     ],
+     [
+      "克制",
+      4
+     ],
+     [
+      "咖啡",
+      6
+     ],
+     [
+      "睡眠",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "refugee",
+  "zh": "难民",
+  "syllables": [
+   "ref",
+   "u",
+   "gee"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The refugee found a safe home.",
+    "zh": "难民找到了安全的家。",
+    "g": 1,
+    "cz": [
+     [
+      "难民",
+      1
+     ],
+     [
+      "家",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The village offered each refugee warm food and shelter.",
+    "zh": "村庄给每个难民提供食物和住所。",
+    "g": 2,
+    "cz": [
+     [
+      "村庄",
+      1
+     ],
+     [
+      "难民",
+      4
+     ],
+     [
+      "食物",
+      6
+     ],
+     [
+      "住所",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The group helps each refugee family find housing, work, and schools for their children.",
+    "zh": "该组织帮助每个难民家庭找到住房、工作和子女学校。",
+    "g": 3,
+    "cz": [
+     [
+      "组织",
+      1
+     ],
+     [
+      "难民",
+      4
+     ],
+     [
+      "家庭",
+      5
+     ],
+     [
+      "住房",
+      7
+     ],
+     [
+      "学校",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "regenerate",
+  "zh": "再生",
+  "syllables": [
+   "re",
+   "gen",
+   "er",
+   "ate"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Lizards can regenerate lost tails.",
+    "zh": "蜥蜴能再生失去的尾巴。",
+    "g": 1,
+    "cz": [
+     [
+      "蜥蜴",
+      0
+     ],
+     [
+      "再生",
+      2
+     ],
+     [
+      "尾巴",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The forest will slowly regenerate after the big fire.",
+    "zh": "大火之后森林会慢慢再生。",
+    "g": 2,
+    "cz": [
+     [
+      "大火",
+      8
+     ],
+     [
+      "森林",
+      1
+     ],
+     [
+      "再生",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Scientists study how starfish regenerate their arms, hoping the research helps human medicine someday.",
+    "zh": "科学家研究海星如何再生手臂，希望这项研究有朝一日帮助人类医学。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "海星",
+      3
+     ],
+     [
+      "再生",
+      4
+     ],
+     [
+      "手臂",
+      6
+     ],
+     [
+      "研究",
+      9
+     ],
+     [
+      "医学",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "regenerative",
+  "zh": "再生的",
+  "syllables": [
+   "re",
+   "gen",
+   "er",
+   "a",
+   "tive"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This regenerative therapy heals wounds faster.",
+    "zh": "这种再生疗法愈合伤口更快。",
+    "g": 1,
+    "cz": [
+     [
+      "再生",
+      1
+     ],
+     [
+      "疗法",
+      2
+     ],
+     [
+      "伤口",
+      4
+     ],
+     [
+      "更快",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Farmers use regenerative methods to keep soil healthy.",
+    "zh": "农民用再生方法保持土壤健康。",
+    "g": 2,
+    "cz": [
+     [
+      "农民",
+      0
+     ],
+     [
+      "再生",
+      2
+     ],
+     [
+      "土壤",
+      6
+     ],
+     [
+      "健康",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The new regenerative treatment helps damaged knee cartilage slowly recover without a major operation.",
+    "zh": "新的再生疗法帮助受损的膝盖软骨缓慢恢复，无需大手术。",
+    "g": 3,
+    "cz": [
+     [
+      "再生",
+      2
+     ],
+     [
+      "疗法",
+      3
+     ],
+     [
+      "膝盖",
+      6
+     ],
+     [
+      "软骨",
+      7
+     ],
+     [
+      "手术",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "regime",
+  "zh": "政权",
+  "syllables": [
+   "re",
+   "gime"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old regime changed many laws.",
+    "zh": "旧政权修改了许多法律。",
+    "g": 1,
+    "cz": [
+     [
+      "政权",
+      2
+     ],
+     [
+      "法律",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The museum shows how the ancient regime collected taxes.",
+    "zh": "博物馆展示古代政权如何征税。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "政权",
+      6
+     ],
+     [
+      "征税",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Historians debate whether the new regime improved education for ordinary families during those years.",
+    "zh": "历史学家仍在争论新政权那些年是否改善了普通家庭的教育。",
+    "g": 3,
+    "cz": [
+     [
+      "历史学家",
+      0
+     ],
+     [
+      "政权",
+      5
+     ],
+     [
+      "家庭",
+      10
+     ],
+     [
+      "教育",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "regiment",
+  "zh": "军团",
+  "syllables": [
+   "reg",
+   "i",
+   "ment"
+  ],
+  "tones": [
+   2,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My uncle joined a famous regiment.",
+    "zh": "我叔叔加入了著名军团。",
+    "g": 1,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "军团",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The whole regiment marched thirty kilometers in one morning.",
+    "zh": "整个团一早晨行军三十公里。",
+    "g": 2,
+    "cz": [
+     [
+      "团",
+      2
+     ],
+     [
+      "行军",
+      3
+     ],
+     [
+      "公里",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "His routine follows a strict regiment of early runs, cold showers, and reading.",
+    "zh": "他的日常遵循严格管制：晨跑、冷水澡和阅读。",
+    "g": 3,
+    "cz": [
+     [
+      "日常",
+      1
+     ],
+     [
+      "严格管制",
+      5
+     ],
+     [
+      "阅读",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "regularity",
+  "zh": "规律性",
+  "syllables": [
+   "reg",
+   "u",
+   "lar",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The clock ticks with perfect regularity.",
+    "zh": "时钟滴答极其规律。",
+    "g": 1,
+    "cz": [
+     [
+      "时钟",
+      1
+     ],
+     [
+      "规律",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Morning runs give his week a pleasant regularity.",
+    "zh": "晨跑给他的一周带来愉悦的规律性。",
+    "g": 2,
+    "cz": [
+     [
+      "晨跑",
+      0
+     ],
+     [
+      "规律性",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Farmers trust the regularity of seasons, planting and harvesting at the same time.",
+    "zh": "农民相信季节的规律性，总在相同时间播种和收割。",
+    "g": 3,
+    "cz": [
+     [
+      "农民",
+      0
+     ],
+     [
+      "规律性",
+      3
+     ],
+     [
+      "播种",
+      6
+     ],
+     [
+      "收割",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reimburse",
+  "zh": "报销",
+  "syllables": [
+   "re",
+   "im",
+   "burse"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The company reimburses travel costs quickly.",
+    "zh": "公司很快报销差旅费。",
+    "g": 1,
+    "cz": [
+     [
+      "公司",
+      1
+     ],
+     [
+      "报销",
+      2
+     ],
+     [
+      "差旅费",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Keep every receipt if you want to be reimbursed.",
+    "zh": "如果想被报销，请保留每张收据。",
+    "g": 2,
+    "cz": [
+     [
+      "报销",
+      8
+     ],
+     [
+      "收据",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "After the trip, the office will reimburse each teacher for tickets and hotel bills.",
+    "zh": "培训行程结束后，办公室将报销每位老师的车票和酒店账单。",
+    "g": 3,
+    "cz": [
+     [
+      "办公室",
+      4
+     ],
+     [
+      "报销",
+      6
+     ],
+     [
+      "老师",
+      8
+     ],
+     [
+      "账单",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rejection",
+  "zh": "拒绝",
+  "syllables": [
+   "re",
+   "jec",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "His job application got a rejection.",
+    "zh": "他的求职申请遭到拒绝。",
+    "g": 1,
+    "cz": [
+     [
+      "申请",
+      2
+     ],
+     [
+      "拒绝",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After one rejection, she rewrote her story carefully.",
+    "zh": "被拒绝一次后，她更用心地重写了故事。",
+    "g": 2,
+    "cz": [
+     [
+      "拒绝",
+      2
+     ],
+     [
+      "重写",
+      4
+     ],
+     [
+      "故事",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Instead of fearing rejection, the young inventor sent his design to twenty companies.",
+    "zh": "年轻的发明家不害怕拒绝，把设计寄给了二十家公司。",
+    "g": 3,
+    "cz": [
+     [
+      "发明家",
+      6
+     ],
+     [
+      "拒绝",
+      3
+     ],
+     [
+      "设计",
+      9
+     ],
+     [
+      "公司",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rejuvenate",
+  "zh": "恢复活力",
+  "syllables": [
+   "re",
+   "ju",
+   "ve",
+   "nate"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "A short nap can rejuvenate you.",
+    "zh": "短暂小睡能恢复活力。",
+    "g": 1,
+    "cz": [
+     [
+      "小睡",
+      2
+     ],
+     [
+      "恢复活力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A quiet weekend in the mountains rejuvenated the climbers.",
+    "zh": "山中安静的周末让登山者们恢复了活力。",
+    "g": 2,
+    "cz": [
+     [
+      "周末",
+      2
+     ],
+     [
+      "登山者",
+      8
+     ],
+     [
+      "活力",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Planners hope the new riverside park will rejuvenate the old neighborhood and attract families.",
+    "zh": "规划者希望新的河滨公园能让老旧街区恢复活力并吸引家庭。",
+    "g": 3,
+    "cz": [
+     [
+      "规划者",
+      0
+     ],
+     [
+      "公园",
+      5
+     ],
+     [
+      "街区",
+      10
+     ],
+     [
+      "恢复活力",
+      7
+     ],
+     [
+      "家庭",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "relegate",
+  "zh": "降级",
+  "syllables": [
+   "rel",
+   "e",
+   "gate"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The weak team was relegated again.",
+    "zh": "弱队再次被降级。",
+    "g": 1,
+    "cz": [
+     [
+      "弱队",
+      1
+     ],
+     [
+      "降级",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After losing five matches, the club was relegated.",
+    "zh": "输掉五场比赛后，俱乐部被降级了。",
+    "g": 2,
+    "cz": [
+     [
+      "比赛",
+      3
+     ],
+     [
+      "俱乐部",
+      5
+     ],
+     [
+      "降级",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Fans worried the team might be relegated after such a poor season.",
+    "zh": "球迷担心球队在如此糟糕的赛季后会被降级。",
+    "g": 3,
+    "cz": [
+     [
+      "球迷",
+      0
+     ],
+     [
+      "球队",
+      3
+     ],
+     [
+      "赛季",
+      11
+     ],
+     [
+      "降级",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "remainder",
+  "zh": "剩余部分",
+  "syllables": [
+   "re",
+   "main",
+   "der"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Eat the remainder of the cake.",
+    "zh": "把蛋糕的剩余部分吃掉。",
+    "g": 1,
+    "cz": [
+     [
+      "蛋糕",
+      5
+     ],
+     [
+      "剩余部分",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "He spent half the money and saved the remainder.",
+    "zh": "他花掉一半钱，把剩余部分存起来。",
+    "g": 2,
+    "cz": [
+     [
+      "钱",
+      4
+     ],
+     [
+      "剩余部分",
+      8
+     ],
+     [
+      "存",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Seven students joined the trip, and the remainder of the class prepared the hall.",
+    "zh": "七名学生参加了出行，班里其余的人布置大厅。",
+    "g": 3,
+    "cz": [
+     [
+      "七名学生",
+      1
+     ],
+     [
+      "出行",
+      4
+     ],
+     [
+      "其余",
+      7
+     ],
+     [
+      "布置",
+      11
+     ],
+     [
+      "大厅",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "remnant",
+  "zh": "残余",
+  "syllables": [
+   "rem",
+   "nant"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This stone tower is a remnant.",
+    "zh": "这座石塔是一处遗迹。",
+    "g": 1,
+    "cz": [
+     [
+      "石塔",
+      2
+     ],
+     [
+      "遗迹",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The museum keeps a remnant of the old wall.",
+    "zh": "博物馆保存着旧城墙的一段残余。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "城墙",
+      8
+     ],
+     [
+      "残余",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Archaeologists found a remnant of an ancient road beneath the modern street during digging.",
+    "zh": "考古学家在挖掘时于现代街道下发现一段古道的残余。",
+    "g": 3,
+    "cz": [
+     [
+      "考古学家",
+      0
+     ],
+     [
+      "街道",
+      11
+     ],
+     [
+      "发现",
+      1
+     ],
+     [
+      "古道",
+      7
+     ],
+     [
+      "残余",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "renaissance",
+  "zh": "文艺复兴",
+  "syllables": [
+   "ren",
+   "ais",
+   "sance"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The class studied the renaissance.",
+    "zh": "全班学习了文艺复兴。",
+    "g": 1,
+    "cz": [
+     [
+      "全班",
+      1
+     ],
+     [
+      "文艺复兴",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Great painters appeared in Italy during the renaissance period.",
+    "zh": "文艺复兴时期意大利出现了伟大画家。",
+    "g": 2,
+    "cz": [
+     [
+      "文艺复兴",
+      7
+     ],
+     [
+      "意大利",
+      4
+     ],
+     [
+      "画家",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "During the renaissance, artists and scientists studied old ideas and new ways of seeing.",
+    "zh": "文艺复兴时期，艺术家和科学家研究旧思想与新的观察方式。",
+    "g": 3,
+    "cz": [
+     [
+      "文艺复兴",
+      2
+     ],
+     [
+      "艺术家",
+      3
+     ],
+     [
+      "科学家",
+      5
+     ],
+     [
+      "思想",
+      8
+     ],
+     [
+      "方式",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "renovation",
+  "zh": "翻新",
+  "syllables": [
+   "ren",
+   "o",
+   "va",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old school needs renovation.",
+    "zh": "旧学校需要翻新。",
+    "g": 1,
+    "cz": [
+     [
+      "学校",
+      2
+     ],
+     [
+      "翻新",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The kitchen renovation took two months but looks wonderful.",
+    "zh": "厨房翻新花了两个月，现在很棒。",
+    "g": 2,
+    "cz": [
+     [
+      "厨房",
+      1
+     ],
+     [
+      "翻新",
+      2
+     ],
+     [
+      "两个月",
+      5
+     ],
+     [
+      "很棒",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The library closed for renovation, so students will borrow books from a nearby room.",
+    "zh": "图书馆因翻新关闭，所以学生将从附近的房间借书。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "翻新",
+      4
+     ],
+     [
+      "学生",
+      6
+     ],
+     [
+      "附近",
+      12
+     ],
+     [
+      "借书",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "repay",
+  "zh": "偿还",
+  "syllables": [
+   "re",
+   "pay"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I will repay you tomorrow.",
+    "zh": "我明天会还你钱。",
+    "g": 1,
+    "cz": [
+     [
+      "明天",
+      4
+     ],
+     [
+      "还",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "He works weekends so he can repay his brother.",
+    "zh": "他周末打工，这样就能还哥哥的钱。",
+    "g": 2,
+    "cz": [
+     [
+      "周末",
+      2
+     ],
+     [
+      "还",
+      6
+     ],
+     [
+      "哥哥",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The kind farmer let them repay the loan slowly by working on his farm.",
+    "zh": "好心的农民让他们在农场干活慢慢偿还贷款。",
+    "g": 3,
+    "cz": [
+     [
+      "农民",
+      2
+     ],
+     [
+      "农场",
+      13
+     ],
+     [
+      "偿还",
+      5
+     ],
+     [
+      "贷款",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "repeal",
+  "zh": "废除",
+  "syllables": [
+   "re",
+   "peal"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Leaders voted to repeal the rule.",
+    "zh": "领导们投票废除了这条规定。",
+    "g": 1,
+    "cz": [
+     [
+      "投票",
+      1
+     ],
+     [
+      "废除",
+      3
+     ],
+     [
+      "规定",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The council will repeal the unfair law next month.",
+    "zh": "议会下个月将废除不公平的法律。",
+    "g": 2,
+    "cz": [
+     [
+      "议会",
+      1
+     ],
+     [
+      "下个月",
+      8
+     ],
+     [
+      "废除",
+      3
+     ],
+     [
+      "法律",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Citizens celebrated when the government agreed to repeal the old curfew law.",
+    "zh": "政府同意废除旧宵禁法时，市民们庆祝了。",
+    "g": 3,
+    "cz": [
+     [
+      "政府",
+      4
+     ],
+     [
+      "废除",
+      7
+     ],
+     [
+      "市民",
+      0
+     ],
+     [
+      "庆祝",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "repel",
+  "zh": "击退",
+  "syllables": [
+   "re",
+   "pel"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "This spray repels hungry mosquitoes.",
+    "zh": "这种喷雾能驱赶饥饿的蚊子。",
+    "g": 1,
+    "cz": [
+     [
+      "喷雾",
+      1
+     ],
+     [
+      "驱赶",
+      2
+     ],
+     [
+      "蚊子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The strong smell repels most insects and small pests.",
+    "zh": "浓烈气味能驱赶大多数昆虫和小害虫。",
+    "g": 2,
+    "cz": [
+     [
+      "气味",
+      2
+     ],
+     [
+      "驱赶",
+      3
+     ],
+     [
+      "昆虫",
+      5
+     ],
+     [
+      "害虫",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The magnet can repel the matching pole of another magnet with invisible force.",
+    "zh": "磁铁能以看不见的力量排斥另一块磁铁的同极。",
+    "g": 3,
+    "cz": [
+     [
+      "磁铁",
+      1
+     ],
+     [
+      "力量",
+      12
+     ],
+     [
+      "排斥",
+      3
+     ],
+     [
+      "同极",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "repertoire",
+  "zh": "曲目单",
+  "syllables": [
+   "rep",
+   "er",
+   "toire"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The pianist has a rich repertoire.",
+    "zh": "钢琴家的曲目单很丰富。",
+    "g": 1,
+    "cz": [
+     [
+      "钢琴家",
+      1
+     ],
+     [
+      "曲目单",
+      5
+     ],
+     [
+      "丰富",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The band added ten new songs to its repertoire.",
+    "zh": "乐队今年往曲目单里加了十首新歌。",
+    "g": 2,
+    "cz": [
+     [
+      "乐队",
+      1
+     ],
+     [
+      "曲目单",
+      8
+     ],
+     [
+      "新歌",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The young magician entertained guests with a wide repertoire of card tricks.",
+    "zh": "年轻的魔术师用丰富的扑克牌戏法逗乐客人。",
+    "g": 3,
+    "cz": [
+     [
+      "魔术师",
+      2
+     ],
+     [
+      "丰富",
+      8
+     ],
+     [
+      "戏法",
+      11
+     ],
+     [
+      "客人",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "replacement",
+  "zh": "替换",
+  "syllables": [
+   "re",
+   "place",
+   "ment"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This replacement tire looks almost new.",
+    "zh": "这个替换轮胎看起来几乎全新。",
+    "g": 1,
+    "cz": [
+     [
+      "替换",
+      1
+     ],
+     [
+      "轮胎",
+      2
+     ],
+     [
+      "全新",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The coach sent in a replacement after the injury.",
+    "zh": "教练在有人受伤后换上了一名替补。",
+    "g": 2,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "受伤",
+      8
+     ],
+     [
+      "替补",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Finding a good replacement for the retiring math teacher took almost a whole term.",
+    "zh": "为退休的数学老师找到好的接替者花了几乎整整一学期。",
+    "g": 3,
+    "cz": [
+     [
+      "退休",
+      6
+     ],
+     [
+      "数学老师",
+      8
+     ],
+     [
+      "接替者",
+      3
+     ],
+     [
+      "学期",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "representation",
+  "zh": "示意",
+  "syllables": [
+   "rep",
+   "re",
+   "sen",
+   "ta",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The map is a simple representation.",
+    "zh": "这张地图是一个简单的示意。",
+    "g": 1,
+    "cz": [
+     [
+      "地图",
+      1
+     ],
+     [
+      "简单",
+      4
+     ],
+     [
+      "示意",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Children made a paper representation of their dream city.",
+    "zh": "孩子们用纸做出了梦想城市的模型。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子",
+      0
+     ],
+     [
+      "纸",
+      3
+     ],
+     [
+      "城市",
+      8
+     ],
+     [
+      "模型",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The graph gives a clear representation of how rainfall changes across twelve months.",
+    "zh": "图表清晰地呈现了十二个月里降雨量的变化。",
+    "g": 3,
+    "cz": [
+     [
+      "图表",
+      1
+     ],
+     [
+      "呈现",
+      5
+     ],
+     [
+      "降雨量",
+      8
+     ],
+     [
+      "变化",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reproduction",
+  "zh": "繁殖",
+  "syllables": [
+   "re",
+   "pro",
+   "duc",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The shop sells this famous reproduction.",
+    "zh": "商店出售这个著名复刻品。",
+    "g": 1,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "复刻品",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Sea turtles return to the same beach for reproduction.",
+    "zh": "海龟每年回到同一片海滩繁殖。",
+    "g": 2,
+    "cz": [
+     [
+      "海龟",
+      0
+     ],
+     [
+      "海滩",
+      6
+     ],
+     [
+      "繁殖",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The film showed how the reproduction of frogs begins with eggs in the pond.",
+    "zh": "影片展示了青蛙的繁殖如何从池塘里的卵开始。",
+    "g": 3,
+    "cz": [
+     [
+      "影片",
+      1
+     ],
+     [
+      "青蛙",
+      7
+     ],
+     [
+      "繁殖",
+      5
+     ],
+     [
+      "池塘",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

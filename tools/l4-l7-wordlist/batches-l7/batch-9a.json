@@ -1,0 +1,2281 @@
+[
+ {
+  "word": "eccentric",
+  "zh": "古怪的",
+  "syllables": [
+   "ec",
+   "cen",
+   "tric"
+  ],
+  "tones": [
+   1,
+   5,
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My uncle is very eccentric.",
+    "zh": "我叔叔非常古怪。",
+    "g": 1,
+    "cz": [
+     [
+      "我叔叔",
+      0
+     ],
+     [
+      "非常古怪",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The eccentric old man walks his cat every morning.",
+    "zh": "那个古怪的老人每天早上遛他的猫。",
+    "g": 2,
+    "cz": [
+     [
+      "古怪",
+      1
+     ],
+     [
+      "老人",
+      3
+     ],
+     [
+      "每天早上",
+      7
+     ],
+     [
+      "遛",
+      4
+     ],
+     [
+      "猫",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "My eccentric neighbor wears a big purple hat and talks to his parrot daily.",
+    "zh": "我那位古怪的邻居戴着一顶紫色大帽子，每天和他的鹦鹉说话。",
+    "g": 3,
+    "cz": [
+     [
+      "我那位",
+      0
+     ],
+     [
+      "古怪的邻居",
+      1
+     ],
+     [
+      "戴",
+      3
+     ],
+     [
+      "帽子",
+      7
+     ],
+     [
+      "每天",
+      13
+     ],
+     [
+      "鹦鹉",
+      12
+     ],
+     [
+      "说话",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "eclipse",
+  "zh": "日食或月食",
+  "syllables": [
+   "e",
+   "clipse"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The moon causes an eclipse.",
+    "zh": "月亮会造成日食或月食。",
+    "g": 1,
+    "cz": [
+     [
+      "月亮",
+      1
+     ],
+     [
+      "造成",
+      2
+     ],
+     [
+      "日食或月食",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We watched a solar eclipse through special glasses.",
+    "zh": "我们隔着专用眼镜看了一场日食。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "眼镜",
+      7
+     ],
+     [
+      "看了",
+      1
+     ],
+     [
+      "日食",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "During the eclipse the sky became dark, and the birds flew home to sleep.",
+    "zh": "日食期间，天空慢慢变黑，鸟儿都飞回家睡觉了。",
+    "g": 3,
+    "cz": [
+     [
+      "日食期间",
+      2
+     ],
+     [
+      "天空",
+      4
+     ],
+     [
+      "变黑",
+      6
+     ],
+     [
+      "鸟儿",
+      9
+     ],
+     [
+      "飞回家",
+      10
+     ],
+     [
+      "睡觉",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "economically",
+  "zh": "在经济上",
+  "syllables": [
+   "e",
+   "co",
+   "nom",
+   "i",
+   "cal",
+   "ly"
+  ],
+  "tones": [
+   1,
+   2,
+   5,
+   1,
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The town grew economically.",
+    "zh": "这个小镇在经济上发展起来。",
+    "g": 1,
+    "cz": [
+     [
+      "小镇",
+      1
+     ],
+     [
+      "在经济上",
+      3
+     ],
+     [
+      "发展",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The new factory helped the city grow economically fast.",
+    "zh": "新工厂帮助这座城市在经济上快速发展。",
+    "g": 2,
+    "cz": [
+     [
+      "新工厂",
+      2
+     ],
+     [
+      "城市",
+      5
+     ],
+     [
+      "在经济上",
+      7
+     ],
+     [
+      "快速发展",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The country became much stronger economically after it built new roads, schools, and hospitals.",
+    "zh": "在修建了新的道路、学校和医院之后，这个国家在经济上强大了许多。",
+    "g": 3,
+    "cz": [
+     [
+      "修建",
+      8
+     ],
+     [
+      "新的道路",
+      10
+     ],
+     [
+      "学校",
+      11
+     ],
+     [
+      "医院",
+      13
+     ],
+     [
+      "这个国家",
+      1
+     ],
+     [
+      "在经济上",
+      5
+     ],
+     [
+      "强大",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ecosystem",
+  "zh": "生态系统",
+  "syllables": [
+   "e",
+   "co",
+   "sys",
+   "tem"
+  ],
+  "tones": [
+   1,
+   2,
+   5,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A pond is an ecosystem.",
+    "zh": "一个池塘就是一个生态系统。",
+    "g": 1,
+    "cz": [
+     [
+      "池塘",
+      1
+     ],
+     [
+      "生态系统",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every ecosystem needs sunlight, water, and healthy soil.",
+    "zh": "每个生态系统都需要阳光、水和健康的土壤。",
+    "g": 2,
+    "cz": [
+     [
+      "每个",
+      0
+     ],
+     [
+      "生态系统",
+      1
+     ],
+     [
+      "需要",
+      2
+     ],
+     [
+      "阳光",
+      3
+     ],
+     [
+      "水",
+      4
+     ],
+     [
+      "土壤",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "When the river became dirty, many fish died, and the whole ecosystem almost broke.",
+    "zh": "河水变脏后，许多鱼死了，整个生态系统几乎崩溃了。",
+    "g": 3,
+    "cz": [
+     [
+      "河水",
+      2
+     ],
+     [
+      "变脏",
+      4
+     ],
+     [
+      "许多鱼",
+      5
+     ],
+     [
+      "死了",
+      6
+     ],
+     [
+      "整个生态系统",
+      11
+     ],
+     [
+      "崩溃",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "edible",
+  "zh": "可食用的",
+  "syllables": [
+   "ed",
+   "i",
+   "ble"
+  ],
+  "tones": [
+   5,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Are these berries safe and edible?",
+    "zh": "这些浆果安全可食用吗？",
+    "g": 1,
+    "cz": [
+     [
+      "这些浆果",
+      2
+     ],
+     [
+      "安全",
+      3
+     ],
+     [
+      "可食用",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mom knows which mushrooms in the forest are edible.",
+    "zh": "妈妈知道森林里的哪些蘑菇可以食用。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "知道",
+      1
+     ],
+     [
+      "森林里",
+      6
+     ],
+     [
+      "蘑菇",
+      3
+     ],
+     [
+      "可以食用",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher taught us to tell edible plants from dangerous ones outside.",
+    "zh": "自然课上，老师教我们分辨可食用植物和危险植物。",
+    "g": 3,
+    "cz": [
+     [
+      "自然课上",
+      11
+     ],
+     [
+      "老师",
+      1
+     ],
+     [
+      "教",
+      2
+     ],
+     [
+      "可食用植物",
+      6
+     ],
+     [
+      "危险植物",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "edit",
+  "zh": "编辑",
+  "syllables": [
+   "ed",
+   "it"
+  ],
+  "tones": [
+   5,
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Can you edit my story?",
+    "zh": "你能修改我的故事吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "修改",
+      2
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "I will edit my essay after dinner tonight.",
+    "zh": "今晚晚饭后我要修改我的文章。",
+    "g": 2,
+    "cz": [
+     [
+      "今晚",
+      7
+     ],
+     [
+      "晚饭后",
+      5
+     ],
+     [
+      "修改",
+      2
+     ],
+     [
+      "文章",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My teacher asked me to edit my report and make each sentence clearer.",
+    "zh": "老师让我修改我的报告，把每个句子改得更清楚。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "让",
+      2
+     ],
+     [
+      "修改",
+      5
+     ],
+     [
+      "报告",
+      7
+     ],
+     [
+      "每个句子",
+      11
+     ],
+     [
+      "更清楚",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ego",
+  "zh": "自我；自尊",
+  "syllables": [
+   "e",
+   "go"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "His big ego annoys everyone.",
+    "zh": "他的自大让大家很讨厌。",
+    "g": 1,
+    "cz": [
+     [
+      "他的",
+      0
+     ],
+     [
+      "自大",
+      2
+     ],
+     [
+      "让大家",
+      3
+     ],
+     [
+      "讨厌",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Losing the game hurt his young ego a little.",
+    "zh": "输了比赛让他的小自尊心有点受伤。",
+    "g": 2,
+    "cz": [
+     [
+      "输了比赛",
+      1
+     ],
+     [
+      "他的",
+      4
+     ],
+     [
+      "小自尊心",
+      6
+     ],
+     [
+      "受伤",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The star player has a huge ego and never passes the ball to teammates.",
+    "zh": "这位球星自尊心极强，从不把球传给队友。",
+    "g": 3,
+    "cz": [
+     [
+      "球星",
+      2
+     ],
+     [
+      "自尊心",
+      6
+     ],
+     [
+      "极强",
+      5
+     ],
+     [
+      "从不",
+      8
+     ],
+     [
+      "传给",
+      9
+     ],
+     [
+      "队友",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "eject",
+  "zh": "弹出",
+  "syllables": [
+   "e",
+   "ject"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The pilot ejected safely.",
+    "zh": "飞行员安全弹出。",
+    "g": 1,
+    "cz": [
+     [
+      "飞行员",
+      1
+     ],
+     [
+      "安全",
+      3
+     ],
+     [
+      "弹出",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The machine can eject a broken piece very quickly.",
+    "zh": "机器能很快弹出一个坏掉的零件。",
+    "g": 2,
+    "cz": [
+     [
+      "机器",
+      1
+     ],
+     [
+      "很快",
+      8
+     ],
+     [
+      "弹出",
+      3
+     ],
+     [
+      "坏掉的零件",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old player would not eject the disk, so Dad fixed it carefully.",
+    "zh": "旧播放器弹不出光盘，爸爸小心地把它修好了。",
+    "g": 3,
+    "cz": [
+     [
+      "旧播放器",
+      2
+     ],
+     [
+      "弹不出",
+      5
+     ],
+     [
+      "光盘",
+      7
+     ],
+     [
+      "爸爸",
+      9
+     ],
+     [
+      "小心地",
+      12
+     ],
+     [
+      "修好",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elapse",
+  "zh": "流逝",
+  "syllables": [
+   "e",
+   "lapse"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Three years elapsed quickly.",
+    "zh": "三年时间很快流逝。",
+    "g": 1,
+    "cz": [
+     [
+      "三年时间",
+      0
+     ],
+     [
+      "很快",
+      3
+     ],
+     [
+      "流逝",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Ten minutes elapsed before the teacher came back.",
+    "zh": "十分钟悄悄流逝，老师才回来。",
+    "g": 2,
+    "cz": [
+     [
+      "十分钟",
+      0
+     ],
+     [
+      "流逝",
+      2
+     ],
+     [
+      "老师",
+      5
+     ],
+     [
+      "回来",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Many years elapsed before the small seed grew into a tall apple tree.",
+    "zh": "许多年流逝之后，小种子长成了高高的苹果树。",
+    "g": 3,
+    "cz": [
+     [
+      "许多年",
+      0
+     ],
+     [
+      "流逝",
+      2
+     ],
+     [
+      "小种子",
+      6
+     ],
+     [
+      "长成",
+      7
+     ],
+     [
+      "苹果树",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "electrician",
+  "zh": "电工",
+  "syllables": [
+   "e",
+   "lec",
+   "tri",
+   "cian"
+  ],
+  "tones": [
+   1,
+   5,
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The electrician fixed our lights.",
+    "zh": "电工修好了我们家的灯。",
+    "g": 1,
+    "cz": [
+     [
+      "电工",
+      1
+     ],
+     [
+      "修好",
+      2
+     ],
+     [
+      "灯",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "An electrician came to fix the kitchen lights today.",
+    "zh": "今天电工来修厨房的灯。",
+    "g": 2,
+    "cz": [
+     [
+      "今天",
+      8
+     ],
+     [
+      "电工",
+      1
+     ],
+     [
+      "修",
+      4
+     ],
+     [
+      "厨房",
+      6
+     ],
+     [
+      "灯",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My uncle is an electrician and taught me how to check wires safely.",
+    "zh": "我叔叔是电工，他教我怎样安全地检查电线。",
+    "g": 3,
+    "cz": [
+     [
+      "我叔叔",
+      1
+     ],
+     [
+      "电工",
+      4
+     ],
+     [
+      "教",
+      6
+     ],
+     [
+      "安全地",
+      12
+     ],
+     [
+      "检查",
+      10
+     ],
+     [
+      "电线",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "electrode",
+  "zh": "电极",
+  "syllables": [
+   "e",
+   "lec",
+   "trode"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The machine has two electrodes.",
+    "zh": "这台机器有两个电极。",
+    "g": 1,
+    "cz": [
+     [
+      "机器",
+      1
+     ],
+     [
+      "两个",
+      3
+     ],
+     [
+      "电极",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The scientist placed an electrode on the battery carefully.",
+    "zh": "科学家小心地把一个电极放在电池上。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "小心地",
+      8
+     ],
+     [
+      "电极",
+      4
+     ],
+     [
+      "电池",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In science class we learned that an electrode carries electricity into water.",
+    "zh": "科学课上我们得知，电极能把电导入水中。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课上",
+      1
+     ],
+     [
+      "得知",
+      4
+     ],
+     [
+      "电极",
+      7
+     ],
+     [
+      "电",
+      9
+     ],
+     [
+      "水",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elemental",
+  "zh": "元素的",
+  "syllables": [
+   "el",
+   "e",
+   "men",
+   "tal"
+  ],
+  "tones": [
+   1,
+   5,
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Fire is an elemental force.",
+    "zh": "火是一种自然元素之力。",
+    "g": 1,
+    "cz": [
+     [
+      "火",
+      0
+     ],
+     [
+      "自然元素之力",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old book describes four elemental powers of nature.",
+    "zh": "这本旧书描述了自然界的四种元素之力。",
+    "g": 2,
+    "cz": [
+     [
+      "旧书",
+      1
+     ],
+     [
+      "描述",
+      3
+     ],
+     [
+      "自然界",
+      8
+     ],
+     [
+      "四种",
+      4
+     ],
+     [
+      "元素之力",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The young hero learns to control four elemental powers like fire and water.",
+    "zh": "故事里的小英雄学会了控制火和水等四种元素之力。",
+    "g": 3,
+    "cz": [
+     [
+      "小英雄",
+      2
+     ],
+     [
+      "学会",
+      3
+     ],
+     [
+      "控制",
+      5
+     ],
+     [
+      "四种",
+      6
+     ],
+     [
+      "元素之力",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elevate",
+  "zh": "提升",
+  "syllables": [
+   "el",
+   "e",
+   "vate"
+  ],
+  "tones": [
+   1,
+   5,
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Exercise can elevate your mood.",
+    "zh": "运动能提升你的情绪。",
+    "g": 1,
+    "cz": [
+     [
+      "运动",
+      0
+     ],
+     [
+      "提升",
+      2
+     ],
+     [
+      "情绪",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This machine elevates heavy boxes to the third floor.",
+    "zh": "这台机器把重箱子提升到三楼。",
+    "g": 2,
+    "cz": [
+     [
+      "机器",
+      1
+     ],
+     [
+      "重箱子",
+      3
+     ],
+     [
+      "提升",
+      2
+     ],
+     [
+      "三楼",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The school elevated the stage so students in the back row could see clearly.",
+    "zh": "学校把舞台升高了，好让后排的学生看清楚。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "舞台",
+      4
+     ],
+     [
+      "升高",
+      2
+     ],
+     [
+      "后排",
+      8
+     ],
+     [
+      "学生",
+      6
+     ],
+     [
+      "看清楚",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elevation",
+  "zh": "海拔；高度",
+  "syllables": [
+   "el",
+   "e",
+   "va",
+   "tion"
+  ],
+  "tones": [
+   1,
+   5,
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The mountain's elevation is very high.",
+    "zh": "这座山的海拔非常高。",
+    "g": 1,
+    "cz": [
+     [
+      "这座山",
+      0
+     ],
+     [
+      "海拔",
+      2
+     ],
+     [
+      "非常高",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The cabin sits at an elevation of 3,000 meters.",
+    "zh": "这座小屋位于海拔三千米处。",
+    "g": 2,
+    "cz": [
+     [
+      "小屋",
+      1
+     ],
+     [
+      "位于",
+      2
+     ],
+     [
+      "海拔",
+      5
+     ],
+     [
+      "三千米",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "As the elevation increased, the air became thin, so we climbed slowly.",
+    "zh": "随着海拔升高，空气变得稀薄，我们爬得很慢。",
+    "g": 3,
+    "cz": [
+     [
+      "随着",
+      1
+     ],
+     [
+      "海拔",
+      2
+     ],
+     [
+      "升高",
+      3
+     ],
+     [
+      "空气",
+      5
+     ],
+     [
+      "稀薄",
+      7
+     ],
+     [
+      "爬",
+      10
+     ],
+     [
+      "很慢",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elicit",
+  "zh": "引出",
+  "syllables": [
+   "e",
+   "lic",
+   "it"
+  ],
+  "tones": [
+   1,
+   5,
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "His joke elicited loud laughs.",
+    "zh": "他的笑话引出阵阵大笑。",
+    "g": 1,
+    "cz": [
+     [
+      "他的笑话",
+      0
+     ],
+     [
+      "引出",
+      2
+     ],
+     [
+      "大笑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The funny puppet elicited giggles from all the kids.",
+    "zh": "滑稽木偶引得孩子们咯咯直笑。",
+    "g": 2,
+    "cz": [
+     [
+      "滑稽木偶",
+      2
+     ],
+     [
+      "引得",
+      3
+     ],
+     [
+      "孩子们",
+      7
+     ],
+     [
+      "咯咯直笑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked easy questions first to elicit answers from the shy students.",
+    "zh": "老师先提简单的问题，引出害羞学生的回答。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "先提",
+      2
+     ],
+     [
+      "简单的问题",
+      3
+     ],
+     [
+      "引出",
+      7
+     ],
+     [
+      "害羞",
+      11
+     ],
+     [
+      "学生的回答",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "eligible",
+  "zh": "有资格的",
+  "syllables": [
+   "el",
+   "i",
+   "gi",
+   "ble"
+  ],
+  "tones": [
+   1,
+   5,
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Are you eligible for the team?",
+    "zh": "你有资格加入这支队伍吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "有资格",
+      2
+     ],
+     [
+      "加入",
+      4
+     ],
+     [
+      "队伍",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Students over ten are eligible for the museum trip.",
+    "zh": "十岁以上的学生有资格参加博物馆之行。",
+    "g": 2,
+    "cz": [
+     [
+      "十岁以上",
+      0
+     ],
+     [
+      "学生",
+      1
+     ],
+     [
+      "有资格",
+      4
+     ],
+     [
+      "参加",
+      5
+     ],
+     [
+      "博物馆之行",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My sister became eligible for a library card when she turned twelve.",
+    "zh": "我妹妹满十二岁时，就有资格办图书证了。",
+    "g": 3,
+    "cz": [
+     [
+      "我妹妹",
+      0
+     ],
+     [
+      "满十二岁",
+      10
+     ],
+     [
+      "有资格",
+      3
+     ],
+     [
+      "图书证",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elite",
+  "zh": "精英的",
+  "syllables": [
+   "e",
+   "lite"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She joined the elite swim team.",
+    "zh": "她加入了精英游泳队。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "加入了",
+      1
+     ],
+     [
+      "精英",
+      3
+     ],
+     [
+      "游泳队",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The elite runners trained hard every single morning.",
+    "zh": "精英跑者们每天早上都刻苦训练。",
+    "g": 2,
+    "cz": [
+     [
+      "精英",
+      1
+     ],
+     [
+      "跑者",
+      2
+     ],
+     [
+      "每天早上",
+      5
+     ],
+     [
+      "刻苦训练",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Only top students can join the school's elite math club and learn hard problems.",
+    "zh": "只有顶尖学生才能加入学校的精英数学社，学习难题。",
+    "g": 3,
+    "cz": [
+     [
+      "只有",
+      0
+     ],
+     [
+      "顶尖学生",
+      1
+     ],
+     [
+      "加入",
+      4
+     ],
+     [
+      "精英数学社",
+      7
+     ],
+     [
+      "难题",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elliptical",
+  "zh": "椭圆形的",
+  "syllables": [
+   "el",
+   "lip",
+   "ti",
+   "cal"
+  ],
+  "tones": [
+   1,
+   5,
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The racetrack is elliptical.",
+    "zh": "这条赛道是椭圆形的。",
+    "g": 1,
+    "cz": [
+     [
+      "赛道",
+      1
+     ],
+     [
+      "椭圆形",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our moon travels in an elliptical path around Earth.",
+    "zh": "月球沿椭圆轨道绕地球运行。",
+    "g": 2,
+    "cz": [
+     [
+      "月球",
+      1
+     ],
+     [
+      "椭圆",
+      5
+     ],
+     [
+      "轨道",
+      6
+     ],
+     [
+      "地球",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The art teacher asked us to draw elliptical shapes like thin oval eggs.",
+    "zh": "美术老师让我们画椭圆形的图形，就像细长的蛋。",
+    "g": 3,
+    "cz": [
+     [
+      "美术老师",
+      2
+     ],
+     [
+      "让",
+      3
+     ],
+     [
+      "画",
+      6
+     ],
+     [
+      "椭圆形的图形",
+      7
+     ],
+     [
+      "细长的蛋",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "eloquence",
+  "zh": "口才；雄辩",
+  "syllables": [
+   "el",
+   "o",
+   "quence"
+  ],
+  "tones": [
+   1,
+   2,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "His eloquence amazed the judges.",
+    "zh": "他的口才让评委惊叹。",
+    "g": 1,
+    "cz": [
+     [
+      "他的",
+      0
+     ],
+     [
+      "口才",
+      1
+     ],
+     [
+      "评委",
+      4
+     ],
+     [
+      "惊叹",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "She won the speech contest with her natural eloquence.",
+    "zh": "她凭借天生的口才赢了演讲比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "凭借",
+      1
+     ],
+     [
+      "口才",
+      8
+     ],
+     [
+      "赢了",
+      1
+     ],
+     [
+      "演讲比赛",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The storyteller spoke with such eloquence that every child listened quietly to the end.",
+    "zh": "讲故事的人口才极佳，每个孩子都安静地听到最后。",
+    "g": 3,
+    "cz": [
+     [
+      "讲故事的人",
+      1
+     ],
+     [
+      "口才",
+      5
+     ],
+     [
+      "极佳",
+      4
+     ],
+     [
+      "孩子",
+      8
+     ],
+     [
+      "安静地",
+      9
+     ],
+     [
+      "听到最后",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "eloquent",
+  "zh": "口才好的",
+  "syllables": [
+   "el",
+   "o",
+   "quent"
+  ],
+  "tones": [
+   1,
+   2,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Our guide was very eloquent.",
+    "zh": "我们的导游口才非常好。",
+    "g": 1,
+    "cz": [
+     [
+      "导游",
+      1
+     ],
+     [
+      "口才",
+      4
+     ],
+     [
+      "非常好",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The eloquent girl told a story about her grandmother.",
+    "zh": "口才好的女孩讲了关于她奶奶的故事。",
+    "g": 2,
+    "cz": [
+     [
+      "口才好的",
+      1
+     ],
+     [
+      "女孩",
+      2
+     ],
+     [
+      "讲了",
+      3
+     ],
+     [
+      "奶奶",
+      8
+     ],
+     [
+      "故事",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "He gave an eloquent speech about protecting rivers, and even the teachers clapped loudly.",
+    "zh": "他的演讲雄辩动人，连老师们都热烈鼓掌。",
+    "g": 3,
+    "cz": [
+     [
+      "他的演讲",
+      1
+     ],
+     [
+      "雄辩动人",
+      3
+     ],
+     [
+      "老师们",
+      11
+     ],
+     [
+      "鼓掌",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "embark",
+  "zh": "上船；开始",
+  "syllables": [
+   "em",
+   "bark"
+  ],
+  "tones": [
+   5,
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We will embark at noon.",
+    "zh": "我们将在中午上船。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "中午",
+      4
+     ],
+     [
+      "上船",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The family embarked on a road trip last summer.",
+    "zh": "去年夏天，这家人开始了一次公路旅行。",
+    "g": 2,
+    "cz": [
+     [
+      "去年夏天",
+      7
+     ],
+     [
+      "这家人",
+      1
+     ],
+     [
+      "开始了",
+      2
+     ],
+     [
+      "公路旅行",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "All the passengers embarked early and found their seats to watch the sunset.",
+    "zh": "所有乘客早早上了船，找到座位看日落。",
+    "g": 3,
+    "cz": [
+     [
+      "所有乘客",
+      2
+     ],
+     [
+      "早早",
+      4
+     ],
+     [
+      "上了船",
+      3
+     ],
+     [
+      "找到座位",
+      6
+     ],
+     [
+      "看日落",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "embody",
+  "zh": "体现",
+  "syllables": [
+   "em",
+   "body"
+  ],
+  "tones": [
+   5,
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Brave firefighters embody real courage.",
+    "zh": "勇敢的消防员体现真正的勇气。",
+    "g": 1,
+    "cz": [
+     [
+      "勇敢的消防员",
+      0
+     ],
+     [
+      "体现",
+      2
+     ],
+     [
+      "真正的勇气",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The kind old teacher embodies patience every single day.",
+    "zh": "这位慈祥的老教师每天都体现着耐心。",
+    "g": 2,
+    "cz": [
+     [
+      "慈祥的老教师",
+      3
+     ],
+     [
+      "每天",
+      6
+     ],
+     [
+      "体现着",
+      4
+     ],
+     [
+      "耐心",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The busy ant embodies hard work, carrying food bigger than itself every day.",
+    "zh": "忙碌的蚂蚁体现着勤劳，每天搬运比自己大的食物。",
+    "g": 3,
+    "cz": [
+     [
+      "忙碌的蚂蚁",
+      2
+     ],
+     [
+      "体现着",
+      3
+     ],
+     [
+      "勤劳",
+      4
+     ],
+     [
+      "每天",
+      11
+     ],
+     [
+      "搬运",
+      6
+     ],
+     [
+      "比自己大的食物",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "embroidery",
+  "zh": "刺绣",
+  "syllables": [
+   "em",
+   "broi",
+   "der",
+   "y"
+  ],
+  "tones": [
+   5,
+   2,
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandma makes beautiful embroidery.",
+    "zh": "奶奶做漂亮的刺绣。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "做",
+      1
+     ],
+     [
+      "刺绣",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom learned embroidery from her own grandmother.",
+    "zh": "妈妈跟她的奶奶学习刺绣。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "跟",
+      1
+     ],
+     [
+      "她的奶奶",
+      6
+     ],
+     [
+      "学习",
+      1
+     ],
+     [
+      "刺绣",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The museum showed old embroidery from many countries, each piece telling a story.",
+    "zh": "博物馆展出了各国的古老刺绣，每件都在讲故事。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "展出",
+      2
+     ],
+     [
+      "古老刺绣",
+      4
+     ],
+     [
+      "每件",
+      8
+     ],
+     [
+      "讲故事",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "emigrate",
+  "zh": "移居外国",
+  "syllables": [
+   "em",
+   "i",
+   "grate"
+  ],
+  "tones": [
+   5,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "His family will emigrate soon.",
+    "zh": "他的家庭即将移居外国。",
+    "g": 1,
+    "cz": [
+     [
+      "他的家庭",
+      1
+     ],
+     [
+      "即将",
+      4
+     ],
+     [
+      "移居外国",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My uncle will emigrate to Canada next spring.",
+    "zh": "我叔叔明年春天要移居加拿大。",
+    "g": 2,
+    "cz": [
+     [
+      "我叔叔",
+      1
+     ],
+     [
+      "明年春天",
+      6
+     ],
+     [
+      "移居",
+      3
+     ],
+     [
+      "加拿大",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My great-grandparents emigrated from a small village and built a new life here.",
+    "zh": "我的曾祖父母从小村庄移居出来，在这里开始了新生活。",
+    "g": 3,
+    "cz": [
+     [
+      "曾祖父母",
+      1
+     ],
+     [
+      "小村庄",
+      5
+     ],
+     [
+      "移居",
+      2
+     ],
+     [
+      "新生活",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "emission",
+  "zh": "排放",
+  "syllables": [
+   "e",
+   "mis",
+   "sion"
+  ],
+  "tones": [
+   1,
+   5,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Cars produce harmful emissions.",
+    "zh": "汽车会产生有害的排放。",
+    "g": 1,
+    "cz": [
+     [
+      "汽车",
+      0
+     ],
+     [
+      "产生",
+      1
+     ],
+     [
+      "有害的排放",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "New laws try to cut emission from old factories.",
+    "zh": "新法律试图减少老工厂的排放。",
+    "g": 2,
+    "cz": [
+     [
+      "新法律",
+      0
+     ],
+     [
+      "试图",
+      2
+     ],
+     [
+      "减少",
+      4
+     ],
+     [
+      "老工厂",
+      7
+     ],
+     [
+      "排放",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The city added bike lanes so carbon emission from traffic could drop every year.",
+    "zh": "这座城市增设自行车道，让交通碳排放逐年下降。",
+    "g": 3,
+    "cz": [
+     [
+      "城市",
+      1
+     ],
+     [
+      "增设",
+      2
+     ],
+     [
+      "自行车道",
+      3
+     ],
+     [
+      "碳",
+      6
+     ],
+     [
+      "排放",
+      7
+     ],
+     [
+      "逐年下降",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,101 @@
+[
+{"word":"deteriorate","zh":"恶化，变坏","syllables":["de","te","ri","o","rate"],"tones":[4,1,3,1,5],"lv":7,"pos":"v","sents":[
+ {"t":"Sick plants deteriorate quickly.","zh":"生病的植物很快恶化。","g":1,"cz":[["植物",1],["恶化",2]]},
+ {"t":"Grandpa's eyesight began to deteriorate last winter.","zh":"爷爷的视力去年冬天开始恶化。","g":2,"cz":[["爷爷",0],["视力",1],["开始恶化",4]]},
+ {"t":"The old bridge deteriorated for years until the town finally built a new one.","zh":"那座旧桥年久失修，直到镇里终于建了一座新的。","g":3,"cz":[["旧桥",2],["年久失修",3],["镇里",8],["新的",12]]}]},
+{"word":"deviate","zh":"偏离，背离","syllables":["de","vi","ate"],"tones":[2,1,5],"lv":7,"pos":"v","sents":[
+ {"t":"Never deviate from the path.","zh":"永远不要偏离小路。","g":1,"cz":[["偏离",1]]},
+ {"t":"The plane deviated from its route during the storm.","zh":"飞机在暴风雨中偏离了航线。","g":2,"cz":[["飞机",0],["偏离",2],["航线",5]]},
+ {"t":"The teacher said a story may deviate from the truth, but not too much.","zh":"老师说故事可以偏离真相，但不能太多。","g":3,"cz":[["老师",1],["故事",4],["偏离",6],["真相",9]]}]},
+{"word":"deviation","zh":"偏差，偏离","syllables":["de","vi","a","tion"],"tones":[2,1,1,4],"lv":7,"pos":"n","sents":[
+ {"t":"This is a big deviation.","zh":"这是一个很大的偏差。","g":1,"cz":[["偏差",4]]},
+ {"t":"The tiny deviation made the rocket miss the moon.","zh":"小小的偏差让火箭错过了月球。","g":2,"cz":[["偏差",2],["火箭",5],["月球",8]]},
+ {"t":"Any deviation from the recipe may change how the bread tastes in the end.","zh":"任何偏离食谱的做法都可能改变面包最后的味道。","g":3,"cz":[["偏离食谱",1],["面包",9],["味道",10]]}]},
+{"word":"devour","zh":"吞食，狼吞虎咽","syllables":["de","vour"],"tones":[1,4],"lv":7,"pos":"v","sents":[
+ {"t":"The lion will devour it.","zh":"狮子会把它吞食掉。","g":1,"cz":[["吞食",3]]},
+ {"t":"Hungry kittens can devour a whole fish fast.","zh":"饥饿的小猫能很快吞食一整条鱼。","g":2,"cz":[["饥饿的",0],["小猫",1],["吞食",3],["一整条鱼",5]]},
+ {"t":"The hungry boy devoured the noodles as soon as grandma put the bowl down.","zh":"奶奶刚放下碗，饥饿的男孩就狼吞虎咽地吃光了面条。","g":3,"cz":[["奶奶",9],["男孩",2],["狼吞虎咽",3],["面条",5]]}]},
+{"word":"diagnose","zh":"诊断","syllables":["di","ag","nose"],"tones":[1,2,4],"lv":7,"pos":"v","sents":[
+ {"t":"The vet will diagnose it.","zh":"兽医会给它诊断。","g":1,"cz":[["兽医",1],["诊断",3]]},
+ {"t":"The doctor diagnosed the boy with a bad cold.","zh":"医生诊断出男孩得了重感冒。","g":2,"cz":[["医生",1],["诊断出",2],["男孩",4],["重感冒",7]]},
+ {"t":"The doctor diagnosed her ear infection after looking inside with a small light.","zh":"医生用小灯照了照里面，诊断出她耳朵发炎。","g":3,"cz":[["医生",1],["小灯",11],["诊断出",2],["耳朵",4]]}]},
+{"word":"diagnostic","zh":"诊断的","syllables":["di","ag","nos","tic"],"tones":[1,2,1,4],"lv":7,"pos":"adj","sents":[
+ {"t":"The robot ran a diagnostic check.","zh":"机器人做了一次诊断检查。","g":1,"cz":[["机器人",1],["诊断检查",4]]},
+ {"t":"The doctor used a diagnostic test for my heart.","zh":"医生用诊断测试检查我的心脏。","g":2,"cz":[["医生",1],["诊断测试",4],["心脏",8]]},
+ {"t":"Our computer runs a diagnostic every morning to find problems before class starts.","zh":"每天早上上课前，我们的电脑都会运行诊断来查找问题。","g":3,"cz":[["早上",6],["电脑",1],["诊断",4],["问题",9]]}]},
+{"word":"dictator","zh":"独裁者","syllables":["dic","ta","tor"],"tones":[2,4,2],"lv":7,"pos":"n","sents":[
+ {"t":"The book tells about a dictator.","zh":"这本书讲了一个独裁者。","g":1,"cz":[["书",1],["一个",4],["独裁者",5]]},
+ {"t":"In history class we learned about a cruel dictator.","zh":"历史课上我们了解了一个残暴的独裁者。","g":2,"cz":[["历史课",1],["残暴的",7],["独裁者",8]]},
+ {"t":"Long ago a dictator made rules that nobody in the country could question.","zh":"很久以前，一个独裁者制定了全国没有人能质疑的规定。","g":3,"cz":[["很久以前",1],["独裁者",3],["规定",12]]}]},
+{"word":"diesel","zh":"柴油","syllables":["die","sel"],"tones":[1,2],"lv":7,"pos":"n","sents":[
+ {"t":"This big truck uses diesel.","zh":"这辆大卡车用柴油。","g":1,"cz":[["卡车",2],["柴油",4]]},
+ {"t":"Dad says the old tractor runs on diesel fuel.","zh":"爸爸说那台旧拖拉机烧柴油。","g":2,"cz":[["爸爸",0],["拖拉机",4],["柴油",7]]},
+ {"t":"The farmer filled his tractor with diesel before the rain came.","zh":"下雨之前，农民给拖拉机加满了柴油。","g":3,"cz":[["下雨之前",7],["农民",1],["拖拉机",4],["柴油",6]]}]},
+{"word":"diffuse","zh":"扩散","syllables":["dif","fuse"],"tones":[2,4],"lv":7,"pos":"v","sents":[
+ {"t":"The smell will diffuse quickly.","zh":"气味会很快扩散。","g":1,"cz":[["气味",1],["扩散",3]]},
+ {"t":"Light can diffuse through the thin white curtain.","zh":"光可以穿过薄薄的白色窗帘扩散开来。","g":2,"cz":[["光",0],["白色窗帘",6],["扩散",2]]},
+ {"t":"Sweet smells diffuse through the whole kitchen when grandma bakes cookies on Sunday morning.","zh":"周日早上奶奶烤饼干时，甜香会扩散到整个厨房。","g":3,"cz":[["周日早上",12],["奶奶",8],["扩散",2],["厨房",6]]}]},
+{"word":"diligence","zh":"勤奋，勤勉","syllables":["dil","i","gence"],"tones":[2,1,4],"lv":7,"pos":"n","sents":[
+ {"t":"Her diligence makes everyone proud.","zh":"她的勤奋让大家骄傲。","g":1,"cz":[["她的",0],["勤奋",1],["骄傲",4]]},
+ {"t":"The student finished the hard work with great diligence.","zh":"那个学生十分勤奋，完成了艰难的工作。","g":2,"cz":[["那个学生",1],["勤奋",8],["工作",5]]},
+ {"t":"With patience and diligence, my sister learned to ride a bike alone.","zh":"凭着耐心和勤奋，我妹妹学会了自己骑自行车。","g":3,"cz":[["耐心",1],["勤奋",3],["妹妹",5],["骑自行车",9]]}]},
+{"word":"dilute","zh":"稀释，冲淡","syllables":["di","lute"],"tones":[3,4],"lv":7,"pos":"v","sents":[
+ {"t":"Please dilute the juice with water.","zh":"请用水把果汁稀释一下。","g":1,"cz":[["果汁",3],["稀释",1]]},
+ {"t":"Mom dilutes the orange juice for my little brother.","zh":"妈妈给弟弟把橙汁稀释了一下。","g":2,"cz":[["妈妈",0],["弟弟",8],["橙汁",3],["稀释",1]]},
+ {"t":"Dad diluted the salty soup with hot water until everyone enjoyed it.","zh":"爸爸用热水把咸汤稀释了，直到大家都觉得好喝。","g":3,"cz":[["爸爸",0],["汤",4],["稀释",1],["大家",9]]}]},
+{"word":"diminish","zh":"减少，缩小","syllables":["di","min","ish"],"tones":[3,2,4],"lv":7,"pos":"v","sents":[
+ {"t":"The pain will diminish soon.","zh":"疼痛很快就会减少。","g":1,"cz":[["疼痛",1],["减少",3]]},
+ {"t":"The medicine helped diminish the pain in my knee.","zh":"药物帮助减少了我膝盖的疼痛。","g":2,"cz":[["药物",1],["减少",3],["膝盖",8],["疼痛",5]]},
+ {"t":"As the sun set, the light began to diminish and birds flew home.","zh":"太阳落山后，光线开始减少，鸟儿飞回了家。","g":3,"cz":[["太阳",2],["光线",5],["减少",8],["鸟儿",10],["家",12]]}]},
+{"word":"diplomatic","zh":"外交的","syllables":["dip","lo","mat","ic"],"tones":[2,1,4,4],"lv":7,"pos":"adj","sents":[
+ {"t":"He is a diplomatic leader.","zh":"他是一位擅长外交的领导。","g":1,"cz":[["擅长外交",3],["领导",4]]},
+ {"t":"The diplomatic talks helped two countries become good friends.","zh":"外交会谈帮助两国成了好朋友。","g":2,"cz":[["外交会谈",1],["两国",4],["朋友",8]]},
+ {"t":"Our teacher praised her diplomatic answer that made both angry friends smile.","zh":"老师称赞她得体的回答让两位生气的朋友笑了。","g":3,"cz":[["老师",1],["称赞",2],["得体的",4],["朋友",10]]}]},
+{"word":"disappearance","zh":"消失，失踪","syllables":["dis","ap","pear","ance"],"tones":[2,1,3,4],"lv":7,"pos":"n","sents":[
+ {"t":"The cat's disappearance made her cry.","zh":"猫咪的失踪让她哭了。","g":1,"cz":[["猫咪",1],["失踪",2],["哭",5]]},
+ {"t":"Nobody could explain the strange disappearance of the cookies.","zh":"没人能解释饼干神秘消失的原因。","g":2,"cz":[["没人",0],["饼干",8],["消失",5]]},
+ {"t":"The magician's quick disappearance surprised everyone at the birthday party last Saturday afternoon.","zh":"上周六下午，魔术师的快速消失让生日会上的每个人都很惊讶。","g":3,"cz":[["上周六下午",12],["魔术师",1],["消失",3],["生日会",8]]}]},
+{"word":"disapproval","zh":"不赞成，反对","syllables":["dis","ap","prov","al"],"tones":[2,1,4,2],"lv":7,"pos":"n","sents":[
+ {"t":"Dad shook his head in disapproval.","zh":"爸爸摇头表示不赞成。","g":1,"cz":[["爸爸",0],["摇头",3],["不赞成",5]]},
+ {"t":"Mom looked at my muddy shoes with clear disapproval.","zh":"妈妈满是不赞成地看着我的脏鞋子。","g":2,"cz":[["妈妈",0],["不赞成",8],["脏鞋子",5]]},
+ {"t":"The coach showed disapproval when the players laughed instead of listening.","zh":"队员们光笑不听，教练对此表示了不赞成。","g":3,"cz":[["队员",5],["教练",1],["不赞成",3]]}]},
+{"word":"disastrous","zh":"灾难性的","syllables":["di","sas","trous"],"tones":[3,1,4],"lv":7,"pos":"adj","sents":[
+ {"t":"That was a disastrous day.","zh":"那是灾难性的一天。","g":1,"cz":[["灾难性的",3],["一天",4]]},
+ {"t":"The disastrous storm destroyed our sandcastle in one minute.","zh":"灾难性的风暴一分钟就毁掉了我们的沙堡。","g":2,"cz":[["灾难性的",1],["风暴",2],["沙堡",6]]},
+ {"t":"A disastrous mistake turned grandma's birthday cake into a funny brown puddle.","zh":"一个灾难性的失误把奶奶的生日蛋糕变成了一摊好笑的棕色糊糊。","g":3,"cz":[["灾难性的失误",1],["奶奶",4],["生日蛋糕",5]]}]},
+{"word":"discern","zh":"辨别，看出","syllables":["dis","cern"],"tones":[2,3],"lv":7,"pos":"v","sents":[
+ {"t":"Owls can discern tiny mice.","zh":"猫头鹰能辨别出小老鼠。","g":1,"cz":[["猫头鹰",0],["辨别",2],["小老鼠",3]]},
+ {"t":"In the dark I could discern a small shadow.","zh":"黑暗中我能看出一个小小的影子。","g":2,"cz":[["黑暗",2],["看出",5],["影子",8]]},
+ {"t":"With binoculars, we could discern a tiny sail far out at sea.","zh":"用双筒望远镜，我们能看出远处海上小小的帆。","g":3,"cz":[["双筒望远镜",1],["看出",4],["海上",11],["帆",7]]}]},
+{"word":"discontented","zh":"不满的","syllables":["dis","con","tent","ed"],"tones":[2,3,4,1],"lv":7,"pos":"adj","sents":[
+ {"t":"The discontented baby kept crying.","zh":"不满的宝宝一直哭。","g":1,"cz":[["不满的",1],["宝宝",2],["哭",4]]},
+ {"t":"Discontented customers asked the shop for their money back.","zh":"不满的顾客要求商店退钱。","g":2,"cz":[["不满的",0],["顾客",1],["商店",4],["退钱",7]]},
+ {"t":"The discontented players asked the referee to check the rules again.","zh":"不满的队员们请裁判再检查一遍规则。","g":3,"cz":[["不满的",1],["队员",2],["裁判",5],["规则",9]]}]},
+{"word":"discourse","zh":"谈话，讨论","syllables":["dis","course"],"tones":[2,4],"lv":7,"pos":"n","sents":[
+ {"t":"Classroom discourse helps us learn.","zh":"课堂讨论帮助我们学习。","g":1,"cz":[["讨论",1],["学习",4]]},
+ {"t":"Friendly discourse helped the two boys solve their problem.","zh":"友好的交谈帮助两个男孩解决了问题。","g":2,"cz":[["交谈",1],["男孩",5],["问题",8]]},
+ {"t":"At dinner, our discourse moved from homework to plans for a summer trip.","zh":"晚饭时，我们的谈话从作业转到了暑假出行的计划。","g":3,"cz":[["晚饭",1],["谈话",3],["作业",6],["暑假",11]]}]},
+{"word":"discrepancy","zh":"差异，不符","syllables":["dis","crep","an","cy"],"tones":[2,1,1,3],"lv":7,"pos":"n","sents":[
+ {"t":"The teacher found a discrepancy.","zh":"老师发现了一处差异。","g":1,"cz":[["老师",1],["差异",4]]},
+ {"t":"There is a discrepancy between the two answers.","zh":"两个答案之间存在差异。","g":2,"cz":[["答案",7],["存在差异",3]]},
+ {"t":"Mom noticed a discrepancy between the list and the basket.","zh":"妈妈发现清单和篮子里的东西有差异。","g":3,"cz":[["妈妈",0],["发现",1],["清单",6],["篮子",9],["差异",3]]}]},
+{"word":"discrete","zh":"独立的","syllables":["dis","crete"],"tones":[2,4],"lv":7,"pos":"adj","sents":[
+ {"t":"The kit has ten discrete parts.","zh":"这套教具有十个独立的部件。","g":1,"cz":[["教具",1],["独立的",4],["部件",5]]},
+ {"t":"The toy breaks into many discrete pieces.","zh":"这个玩具能拆成许多独立的部件。","g":2,"cz":[["玩具",1],["拆成",2],["独立的部件",5]]},
+ {"t":"The science book says matter is made of tiny discrete bits.","zh":"科学书上说，物质是由微小的独立微粒组成的。","g":3,"cz":[["科学书",1],["物质",4],["微小的",8],["独立微粒",9]]}]},
+{"word":"disgrace","zh":"耻辱，丢脸","syllables":["dis","grace"],"tones":[2,4],"lv":7,"pos":"n","sents":[
+ {"t":"Cheating is a disgrace.","zh":"作弊是一种耻辱。","g":1,"cz":[["作弊",0],["耻辱",3]]},
+ {"t":"His red card brought disgrace to the whole team.","zh":"他的红牌让全队蒙羞。","g":2,"cz":[["红牌",1],["全队",7],["蒙羞",4]]},
+ {"t":"Lying about the broken window brought disgrace, so he said sorry.","zh":"谎报打破窗户的事带来了耻辱，所以他道了歉。","g":3,"cz":[["谎报",1],["窗户",4],["耻辱",6],["道了歉",10]]}]},
+{"word":"disillusion","zh":"使幻想破灭","syllables":["dis","il","lu","sion"],"tones":[2,1,2,4],"lv":7,"pos":"v","sents":[
+ {"t":"Hard times can disillusion anyone.","zh":"艰难的时期能让任何人幻想破灭。","g":1,"cz":[["艰难的",0],["幻想破灭",3]]},
+ {"t":"The sad story may disillusion young readers about pirates.","zh":"这个悲伤的故事可能让小读者对海盗幻想破灭。","g":2,"cz":[["故事",2],["小读者",6],["海盗",8],["幻想破灭",4]]},
+ {"t":"The failed magic trick began to disillusion little Tom about wizards.","zh":"失败的魔术开始让小汤姆对魔法师幻想破灭。","g":3,"cz":[["魔术",3],["小汤姆",7],["魔法师",10],["幻想破灭",6]]}]},
+{"word":"disillusioned","zh":"幻灭的","syllables":["dis","il","lu","sioned"],"tones":[2,1,2,3],"lv":7,"pos":"adj","sents":[
+ {"t":"The disillusioned fan left early.","zh":"幻想破灭的球迷早早离开了。","g":1,"cz":[["幻想破灭的",1],["球迷",2],["离开",3]]},
+ {"t":"After losing, the disillusioned team wanted a new coach.","zh":"输球之后，幻想破灭的球队想要一位新教练。","g":2,"cz":[["输球",1],["幻想破灭的",3],["球队",4],["新教练",8]]},
+ {"t":"Many disillusioned villagers moved away because the promise of new jobs never came true.","zh":"许多幻想破灭的村民搬走了，因为新工作的承诺从未实现。","g":3,"cz":[["幻想破灭的",1],["村民",2],["搬走",3],["新工作",9],["实现",13]]}]},
+{"word":"dismay","zh":"沮丧，惊愕","syllables":["dis","may"],"tones":[2,3],"lv":7,"pos":"n","sents":[
+ {"t":"She cried out in dismay.","zh":"她惊愕地叫了出来。","g":1,"cz":[["她",0],["惊愕",4]]},
+ {"t":"To her dismay, the ice cream fell down.","zh":"让她沮丧的是，冰淇淋掉到了地上。","g":2,"cz":[["她",1],["沮丧",2],["冰淇淋",4]]},
+ {"t":"To the gardener's dismay, a rabbit ate every carrot overnight.","zh":"让园丁沮丧的是，兔子一夜之间吃光了所有胡萝卜。","g":3,"cz":[["园丁",2],["沮丧",3],["兔子",5],["胡萝卜",8]]}]}]

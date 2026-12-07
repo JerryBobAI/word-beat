@@ -1,0 +1,1789 @@
+[
+  {
+    "word": "petition",
+    "zh": "请愿书",
+    "syllables": [
+      "pe",
+      "ti",
+      "tion"
+    ],
+    "tones": [
+      2,
+      4,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "They signed the petition today.",
+        "zh": "他们今天在请愿书上签了名。",
+        "g": 1,
+        "cz": [
+          [
+            "请愿书",
+            3
+          ],
+          [
+            "签了名",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The students wrote a petition to save the library.",
+        "zh": "学生们写请愿书来拯救图书馆。",
+        "g": 2,
+        "cz": [
+          [
+            "学生们",
+            1
+          ],
+          [
+            "请愿书",
+            4
+          ],
+          [
+            "拯救",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The workers sent a petition to the mayor asking for better working conditions.",
+        "zh": "工人们向市长递交请愿书，要求更好的工作条件。",
+        "g": 3,
+        "cz": [
+          [
+            "工人们",
+            1
+          ],
+          [
+            "递交",
+            2
+          ],
+          [
+            "请愿书",
+            4
+          ],
+          [
+            "工作条件",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "petty",
+    "zh": "小心眼的",
+    "syllables": [
+      "pet",
+      "ty"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "He is petty about toys.",
+        "zh": "他在玩具上很小心眼。",
+        "g": 1,
+        "cz": [
+          [
+            "玩具",
+            4
+          ],
+          [
+            "小心眼",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "She gets petty when she loses a game.",
+        "zh": "她输了比赛就会变得小心眼。",
+        "g": 2,
+        "cz": [
+          [
+            "比赛",
+            5
+          ],
+          [
+            "小心眼",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The manager was so petty that he punished workers for tiny little mistakes.",
+        "zh": "这个经理小心眼到因为小错就惩罚工人。",
+        "g": 3,
+        "cz": [
+          [
+            "经理",
+            1
+          ],
+          [
+            "小心眼",
+            4
+          ],
+          [
+            "惩罚",
+            7
+          ],
+          [
+            "工人",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "philanthropic",
+    "zh": "慈善的",
+    "syllables": [
+      "phi",
+      "lan",
+      "throp",
+      "ic"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "She is a philanthropic lady.",
+        "zh": "她是一位慈善的女士。",
+        "g": 1,
+        "cz": [
+          [
+            "慈善的",
+            3
+          ],
+          [
+            "女士",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The philanthropic man donated money to the school.",
+        "zh": "这位慈善的男士给学校捐了钱。",
+        "g": 2,
+        "cz": [
+          [
+            "慈善的",
+            1
+          ],
+          [
+            "学校",
+            7
+          ],
+          [
+            "捐了钱",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "His philanthropic work built schools and hospitals for poor children across the country.",
+        "zh": "他的慈善工作为全国贫困儿童修建了学校和医院。",
+        "g": 3,
+        "cz": [
+          [
+            "慈善",
+            1
+          ],
+          [
+            "儿童",
+            9
+          ],
+          [
+            "学校",
+            4
+          ],
+          [
+            "医院",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "philanthropy",
+    "zh": "慈善事业",
+    "syllables": [
+      "phi",
+      "lan",
+      "thro",
+      "py"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Philanthropy helps many poor people.",
+        "zh": "慈善事业帮助了许多穷人。",
+        "g": 1,
+        "cz": [
+          [
+            "慈善事业",
+            0
+          ],
+          [
+            "穷人",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "His philanthropy supports children in mountain villages.",
+        "zh": "他的慈善事业资助山村里的孩子。",
+        "g": 2,
+        "cz": [
+          [
+            "慈善事业",
+            1
+          ],
+          [
+            "资助",
+            2
+          ],
+          [
+            "孩子",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The family devoted their fortune to philanthropy after selling the successful family business.",
+        "zh": "卖掉家族企业后，这家人把财富投入慈善事业。",
+        "g": 3,
+        "cz": [
+          [
+            "家族企业",
+            12
+          ],
+          [
+            "财富",
+            4
+          ],
+          [
+            "慈善事业",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "photoelectric",
+    "zh": "光电的",
+    "syllables": [
+      "pho",
+      "to",
+      "e",
+      "lec",
+      "tric"
+    ],
+    "tones": [
+      3,
+      1,
+      4,
+      2,
+      5
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The photoelectric sensor controls the light.",
+        "zh": "光电传感器控制着这盏灯。",
+        "g": 1,
+        "cz": [
+          [
+            "光电",
+            1
+          ],
+          [
+            "传感器",
+            2
+          ],
+          [
+            "灯",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Photoelectric cells turn sunlight into clean electricity.",
+        "zh": "光电电池把阳光变成清洁的电力。",
+        "g": 2,
+        "cz": [
+          [
+            "光电",
+            0
+          ],
+          [
+            "阳光",
+            3
+          ],
+          [
+            "电力",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The photoelectric effect explained why light can knock electrons out of certain metals.",
+        "zh": "光电效应解释了光为何能把电子从某些金属中打出来。",
+        "g": 3,
+        "cz": [
+          [
+            "光电",
+            1
+          ],
+          [
+            "效应",
+            2
+          ],
+          [
+            "电子",
+            8
+          ],
+          [
+            "金属",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "photography",
+    "zh": "摄影",
+    "syllables": [
+      "pho",
+      "tog",
+      "ra",
+      "phy"
+    ],
+    "tones": [
+      3,
+      2,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Photography is my favorite hobby.",
+        "zh": "摄影是我最爱的爱好。",
+        "g": 1,
+        "cz": [
+          [
+            "摄影",
+            0
+          ],
+          [
+            "爱好",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "She studies photography at the art school.",
+        "zh": "她在艺术学校学习摄影。",
+        "g": 2,
+        "cz": [
+          [
+            "艺术学校",
+            6
+          ],
+          [
+            "摄影",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Good photography needs patience, a steady hand, and a good eye for light.",
+        "zh": "好的摄影需要耐心、稳定的手和对光的敏锐眼光。",
+        "g": 3,
+        "cz": [
+          [
+            "摄影",
+            1
+          ],
+          [
+            "耐心",
+            3
+          ],
+          [
+            "光",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "physically",
+    "zh": "身体上",
+    "syllables": [
+      "phys",
+      "i",
+      "cal",
+      "ly"
+    ],
+    "tones": [
+      1,
+      2,
+      4,
+      3
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Exercise keeps you physically strong.",
+        "zh": "锻炼使你身体上更强壮。",
+        "g": 1,
+        "cz": [
+          [
+            "锻炼",
+            0
+          ],
+          [
+            "身体上",
+            3
+          ],
+          [
+            "强壮",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The job is physically hard for young workers.",
+        "zh": "这份工作对年轻工人来说体力上很辛苦。",
+        "g": 2,
+        "cz": [
+          [
+            "工作",
+            1
+          ],
+          [
+            "工人",
+            7
+          ],
+          [
+            "体力上",
+            3
+          ],
+          [
+            "辛苦",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Babies grow physically fast during their first two years of life.",
+        "zh": "婴儿在生命的头两年身体上长得很快。",
+        "g": 3,
+        "cz": [
+          [
+            "婴儿",
+            0
+          ],
+          [
+            "身体上",
+            2
+          ],
+          [
+            "很快",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "physiological",
+    "zh": "生理的",
+    "syllables": [
+      "phys",
+      "i",
+      "o",
+      "log",
+      "i",
+      "cal"
+    ],
+    "tones": [
+      1,
+      2,
+      4,
+      3,
+      2,
+      5
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Sleep has big physiological effects.",
+        "zh": "睡眠有重大的生理影响。",
+        "g": 1,
+        "cz": [
+          [
+            "睡眠",
+            0
+          ],
+          [
+            "生理",
+            3
+          ],
+          [
+            "影响",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Stress causes many physiological changes in the body.",
+        "zh": "压力会引起身体的许多生理变化。",
+        "g": 2,
+        "cz": [
+          [
+            "压力",
+            0
+          ],
+          [
+            "身体",
+            7
+          ],
+          [
+            "生理",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Doctors measured the physiological signs of fear, like a faster heart and cold hands.",
+        "zh": "医生测量了恐惧的生理迹象，比如心跳加快和手发冷。",
+        "g": 3,
+        "cz": [
+          [
+            "医生",
+            0
+          ],
+          [
+            "生理",
+            3
+          ],
+          [
+            "心跳",
+            10
+          ],
+          [
+            "手",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "pickle",
+    "zh": "泡菜",
+    "syllables": [
+      "pick",
+      "le"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The pickle tastes too sour.",
+        "zh": "这泡菜太酸了。",
+        "g": 1,
+        "cz": [
+          [
+            "泡菜",
+            1
+          ],
+          [
+            "太酸",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Grandma makes pickle from fresh garden vegetables.",
+        "zh": "奶奶用菜园的新鲜蔬菜做泡菜。",
+        "g": 2,
+        "cz": [
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "蔬菜",
+            6
+          ],
+          [
+            "泡菜",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The sandwich came with a crunchy pickle and a cup of hot soup.",
+        "zh": "这份三明治配了一根爽脆的泡菜和一杯热汤。",
+        "g": 3,
+        "cz": [
+          [
+            "三明治",
+            1
+          ],
+          [
+            "泡菜",
+            6
+          ],
+          [
+            "热汤",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "pier",
+    "zh": "码头",
+    "syllables": [
+      "pier"
+    ],
+    "tones": [
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "We fished off the pier.",
+        "zh": "我们在码头上钓鱼。",
+        "g": 1,
+        "cz": [
+          [
+            "码头",
+            4
+          ],
+          [
+            "钓鱼",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The old wooden pier stretches over the sea.",
+        "zh": "这座老旧的木码头伸向大海。",
+        "g": 2,
+        "cz": [
+          [
+            "老旧",
+            1
+          ],
+          [
+            "码头",
+            3
+          ],
+          [
+            "大海",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Tourists walked along the pier to watch the sunset over the calm water.",
+        "zh": "游客们沿着码头散步，观看平静水面上的日落。",
+        "g": 3,
+        "cz": [
+          [
+            "游客",
+            0
+          ],
+          [
+            "码头",
+            4
+          ],
+          [
+            "日落",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "pilgrim",
+    "zh": "朝圣者",
+    "syllables": [
+      "pil",
+      "grim"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The pilgrim walked a long way.",
+        "zh": "朝圣者走了很长的路。",
+        "g": 1,
+        "cz": [
+          [
+            "朝圣者",
+            1
+          ],
+          [
+            "路",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Each pilgrim carried a small bag of food.",
+        "zh": "每位朝圣者都背着一小袋食物。",
+        "g": 2,
+        "cz": [
+          [
+            "朝圣者",
+            1
+          ],
+          [
+            "食物",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Hundreds of pilgrims visit the old temple every year to pray for luck.",
+        "zh": "每年数百名朝圣者来到古寺祈求好运。",
+        "g": 3,
+        "cz": [
+          [
+            "朝圣者",
+            2
+          ],
+          [
+            "古寺",
+            6
+          ],
+          [
+            "祈求",
+            10
+          ],
+          [
+            "好运",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "pious",
+    "zh": "虔诚的",
+    "syllables": [
+      "pi",
+      "ous"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The pious woman prays daily.",
+        "zh": "那位虔诚的妇女每天祈祷。",
+        "g": 1,
+        "cz": [
+          [
+            "虔诚的",
+            1
+          ],
+          [
+            "祈祷",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Her pious grandmother visits the temple every week.",
+        "zh": "她虔诚的祖母每周都去寺庙。",
+        "g": 2,
+        "cz": [
+          [
+            "虔诚",
+            1
+          ],
+          [
+            "祖母",
+            2
+          ],
+          [
+            "寺庙",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The pious monk spent his whole life helping the poor people of the village.",
+        "zh": "这位虔诚的僧侣一生都在帮助村里的穷人。",
+        "g": 3,
+        "cz": [
+          [
+            "虔诚",
+            1
+          ],
+          [
+            "僧侣",
+            2
+          ],
+          [
+            "穷人",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "pirate",
+    "zh": "海盗",
+    "syllables": [
+      "pi",
+      "rate"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The pirate buried his gold.",
+        "zh": "海盗把他的金子埋了起来。",
+        "g": 1,
+        "cz": [
+          [
+            "海盗",
+            1
+          ],
+          [
+            "金子",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "A pirate ship appeared near the small island.",
+        "zh": "一艘海盗船出现在小岛附近。",
+        "g": 2,
+        "cz": [
+          [
+            "海盗船",
+            1
+          ],
+          [
+            "小岛",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Stories say the pirate hid treasure on an island far from trade routes.",
+        "zh": "传说海盗把财宝藏在远离贸易路线的岛上。",
+        "g": 3,
+        "cz": [
+          [
+            "传说",
+            0
+          ],
+          [
+            "海盗",
+            3
+          ],
+          [
+            "财宝",
+            5
+          ],
+          [
+            "贸易",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "piston",
+    "zh": "活塞",
+    "syllables": [
+      "pis",
+      "ton"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The engine has eight pistons.",
+        "zh": "这台发动机有八个活塞。",
+        "g": 1,
+        "cz": [
+          [
+            "发动机",
+            1
+          ],
+          [
+            "活塞",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Each piston moves up and down very fast.",
+        "zh": "每个活塞上下运动得非常快。",
+        "g": 2,
+        "cz": [
+          [
+            "活塞",
+            1
+          ],
+          [
+            "非常快",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The mechanic replaced the broken piston so the old car could run smoothly again.",
+        "zh": "机械师更换了损坏的活塞，让这辆旧车又能平稳行驶。",
+        "g": 3,
+        "cz": [
+          [
+            "机械师",
+            1
+          ],
+          [
+            "活塞",
+            5
+          ],
+          [
+            "旧车",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "plague",
+    "zh": "瘟疫",
+    "syllables": [
+      "plague"
+    ],
+    "tones": [
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The plague spread very quickly.",
+        "zh": "瘟疫传播得非常快。",
+        "g": 1,
+        "cz": [
+          [
+            "瘟疫",
+            1
+          ],
+          [
+            "非常快",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "A terrible plague once swept through the city.",
+        "zh": "一场可怕的瘟疫曾经席卷了这座城市。",
+        "g": 2,
+        "cz": [
+          [
+            "瘟疫",
+            2
+          ],
+          [
+            "城市",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "In the fourteenth century, a deadly plague killed millions of people across Europe.",
+        "zh": "十四世纪，一场致命的瘟疫夺走了欧洲数百万人的生命。",
+        "g": 3,
+        "cz": [
+          [
+            "致命",
+            5
+          ],
+          [
+            "瘟疫",
+            6
+          ],
+          [
+            "欧洲",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "plateau",
+    "zh": "高原",
+    "syllables": [
+      "pla",
+      "teau"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The village sits on a plateau.",
+        "zh": "这个村庄坐落在高原上。",
+        "g": 1,
+        "cz": [
+          [
+            "村庄",
+            1
+          ],
+          [
+            "高原",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Yaks graze quietly on the high plateau in summer.",
+        "zh": "夏天牦牛在高海拔高原上安静吃草。",
+        "g": 2,
+        "cz": [
+          [
+            "夏天",
+            8
+          ],
+          [
+            "牦牛",
+            0
+          ],
+          [
+            "高原",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The train climbed slowly onto the wide plateau where the air was thin.",
+        "zh": "火车缓缓爬上宽阔的高原，那里的空气很稀薄。",
+        "g": 3,
+        "cz": [
+          [
+            "火车",
+            1
+          ],
+          [
+            "高原",
+            7
+          ],
+          [
+            "空气",
+            10
+          ],
+          [
+            "稀薄",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "plausible",
+    "zh": "貌似合理的",
+    "syllables": [
+      "plau",
+      "si",
+      "ble"
+    ],
+    "tones": [
+      3,
+      1,
+      2
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "That sounds like a plausible excuse.",
+        "zh": "那听起来像个貌似合理的借口。",
+        "g": 1,
+        "cz": [
+          [
+            "貌似合理的",
+            4
+          ],
+          [
+            "借口",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Her story sounded plausible, so we believed her.",
+        "zh": "她的故事听起来貌似合理，所以我们相信了她。",
+        "g": 2,
+        "cz": [
+          [
+            "故事",
+            1
+          ],
+          [
+            "貌似合理",
+            3
+          ],
+          [
+            "相信",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The detective gave a plausible explanation for the missing keys, but proof was weak.",
+        "zh": "侦探对丢失的钥匙给出了貌似合理的解释，但证据很弱。",
+        "g": 3,
+        "cz": [
+          [
+            "侦探",
+            1
+          ],
+          [
+            "钥匙",
+            9
+          ],
+          [
+            "貌似合理",
+            4
+          ],
+          [
+            "证据",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "plea",
+    "zh": "恳求",
+    "syllables": [
+      "plea"
+    ],
+    "tones": [
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "She made a plea for help.",
+        "zh": "她发出恳求，请求帮助。",
+        "g": 1,
+        "cz": [
+          [
+            "恳求",
+            3
+          ],
+          [
+            "帮助",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The lawyer entered a plea of not guilty.",
+        "zh": "律师提出了无罪的辩护。",
+        "g": 2,
+        "cz": [
+          [
+            "律师",
+            1
+          ],
+          [
+            "辩护",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The families made an emotional plea for news of their missing children.",
+        "zh": "失踪儿童的家人们含泪恳求得到孩子的消息。",
+        "g": 3,
+        "cz": [
+          [
+            "儿童",
+            11
+          ],
+          [
+            "恳求",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "plead",
+    "zh": "恳求",
+    "syllables": [
+      "plead"
+    ],
+    "tones": [
+      2
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "I plead for one more chance.",
+        "zh": "我恳求再给一次机会。",
+        "g": 1,
+        "cz": [
+          [
+            "恳求",
+            1
+          ],
+          [
+            "机会",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The boy pleads with his mom for a puppy.",
+        "zh": "男孩恳求妈妈给他买一只小狗。",
+        "g": 2,
+        "cz": [
+          [
+            "男孩",
+            1
+          ],
+          [
+            "恳求",
+            2
+          ],
+          [
+            "小狗",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The defendant will plead not guilty when the judge reads the charges in court.",
+        "zh": "当法官在法庭上宣读指控时，被告将申辩无罪。",
+        "g": 3,
+        "cz": [
+          [
+            "法官",
+            8
+          ],
+          [
+            "被告",
+            1
+          ],
+          [
+            "申辩",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "pledge",
+    "zh": "保证",
+    "syllables": [
+      "pledge"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "He made a pledge to study.",
+        "zh": "他许下学习的保证。",
+        "g": 1,
+        "cz": [
+          [
+            "学习",
+            5
+          ],
+          [
+            "保证",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "We made a pledge to keep our beach clean.",
+        "zh": "我们许下保持海滩清洁的保证。",
+        "g": 2,
+        "cz": [
+          [
+            "海滩",
+            7
+          ],
+          [
+            "保证",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Before the game, every player made a solemn pledge to play fair.",
+        "zh": "比赛前，每位球员都郑重保证公平比赛。",
+        "g": 3,
+        "cz": [
+          [
+            "比赛",
+            2
+          ],
+          [
+            "球员",
+            4
+          ],
+          [
+            "保证",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "plump",
+    "zh": "丰满的",
+    "syllables": [
+      "plump"
+    ],
+    "tones": [
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The plump cat sleeps all day.",
+        "zh": "那只丰满的猫整天睡觉。",
+        "g": 1,
+        "cz": [
+          [
+            "丰满的",
+            1
+          ],
+          [
+            "猫",
+            2
+          ],
+          [
+            "睡觉",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The plump puppy waddled happily across the yard.",
+        "zh": "那只胖乎乎的小狗摇摇摆摆地穿过院子。",
+        "g": 2,
+        "cz": [
+          [
+            "胖乎乎",
+            1
+          ],
+          [
+            "小狗",
+            2
+          ],
+          [
+            "院子",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The plump hens wandered around the yard searching for seeds the farmer had scattered.",
+        "zh": "肥胖的母鸡在院子里转悠，寻找农夫撒下的种子。",
+        "g": 3,
+        "cz": [
+          [
+            "肥胖",
+            1
+          ],
+          [
+            "母鸡",
+            2
+          ],
+          [
+            "种子",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "plunder",
+    "zh": "掠夺",
+    "syllables": [
+      "plun",
+      "der"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Pirates plunder ships at sea.",
+        "zh": "海盗在海上掠夺船只。",
+        "g": 1,
+        "cz": [
+          [
+            "掠夺",
+            1
+          ],
+          [
+            "船只",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The invaders plundered the temple and stole its gold.",
+        "zh": "入侵者掠夺了寺庙并偷走了金子。",
+        "g": 2,
+        "cz": [
+          [
+            "入侵者",
+            1
+          ],
+          [
+            "掠夺",
+            2
+          ],
+          [
+            "金子",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The museum returned treasures that invaders had plundered from the old city long ago.",
+        "zh": "博物馆归还了侵略者很久以前从古城掠夺的珍宝。",
+        "g": 3,
+        "cz": [
+          [
+            "博物馆",
+            1
+          ],
+          [
+            "古城",
+            11
+          ],
+          [
+            "掠夺",
+            7
+          ],
+          [
+            "珍宝",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "plutocrat",
+    "zh": "财阀",
+    "syllables": [
+      "plu",
+      "to",
+      "crat"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The wealthy plutocrat owns many factories.",
+        "zh": "这位富有的财阀拥有许多工厂。",
+        "g": 1,
+        "cz": [
+          [
+            "财阀",
+            2
+          ],
+          [
+            "工厂",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "A few plutocrats control most of the coal mines.",
+        "zh": "少数财阀控制着大部分煤矿。",
+        "g": 2,
+        "cz": [
+          [
+            "财阀",
+            2
+          ],
+          [
+            "煤矿",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The old plutocrat paid for the new library, and the whole town thanked him.",
+        "zh": "这位老财阀出资修建了新图书馆，全城的人都感谢他。",
+        "g": 3,
+        "cz": [
+          [
+            "财阀",
+            2
+          ],
+          [
+            "图书馆",
+            7
+          ],
+          [
+            "感谢",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "pneumatic",
+    "zh": "气动的",
+    "syllables": [
+      "pneu",
+      "mat",
+      "ic"
+    ],
+    "tones": [
+      2,
+      4,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The bus has pneumatic doors.",
+        "zh": "这辆公交车有气动车门。",
+        "g": 1,
+        "cz": [
+          [
+            "公交车",
+            1
+          ],
+          [
+            "气动",
+            3
+          ],
+          [
+            "车门",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The dentist's chair uses a pneumatic pump to move.",
+        "zh": "牙医的椅子用气动泵来升降。",
+        "g": 2,
+        "cz": [
+          [
+            "牙医",
+            1
+          ],
+          [
+            "气动",
+            5
+          ],
+          [
+            "泵",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The factory replaced its old drills with new pneumatic tools that run on air.",
+        "zh": "工厂用靠空气驱动的新型气动工具替换了旧钻头。",
+        "g": 3,
+        "cz": [
+          [
+            "工厂",
+            1
+          ],
+          [
+            "空气",
+            13
+          ],
+          [
+            "气动",
+            8
+          ],
+          [
+            "钻头",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "polar",
+    "zh": "极地的",
+    "syllables": [
+      "po",
+      "lar"
+    ],
+    "tones": [
+      3,
+      2
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The polar bear swims well.",
+        "zh": "北极熊很会游泳。",
+        "g": 1,
+        "cz": [
+          [
+            "北极",
+            1
+          ],
+          [
+            "熊",
+            2
+          ],
+          [
+            "游泳",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Polar bears hunt seals on the frozen sea ice.",
+        "zh": "北极熊在冻结的海冰上捕猎海豹。",
+        "g": 2,
+        "cz": [
+          [
+            "北极",
+            0
+          ],
+          [
+            "海冰",
+            8
+          ],
+          [
+            "海豹",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Scientists warn that melting ice makes life harder for polar bears in the north.",
+        "zh": "科学家警告，融冰让北极熊在北方生存更难。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "融冰",
+            3
+          ],
+          [
+            "北极",
+            9
+          ],
+          [
+            "北方",
+            13
+          ]
+        ]
+      }
+    ]
+  }
+]
