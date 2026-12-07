@@ -1,0 +1,331 @@
+[
+ {
+  "word": "cunning",
+  "zh": "狡猾的",
+  "syllables": ["cun", "ning"],
+  "tones": [2, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The cunning fox took one egg.", "zh": "那只狡猾的狐狸偷了一枚鸡蛋。", "g": 1, "cz": [["那只", 0], ["狡猾的", 1], ["狐狸", 2], ["偷了", 3], ["一枚鸡蛋", 4]]},
+   {"t": "The cunning cat waited quietly behind the sofa.", "zh": "那只狡猾的猫悄悄躲在沙发后面。", "g": 2, "cz": [["那只", 0], ["狡猾的", 1], ["猫", 2], ["悄悄躲在", 3], ["沙发后面", 7]]},
+   {"t": "The cunning fox in the story tricked a crow and took its tasty meat.", "zh": "故事里那只狡猾的狐狸骗了乌鸦，抢走了它美味的肉。", "g": 3, "cz": [["故事里", 4], ["那只", 0], ["狡猾的", 1], ["骗了乌鸦", 6], ["抢走了", 9], ["美味的肉", 11]]}
+  ]
+ },
+ {
+  "word": "curl",
+  "zh": "卷曲；蜷缩",
+  "syllables": ["curl"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "The cat likes to curl up.", "zh": "那只猫喜欢蜷着身子。", "g": 1, "cz": [["那只猫", 0], ["喜欢", 2], ["蜷着", 4]]},
+   {"t": "Dad will curl the ribbon with scissors.", "zh": "爸爸会用剪刀把丝带弄卷。", "g": 2, "cz": [["爸爸", 0], ["会用", 1], ["剪刀", 5], ["把丝带", 4], ["弄卷", 2]]},
+   {"t": "The little kitten will curl up on my warm lap and fall asleep fast.", "zh": "小猫会蜷在我温暖的腿上，很快就睡着了。", "g": 3, "cz": [["小猫", 0], ["蜷", 4], ["在我温暖的", 7], ["腿上", 9], ["很快就睡着了", 11]]}
+  ]
+ },
+ {
+  "word": "current",
+  "zh": "水流；现在的",
+  "syllables": ["cur", "rent"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The river has a strong current.", "zh": "这条河的水流很急。", "g": 1, "cz": [["这条河", 0], ["水流", 4], ["很急", 5]]},
+   {"t": "Do not swim where the current is too fast.", "zh": "水流太急的地方不要游泳。", "g": 2, "cz": [["水流", 5], ["太急", 7], ["不要", 0], ["游泳", 2]]},
+   {"t": "The little boat moved quickly because the current in the river was very strong.", "zh": "因为河里的水流很急，小船走得很快。", "g": 3, "cz": [["因为", 5], ["水流", 7], ["很急", 12], ["小船", 0], ["走得很快", 3]]}
+  ]
+ },
+ {
+  "word": "curse",
+  "zh": "诅咒",
+  "syllables": ["curse"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The witch cast a terrible curse.", "zh": "女巫施了一个可怕的诅咒。", "g": 1, "cz": [["女巫", 1], ["施了", 2], ["一个可怕的", 3], ["诅咒", 5]]},
+   {"t": "The curse turned the prince into a frog.", "zh": "诅咒把王子变成了一只青蛙。", "g": 2, "cz": [["诅咒", 1], ["王子", 4], ["变成了一只青蛙", 2]]},
+   {"t": "In the fairy tale, true love broke the curse on the old castle.", "zh": "在童话里，真爱解除了古堡上的诅咒。", "g": 3, "cz": [["在童话里", 2], ["真爱", 4], ["解除了", 6], ["古堡上的", 10], ["诅咒", 8]]}
+  ]
+ },
+ {
+  "word": "curve",
+  "zh": "曲线；弯道",
+  "syllables": ["curve"],
+  "tones": [4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The road has a sharp curve.", "zh": "这条路上有一个急转弯。", "g": 1, "cz": [["这条路上", 0], ["有一个", 2], ["急转弯", 5]]},
+   {"t": "Draw a smooth curve to connect the two dots.", "zh": "画一条平滑的曲线把两个点连起来。", "g": 2, "cz": [["画一条", 0], ["平滑的", 2], ["曲线", 3], ["把两个点连起来", 5]]},
+   {"t": "The racing car slowed down before every curve in the mountain road for safety.", "zh": "为了安全，赛车在山路每个弯道前都会减速。", "g": 3, "cz": [["为了安全", 12], ["赛车", 1], ["山路", 10], ["弯道前", 7], ["都会减速", 3]]}
+  ]
+ }
+,
+ {
+  "word": "dairy",
+  "zh": "乳制品",
+  "syllables": ["dai", "ry"],
+  "tones": [4, 2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Milk is an important dairy food.", "zh": "牛奶是一种重要的乳品。", "g": 1, "cz": [["牛奶", 0], ["是一种", 1], ["重要的", 3], ["乳品", 4]]},
+   {"t": "The farmer sells fresh dairy products at the market.", "zh": "农民在市场上卖新鲜的乳制品。", "g": 2, "cz": [["农民", 1], ["在市场上", 7], ["卖", 2], ["新鲜的", 3], ["乳制品", 4]]},
+   {"t": "Our school lunch always includes some dairy, like milk, cheese, or creamy yogurt.", "zh": "我们学校的午餐总有乳制品，比如牛奶、奶酪或酸奶。", "g": 3, "cz": [["我们学校的午餐", 0], ["总有", 3], ["乳制品", 6], ["比如", 7], ["奶酪或酸奶", 9]]}
+  ]
+ },
+ {
+  "word": "daring",
+  "zh": "大胆的",
+  "syllables": ["dar", "ing"],
+  "tones": [1, 2],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The daring boy climbed the tree.", "zh": "那个大胆的男孩爬上了树。", "g": 1, "cz": [["那个", 0], ["大胆的", 1], ["男孩", 2], ["爬上了", 3], ["树", 5]]},
+   {"t": "My daring sister jumped over the wide stream.", "zh": "我大胆的妹妹跳过了那条宽宽的小溪。", "g": 2, "cz": [["我", 0], ["大胆的", 1], ["妹妹", 2], ["跳过了", 3], ["那条", 5], ["宽宽的小溪", 6]]},
+   {"t": "Only the most daring athletes tried to skate down the very tall hill.", "zh": "只有最大胆的运动员才敢从那么高的山坡往下滑。", "g": 3, "cz": [["只有", 0], ["最大胆的", 3], ["运动员", 4], ["才敢从", 5], ["那么高的山坡往下滑", 9]]}
+  ]
+ },
+ {
+  "word": "darling",
+  "zh": "宝贝；亲爱的",
+  "syllables": ["dar", "ling"],
+  "tones": [1, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Mom called me her darling.", "zh": "妈妈说我是她的宝贝。", "g": 1, "cz": [["妈妈", 0], ["说", 1], ["我是", 2], ["她的", 4], ["宝贝", 3]]},
+   {"t": "Grandma smiled and hugged her little darling tightly.", "zh": "奶奶笑着紧紧抱住她的小宝贝。", "g": 2, "cz": [["奶奶", 0], ["笑着", 1], ["紧紧抱住", 3], ["她的", 4], ["小宝贝", 6]]},
+   {"t": "Every night Mother kisses her darling and reads one story before bed.", "zh": "每天晚上睡觉前，妈妈都会亲亲宝贝，再读一个故事。", "g": 3, "cz": [["每天晚上", 0], ["睡觉前", 10], ["妈妈", 2], ["都会亲亲", 3], ["宝贝", 5], ["再读一个故事", 7]]}
+  ]
+ },
+ {
+  "word": "deadly",
+  "zh": "致命的",
+  "syllables": ["dead", "ly"],
+  "tones": [3, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Some snakes carry deadly venom.", "zh": "有些蛇带着致命的毒液。", "g": 1, "cz": [["有些蛇", 0], ["带着", 1], ["致命的", 3], ["毒液", 4]]},
+   {"t": "A king cobra is a deadly snake.", "zh": "眼镜王蛇是一种致命的蛇。", "g": 2, "cz": [["眼镜王蛇", 1], ["是一种", 3], ["致命的蛇", 5]]},
+   {"t": "Scientists study deadly animals so doctors can help people who get hurt.", "zh": "科学家研究致命的动物，这样医生就能帮助受伤的人。", "g": 3, "cz": [["科学家", 0], ["研究", 1], ["致命的动物", 2], ["这样", 3], ["医生", 5], ["帮助", 7], ["受伤的人", 10]]}
+  ]
+ },
+ {
+  "word": "decay",
+  "zh": "腐烂；衰败",
+  "syllables": ["de", "cay"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Old leaves decay on the ground.", "zh": "老叶子在地面上腐烂。", "g": 1, "cz": [["老叶子", 0], ["在地面上", 3], ["腐烂", 2]]},
+   {"t": "The old wood decayed after many rainy days.", "zh": "老旧的木头在多个雨天之后腐烂了。", "g": 2, "cz": [["老旧的木头", 1], ["在多个雨天之后", 4], ["腐烂了", 3]]},
+   {"t": "If you do not brush your teeth, they will slowly decay and hurt.", "zh": "如果你不刷牙，牙齿就会慢慢腐烂，还会疼。", "g": 3, "cz": [["如果你不刷牙", 4], ["牙齿", 5], ["就会", 7], ["慢慢", 9], ["腐烂", 10], ["还会疼", 12]]}
+  ]
+ }
+,
+ {
+  "word": "deceit",
+  "zh": "欺骗",
+  "syllables": ["de", "ceit"],
+  "tones": [3, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Deceit means telling lies on purpose.", "zh": "欺骗就是故意说谎。", "g": 1, "cz": [["欺骗", 0], ["就是", 1], ["故意", 5], ["说谎", 3]]},
+   {"t": "His deceit made his best friend cry.", "zh": "他的欺骗行为让好朋友哭了。", "g": 2, "cz": [["他的", 0], ["欺骗行为", 1], ["让", 2], ["好朋友哭了", 5]]},
+   {"t": "In the old story, the wolf used deceit to get into the grandma's house.", "zh": "在古老的故事里，狼用欺骗混进了外婆的家。", "g": 3, "cz": [["在古老的故事里", 3], ["狼", 5], ["用欺骗", 7], ["混进了", 10], ["外婆的家", 12]]}
+  ]
+ },
+ {
+  "word": "deceive",
+  "zh": "欺骗",
+  "syllables": ["de", "ceive"],
+  "tones": [3, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Magic tricks deceive our eyes.", "zh": "魔术会欺骗我们的眼睛。", "g": 1, "cz": [["魔术", 0], ["会", 1], ["欺骗", 2], ["我们的眼睛", 3]]},
+   {"t": "The fox tried to deceive the rooster again.", "zh": "狐狸又想骗那只公鸡。", "g": 2, "cz": [["狐狸", 1], ["又想", 3], ["骗", 4], ["那只公鸡", 6]]},
+   {"t": "Some big fish make light to deceive smaller fish in the dark deep sea.", "zh": "在黑暗的深海里，有些大鱼会发光来骗小鱼。", "g": 3, "cz": [["在黑暗的深海里", 10], ["有些大鱼", 1], ["会发光", 4], ["来骗", 6], ["小鱼", 7]]}
+  ]
+ },
+ {
+  "word": "decent",
+  "zh": "像样的；体面的",
+  "syllables": ["de", "cent"],
+  "tones": [3, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Everyone needs decent clothes for school.", "zh": "每个人上学都需要像样的衣服。", "g": 1, "cz": [["每个人", 0], ["上学", 2], ["都需要", 3], ["像样的衣服", 4]]},
+   {"t": "We found a decent hotel near the beach.", "zh": "我们在海边找到一家不错的旅馆。", "g": 2, "cz": [["我们", 0], ["在海边", 3], ["找到", 1], ["一家", 2], ["不错的", 3], ["旅馆", 4]]},
+   {"t": "He wants a decent job so he can buy his mom a gift.", "zh": "他想找一份像样的工作，好给妈妈买礼物。", "g": 3, "cz": [["他想", 0], ["找一份", 2], ["像样的", 3], ["工作", 4], ["好给", 6], ["妈妈买礼物", 9]]}
+  ]
+ },
+ {
+  "word": "deck",
+  "zh": "甲板；一副牌",
+  "syllables": ["deck"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The sailors stood on deck.", "zh": "水手们站在甲板上。", "g": 1, "cz": [["水手们", 0], ["站在", 2], ["甲板上", 4]]},
+   {"t": "Dad shuffled the deck before our card game.", "zh": "爸爸在打牌前先洗了一副牌。", "g": 2, "cz": [["爸爸", 0], ["在打牌前", 5], ["先洗了", 1], ["一副牌", 3]]},
+   {"t": "The whole family ate lunch on the ship's sunny deck.", "zh": "全家人在轮船阳光明媚的甲板上吃了午饭。", "g": 3, "cz": [["全家人", 0], ["在轮船", 5], ["阳光明媚的", 7], ["甲板上", 9], ["吃了午饭", 3]]}
+  ]
+ },
+ {
+  "word": "deduce",
+  "zh": "推断",
+  "syllables": ["de", "duce"],
+  "tones": [3, 1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Detectives deduce facts from clues.", "zh": "侦探从线索推断事实。", "g": 1, "cz": [["侦探", 0], ["从线索", 2], ["推断", 1], ["事实", 3]]},
+   {"t": "We can deduce the answer from these two clues.", "zh": "我们可以从这两条线索推断出答案。", "g": 2, "cz": [["我们", 0], ["可以", 1], ["从这两条线索", 6], ["推断出", 2], ["答案", 4]]},
+   {"t": "Sherlock Holmes could deduce a person's job just by looking at his shoes.", "zh": "福尔摩斯只看鞋子就能推断出一个人的职业。", "g": 3, "cz": [["福尔摩斯", 1], ["只看", 8], ["鞋子", 12], ["就能", 7], ["推断出", 3], ["一个人的职业", 4]]}
+  ]
+ }
+,
+ {
+  "word": "deepen",
+  "zh": "加深；变深",
+  "syllables": ["deep", "en"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "The river will deepen after rain.", "zh": "下雨后河水会变深。", "g": 1, "cz": [["下雨后", 5], ["河水", 1], ["会", 2], ["变深", 3]]},
+   {"t": "The workers deepen the pool so kids can dive.", "zh": "工人们把游泳池挖深，这样孩子们就能跳水。", "g": 2, "cz": [["工人们", 1], ["把游泳池", 3], ["挖深", 2], ["这样", 5], ["孩子们", 6], ["就能跳水", 7]]},
+   {"t": "Our friendship will deepen as we play and study together every day.", "zh": "随着我们每天一起玩一起学习，友谊会加深。", "g": 3, "cz": [["随着", 4], ["我们", 5], ["每天一起玩一起学习", 6], ["友谊", 1], ["会加深", 3]]}
+  ]
+ },
+ {
+  "word": "defect",
+  "zh": "缺点；缺陷",
+  "syllables": ["de", "fect"],
+  "tones": [3, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The toy had a small defect.", "zh": "这个玩具有一个小缺陷。", "g": 1, "cz": [["这个玩具", 1], ["有一个", 2], ["小缺陷", 5]]},
+   {"t": "The factory fixed the defect in every toy car.", "zh": "工厂修好了每一辆玩具车上的缺陷。", "g": 2, "cz": [["工厂", 1], ["修好了", 2], ["每一辆玩具车上的", 6], ["缺陷", 4]]},
+   {"t": "A defect in the brakes made the company take back every new bike.", "zh": "刹车上的缺陷让公司召回了所有新自行车。", "g": 3, "cz": [["刹车上的", 4], ["缺陷", 1], ["让", 5], ["公司", 6], ["召回了所有新自行车", 8]]}
+  ]
+ },
+ {
+  "word": "define",
+  "zh": "定义",
+  "syllables": ["de", "fine"],
+  "tones": [3, 2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Please define this new word.", "zh": "请给这个生词下定义。", "g": 1, "cz": [["请", 0], ["给", 1], ["这个生词", 2], ["下定义", 1]]},
+   {"t": "Can you define what a triangle is?", "zh": "你能定义什么是三角形吗？", "g": 2, "cz": [["你", 1], ["能定义", 2], ["什么是三角形", 4]]},
+   {"t": "Scientists define a planet as a big round object that travels around a star.", "zh": "科学家把行星定义为绕着恒星转的大而圆的物体。", "g": 3, "cz": [["科学家", 0], ["把行星", 3], ["定义为", 1], ["绕着恒星转的", 12], ["大而圆的物体", 7]]}
+  ]
+ },
+ {
+  "word": "definite",
+  "zh": "明确的",
+  "syllables": ["def", "i", "nite"],
+  "tones": [3, 1, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "We need a definite answer.", "zh": "我们需要一个明确的答案。", "g": 1, "cz": [["我们", 0], ["需要", 1], ["一个明确的", 3], ["答案", 4]]},
+   {"t": "Mom gave me a definite time to come home.", "zh": "妈妈给了我一个明确的回家时间。", "g": 2, "cz": [["妈妈", 0], ["给了我", 1], ["一个明确的", 4], ["回家时间", 5]]},
+   {"t": "There is no definite rule about how many books you may borrow each week.", "zh": "关于每周能借几本书，没有明确的规定。", "g": 3, "cz": [["关于每周能借几本书", 9], ["没有", 1], ["明确的规定", 3]]}
+  ]
+ },
+ {
+  "word": "definitely",
+  "zh": "肯定；一定",
+  "syllables": ["def", "i", "nite", "ly"],
+  "tones": [3, 1, 4, 2],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "I will definitely come tomorrow.", "zh": "我明天一定会来。", "g": 1, "cz": [["我", 0], ["明天", 3], ["一定会来", 2]]},
+   {"t": "This bike is definitely too small for you now.", "zh": "这辆自行车现在对你来说肯定太小了。", "g": 2, "cz": [["这辆自行车", 1], ["现在", 8], ["对你来说", 6], ["肯定", 3], ["太小了", 4]]},
+   {"t": "If you practice every single day, you will definitely get better at swimming.", "zh": "如果你每天练习，你的游泳一定会越变越好。", "g": 3, "cz": [["如果你每天练习", 5], ["你的游泳", 11], ["一定会", 8], ["越变越好", 9]]}
+  ]
+ }
+,
+ {
+  "word": "definition",
+  "zh": "定义",
+  "syllables": ["def", "i", "ni", "tion"],
+  "tones": [3, 1, 2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Read the definition very carefully.", "zh": "非常仔细地读这个定义。", "g": 1, "cz": [["非常仔细地读", 0], ["这个定义", 2]]},
+   {"t": "The dictionary gives a clear definition of each word.", "zh": "词典对每个词都给出清晰的定义。", "g": 2, "cz": [["词典", 1], ["对每个词", 6], ["给出", 2], ["清晰的定义", 5]]},
+   {"t": "Our science book gives a simple definition of energy on the first page.", "zh": "我们的科学书在第一页给出了能量的简单定义。", "g": 3, "cz": [["我们的科学书", 0], ["在第一页", 9], ["给出了", 3], ["能量的简单定义", 6]]}
+  ]
+ },
+ {
+  "word": "delegate",
+  "zh": "委派",
+  "syllables": ["del", "e", "gate"],
+  "tones": [3, 1, 2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Leaders delegate tasks to helpers.", "zh": "领导者把任务委派给帮手。", "g": 1, "cz": [["领导者", 0], ["把任务", 2], ["委派给", 1], ["帮手", 4]]},
+   {"t": "The captain will delegate jobs to each team member.", "zh": "队长会把工作委派给每个队员。", "g": 2, "cz": [["队长", 1], ["会把工作", 3], ["委派给", 4], ["每个队员", 6]]},
+   {"t": "A good class monitor can delegate small jobs so nobody feels too tired.", "zh": "好的班长会委派小任务，这样没人觉得太累。", "g": 3, "cz": [["好的班长", 3], ["会", 4], ["委派", 5], ["小任务", 7], ["这样", 8], ["没人觉得太累", 9]]}
+  ]
+ },
+ {
+  "word": "delegation",
+  "zh": "代表团",
+  "syllables": ["del", "e", "ga", "tion"],
+  "tones": [3, 1, 2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "A delegation visited our school.", "zh": "一个代表团参观了我们的学校。", "g": 1, "cz": [["一个", 0], ["代表团", 1], ["参观了", 2], ["我们的学校", 3]]},
+   {"t": "The delegation from Japan arrived on Monday morning.", "zh": "来自日本的代表团星期一早上到了。", "g": 2, "cz": [["来自日本的", 2], ["代表团", 1], ["星期一早上到了", 5]]},
+   {"t": "Each school chose two students for the delegation that will visit Beijing this spring.", "zh": "每所学校选了两名学生加入今年春天访问北京的代表团。", "g": 3, "cz": [["每所学校", 1], ["选了两名学生", 2], ["加入", 5], ["今年春天访问北京的", 10], ["代表团", 7]]}
+  ]
+ },
+ {
+  "word": "deliberate",
+  "zh": "故意的",
+  "syllables": ["de", "lib", "er", "ate"],
+  "tones": [3, 1, 2, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "That was a deliberate choice.", "zh": "那是故意的选择。", "g": 1, "cz": [["那是", 0], ["故意的", 3], ["选择", 4]]},
+   {"t": "Breaking the window was deliberate, not an accident.", "zh": "打碎窗户是故意的，不是意外。", "g": 2, "cz": [["打碎窗户", 1], ["是", 3], ["故意的", 4], ["不是", 5], ["意外", 6]]},
+   {"t": "Everyone could see that the little lie was deliberate, not a mistake.", "zh": "大家都看得出，那个小谎是故意的，不是失误。", "g": 3, "cz": [["大家都看得出", 2], ["那个小谎", 5], ["是", 7], ["故意的", 8], ["不是", 9], ["失误", 10]]}
+  ]
+ },
+ {
+  "word": "delivery",
+  "zh": "递送；快递",
+  "syllables": ["de", "liv", "er", "y"],
+  "tones": [3, 1, 2, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The delivery came this morning.", "zh": "包裹今早已送到。", "g": 1, "cz": [["包裹", 1], ["今早已送到", 4]]},
+   {"t": "The pizza delivery man rides a small electric bike.", "zh": "送披萨的外卖员骑一辆小电动车。", "g": 2, "cz": [["送披萨的外卖员", 2], ["骑一辆小电动车", 4]]},
+   {"t": "The delivery of fresh vegetables came late because of heavy snow.", "zh": "因为下大雪，新鲜蔬菜的递送来晚了。", "g": 3, "cz": [["因为下大雪", 7], ["新鲜蔬菜的", 3], ["递送", 1], ["来晚了", 5]]}
+  ]
+ }
+]

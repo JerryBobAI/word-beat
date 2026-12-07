@@ -1,0 +1,1893 @@
+[
+ {
+  "word": "diameter",
+  "zh": "直径",
+  "syllables": [
+   "di",
+   "am",
+   "e",
+   "ter"
+  ],
+  "tones": [
+   4,
+   2,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This circle has a big diameter.",
+    "zh": "这个圆有很大的直径。",
+    "g": 1,
+    "cz": [
+     [
+      "这个圆",
+      1
+     ],
+     [
+      "大",
+      4
+     ],
+     [
+      "直径",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Please measure the diameter of the round table.",
+    "zh": "请量一量这张圆桌的直径。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "量一量",
+      1
+     ],
+     [
+      "圆桌",
+      7
+     ],
+     [
+      "直径",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The workers measured the diameter of each wheel before making the new toy train.",
+    "zh": "工人们在做新玩具火车之前，先量好了每个轮子的直径。",
+    "g": 3,
+    "cz": [
+     [
+      "工人们",
+      1
+     ],
+     [
+      "玩具火车",
+      13
+     ],
+     [
+      "量好了",
+      2
+     ],
+     [
+      "轮子",
+      7
+     ],
+     [
+      "直径",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dictate",
+  "zh": "口述",
+  "syllables": [
+   "dic",
+   "tate"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please dictate these words for us.",
+    "zh": "请给我们口述这些单词。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "口述",
+      1
+     ],
+     [
+      "单词",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher will dictate a story to us.",
+    "zh": "老师要给我们口述一个故事。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "口述",
+      3
+     ],
+     [
+      "故事",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The teacher will dictate each word twice so the students can write correctly.",
+    "zh": "老师会把每个单词口述两遍，好让学生们写对。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "单词",
+      5
+     ],
+     [
+      "口述",
+      3
+     ],
+     [
+      "写",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "diligent",
+  "zh": "勤奋的",
+  "syllables": [
+   "dil",
+   "i",
+   "gent"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My sister is a diligent student.",
+    "zh": "我妹妹是个勤奋的学生。",
+    "g": 1,
+    "cz": [
+     [
+      "妹妹",
+      1
+     ],
+     [
+      "勤奋的",
+      4
+     ],
+     [
+      "学生",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Diligent workers clean the whole park every morning.",
+    "zh": "勤奋的工人们每天早上清扫整个公园。",
+    "g": 2,
+    "cz": [
+     [
+      "勤奋的",
+      0
+     ],
+     [
+      "工人",
+      1
+     ],
+     [
+      "清扫",
+      2
+     ],
+     [
+      "公园",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Stay diligent and practice the piano every day, and beautiful songs will come.",
+    "zh": "保持勤奋，每天练琴，好听的曲子自然就来。",
+    "g": 3,
+    "cz": [
+     [
+      "勤奋",
+      1
+     ],
+     [
+      "练琴",
+      3
+     ],
+     [
+      "曲子",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dim",
+  "zh": "昏暗的",
+  "syllables": [
+   "dim"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The old lamp is very dim.",
+    "zh": "这盏旧灯很昏暗。",
+    "g": 1,
+    "cz": [
+     [
+      "旧灯",
+      2
+     ],
+     [
+      "昏暗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The light was too dim for reading.",
+    "zh": "灯光太昏暗，没法看书。",
+    "g": 2,
+    "cz": [
+     [
+      "灯光",
+      1
+     ],
+     [
+      "昏暗",
+      4
+     ],
+     [
+      "看书",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "When the sky grew dim, the little bird flew back to its warm nest.",
+    "zh": "天色变昏暗时，小鸟飞回了它温暖的巢。",
+    "g": 3,
+    "cz": [
+     [
+      "天色",
+      2
+     ],
+     [
+      "昏暗",
+      4
+     ],
+     [
+      "小鸟",
+      7
+     ],
+     [
+      "飞回",
+      8
+     ],
+     [
+      "巢",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "directly",
+  "zh": "直接地",
+  "syllables": [
+   "di",
+   "rect",
+   "ly"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Go home directly after school.",
+    "zh": "放学后直接回家。",
+    "g": 1,
+    "cz": [
+     [
+      "放学",
+      4
+     ],
+     [
+      "直接",
+      2
+     ],
+     [
+      "回家",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "This bus goes directly to the zoo.",
+    "zh": "这路公交车直接开到动物园。",
+    "g": 2,
+    "cz": [
+     [
+      "公交车",
+      1
+     ],
+     [
+      "直接",
+      3
+     ],
+     [
+      "动物园",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandma opened the door and walked directly to the kitchen to make hot soup.",
+    "zh": "奶奶开门后直接走到厨房去做热汤。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "开门",
+      1
+     ],
+     [
+      "直接",
+      6
+     ],
+     [
+      "厨房",
+      9
+     ],
+     [
+      "热汤",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disable",
+  "zh": "使停用",
+  "syllables": [
+   "dis",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "This button can disable the alarm.",
+    "zh": "这个按钮能让警报器失效。",
+    "g": 1,
+    "cz": [
+     [
+      "按钮",
+      1
+     ],
+     [
+      "警报器",
+      5
+     ],
+     [
+      "失效",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The coach will disable the loud music after nine.",
+    "zh": "九点以后教练会关掉吵闹的音乐。",
+    "g": 2,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "关掉",
+      3
+     ],
+     [
+      "音乐",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Dad showed me how to disable the robot so its battery lasts longer.",
+    "zh": "爸爸教我怎样让机器人停机，这样电池能用得更久。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "机器人",
+      7
+     ],
+     [
+      "停机",
+      5
+     ],
+     [
+      "电池",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disapprove",
+  "zh": "不赞成",
+  "syllables": [
+   "dis",
+   "ap",
+   "prove"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Mom will disapprove of this mess.",
+    "zh": "妈妈会不赞成这么乱。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "不赞成",
+      2
+     ],
+     [
+      "乱",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Many people disapprove of playing games all day.",
+    "zh": "很多人不赞成整天打游戏。",
+    "g": 2,
+    "cz": [
+     [
+      "人",
+      1
+     ],
+     [
+      "不赞成",
+      2
+     ],
+     [
+      "打游戏",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My parents disapprove of staying up late because they want me to stay healthy.",
+    "zh": "父母不赞成熬夜，因为他们想让我保持健康。",
+    "g": 3,
+    "cz": [
+     [
+      "父母",
+      1
+     ],
+     [
+      "不赞成",
+      2
+     ],
+     [
+      "熬夜",
+      6
+     ],
+     [
+      "健康",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "discard",
+  "zh": "丢弃",
+  "syllables": [
+   "dis",
+   "card"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please discard the banana skin.",
+    "zh": "请丢掉香蕉皮。",
+    "g": 1,
+    "cz": [
+     [
+      "丢掉",
+      1
+     ],
+     [
+      "香蕉皮",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please discard the broken toys in this box.",
+    "zh": "请把坏掉的玩具丢进这个箱子。",
+    "g": 2,
+    "cz": [
+     [
+      "玩具",
+      4
+     ],
+     [
+      "丢",
+      1
+     ],
+     [
+      "箱子",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa never discards old jars because they can still hold many little things.",
+    "zh": "爷爷从不丢弃旧罐子，因为它们还能装很多小东西。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "丢弃",
+      2
+     ],
+     [
+      "罐子",
+      4
+     ],
+     [
+      "小东西",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "discharge",
+  "zh": "让出院",
+  "syllables": [
+   "dis",
+   "charge"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The doctor will discharge Tom today.",
+    "zh": "医生今天会让汤姆出院。",
+    "g": 1,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "汤姆",
+      4
+     ],
+     [
+      "出院",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The hospital will discharge grandma after her check tomorrow.",
+    "zh": "奶奶明天检查后医院就让她出院。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      4
+     ],
+     [
+      "医院",
+      1
+     ],
+     [
+      "出院",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The kind doctor said he would discharge the boy when his fever went down.",
+    "zh": "好心的医生说，等男孩退烧了就让他出院。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      2
+     ],
+     [
+      "男孩",
+      8
+     ],
+     [
+      "退烧",
+      11
+     ],
+     [
+      "出院",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disclose",
+  "zh": "透露",
+  "syllables": [
+   "dis",
+   "close"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Never disclose your password to anyone.",
+    "zh": "永远不要向任何人透露密码。",
+    "g": 1,
+    "cz": [
+     [
+      "透露",
+      1
+     ],
+     [
+      "密码",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The magician will not disclose how the trick works.",
+    "zh": "魔术师不会透露魔术的窍门。",
+    "g": 2,
+    "cz": [
+     [
+      "魔术师",
+      1
+     ],
+     [
+      "透露",
+      4
+     ],
+     [
+      "窍门",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The waiter would not disclose his friend's secret even when we asked nicely.",
+    "zh": "服务员不肯透露朋友的秘密，即使我们好好问了。",
+    "g": 3,
+    "cz": [
+     [
+      "服务员",
+      1
+     ],
+     [
+      "透露",
+      4
+     ],
+     [
+      "秘密",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disguise",
+  "zh": "伪装",
+  "syllables": [
+   "dis",
+   "guise"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The fox can disguise itself well.",
+    "zh": "狐狸能很好地伪装自己。",
+    "g": 1,
+    "cz": [
+     [
+      "狐狸",
+      1
+     ],
+     [
+      "伪装",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He wore funny glasses to disguise his face.",
+    "zh": "他戴上滑稽的眼镜来伪装自己的脸。",
+    "g": 2,
+    "cz": [
+     [
+      "眼镜",
+      3
+     ],
+     [
+      "伪装",
+      5
+     ],
+     [
+      "脸",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the dragon disguises itself as a sheep to play with kids.",
+    "zh": "故事里，巨龙把自己伪装成小羊来和孩子们玩。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "巨龙",
+      4
+     ],
+     [
+      "伪装",
+      5
+     ],
+     [
+      "小羊",
+      9
+     ],
+     [
+      "玩",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disgust",
+  "zh": "使厌恶",
+  "syllables": [
+   "dis",
+   "gust"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Dirty socks disgust my brother.",
+    "zh": "脏袜子让我哥哥厌恶。",
+    "g": 1,
+    "cz": [
+     [
+      "脏袜子",
+      1
+     ],
+     [
+      "哥哥",
+      4
+     ],
+     [
+      "厌恶",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The messy room will disgust our neat guest.",
+    "zh": "乱糟糟的房间会让爱干净的客人厌恶。",
+    "g": 2,
+    "cz": [
+     [
+      "房间",
+      2
+     ],
+     [
+      "客人",
+      7
+     ],
+     [
+      "厌恶",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The smell of old trash disgusts everyone who walks past our street.",
+    "zh": "旧垃圾的臭味让路过我们街区的每个人都很厌恶。",
+    "g": 3,
+    "cz": [
+     [
+      "垃圾",
+      4
+     ],
+     [
+      "臭味",
+      1
+     ],
+     [
+      "厌恶",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dishonour",
+  "zh": "使丢脸",
+  "syllables": [
+   "dish",
+   "on",
+   "our"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Cheating would dishonour our team.",
+    "zh": "作弊会让我们队丢脸。",
+    "g": 1,
+    "cz": [
+     [
+      "作弊",
+      0
+     ],
+     [
+      "队",
+      4
+     ],
+     [
+      "丢脸",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Lying would dishonour his family name.",
+    "zh": "撒谎会让他的家族名声丢脸。",
+    "g": 2,
+    "cz": [
+     [
+      "撒谎",
+      0
+     ],
+     [
+      "家族",
+      4
+     ],
+     [
+      "丢脸",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The honest player said cheating in the game would dishonour all his hard work.",
+    "zh": "这个诚实的选手说，比赛作弊会让他所有的努力都丢脸。",
+    "g": 3,
+    "cz": [
+     [
+      "选手",
+      2
+     ],
+     [
+      "作弊",
+      4
+     ],
+     [
+      "努力",
+      13
+     ],
+     [
+      "丢脸",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disk",
+  "zh": "磁盘",
+  "syllables": [
+   "disk"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My computer needs a new disk.",
+    "zh": "我的电脑需要一个新磁盘。",
+    "g": 1,
+    "cz": [
+     [
+      "电脑",
+      1
+     ],
+     [
+      "磁盘",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old disk cannot hold my favorite songs.",
+    "zh": "这个旧磁盘装不下我最喜欢的歌。",
+    "g": 2,
+    "cz": [
+     [
+      "磁盘",
+      2
+     ],
+     [
+      "歌",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Dad copied all our family photos from the old disk to a new one.",
+    "zh": "爸爸把全家福照片从旧磁盘拷到了一个新磁盘里。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "照片",
+      5
+     ],
+     [
+      "磁盘",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disorder",
+  "zh": "混乱",
+  "syllables": [
+   "dis",
+   "or",
+   "der"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The messy room is in disorder.",
+    "zh": "乱糟糟的房间一片混乱。",
+    "g": 1,
+    "cz": [
+     [
+      "房间",
+      2
+     ],
+     [
+      "混乱",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The storm left the little garden in disorder.",
+    "zh": "暴风雨过后小花园一片混乱。",
+    "g": 2,
+    "cz": [
+     [
+      "暴风雨",
+      1
+     ],
+     [
+      "花园",
+      5
+     ],
+     [
+      "混乱",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After the birthday party, the living room was in disorder with boxes everywhere.",
+    "zh": "生日聚会过后，客厅到处是盒子，一片混乱。",
+    "g": 3,
+    "cz": [
+     [
+      "生日聚会",
+      3
+     ],
+     [
+      "客厅",
+      6
+     ],
+     [
+      "盒子",
+      11
+     ],
+     [
+      "混乱",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "display",
+  "zh": "展示",
+  "syllables": [
+   "dis",
+   "play"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The wall can display my drawings.",
+    "zh": "这面墙能展示我的画。",
+    "g": 1,
+    "cz": [
+     [
+      "墙",
+      1
+     ],
+     [
+      "展示",
+      3
+     ],
+     [
+      "画",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The museum will display old toys next month.",
+    "zh": "博物馆下个月将展示旧玩具。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "展示",
+      3
+     ],
+     [
+      "玩具",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our class will display the paper robots we made in the school hall.",
+    "zh": "我们班将在学校大厅展示我们做的纸机器人。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班",
+      1
+     ],
+     [
+      "大厅",
+      12
+     ],
+     [
+      "展示",
+      3
+     ],
+     [
+      "纸机器人",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "displease",
+  "zh": "使不快",
+  "syllables": [
+   "dis",
+   "please"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Loud noise will displease the baby.",
+    "zh": "吵闹声会让宝宝不快。",
+    "g": 1,
+    "cz": [
+     [
+      "吵闹声",
+      1
+     ],
+     [
+      "宝宝",
+      5
+     ],
+     [
+      "不快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Being late for dinner will displease Grandma.",
+    "zh": "晚饭迟到会让奶奶不快。",
+    "g": 2,
+    "cz": [
+     [
+      "迟到",
+      1
+     ],
+     [
+      "奶奶",
+      6
+     ],
+     [
+      "不快",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "He knew breaking the vase would displease his mother, so he said sorry.",
+    "zh": "他知道打碎花瓶会让妈妈不快，所以先道了歉。",
+    "g": 3,
+    "cz": [
+     [
+      "知道",
+      1
+     ],
+     [
+      "花瓶",
+      4
+     ],
+     [
+      "不快",
+      6
+     ],
+     [
+      "道了歉",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disposal",
+  "zh": "处置",
+  "syllables": [
+   "dis",
+   "po",
+   "sal"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Trash disposal keeps our city clean.",
+    "zh": "垃圾处置让城市保持干净。",
+    "g": 1,
+    "cz": [
+     [
+      "垃圾",
+      0
+     ],
+     [
+      "处置",
+      1
+     ],
+     [
+      "城市",
+      4
+     ],
+     [
+      "干净",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The safe disposal of batteries protects the river.",
+    "zh": "安全处置电池能保护河水。",
+    "g": 2,
+    "cz": [
+     [
+      "处置",
+      2
+     ],
+     [
+      "电池",
+      4
+     ],
+     [
+      "河水",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher said the right disposal of old glass keeps the playground safe.",
+    "zh": "老师说，正确处置旧玻璃能让操场保持安全。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "处置",
+      5
+     ],
+     [
+      "玻璃",
+      8
+     ],
+     [
+      "操场",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dispose",
+  "zh": "处理掉",
+  "syllables": [
+   "dis",
+   "pose"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please dispose of the trash.",
+    "zh": "请把垃圾处理掉。",
+    "g": 1,
+    "cz": [
+     [
+      "垃圾",
+      4
+     ],
+     [
+      "处理",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "How should we dispose of old batteries at home?",
+    "zh": "在家里我们该怎样处理旧电池？",
+    "g": 2,
+    "cz": [
+     [
+      "处理",
+      3
+     ],
+     [
+      "电池",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Dad showed us how to dispose of broken glass safely so nobody gets hurt.",
+    "zh": "爸爸教我们怎样安全处理碎玻璃，这样没人会受伤。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "处理",
+      5
+     ],
+     [
+      "玻璃",
+      8
+     ],
+     [
+      "受伤",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dispute",
+  "zh": "争论",
+  "syllables": [
+   "dis",
+   "pute"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't dispute over small things.",
+    "zh": "不要为小事争论。",
+    "g": 1,
+    "cz": [
+     [
+      "小事",
+      4
+     ],
+     [
+      "争论",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The two teams dispute the result of the match.",
+    "zh": "两队对比赛结果有争论。",
+    "g": 2,
+    "cz": [
+     [
+      "两队",
+      2
+     ],
+     [
+      "比赛",
+      8
+     ],
+     [
+      "争论",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My sister and I often dispute who should wash the dishes after dinner.",
+    "zh": "我和姐姐常为谁该饭后洗碗而争论。",
+    "g": 3,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "洗碗",
+      8
+     ],
+     [
+      "争论",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dissatisfy",
+  "zh": "使不满",
+  "syllables": [
+   "dis",
+   "sat",
+   "is",
+   "fy"
+  ],
+  "tones": [
+   2,
+   4,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Bad service dissatisfies guests.",
+    "zh": "差的服务让客人不满。",
+    "g": 1,
+    "cz": [
+     [
+      "服务",
+      1
+     ],
+     [
+      "客人",
+      3
+     ],
+     [
+      "不满",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The low score will dissatisfy our strict coach.",
+    "zh": "低分会让严格的教练不满。",
+    "g": 2,
+    "cz": [
+     [
+      "低分",
+      2
+     ],
+     [
+      "教练",
+      7
+     ],
+     [
+      "不满",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The cheap toy broke in one day, and it will dissatisfy many kids.",
+    "zh": "这个便宜的玩具一天就坏了，会让很多孩子不满。",
+    "g": 3,
+    "cz": [
+     [
+      "玩具",
+      2
+     ],
+     [
+      "孩子",
+      12
+     ],
+     [
+      "不满",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dissolve",
+  "zh": "溶解",
+  "syllables": [
+   "dis",
+   "solve"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Sugar will dissolve in hot tea.",
+    "zh": "糖会在热茶里溶解。",
+    "g": 1,
+    "cz": [
+     [
+      "糖",
+      0
+     ],
+     [
+      "热茶",
+      5
+     ],
+     [
+      "溶解",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Stir the juice powder until it dissolves fully.",
+    "zh": "搅拌果汁粉直到它完全溶解。",
+    "g": 2,
+    "cz": [
+     [
+      "搅拌",
+      0
+     ],
+     [
+      "果汁粉",
+      3
+     ],
+     [
+      "溶解",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The teacher showed us that salt dissolves faster in warm water than cold.",
+    "zh": "老师给我们演示了盐在温水里比在冷水里溶解得快。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "盐",
+      5
+     ],
+     [
+      "温水",
+      9
+     ],
+     [
+      "溶解",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "distinct",
+  "zh": "明显的",
+  "syllables": [
+   "dis",
+   "tinct"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The twins have distinct voices.",
+    "zh": "这对双胞胎声音明显不同。",
+    "g": 1,
+    "cz": [
+     [
+      "双胞胎",
+      1
+     ],
+     [
+      "声音",
+      4
+     ],
+     [
+      "明显",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "There is a distinct smell in the bakery.",
+    "zh": "面包房里有一股明显的香味。",
+    "g": 2,
+    "cz": [
+     [
+      "面包房",
+      7
+     ],
+     [
+      "明显的",
+      3
+     ],
+     [
+      "香味",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "From the hill top, we saw the distinct shape of the old castle.",
+    "zh": "从山顶上，我们看到了远处古堡清晰明显的轮廓。",
+    "g": 3,
+    "cz": [
+     [
+      "山顶",
+      2
+     ],
+     [
+      "古堡",
+      12
+     ],
+     [
+      "明显",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "distress",
+  "zh": "忧虑",
+  "syllables": [
+   "di",
+   "stress"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The loud thunder caused distress.",
+    "zh": "巨大的雷声引起忧虑。",
+    "g": 1,
+    "cz": [
+     [
+      "雷声",
+      2
+     ],
+     [
+      "忧虑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The lost puppy showed clear distress without its mother.",
+    "zh": "走丢的小狗离开妈妈后明显很忧虑。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      2
+     ],
+     [
+      "妈妈",
+      8
+     ],
+     [
+      "忧虑",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "When the boat stopped in the middle of the lake, the boy felt distress.",
+    "zh": "当小船在湖中央停下时，男孩心里很忧虑。",
+    "g": 3,
+    "cz": [
+     [
+      "小船",
+      2
+     ],
+     [
+      "男孩",
+      11
+     ],
+     [
+      "忧虑",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "distribution",
+  "zh": "分发",
+  "syllables": [
+   "dis",
+   "tri",
+   "bu",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The distribution of gifts started early.",
+    "zh": "礼物的分发开始得很早。",
+    "g": 1,
+    "cz": [
+     [
+      "礼物",
+      3
+     ],
+     [
+      "分发",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The distribution of new books made everyone happy.",
+    "zh": "新书的分发让大家都很开心。",
+    "g": 2,
+    "cz": [
+     [
+      "新书",
+      4
+     ],
+     [
+      "分发",
+      1
+     ],
+     [
+      "开心",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The distribution of hot lunch at school takes ten minutes because helpers work fast.",
+    "zh": "学校热午餐的分发只要十分钟，因为帮手们动作快。",
+    "g": 3,
+    "cz": [
+     [
+      "热午餐",
+      4
+     ],
+     [
+      "分发",
+      1
+     ],
+     [
+      "十分钟",
+      9
+     ]
+    ]
+   }
+  ]
+ }
+]

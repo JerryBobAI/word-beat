@@ -1,0 +1,2103 @@
+[
+ {
+  "word": "lessen",
+  "zh": "减少；减轻",
+  "syllables": [
+   "less",
+   "en"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Kind words can lessen pain.",
+    "zh": "善意的话能减轻痛苦。",
+    "g": 1,
+    "cz": [
+     [
+      "善意的话",
+      1
+     ],
+     [
+      "减轻",
+      3
+     ],
+     [
+      "痛苦",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Time will lessen the sadness after the storm.",
+    "zh": "时间会减轻风暴过后的悲伤。",
+    "g": 2,
+    "cz": [
+     [
+      "时间",
+      0
+     ],
+     [
+      "减轻",
+      2
+     ],
+     [
+      "风暴过后",
+      7
+     ],
+     [
+      "悲伤",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The doctor said that enough sleep can lessen the pain in your head.",
+    "zh": "医生说充足的睡眠能减轻你的头痛。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "充足的睡眠",
+      5
+     ],
+     [
+      "减轻",
+      7
+     ],
+     [
+      "头痛",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lest",
+  "zh": "以免；唯恐",
+  "syllables": [
+   "lest"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "conj",
+  "sents": [
+   {
+    "t": "Hold the rail lest you fall.",
+    "zh": "扶住栏杆，以免你摔倒。",
+    "g": 1,
+    "cz": [
+     [
+      "扶住",
+      0
+     ],
+     [
+      "栏杆",
+      2
+     ],
+     [
+      "以免",
+      3
+     ],
+     [
+      "摔倒",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She whispered lest the baby wake up.",
+    "zh": "她小声说话，以免吵醒宝宝。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "小声说话",
+      1
+     ],
+     [
+      "以免",
+      2
+     ],
+     [
+      "吵醒",
+      5
+     ],
+     [
+      "宝宝",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The boy ran quickly lest he miss the early bus to school.",
+    "zh": "男孩跑得很快，以免错过开往学校的早班车。",
+    "g": 3,
+    "cz": [
+     [
+      "男孩",
+      1
+     ],
+     [
+      "跑得很快",
+      3
+     ],
+     [
+      "以免",
+      4
+     ],
+     [
+      "错过",
+      6
+     ],
+     [
+      "早班车",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lever",
+  "zh": "杠杆；操纵杆",
+  "syllables": [
+   "le",
+   "ver"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Pull this lever to start.",
+    "zh": "拉这根杠杆来启动。",
+    "g": 1,
+    "cz": [
+     [
+      "拉",
+      0
+     ],
+     [
+      "杠杆",
+      2
+     ],
+     [
+      "启动",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad moved the big stone with a long lever.",
+    "zh": "爸爸用一根长杠杆移动了大石头。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "长杠杆",
+      8
+     ],
+     [
+      "移动",
+      1
+     ],
+     [
+      "大石头",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The driver pulled the lever, and the gate opened slowly in front of us.",
+    "zh": "司机拉动操纵杆，大门在我们面前缓缓打开了。",
+    "g": 3,
+    "cz": [
+     [
+      "司机",
+      1
+     ],
+     [
+      "拉动",
+      2
+     ],
+     [
+      "操纵杆",
+      4
+     ],
+     [
+      "大门",
+      7
+     ],
+     [
+      "缓缓打开",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "leverage",
+  "zh": "利用；影响力",
+  "syllables": [
+   "lev",
+   "er",
+   "age"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We can leverage our strengths.",
+    "zh": "我们可以利用自身优势。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "利用",
+      2
+     ],
+     [
+      "优势",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The team will leverage its experience to win.",
+    "zh": "这支队伍会利用经验来争取胜利。",
+    "g": 2,
+    "cz": [
+     [
+      "队伍",
+      1
+     ],
+     [
+      "利用",
+      3
+     ],
+     [
+      "经验",
+      5
+     ],
+     [
+      "胜利",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our class used everyone's ideas as leverage to make the project better and stronger.",
+    "zh": "我们班把大家的想法当作助力，让这个项目更好更强。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班",
+      1
+     ],
+     [
+      "想法",
+      4
+     ],
+     [
+      "助力",
+      6
+     ],
+     [
+      "项目",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "liable",
+  "zh": "易于；有责任的",
+  "syllables": [
+   "li",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He is liable to forget.",
+    "zh": "他容易忘事。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "容易",
+      2
+     ],
+     [
+      "忘事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Careless players are liable to lose the game.",
+    "zh": "粗心的球员容易输掉比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "粗心的球员",
+      1
+     ],
+     [
+      "容易",
+      3
+     ],
+     [
+      "输掉",
+      5
+     ],
+     [
+      "比赛",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "If you break the window, you are liable for the cost of the glass.",
+    "zh": "如果你打碎窗户，你就要承担换玻璃的费用。",
+    "g": 3,
+    "cz": [
+     [
+      "如果你",
+      0
+     ],
+     [
+      "打碎",
+      2
+     ],
+     [
+      "窗户",
+      4
+     ],
+     [
+      "承担",
+      7
+     ],
+     [
+      "费用",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "liar",
+  "zh": "说谎的人",
+  "syllables": [
+   "li",
+   "ar"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Tom is a big liar.",
+    "zh": "汤姆是个大骗子。",
+    "g": 1,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "是个",
+      1
+     ],
+     [
+      "大骗子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Nobody believes him because he is a liar.",
+    "zh": "没人相信他，因为他是个骗子。",
+    "g": 2,
+    "cz": [
+     [
+      "没人",
+      0
+     ],
+     [
+      "相信",
+      1
+     ],
+     [
+      "他",
+      2
+     ],
+     [
+      "因为",
+      3
+     ],
+     [
+      "骗子",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "People say a liar is not trusted even when he tells the truth.",
+    "zh": "人们说，说谎的人即使说了真话也没人信。",
+    "g": 3,
+    "cz": [
+     [
+      "人们",
+      0
+     ],
+     [
+      "说谎的人",
+      3
+     ],
+     [
+      "真话",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "liberal",
+  "zh": "慷慨的；开明的",
+  "syllables": [
+   "lib",
+   "er",
+   "al"
+  ],
+  "tones": [
+   3,
+   5,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My uncle is liberal and kind.",
+    "zh": "我的叔叔慷慨又善良。",
+    "g": 1,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "慷慨",
+      3
+     ],
+     [
+      "善良",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our liberal teacher lets us choose our own books.",
+    "zh": "我们开明的老师让我们自己选书。",
+    "g": 2,
+    "cz": [
+     [
+      "开明的",
+      1
+     ],
+     [
+      "老师",
+      2
+     ],
+     [
+      "选书",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The liberal man gave free books and warm meals to children in the town.",
+    "zh": "这位慷慨的男士给镇上的孩子们送书和热饭。",
+    "g": 3,
+    "cz": [
+     [
+      "慷慨的",
+      1
+     ],
+     [
+      "男士",
+      2
+     ],
+     [
+      "镇上",
+      13
+     ],
+     [
+      "孩子们",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "licence",
+  "zh": "执照；许可证",
+  "syllables": [
+   "li",
+   "cence"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad lost his driving licence.",
+    "zh": "爸爸丢了驾驶执照。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "丢了",
+      1
+     ],
+     [
+      "驾驶执照",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "You need a licence to fish here.",
+    "zh": "在这里钓鱼需要执照。",
+    "g": 2,
+    "cz": [
+     [
+      "在这里",
+      6
+     ],
+     [
+      "钓鱼",
+      5
+     ],
+     [
+      "执照",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My uncle got a new licence after he passed the driving test last week.",
+    "zh": "我叔叔上周通过驾驶考试后拿到了新执照。",
+    "g": 3,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "驾驶考试",
+      11
+     ],
+     [
+      "新执照",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lieutenant",
+  "zh": "中尉；副官",
+  "syllables": [
+   "lieu",
+   "ten",
+   "ant"
+  ],
+  "tones": [
+   5,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The lieutenant leads the soldiers.",
+    "zh": "中尉带领着士兵们。",
+    "g": 1,
+    "cz": [
+     [
+      "中尉",
+      1
+     ],
+     [
+      "带领",
+      2
+     ],
+     [
+      "士兵们",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A young lieutenant gave the team clear orders.",
+    "zh": "一位年轻的中尉给队伍下了清晰的命令。",
+    "g": 2,
+    "cz": [
+     [
+      "年轻的",
+      1
+     ],
+     [
+      "中尉",
+      2
+     ],
+     [
+      "队伍",
+      5
+     ],
+     [
+      "命令",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the brave lieutenant carried the hurt captain to the camp.",
+    "zh": "在故事里，勇敢的中尉把受伤的上尉背回了营地。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "勇敢的",
+      4
+     ],
+     [
+      "中尉",
+      5
+     ],
+     [
+      "上尉",
+      9
+     ],
+     [
+      "营地",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lighten",
+  "zh": "减轻；照亮",
+  "syllables": [
+   "light",
+   "en"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Colors can lighten a room.",
+    "zh": "颜色能让房间变亮。",
+    "g": 1,
+    "cz": [
+     [
+      "颜色",
+      0
+     ],
+     [
+      "房间",
+      4
+     ],
+     [
+      "变亮",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The morning sun will lighten the whole sky.",
+    "zh": "朝阳会照亮整个天空。",
+    "g": 2,
+    "cz": [
+     [
+      "朝阳",
+      2
+     ],
+     [
+      "照亮",
+      4
+     ],
+     [
+      "天空",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Mom played a fun game with me to lighten the stress before my test.",
+    "zh": "考前妈妈和我玩了个有趣的游戏来减轻压力。",
+    "g": 3,
+    "cz": [
+     [
+      "考前",
+      11
+     ],
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "游戏",
+      4
+     ],
+     [
+      "减轻",
+      8
+     ],
+     [
+      "压力",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lightly",
+  "zh": "轻轻地",
+  "syllables": [
+   "light",
+   "ly"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Snow fell lightly all night.",
+    "zh": "雪整夜轻轻地下着。",
+    "g": 1,
+    "cz": [
+     [
+      "雪",
+      0
+     ],
+     [
+      "整夜",
+      4
+     ],
+     [
+      "轻轻地",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "She tapped my shoulder lightly and smiled.",
+    "zh": "她轻轻拍了拍我的肩膀，笑了。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "轻轻",
+      4
+     ],
+     [
+      "肩膀",
+      3
+     ],
+     [
+      "笑了",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The wind moved the leaves lightly, and the whole garden sounded like soft music.",
+    "zh": "风轻轻吹动树叶，整个花园听起来像轻柔的音乐。",
+    "g": 3,
+    "cz": [
+     [
+      "风",
+      1
+     ],
+     [
+      "轻轻",
+      5
+     ],
+     [
+      "树叶",
+      4
+     ],
+     [
+      "花园",
+      9
+     ],
+     [
+      "音乐",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "likelihood",
+  "zh": "可能性",
+  "syllables": [
+   "like",
+   "li",
+   "hood"
+  ],
+  "tones": [
+   2,
+   5,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "There is little likelihood of rain.",
+    "zh": "下雨的可能性很小。",
+    "g": 1,
+    "cz": [
+     [
+      "下雨的",
+      5
+     ],
+     [
+      "可能性",
+      3
+     ],
+     [
+      "很小",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Practice raises the likelihood that you will win.",
+    "zh": "练习能提高你获胜的可能性。",
+    "g": 2,
+    "cz": [
+     [
+      "练习",
+      0
+     ],
+     [
+      "提高",
+      1
+     ],
+     [
+      "获胜",
+      7
+     ],
+     [
+      "可能性",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Eating breakfast every day increases the likelihood of doing well at school, doctors say.",
+    "zh": "医生说，每天吃早餐能提高在学校表现好的可能性。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      12
+     ],
+     [
+      "每天",
+      2
+     ],
+     [
+      "早餐",
+      1
+     ],
+     [
+      "提高",
+      4
+     ],
+     [
+      "学校",
+      11
+     ],
+     [
+      "可能性",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "likewise",
+  "zh": "同样地；也",
+  "syllables": [
+   "like",
+   "wise"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "She waved, and I did likewise.",
+    "zh": "她挥手，我也同样挥手。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "挥手",
+      1
+     ],
+     [
+      "同样",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad eats vegetables every day, and I do likewise.",
+    "zh": "爸爸每天吃蔬菜，我也同样吃。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "每天",
+      3
+     ],
+     [
+      "蔬菜",
+      2
+     ],
+     [
+      "同样",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The teacher greets us kindly, and we welcome new students likewise every morning.",
+    "zh": "老师亲切地迎接我们，我们每天早上也同样欢迎新同学。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "迎接",
+      2
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "每天早上",
+      11
+     ],
+     [
+      "同样",
+      10
+     ],
+     [
+      "欢迎",
+      7
+     ],
+     [
+      "新同学",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "limb",
+  "zh": "肢；大树枝",
+  "syllables": [
+   "limb"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "An octopus has eight limbs.",
+    "zh": "章鱼有八条肢。",
+    "g": 1,
+    "cz": [
+     [
+      "章鱼",
+      1
+     ],
+     [
+      "有",
+      2
+     ],
+     [
+      "八条肢",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The monkey hurt one limb when it jumped.",
+    "zh": "猴子跳跃时伤了一条腿。",
+    "g": 2,
+    "cz": [
+     [
+      "猴子",
+      1
+     ],
+     [
+      "跳跃时",
+      7
+     ],
+     [
+      "伤了",
+      2
+     ],
+     [
+      "腿",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Doctors try to save an arm or leg when a limb is badly hurt.",
+    "zh": "当肢体伤得很重时，医生会尽力保住手臂或腿。",
+    "g": 3,
+    "cz": [
+     [
+      "肢体",
+      10
+     ],
+     [
+      "医生",
+      0
+     ],
+     [
+      "尽力",
+      1
+     ],
+     [
+      "手臂",
+      5
+     ],
+     [
+      "腿",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lime",
+  "zh": "酸橙；石灰",
+  "syllables": [
+   "lime"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This drink tastes of lime.",
+    "zh": "这杯饮料有酸橙味。",
+    "g": 1,
+    "cz": [
+     [
+      "饮料",
+      1
+     ],
+     [
+      "酸橙味",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa put white lime on the garden soil.",
+    "zh": "爷爷把白色石灰撒在园土上。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "白色",
+      2
+     ],
+     [
+      "石灰",
+      3
+     ],
+     [
+      "园土",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Mom added some lime juice to our cold water on the hot day.",
+    "zh": "炎热的天气里，妈妈在我们的凉水里加了一些酸橙汁。",
+    "g": 3,
+    "cz": [
+     [
+      "炎热",
+      11
+     ],
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "凉水",
+      8
+     ],
+     [
+      "酸橙汁",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "limitation",
+  "zh": "限制；局限",
+  "syllables": [
+   "lim",
+   "i",
+   "ta",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Every plan has a limitation.",
+    "zh": "每个计划都有局限。",
+    "g": 1,
+    "cz": [
+     [
+      "每个",
+      0
+     ],
+     [
+      "计划",
+      1
+     ],
+     [
+      "局限",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Knowing your limitation helps you choose a better way.",
+    "zh": "知道自己的局限能帮你选更好的路。",
+    "g": 2,
+    "cz": [
+     [
+      "知道",
+      0
+     ],
+     [
+      "局限",
+      2
+     ],
+     [
+      "选",
+      5
+     ],
+     [
+      "更好的路",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The small robot could not climb stairs because of a limitation in its design.",
+    "zh": "由于设计上有一个局限，这个小机器人不会爬楼梯。",
+    "g": 3,
+    "cz": [
+     [
+      "由于",
+      7
+     ],
+     [
+      "设计",
+      13
+     ],
+     [
+      "局限",
+      10
+     ],
+     [
+      "小机器人",
+      2
+     ],
+     [
+      "爬楼梯",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "limited",
+  "zh": "有限的",
+  "syllables": [
+   "lim",
+   "it",
+   "ed"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Our time here is limited.",
+    "zh": "我们在这里的时间有限。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "时间",
+      1
+     ],
+     [
+      "有限",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The parking lot has limited space for big buses.",
+    "zh": "停车场给大巴士的空间有限。",
+    "g": 2,
+    "cz": [
+     [
+      "停车场",
+      1
+     ],
+     [
+      "大巴士",
+      8
+     ],
+     [
+      "空间",
+      5
+     ],
+     [
+      "有限",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The museum has limited tickets, so our family booked online two days early.",
+    "zh": "博物馆门票有限，所以我们家提前两天在网上订了票。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "门票",
+      4
+     ],
+     [
+      "有限",
+      3
+     ],
+     [
+      "我们家",
+      6
+     ],
+     [
+      "提前两天",
+      11
+     ],
+     [
+      "订了票",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "linen",
+  "zh": "亚麻布；亚麻制品",
+  "syllables": [
+   "lin",
+   "en"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandma sews with soft linen.",
+    "zh": "奶奶用柔软的亚麻布缝纫。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "柔软的",
+      3
+     ],
+     [
+      "亚麻布",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The hotel changed all the linen in our room.",
+    "zh": "酒店更换了我们房间里的所有亚麻制品。",
+    "g": 2,
+    "cz": [
+     [
+      "酒店",
+      1
+     ],
+     [
+      "更换",
+      2
+     ],
+     [
+      "房间",
+      8
+     ],
+     [
+      "亚麻制品",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In art class we learned that linen comes from a plant with blue flowers.",
+    "zh": "美术课上我们了解到，亚麻布来自一种开蓝花的植物。",
+    "g": 3,
+    "cz": [
+     [
+      "美术课",
+      2
+     ],
+     [
+      "了解到",
+      4
+     ],
+     [
+      "亚麻布",
+      6
+     ],
+     [
+      "蓝花",
+      12
+     ],
+     [
+      "植物",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "liner",
+  "zh": "大客轮；衬里",
+  "syllables": [
+   "lin",
+   "er"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The big liner sails to Japan.",
+    "zh": "这艘大客轮开往日本。",
+    "g": 1,
+    "cz": [
+     [
+      "大客轮",
+      2
+     ],
+     [
+      "开往",
+      3
+     ],
+     [
+      "日本",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A huge ocean liner carries two thousand visitors.",
+    "zh": "一艘巨大的远洋客轮载着两千名游客。",
+    "g": 2,
+    "cz": [
+     [
+      "巨大",
+      1
+     ],
+     [
+      "远洋客轮",
+      3
+     ],
+     [
+      "游客",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The children waved from the deck as the great liner left the port.",
+    "zh": "大客轮离开港口时，孩子们在甲板上挥手。",
+    "g": 3,
+    "cz": [
+     [
+      "大客轮",
+      9
+     ],
+     [
+      "离开",
+      10
+     ],
+     [
+      "港口",
+      12
+     ],
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "挥手",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "liquor",
+  "zh": "烈性酒",
+  "syllables": [
+   "liq",
+   "uor"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This shop does not sell liquor.",
+    "zh": "这家店不卖酒。",
+    "g": 1,
+    "cz": [
+     [
+      "这家店",
+      1
+     ],
+     [
+      "不卖",
+      2
+     ],
+     [
+      "酒",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Adults only can buy liquor in that store.",
+    "zh": "只有成年人才能在那家店买酒。",
+    "g": 2,
+    "cz": [
+     [
+      "成年人",
+      0
+     ],
+     [
+      "那家店",
+      7
+     ],
+     [
+      "买",
+      3
+     ],
+     [
+      "酒",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad says liquor is a strong drink, and children must never taste it.",
+    "zh": "爸爸说烈酒是劲儿很大的饮料，孩子绝对不能碰。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "烈酒",
+      2
+     ],
+     [
+      "饮料",
+      6
+     ],
+     [
+      "孩子",
+      8
+     ],
+     [
+      "不能",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "listener",
+  "zh": "倾听者；听者",
+  "syllables": [
+   "lis",
+   "ten",
+   "er"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Be a good listener first.",
+    "zh": "先做个好的倾听者。",
+    "g": 1,
+    "cz": [
+     [
+      "先",
+      4
+     ],
+     [
+      "好的",
+      2
+     ],
+     [
+      "倾听者",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A kind listener makes the speaker feel safe.",
+    "zh": "善良的倾听者让说话的人感到安心。",
+    "g": 2,
+    "cz": [
+     [
+      "善良的",
+      1
+     ],
+     [
+      "倾听者",
+      2
+     ],
+     [
+      "说话的人",
+      5
+     ],
+     [
+      "安心",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My best friend is a great listener, so I share my worries with her.",
+    "zh": "我最好的朋友是个很好的倾听者，所以我总把烦恼说给她听。",
+    "g": 3,
+    "cz": [
+     [
+      "朋友",
+      2
+     ],
+     [
+      "倾听者",
+      6
+     ],
+     [
+      "烦恼",
+      11
+     ],
+     [
+      "说给她听",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "liter",
+  "zh": "升；容量单位",
+  "syllables": [
+   "li",
+   "ter"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This bottle holds one liter.",
+    "zh": "这个瓶子装一升。",
+    "g": 1,
+    "cz": [
+     [
+      "这个瓶子",
+      1
+     ],
+     [
+      "装",
+      2
+     ],
+     [
+      "一升",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom bought a two liter bottle of milk.",
+    "zh": "妈妈买了一瓶两升的牛奶。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "两升",
+      4
+     ],
+     [
+      "牛奶",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The recipe says we need half a liter of water for the soup.",
+    "zh": "食谱上说，做汤需要半升水。",
+    "g": 3,
+    "cz": [
+     [
+      "食谱",
+      1
+     ],
+     [
+      "做汤",
+      12
+     ],
+     [
+      "半升",
+      7
+     ],
+     [
+      "水",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "liver",
+  "zh": "肝脏",
+  "syllables": [
+   "liv",
+   "er"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The liver cleans our blood.",
+    "zh": "肝脏能清洁我们的血液。",
+    "g": 1,
+    "cz": [
+     [
+      "肝脏",
+      1
+     ],
+     [
+      "清洁",
+      2
+     ],
+     [
+      "血液",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Eating too much sugar is bad for the liver.",
+    "zh": "吃太多糖对肝脏不好。",
+    "g": 2,
+    "cz": [
+     [
+      "吃太多糖",
+      0
+     ],
+     [
+      "肝脏",
+      8
+     ],
+     [
+      "不好",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The doctor told Grandpa that fresh vegetables help keep his liver healthy.",
+    "zh": "医生告诉爷爷，新鲜蔬菜有助于保持他的肝脏健康。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "爷爷",
+      3
+     ],
+     [
+      "新鲜蔬菜",
+      6
+     ],
+     [
+      "肝脏",
+      10
+     ],
+     [
+      "健康",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "livestock",
+  "zh": "牲畜；家畜",
+  "syllables": [
+   "live",
+   "stock"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Uncle Wang raises livestock there.",
+    "zh": "王叔叔在那里养牲畜。",
+    "g": 1,
+    "cz": [
+     [
+      "王叔叔",
+      0
+     ],
+     [
+      "养",
+      2
+     ],
+     [
+      "牲畜",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Cows, sheep, and pigs are common livestock on farms.",
+    "zh": "牛、羊和猪是农场常见的家畜。",
+    "g": 2,
+    "cz": [
+     [
+      "牛",
+      0
+     ],
+     [
+      "羊",
+      1
+     ],
+     [
+      "猪",
+      3
+     ],
+     [
+      "农场",
+      8
+     ],
+     [
+      "家畜",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "During the flood, the farmer moved his livestock to higher ground for safety.",
+    "zh": "洪水期间，农民把牲畜转移到地势较高的地方以确保安全。",
+    "g": 3,
+    "cz": [
+     [
+      "洪水",
+      2
+     ],
+     [
+      "农民",
+      4
+     ],
+     [
+      "牲畜",
+      7
+     ],
+     [
+      "安全",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "locate",
+  "zh": "找到；位于",
+  "syllables": [
+   "lo",
+   "cate"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Can you locate the library?",
+    "zh": "你能找到图书馆的位置吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "找到",
+      2
+     ],
+     [
+      "图书馆",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The map app can quickly locate your school.",
+    "zh": "地图应用能快速定位你的学校。",
+    "g": 2,
+    "cz": [
+     [
+      "地图应用",
+      2
+     ],
+     [
+      "快速",
+      4
+     ],
+     [
+      "定位",
+      5
+     ],
+     [
+      "学校",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "With his new glasses, Grandpa could finally locate the small print in the newspaper.",
+    "zh": "戴上新眼镜后，爷爷终于能找到报纸上的小字了。",
+    "g": 3,
+    "cz": [
+     [
+      "新眼镜",
+      3
+     ],
+     [
+      "爷爷",
+      4
+     ],
+     [
+      "终于",
+      6
+     ],
+     [
+      "找到",
+      7
+     ],
+     [
+      "报纸",
+      13
+     ],
+     [
+      "小字",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]

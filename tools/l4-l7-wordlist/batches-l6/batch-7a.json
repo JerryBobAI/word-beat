@@ -1,0 +1,1971 @@
+[
+ {
+  "word": "economic",
+  "zh": "经济的",
+  "syllables": [
+   "e",
+   "co",
+   "nom",
+   "ic"
+  ],
+  "tones": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The country has economic problems.",
+    "zh": "这个国家有经济问题。",
+    "g": 1,
+    "cz": [
+     [
+      "国家",
+      1
+     ],
+     [
+      "经济",
+      3
+     ],
+     [
+      "问题",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Economic growth makes life better for families.",
+    "zh": "经济增长让家庭生活变得更好。",
+    "g": 2,
+    "cz": [
+     [
+      "经济",
+      0
+     ],
+     [
+      "增长",
+      1
+     ],
+     [
+      "家庭",
+      6
+     ],
+     [
+      "更好",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My uncle studies economic news every day because he works in a big bank.",
+    "zh": "我叔叔每天研究经济新闻，因为他在一家大银行工作。",
+    "g": 3,
+    "cz": [
+     [
+      "我叔叔",
+      1
+     ],
+     [
+      "每天",
+      6
+     ],
+     [
+      "经济新闻",
+      3
+     ],
+     [
+      "银行",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "economical",
+  "zh": "省钱的",
+  "syllables": [
+   "e",
+   "co",
+   "nom",
+   "i",
+   "cal"
+  ],
+  "tones": [
+   1,
+   3,
+   4,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This small car is economical.",
+    "zh": "这辆小车很省钱。",
+    "g": 1,
+    "cz": [
+     [
+      "小车",
+      2
+     ],
+     [
+      "省钱",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Riding a bike is more economical than driving.",
+    "zh": "骑自行车比开车更省钱。",
+    "g": 2,
+    "cz": [
+     [
+      "骑自行车",
+      0
+     ],
+     [
+      "开车",
+      7
+     ],
+     [
+      "更省钱",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma says cooking at home is more economical than eating out at restaurants.",
+    "zh": "奶奶说在家做饭比去餐馆吃饭更省钱。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "在家做饭",
+      2
+     ],
+     [
+      "餐馆",
+      12
+     ],
+     [
+      "更省钱",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "economics",
+  "zh": "经济学",
+  "syllables": [
+   "e",
+   "co",
+   "nom",
+   "ics"
+  ],
+  "tones": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We study economics at school.",
+    "zh": "我们在学校学经济学。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "学校",
+      4
+     ],
+     [
+      "学",
+      1
+     ],
+     [
+      "经济学",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My cousin learns economics and likes it a lot.",
+    "zh": "我表哥学经济学，而且非常喜欢它。",
+    "g": 2,
+    "cz": [
+     [
+      "我表哥",
+      1
+     ],
+     [
+      "经济学",
+      3
+     ],
+     [
+      "喜欢",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The teacher says economics helps us understand how people buy and sell things.",
+    "zh": "老师说经济学帮助我们理解人们如何买卖东西。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "经济学",
+      3
+     ],
+     [
+      "人们",
+      8
+     ],
+     [
+      "买卖",
+      11
+     ],
+     [
+      "东西",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "editorial",
+  "zh": "社论",
+  "syllables": [
+   "ed",
+   "i",
+   "to",
+   "ri",
+   "al"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad reads the editorial first.",
+    "zh": "爸爸先读社论。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "读",
+      1
+     ],
+     [
+      "社论",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The newspaper printed a long editorial about the park.",
+    "zh": "报纸刊登了一篇关于公园的长篇社论。",
+    "g": 2,
+    "cz": [
+     [
+      "报纸",
+      1
+     ],
+     [
+      "公园",
+      8
+     ],
+     [
+      "长篇",
+      4
+     ],
+     [
+      "社论",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The editor wrote a strong editorial asking the city to build a new library.",
+    "zh": "编辑写了一篇言辞有力的社论，呼吁市里建一座新图书馆。",
+    "g": 3,
+    "cz": [
+     [
+      "编辑",
+      1
+     ],
+     [
+      "社论",
+      5
+     ],
+     [
+      "市里",
+      8
+     ],
+     [
+      "新图书馆",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "effective",
+  "zh": "有效的",
+  "syllables": [
+   "ef",
+   "fec",
+   "tive"
+  ],
+  "tones": [
+   1,
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This medicine is very effective.",
+    "zh": "这种药非常有效。",
+    "g": 1,
+    "cz": [
+     [
+      "药",
+      1
+     ],
+     [
+      "非常",
+      3
+     ],
+     [
+      "有效",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Washing hands is an effective way to stay healthy.",
+    "zh": "洗手是保持健康的有效方法。",
+    "g": 2,
+    "cz": [
+     [
+      "洗手",
+      0
+     ],
+     [
+      "有效",
+      4
+     ],
+     [
+      "方法",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The doctor gave Grandpa some effective medicine, and now he feels much better.",
+    "zh": "医生给爷爷开了有效的药，现在他感觉好多了。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "爷爷",
+      3
+     ],
+     [
+      "有效",
+      5
+     ],
+     [
+      "药",
+      6
+     ],
+     [
+      "好多了",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "efficiency",
+  "zh": "效率",
+  "syllables": [
+   "ef",
+   "fi",
+   "cien",
+   "cy"
+  ],
+  "tones": [
+   1,
+   2,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Machines improve our work efficiency.",
+    "zh": "机器提高我们的工作效率。",
+    "g": 1,
+    "cz": [
+     [
+      "机器",
+      0
+     ],
+     [
+      "提高",
+      1
+     ],
+     [
+      "效率",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The new train runs with great speed and efficiency.",
+    "zh": "新火车跑得又快效率又高。",
+    "g": 2,
+    "cz": [
+     [
+      "新火车",
+      2
+     ],
+     [
+      "效率",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Good planning can improve efficiency when we clean the classroom together.",
+    "zh": "大家一起打扫教室时，好的计划能提高效率。",
+    "g": 3,
+    "cz": [
+     [
+      "打扫",
+      7
+     ],
+     [
+      "教室",
+      9
+     ],
+     [
+      "计划",
+      1
+     ],
+     [
+      "效率",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elaborate",
+  "zh": "精美的",
+  "syllables": [
+   "e",
+   "lab",
+   "o",
+   "rate"
+  ],
+  "tones": [
+   1,
+   4,
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She wore an elaborate dress.",
+    "zh": "她穿了一条精美的裙子。",
+    "g": 1,
+    "cz": [
+     [
+      "穿了",
+      1
+     ],
+     [
+      "精美的",
+      3
+     ],
+     [
+      "裙子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The palace has elaborate gold patterns on every door.",
+    "zh": "宫殿的每扇门上都有精美的金色图案。",
+    "g": 2,
+    "cz": [
+     [
+      "宫殿",
+      1
+     ],
+     [
+      "门",
+      8
+     ],
+     [
+      "精美的",
+      3
+     ],
+     [
+      "金色图案",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My aunt spent a whole month making this elaborate kite from paper and bamboo.",
+    "zh": "姑姑花了一整个月，用纸和竹子做这只精美的风筝。",
+    "g": 3,
+    "cz": [
+     [
+      "姑姑",
+      1
+     ],
+     [
+      "一整个月",
+      5
+     ],
+     [
+      "纸",
+      11
+     ],
+     [
+      "竹子",
+      13
+     ],
+     [
+      "精美的",
+      8
+     ],
+     [
+      "风筝",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elastic",
+  "zh": "有弹性的",
+  "syllables": [
+   "e",
+   "las",
+   "tic"
+  ],
+  "tones": [
+   1,
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The elastic band stretches far.",
+    "zh": "这根橡皮筋能拉得很长。",
+    "g": 1,
+    "cz": [
+     [
+      "橡皮筋",
+      1
+     ],
+     [
+      "拉",
+      3
+     ],
+     [
+      "长",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The elastic rope pulls the toy back to me.",
+    "zh": "有弹性的绳子把玩具弹回我身边。",
+    "g": 2,
+    "cz": [
+     [
+      "有弹性的",
+      1
+     ],
+     [
+      "绳子",
+      2
+     ],
+     [
+      "玩具",
+      5
+     ],
+     [
+      "弹回",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Elastic strings on this toy drum make a funny sound when she hits them.",
+    "zh": "她敲这面玩具鼓时，有弹性的鼓绳会发出滑稽的声音。",
+    "g": 3,
+    "cz": [
+     [
+      "敲",
+      12
+     ],
+     [
+      "玩具鼓",
+      5
+     ],
+     [
+      "有弹性的",
+      0
+     ],
+     [
+      "声音",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elbow",
+  "zh": "手肘",
+  "syllables": [
+   "el",
+   "bow"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My elbow hurts a little.",
+    "zh": "我的手肘有点疼。",
+    "g": 1,
+    "cz": [
+     [
+      "手肘",
+      1
+     ],
+     [
+      "疼",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Bend your elbow and lift the box up.",
+    "zh": "弯曲你的手肘，把箱子抬起来。",
+    "g": 2,
+    "cz": [
+     [
+      "弯曲",
+      0
+     ],
+     [
+      "手肘",
+      2
+     ],
+     [
+      "箱子",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "He rested his elbow on the desk and watched the rain outside.",
+    "zh": "他把手肘撑在桌子上，看外面的雨。",
+    "g": 3,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "手肘",
+      3
+     ],
+     [
+      "桌子",
+      6
+     ],
+     [
+      "外面的雨",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elderly",
+  "zh": "年老的",
+  "syllables": [
+   "el",
+   "der",
+   "ly"
+  ],
+  "tones": [
+   1,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "An elderly man walks slowly.",
+    "zh": "一位年老的男人走得很慢。",
+    "g": 1,
+    "cz": [
+     [
+      "年老的男人",
+      1
+     ],
+     [
+      "走",
+      3
+     ],
+     [
+      "慢",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Give your seat to elderly people on the bus.",
+    "zh": "在公交车上把座位让给年老的人。",
+    "g": 2,
+    "cz": [
+     [
+      "座位",
+      2
+     ],
+     [
+      "让给",
+      0
+     ],
+     [
+      "年老的人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our class visits elderly neighbors every week and helps them carry heavy bags.",
+    "zh": "我们班每周去看望年老的邻居，帮他们提重物。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班",
+      1
+     ],
+     [
+      "看望",
+      2
+     ],
+     [
+      "年老的邻居",
+      3
+     ],
+     [
+      "提",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "election",
+  "zh": "选举",
+  "syllables": [
+   "e",
+   "lec",
+   "tion"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The class election starts today.",
+    "zh": "班级选举今天开始。",
+    "g": 1,
+    "cz": [
+     [
+      "班级选举",
+      2
+     ],
+     [
+      "开始",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Everyone voted quietly during the election for our monitor.",
+    "zh": "班长选举时大家安静地投票。",
+    "g": 2,
+    "cz": [
+     [
+      "选举",
+      5
+     ],
+     [
+      "投票",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "In the school election, students pick the best poster for the reading corner.",
+    "zh": "在学校选举中，学生们挑选图书角最好的海报。",
+    "g": 3,
+    "cz": [
+     [
+      "学校选举",
+      3
+     ],
+     [
+      "学生们",
+      4
+     ],
+     [
+      "挑选",
+      5
+     ],
+     [
+      "海报",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "electron",
+  "zh": "电子",
+  "syllables": [
+   "e",
+   "lec",
+   "tron"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "An electron is very tiny.",
+    "zh": "电子非常非常小。",
+    "g": 1,
+    "cz": [
+     [
+      "电子",
+      1
+     ],
+     [
+      "小",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Electrons move around the center of every atom.",
+    "zh": "电子绕着每个原子的中心运动。",
+    "g": 2,
+    "cz": [
+     [
+      "电子",
+      0
+     ],
+     [
+      "原子",
+      7
+     ],
+     [
+      "中心",
+      4
+     ],
+     [
+      "运动",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The teacher drew tiny electrons jumping around an atom like bees around a flower.",
+    "zh": "老师画了小小的电子，像蜜蜂绕着花朵一样绕着原子跳。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "电子",
+      4
+     ],
+     [
+      "蜜蜂",
+      10
+     ],
+     [
+      "原子",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "electronics",
+  "zh": "电子产品",
+  "syllables": [
+   "e",
+   "lec",
+   "tron",
+   "ics"
+  ],
+  "tones": [
+   1,
+   3,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This shop sells cool electronics.",
+    "zh": "这家店卖很酷的电子产品。",
+    "g": 1,
+    "cz": [
+     [
+      "店",
+      1
+     ],
+     [
+      "卖",
+      2
+     ],
+     [
+      "电子产品",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My father fixes broken electronics at his small shop.",
+    "zh": "我爸爸在他的小店里修理坏的电子产品。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      1
+     ],
+     [
+      "小店",
+      8
+     ],
+     [
+      "修理",
+      2
+     ],
+     [
+      "电子产品",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Old electronics should not be thrown away because some parts can be used again.",
+    "zh": "旧电子产品不应该扔掉，因为有些零件还能再用。",
+    "g": 3,
+    "cz": [
+     [
+      "旧",
+      0
+     ],
+     [
+      "电子产品",
+      1
+     ],
+     [
+      "零件",
+      9
+     ],
+     [
+      "再用",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "element",
+  "zh": "元素",
+  "syllables": [
+   "el",
+   "e",
+   "ment"
+  ],
+  "tones": [
+   1,
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Gold is a precious element.",
+    "zh": "金子是一种珍贵的元素。",
+    "g": 1,
+    "cz": [
+     [
+      "金子",
+      0
+     ],
+     [
+      "元素",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Water is made from two different elements.",
+    "zh": "水由两种不同的元素组成。",
+    "g": 2,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "两种",
+      4
+     ],
+     [
+      "元素",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The science poster shows each element with its name and a small picture.",
+    "zh": "科学海报展示了每个元素的名字和一张小图。",
+    "g": 3,
+    "cz": [
+     [
+      "科学海报",
+      2
+     ],
+     [
+      "元素",
+      5
+     ],
+     [
+      "名字",
+      8
+     ],
+     [
+      "小图",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elementary",
+  "zh": "初级的",
+  "syllables": [
+   "el",
+   "e",
+   "men",
+   "ta",
+   "ry"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   1,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She teaches at an elementary school.",
+    "zh": "她在一所小学教书。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "小学",
+      4
+     ],
+     [
+      "教书",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "This book teaches elementary math with fun games.",
+    "zh": "这本书用有趣的游戏教初级数学。",
+    "g": 2,
+    "cz": [
+     [
+      "这本书",
+      1
+     ],
+     [
+      "教",
+      2
+     ],
+     [
+      "初级数学",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Students in elementary grades read easy stories first, then try longer books.",
+    "zh": "低年级的学生先读简单的故事，再试着读更长的书。",
+    "g": 3,
+    "cz": [
+     [
+      "低年级",
+      2
+     ],
+     [
+      "学生",
+      0
+     ],
+     [
+      "简单的故事",
+      6
+     ],
+     [
+      "更长的书",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elevator",
+  "zh": "电梯",
+  "syllables": [
+   "el",
+   "e",
+   "va",
+   "tor"
+  ],
+  "tones": [
+   1,
+   1,
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We take the elevator upstairs.",
+    "zh": "我们乘电梯上楼。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "乘电梯",
+      3
+     ],
+     [
+      "上楼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old elevator moves slowly to the top floor.",
+    "zh": "旧电梯慢慢地升到顶楼。",
+    "g": 2,
+    "cz": [
+     [
+      "电梯",
+      2
+     ],
+     [
+      "升到",
+      3
+     ],
+     [
+      "顶楼",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "When the elevator stopped between floors, a kind worker helped us get out safely.",
+    "zh": "电梯停在楼层之间时，一位好心的工人帮我们安全地出来了。",
+    "g": 3,
+    "cz": [
+     [
+      "电梯",
+      2
+     ],
+     [
+      "工人",
+      8
+     ],
+     [
+      "帮我们",
+      9
+     ],
+     [
+      "安全地",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "eliminate",
+  "zh": "消除",
+  "syllables": [
+   "e",
+   "lim",
+   "i",
+   "nate"
+  ],
+  "tones": [
+   1,
+   4,
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Soap can eliminate most germs.",
+    "zh": "肥皂能消除大部分细菌。",
+    "g": 1,
+    "cz": [
+     [
+      "肥皂",
+      0
+     ],
+     [
+      "消除",
+      2
+     ],
+     [
+      "细菌",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We must eliminate small mistakes before the test.",
+    "zh": "考试前我们必须消除小错误。",
+    "g": 2,
+    "cz": [
+     [
+      "考试前",
+      7
+     ],
+     [
+      "消除",
+      2
+     ],
+     [
+      "小错误",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The team trained hard to eliminate the errors that cost them the last game.",
+    "zh": "球队努力训练，消除让他们输掉上一场比赛的那些失误。",
+    "g": 3,
+    "cz": [
+     [
+      "球队",
+      1
+     ],
+     [
+      "训练",
+      2
+     ],
+     [
+      "消除",
+      5
+     ],
+     [
+      "失误",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elimination",
+  "zh": "淘汰",
+  "syllables": [
+   "e",
+   "lim",
+   "i",
+   "na",
+   "tion"
+  ],
+  "tones": [
+   1,
+   4,
+   1,
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Two teams face elimination today.",
+    "zh": "两支球队今天面临淘汰。",
+    "g": 1,
+    "cz": [
+     [
+      "两支球队",
+      1
+     ],
+     [
+      "淘汰",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The weaker team left after the elimination round.",
+    "zh": "淘汰赛结束后较弱的球队离开了。",
+    "g": 2,
+    "cz": [
+     [
+      "淘汰赛",
+      6
+     ],
+     [
+      "结束后",
+      4
+     ],
+     [
+      "球队",
+      2
+     ],
+     [
+      "离开",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In this singing contest, elimination happens every week until only three singers remain.",
+    "zh": "在这场歌唱比赛中，每周都有淘汰，直到只剩三名歌手。",
+    "g": 3,
+    "cz": [
+     [
+      "歌唱比赛",
+      3
+     ],
+     [
+      "淘汰",
+      4
+     ],
+     [
+      "三名歌手",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "elsewhere",
+  "zh": "在别处",
+  "syllables": [
+   "else",
+   "where"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The cat sleeps elsewhere now.",
+    "zh": "这只猫现在睡在别处。",
+    "g": 1,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "睡",
+      2
+     ],
+     [
+      "别处",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "If this seat is taken, we can sit elsewhere.",
+    "zh": "如果这个座位有人，我们可以坐别处。",
+    "g": 2,
+    "cz": [
+     [
+      "座位",
+      2
+     ],
+     [
+      "坐",
+      7
+     ],
+     [
+      "别处",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The birds fly elsewhere in winter and return to the same forest in spring.",
+    "zh": "冬天鸟儿飞往别处，春天又回到同一片森林。",
+    "g": 3,
+    "cz": [
+     [
+      "鸟儿",
+      1
+     ],
+     [
+      "飞往别处",
+      3
+     ],
+     [
+      "森林",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "embrace",
+  "zh": "拥抱",
+  "syllables": [
+   "em",
+   "brace"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The friends embrace warmly.",
+    "zh": "朋友们温暖地拥抱。",
+    "g": 1,
+    "cz": [
+     [
+      "朋友们",
+      1
+     ],
+     [
+      "拥抱",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom gives me a warm embrace before school.",
+    "zh": "上学前妈妈给我一个温暖的拥抱。",
+    "g": 2,
+    "cz": [
+     [
+      "上学前",
+      6
+     ],
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "拥抱",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After finding her lost cat, the girl ran to embrace her family with joy.",
+    "zh": "找到丢失的猫后，女孩跑去开心地拥抱家人。",
+    "g": 3,
+    "cz": [
+     [
+      "找到",
+      1
+     ],
+     [
+      "猫",
+      4
+     ],
+     [
+      "女孩",
+      6
+     ],
+     [
+      "拥抱",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "emerge",
+  "zh": "出现",
+  "syllables": [
+   "e",
+   "merge"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The sun will emerge soon.",
+    "zh": "太阳很快就会出现。",
+    "g": 1,
+    "cz": [
+     [
+      "太阳",
+      1
+     ],
+     [
+      "出现",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A beautiful butterfly emerges from its shell.",
+    "zh": "一只美丽的蝴蝶从壳里出来。",
+    "g": 2,
+    "cz": [
+     [
+      "一只美丽的蝴蝶",
+      2
+     ],
+     [
+      "出来",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Young fish emerge from their eggs in spring when the river water gets warm.",
+    "zh": "春天河水变暖时，小鱼从卵里出来。",
+    "g": 3,
+    "cz": [
+     [
+      "春天",
+      7
+     ],
+     [
+      "小鱼从卵里出来",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "emit",
+  "zh": "发出",
+  "syllables": [
+   "e",
+   "mit"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Fireflies emit a soft light.",
+    "zh": "萤火虫发出柔和的光。",
+    "g": 1,
+    "cz": [
+     [
+      "萤火虫",
+      0
+     ],
+     [
+      "发出",
+      1
+     ],
+     [
+      "光",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old radio emits a strange noise at night.",
+    "zh": "旧收音机夜里发出奇怪的声音。",
+    "g": 2,
+    "cz": [
+     [
+      "收音机",
+      2
+     ],
+     [
+      "发出",
+      3
+     ],
+     [
+      "声音",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Some deep-sea fish emit their own light to find food in dark water.",
+    "zh": "一些深海鱼自己发光，在黑暗的水里找食物。",
+    "g": 3,
+    "cz": [
+     [
+      "深海鱼",
+      2
+     ],
+     [
+      "发光",
+      3
+     ],
+     [
+      "食物",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "emotional",
+  "zh": "情绪的",
+  "syllables": [
+   "e",
+   "mo",
+   "tion",
+   "al"
+  ],
+  "tones": [
+   1,
+   3,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The movie was very emotional.",
+    "zh": "这部电影非常打动人心。",
+    "g": 1,
+    "cz": [
+     [
+      "电影",
+      1
+     ],
+     [
+      "打动人心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Winning the game was an emotional moment for us.",
+    "zh": "赢得比赛对我们来说是个激动人心的时刻。",
+    "g": 2,
+    "cz": [
+     [
+      "赢得比赛",
+      0
+     ],
+     [
+      "激动人心的时刻",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma gets emotional when she looks at old photos of her childhood.",
+    "zh": "奶奶看到童年的旧照片时会很动情。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "旧照片",
+      8
+     ],
+     [
+      "动情",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "emphasis",
+  "zh": "强调",
+  "syllables": [
+   "em",
+   "pha",
+   "sis"
+  ],
+  "tones": [
+   1,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The coach puts emphasis on safety.",
+    "zh": "教练特别强调安全。",
+    "g": 1,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "强调",
+      3
+     ],
+     [
+      "安全",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher speaks with emphasis when the rules matter.",
+    "zh": "当规则重要时，老师讲话会加重语气。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "讲话",
+      2
+     ],
+     [
+      "加重语气",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The principal put special emphasis on reading, so every class visits the library weekly.",
+    "zh": "校长特别强调阅读，所以每个班每周都去图书馆。",
+    "g": 3,
+    "cz": [
+     [
+      "校长",
+      1
+     ],
+     [
+      "特别强调",
+      4
+     ],
+     [
+      "阅读",
+      6
+     ],
+     [
+      "图书馆",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "emphasize",
+  "zh": "强调",
+  "syllables": [
+   "em",
+   "pha",
+   "size"
+  ],
+  "tones": [
+   1,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please emphasize the key words.",
+    "zh": "请强调关键词。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "强调",
+      1
+     ],
+     [
+      "关键词",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The coach will emphasize teamwork before the big game.",
+    "zh": "大赛之前教练会强调团队合作。",
+    "g": 2,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "强调",
+      3
+     ],
+     [
+      "团队合作",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In her speech, the winner wanted to emphasize how much her family helped her.",
+    "zh": "在演讲中，获胜者想强调家人对她的帮助有多大。",
+    "g": 3,
+    "cz": [
+     [
+      "演讲",
+      2
+     ],
+     [
+      "获胜者",
+      4
+     ],
+     [
+      "强调",
+      7
+     ],
+     [
+      "家人",
+      11
+     ]
+    ]
+   }
+  ]
+ }
+]

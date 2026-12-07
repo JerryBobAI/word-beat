@@ -1,0 +1,1955 @@
+[
+ {
+  "word": "kneel",
+  "zh": "跪下",
+  "syllables": [
+   "kneel"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't kneel in the mud.",
+    "zh": "别跪在泥里。",
+    "g": 1,
+    "cz": [
+     [
+      "别跪",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "He kneels down to look at the little ant.",
+    "zh": "他跪下来看那只小蚂蚁。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "跪下来",
+      1
+     ],
+     [
+      "小蚂蚁",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The old man kneels on the floor to play with his little dog.",
+    "zh": "老爷爷跪在地板上和小狗玩耍。",
+    "g": 3,
+    "cz": [
+     [
+      "老爷爷",
+      1
+     ],
+     [
+      "跪",
+      3
+     ],
+     [
+      "地板",
+      6
+     ],
+     [
+      "小狗",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "knit",
+  "zh": "编织",
+  "syllables": [
+   "knit"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Grandma can knit warm socks.",
+    "zh": "奶奶会织暖和的袜子。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "织",
+      2
+     ],
+     [
+      "袜子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom likes to knit warm scarves in winter.",
+    "zh": "妈妈喜欢在冬天织温暖的围巾。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "冬天",
+      7
+     ],
+     [
+      "织",
+      3
+     ],
+     [
+      "围巾",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My aunt is knitting a blue hat for my little cousin's birthday.",
+    "zh": "姑姑正在为表弟的生日织一顶蓝色的帽子。",
+    "g": 3,
+    "cz": [
+     [
+      "姑姑",
+      0
+     ],
+     [
+      "正在",
+      2
+     ],
+     [
+      "织",
+      3
+     ],
+     [
+      "帽子",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "knob",
+  "zh": "旋钮；把手",
+  "syllables": [
+   "knob"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Turn the knob to open it.",
+    "zh": "转动把手把它打开。",
+    "g": 1,
+    "cz": [
+     [
+      "转动",
+      0
+     ],
+     [
+      "把手",
+      2
+     ],
+     [
+      "打开",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The knob on the radio is broken.",
+    "zh": "收音机上的旋钮坏了。",
+    "g": 2,
+    "cz": [
+     [
+      "收音机",
+      3
+     ],
+     [
+      "旋钮",
+      1
+     ],
+     [
+      "坏了",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Please turn the little knob on the door and push it open slowly.",
+    "zh": "请转动门上的小把手，然后慢慢地把它推开。",
+    "g": 3,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "门",
+      7
+     ],
+     [
+      "小把手",
+      4
+     ],
+     [
+      "慢慢地",
+      12
+     ],
+     [
+      "推开",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "knot",
+  "zh": "绳结",
+  "syllables": [
+   "knot"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I can tie a knot.",
+    "zh": "我会打绳结。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "打",
+      2
+     ],
+     [
+      "绳结",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad helps me tie a knot in the rope.",
+    "zh": "爸爸帮我在绳子上打了一个结。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "帮我",
+      2
+     ],
+     [
+      "绳子",
+      8
+     ],
+     [
+      "打了一个结",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The sailor made a special knot to keep the boat near the wall.",
+    "zh": "水手打了一个特别的结，让小船靠在墙边。",
+    "g": 3,
+    "cz": [
+     [
+      "水手",
+      1
+     ],
+     [
+      "打了一个特别的结",
+      5
+     ],
+     [
+      "小船",
+      9
+     ],
+     [
+      "墙",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "label",
+  "zh": "标签",
+  "syllables": [
+   "la",
+   "bel"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Look at the red label.",
+    "zh": "看那个红色的标签。",
+    "g": 1,
+    "cz": [
+     [
+      "看",
+      0
+     ],
+     [
+      "红色",
+      3
+     ],
+     [
+      "标签",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The label on the bottle says orange juice.",
+    "zh": "瓶子上的标签写着橙汁。",
+    "g": 2,
+    "cz": [
+     [
+      "瓶子",
+      4
+     ],
+     [
+      "标签",
+      1
+     ],
+     [
+      "写着",
+      5
+     ],
+     [
+      "橙汁",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Mom put a name label on my bottle so we can find it fast.",
+    "zh": "妈妈在我的瓶子上贴了姓名标签，这样我们能很快找到它。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "瓶子",
+      7
+     ],
+     [
+      "姓名标签",
+      4
+     ],
+     [
+      "找到",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lace",
+  "zh": "蕾丝；鞋带",
+  "syllables": [
+   "lace"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her dress has white lace.",
+    "zh": "她的裙子有白色蕾丝。",
+    "g": 1,
+    "cz": [
+     [
+      "她的",
+      0
+     ],
+     [
+      "裙子",
+      1
+     ],
+     [
+      "白色",
+      3
+     ],
+     [
+      "蕾丝",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Tie your shoe lace before we run.",
+    "zh": "跑之前先系好你的鞋带。",
+    "g": 2,
+    "cz": [
+     [
+      "跑",
+      6
+     ],
+     [
+      "先系好",
+      0
+     ],
+     [
+      "鞋带",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The pretty white lace on her dress makes it look like a snow flower.",
+    "zh": "她裙子上的白色蕾丝让它看起来像一朵雪花。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      5
+     ],
+     [
+      "裙子",
+      6
+     ],
+     [
+      "白色蕾丝",
+      3
+     ],
+     [
+      "雪花",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lag",
+  "zh": "落后",
+  "syllables": [
+   "lag"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't lag behind your friends.",
+    "zh": "别落后于朋友们。",
+    "g": 1,
+    "cz": [
+     [
+      "别",
+      0
+     ],
+     [
+      "落后",
+      1
+     ],
+     [
+      "朋友",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little turtle lags behind the rabbits.",
+    "zh": "小乌龟落在兔子后面。",
+    "g": 2,
+    "cz": [
+     [
+      "小乌龟",
+      2
+     ],
+     [
+      "落在",
+      3
+     ],
+     [
+      "兔子",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "If you lag behind on the long walk, the teacher will wait for you.",
+    "zh": "如果你在长途步行中落后，老师会等着你。",
+    "g": 3,
+    "cz": [
+     [
+      "如果",
+      0
+     ],
+     [
+      "长途步行",
+      6
+     ],
+     [
+      "落后",
+      2
+     ],
+     [
+      "老师",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "landing",
+  "zh": "着陆",
+  "syllables": [
+   "land",
+   "ing"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The plane made a safe landing.",
+    "zh": "飞机安全着陆了。",
+    "g": 1,
+    "cz": [
+     [
+      "飞机",
+      1
+     ],
+     [
+      "安全",
+      4
+     ],
+     [
+      "着陆",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The bird's landing on the water was very soft.",
+    "zh": "小鸟落在水面上，非常轻。",
+    "g": 2,
+    "cz": [
+     [
+      "小鸟",
+      1
+     ],
+     [
+      "落在水面",
+      2
+     ],
+     [
+      "非常轻",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The pilot told everyone that the landing would be smooth and safe today.",
+    "zh": "飞行员告诉大家，今天的着陆会很平稳也很安全。",
+    "g": 3,
+    "cz": [
+     [
+      "飞行员",
+      1
+     ],
+     [
+      "告诉大家",
+      2
+     ],
+     [
+      "今天",
+      12
+     ],
+     [
+      "着陆",
+      6
+     ],
+     [
+      "平稳",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "landlady",
+  "zh": "女房东",
+  "syllables": [
+   "land",
+   "la",
+   "dy"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our landlady is very kind.",
+    "zh": "我们的女房东很和善。",
+    "g": 1,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "女房东",
+      1
+     ],
+     [
+      "和善",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The landlady gave us some fresh apples.",
+    "zh": "女房东给了我们一些新鲜的苹果。",
+    "g": 2,
+    "cz": [
+     [
+      "女房东",
+      1
+     ],
+     [
+      "给了",
+      2
+     ],
+     [
+      "苹果",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The kind landlady cleans our rooms every week and cooks nice food for us.",
+    "zh": "和善的女房东每周打扫我们的房间，还给我们做好吃的饭菜。",
+    "g": 3,
+    "cz": [
+     [
+      "和善的",
+      1
+     ],
+     [
+      "女房东",
+      2
+     ],
+     [
+      "打扫",
+      3
+     ],
+     [
+      "房间",
+      5
+     ],
+     [
+      "饭菜",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "landlord",
+  "zh": "房东",
+  "syllables": [
+   "land",
+   "lord"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The landlord fixed the light.",
+    "zh": "房东修好了灯。",
+    "g": 1,
+    "cz": [
+     [
+      "房东",
+      1
+     ],
+     [
+      "修好了",
+      2
+     ],
+     [
+      "灯",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our landlord lives in the house next door.",
+    "zh": "我们的房东住在隔壁的房子里。",
+    "g": 2,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "房东",
+      1
+     ],
+     [
+      "隔壁",
+      6
+     ],
+     [
+      "房子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The landlord will paint all the doors blue before the new family moves in.",
+    "zh": "在新住户搬进来之前，房东会把所有的门都刷成蓝色。",
+    "g": 3,
+    "cz": [
+     [
+      "新住户",
+      10
+     ],
+     [
+      "搬进来",
+      12
+     ],
+     [
+      "房东",
+      1
+     ],
+     [
+      "门",
+      6
+     ],
+     [
+      "刷成蓝色",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lane",
+  "zh": "小巷；车道",
+  "syllables": [
+   "lane"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We walked down a small lane.",
+    "zh": "我们走过一条小巷。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "小巷",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A cat sleeps in the warm lane every afternoon.",
+    "zh": "每天下午都有一只猫睡在温暖的小巷里。",
+    "g": 2,
+    "cz": [
+     [
+      "每天下午",
+      7
+     ],
+     [
+      "猫",
+      1
+     ],
+     [
+      "睡",
+      2
+     ],
+     [
+      "小巷",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The bus must stay in the right lane on this busy road.",
+    "zh": "在这条繁忙的马路上，公共汽车必须待在右边的车道里。",
+    "g": 3,
+    "cz": [
+     [
+      "繁忙",
+      10
+     ],
+     [
+      "马路",
+      11
+     ],
+     [
+      "公共汽车",
+      1
+     ],
+     [
+      "车道",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "largely",
+  "zh": "主要地",
+  "syllables": [
+   "large",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The job is largely done.",
+    "zh": "工作大体上完成了。",
+    "g": 1,
+    "cz": [
+     [
+      "工作",
+      1
+     ],
+     [
+      "大体上",
+      3
+     ],
+     [
+      "完成了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The class was largely quiet this morning.",
+    "zh": "今天上午课堂大体上很安静。",
+    "g": 2,
+    "cz": [
+     [
+      "今天上午",
+      6
+     ],
+     [
+      "课堂",
+      1
+     ],
+     [
+      "大体上",
+      3
+     ],
+     [
+      "安静",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little village is largely quiet because most families drive to the city.",
+    "zh": "这个小村庄大体上很安静，因为大多数家庭都开车去了城市。",
+    "g": 3,
+    "cz": [
+     [
+      "小村庄",
+      2
+     ],
+     [
+      "大体上",
+      4
+     ],
+     [
+      "安静",
+      5
+     ],
+     [
+      "家庭",
+      8
+     ],
+     [
+      "城市",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "latin",
+  "zh": "拉丁语",
+  "syllables": [
+   "lat",
+   "in"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We learn Latin words at school.",
+    "zh": "我们在学校学拉丁语单词。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "学",
+      1
+     ],
+     [
+      "拉丁语",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Some English names come from old Latin.",
+    "zh": "有些英文名字来自古老的拉丁语。",
+    "g": 2,
+    "cz": [
+     [
+      "英文名字",
+      1
+     ],
+     [
+      "来自",
+      3
+     ],
+     [
+      "拉丁语",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Many words for animals and plants come from Latin, our teacher told us.",
+    "zh": "老师告诉我们，许多动植物词汇都来自拉丁语。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      10
+     ],
+     [
+      "告诉我们",
+      11
+     ],
+     [
+      "动植物",
+      3
+     ],
+     [
+      "拉丁语",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "launch",
+  "zh": "发射；发起",
+  "syllables": [
+   "launch"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They will launch a rocket tonight.",
+    "zh": "他们今晚要发射火箭。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "今晚",
+      5
+     ],
+     [
+      "发射",
+      2
+     ],
+     [
+      "火箭",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The school will launch a reading week next Monday.",
+    "zh": "学校将在下周一发起阅读周活动。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "下周一",
+      7
+     ],
+     [
+      "发起",
+      3
+     ],
+     [
+      "阅读周",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The scientists counted down together and watched the rocket launch into the sky.",
+    "zh": "科学家们一起倒计时，看着火箭发射飞向天空。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "倒计时",
+      2
+     ],
+     [
+      "火箭",
+      8
+     ],
+     [
+      "发射",
+      9
+     ],
+     [
+      "天空",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lawn",
+  "zh": "草坪",
+  "syllables": [
+   "lawn"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The lawn needs water today.",
+    "zh": "草坪今天需要浇水。",
+    "g": 1,
+    "cz": [
+     [
+      "草坪",
+      1
+     ],
+     [
+      "今天",
+      4
+     ],
+     [
+      "浇水",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad cuts the lawn every Saturday morning.",
+    "zh": "爸爸每周六早上修剪草坪。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "每周六",
+      5
+     ],
+     [
+      "修剪",
+      1
+     ],
+     [
+      "草坪",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We had a nice picnic on the green lawn behind our school last Friday.",
+    "zh": "上周五我们在学校后面的绿色草坪上野餐。",
+    "g": 3,
+    "cz": [
+     [
+      "上周五",
+      12
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "绿色草坪",
+      8
+     ],
+     [
+      "野餐",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "layer",
+  "zh": "层",
+  "syllables": [
+   "lay",
+   "er"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "There is a layer of snow.",
+    "zh": "有一层雪。",
+    "g": 1,
+    "cz": [
+     [
+      "一层",
+      3
+     ],
+     [
+      "雪",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The cake has a sweet cream layer.",
+    "zh": "蛋糕有一层甜甜的奶油。",
+    "g": 2,
+    "cz": [
+     [
+      "蛋糕",
+      1
+     ],
+     [
+      "一层",
+      6
+     ],
+     [
+      "奶油",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "An onion has many thin layers inside, one layer after another layer.",
+    "zh": "洋葱里面有很多薄层，一层又一层。",
+    "g": 3,
+    "cz": [
+     [
+      "洋葱",
+      1
+     ],
+     [
+      "薄层",
+      5
+     ],
+     [
+      "一层又一层",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "layout",
+  "zh": "布局",
+  "syllables": [
+   "lay",
+   "out"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This layout looks nice.",
+    "zh": "这个布局很好看。",
+    "g": 1,
+    "cz": [
+     [
+      "布局",
+      1
+     ],
+     [
+      "好看",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The layout of our new classroom is great.",
+    "zh": "我们新教室的布局很棒。",
+    "g": 2,
+    "cz": [
+     [
+      "新教室",
+      4
+     ],
+     [
+      "布局",
+      1
+     ],
+     [
+      "很棒",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The designer changed the layout of the poster so the big title stands out.",
+    "zh": "设计师改变了海报的布局，让大标题更突出。",
+    "g": 3,
+    "cz": [
+     [
+      "设计师",
+      1
+     ],
+     [
+      "海报",
+      7
+     ],
+     [
+      "布局",
+      4
+     ],
+     [
+      "大标题",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "leadership",
+  "zh": "领导力",
+  "syllables": [
+   "lead",
+   "er",
+   "ship"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She shows great leadership in class.",
+    "zh": "她在班上展现出很好的领导力。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "班上",
+      5
+     ],
+     [
+      "领导力",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Good leadership helps the whole team win.",
+    "zh": "好的领导力能帮助整个团队获胜。",
+    "g": 2,
+    "cz": [
+     [
+      "领导力",
+      1
+     ],
+     [
+      "团队",
+      5
+     ],
+     [
+      "获胜",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The monitor's leadership made our group clean the classroom quickly and well.",
+    "zh": "班长的领导力让我们组又快又好地打扫完了教室。",
+    "g": 3,
+    "cz": [
+     [
+      "班长",
+      1
+     ],
+     [
+      "领导力",
+      2
+     ],
+     [
+      "教室",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lean",
+  "zh": "倚靠；倾斜",
+  "syllables": [
+   "lean"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't lean on that old door.",
+    "zh": "别倚靠那扇旧门。",
+    "g": 1,
+    "cz": [
+     [
+      "别",
+      0
+     ],
+     [
+      "倚靠",
+      1
+     ],
+     [
+      "旧门",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The tired boy leans on the big tree.",
+    "zh": "疲惫的男孩倚在大树上。",
+    "g": 2,
+    "cz": [
+     [
+      "疲惫的",
+      1
+     ],
+     [
+      "男孩",
+      2
+     ],
+     [
+      "倚",
+      3
+     ],
+     [
+      "大树",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Please lean the long picture against the wall so everyone can see it.",
+    "zh": "请把长画卷斜靠在墙上，让每个人都能看到它。",
+    "g": 3,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "斜靠",
+      1
+     ],
+     [
+      "墙",
+      7
+     ],
+     [
+      "看到",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "leap",
+  "zh": "跳跃",
+  "syllables": [
+   "leap"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The frog can leap very high.",
+    "zh": "青蛙能跳得很高。",
+    "g": 1,
+    "cz": [
+     [
+      "青蛙",
+      1
+     ],
+     [
+      "跳",
+      3
+     ],
+     [
+      "很高",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Look! The deer leaps over the small river.",
+    "zh": "看！小鹿跃过小河。",
+    "g": 2,
+    "cz": [
+     [
+      "看",
+      0
+     ],
+     [
+      "小鹿",
+      2
+     ],
+     [
+      "跃过",
+      3
+     ],
+     [
+      "小河",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The cat leaped onto the table and ate the fish at night.",
+    "zh": "猫跳上桌子，在夜里把鱼吃了。",
+    "g": 3,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "跳上",
+      2
+     ],
+     [
+      "桌子",
+      5
+     ],
+     [
+      "鱼",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "learning",
+  "zh": "学习；学问",
+  "syllables": [
+   "learn",
+   "ing"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I love learning new things.",
+    "zh": "我爱学习新事物。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "学习",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Learning English opens a big window to the world.",
+    "zh": "学习英语打开了一扇通往世界的大窗。",
+    "g": 2,
+    "cz": [
+     [
+      "学习",
+      0
+     ],
+     [
+      "英语",
+      1
+     ],
+     [
+      "世界",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa says learning never stops, and he reads a new book every month.",
+    "zh": "爷爷说学习永远不会停止，他每个月都读一本新书。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "学习",
+      2
+     ],
+     [
+      "新书",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "legend",
+  "zh": "传说；传奇",
+  "syllables": [
+   "le",
+   "gend"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandpa tells an old legend.",
+    "zh": "爷爷讲一个古老的传说。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "古老的",
+      3
+     ],
+     [
+      "传说",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "There is a famous legend about this deep lake.",
+    "zh": "有一个关于这个深湖的著名传说。",
+    "g": 2,
+    "cz": [
+     [
+      "深湖",
+      7
+     ],
+     [
+      "著名",
+      3
+     ],
+     [
+      "传说",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the old legend, a kind dragon gives rain to the thirsty village.",
+    "zh": "在古老的传说里，一条善良的龙给干渴的村庄送雨水。",
+    "g": 3,
+    "cz": [
+     [
+      "古老的传说",
+      3
+     ],
+     [
+      "善良的",
+      5
+     ],
+     [
+      "龙",
+      6
+     ],
+     [
+      "村庄",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "legislation",
+  "zh": "立法；法规",
+  "syllables": [
+   "leg",
+   "is",
+   "la",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The new legislation protects pandas.",
+    "zh": "新法规保护大熊猫。",
+    "g": 1,
+    "cz": [
+     [
+      "新",
+      1
+     ],
+     [
+      "法规",
+      2
+     ],
+     [
+      "保护",
+      3
+     ],
+     [
+      "大熊猫",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The city passed new legislation about park safety.",
+    "zh": "这座城市通过了关于公园安全的新法规。",
+    "g": 2,
+    "cz": [
+     [
+      "城市",
+      1
+     ],
+     [
+      "公园安全",
+      6
+     ],
+     [
+      "新法规",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The government wrote new legislation to keep every school clean and safe for children.",
+    "zh": "政府制定了新法规，让每所学校干净又安全。",
+    "g": 3,
+    "cz": [
+     [
+      "政府",
+      1
+     ],
+     [
+      "新法规",
+      4
+     ],
+     [
+      "学校",
+      8
+     ],
+     [
+      "干净",
+      9
+     ],
+     [
+      "安全",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "leisure",
+  "zh": "休闲；空闲",
+  "syllables": [
+   "lei",
+   "sure"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I draw in my leisure time.",
+    "zh": "我空闲时画画。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "空闲",
+      4
+     ],
+     [
+      "画画",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa enjoys his leisure time in the garden.",
+    "zh": "爷爷在花园里享受他的休闲时光。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "花园",
+      7
+     ],
+     [
+      "休闲",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "On Sunday afternoon, my family has leisure time for games in the park.",
+    "zh": "周日下午，全家人在公园里玩游戏，享受休闲时光。",
+    "g": 3,
+    "cz": [
+     [
+      "周日",
+      1
+     ],
+     [
+      "下午",
+      2
+     ],
+     [
+      "公园",
+      12
+     ],
+     [
+      "休闲",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lens",
+  "zh": "镜头；镜片",
+  "syllables": [
+   "lens"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The camera lens is very clean.",
+    "zh": "相机镜头非常干净。",
+    "g": 1,
+    "cz": [
+     [
+      "相机",
+      1
+     ],
+     [
+      "镜头",
+      2
+     ],
+     [
+      "干净",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad cleans the lens of his camera every week.",
+    "zh": "爸爸每周都擦相机的镜头。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "每周",
+      7
+     ],
+     [
+      "擦",
+      1
+     ],
+     [
+      "镜头",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Through the special lens, the tiny flower looks as big as a tree.",
+    "zh": "透过特殊的镜头，小花看起来像大树一样大。",
+    "g": 3,
+    "cz": [
+     [
+      "镜头",
+      3
+     ],
+     [
+      "小花",
+      5
+     ],
+     [
+      "大树",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

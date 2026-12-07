@@ -1,0 +1,2257 @@
+[
+ {
+  "word": "shrug",
+  "zh": "耸肩",
+  "syllables": [
+   "shrug"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "He shrugs and says nothing.",
+    "zh": "他耸耸肩，什么也没说。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "耸耸肩",
+      1
+     ],
+     [
+      "什么也没说",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She only shrugs when we ask about her plan.",
+    "zh": "当我们问起她的计划时，她只是耸耸肩。",
+    "g": 2,
+    "cz": [
+     [
+      "当我们问起",
+      3
+     ],
+     [
+      "计划",
+      8
+     ],
+     [
+      "她只是",
+      0
+     ],
+     [
+      "耸耸肩",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Dad just shrugs his shoulders and says he does not know the answer.",
+    "zh": "爸爸只是耸了耸肩，说他不知道答案。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "耸了耸肩",
+      2
+     ],
+     [
+      "说",
+      6
+     ],
+     [
+      "不知道",
+      10
+     ],
+     [
+      "答案",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "significant",
+  "zh": "重要的",
+  "syllables": [
+   "sig",
+   "nif",
+   "i",
+   "cant"
+  ],
+  "tones": [
+   2,
+   1,
+   5,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Today is a significant day.",
+    "zh": "今天是重要的一天。",
+    "g": 1,
+    "cz": [
+     [
+      "今天",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "重要的",
+      3
+     ],
+     [
+      "一天",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Winning the game is significant for our team.",
+    "zh": "赢得比赛对我们队很重要。",
+    "g": 2,
+    "cz": [
+     [
+      "赢得比赛",
+      0
+     ],
+     [
+      "对",
+      5
+     ],
+     [
+      "我们队",
+      6
+     ],
+     [
+      "重要",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Moving to a new school was a significant change for my little sister.",
+    "zh": "搬到一所新学校对我的小妹妹来说是个重大的变化。",
+    "g": 3,
+    "cz": [
+     [
+      "搬到",
+      0
+     ],
+     [
+      "新学校",
+      4
+     ],
+     [
+      "小妹妹",
+      11
+     ],
+     [
+      "重大的",
+      7
+     ],
+     [
+      "变化",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "similarly",
+  "zh": "同样地",
+  "syllables": [
+   "sim",
+   "i",
+   "lar",
+   "ly"
+  ],
+  "tones": [
+   1,
+   5,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Similarly, cats love sleeping too.",
+    "zh": "同样地，猫也爱睡觉。",
+    "g": 1,
+    "cz": [
+     [
+      "同样地",
+      0
+     ],
+     [
+      "猫",
+      1
+     ],
+     [
+      "爱",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Similarly, my sister wants a new bike too.",
+    "zh": "同样地，我妹妹也想要一辆新自行车。",
+    "g": 2,
+    "cz": [
+     [
+      "同样地",
+      0
+     ],
+     [
+      "我妹妹",
+      2
+     ],
+     [
+      "想要",
+      3
+     ],
+     [
+      "新自行车",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Similarly, the twins both want to join the art club this year.",
+    "zh": "同样地，这对双胞胎今年都想参加美术社。",
+    "g": 3,
+    "cz": [
+     [
+      "同样地",
+      0
+     ],
+     [
+      "双胞胎",
+      2
+     ],
+     [
+      "今年",
+      10
+     ],
+     [
+      "想",
+      4
+     ],
+     [
+      "参加",
+      6
+     ],
+     [
+      "美术社",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "simplicity",
+  "zh": "简单；质朴",
+  "syllables": [
+   "sim",
+   "plic",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   1,
+   2,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I enjoy the simplicity of nature.",
+    "zh": "我喜欢大自然的质朴。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "自然",
+      5
+     ],
+     [
+      "质朴",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The simplicity of this toy makes it fun.",
+    "zh": "这个玩具简单，所以好玩。",
+    "g": 2,
+    "cz": [
+     [
+      "这个",
+      3
+     ],
+     [
+      "玩具",
+      4
+     ],
+     [
+      "简单",
+      1
+     ],
+     [
+      "好玩",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My grandma lives with great simplicity in a small house near the lake.",
+    "zh": "我奶奶在湖边的小屋里过着十分简朴的生活。",
+    "g": 3,
+    "cz": [
+     [
+      "我奶奶",
+      0
+     ],
+     [
+      "湖边",
+      12
+     ],
+     [
+      "小屋",
+      9
+     ],
+     [
+      "过着",
+      2
+     ],
+     [
+      "简朴",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sin",
+  "zh": "罪过；过失",
+  "syllables": [
+   "sin"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He calls lying a big sin.",
+    "zh": "他说撒谎是大罪过。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "说",
+      1
+     ],
+     [
+      "撒谎",
+      2
+     ],
+     [
+      "大罪过",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In many old stories, being greedy is a sin.",
+    "zh": "在许多古老的故事里，贪婪是一种罪过。",
+    "g": 2,
+    "cz": [
+     [
+      "在",
+      0
+     ],
+     [
+      "许多",
+      1
+     ],
+     [
+      "古老的",
+      2
+     ],
+     [
+      "故事",
+      3
+     ],
+     [
+      "贪婪",
+      5
+     ],
+     [
+      "罪过",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The teacher said that in the old tale wasting food was a sin.",
+    "zh": "老师说，在古老的故事里浪费粮食是一种罪过。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "说",
+      2
+     ],
+     [
+      "古老的",
+      6
+     ],
+     [
+      "故事",
+      7
+     ],
+     [
+      "浪费",
+      8
+     ],
+     [
+      "粮食",
+      9
+     ],
+     [
+      "罪过",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sincere",
+  "zh": "真诚的",
+  "syllables": [
+   "sin",
+   "cere"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Thank you for your sincere help.",
+    "zh": "谢谢你真诚的帮助。",
+    "g": 1,
+    "cz": [
+     [
+      "谢谢",
+      0
+     ],
+     [
+      "你",
+      1
+     ],
+     [
+      "真诚的",
+      4
+     ],
+     [
+      "帮助",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Please accept my sincere apology for being late.",
+    "zh": "请接受我真诚的道歉，我迟到了。",
+    "g": 2,
+    "cz": [
+     [
+      "请接受",
+      0
+     ],
+     [
+      "我",
+      2
+     ],
+     [
+      "真诚的",
+      3
+     ],
+     [
+      "道歉",
+      4
+     ],
+     [
+      "迟到了",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My sincere friend always tells me the truth even when it is hard.",
+    "zh": "我真诚的朋友总是告诉我实话，即使这很难。",
+    "g": 3,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "真诚的",
+      1
+     ],
+     [
+      "朋友",
+      2
+     ],
+     [
+      "总是",
+      3
+     ],
+     [
+      "告诉我",
+      4
+     ],
+     [
+      "实话",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "singular",
+  "zh": "单数的",
+  "syllables": [
+   "sin",
+   "gu",
+   "lar"
+  ],
+  "tones": [
+   1,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Mouse is the singular form.",
+    "zh": "老鼠一词是单数形式。",
+    "g": 1,
+    "cz": [
+     [
+      "老鼠",
+      0
+     ],
+     [
+      "单数形式",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The singular form of mice is mouse.",
+    "zh": "mice 的单数形式是 mouse。",
+    "g": 2,
+    "cz": [
+     [
+      "单数形式",
+      1
+     ],
+     [
+      "是",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In English class we learned that the singular of teeth is tooth.",
+    "zh": "在英语课上，我们学到牙齿的单数形式。",
+    "g": 3,
+    "cz": [
+     [
+      "在",
+      0
+     ],
+     [
+      "英语课",
+      1
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "学到",
+      4
+     ],
+     [
+      "单数",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "site",
+  "zh": "场地；地点",
+  "syllables": [
+   "site"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The school site is very big.",
+    "zh": "学校的场地非常大。",
+    "g": 1,
+    "cz": [
+     [
+      "学校",
+      0
+     ],
+     [
+      "场地",
+      2
+     ],
+     [
+      "非常大",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "They chose a quiet site for the new library.",
+    "zh": "他们为新图书馆选了一块安静的场地。",
+    "g": 2,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "新图书馆",
+      8
+     ],
+     [
+      "选",
+      1
+     ],
+     [
+      "安静的",
+      3
+     ],
+     [
+      "场地",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The workers visited the building site before they started work last Monday.",
+    "zh": "上周一，工人们在开工前参观了建筑工地。",
+    "g": 3,
+    "cz": [
+     [
+      "上周一",
+      10
+     ],
+     [
+      "工人",
+      1
+     ],
+     [
+      "开工前",
+      6
+     ],
+     [
+      "参观了",
+      2
+     ],
+     [
+      "建筑工地",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sketch",
+  "zh": "素描；速写",
+  "syllables": [
+   "sketch"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My sketch shows a little bird.",
+    "zh": "我的素描画里有一只小鸟。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "素描画",
+      1
+     ],
+     [
+      "小鸟",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She made a quick sketch of the mountains.",
+    "zh": "她很快地画了群山的素描。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "很快地",
+      3
+     ],
+     [
+      "画了",
+      1
+     ],
+     [
+      "群山的",
+      7
+     ],
+     [
+      "素描",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In art class today we drew a pencil sketch of our best friends.",
+    "zh": "今天的美术课上，我们用铅笔画了最好朋友的素描。",
+    "g": 3,
+    "cz": [
+     [
+      "今天",
+      3
+     ],
+     [
+      "美术课",
+      1
+     ],
+     [
+      "我们",
+      4
+     ],
+     [
+      "用铅笔",
+      7
+     ],
+     [
+      "素描",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "skim",
+  "zh": "略读；浏览",
+  "syllables": [
+   "skim"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Skim the story first, then read.",
+    "zh": "先略读故事，再细读。",
+    "g": 1,
+    "cz": [
+     [
+      "先",
+      3
+     ],
+     [
+      "略读",
+      0
+     ],
+     [
+      "故事",
+      2
+     ],
+     [
+      "再细读",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please skim this page and find the main idea.",
+    "zh": "请略读这一页，找出大意。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "略读",
+      1
+     ],
+     [
+      "这一页",
+      2
+     ],
+     [
+      "找出",
+      5
+     ],
+     [
+      "大意",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to skim the long story before we read it slowly.",
+    "zh": "老师让我们先略读这个长故事，然后再慢慢读。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "让我们",
+      3
+     ],
+     [
+      "先略读",
+      5
+     ],
+     [
+      "长故事",
+      8
+     ],
+     [
+      "慢慢读",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "slam",
+  "zh": "砰地关上",
+  "syllables": [
+   "slam"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Do not slam the door.",
+    "zh": "不要砰地关上门。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "砰地关上",
+      2
+     ],
+     [
+      "门",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The wind made the window slam shut loudly.",
+    "zh": "风把窗户吹得砰地关上，声音很响。",
+    "g": 2,
+    "cz": [
+     [
+      "风",
+      1
+     ],
+     [
+      "窗户",
+      4
+     ],
+     [
+      "砰地关上",
+      5
+     ],
+     [
+      "声音很响",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Angry with the rain, he did not slam the door but closed it softly.",
+    "zh": "因为下雨他很生气，但他没有砰地关门，而是轻轻地关上。",
+    "g": 3,
+    "cz": [
+     [
+      "生气",
+      0
+     ],
+     [
+      "没有砰地关门",
+      7
+     ],
+     [
+      "轻轻地",
+      13
+     ],
+     [
+      "关上",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "slender",
+  "zh": "细长的；苗条的",
+  "syllables": [
+   "slen",
+   "der"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The slender river runs through town.",
+    "zh": "细长的小河穿过小镇。",
+    "g": 1,
+    "cz": [
+     [
+      "细长的",
+      1
+     ],
+     [
+      "小河",
+      2
+     ],
+     [
+      "穿过",
+      3
+     ],
+     [
+      "小镇",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The slender girl won the running race easily.",
+    "zh": "那位苗条的女孩轻松赢了跑步比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "苗条的",
+      1
+     ],
+     [
+      "女孩",
+      2
+     ],
+     [
+      "轻松",
+      7
+     ],
+     [
+      "赢了",
+      3
+     ],
+     [
+      "跑步比赛",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "A slender bamboo tree grows beside the old wall in my grandpa's garden.",
+    "zh": "在我爷爷的花园里，一株细长的竹树长在旧墙旁。",
+    "g": 3,
+    "cz": [
+     [
+      "在我爷爷的花园里",
+      9
+     ],
+     [
+      "细长的",
+      1
+     ],
+     [
+      "竹树",
+      2
+     ],
+     [
+      "旧墙",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "slightly",
+  "zh": "稍微",
+  "syllables": [
+   "slight",
+   "ly"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "I am slightly taller now.",
+    "zh": "我现在稍微高一点了。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "现在",
+      4
+     ],
+     [
+      "稍微",
+      2
+     ],
+     [
+      "高一点",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The soup tastes slightly salty for me.",
+    "zh": "这汤对我来说喝起来稍微咸了点。",
+    "g": 2,
+    "cz": [
+     [
+      "这汤",
+      0
+     ],
+     [
+      "我",
+      6
+     ],
+     [
+      "喝起来",
+      2
+     ],
+     [
+      "稍微咸",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "After the long holiday my little dog looks slightly heavier than before.",
+    "zh": "长假过后，我的小狗看起来比以前稍微胖了些。",
+    "g": 3,
+    "cz": [
+     [
+      "长假过后",
+      0
+     ],
+     [
+      "我的小狗",
+      4
+     ],
+     [
+      "看起来",
+      7
+     ],
+     [
+      "比以前",
+      11
+     ],
+     [
+      "稍微胖",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "slipper",
+  "zh": "拖鞋",
+  "syllables": [
+   "slip",
+   "per"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My slipper is under the bed.",
+    "zh": "我的拖鞋在床底下。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "拖鞋",
+      1
+     ],
+     [
+      "床底下",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma wears warm slippers in winter.",
+    "zh": "奶奶冬天穿着暖和的拖鞋。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "冬天",
+      5
+     ],
+     [
+      "穿着",
+      1
+     ],
+     [
+      "暖和的",
+      2
+     ],
+     [
+      "拖鞋",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Before going to sleep, the little boy puts on his soft slippers every night.",
+    "zh": "睡觉前，小男孩每天晚上都穿上柔软的拖鞋。",
+    "g": 3,
+    "cz": [
+     [
+      "睡觉前",
+      0
+     ],
+     [
+      "小男孩",
+      5
+     ],
+     [
+      "每天晚上",
+      12
+     ],
+     [
+      "穿上",
+      7
+     ],
+     [
+      "柔软的",
+      10
+     ],
+     [
+      "拖鞋",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "slippery",
+  "zh": "滑的；湿滑的",
+  "syllables": [
+   "slip",
+   "per",
+   "y"
+  ],
+  "tones": [
+   1,
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The wet floor is slippery.",
+    "zh": "湿地板很滑。",
+    "g": 1,
+    "cz": [
+     [
+      "湿地板",
+      1
+     ],
+     [
+      "很滑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Be careful, the icy road is slippery.",
+    "zh": "小心，结冰的马路很滑。",
+    "g": 2,
+    "cz": [
+     [
+      "小心",
+      1
+     ],
+     [
+      "结冰的",
+      3
+     ],
+     [
+      "马路",
+      4
+     ],
+     [
+      "很滑",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "After the heavy rain, the stone steps near the river become very slippery.",
+    "zh": "大雨过后，河边石阶变得非常滑。",
+    "g": 3,
+    "cz": [
+     [
+      "大雨过后",
+      0
+     ],
+     [
+      "河边",
+      9
+     ],
+     [
+      "石阶",
+      5
+     ],
+     [
+      "变得",
+      10
+     ],
+     [
+      "非常滑",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "slit",
+  "zh": "细缝；裂口",
+  "syllables": [
+   "slit"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Put the coin in the slit.",
+    "zh": "把硬币放进细缝里。",
+    "g": 1,
+    "cz": [
+     [
+      "把硬币",
+      2
+     ],
+     [
+      "放进",
+      0
+     ],
+     [
+      "细缝",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The mailbox has a long slit for letters.",
+    "zh": "信箱上有一条长长的细缝用来投信。",
+    "g": 2,
+    "cz": [
+     [
+      "信箱",
+      1
+     ],
+     [
+      "长长的细缝",
+      5
+     ],
+     [
+      "投信",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Dad cut a slit in the pumpkin so we could put the candle inside.",
+    "zh": "爸爸在南瓜上切了一条细缝，好让我们把蜡烛放进去。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "南瓜",
+      6
+     ],
+     [
+      "切了一条细缝",
+      3
+     ],
+     [
+      "蜡烛",
+      12
+     ],
+     [
+      "放进去",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "slogan",
+  "zh": "标语；口号",
+  "syllables": [
+   "slo",
+   "gan"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like our class slogan.",
+    "zh": "我喜欢我们班的口号。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "我们班的",
+      2
+     ],
+     [
+      "口号",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The team shouted their slogan before the game.",
+    "zh": "比赛前，队员们高喊他们的口号。",
+    "g": 2,
+    "cz": [
+     [
+      "比赛前",
+      5
+     ],
+     [
+      "队员们",
+      1
+     ],
+     [
+      "高喊",
+      2
+     ],
+     [
+      "他们的",
+      3
+     ],
+     [
+      "口号",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every runner wore a shirt with a bright green slogan on it yesterday.",
+    "zh": "昨天每位跑步者的衣服上都印着鲜绿色的标语。",
+    "g": 3,
+    "cz": [
+     [
+      "昨天",
+      12
+     ],
+     [
+      "跑步者",
+      1
+     ],
+     [
+      "衣服",
+      4
+     ],
+     [
+      "印着",
+      2
+     ],
+     [
+      "鲜绿色的",
+      8
+     ],
+     [
+      "标语",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "slope",
+  "zh": "斜坡",
+  "syllables": [
+   "slo",
+   "pe"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The bike goes down the slope.",
+    "zh": "自行车沿着斜坡往下滑。",
+    "g": 1,
+    "cz": [
+     [
+      "自行车",
+      1
+     ],
+     [
+      "斜坡",
+      5
+     ],
+     [
+      "往下滑",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We ran up the grassy slope together.",
+    "zh": "我们一起跑上长满草的斜坡。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "一起",
+      6
+     ],
+     [
+      "跑上",
+      1
+     ],
+     [
+      "长满草的",
+      4
+     ],
+     [
+      "斜坡",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The little rabbit jumped quickly down the steep slope to reach its home.",
+    "zh": "小兔子飞快地跳下陡峭的斜坡回家。",
+    "g": 3,
+    "cz": [
+     [
+      "小兔子",
+      1
+     ],
+     [
+      "飞快地",
+      4
+     ],
+     [
+      "跳下",
+      3
+     ],
+     [
+      "陡峭的",
+      7
+     ],
+     [
+      "斜坡",
+      8
+     ],
+     [
+      "回家",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "slowly",
+  "zh": "缓慢地",
+  "syllables": [
+   "slow",
+   "ly"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The old turtle walks slowly.",
+    "zh": "老乌龟走路很缓慢。",
+    "g": 1,
+    "cz": [
+     [
+      "老乌龟",
+      1
+     ],
+     [
+      "走路",
+      3
+     ],
+     [
+      "缓慢",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please read the question slowly and carefully.",
+    "zh": "请缓慢仔细地读题目。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "缓慢",
+      4
+     ],
+     [
+      "仔细",
+      6
+     ],
+     [
+      "读",
+      1
+     ],
+     [
+      "题目",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In the early morning, thick white fog moves slowly across the quiet little town.",
+    "zh": "清晨，浓白的雾缓慢地飘过安静的小镇。",
+    "g": 3,
+    "cz": [
+     [
+      "清晨",
+      2
+     ],
+     [
+      "浓白的",
+      4
+     ],
+     [
+      "雾",
+      6
+     ],
+     [
+      "缓慢地",
+      8
+     ],
+     [
+      "飘过",
+      7
+     ],
+     [
+      "安静的小镇",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "slum",
+  "zh": "贫民窟",
+  "syllables": [
+   "slum"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The book tells about a slum.",
+    "zh": "这本书讲的是贫民窟。",
+    "g": 1,
+    "cz": [
+     [
+      "这本书",
+      0
+     ],
+     [
+      "讲的是",
+      2
+     ],
+     [
+      "贫民窟",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Many kind people help families in the slum.",
+    "zh": "许多好心人帮助贫民窟里的家庭。",
+    "g": 2,
+    "cz": [
+     [
+      "许多",
+      0
+     ],
+     [
+      "好心人",
+      2
+     ],
+     [
+      "帮助",
+      3
+     ],
+     [
+      "贫民窟",
+      7
+     ],
+     [
+      "家庭",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher showed photos of children living in a big slum near the city.",
+    "zh": "老师给我们看了城市附近大贫民窟里孩子们的照片。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "给我们看了",
+      2
+     ],
+     [
+      "城市",
+      13
+     ],
+     [
+      "附近",
+      11
+     ],
+     [
+      "大贫民窟",
+      10
+     ],
+     [
+      "孩子们",
+      5
+     ],
+     [
+      "照片",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sly",
+  "zh": "狡猾的",
+  "syllables": [
+   "sly"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The sly fox took the bread.",
+    "zh": "狡猾的狐狸拿走了面包。",
+    "g": 1,
+    "cz": [
+     [
+      "狡猾的",
+      1
+     ],
+     [
+      "狐狸",
+      2
+     ],
+     [
+      "拿走了",
+      3
+     ],
+     [
+      "面包",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A sly cat quietly took the fish away.",
+    "zh": "一只狡猾的猫悄悄把鱼叼走了。",
+    "g": 2,
+    "cz": [
+     [
+      "一只",
+      0
+     ],
+     [
+      "狡猾的",
+      1
+     ],
+     [
+      "猫",
+      2
+     ],
+     [
+      "悄悄",
+      3
+     ],
+     [
+      "叼走了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the old tale, the sly wolf tried to trick the seven little goats.",
+    "zh": "在古老的故事里，狡猾的狼想骗七只小山羊。",
+    "g": 3,
+    "cz": [
+     [
+      "在",
+      0
+     ],
+     [
+      "古老的故事",
+      2
+     ],
+     [
+      "狡猾的",
+      5
+     ],
+     [
+      "狼",
+      6
+     ],
+     [
+      "想骗",
+      9
+     ],
+     [
+      "七只小山羊",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "smash",
+  "zh": "打碎；砸碎",
+  "syllables": [
+   "smash"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Do not smash the toy car.",
+    "zh": "不要砸碎玩具汽车。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "砸碎",
+      2
+     ],
+     [
+      "玩具汽车",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Kids love to smash the candy box at parties.",
+    "zh": "聚会上孩子们喜欢砸碎糖果盒。",
+    "g": 2,
+    "cz": [
+     [
+      "聚会上",
+      7
+     ],
+     [
+      "孩子们",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "砸碎",
+      3
+     ],
+     [
+      "糖果盒",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A big wave can smash a small sand castle in just one second.",
+    "zh": "一个大浪一秒钟就能砸碎小沙堡。",
+    "g": 3,
+    "cz": [
+     [
+      "一个大浪",
+      2
+     ],
+     [
+      "一秒钟",
+      11
+     ],
+     [
+      "就能",
+      3
+     ],
+     [
+      "砸碎",
+      4
+     ],
+     [
+      "小沙堡",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "smoothly",
+  "zh": "平稳地；顺利地",
+  "syllables": [
+   "smooth",
+   "ly"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The boat moves very smoothly.",
+    "zh": "小船行驶得非常平稳。",
+    "g": 1,
+    "cz": [
+     [
+      "小船",
+      1
+     ],
+     [
+      "行驶",
+      2
+     ],
+     [
+      "非常平稳",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our class trip went smoothly from start to end.",
+    "zh": "我们班的旅行从头到尾都很顺利。",
+    "g": 2,
+    "cz": [
+     [
+      "我们班的",
+      0
+     ],
+     [
+      "旅行",
+      2
+     ],
+     [
+      "从头到尾",
+      5
+     ],
+     [
+      "都很顺利",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The new library system works smoothly, so students find books quickly without any help.",
+    "zh": "新的图书馆系统运行顺利，学生不用帮忙也能很快找到书。",
+    "g": 3,
+    "cz": [
+     [
+      "新的图书馆",
+      1
+     ],
+     [
+      "系统",
+      3
+     ],
+     [
+      "运行",
+      4
+     ],
+     [
+      "顺利",
+      5
+     ],
+     [
+      "学生",
+      7
+     ],
+     [
+      "很快找到",
+      8
+     ],
+     [
+      "书",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "snap",
+  "zh": "折断；咔声",
+  "syllables": [
+   "snap"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Dry sticks snap under my feet.",
+    "zh": "干树枝在我脚下咔咔折断。",
+    "g": 1,
+    "cz": [
+     [
+      "干",
+      0
+     ],
+     [
+      "树枝",
+      1
+     ],
+     [
+      "在我脚下",
+      3
+     ],
+     [
+      "折断",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The branch began to snap in the strong wind.",
+    "zh": "大风里树枝开始咔地折断。",
+    "g": 2,
+    "cz": [
+     [
+      "大风",
+      7
+     ],
+     [
+      "里",
+      5
+     ],
+     [
+      "树枝",
+      1
+     ],
+     [
+      "开始",
+      2
+     ],
+     [
+      "折断",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The hungry panda can snap thick bamboo stems with its strong teeth.",
+    "zh": "饿了的熊猫能用有力的牙齿咬断粗竹竿。",
+    "g": 3,
+    "cz": [
+     [
+      "饿了的",
+      1
+     ],
+     [
+      "熊猫",
+      2
+     ],
+     [
+      "能用",
+      3
+     ],
+     [
+      "有力的牙齿",
+      10
+     ],
+     [
+      "咬断",
+      4
+     ],
+     [
+      "粗竹竿",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "snowstorm",
+  "zh": "暴风雪",
+  "syllables": [
+   "snow",
+   "storm"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The snowstorm stopped our trip.",
+    "zh": "暴风雪中断了我们的行程。",
+    "g": 1,
+    "cz": [
+     [
+      "暴风雪",
+      1
+     ],
+     [
+      "中断了",
+      2
+     ],
+     [
+      "我们的",
+      3
+     ],
+     [
+      "行程",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A heavy snowstorm hit the small mountain village.",
+    "zh": "一场大暴风雪袭击了小山村。",
+    "g": 2,
+    "cz": [
+     [
+      "一场",
+      0
+     ],
+     [
+      "大暴风雪",
+      2
+     ],
+     [
+      "袭击了",
+      3
+     ],
+     [
+      "小山村",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "All the birds hid in the trees when the big snowstorm came last night.",
+    "zh": "昨晚大暴风雪来时，所有的鸟都躲进了树里。",
+    "g": 3,
+    "cz": [
+     [
+      "昨晚",
+      12
+     ],
+     [
+      "大暴风雪",
+      10
+     ],
+     [
+      "来时",
+      11
+     ],
+     [
+      "所有的鸟",
+      0
+     ],
+     [
+      "躲进了",
+      3
+     ],
+     [
+      "树里",
+      6
+     ]
+    ]
+   }
+  ]
+ }
+]

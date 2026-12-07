@@ -1,0 +1,2019 @@
+[
+ {
+  "word": "manual",
+  "zh": "手动的",
+  "syllables": [
+   "man",
+   "u",
+   "al"
+  ],
+  "tones": [
+   3,
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This door has a manual lock.",
+    "zh": "这扇门装了手动锁。",
+    "g": 1,
+    "cz": [
+     [
+      "这扇门",
+      0
+     ],
+     [
+      "手动锁",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old fan has a manual switch.",
+    "zh": "这台旧风扇有一个手动开关。",
+    "g": 2,
+    "cz": [
+     [
+      "旧风扇",
+      2
+     ],
+     [
+      "手动开关",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa still washes clothes with a manual machine because he likes the exercise.",
+    "zh": "爷爷仍然用手动洗衣机洗衣服，因为他喜欢锻炼。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "手动洗衣机",
+      6
+     ],
+     [
+      "洗衣服",
+      2
+     ],
+     [
+      "锻炼",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "manufacture",
+  "zh": "制造",
+  "syllables": [
+   "man",
+   "u",
+   "fac",
+   "ture"
+  ],
+  "tones": [
+   3,
+   5,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They manufacture toys in this factory.",
+    "zh": "他们在这家工厂制造玩具。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "工厂",
+      5
+     ],
+     [
+      "制造",
+      1
+     ],
+     [
+      "玩具",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "This factory manufactures toys for children every day.",
+    "zh": "这家工厂每天为孩子们制造玩具。",
+    "g": 2,
+    "cz": [
+     [
+      "这家工厂",
+      1
+     ],
+     [
+      "每天",
+      6
+     ],
+     [
+      "孩子们",
+      5
+     ],
+     [
+      "制造",
+      2
+     ],
+     [
+      "玩具",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The factory manufactures ten thousand bikes every month and sells them abroad.",
+    "zh": "这家工厂每月制造一万辆自行车，并把它们卖到国外。",
+    "g": 3,
+    "cz": [
+     [
+      "这家工厂",
+      1
+     ],
+     [
+      "每月",
+      7
+     ],
+     [
+      "制造",
+      2
+     ],
+     [
+      "一万辆自行车",
+      5
+     ],
+     [
+      "卖到国外",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "manufacturer",
+  "zh": "制造商",
+  "syllables": [
+   "man",
+   "u",
+   "fac",
+   "tur",
+   "er"
+  ],
+  "tones": [
+   3,
+   5,
+   4,
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "BMW is a big car manufacturer.",
+    "zh": "宝马是一家大汽车制造商。",
+    "g": 1,
+    "cz": [
+     [
+      "宝马",
+      0
+     ],
+     [
+      "汽车制造商",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Uncle Wang works for a toy manufacturer here.",
+    "zh": "王叔叔在本地一家玩具制造商那里工作。",
+    "g": 2,
+    "cz": [
+     [
+      "王叔叔",
+      0
+     ],
+     [
+      "玩具制造商",
+      6
+     ],
+     [
+      "工作",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The car manufacturer gives each worker a free lunch every single day.",
+    "zh": "这家汽车制造商每天给每位工人提供免费午餐。",
+    "g": 3,
+    "cz": [
+     [
+      "汽车制造商",
+      2
+     ],
+     [
+      "工人",
+      5
+     ],
+     [
+      "免费午餐",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "margin",
+  "zh": "页边空白",
+  "syllables": [
+   "mar",
+   "gin"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Write your name in the margin.",
+    "zh": "把你的名字写在页边空白处。",
+    "g": 1,
+    "cz": [
+     [
+      "名字",
+      2
+     ],
+     [
+      "页边空白",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Please leave a wide margin on every page.",
+    "zh": "请在每页都留出宽宽的页边空白。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "每页",
+      6
+     ],
+     [
+      "留出",
+      1
+     ],
+     [
+      "宽宽的",
+      3
+     ],
+     [
+      "页边空白",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked us to leave a margin so she can write notes there.",
+    "zh": "老师要求我们留出页边空白，方便她写批注。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "页边空白",
+      7
+     ],
+     [
+      "写批注",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "marine",
+  "zh": "海洋的",
+  "syllables": [
+   "ma",
+   "rine"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Marine animals live in the sea.",
+    "zh": "海洋动物住在海里。",
+    "g": 1,
+    "cz": [
+     [
+      "海洋动物",
+      0
+     ],
+     [
+      "住在",
+      2
+     ],
+     [
+      "海里",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The scientist studies marine plants near the island.",
+    "zh": "这位科学家研究海岛附近的海洋植物。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "研究",
+      2
+     ],
+     [
+      "海岛",
+      7
+     ],
+     [
+      "海洋植物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The blue whale is a huge marine animal that eats tiny sea plants.",
+    "zh": "蓝鲸是一种巨大的海洋动物，以微小的海洋植物为食。",
+    "g": 3,
+    "cz": [
+     [
+      "蓝鲸",
+      2
+     ],
+     [
+      "巨大的",
+      5
+     ],
+     [
+      "海洋动物",
+      6
+     ],
+     [
+      "海洋植物",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "marvelous",
+  "zh": "了不起的",
+  "syllables": [
+   "mar",
+   "vel",
+   "ous"
+  ],
+  "tones": [
+   3,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "What a marvelous magic show!",
+    "zh": "多么精彩的魔术表演啊！",
+    "g": 1,
+    "cz": [
+     [
+      "精彩",
+      2
+     ],
+     [
+      "魔术表演",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The kids gave a marvelous show for their parents.",
+    "zh": "孩子们为父母献上了一场精彩的演出。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "精彩的",
+      4
+     ],
+     [
+      "演出",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Everyone clapped loudly after the marvelous piano song at the school party.",
+    "zh": "学校晚会上那首精彩的钢琴曲结束后，大家都大声鼓掌。",
+    "g": 3,
+    "cz": [
+     [
+      "学校晚会",
+      10
+     ],
+     [
+      "精彩的",
+      5
+     ],
+     [
+      "钢琴曲",
+      6
+     ],
+     [
+      "鼓掌",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "marxist",
+  "zh": "马克思主义者",
+  "syllables": [
+   "marx",
+   "ist"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandpa is a famous Marxist.",
+    "zh": "爷爷是一位著名的马克思主义者。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "著名的",
+      3
+     ],
+     [
+      "马克思主义者",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old teacher is a Marxist who loves history.",
+    "zh": "这位老教师是一位热爱历史的马克思主义者。",
+    "g": 2,
+    "cz": [
+     [
+      "老教师",
+      2
+     ],
+     [
+      "热爱",
+      7
+     ],
+     [
+      "历史的",
+      8
+     ],
+     [
+      "马克思主义者",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My history teacher is a Marxist and he tells us stories about famous thinkers.",
+    "zh": "我的历史老师是一位马克思主义者，常给我们讲思想家的故事。",
+    "g": 3,
+    "cz": [
+     [
+      "历史老师",
+      2
+     ],
+     [
+      "马克思主义者",
+      5
+     ],
+     [
+      "思想家",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "massive",
+  "zh": "巨大的",
+  "syllables": [
+   "mass",
+   "ive"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The elephant has a massive body.",
+    "zh": "大象有庞大的身体。",
+    "g": 1,
+    "cz": [
+     [
+      "大象",
+      1
+     ],
+     [
+      "庞大",
+      4
+     ],
+     [
+      "身体",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A massive rock fell down from the mountain.",
+    "zh": "一块巨石从山上滚了下来。",
+    "g": 2,
+    "cz": [
+     [
+      "巨石",
+      1
+     ],
+     [
+      "山上",
+      7
+     ],
+     [
+      "滚了下来",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The workers moved a massive stone to build the new bridge last spring.",
+    "zh": "去年春天，工人们搬动了一块巨石来修建新桥。",
+    "g": 3,
+    "cz": [
+     [
+      "去年春天",
+      12
+     ],
+     [
+      "工人们",
+      1
+     ],
+     [
+      "巨石",
+      4
+     ],
+     [
+      "新桥",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "masterpiece",
+  "zh": "杰作",
+  "syllables": [
+   "mas",
+   "ter",
+   "piece"
+  ],
+  "tones": [
+   3,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This painting is Dad's masterpiece.",
+    "zh": "这幅画是爸爸的杰作。",
+    "g": 1,
+    "cz": [
+     [
+      "画",
+      1
+     ],
+     [
+      "爸爸",
+      3
+     ],
+     [
+      "杰作",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The girl made a masterpiece with paper and glue.",
+    "zh": "女孩用纸和胶水做了一件杰作。",
+    "g": 2,
+    "cz": [
+     [
+      "女孩",
+      1
+     ],
+     [
+      "纸",
+      6
+     ],
+     [
+      "胶水",
+      8
+     ],
+     [
+      "杰作",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma spent three years on her masterpiece and everyone in town loves it.",
+    "zh": "奶奶花了三年创作她的杰作，镇上的人都很喜欢。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "三年",
+      3
+     ],
+     [
+      "杰作",
+      6
+     ],
+     [
+      "镇上的人",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mate",
+  "zh": "伙伴",
+  "syllables": [
+   "mate"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My little mate helps me.",
+    "zh": "我的小伙伴帮我。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "伙伴",
+      2
+     ],
+     [
+      "帮",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The baby monkey never leaves its mate alone.",
+    "zh": "小猴子从不把它的伙伴独自留下。",
+    "g": 2,
+    "cz": [
+     [
+      "小猴子",
+      0
+     ],
+     [
+      "伙伴",
+      6
+     ],
+     [
+      "独自留下",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The lost penguin swims far away to find its best mate again.",
+    "zh": "走失的企鹅游了很远，去寻找它最好的伙伴。",
+    "g": 3,
+    "cz": [
+     [
+      "走失的",
+      0
+     ],
+     [
+      "企鹅",
+      2
+     ],
+     [
+      "游了很远",
+      3
+     ],
+     [
+      "最好的",
+      9
+     ],
+     [
+      "伙伴",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "materialism",
+  "zh": "唯物主义",
+  "syllables": [
+   "ma",
+   "te",
+   "ri",
+   "al",
+   "ism"
+  ],
+  "tones": [
+   2,
+   5,
+   4,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandpa studies materialism at night.",
+    "zh": "爷爷晚上学习唯物主义。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "晚上",
+      3
+     ],
+     [
+      "学习",
+      2
+     ],
+     [
+      "唯物主义",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We learned about materialism in our history class today.",
+    "zh": "今天我们在历史课上学习了唯物主义。",
+    "g": 2,
+    "cz": [
+     [
+      "今天",
+      8
+     ],
+     [
+      "历史课",
+      6
+     ],
+     [
+      "唯物主义",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The philosophy teacher explains materialism with simple examples that every student can understand well.",
+    "zh": "哲学老师用每个学生都能听懂的简单例子讲解唯物主义。",
+    "g": 3,
+    "cz": [
+     [
+      "哲学老师",
+      1
+     ],
+     [
+      "例子",
+      7
+     ],
+     [
+      "讲解",
+      3
+     ],
+     [
+      "唯物主义",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mathematical",
+  "zh": "数学的",
+  "syllables": [
+   "math",
+   "e",
+   "mat",
+   "i",
+   "cal"
+  ],
+  "tones": [
+   3,
+   5,
+   4,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She loves mathematical puzzles very much.",
+    "zh": "她非常喜欢数学谜题。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "非常喜欢",
+      1
+     ],
+     [
+      "数学谜题",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The little boy has a very mathematical mind.",
+    "zh": "这个小男孩有很强的数学头脑。",
+    "g": 2,
+    "cz": [
+     [
+      "小男孩",
+      2
+     ],
+     [
+      "数学头脑",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher uses fun games to teach mathematical ideas in class every Friday afternoon.",
+    "zh": "我们老师每周五下午都在课堂上用有趣的游戏教数学知识。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "每周五下午",
+      12
+     ],
+     [
+      "游戏",
+      4
+     ],
+     [
+      "数学",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "maths",
+  "zh": "数学",
+  "syllables": [
+   "maths"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I am good at maths.",
+    "zh": "我数学学得很好。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "数学",
+      4
+     ],
+     [
+      "很好",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My sister does her maths homework before dinner.",
+    "zh": "我姐姐晚饭前做数学作业。",
+    "g": 2,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "晚饭前",
+      7
+     ],
+     [
+      "数学",
+      4
+     ],
+     [
+      "作业",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The new teacher makes maths fun with songs and little games about numbers.",
+    "zh": "新老师用歌曲和关于数字的小游戏让数学变得有趣。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      2
+     ],
+     [
+      "歌曲",
+      7
+     ],
+     [
+      "数字",
+      12
+     ],
+     [
+      "数学",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mayor",
+  "zh": "市长",
+  "syllables": [
+   "may",
+   "or"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The mayor visits our school today.",
+    "zh": "市长今天参观我们学校。",
+    "g": 1,
+    "cz": [
+     [
+      "市长",
+      1
+     ],
+     [
+      "今天",
+      5
+     ],
+     [
+      "参观",
+      2
+     ],
+     [
+      "学校",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The mayor promised to build a new park.",
+    "zh": "市长承诺修建一座新公园。",
+    "g": 2,
+    "cz": [
+     [
+      "市长",
+      1
+     ],
+     [
+      "承诺",
+      2
+     ],
+     [
+      "新公园",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our mayor opened the new library last week and gave each child a book.",
+    "zh": "我们的市长上周为新图书馆揭幕，并送给每个孩子一本书。",
+    "g": 3,
+    "cz": [
+     [
+      "市长",
+      1
+     ],
+     [
+      "上周",
+      6
+     ],
+     [
+      "图书馆",
+      5
+     ],
+     [
+      "孩子",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "meadow",
+  "zh": "草地",
+  "syllables": [
+   "mead",
+   "ow"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The sheep sleep on the meadow.",
+    "zh": "羊群睡在草地上。",
+    "g": 1,
+    "cz": [
+     [
+      "羊群",
+      1
+     ],
+     [
+      "睡",
+      2
+     ],
+     [
+      "草地",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We had a picnic on the green meadow.",
+    "zh": "我们在绿绿的草地上野餐。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "草地",
+      7
+     ],
+     [
+      "野餐",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In spring, the whole meadow turns bright yellow with thousands of little flowers everywhere.",
+    "zh": "春天，整片草地开满了到处可见的小黄花。",
+    "g": 3,
+    "cz": [
+     [
+      "春天",
+      1
+     ],
+     [
+      "草地",
+      4
+     ],
+     [
+      "小黄花",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "meantime",
+  "zh": "其间；同时",
+  "syllables": [
+   "mean",
+   "time"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Please wait here in the meantime.",
+    "zh": "请你在这里等一会儿。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "在这里等一会儿",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mom cooks dinner; I play in the meantime.",
+    "zh": "妈妈做晚饭，我趁这段时间玩。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "做晚饭",
+      1
+     ],
+     [
+      "趁这段时间",
+      7
+     ],
+     [
+      "玩",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The game stopped for rain; in the meantime, the players drank some juice.",
+    "zh": "比赛因下雨暂停，其间球员们喝了些果汁。",
+    "g": 3,
+    "cz": [
+     [
+      "比赛",
+      0
+     ],
+     [
+      "下雨",
+      4
+     ],
+     [
+      "其间",
+      7
+     ],
+     [
+      "球员们",
+      9
+     ],
+     [
+      "果汁",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "measurable",
+  "zh": "可测量的",
+  "syllables": [
+   "meas",
+   "ur",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   3,
+   4,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Height is a measurable thing.",
+    "zh": "身高是可测量的。",
+    "g": 1,
+    "cz": [
+     [
+      "身高",
+      0
+     ],
+     [
+      "可测量",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The doctor checks measurable things like weight and height.",
+    "zh": "医生检查体重和身高等可测量的项目。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "检查",
+      2
+     ],
+     [
+      "体重",
+      6
+     ],
+     [
+      "身高",
+      8
+     ],
+     [
+      "可测量",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The science teacher says every measurable change in the plant can be written down.",
+    "zh": "科学老师说植物里每一个可测量的变化都可以记录下来。",
+    "g": 3,
+    "cz": [
+     [
+      "科学老师",
+      0
+     ],
+     [
+      "植物",
+      9
+     ],
+     [
+      "可测量",
+      5
+     ],
+     [
+      "变化",
+      6
+     ],
+     [
+      "记录下来",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mechanic",
+  "zh": "修理工",
+  "syllables": [
+   "me",
+   "chan",
+   "ic"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The mechanic fixed our car fast.",
+    "zh": "修理工很快修好了我们的车。",
+    "g": 1,
+    "cz": [
+     [
+      "修理工",
+      1
+     ],
+     [
+      "修好",
+      2
+     ],
+     [
+      "车",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Uncle Li is a mechanic who fixes bikes.",
+    "zh": "李叔叔是一位会修自行车的修理工。",
+    "g": 2,
+    "cz": [
+     [
+      "李叔叔",
+      0
+     ],
+     [
+      "自行车",
+      7
+     ],
+     [
+      "修理工",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The mechanic checked the old bus carefully before the family started their long trip.",
+    "zh": "修理工在这家人开始长途旅行前仔细检查了旧巴士。",
+    "g": 3,
+    "cz": [
+     [
+      "修理工",
+      1
+     ],
+     [
+      "长途旅行",
+      13
+     ],
+     [
+      "检查",
+      2
+     ],
+     [
+      "巴士",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mechanical",
+  "zh": "机械的",
+  "syllables": [
+   "me",
+   "chan",
+   "i",
+   "cal"
+  ],
+  "tones": [
+   2,
+   4,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This toy dog is mechanical.",
+    "zh": "这只玩具狗是机械的。",
+    "g": 1,
+    "cz": [
+     [
+      "玩具狗",
+      2
+     ],
+     [
+      "机械",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa has an old mechanical clock in his room.",
+    "zh": "爷爷房间里有一台旧机械钟。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "房间",
+      2
+     ],
+     [
+      "机械钟",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The museum keeps a mechanical bird that flaps its wings for visitors.",
+    "zh": "博物馆里有一只为游客扇动翅膀的机械鸟。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "游客",
+      11
+     ],
+     [
+      "翅膀",
+      9
+     ],
+     [
+      "机械鸟",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mechanically",
+  "zh": "机械地",
+  "syllables": [
+   "me",
+   "chan",
+   "i",
+   "cal",
+   "ly"
+  ],
+  "tones": [
+   2,
+   4,
+   5,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The robot moves mechanically and slowly.",
+    "zh": "机器人移动得机械而缓慢。",
+    "g": 1,
+    "cz": [
+     [
+      "机器人",
+      0
+     ],
+     [
+      "机械",
+      3
+     ],
+     [
+      "缓慢",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "He answered the questions mechanically without thinking.",
+    "zh": "他不加思考地机械回答了问题。",
+    "g": 2,
+    "cz": [
+     [
+      "机械",
+      4
+     ],
+     [
+      "回答",
+      1
+     ],
+     [
+      "问题",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The parrot repeats the same words mechanically every morning until someone gives it food.",
+    "zh": "鹦鹉每天早上机械地重复同样的话，直到有人给它食物。",
+    "g": 3,
+    "cz": [
+     [
+      "鹦鹉",
+      0
+     ],
+     [
+      "机械地",
+      6
+     ],
+     [
+      "重复",
+      2
+     ],
+     [
+      "食物",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mechanics",
+  "zh": "力学；机械学",
+  "syllables": [
+   "me",
+   "chan",
+   "ics"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We study mechanics in science class.",
+    "zh": "我们在科学课上学习力学。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "科学课",
+      4
+     ],
+     [
+      "学习",
+      1
+     ],
+     [
+      "力学",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My brother loves mechanics and builds tiny robots.",
+    "zh": "我哥哥喜欢力学，还会组装小机器人。",
+    "g": 2,
+    "cz": [
+     [
+      "哥哥",
+      1
+     ],
+     [
+      "力学",
+      3
+     ],
+     [
+      "组装",
+      5
+     ],
+     [
+      "机器人",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The old engineer teaches mechanics to young workers at the factory every summer.",
+    "zh": "这位老工程师每年夏天在工厂教年轻工人力学。",
+    "g": 3,
+    "cz": [
+     [
+      "老工程师",
+      2
+     ],
+     [
+      "每年夏天",
+      11
+     ],
+     [
+      "工厂",
+      10
+     ],
+     [
+      "力学",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mediterranean",
+  "zh": "地中海",
+  "syllables": [
+   "med",
+   "i",
+   "ter",
+   "ra",
+   "ne",
+   "an"
+  ],
+  "tones": [
+   3,
+   5,
+   4,
+   2,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We swam in the Mediterranean Sea.",
+    "zh": "我们在地中海里游泳。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "地中海",
+      4
+     ],
+     [
+      "游泳",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Many ships carry fruit across the Mediterranean every day.",
+    "zh": "许多船只每天载着水果跨越地中海。",
+    "g": 2,
+    "cz": [
+     [
+      "许多船只",
+      0
+     ],
+     [
+      "水果",
+      3
+     ],
+     [
+      "跨越",
+      4
+     ],
+     [
+      "地中海",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Italy is a lovely country near the Mediterranean with sunny beaches and old towns.",
+    "zh": "意大利是地中海附近一个美丽的国家，有阳光沙滩和古城。",
+    "g": 3,
+    "cz": [
+     [
+      "意大利",
+      0
+     ],
+     [
+      "地中海",
+      7
+     ],
+     [
+      "国家",
+      4
+     ],
+     [
+      "沙滩",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "melt",
+  "zh": "融化",
+  "syllables": [
+   "melt"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Ice melts in the hot sun.",
+    "zh": "冰在烈日下融化。",
+    "g": 1,
+    "cz": [
+     [
+      "冰",
+      0
+     ],
+     [
+      "烈日",
+      4
+     ],
+     [
+      "融化",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The snowman melts when the warm wind blows.",
+    "zh": "暖风吹来时，雪人融化了。",
+    "g": 2,
+    "cz": [
+     [
+      "暖风",
+      5
+     ],
+     [
+      "雪人",
+      1
+     ],
+     [
+      "融化",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom put the chocolate near the fire, and it slowly melted into smooth liquid.",
+    "zh": "妈妈把巧克力放在火边，它慢慢融化成了顺滑的液体。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "巧克力",
+      3
+     ],
+     [
+      "火边",
+      6
+     ],
+     [
+      "融化",
+      10
+     ],
+     [
+      "液体",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mercury",
+  "zh": "水银；水星",
+  "syllables": [
+   "mer",
+   "cu",
+   "ry"
+  ],
+  "tones": [
+   3,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Mercury is a shiny silver metal.",
+    "zh": "水银是一种闪亮的银色金属。",
+    "g": 1,
+    "cz": [
+     [
+      "水银",
+      0
+     ],
+     [
+      "金属",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Old thermometers used mercury to show the temperature.",
+    "zh": "旧温度计用水银来显示温度。",
+    "g": 2,
+    "cz": [
+     [
+      "旧温度计",
+      1
+     ],
+     [
+      "水银",
+      3
+     ],
+     [
+      "温度",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The science teacher showed us how mercury inside a thermometer rises on hot days.",
+    "zh": "科学老师给我们看温度计里的水银如何在热天升高。",
+    "g": 3,
+    "cz": [
+     [
+      "科学老师",
+      0
+     ],
+     [
+      "温度计",
+      9
+     ],
+     [
+      "水银",
+      6
+     ],
+     [
+      "热天",
+      12
+     ],
+     [
+      "升高",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mere",
+  "zh": "仅仅的",
+  "syllables": [
+   "mere"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "A mere puppy won the race.",
+    "zh": "仅仅一只小狗就赢了比赛。",
+    "g": 1,
+    "cz": [
+     [
+      "仅仅",
+      1
+     ],
+     [
+      "小狗",
+      2
+     ],
+     [
+      "赢",
+      3
+     ],
+     [
+      "比赛",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The mere smell of bread makes me hungry.",
+    "zh": "光是面包的香味就让我饿了。",
+    "g": 2,
+    "cz": [
+     [
+      "光是",
+      1
+     ],
+     [
+      "香味",
+      2
+     ],
+     [
+      "饿",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our team won the game by a mere two points.",
+    "zh": "我们队仅以两分之差赢了比赛。",
+    "g": 3,
+    "cz": [
+     [
+      "我们队",
+      0
+     ],
+     [
+      "两分",
+      7
+     ],
+     [
+      "赢",
+      3
+     ],
+     [
+      "比赛",
+      4
+     ]
+    ]
+   }
+  ]
+ }
+]

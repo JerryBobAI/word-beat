@@ -1,0 +1,327 @@
+[
+ {
+  "word": "employee",
+  "zh": "雇员",
+  "syllables": ["em", "ploy", "ee"],
+  "tones": [2, 1, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The employee waves hello.", "zh": "这位雇员挥手问好。", "g": 1, "cz": [["这位雇员", 1], ["挥手", 2], ["问好", 3]]},
+   {"t": "My aunt is an employee at the zoo.", "zh": "我姑姑是动物园的一名雇员。", "g": 2, "cz": [["我姑姑", 1], ["动物园", 6], ["雇员", 4]]},
+   {"t": "The new employee learned to feed the penguins in her first week.", "zh": "新来的雇员在第一周里学着喂企鹅。", "g": 3, "cz": [["新来的雇员", 2], ["第一周", 10], ["学着喂", 3], ["企鹅", 7]]}
+  ]
+ },
+ {
+  "word": "employer",
+  "zh": "雇主",
+  "syllables": ["em", "ploy", "er"],
+  "tones": [2, 1, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "My employer is very kind.", "zh": "我的雇主非常和善。", "g": 1, "cz": [["我的雇主", 1], ["和善", 4]]},
+   {"t": "The boss is the employer of ten workers.", "zh": "这位老板是十名工人的雇主。", "g": 2, "cz": [["这位老板", 1], ["工人", 6], ["雇主", 4]]},
+   {"t": "The kind employer gave every worker a warm jacket before the cold winter arrived.", "zh": "在寒冷的冬天到来之前，好心的雇主给每位工人发了一件暖和的夹克。", "g": 3, "cz": [["寒冷的冬天到来之前", 9], ["好心的雇主", 2], ["工人", 5], ["夹克", 8]]}
+  ]
+ },
+ {
+  "word": "employment",
+  "zh": "雇佣，工作",
+  "syllables": ["em", "ploy", "ment"],
+  "tones": [2, 1, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "She found employment at a farm.", "zh": "她在农场找到了一份工作。", "g": 1, "cz": [["她", 0], ["农场", 5], ["工作", 2]]},
+   {"t": "Grandpa got his first employment at a bakery.", "zh": "爷爷的第一份工作是在面包店。", "g": 2, "cz": [["爷爷", 0], ["工作", 4], ["面包店", 7]]},
+   {"t": "The factory in our town gives employment to many parents after the New Year.", "zh": "新年过后，镇上的工厂给许多父母提供了工作。", "g": 3, "cz": [["新年过后", 10], ["工厂", 1], ["父母", 8], ["工作", 6]]}
+  ]
+ },
+ {
+  "word": "enable",
+  "zh": "使能够",
+  "syllables": ["en", "able"],
+  "tones": [1, 2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Money can enable big dreams.", "zh": "钱能使大梦想成为可能。", "g": 1, "cz": [["钱", 0], ["使", 2], ["大梦想", 3]]},
+   {"t": "The new ramp will enable wheelchairs to enter.", "zh": "新的坡道能让轮椅进入。", "g": 2, "cz": [["新的坡道", 2], ["能让", 4], ["轮椅", 5]]},
+   {"t": "Night lights enable little bats to find food safely after the sun goes down.", "zh": "夜灯使小蝙蝠能在太阳落山后安全找食物。", "g": 3, "cz": [["夜灯", 1], ["使", 2], ["小蝙蝠", 4], ["太阳落山后", 11], ["安全", 8], ["食物", 7]]}
+  ]
+ },
+ {
+  "word": "enclose",
+  "zh": "围住；附上",
+  "syllables": ["en", "close"],
+  "tones": [1, 2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Walls enclose the old garden.", "zh": "围墙把古老的花园围住了。", "g": 1, "cz": [["围墙", 0], ["花园", 4], ["围住", 1]]},
+   {"t": "Please enclose your photo with the letter.", "zh": "请在信里附上你的照片。", "g": 2, "cz": [["请", 0], ["信", 5], ["附上", 1], ["照片", 3]]},
+   {"t": "The farmer will enclose the vegetable patch with a fence to keep rabbits out.", "zh": "农民会用篱笆把菜地围起来，不让兔子进去。", "g": 3, "cz": [["农民", 1], ["篱笆", 9], ["菜地", 6], ["围起来", 3], ["兔子", 12]]}
+  ]
+ },
+ {
+  "word": "encounter",
+  "zh": "遇到",
+  "syllables": ["en", "coun", "ter"],
+  "tones": [1, 3, 2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "We encounter deer on hikes.", "zh": "我们远足时会遇到鹿。", "g": 1, "cz": [["我们", 0], ["远足时", 4], ["遇到", 1], ["鹿", 2]]},
+   {"t": "You may encounter a fox near the woods.", "zh": "你可能在树林附近遇到狐狸。", "g": 2, "cz": [["你", 0], ["可能", 1], ["树林", 6], ["遇到", 2], ["狐狸", 4]]},
+   {"t": "On the school trip we encountered many strange insects under the old logs.", "zh": "在学校组织的远足中，我们在旧木头下遇到了许多奇怪的虫子。", "g": 3, "cz": [["学校组织的远足中", 2], ["旧木头下", 10], ["遇到了", 5], ["虫子", 8]]}
+  ]
+ },
+ {
+  "word": "endure",
+  "zh": "忍受",
+  "syllables": ["en", "dure"],
+  "tones": [1, 2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Camels endure the hot desert.", "zh": "骆驼能忍受炎热的沙漠。", "g": 1, "cz": [["骆驼", 0], ["忍受", 1], ["沙漠", 4]]},
+   {"t": "The little tree can endure a long dry summer.", "zh": "小树能忍受漫长干旱的夏天。", "g": 2, "cz": [["小树", 2], ["能忍受", 4], ["漫长", 6], ["干旱", 7], ["夏天", 8]]},
+   {"t": "The brave climbers endured the freezing wind for hours before they reached the top.", "zh": "勇敢的登山者在寒风中忍受了几个小时，终于到达山顶。", "g": 3, "cz": [["勇敢的登山者", 2], ["寒风", 6], ["忍受", 3], ["几个小时", 8], ["终于", 10], ["山顶", 13]]}
+  ]
+ },
+ {
+  "word": "enforce",
+  "zh": "强制执行",
+  "syllables": ["en", "force"],
+  "tones": [1, 2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Police enforce the traffic rules.", "zh": "警察执行交通规则。", "g": 1, "cz": [["警察", 0], ["执行", 1], ["交通规则", 4]]},
+   {"t": "Teachers enforce the rule about quiet reading time.", "zh": "老师执行安静阅读时间的规定。", "g": 2, "cz": [["老师", 0], ["执行", 1], ["安静阅读", 5], ["规定", 3]]},
+   {"t": "Park guards enforce the no-swimming rule to keep children safe near the lake.", "zh": "公园管理员执行禁止游泳的规定，让孩子们在湖边保持安全。", "g": 3, "cz": [["公园管理员", 1], ["执行", 2], ["禁止游泳", 4], ["规定", 5], ["湖边", 12]]}
+  ]
+ },
+ {
+  "word": "engage",
+  "zh": "从事，吸引",
+  "syllables": ["en", "gage"],
+  "tones": [1, 2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Puzzles engage my mind.", "zh": "拼图能吸引我的思维。", "g": 1, "cz": [["拼图", 0], ["吸引", 1], ["思维", 3]]},
+   {"t": "The story will engage young readers from the start.", "zh": "这个故事从一开始就能吸引小读者。", "g": 2, "cz": [["这个故事", 1], ["吸引", 3], ["小读者", 5]]},
+   {"t": "Our science teacher uses fun games to engage every student in the class quickly.", "zh": "我们的科学老师用有趣的游戏快速吸引班上每个学生。", "g": 3, "cz": [["科学老师", 2], ["有趣的游戏", 4], ["吸引", 7], ["每个学生", 8]]}
+  ]
+ },
+ {
+  "word": "engineering",
+  "zh": "工程",
+  "syllables": ["en", "gi", "neer", "ing"],
+  "tones": [2, 1, 3, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad works in engineering.", "zh": "爸爸从事工程工作。", "g": 1, "cz": [["爸爸", 0], ["工程", 3]]},
+   {"t": "My cousin builds robots for her engineering class.", "zh": "我表姐为工程课制作机器人。", "g": 2, "cz": [["我表姐", 1], ["工程课", 6], ["制作", 2], ["机器人", 3]]},
+   {"t": "The bridge took three years of careful engineering before cars could drive across it.", "zh": "这座桥经过三年的精心工程，汽车才能开过去。", "g": 3, "cz": [["这座桥", 1], ["三年", 3], ["精心工程", 7], ["汽车", 9], ["开过去", 11]]}
+  ]
+ },
+ {
+  "word": "englishman",
+  "zh": "英国男人",
+  "syllables": ["eng", "lish", "man"],
+  "tones": [1, 2, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The Englishman wears a red coat.", "zh": "那个英国男人穿红外套。", "g": 1, "cz": [["英国男人", 1], ["穿", 2], ["红", 4], ["外套", 5]]},
+   {"t": "An Englishman visited our school to talk about London.", "zh": "一位英国男人来我们学校讲伦敦的事。", "g": 2, "cz": [["英国男人", 1], ["我们学校", 3], ["讲", 6], ["伦敦", 7]]},
+   {"t": "The tall Englishman showed us photos of Big Ben and told funny stories.", "zh": "那个高个子英国男人给我们看了大本钟的照片，还讲了有趣的故事。", "g": 3, "cz": [["高个子英国男人", 2], ["大本钟", 7], ["照片", 5], ["有趣的故事", 11]]}
+  ]
+ },
+ {
+  "word": "enhance",
+  "zh": "增强，提高",
+  "syllables": ["en", "hance"],
+  "tones": [1, 2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Spices enhance the soup taste.", "zh": "香料能增强汤的味道。", "g": 1, "cz": [["香料", 0], ["增强", 1], ["味道", 4]]},
+   {"t": "Practice will enhance your swimming skills this summer.", "zh": "今年夏天练习能提高你的游泳技能。", "g": 2, "cz": [["练习", 0], ["提高", 2], ["游泳", 4], ["技能", 5]]},
+   {"t": "Adding pictures will enhance the school report and help everyone understand the topic better.", "zh": "加上插图能增强学校报告的效果，帮大家更好地理解主题。", "g": 3, "cz": [["插图", 2], ["增强", 3], ["学校报告", 6], ["理解", 11], ["主题", 13]]}
+  ]
+ },
+ {
+  "word": "enormous",
+  "zh": "巨大的",
+  "syllables": ["e", "nor", "mous"],
+  "tones": [2, 1, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "An elephant is enormous.", "zh": "大象非常巨大。", "g": 1, "cz": [["大象", 1], ["巨大", 3]]},
+   {"t": "We saw an enormous cake at the party.", "zh": "我们在派对上看到一个巨大的蛋糕。", "g": 2, "cz": [["我们", 0], ["派对", 6], ["看到", 2], ["巨大的", 3], ["蛋糕", 4]]},
+   {"t": "An enormous wave splashed over the rocks and soaked everyone on the wooden bridge.", "zh": "一个巨浪拍过礁石，把木桥上的每个人都浇湿了。", "g": 3, "cz": [["巨浪", 1], ["拍过", 3], ["礁石", 6], ["木桥", 12], ["每个人", 9]]}
+  ]
+ },
+ {
+  "word": "enroll",
+  "zh": "注册，报名",
+  "syllables": ["en", "roll"],
+  "tones": [1, 2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "I enroll in art class.", "zh": "我报名上美术课。", "g": 1, "cz": [["我", 0], ["报名", 1], ["美术课", 3]]},
+   {"t": "Amy will enroll in the swimming course next week.", "zh": "艾米下周要报名参加游泳课。", "g": 2, "cz": [["艾米", 1], ["下周", 7], ["报名", 2], ["游泳课", 5]]},
+   {"t": "Twenty kids enrolled in the chess club after the teacher showed a fun game.", "zh": "老师演示了一个好玩的开局后，二十个孩子报名参加了象棋社。", "g": 3, "cz": [["老师", 8], ["二十个孩子", 1], ["报名", 2], ["象棋社", 5]]}
+  ]
+ },
+ {
+  "word": "ensure",
+  "zh": "确保",
+  "syllables": ["en", "sure"],
+  "tones": [1, 2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Check twice to ensure safety.", "zh": "检查两遍确保安全。", "g": 1, "cz": [["检查两遍", 0], ["确保", 3], ["安全", 4]]},
+   {"t": "Helmets ensure that riders stay safe on bikes.", "zh": "头盔确保骑车人的安全。", "g": 2, "cz": [["头盔", 0], ["确保", 1], ["安全", 5]]},
+   {"t": "Farmers check the sky to ensure the crops get rain during the growing season.", "zh": "农民察看天空，确保庄稼在生长季得到雨水。", "g": 3, "cz": [["农民", 0], ["察看天空", 1], ["确保", 5], ["庄稼", 6], ["雨水", 9]]}
+  ]
+ },
+ {
+  "word": "enthusiasm",
+  "zh": "热情",
+  "syllables": ["en", "thu", "si", "asm"],
+  "tones": [1, 3, 2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "He shows real enthusiasm.", "zh": "他表现出真正的热情。", "g": 1, "cz": [["他", 0], ["热情", 3]]},
+   {"t": "The kids joined the club with great enthusiasm.", "zh": "孩子们满怀热情地加入了社团。", "g": 2, "cz": [["孩子们", 1], ["热情", 7], ["加入了", 4]]},
+   {"t": "Our grandpa talks about trains with such enthusiasm that everyone wants to ride too.", "zh": "爷爷满怀热情地讲火车，让每个人都想去坐一坐。", "g": 3, "cz": [["爷爷", 1], ["热情", 7], ["火车", 4], ["每个人", 8]]}
+  ]
+ },
+ {
+  "word": "entitle",
+  "zh": "使有权",
+  "syllables": ["en", "ti", "tle"],
+  "tones": [1, 2, 1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Tickets entitle you to enter.", "zh": "票使你有权进入。", "g": 1, "cz": [["票", 0], ["使你有权", 1], ["进入", 4]]},
+   {"t": "This card will entitle you to one free book.", "zh": "这张卡让你有权免费领一本书。", "g": 2, "cz": [["这张卡", 1], ["让你有权", 3], ["免费", 7], ["一本书", 6]]},
+   {"t": "Library passes entitle whole families to visit every museum in the city for free.", "zh": "图书馆的通行证让全家有权免费参观城里的每家博物馆。", "g": 3, "cz": [["图书馆", 3], ["通行证", 1], ["全家", 4], ["有权", 2], ["免费", 12], ["博物馆", 8]]}
+  ]
+ },
+ {
+  "word": "episode",
+  "zh": "一集",
+  "syllables": ["ep", "i", "sode"],
+  "tones": [1, 1, 2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "We watched a funny episode.", "zh": "我们看了一集有趣的节目。", "g": 1, "cz": [["我们", 0], ["一集", 4], ["有趣", 3]]},
+   {"t": "The panda episode of that show made everyone laugh.", "zh": "那档节目的熊猫那一集逗笑了所有人。", "g": 2, "cz": [["那档节目", 4], ["那一集", 2], ["逗笑", 6], ["所有人", 8]]},
+   {"t": "Grandma told us about the episode when our family first moved to this town.", "zh": "奶奶给我们讲了我们家刚搬到这座小城时的那段往事。", "g": 3, "cz": [["奶奶", 0], ["我们家", 8], ["小城", 13], ["那段往事", 5]]}
+  ]
+ },
+ {
+  "word": "equation",
+  "zh": "方程式",
+  "syllables": ["e", "qua", "tion"],
+  "tones": [2, 1, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "This math equation is easy.", "zh": "这道数学方程很简单。", "g": 1, "cz": [["数学", 1], ["方程", 2], ["简单", 4]]},
+   {"t": "Can you solve the equation on the blackboard?", "zh": "你能解出黑板上的方程吗？", "g": 2, "cz": [["你", 1], ["解出", 2], ["黑板", 7], ["方程", 4]]},
+   {"t": "The teacher wrote a long equation and we solved it together step by step.", "zh": "老师写了一个长长的方程，我们一步一步一起解了出来。", "g": 3, "cz": [["老师", 1], ["方程", 5], ["一步一步", 11], ["解了出来", 8]]}
+  ]
+ },
+ {
+  "word": "equivalent",
+  "zh": "等同物；相当的",
+  "syllables": ["e", "qui", "va", "lent"],
+  "tones": [2, 1, 3, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Two halves are equivalent amounts.", "zh": "两半是等同的量。", "g": 1, "cz": [["两半", 1], ["等同的", 2], ["量", 3]]},
+   {"t": "Ten dimes are equivalent to one dollar coin.", "zh": "十枚一角硬币等同于一美元硬币。", "g": 2, "cz": [["一角硬币", 1], ["等同于", 3], ["一美元硬币", 5]]},
+   {"t": "Four small squares are equivalent to one big square in area.", "zh": "四个小正方形的面积等同于一个大正方形。", "g": 3, "cz": [["四个小正方形", 1], ["面积", 10], ["等同于", 4], ["大正方形", 7]]}
+  ]
+ },
+ {
+  "word": "era",
+  "zh": "时代",
+  "syllables": ["e", "ra"],
+  "tones": [1, 2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Dinosaurs lived in an older era.", "zh": "恐龙生活在更早的年代。", "g": 1, "cz": [["恐龙", 0], ["更早", 4], ["年代", 5]]},
+   {"t": "The museum shows toys from a different era.", "zh": "博物馆展示来自不同时代的玩具。", "g": 2, "cz": [["博物馆", 1], ["时代", 7], ["玩具", 3]]},
+   {"t": "Before phones, people wrote letters, so grandma calls that gentle era the letter age.", "zh": "在没有手机的年代人们写信，所以奶奶把那段温柔的岁月称为书信时代。", "g": 3, "cz": [["人们写信", 2], ["奶奶", 6], ["岁月", 10], ["书信时代", 12]]}
+  ]
+ },
+ {
+  "word": "erect",
+  "zh": "竖立；建造",
+  "syllables": ["e", "rect"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "They erect a tall tent.", "zh": "他们竖起一顶高帐篷。", "g": 1, "cz": [["他们", 0], ["竖起", 1], ["帐篷", 4]]},
+   {"t": "The scouts erect a flag pole every morning.", "zh": "童子军每天早上都竖起旗杆。", "g": 2, "cz": [["童子军", 1], ["每天早上", 6], ["竖起", 2], ["旗杆", 4]]},
+   {"t": "Workers will erect a new scoreboard beside the field before the first game.", "zh": "工人们会在第一场比赛前在场边竖起一块新记分牌。", "g": 3, "cz": [["工人们", 0], ["第一场比赛前", 10], ["场边", 7], ["竖起", 2], ["记分牌", 5]]}
+  ]
+ },
+ {
+  "word": "essential",
+  "zh": "必不可少",
+  "syllables": ["es", "sen", "tial"],
+  "tones": [2, 1, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Water is essential for life.", "zh": "水对生命必不可少。", "g": 1, "cz": [["水", 0], ["生命", 3], ["必不可少", 2]]},
+   {"t": "Good sleep is essential for growing kids.", "zh": "好睡眠对成长中的孩子必不可少。", "g": 2, "cz": [["好睡眠", 1], ["孩子", 5], ["必不可少", 3]]},
+   {"t": "Sunlight, air and water are essential for every plant and animal to stay alive.", "zh": "阳光、空气和水是每种动植物存活所必不可少的。", "g": 3, "cz": [["阳光", 0], ["空气", 1], ["动植物", 8], ["必不可少", 5]]}
+  ]
+ },
+ {
+  "word": "establish",
+  "zh": "建立",
+  "syllables": ["es", "tab", "lish"],
+  "tones": [2, 1, 3],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Grandpa helped establish our park.", "zh": "爷爷参与建立了我们的公园。", "g": 1, "cz": [["爷爷", 0], ["建立", 2], ["公园", 3]]},
+   {"t": "The city will establish a new science center.", "zh": "这座城市将建立一个新的科学中心。", "g": 2, "cz": [["城市", 1], ["建立", 3], ["科学中心", 6]]},
+   {"t": "Our school established a reading corner last year and everyone borrows books every week.", "zh": "我们学校去年设立了读书角，现在大家每周都去借书。", "g": 3, "cz": [["我们学校", 1], ["设立了", 2], ["读书角", 4], ["借书", 10]]}
+  ]
+ },
+ {
+  "word": "establishment",
+  "zh": "机构；建立",
+  "syllables": ["es", "tab", "lish", "ment"],
+  "tones": [2, 1, 3, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Our library is a famous establishment.", "zh": "我们的图书馆是一家有名的机构。", "g": 1, "cz": [["图书馆", 1], ["有名", 3], ["机构", 5]]},
+   {"t": "That little bakery is a family establishment.", "zh": "那家小面包店是一家家族老店。", "g": 2, "cz": [["小面包店", 2], ["家族", 5], ["老店", 6]]},
+   {"t": "The new research establishment brought many scientists and their families to our quiet town.", "zh": "新的研究机构把许多科学家和他们的家人带到了我们安静的小城。", "g": 3, "cz": [["研究机构", 3], ["科学家", 4], ["家人", 7], ["小城", 13]]}
+  ]
+ }
+]

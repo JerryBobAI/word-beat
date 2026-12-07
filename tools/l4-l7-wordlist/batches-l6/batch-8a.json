@@ -1,0 +1,327 @@
+[
+ {
+  "word": "estate",
+  "zh": "庄园",
+  "syllables": ["e", "state"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "They visited a big estate.", "zh": "他们参观了一座大庄园。", "g": 1, "cz": [["他们", 0], ["大", 3], ["庄园", 4]]},
+   {"t": "My uncle works on a large estate nearby.", "zh": "我叔叔在附近一座大庄园工作。", "g": 2, "cz": [["我叔叔", 0], ["附近", 7], ["大庄园", 6]]},
+   {"t": "The old estate has a big garden, a lake, and many tall trees.", "zh": "那座旧庄园有个大花园、一个湖，还有许多高高的树。", "g": 3, "cz": [["那座旧庄园", 2], ["大花园", 6], ["湖", 8], ["许多", 10], ["树", 12]]}
+  ]
+ },
+ {
+  "word": "estimate",
+  "zh": "估计",
+  "syllables": ["es", "ti", "mate"],
+  "tones": [1, 3, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Can you estimate the price?", "zh": "你能估计这个价格吗？", "g": 1, "cz": [["你", 1], ["估计", 2], ["价格", 4]]},
+   {"t": "Please estimate how many balls are in the box.", "zh": "请估计盒子里有多少个球。", "g": 2, "cz": [["请", 0], ["估计", 1], ["盒子", 7], ["球", 8]]},
+   {"t": "The teacher asked us to estimate the number of stars on the blackboard picture.", "zh": "老师让我们估计图画里星星的数量。", "g": 3, "cz": [["老师", 1], ["我们", 3], ["估计", 5], ["星星", 9], ["数量", 7]]}
+  ]
+ },
+ {
+  "word": "evacuate",
+  "zh": "撤离",
+  "syllables": ["e", "va", "cu", "ate"],
+  "tones": [1, 2, 4, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Fire! Evacuate the building now!", "zh": "失火了！现在撤离大楼！", "g": 1, "cz": [["失火了", 0], ["现在", 4], ["撤离", 1], ["大楼", 3]]},
+   {"t": "We learned to evacuate quickly during the fire drill.", "zh": "消防演习时，我们学会了快速撤离。", "g": 2, "cz": [["消防演习", 7], ["我们", 0], ["快速", 4], ["撤离", 3]]},
+   {"t": "When the flood came, the whole village had to evacuate to a safe hill.", "zh": "洪水来的时候，全村人都得撤离到安全的山坡上。", "g": 3, "cz": [["洪水", 2], ["全村人", 6], ["撤离", 9], ["安全", 12]]}
+  ]
+ },
+ {
+  "word": "evaporate",
+  "zh": "蒸发",
+  "syllables": ["e", "vap", "o", "rate"],
+  "tones": [1, 3, 2, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Water can evaporate in the sun.", "zh": "水在阳光下会蒸发。", "g": 1, "cz": [["水", 0], ["阳光", 5], ["蒸发", 2]]},
+   {"t": "The puddle will evaporate quickly on a hot day.", "zh": "热天里水洼很快就蒸发了。", "g": 2, "cz": [["热天", 7], ["水洼", 1], ["很快", 4], ["蒸发", 3]]},
+   {"t": "Leave some salty water outside; only the water will evaporate and the salt stays.", "zh": "把盐水放在外面，只有水会蒸发，盐会留下。", "g": 3, "cz": [["盐水", 3], ["外面", 6], ["水", 9], ["蒸发", 9], ["盐", 12]]}
+  ]
+ },
+ {
+  "word": "eve",
+  "zh": "前夜",
+  "syllables": ["eve"],
+  "tones": [3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "It is New Year's Eve tonight.", "zh": "今晚是新年前夜。", "g": 1, "cz": [["今晚", 5], ["新年", 3], ["前夜", 4]]},
+   {"t": "On Christmas Eve we hang stockings for Santa.", "zh": "圣诞前夜，我们给圣诞老人挂袜子。", "g": 2, "cz": [["圣诞", 1], ["前夜", 2], ["我们", 3], ["袜子", 5]]},
+   {"t": "On New Year's Eve, my family eats dumplings and watches the gala together.", "zh": "新年前夜，我们全家一起吃饺子、看晚会。", "g": 3, "cz": [["新年", 2], ["前夜", 3], ["我们", 4], ["全家", 5], ["饺子", 7], ["晚会", 11]]}
+  ]
+ },
+ {
+  "word": "evil",
+  "zh": "邪恶的",
+  "syllables": ["e", "vil"],
+  "tones": [1, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "An evil queen has a mirror.", "zh": "一个邪恶的王后有面镜子。", "g": 1, "cz": [["邪恶的", 1], ["王后", 2], ["镜子", 5]]},
+   {"t": "The evil dragon takes the princess away in stories.", "zh": "邪恶的龙会把公主掳走。", "g": 2, "cz": [["邪恶的", 1], ["龙", 2], ["公主", 5], ["掳走", 6]]},
+   {"t": "People worked together to fight the evil king and save their town.", "zh": "人们齐心协力对抗邪恶的国王，拯救了小镇。", "g": 3, "cz": [["人们", 0], ["齐心协力", 2], ["对抗", 4], ["邪恶的", 6], ["国王", 7], ["拯救", 9]]}
+  ]
+ },
+ {
+  "word": "evolve",
+  "zh": "进化",
+  "syllables": ["e", "volve"],
+  "tones": [1, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Animals evolve over a long time.", "zh": "动物经过很长时间慢慢进化。", "g": 1, "cz": [["动物", 0], ["很长时间", 4], ["进化", 1]]},
+   {"t": "Scientists study how animals evolve into new kinds.", "zh": "科学家研究动物如何进化成新的种类。", "g": 2, "cz": [["科学家", 0], ["研究", 1], ["动物", 3], ["进化", 4], ["种类", 7]]},
+   {"t": "Darwin thought that living things slowly evolve to fit the world around them better.", "zh": "达尔文认为生物会慢慢进化，更好地适应周围的世界。", "g": 3, "cz": [["达尔文", 0], ["认为", 1], ["生物", 4], ["慢慢", 5], ["进化", 6], ["世界", 10]]}
+  ]
+ },
+ {
+  "word": "exaggerate",
+  "zh": "夸张",
+  "syllables": ["ex", "ag", "ger", "ate"],
+  "tones": [1, 3, 2, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Don't exaggerate your story, Ben.", "zh": "别夸张你的故事，本。", "g": 1, "cz": [["别", 0], ["夸张", 1], ["故事", 3], ["本", 4]]},
+   {"t": "Tom likes to exaggerate how big the fish was.", "zh": "汤姆喜欢夸大那条鱼有多大。", "g": 2, "cz": [["汤姆", 0], ["喜欢", 1], ["夸大", 3], ["鱼", 7]]},
+   {"t": "My little sister often exaggerates her cold, so Mom takes her to the doctor.", "zh": "我妹妹常常夸大自己的感冒，所以妈妈带她去看医生。", "g": 3, "cz": [["我妹妹", 0], ["常常", 3], ["夸大", 4], ["感冒", 6], ["妈妈", 8], ["医生", 13]]}
+  ]
+ },
+ {
+  "word": "exceed",
+  "zh": "超过",
+  "syllables": ["ex", "ceed"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Don't exceed ten pages, please.", "zh": "请不要超过十页。", "g": 1, "cz": [["不要", 0], ["超过", 1], ["十页", 2]]},
+   {"t": "The price cannot exceed one hundred yuan.", "zh": "价格不能超过一百元。", "g": 2, "cz": [["价格", 1], ["超过", 3], ["一百元", 4]]},
+   {"t": "If your luggage weighs twenty kilograms, it will exceed the airline's free limit.", "zh": "如果你的行李重二十公斤，就会超过航空公司的免费限额。", "g": 3, "cz": [["行李", 2], ["二十公斤", 5], ["超过", 8], ["免费", 11], ["限额", 12]]}
+  ]
+ },
+ {
+  "word": "exceedingly",
+  "zh": "极其",
+  "syllables": ["ex", "ceed", "ing", "ly"],
+  "tones": [2, 5, 3, 1],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "The panda is exceedingly cute.", "zh": "这只熊猫极其可爱。", "g": 1, "cz": [["熊猫", 1], ["极其", 3], ["可爱", 4]]},
+   {"t": "Grandma was exceedingly happy when we visited her.", "zh": "我们去看望时，奶奶极其高兴。", "g": 2, "cz": [["看望", 6], ["奶奶", 0], ["极其", 2], ["高兴", 3]]},
+   {"t": "The little snail walked exceedingly slowly, but it never stopped and reached the wall.", "zh": "小蜗牛走得极其慢，但它从没停下，最后爬到了墙边。", "g": 3, "cz": [["蜗牛", 2], ["极其", 4], ["慢", 5], ["停下", 9], ["墙", 13]]}
+  ]
+ },
+ {
+  "word": "exception",
+  "zh": "例外",
+  "syllables": ["ex", "cep", "tion"],
+  "tones": [2, 5, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Every rule has an exception.", "zh": "每条规则都有例外。", "g": 1, "cz": [["规则", 1], ["例外", 4]]},
+   {"t": "Schools close on Monday, but tomorrow is an exception.", "zh": "学校周一关门，但明天是个例外。", "g": 2, "cz": [["学校", 0], ["周一", 3], ["明天", 5], ["例外", 8]]},
+   {"t": "Our library closes on Sundays, and holidays are the only exception to this rule.", "zh": "图书馆周日闭馆，节假日是这条规则的唯一例外。", "g": 3, "cz": [["图书馆", 1], ["周日", 4], ["节假日", 6], ["规则", 12], ["例外", 10]]}
+  ]
+ },
+ {
+  "word": "excess",
+  "zh": "过量",
+  "syllables": ["ex", "cess"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Please cut the excess paper away.", "zh": "请把多余的纸剪掉。", "g": 1, "cz": [["多余的", 3], ["纸", 4], ["剪掉", 1]]},
+   {"t": "Cut the excess fat off the meat before cooking.", "zh": "做饭前先切掉肉上多余的肥油。", "g": 2, "cz": [["做饭前", 7], ["切掉", 0], ["多余的", 2], ["肥油", 3]]},
+   {"t": "The doctor said excess salt can make your blood pressure rise, so eat less.", "zh": "医生说过量的盐会让血压升高，所以要少吃。", "g": 3, "cz": [["医生", 1], ["过量的", 3], ["盐", 4], ["血压", 8], ["少吃", 12]]}
+  ]
+ },
+ {
+  "word": "excessive",
+  "zh": "过多的",
+  "syllables": ["ex", "ces", "sive"],
+  "tones": [2, 5, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Excessive rain flooded the streets.", "zh": "过多的雨水淹没了街道。", "g": 1, "cz": [["过多的", 0], ["雨水", 1], ["街道", 4]]},
+   {"t": "Excessive screen time is bad for your eyes.", "zh": "过多的屏幕时间对你眼睛不好。", "g": 2, "cz": [["过多的", 0], ["屏幕", 1], ["眼睛", 6]]},
+   {"t": "The coach stopped the game because excessive heat can make young players sick.", "zh": "教练中止了比赛，因为过度炎热会让小球员们生病。", "g": 3, "cz": [["教练", 1], ["中止", 2], ["过度炎热", 6], ["球员", 11], ["生病", 12]]}
+  ]
+ },
+ {
+  "word": "excitement",
+  "zh": "兴奋",
+  "syllables": ["ex", "cite", "ment"],
+  "tones": [2, 5, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Her eyes shone with excitement.", "zh": "她眼里闪着兴奋的光。", "g": 1, "cz": [["她", 0], ["眼里", 1], ["兴奋", 4]]},
+   {"t": "The excitement grew as the class trip came closer.", "zh": "随着班级旅行临近，大家的兴奋感越来越强。", "g": 2, "cz": [["班级", 5], ["旅行", 6], ["兴奋", 1], ["越来越强", 7]]},
+   {"t": "On sports day we cheered with excitement when Ming crossed the line first.", "zh": "运动会上，小明第一个冲过终点线时，我们兴奋地欢呼起来。", "g": 3, "cz": [["运动会", 2], ["小明", 8], ["冲过", 9], ["兴奋", 6], ["欢呼", 5]]}
+  ]
+ },
+ {
+  "word": "exciting",
+  "zh": "激动人心的",
+  "syllables": ["ex", "cit", "ing"],
+  "tones": [2, 5, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "What an exciting football match!", "zh": "多么激动人心的足球赛啊！", "g": 1, "cz": [["激动人心", 2], ["足球赛", 4]]},
+   {"t": "We watched an exciting dragon boat race.", "zh": "我们看了一场激动人心的龙舟赛。", "g": 2, "cz": [["我们", 0], ["激动人心", 3], ["龙舟赛", 6]]},
+   {"t": "The most exciting part of the trip was the roller coaster with my cousin.", "zh": "这次旅行最激动人心的部分是和表哥一起坐过山车。", "g": 3, "cz": [["旅行", 6], ["激动人心", 2], ["表哥", 13], ["过山车", 10]]}
+  ]
+ },
+ {
+  "word": "exclaim",
+  "zh": "惊叫",
+  "syllables": ["ex", "claim"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "She exclaimed at the big gift.", "zh": "看到大礼物，她惊叫起来。", "g": 1, "cz": [["礼物", 5], ["惊叫", 1]]},
+   {"t": "\"Look at that rainbow!\" the children exclaimed.", "zh": "孩子们惊呼：快看那道彩虹！", "g": 2, "cz": [["孩子们", 5], ["惊呼", 6], ["那道彩虹", 3]]},
+   {"t": "When grandpa pulled a rabbit out of the hat, we all exclaimed in surprise.", "zh": "爷爷从帽子里掏出一只兔子时，我们都惊叫起来。", "g": 3, "cz": [["爷爷", 1], ["帽子", 8], ["兔子", 4], ["惊叫", 11]]}
+  ]
+ },
+ {
+  "word": "exclude",
+  "zh": "排除",
+  "syllables": ["ex", "clude"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Don't exclude anyone from the game.", "zh": "别把任何人排除在游戏外。", "g": 1, "cz": [["别", 0], ["排除", 1], ["游戏", 4]]},
+   {"t": "The ticket price excludes the boat ride.", "zh": "这个票价不包括坐船。", "g": 2, "cz": [["票价", 2], ["不包括", 3], ["坐船", 5]]},
+   {"t": "The class photo included everyone, because nobody wanted to exclude their best friends.", "zh": "全班合影把每个人都拍进去了，因为没人想排除自己最好的朋友。", "g": 3, "cz": [["合影", 2], ["每个人", 4], ["排除", 9], ["朋友", 11]]}
+  ]
+ },
+ {
+  "word": "exclusive",
+  "zh": "专属的",
+  "syllables": ["ex", "clu", "sive"],
+  "tones": [2, 5, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "This shop sells exclusive cartoon stickers.", "zh": "这家店卖专属的卡通贴纸。", "g": 1, "cz": [["这家店", 1], ["专属的", 3], ["贴纸", 5]]},
+   {"t": "The panda suit is exclusive to that famous zoo.", "zh": "这套熊猫装是那个著名动物园专属的。", "g": 2, "cz": [["熊猫装", 2], ["动物园", 8], ["专属的", 4]]},
+   {"t": "The reporter got an exclusive story about the new panda baby before others.", "zh": "记者抢先拿到了熊猫宝宝新闻的独家报道。", "g": 3, "cz": [["记者", 1], ["熊猫", 9], ["独家", 4], ["报道", 5]]}
+  ]
+ },
+ {
+  "word": "exclusively",
+  "zh": "专门",
+  "syllables": ["ex", "clu", "sive", "ly"],
+  "tones": [2, 5, 3, 1],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "This lane is exclusively for bikes.", "zh": "这条车道仅供自行车通行。", "g": 1, "cz": [["这条车道", 1], ["仅供", 3], ["自行车", 5]]},
+   {"t": "The little shop sells handmade candy exclusively, nothing else.", "zh": "这家小店专门卖手工糖果，不卖别的。", "g": 2, "cz": [["小店", 2], ["专门", 6], ["手工糖果", 5]]},
+   {"t": "In winter, the swimming pool is exclusively for training classes in the morning.", "zh": "冬天，游泳池上午只对训练班开放。", "g": 3, "cz": [["冬天", 1], ["游泳池", 4], ["只", 6], ["训练班", 9]]}
+  ]
+ },
+ {
+  "word": "excursion",
+  "zh": "远足",
+  "syllables": ["ex", "cur", "sion"],
+  "tones": [2, 5, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Our class went on an excursion.", "zh": "我们班去远足了。", "g": 1, "cz": [["我们班", 1], ["远足", 5]]},
+   {"t": "The museum trip was a short excursion by bus.", "zh": "博物馆之行是一次坐车的短途旅行。", "g": 2, "cz": [["博物馆", 2], ["坐车", 8], ["短途旅行", 6]]},
+   {"t": "During summer camp, we enjoyed an excursion to the mountains and had a picnic.", "zh": "夏令营期间，我们去山里远足，还野餐了。", "g": 3, "cz": [["夏令营", 2], ["山里", 9], ["远足", 6], ["野餐", 13]]}
+  ]
+ },
+ {
+  "word": "execute",
+  "zh": "执行",
+  "syllables": ["ex", "e", "cute"],
+  "tones": [1, 3, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "The robot can execute simple orders.", "zh": "机器人能执行简单指令。", "g": 1, "cz": [["机器人", 1], ["执行", 3], ["指令", 5]]},
+   {"t": "The computer executed my program in one second.", "zh": "电脑一秒钟就执行完了我的程序。", "g": 2, "cz": [["电脑", 1], ["一秒钟", 6], ["执行", 2], ["程序", 4]]},
+   {"t": "The coach drew a plan, and the players executed it perfectly in the final.", "zh": "教练制定了计划，队员们在决赛中把它执行得很完美。", "g": 3, "cz": [["教练", 1], ["计划", 4], ["队员", 7], ["决赛", 13], ["执行", 8]]}
+  ]
+ },
+ {
+  "word": "executive",
+  "zh": "主管",
+  "syllables": ["ex", "ec", "u", "tive"],
+  "tones": [2, 5, 3, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "My father is an executive.", "zh": "我爸爸是一位主管。", "g": 1, "cz": [["爸爸", 1], ["主管", 4]]},
+   {"t": "A company executive visited our school science fair.", "zh": "一位公司主管参观了我们的校园科学展。", "g": 2, "cz": [["公司", 1], ["主管", 2], ["参观", 3], ["科学展", 6]]},
+   {"t": "The young executive told us hard work helped her rise in the big company.", "zh": "这位年轻主管告诉我们，努力帮助她在大公司里升职。", "g": 3, "cz": [["主管", 2], ["努力", 5], ["公司", 11], ["升职", 9]]}
+  ]
+ },
+ {
+  "word": "exert",
+  "zh": "施加",
+  "syllables": ["ex", "ert"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Magnets exert a strong force.", "zh": "磁铁会施加很强的力。", "g": 1, "cz": [["磁铁", 0], ["施加", 1], ["力", 4]]},
+   {"t": "The wind can exert great force on the sails.", "zh": "风能对船帆施加很大的力。", "g": 2, "cz": [["风", 1], ["船帆", 7], ["施加", 3]]},
+   {"t": "When you swim, you must exert steady strength with your arms in the water.", "zh": "游泳时，你必须用手臂持续施加力量。", "g": 3, "cz": [["游泳", 2], ["手臂", 10], ["持续", 6], ["施加", 5]]}
+  ]
+ },
+ {
+  "word": "exhaust",
+  "zh": "尾气",
+  "syllables": ["ex", "haust"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Car exhaust makes the air dirty.", "zh": "汽车尾气弄脏了空气。", "g": 1, "cz": [["汽车", 0], ["尾气", 1], ["空气", 4]]},
+   {"t": "The old bus sent out black exhaust smoke.", "zh": "旧公交车冒出黑色尾气。", "g": 2, "cz": [["公交车", 2], ["黑色", 5], ["尾气", 6]]},
+   {"t": "Riding a bike can cut car exhaust and keep the city air clean.", "zh": "骑自行车能减少汽车尾气，让城市空气保持干净。", "g": 3, "cz": [["自行车", 2], ["汽车", 6], ["尾气", 7], ["城市", 10]]}
+  ]
+ },
+ {
+  "word": "exhaustion",
+  "zh": "筋疲力尽",
+  "syllables": ["ex", "haus", "tion"],
+  "tones": [2, 5, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "She sat down, weak with exhaustion.", "zh": "她累得筋疲力尽，坐了下来。", "g": 1, "cz": [["她", 0], ["筋疲力尽", 5]]},
+   {"t": "After the marathon, Dad rested because of exhaustion.", "zh": "马拉松结束后，爸爸累得筋疲力尽。", "g": 2, "cz": [["马拉松", 2], ["爸爸", 3], ["筋疲力尽", 7]]},
+   {"t": "The firefighters worked all night putting out the fire, then rested from exhaustion.", "zh": "消防员们整夜灭火，然后因筋疲力尽而休息。", "g": 3, "cz": [["消防员", 1], ["灭火", 6], ["筋疲力尽", 12]]}
+  ]
+ }
+]

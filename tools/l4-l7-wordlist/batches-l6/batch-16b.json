@@ -1,0 +1,327 @@
+[
+ {
+  "word": "moreover",
+  "zh": "而且",
+  "syllables": ["more", "o", "ver"],
+  "tones": [3, 1, 2],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "Moreover, the game is free.", "zh": "而且，这个游戏是免费的。", "g": 1, "cz": [["而且", 0], ["游戏", 2], ["免费", 4]]},
+   {"t": "This bike is fast. Moreover, it is very light.", "zh": "这辆自行车很快。而且，它非常轻。", "g": 2, "cz": [["自行车", 1], ["快", 2], ["而且", 4], ["轻", 8]]},
+   {"t": "My sister loves music. Moreover, she plays the piano very well every evening.", "zh": "我姐姐热爱音乐。而且，她每天晚上钢琴弹得非常好。", "g": 3, "cz": [["我姐姐", 1], ["音乐", 3], ["而且", 4], ["每天晚上", 11], ["钢琴", 8]]}
+  ]
+ },
+ {
+  "word": "mortal",
+  "zh": "终有一死的",
+  "syllables": ["mor", "tal"],
+  "tones": [3, 2],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "All people are mortal.", "zh": "所有人都是终有一死的。", "g": 1, "cz": [["所有人", 0], ["终有一死", 3]]},
+   {"t": "Humans are mortal, but stories can live forever.", "zh": "人是终有一死的，但故事可以永远流传。", "g": 2, "cz": [["人", 0], ["终有一死", 2], ["故事", 4], ["永远", 7]]},
+   {"t": "The old king was not afraid, because he knew that all people are mortal.", "zh": "老国王并不害怕，因为他知道所有人都是终有一死的。", "g": 3, "cz": [["老国王", 2], ["害怕", 5], ["知道", 8], ["所有人", 11], ["终有一死", 13]]}
+  ]
+ },
+ {
+  "word": "mostly",
+  "zh": "主要地",
+  "syllables": ["most", "ly"],
+  "tones": [1, 3],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "I mostly eat fruit.", "zh": "我主要吃水果。", "g": 1, "cz": [["我", 0], ["主要", 1], ["吃", 2], ["水果", 3]]},
+   {"t": "The students mostly walk to school on sunny days.", "zh": "学生们大多在晴天走路去上学。", "g": 2, "cz": [["学生", 1], ["大多", 2], ["晴天", 7], ["走路", 3]]},
+   {"t": "Grandpa mostly stays at home and reads books, but he goes fishing on Saturdays.", "zh": "爷爷大部分时间待在家里看书，但周六会去钓鱼。", "g": 3, "cz": [["爷爷", 0], ["大部分时间", 1], ["待在家里", 2], ["看书", 6], ["周六", 13]]}
+  ]
+ },
+ {
+  "word": "motel",
+  "zh": "汽车旅馆",
+  "syllables": ["mo", "tel"],
+  "tones": [1, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "We slept in a motel.", "zh": "我们睡在一家汽车旅馆里。", "g": 1, "cz": [["我们", 0], ["睡", 1], ["汽车旅馆", 4]]},
+   {"t": "Our car broke down, so we found a motel.", "zh": "我们的车坏了，所以我们找了一家汽车旅馆。", "g": 2, "cz": [["车", 1], ["坏了", 2], ["找", 6], ["汽车旅馆", 8]]},
+   {"t": "On the trip, we slept in a small motel near the sea.", "zh": "旅途中，我们住在海边一家小汽车旅馆里。", "g": 3, "cz": [["旅途", 2], ["我们", 3], ["住在", 4], ["海边", 9], ["小汽车旅馆", 8]]}
+  ]
+ },
+ {
+  "word": "motion",
+  "zh": "动作；运动",
+  "syllables": ["mo", "tion"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The robot made a smooth motion.", "zh": "机器人做出了流畅的动作。", "g": 1, "cz": [["机器人", 1], ["动作", 5]]},
+   {"t": "The boat rocked with the motion of the waves.", "zh": "小船随着海浪的运动摇晃。", "g": 2, "cz": [["小船", 1], ["海浪", 7], ["运动", 5], ["摇晃", 2]]},
+   {"t": "The scientist watched the motion of the planets through his telescope every clear night.", "zh": "科学家每天晴朗的夜晚都用望远镜观察行星的运动。", "g": 3, "cz": [["科学家", 1], ["晴朗的夜晚", 13], ["观察", 2], ["行星", 7], ["运动", 4]]}
+  ]
+ },
+ {
+  "word": "motivate",
+  "zh": "激励",
+  "syllables": ["mo", "ti", "vate"],
+  "tones": [2, 3, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Teachers motivate us to learn.", "zh": "老师激励我们学习。", "g": 1, "cz": [["老师", 0], ["激励", 1], ["我们", 2], ["学习", 4]]},
+   {"t": "The coach motivated the team before the big game.", "zh": "大赛前，教练激励了全队。", "g": 2, "cz": [["大赛前", 5], ["教练", 1], ["激励", 2], ["全队", 4]]},
+   {"t": "A star chart on the wall motivated me to practice every day.", "zh": "墙上的星星图表激励着我每天练习。", "g": 3, "cz": [["星星图表", 2], ["激励", 6], ["每天", 10], ["练习", 9]]}
+  ]
+ },
+ {
+  "word": "motive",
+  "zh": "动机",
+  "syllables": ["mo", "tive"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "His motive was to help.", "zh": "他的动机是帮忙。", "g": 1, "cz": [["他", 0], ["动机", 1], ["帮忙", 4]]},
+   {"t": "Sharing food was her kind motive.", "zh": "分享食物是她善意的动机。", "g": 2, "cz": [["分享食物", 0], ["善意", 4], ["动机", 5]]},
+   {"t": "The detective found the motive: the man needed money for his sick dog.", "zh": "侦探找到了动机：这个人需要钱给生病的狗治病。", "g": 3, "cz": [["侦探", 1], ["动机", 4], ["这个人", 6], ["钱", 8], ["生病的狗", 11]]}
+  ]
+ },
+ {
+  "word": "mould",
+  "zh": "模子",
+  "syllables": ["mould"],
+  "tones": [4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Pour the wax into the mould.", "zh": "把蜡倒进模子里。", "g": 1, "cz": [["蜡", 2], ["倒进", 3], ["模子", 5]]},
+   {"t": "Grandma used a star mould to make the cake.", "zh": "奶奶用星星模子做蛋糕。", "g": 2, "cz": [["奶奶", 0], ["星星模子", 4], ["蛋糕", 8]]},
+   {"t": "In art class, we pressed clay into a mould to make small animals.", "zh": "美术课上，我们把黏土压进模子里做小动物。", "g": 3, "cz": [["美术课", 1], ["黏土", 5], ["模子", 8], ["小动物", 12]]}
+  ]
+ },
+ {
+  "word": "mount",
+  "zh": "登上；爬上",
+  "syllables": ["mount"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "He mounted his horse quickly.", "zh": "他很快骑上了马。", "g": 1, "cz": [["他", 0], ["很快", 4], ["骑上", 1], ["马", 3]]},
+   {"t": "The riders mounted their horses and left the farm.", "zh": "骑手们上了马，离开了农场。", "g": 2, "cz": [["骑手", 1], ["上了马", 2], ["离开", 6], ["农场", 8]]},
+   {"t": "We mounted the hill behind our school and watched the sun come up slowly.", "zh": "我们爬上学校后面的小山，看着太阳慢慢升起。", "g": 3, "cz": [["我们", 0], ["爬上", 1], ["学校", 6], ["小山", 3], ["太阳", 10], ["升起", 11]]}
+  ]
+ },
+ {
+  "word": "mug",
+  "zh": "马克杯",
+  "syllables": ["mug"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "This blue mug is mine.", "zh": "这个蓝色的马克杯是我的。", "g": 1, "cz": [["蓝色", 1], ["马克杯", 2], ["我的", 4]]},
+   {"t": "Grandpa drinks tea from a big mug every morning.", "zh": "爷爷每天早上都用大杯子喝茶。", "g": 2, "cz": [["爷爷", 0], ["每天早上", 7], ["大杯子", 6], ["喝茶", 2]]},
+   {"t": "My sister painted a cat on my mug, so I always smile.", "zh": "妹妹在我的马克杯上画了一只猫，所以我总是笑。", "g": 3, "cz": [["妹妹", 1], ["马克杯", 7], ["画", 2], ["猫", 4], ["总是", 10], ["笑", 11]]}
+  ]
+ },
+ {
+  "word": "multiple",
+  "zh": "多种的",
+  "syllables": ["mul", "ti", "ple"],
+  "tones": [1, 3, 2],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The box has multiple pockets.", "zh": "这个盒子有多个口袋。", "g": 1, "cz": [["盒子", 1], ["多个", 3], ["口袋", 4]]},
+   {"t": "Read the story multiple times to remember it.", "zh": "这个故事要读好几遍才能记住。", "g": 2, "cz": [["故事", 2], ["好几遍", 3], ["记住", 6]]},
+   {"t": "The library has multiple rooms, so many kids can read at the same time.", "zh": "图书馆有多个房间，许多孩子可以同时读书。", "g": 3, "cz": [["图书馆", 1], ["多个房间", 3], ["孩子", 8], ["同时", 12], ["读书", 9]]}
+  ]
+ },
+ {
+  "word": "murderer",
+  "zh": "凶手",
+  "syllables": ["mur", "der", "er"],
+  "tones": [1, 2, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The police caught the murderer.", "zh": "警察抓住了凶手。", "g": 1, "cz": [["警察", 1], ["抓住", 2], ["凶手", 4]]},
+   {"t": "In the story, the murderer left a footprint.", "zh": "在故事里，凶手留下了一个脚印。", "g": 2, "cz": [["故事", 2], ["凶手", 4], ["脚印", 7]]},
+   {"t": "The detective studied the muddy footprints and found the murderer near the garden wall.", "zh": "侦探研究了泥泞的脚印，在花园墙边找到了凶手。", "g": 3, "cz": [["侦探", 1], ["脚印", 5], ["花园", 12], ["凶手", 9]]}
+  ]
+ },
+ {
+  "word": "mute",
+  "zh": "静音的",
+  "syllables": ["mute"],
+  "tones": [5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The TV stayed mute all evening.", "zh": "电视整晚都保持静音。", "g": 1, "cz": [["电视", 1], ["整晚", 4], ["静音", 3]]},
+   {"t": "The phone was mute, so nobody heard the call.", "zh": "手机是静音的，所以没人听到来电。", "g": 2, "cz": [["手机", 1], ["静音", 3], ["没人", 5], ["听到", 6]]},
+   {"t": "Dad kept his phone mute during the movie so it would not ring loudly.", "zh": "看电影时，爸爸把手机调成静音，免得铃声太响。", "g": 3, "cz": [["电影", 7], ["爸爸", 0], ["手机", 3], ["静音", 4], ["铃声", 12], ["响", 13]]}
+  ]
+ },
+ {
+  "word": "mutter",
+  "zh": "咕哝",
+  "syllables": ["mut", "ter"],
+  "tones": [1, 3],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Grandma mutters in her sleep.", "zh": "奶奶在睡觉时咕哝。", "g": 1, "cz": [["奶奶", 0], ["睡觉", 4], ["咕哝", 1]]},
+   {"t": "He muttered quietly after losing the close game.", "zh": "输掉这场比赛后，他小声咕哝。", "g": 2, "cz": [["输掉", 4], ["比赛", 6], ["他", 0], ["咕哝", 1]]},
+   {"t": "The old man muttered about the cold while walking his dog outside.", "zh": "老人在外面遛狗时，对着寒冷咕哝。", "g": 3, "cz": [["老人", 2], ["外面", 11], ["遛狗", 8], ["咕哝", 3]]}
+  ]
+ },
+ {
+  "word": "mutual",
+  "zh": "相互的",
+  "syllables": ["mu", "tu", "al"],
+  "tones": [2, 2, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The two teams showed mutual respect.", "zh": "两队表现出相互尊重。", "g": 1, "cz": [["两队", 1], ["相互", 4], ["尊重", 5]]},
+   {"t": "Their friendship grew from mutual help in hard times.", "zh": "他们的友谊来自困难时期的相互帮助。", "g": 2, "cz": [["友谊", 1], ["困难时期", 7], ["相互", 4], ["帮助", 5]]},
+   {"t": "The two schools visit each other every year out of mutual love of science.", "zh": "出于对科学的共同热爱，这两所学校每年互访。", "g": 3, "cz": [["科学", 13], ["共同", 10], ["学校", 2], ["每年", 7], ["互访", 3]]}
+  ]
+ },
+ {
+  "word": "mysterious",
+  "zh": "神秘的",
+  "syllables": ["my", "ste", "ri", "ous"],
+  "tones": [2, 1, 3, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "We found a mysterious box.", "zh": "我们找到了一个神秘的盒子。", "g": 1, "cz": [["我们", 0], ["神秘", 3], ["盒子", 4]]},
+   {"t": "A mysterious light moved across the quiet field.", "zh": "一道神秘的光划过安静的田野。", "g": 2, "cz": [["神秘", 1], ["光", 2], ["田野", 7]]},
+   {"t": "The old house on our street looks mysterious and empty.", "zh": "我们街上那座老房子看起来神秘又空荡。", "g": 3, "cz": [["街上", 5], ["老房子", 2], ["神秘", 7], ["空荡", 9]]}
+  ]
+ },
+ {
+  "word": "mystery",
+  "zh": "谜；神秘的事",
+  "syllables": ["mys", "te", "ry"],
+  "tones": [2, 1, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The lost key is a mystery.", "zh": "丢失的钥匙是个谜。", "g": 1, "cz": [["丢失", 1], ["钥匙", 2], ["谜", 5]]},
+   {"t": "The missing cake in the box is a mystery.", "zh": "盒子里蛋糕不见了，真是个谜。", "g": 2, "cz": [["蛋糕", 2], ["不见", 1], ["谜", 8]]},
+   {"t": "The garden gate opened by itself, so the children decided to solve the mystery.", "zh": "花园的门自己开了，所以孩子们决定解开这个谜。", "g": 3, "cz": [["花园", 1], ["门", 2], ["孩子", 8], ["解开", 11], ["谜", 13]]}
+  ]
+ },
+ {
+  "word": "naked",
+  "zh": "裸露的",
+  "syllables": ["na", "ked"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Newborn mice are naked and tiny.", "zh": "新生的小老鼠是裸露的、小小的。", "g": 1, "cz": [["小老鼠", 1], ["裸露", 3], ["小", 5]]},
+   {"t": "The baby bird was naked, so it needed warmth.", "zh": "小鸟宝宝光裸裸的，所以需要温暖。", "g": 2, "cz": [["小鸟", 2], ["宝宝", 1], ["光裸裸的", 4], ["温暖", 8]]},
+   {"t": "In science class we learned that baby rabbits are born naked and blind.", "zh": "科学课上我们学到，小兔子出生时是裸露的、看不见的。", "g": 3, "cz": [["科学课", 1], ["学到", 4], ["小兔子", 7], ["裸露", 10], ["看不见", 12]]}
+  ]
+ },
+ {
+  "word": "namely",
+  "zh": "也就是",
+  "syllables": ["name", "ly"],
+  "tones": [2, 3],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "I like fruit, namely apples.", "zh": "我喜欢水果，也就是苹果。", "g": 1, "cz": [["水果", 2], ["也就是", 3], ["苹果", 4]]},
+   {"t": "He has one best friend, namely Tom next door.", "zh": "他有一个最好的朋友，也就是隔壁的汤姆。", "g": 2, "cz": [["朋友", 4], ["也就是", 5], ["汤姆", 6]]},
+   {"t": "Grandpa keeps two animals on his farm, namely a cow and a grey donkey.", "zh": "爷爷的农场里养着两种动物，也就是一头牛和一头灰驴。", "g": 3, "cz": [["爷爷", 0], ["农场", 6], ["动物", 3], ["也就是", 7], ["牛", 9], ["灰驴", 13]]}
+  ]
+ },
+ {
+  "word": "nap",
+  "zh": "小睡；打盹",
+  "syllables": ["nap"],
+  "tones": [3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The baby takes a nap.", "zh": "宝宝小睡了一会儿。", "g": 1, "cz": [["宝宝", 1], ["小睡", 4]]},
+   {"t": "After lunch, Grandpa takes a nap in his chair.", "zh": "午饭后，爷爷在椅子上打个盹。", "g": 2, "cz": [["午饭后", 0], ["爷爷", 2], ["椅子", 7], ["盹", 5]]},
+   {"t": "The tired cat found a sunny spot by the window and took a nap.", "zh": "疲倦的猫在窗边找了个晒太阳的地方，打了个盹。", "g": 3, "cz": [["疲倦", 1], ["猫", 2], ["窗边", 9], ["盹", 13]]}
+  ]
+ },
+ {
+  "word": "nasty",
+  "zh": "讨厌的",
+  "syllables": ["nas", "ty"],
+  "tones": [1, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The trash smells really nasty.", "zh": "垃圾闻起来真讨厌。", "g": 1, "cz": [["垃圾", 1], ["闻", 2], ["讨厌", 4]]},
+   {"t": "We stayed inside because a nasty storm was coming.", "zh": "因为讨厌的暴风雨要来了，我们待在屋里。", "g": 2, "cz": [["讨厌", 5], ["暴风雨", 6], ["待在屋里", 2]]},
+   {"t": "Tom fell off his bike and got a nasty cut on his knee.", "zh": "汤姆从自行车上摔下来，膝盖上划了个讨厌的口子。", "g": 3, "cz": [["汤姆", 0], ["摔", 1], ["膝盖", 12], ["讨厌", 8], ["口子", 9]]}
+  ]
+ },
+ {
+  "word": "naturally",
+  "zh": "自然地",
+  "syllables": ["nat", "u", "ral", "ly"],
+  "tones": [1, 3, 2, 4],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "Birds fly naturally across the sky.", "zh": "鸟儿在天空自然地飞翔。", "g": 1, "cz": [["鸟儿", 0], ["天空", 4], ["自然地", 2], ["飞翔", 1]]},
+   {"t": "The kind girl naturally shares her toys with friends.", "zh": "善良的女孩自然地和朋友分享玩具。", "g": 2, "cz": [["女孩", 2], ["自然地", 3], ["朋友", 8], ["分享", 4], ["玩具", 6]]},
+   {"t": "After a month of practice, he could swim naturally without any help.", "zh": "练习一个月后，他游泳已经自然多了，不再需要帮助。", "g": 3, "cz": [["练习", 4], ["一个月", 2], ["游泳", 7], ["自然", 8], ["帮助", 11]]}
+  ]
+ },
+ {
+  "word": "naughty",
+  "zh": "调皮的",
+  "syllables": ["naugh", "ty"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The naughty puppy ate my shoe.", "zh": "调皮的小狗吃了我的鞋。", "g": 1, "cz": [["调皮", 1], ["小狗", 2], ["鞋", 5]]},
+   {"t": "The naughty monkey took my hat and ran away.", "zh": "调皮的猴子抢走我的帽子跑掉了。", "g": 2, "cz": [["调皮", 1], ["猴子", 2], ["抢走", 3], ["帽子", 5]]},
+   {"t": "Everyone laughed when the naughty parrot copied the teacher's words in class.", "zh": "调皮的鹦鹉在课上模仿老师的话，大家都笑了。", "g": 3, "cz": [["调皮", 4], ["鹦鹉", 5], ["模仿", 6], ["老师", 8], ["笑", 1]]}
+  ]
+ },
+ {
+  "word": "naval",
+  "zh": "海军的",
+  "syllables": ["na", "val"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "We visited an old naval museum.", "zh": "我们参观了一座旧的海军博物馆。", "g": 1, "cz": [["我们", 0], ["参观", 1], ["海军", 4], ["博物馆", 5]]},
+   {"t": "The naval museum shows models of famous old ships.", "zh": "海军博物馆展示著名古船的模型。", "g": 2, "cz": [["海军", 1], ["博物馆", 2], ["古船", 8], ["模型", 4]]},
+   {"t": "My uncle worked on a naval ship and told us stories about the sea.", "zh": "我叔叔在海军军舰上工作，给我们讲大海的故事。", "g": 3, "cz": [["叔叔", 1], ["海军", 5], ["军舰", 6], ["大海", 13], ["故事", 10]]}
+  ]
+ },
+ {
+  "word": "navigation",
+  "zh": "导航",
+  "syllables": ["nav", "i", "ga", "tion"],
+  "tones": [1, 2, 3, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The map app gives us navigation.", "zh": "地图应用给我们导航。", "g": 1, "cz": [["地图", 1], ["应用", 2], ["导航", 5]]},
+   {"t": "Good navigation helped Dad find the new zoo quickly.", "zh": "好用的导航帮爸爸很快找到了新动物园。", "g": 2, "cz": [["导航", 1], ["爸爸", 3], ["找", 4], ["动物园", 7]]},
+   {"t": "Long ago, sailors used stars for navigation when they sailed far from home.", "zh": "很久以前，水手在远离家的地方航行时用星星导航。", "g": 3, "cz": [["很久以前", 0], ["水手", 2], ["航行", 9], ["星星", 4], ["导航", 6]]}
+  ]
+ }
+]

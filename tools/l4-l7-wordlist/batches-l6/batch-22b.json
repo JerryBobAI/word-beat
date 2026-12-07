@@ -1,0 +1,2191 @@
+[
+ {
+  "word": "resistant",
+  "zh": "抵抗的",
+  "syllables": [
+   "re",
+   "sis",
+   "tant"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This coat is resistant to rain.",
+    "zh": "这件外套能抵抗雨水。",
+    "g": 1,
+    "cz": [
+     [
+      "这件外套",
+      0
+     ],
+     [
+      "抵抗",
+      3
+     ],
+     [
+      "雨水",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "This rice plant is resistant to dry weather.",
+    "zh": "这种水稻能抵抗干燥的天气。",
+    "g": 2,
+    "cz": [
+     [
+      "这种水稻",
+      0
+     ],
+     [
+      "抵抗",
+      4
+     ],
+     [
+      "干燥的天气",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "My new raincoat is resistant to water, so I play outside on wet days.",
+    "zh": "我的新雨衣能抵抗水，所以下雨天我也在外面玩。",
+    "g": 3,
+    "cz": [
+     [
+      "我的新雨衣",
+      0
+     ],
+     [
+      "抵抗",
+      4
+     ],
+     [
+      "水",
+      6
+     ],
+     [
+      "下雨天",
+      12
+     ],
+     [
+      "玩",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "resolution",
+  "zh": "决心",
+  "syllables": [
+   "re",
+   "so",
+   "lu",
+   "tion"
+  ],
+  "tones": [
+   2,
+   2,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My resolution is to read more.",
+    "zh": "我的决心是多读书。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "决心",
+      1
+     ],
+     [
+      "读书",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We wrote down a resolution for the new term.",
+    "zh": "我们为新学期写下了决心。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "新学期",
+      8
+     ],
+     [
+      "写下了",
+      2
+     ],
+     [
+      "决心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Lily kept her resolution and practiced the piano every day last year.",
+    "zh": "莉莉坚持了她的决心，去年每天练钢琴。",
+    "g": 3,
+    "cz": [
+     [
+      "莉莉",
+      0
+     ],
+     [
+      "坚持了",
+      1
+     ],
+     [
+      "她的决心",
+      3
+     ],
+     [
+      "去年",
+      10
+     ],
+     [
+      "练钢琴",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "resolve",
+  "zh": "解决",
+  "syllables": [
+   "re",
+   "solve"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We can resolve this problem.",
+    "zh": "我们能解决这个问题。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "能",
+      1
+     ],
+     [
+      "解决",
+      2
+     ],
+     [
+      "这个问题",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The two friends talked and resolved their problem quickly.",
+    "zh": "两个朋友聊了聊，很快解决了他们的问题。",
+    "g": 2,
+    "cz": [
+     [
+      "两个朋友",
+      1
+     ],
+     [
+      "聊了聊",
+      3
+     ],
+     [
+      "很快",
+      8
+     ],
+     [
+      "解决了",
+      5
+     ],
+     [
+      "他们的问题",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The teacher helped us resolve the fight about who would use the ball first.",
+    "zh": "老师帮我们解决了谁先用球的那场争执。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "帮我们",
+      3
+     ],
+     [
+      "解决了",
+      4
+     ],
+     [
+      "谁先用球",
+      8
+     ],
+     [
+      "争执",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "resort",
+  "zh": "度假村",
+  "syllables": [
+   "re",
+   "sort"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We stayed at a beach resort.",
+    "zh": "我们住在一家海滨度假村。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "住在",
+      1
+     ],
+     [
+      "一家",
+      3
+     ],
+     [
+      "海滨度假村",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The mountain resort has a big pool for kids.",
+    "zh": "那个山间度假村有一个供孩子用的大泳池。",
+    "g": 2,
+    "cz": [
+     [
+      "山间度假村",
+      2
+     ],
+     [
+      "有",
+      3
+     ],
+     [
+      "孩子",
+      8
+     ],
+     [
+      "大泳池",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In summer, my family spent three days at a seaside resort near Qingdao.",
+    "zh": "夏天，我们全家在青岛附近的海滨度假村玩了三天。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天",
+      1
+     ],
+     [
+      "全家",
+      3
+     ],
+     [
+      "青岛附近",
+      11
+     ],
+     [
+      "度假村",
+      10
+     ],
+     [
+      "三天",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "resource",
+  "zh": "资源",
+  "syllables": [
+   "re",
+   "source"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Water is an important resource.",
+    "zh": "水是一种重要资源。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "一种",
+      2
+     ],
+     [
+      "重要",
+      3
+     ],
+     [
+      "资源",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our school library is a great resource for readers.",
+    "zh": "我们学校的图书馆对读者来说是很好的资源。",
+    "g": 2,
+    "cz": [
+     [
+      "我们学校的图书馆",
+      2
+     ],
+     [
+      "读者",
+      8
+     ],
+     [
+      "资源",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The teacher told us to use books and the internet as resources for study.",
+    "zh": "老师告诉我们要把书和网络当作学习资源。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "告诉我们",
+      2
+     ],
+     [
+      "书",
+      6
+     ],
+     [
+      "网络",
+      9
+     ],
+     [
+      "学习资源",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "respectful",
+  "zh": "恭敬的",
+  "syllables": [
+   "re",
+   "spect",
+   "ful"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Be respectful to your teachers.",
+    "zh": "要恭敬地对待你的老师。",
+    "g": 1,
+    "cz": [
+     [
+      "要",
+      0
+     ],
+     [
+      "恭敬地",
+      1
+     ],
+     [
+      "对待",
+      2
+     ],
+     [
+      "老师",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Students are respectful when they talk to the principal.",
+    "zh": "学生们和校长说话时很恭敬。",
+    "g": 2,
+    "cz": [
+     [
+      "学生们",
+      0
+     ],
+     [
+      "和校长",
+      5
+     ],
+     [
+      "说话时",
+      7
+     ],
+     [
+      "恭敬",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa says a respectful child greets elders politely and listens carefully when they speak.",
+    "zh": "爷爷说恭敬的孩子会礼貌问候长辈，长辈说话时认真听。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "说",
+      1
+     ],
+     [
+      "恭敬的孩子",
+      3
+     ],
+     [
+      "礼貌问候长辈",
+      5
+     ],
+     [
+      "认真听",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "respective",
+  "zh": "各自的",
+  "syllables": [
+   "re",
+   "spec",
+   "tive"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "They went to their respective homes.",
+    "zh": "他们回到了各自的家里。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "回到了",
+      1
+     ],
+     [
+      "各自的",
+      4
+     ],
+     [
+      "家里",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The two teams went back to their respective hotels.",
+    "zh": "两队人马回到了他们各自的酒店。",
+    "g": 2,
+    "cz": [
+     [
+      "两队",
+      1
+     ],
+     [
+      "回到了",
+      3
+     ],
+     [
+      "各自的",
+      7
+     ],
+     [
+      "酒店",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "When school ends, the children walk to their respective classrooms to get their schoolbags.",
+    "zh": "放学后，孩子们走回各自的教室去拿书包。",
+    "g": 3,
+    "cz": [
+     [
+      "放学后",
+      1
+     ],
+     [
+      "孩子们",
+      4
+     ],
+     [
+      "走回",
+      5
+     ],
+     [
+      "各自的",
+      8
+     ],
+     [
+      "教室",
+      9
+     ],
+     [
+      "书包",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "respectively",
+  "zh": "分别地",
+  "syllables": [
+   "re",
+   "spec",
+   "tive",
+   "ly"
+  ],
+  "tones": [
+   2,
+   3,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "They won first and second respectively.",
+    "zh": "他们分别得了第一和第二。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "分别",
+      5
+     ],
+     [
+      "第一",
+      2
+     ],
+     [
+      "第二",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Ben and Emma are ten and eleven respectively.",
+    "zh": "本和艾玛分别是十岁和十一岁。",
+    "g": 2,
+    "cz": [
+     [
+      "本",
+      0
+     ],
+     [
+      "艾玛",
+      2
+     ],
+     [
+      "分别",
+      7
+     ],
+     [
+      "十岁",
+      4
+     ],
+     [
+      "十一岁",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The red team scored ten points and the blue team scored twelve points respectively.",
+    "zh": "红队和蓝队分别得了十分和十二分。",
+    "g": 3,
+    "cz": [
+     [
+      "红队",
+      1
+     ],
+     [
+      "蓝队",
+      8
+     ],
+     [
+      "分别",
+      13
+     ],
+     [
+      "十分",
+      4
+     ],
+     [
+      "十二分",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "response",
+  "zh": "回应",
+  "syllables": [
+   "re",
+   "sponse"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I got a quick response.",
+    "zh": "我得到了快速的回应。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "得到了",
+      1
+     ],
+     [
+      "快速",
+      3
+     ],
+     [
+      "回应",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher smiled in response to our answer.",
+    "zh": "老师微笑着回应我们的回答。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "微笑",
+      2
+     ],
+     [
+      "回应",
+      4
+     ],
+     [
+      "我们的回答",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "When the bell rang, we ran out quickly in response to the fire alarm.",
+    "zh": "铃一响，我们立刻跑出去，回应火警警报。",
+    "g": 3,
+    "cz": [
+     [
+      "铃",
+      2
+     ],
+     [
+      "我们",
+      4
+     ],
+     [
+      "跑出去",
+      5
+     ],
+     [
+      "回应",
+      9
+     ],
+     [
+      "火警警报",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "responsible",
+  "zh": "负责的",
+  "syllables": [
+   "re",
+   "spon",
+   "si",
+   "ble"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "You are responsible for your dog.",
+    "zh": "你要对你的小狗负责。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "小狗",
+      5
+     ],
+     [
+      "负责",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mia is responsible for feeding the class rabbit.",
+    "zh": "米娅负责喂班里的小兔子。",
+    "g": 2,
+    "cz": [
+     [
+      "米娅",
+      0
+     ],
+     [
+      "负责",
+      2
+     ],
+     [
+      "喂",
+      4
+     ],
+     [
+      "小兔子",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "A good captain is responsible for the team and always arrives first.",
+    "zh": "好队长要对全队负责，总是第一个到。",
+    "g": 3,
+    "cz": [
+     [
+      "队长",
+      2
+     ],
+     [
+      "全队",
+      7
+     ],
+     [
+      "负责",
+      4
+     ],
+     [
+      "总是",
+      9
+     ],
+     [
+      "第一个到",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "restless",
+  "zh": "坐立不安",
+  "syllables": [
+   "rest",
+   "less"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The puppy feels restless today.",
+    "zh": "小狗今天坐立不安。",
+    "g": 1,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "今天",
+      4
+     ],
+     [
+      "坐立不安",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The long movie made the boy restless.",
+    "zh": "漫长的电影让男孩坐立不安。",
+    "g": 2,
+    "cz": [
+     [
+      "电影",
+      2
+     ],
+     [
+      "让",
+      3
+     ],
+     [
+      "男孩",
+      5
+     ],
+     [
+      "坐立不安",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Before the race, Tom felt so restless that he kept walking around the field.",
+    "zh": "比赛前，汤姆坐立不安，一直在场地周围走来走去。",
+    "g": 3,
+    "cz": [
+     [
+      "比赛前",
+      2
+     ],
+     [
+      "汤姆",
+      3
+     ],
+     [
+      "坐立不安",
+      6
+     ],
+     [
+      "场地周围",
+      13
+     ],
+     [
+      "走来走去",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "restore",
+  "zh": "恢复",
+  "syllables": [
+   "re",
+   "store"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Sleep can restore your energy.",
+    "zh": "睡眠能恢复你的精力。",
+    "g": 1,
+    "cz": [
+     [
+      "睡眠",
+      0
+     ],
+     [
+      "能",
+      1
+     ],
+     [
+      "恢复",
+      2
+     ],
+     [
+      "精力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A good meal restored the tired climbers quickly.",
+    "zh": "一顿好饭很快恢复了登山者的体力。",
+    "g": 2,
+    "cz": [
+     [
+      "好饭",
+      2
+     ],
+     [
+      "很快",
+      7
+     ],
+     [
+      "恢复了",
+      3
+     ],
+     [
+      "登山者的体力",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "After the storm, workers worked all night to restore power to every house.",
+    "zh": "风暴过后，工人们整夜工作，恢复每家每户的供电。",
+    "g": 3,
+    "cz": [
+     [
+      "风暴过后",
+      2
+     ],
+     [
+      "工人们",
+      3
+     ],
+     [
+      "整夜",
+      6
+     ],
+     [
+      "恢复",
+      8
+     ],
+     [
+      "每家每户",
+      11
+     ],
+     [
+      "供电",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "restrain",
+  "zh": "克制",
+  "syllables": [
+   "re",
+   "strain"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please restrain your anger.",
+    "zh": "请克制你的怒气。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "克制",
+      1
+     ],
+     [
+      "怒气",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher gently restrained the excited boy from shouting.",
+    "zh": "老师温和地让兴奋的男孩克制住喊叫。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "温和地",
+      2
+     ],
+     [
+      "克制住",
+      3
+     ],
+     [
+      "喊叫",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The zookeeper used a long pole to restrain the naughty monkey from grabbing things.",
+    "zh": "饲养员用长杆克制住那只淘气的猴子，不让它乱抓东西。",
+    "g": 3,
+    "cz": [
+     [
+      "饲养员",
+      1
+     ],
+     [
+      "长杆",
+      5
+     ],
+     [
+      "克制住",
+      7
+     ],
+     [
+      "淘气的猴子",
+      9
+     ],
+     [
+      "乱抓东西",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "restraint",
+  "zh": "克制",
+  "syllables": [
+   "re",
+   "straint"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Show restraint when you feel angry.",
+    "zh": "生气时要克制。",
+    "g": 1,
+    "cz": [
+     [
+      "生气时",
+      2
+     ],
+     [
+      "克制",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "He showed great restraint and ate only one cookie.",
+    "zh": "他很克制，只吃了一块饼干。",
+    "g": 2,
+    "cz": [
+     [
+      "很克制",
+      3
+     ],
+     [
+      "只吃了",
+      6
+     ],
+     [
+      "一块饼干",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "At the candy store, the girl showed restraint and bought only one small bag.",
+    "zh": "在糖果店里，女孩很克制，只买了一小袋。",
+    "g": 3,
+    "cz": [
+     [
+      "糖果店",
+      2
+     ],
+     [
+      "女孩",
+      5
+     ],
+     [
+      "克制",
+      7
+     ],
+     [
+      "只买了",
+      10
+     ],
+     [
+      "一小袋",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "resume",
+  "zh": "继续",
+  "syllables": [
+   "re",
+   "sume"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Let us resume the fun game.",
+    "zh": "我们继续玩有趣的游戏。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "继续",
+      2
+     ],
+     [
+      "游戏",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After a rest, the players resumed their exciting match.",
+    "zh": "休息过后，队员们继续进行激烈的比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "休息过后",
+      2
+     ],
+     [
+      "队员们",
+      4
+     ],
+     [
+      "继续",
+      5
+     ],
+     [
+      "激烈的比赛",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The rain stopped at noon, so the children happily resumed their hide-and-seek game.",
+    "zh": "中午雨停了，孩子们开心地继续玩捉迷藏。",
+    "g": 3,
+    "cz": [
+     [
+      "中午",
+      4
+     ],
+     [
+      "雨停了",
+      1
+     ],
+     [
+      "孩子们",
+      7
+     ],
+     [
+      "继续",
+      9
+     ],
+     [
+      "捉迷藏",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "retail",
+  "zh": "零售",
+  "syllables": [
+   "re",
+   "tail"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This shop sells toys at retail.",
+    "zh": "这家商店零售玩具。",
+    "g": 1,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "零售",
+      5
+     ],
+     [
+      "玩具",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The retail price of this book is twenty yuan.",
+    "zh": "这本书的零售价是二十元。",
+    "g": 2,
+    "cz": [
+     [
+      "这本书",
+      4
+     ],
+     [
+      "零售价",
+      1
+     ],
+     [
+      "二十元",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The factory makes toys, and shops sell them at retail to city families.",
+    "zh": "工厂生产玩具，商店把它们零售给城里的家庭。",
+    "g": 3,
+    "cz": [
+     [
+      "工厂",
+      1
+     ],
+     [
+      "生产",
+      2
+     ],
+     [
+      "玩具",
+      3
+     ],
+     [
+      "商店",
+      5
+     ],
+     [
+      "零售",
+      9
+     ],
+     [
+      "家庭",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "retain",
+  "zh": "保留",
+  "syllables": [
+   "re",
+   "tain"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please retain your ticket.",
+    "zh": "请保留你的票。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "保留",
+      1
+     ],
+     [
+      "你的票",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Old photos help us retain sweet memories of childhood.",
+    "zh": "老照片帮我们保留童年的美好回忆。",
+    "g": 2,
+    "cz": [
+     [
+      "老照片",
+      1
+     ],
+     [
+      "帮我们",
+      2
+     ],
+     [
+      "保留",
+      4
+     ],
+     [
+      "童年",
+      8
+     ],
+     [
+      "回忆",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandma still retains the habit of reading us a story every night.",
+    "zh": "奶奶仍保留着每晚给我们读故事的习惯。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "仍",
+      1
+     ],
+     [
+      "保留",
+      2
+     ],
+     [
+      "每晚",
+      10
+     ],
+     [
+      "读故事",
+      6
+     ],
+     [
+      "习惯",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "retreat",
+  "zh": "撤退",
+  "syllables": [
+   "re",
+   "treat"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The ants retreat when it rains.",
+    "zh": "下雨时蚂蚁就撤退。",
+    "g": 1,
+    "cz": [
+     [
+      "下雨时",
+      3
+     ],
+     [
+      "蚂蚁",
+      1
+     ],
+     [
+      "撤退",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The losing team had to retreat quickly.",
+    "zh": "落败的一队只好快速撤退。",
+    "g": 2,
+    "cz": [
+     [
+      "落败的一队",
+      2
+     ],
+     [
+      "只好",
+      3
+     ],
+     [
+      "快速",
+      6
+     ],
+     [
+      "撤退",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "When the rain came down hard, the campers had to retreat into their tents.",
+    "zh": "雨下大时，露营的孩子们只好撤退进他们的帐篷。",
+    "g": 3,
+    "cz": [
+     [
+      "雨",
+      2
+     ],
+     [
+      "露营的孩子们",
+      7
+     ],
+     [
+      "撤退",
+      10
+     ],
+     [
+      "帐篷",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "retrieve",
+  "zh": "取回",
+  "syllables": [
+   "re",
+   "trieve"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I will retrieve my ball.",
+    "zh": "我会取回我的球。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "取回",
+      2
+     ],
+     [
+      "球",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The dog ran fast to retrieve the stick.",
+    "zh": "小狗飞快地跑去取回木棍。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "取回",
+      5
+     ],
+     [
+      "木棍",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My kite got stuck, so my cousin climbed the tree to retrieve it.",
+    "zh": "我的风筝卡住了，表哥爬上树去取回它。",
+    "g": 3,
+    "cz": [
+     [
+      "我的风筝",
+      0
+     ],
+     [
+      "卡住了",
+      2
+     ],
+     [
+      "表哥",
+      6
+     ],
+     [
+      "爬上树",
+      7
+     ],
+     [
+      "取回",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reveal",
+  "zh": "揭示",
+  "syllables": [
+   "re",
+   "veal"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please do not reveal the secret.",
+    "zh": "请不要透露这个秘密。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "不要",
+      2
+     ],
+     [
+      "透露",
+      3
+     ],
+     [
+      "秘密",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The magician will reveal his clever trick at last.",
+    "zh": "魔术师最后会揭示他巧妙的戏法。",
+    "g": 2,
+    "cz": [
+     [
+      "魔术师",
+      1
+     ],
+     [
+      "最后",
+      8
+     ],
+     [
+      "揭示",
+      3
+     ],
+     [
+      "戏法",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "At the party, Mom could not wait to reveal the surprise in the box.",
+    "zh": "聚会上，妈妈迫不及待要揭示盒子里的惊喜。",
+    "g": 3,
+    "cz": [
+     [
+      "聚会上",
+      2
+     ],
+     [
+      "妈妈",
+      3
+     ],
+     [
+      "迫不及待",
+      4
+     ],
+     [
+      "揭示",
+      8
+     ],
+     [
+      "盒子",
+      13
+     ],
+     [
+      "惊喜",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "revenge",
+  "zh": "报复",
+  "syllables": [
+   "re",
+   "venge"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The fox planned a funny revenge.",
+    "zh": "狐狸策划了一个有趣的报复。",
+    "g": 1,
+    "cz": [
+     [
+      "狐狸",
+      1
+     ],
+     [
+      "策划",
+      2
+     ],
+     [
+      "有趣",
+      4
+     ],
+     [
+      "报复",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The small animals took revenge on the greedy wolf.",
+    "zh": "小动物们报复了贪婪的狼。",
+    "g": 2,
+    "cz": [
+     [
+      "小动物们",
+      1
+     ],
+     [
+      "报复",
+      4
+     ],
+     [
+      "贪婪",
+      7
+     ],
+     [
+      "狼",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The clever mouse wanted revenge, so it hid the cat's toy under the sofa.",
+    "zh": "聪明的老鼠想报复，就把猫的玩具藏到了沙发底下。",
+    "g": 3,
+    "cz": [
+     [
+      "老鼠",
+      2
+     ],
+     [
+      "报复",
+      4
+     ],
+     [
+      "玩具",
+      10
+     ],
+     [
+      "沙发底下",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "revenue",
+  "zh": "收入",
+  "syllables": [
+   "rev",
+   "e",
+   "nue"
+  ],
+  "tones": [
+   2,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The shop's revenue grew fast.",
+    "zh": "商店的收入增长很快。",
+    "g": 1,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "收入",
+      2
+     ],
+     [
+      "增长",
+      3
+     ],
+     [
+      "很快",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The bake sale raised revenue for the class trip.",
+    "zh": "烘焙义卖的收入用于班级旅行。",
+    "g": 2,
+    "cz": [
+     [
+      "烘焙义卖",
+      2
+     ],
+     [
+      "收入",
+      4
+     ],
+     [
+      "班级旅行",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The lemonade stand brought in good revenue on the hot sunny afternoon.",
+    "zh": "炎热的午后，柠檬水摊带来了不错的收入。",
+    "g": 3,
+    "cz": [
+     [
+      "炎热",
+      9
+     ],
+     [
+      "午后",
+      11
+     ],
+     [
+      "柠檬水摊",
+      1
+     ],
+     [
+      "带来",
+      3
+     ],
+     [
+      "收入",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reverse",
+  "zh": "反转",
+  "syllables": [
+   "re",
+   "verse"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The video can play in reverse.",
+    "zh": "视频可以反向播放。",
+    "g": 1,
+    "cz": [
+     [
+      "视频",
+      1
+     ],
+     [
+      "可以",
+      2
+     ],
+     [
+      "反向播放",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad reversed the car out of the garage.",
+    "zh": "爸爸把车倒出车库。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "倒出",
+      1
+     ],
+     [
+      "车库",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In this game, you count in reverse order from ten down to one.",
+    "zh": "这个游戏要求从十倒数到一，顺序反转。",
+    "g": 3,
+    "cz": [
+     [
+      "游戏",
+      2
+     ],
+     [
+      "从十",
+      9
+     ],
+     [
+      "倒数",
+      4
+     ],
+     [
+      "一",
+      12
+     ],
+     [
+      "反转",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "revise",
+  "zh": "修改",
+  "syllables": [
+   "re",
+   "vise"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I will revise my story.",
+    "zh": "我会修改我的故事。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "修改",
+      2
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked us to revise our messy drafts.",
+    "zh": "老师让我们修改凌乱的草稿。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "让我们",
+      3
+     ],
+     [
+      "修改",
+      5
+     ],
+     [
+      "草稿",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After reading it again, Lily decided to revise her speech and make it stronger.",
+    "zh": "又读了一遍后，莉莉决定修改演讲稿，让它更有力。",
+    "g": 3,
+    "cz": [
+     [
+      "又读了一遍",
+      1
+     ],
+     [
+      "莉莉",
+      4
+     ],
+     [
+      "决定",
+      5
+     ],
+     [
+      "修改",
+      7
+     ],
+     [
+      "演讲稿",
+      9
+     ],
+     [
+      "更有力",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "revolt",
+  "zh": "反抗",
+  "syllables": [
+   "re",
+   "volt"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The farm animals began to revolt.",
+    "zh": "农场动物开始反抗。",
+    "g": 1,
+    "cz": [
+     [
+      "农场动物",
+      1
+     ],
+     [
+      "开始",
+      3
+     ],
+     [
+      "反抗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The workers revolted against the unfair new rules.",
+    "zh": "工人们反抗不公平的新规定。",
+    "g": 2,
+    "cz": [
+     [
+      "工人们",
+      1
+     ],
+     [
+      "反抗",
+      2
+     ],
+     [
+      "不公平",
+      5
+     ],
+     [
+      "新规定",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, the villagers revolted against the greedy king to win back their land.",
+    "zh": "很久以前，村民们反抗贪婪的国王，夺回了他们的土地。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "村民们",
+      3
+     ],
+     [
+      "反抗",
+      4
+     ],
+     [
+      "贪婪",
+      7
+     ],
+     [
+      "国王",
+      8
+     ],
+     [
+      "土地",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

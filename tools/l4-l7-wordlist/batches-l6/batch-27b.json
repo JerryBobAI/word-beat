@@ -1,0 +1,1724 @@
+[
+ {
+  "word": "thereby",
+  "zh": "从而",
+  "syllables": [
+   "there",
+   "by"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Add water, thereby making soup.",
+    "zh": "加水，从而做成汤。",
+    "g": 1,
+    "cz": [
+     [
+      "加水",
+      0
+     ],
+     [
+      "从而",
+      2
+     ],
+     [
+      "汤",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He practiced every day, thereby improving his skills quickly.",
+    "zh": "他每天练习，从而很快提高了技能。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "练习",
+      3
+     ],
+     [
+      "从而",
+      4
+     ],
+     [
+      "技能",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The company cut costs and thereby lowered prices, so more customers could buy them.",
+    "zh": "这家公司削减了成本，从而降低价格，让更多顾客买得起它们。",
+    "g": 3,
+    "cz": [
+     [
+      "公司",
+      1
+     ],
+     [
+      "成本",
+      3
+     ],
+     [
+      "从而",
+      5
+     ],
+     [
+      "顾客",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "thermometer",
+  "zh": "温度计",
+  "syllables": [
+   "ther",
+   "mom",
+   "e",
+   "ter"
+  ],
+  "tones": [
+   5,
+   4,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The thermometer shows 38 degrees.",
+    "zh": "温度计显示三十八度。",
+    "g": 1,
+    "cz": [
+     [
+      "温度计",
+      1
+     ],
+     [
+      "度",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom uses a thermometer to check my temperature.",
+    "zh": "妈妈用温度计给我量体温。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "温度计",
+      3
+     ],
+     [
+      "体温",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The nurse washed the thermometer and placed it under the patient's arm carefully.",
+    "zh": "护士清洗了温度计，然后小心地把它放在病人的胳膊下面。",
+    "g": 3,
+    "cz": [
+     [
+      "护士",
+      1
+     ],
+     [
+      "温度计",
+      4
+     ],
+     [
+      "病人",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "thickness",
+  "zh": "厚度",
+  "syllables": [
+   "thick",
+   "ness"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Check the thickness of the ice.",
+    "zh": "检查一下冰的厚度。",
+    "g": 1,
+    "cz": [
+     [
+      "检查",
+      0
+     ],
+     [
+      "冰",
+      5
+     ],
+     [
+      "厚度",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The thickness of the book surprised me a lot.",
+    "zh": "这本书的厚度让我很吃惊。",
+    "g": 2,
+    "cz": [
+     [
+      "这本书",
+      0
+     ],
+     [
+      "厚度",
+      1
+     ],
+     [
+      "吃惊",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The worker measured the thickness of each board before cutting it into smaller pieces.",
+    "zh": "工人先测量每块木板的厚度，再把它切成小块。",
+    "g": 3,
+    "cz": [
+     [
+      "工人",
+      1
+     ],
+     [
+      "木板",
+      7
+     ],
+     [
+      "厚度",
+      4
+     ],
+     [
+      "小块",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "thirdly",
+  "zh": "第三",
+  "syllables": [
+   "third",
+   "ly"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Thirdly, we add the eggs.",
+    "zh": "第三，我们加入鸡蛋。",
+    "g": 1,
+    "cz": [
+     [
+      "第三",
+      0
+     ],
+     [
+      "我们",
+      1
+     ],
+     [
+      "鸡蛋",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Thirdly, you should check your answers carefully.",
+    "zh": "第三，你应该仔细检查答案。",
+    "g": 2,
+    "cz": [
+     [
+      "第三",
+      0
+     ],
+     [
+      "你",
+      1
+     ],
+     [
+      "检查",
+      3
+     ],
+     [
+      "答案",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "First we plan, secondly we buy food, and thirdly we decorate the room.",
+    "zh": "我们先做计划，其次买食物，第三步一起布置房间。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      1
+     ],
+     [
+      "计划",
+      2
+     ],
+     [
+      "食物",
+      6
+     ],
+     [
+      "第三",
+      8
+     ],
+     [
+      "布置",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "thorn",
+  "zh": "刺",
+  "syllables": [
+   "thorn"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The rose has a sharp thorn.",
+    "zh": "玫瑰有尖尖的刺。",
+    "g": 1,
+    "cz": [
+     [
+      "玫瑰",
+      1
+     ],
+     [
+      "尖尖",
+      4
+     ],
+     [
+      "刺",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Be careful, that plant is covered in thorns.",
+    "zh": "小心，那株植物长满了刺。",
+    "g": 2,
+    "cz": [
+     [
+      "小心",
+      0
+     ],
+     [
+      "植物",
+      3
+     ],
+     [
+      "刺",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The gardener wore thick gloves so the sharp thorns could not scratch his hands.",
+    "zh": "园丁戴着厚厚的手套，尖刺就扎不到他的手。",
+    "g": 3,
+    "cz": [
+     [
+      "园丁",
+      1
+     ],
+     [
+      "手套",
+      4
+     ],
+     [
+      "尖刺",
+      8
+     ],
+     [
+      "手",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "thoughtful",
+  "zh": "体贴的",
+  "syllables": [
+   "thought",
+   "ful"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "What a thoughtful little boy!",
+    "zh": "多么体贴的小男孩啊！",
+    "g": 1,
+    "cz": [
+     [
+      "体贴",
+      2
+     ],
+     [
+      "小男孩",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "It was thoughtful of you to call me.",
+    "zh": "你打电话给我真是很体贴。",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      4
+     ],
+     [
+      "体贴",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Our thoughtful neighbor watered the flowers and collected the mail while we were away.",
+    "zh": "我们外出的时候，体贴的邻居帮我们浇花和收信。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "体贴的",
+      1
+     ],
+     [
+      "邻居",
+      2
+     ],
+     [
+      "浇花",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "threaten",
+  "zh": "威胁",
+  "syllables": [
+   "threat",
+   "en"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Do not threaten your little brother.",
+    "zh": "不要威胁你的弟弟。",
+    "g": 1,
+    "cz": [
+     [
+      "威胁",
+      2
+     ],
+     [
+      "弟弟",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The tall boy tried to threaten the smaller child.",
+    "zh": "那个高个子男孩试图威胁那个更小的孩子。",
+    "g": 2,
+    "cz": [
+     [
+      "男孩",
+      2
+     ],
+     [
+      "威胁",
+      5
+     ],
+     [
+      "孩子",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Rising seas threaten the island, so the villagers plan to move somewhere safer.",
+    "zh": "上升的海平面威胁着海岛，村民们计划搬到更安全的地方。",
+    "g": 3,
+    "cz": [
+     [
+      "海平面",
+      1
+     ],
+     [
+      "威胁",
+      2
+     ],
+     [
+      "村民",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "thrive",
+  "zh": "茁壮成长",
+  "syllables": [
+   "thrive"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Plants thrive in warm sunshine.",
+    "zh": "植物在温暖的阳光里茁壮成长。",
+    "g": 1,
+    "cz": [
+     [
+      "植物",
+      0
+     ],
+     [
+      "阳光",
+      4
+     ],
+     [
+      "茁壮成长",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Fish thrive in clean water with plenty of plants.",
+    "zh": "鱼在干净、水草丰富的水中茁壮成长。",
+    "g": 2,
+    "cz": [
+     [
+      "鱼",
+      0
+     ],
+     [
+      "水",
+      4
+     ],
+     [
+      "茁壮成长",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The little shop began to thrive after the new owner added fresh bread.",
+    "zh": "新店主增加了新鲜面包之后，这家小店渐渐兴旺起来。",
+    "g": 3,
+    "cz": [
+     [
+      "店主",
+      9
+     ],
+     [
+      "面包",
+      12
+     ],
+     [
+      "兴旺",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "throne",
+  "zh": "王座",
+  "syllables": [
+   "throne"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The king sits on his throne.",
+    "zh": "国王坐在他的王座上。",
+    "g": 1,
+    "cz": [
+     [
+      "国王",
+      1
+     ],
+     [
+      "王座",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The young prince will inherit the throne next year.",
+    "zh": "年轻的王子明年将继承王座。",
+    "g": 2,
+    "cz": [
+     [
+      "王子",
+      2
+     ],
+     [
+      "明年",
+      8
+     ],
+     [
+      "王座",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In the old story, anyone who moved the magic throne would lose the crown.",
+    "zh": "在古老的故事里，谁移动了魔法王座谁就会失去王冠。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      3
+     ],
+     [
+      "王座",
+      9
+     ],
+     [
+      "王冠",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "throng",
+  "zh": "人群",
+  "syllables": [
+   "throng"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A throng filled the small street.",
+    "zh": "人群挤满了小街。",
+    "g": 1,
+    "cz": [
+     [
+      "人群",
+      1
+     ],
+     [
+      "挤满",
+      2
+     ],
+     [
+      "小街",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A huge throng gathered to watch the fireworks show.",
+    "zh": "巨大的人群聚集起来观看烟花表演。",
+    "g": 2,
+    "cz": [
+     [
+      "人群",
+      2
+     ],
+     [
+      "聚集",
+      3
+     ],
+     [
+      "烟花",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "A joyful throng of fans waited outside the theater to see the famous singer.",
+    "zh": "兴奋的人群在剧院外等着看那位著名的歌手。",
+    "g": 3,
+    "cz": [
+     [
+      "人群",
+      2
+     ],
+     [
+      "剧院",
+      8
+     ],
+     [
+      "歌手",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "thrust",
+  "zh": "猛推",
+  "syllables": [
+   "thrust"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "She thrust the door open.",
+    "zh": "她猛地推开了门。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "推开了门",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The knight thrust his sword into the stone again.",
+    "zh": "骑士又一次把剑猛地插入石头。",
+    "g": 2,
+    "cz": [
+     [
+      "骑士",
+      1
+     ],
+     [
+      "剑",
+      4
+     ],
+     [
+      "插入",
+      2
+     ],
+     [
+      "石头",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The dancer thrust her arms toward the sky whenever the drums beat loudly.",
+    "zh": "每当鼓声大作，舞者就把手臂猛伸向天空。",
+    "g": 3,
+    "cz": [
+     [
+      "鼓声",
+      10
+     ],
+     [
+      "舞者",
+      1
+     ],
+     [
+      "猛伸",
+      2
+     ],
+     [
+      "天空",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "thumb",
+  "zh": "拇指",
+  "syllables": [
+   "thumb"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The baby sucks her thumb happily.",
+    "zh": "宝宝开心地吮着大拇指。",
+    "g": 1,
+    "cz": [
+     [
+      "宝宝",
+      1
+     ],
+     [
+      "大拇指",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He pressed the red button with his thumb.",
+    "zh": "他用大拇指按下红色按钮。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "大拇指",
+      7
+     ],
+     [
+      "按钮",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma turned the pages slowly, and her thumb stopped at every old picture.",
+    "zh": "奶奶慢慢地翻着书页，她的拇指在每张老照片上都停一下。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "拇指",
+      7
+     ],
+     [
+      "照片",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tide",
+  "zh": "潮汐",
+  "syllables": [
+   "tide"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The tide covers the sand.",
+    "zh": "潮水漫过了沙滩。",
+    "g": 1,
+    "cz": [
+     [
+      "潮水",
+      1
+     ],
+     [
+      "漫过",
+      2
+     ],
+     [
+      "沙滩",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We must go home before the tide comes in.",
+    "zh": "我们必须在涨潮之前回家。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "潮",
+      6
+     ],
+     [
+      "回家",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Fishermen check the time of the tide before sailing out into the open sea.",
+    "zh": "渔民在驶向大海之前会先查看潮汐的时间。",
+    "g": 3,
+    "cz": [
+     [
+      "渔民",
+      0
+     ],
+     [
+      "潮汐",
+      6
+     ],
+     [
+      "时间",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "timber",
+  "zh": "木材",
+  "syllables": [
+   "tim",
+   "ber"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The truck carries heavy timber.",
+    "zh": "卡车运着沉重的木材。",
+    "g": 1,
+    "cz": [
+     [
+      "卡车",
+      1
+     ],
+     [
+      "木材",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Workers cut timber in the forest every winter.",
+    "zh": "工人们每年冬天都在森林里采伐木材。",
+    "g": 2,
+    "cz": [
+     [
+      "工人",
+      0
+     ],
+     [
+      "森林",
+      5
+     ],
+     [
+      "木材",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The old barn was built from strong timber that survived a hundred storms.",
+    "zh": "这座旧谷仓是用挺过百年风暴的坚固木材建成的。",
+    "g": 3,
+    "cz": [
+     [
+      "谷仓",
+      2
+     ],
+     [
+      "风暴",
+      12
+     ],
+     [
+      "木材",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "timid",
+  "zh": "胆怯的",
+  "syllables": [
+   "tim",
+   "id"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The timid puppy hides under chairs.",
+    "zh": "胆怯的小狗躲在椅子下面。",
+    "g": 1,
+    "cz": [
+     [
+      "胆怯的",
+      1
+     ],
+     [
+      "小狗",
+      2
+     ],
+     [
+      "椅子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My timid sister never speaks first in class.",
+    "zh": "我胆怯的妹妹在班上从不先发言。",
+    "g": 2,
+    "cz": [
+     [
+      "胆怯的",
+      1
+     ],
+     [
+      "妹妹",
+      2
+     ],
+     [
+      "从不",
+      3
+     ],
+     [
+      "发言",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Although he felt timid at first, he soon made friends on the soccer team.",
+    "zh": "虽然他起初很胆怯，但很快就在足球队交到了朋友。",
+    "g": 3,
+    "cz": [
+     [
+      "胆怯",
+      3
+     ],
+     [
+      "足球队",
+      13
+     ],
+     [
+      "朋友",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "toe",
+  "zh": "脚趾",
+  "syllables": [
+   "toe"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My little toe really hurts.",
+    "zh": "我的小脚趾很疼。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "脚趾",
+      2
+     ],
+     [
+      "疼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She stepped on my toe by accident today.",
+    "zh": "她今天不小心踩到了我的脚趾。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "踩",
+      1
+     ],
+     [
+      "脚趾",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The coach made us stand with each toe behind the white line.",
+    "zh": "教练要求我们站立时每个脚趾都要在白线后面。",
+    "g": 3,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "脚趾",
+      7
+     ],
+     [
+      "白线",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tolerance",
+  "zh": "忍耐力",
+  "syllables": [
+   "tol",
+   "er",
+   "ance"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She shows great tolerance for noise.",
+    "zh": "她对噪音表现出很大的忍耐力。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "噪音",
+      5
+     ],
+     [
+      "忍耐力",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Regular training builds your tolerance for cold water.",
+    "zh": "经常训练能提高你对冷水的忍耐力。",
+    "g": 2,
+    "cz": [
+     [
+      "训练",
+      1
+     ],
+     [
+      "冷水",
+      6
+     ],
+     [
+      "忍耐力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The long race tested her tolerance for pain, but she refused to stop.",
+    "zh": "这场长跑考验了她的忍耐力，但她拒绝停下来。",
+    "g": 3,
+    "cz": [
+     [
+      "长跑",
+      2
+     ],
+     [
+      "忍耐力",
+      5
+     ],
+     [
+      "停下来",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "torch",
+  "zh": "火炬",
+  "syllables": [
+   "torch"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The runner carries the Olympic torch.",
+    "zh": "火炬手举着奥运火炬。",
+    "g": 1,
+    "cz": [
+     [
+      "火炬手",
+      1
+     ],
+     [
+      "火炬",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Each runner passed the burning torch to the next.",
+    "zh": "每位火炬手把燃烧的火炬传给下一位。",
+    "g": 2,
+    "cz": [
+     [
+      "火炬手",
+      1
+     ],
+     [
+      "火炬",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the dark cave, one small torch gave enough light for the explorers.",
+    "zh": "在黑暗的洞穴里，一支小火把就够探险者照明了。",
+    "g": 3,
+    "cz": [
+     [
+      "洞穴",
+      3
+     ],
+     [
+      "火把",
+      6
+     ],
+     [
+      "探险者",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "torrent",
+  "zh": "激流",
+  "syllables": [
+   "tor",
+   "rent"
+  ],
+  "tones": [
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The torrent rushed down the mountain.",
+    "zh": "激流从山上冲下来。",
+    "g": 1,
+    "cz": [
+     [
+      "激流",
+      1
+     ],
+     [
+      "山",
+      5
+     ],
+     [
+      "冲下来",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Rain turned the quiet stream into a wild torrent.",
+    "zh": "雨水把平静的小溪变成了狂野的激流。",
+    "g": 2,
+    "cz": [
+     [
+      "雨水",
+      0
+     ],
+     [
+      "小溪",
+      4
+     ],
+     [
+      "激流",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After the storm, a powerful torrent carried branches and rocks down toward the village.",
+    "zh": "暴风雨过后，一股强大的激流卷着树枝和石块冲向村庄。",
+    "g": 3,
+    "cz": [
+     [
+      "暴风雨",
+      2
+     ],
+     [
+      "激流",
+      5
+     ],
+     [
+      "村庄",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "torture",
+  "zh": "折磨",
+  "syllables": [
+   "tor",
+   "ture"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Waiting is real torture for me.",
+    "zh": "等待对我来说是种折磨。",
+    "g": 1,
+    "cz": [
+     [
+      "等待",
+      0
+     ],
+     [
+      "折磨",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The long boring lesson felt like torture to us.",
+    "zh": "那节漫长又无聊的课对我们来说就像折磨。",
+    "g": 2,
+    "cz": [
+     [
+      "漫长",
+      1
+     ],
+     [
+      "无聊",
+      2
+     ],
+     [
+      "折磨",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "For him, listening to his own out-of-tune singing was worse than any torture.",
+    "zh": "对他来说，听自己跑调的歌声比任何折磨都难受。",
+    "g": 3,
+    "cz": [
+     [
+      "歌声",
+      7
+     ],
+     [
+      "折磨",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "toss",
+  "zh": "扔",
+  "syllables": [
+   "toss"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please toss me the ball.",
+    "zh": "请把球扔给我。",
+    "g": 1,
+    "cz": [
+     [
+      "球",
+      4
+     ],
+     [
+      "扔",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "She decided to toss the old broken toys away.",
+    "zh": "她决定把破旧的玩具扔掉。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "玩具",
+      7
+     ],
+     [
+      "扔掉",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "At the fair, players toss rings onto bottles to win stuffed animals.",
+    "zh": "在游乐会上，玩家们把圈扔到瓶子上赢毛绒玩具。",
+    "g": 3,
+    "cz": [
+     [
+      "玩家",
+      3
+     ],
+     [
+      "扔",
+      4
+     ],
+     [
+      "玩具",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "towards",
+  "zh": "朝向",
+  "syllables": [
+   "to",
+   "wards"
+  ],
+  "tones": [
+   5,
+   4
+  ],
+  "lv": 6,
+  "pos": "prep",
+  "sents": [
+   {
+    "t": "He walked towards his mother.",
+    "zh": "他朝妈妈走了过去。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "朝",
+      2
+     ],
+     [
+      "妈妈",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The dog ran quickly towards the open gate.",
+    "zh": "那只狗飞快地朝敞开的大门跑去。",
+    "g": 2,
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "朝",
+      4
+     ],
+     [
+      "大门",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The lighthouse sends a bright beam towards the ships sailing home through fog.",
+    "zh": "灯塔朝穿过迷雾返航的船只射出明亮的光束。",
+    "g": 3,
+    "cz": [
+     [
+      "灯塔",
+      1
+     ],
+     [
+      "朝",
+      6
+     ],
+     [
+      "船只",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "trace",
+  "zh": "痕迹",
+  "syllables": [
+   "trace"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The snail left a shiny trace.",
+    "zh": "蜗牛留下了一道亮亮的痕迹。",
+    "g": 1,
+    "cz": [
+     [
+      "蜗牛",
+      1
+     ],
+     [
+      "留下",
+      2
+     ],
+     [
+      "痕迹",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Detectives found a trace of mud near the window.",
+    "zh": "侦探在窗户附近发现了一处泥的痕迹。",
+    "g": 2,
+    "cz": [
+     [
+      "侦探",
+      0
+     ],
+     [
+      "窗户",
+      8
+     ],
+     [
+      "痕迹",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old map showed every trace of the ancient road across the desert.",
+    "zh": "这张旧地图显示了横穿沙漠的古道的每一处痕迹。",
+    "g": 3,
+    "cz": [
+     [
+      "地图",
+      2
+     ],
+     [
+      "沙漠",
+      12
+     ],
+     [
+      "痕迹",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tragedy",
+  "zh": "悲剧",
+  "syllables": [
+   "trag",
+   "e",
+   "dy"
+  ],
+  "tones": [
+   4,
+   5,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The play ends in tragedy.",
+    "zh": "这部剧以悲剧结尾。",
+    "g": 1,
+    "cz": [
+     [
+      "剧",
+      1
+     ],
+     [
+      "悲剧",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Everyone in town felt sad about the tragedy.",
+    "zh": "全镇的人都为这场悲剧感到难过。",
+    "g": 2,
+    "cz": [
+     [
+      "全镇",
+      0
+     ],
+     [
+      "悲剧",
+      7
+     ],
+     [
+      "难过",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Shakespeare wrote a famous tragedy about two young lovers from feuding families.",
+    "zh": "莎士比亚写了一部著名悲剧，讲两个世仇家族的年轻恋人。",
+    "g": 3,
+    "cz": [
+     [
+      "悲剧",
+      4
+     ],
+     [
+      "恋人",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

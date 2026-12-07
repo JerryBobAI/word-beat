@@ -1,0 +1,1931 @@
+[
+ {
+  "word": "bronze",
+  "zh": "青铜；铜牌",
+  "syllables": [
+   "bronze"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She won a bronze medal.",
+    "zh": "她赢得了一枚铜牌。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "铜牌",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The runner got a bronze medal at school.",
+    "zh": "这个赛跑者在学校得到一枚铜牌。",
+    "g": 2,
+    "cz": [
+     [
+      "赛跑者",
+      1
+     ],
+     [
+      "学校",
+      7
+     ],
+     [
+      "铜牌",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My cousin keeps his bronze medal in a small box on the shelf.",
+    "zh": "我表哥把他的铜牌放在架子上的一个小盒子里。",
+    "g": 3,
+    "cz": [
+     [
+      "我表哥",
+      1
+     ],
+     [
+      "铜牌",
+      4
+     ],
+     [
+      "架子",
+      12
+     ],
+     [
+      "盒子",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brood",
+  "zh": "孵蛋",
+  "syllables": [
+   "brood"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The hen broods on eggs.",
+    "zh": "母鸡在孵蛋。",
+    "g": 1,
+    "cz": [
+     [
+      "母鸡",
+      1
+     ],
+     [
+      "孵蛋",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mother duck broods on her eggs every day.",
+    "zh": "鸭妈妈每天孵她的蛋。",
+    "g": 2,
+    "cz": [
+     [
+      "鸭妈妈",
+      0
+     ],
+     [
+      "每天",
+      6
+     ],
+     [
+      "孵",
+      2
+     ],
+     [
+      "蛋",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old hen broods on ten eggs in the warm barn all night.",
+    "zh": "老母鸡整夜在暖和的谷仓里孵十个蛋。",
+    "g": 3,
+    "cz": [
+     [
+      "老母鸡",
+      2
+     ],
+     [
+      "整夜",
+      11
+     ],
+     [
+      "谷仓",
+      10
+     ],
+     [
+      "孵",
+      3
+     ],
+     [
+      "蛋",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brook",
+  "zh": "小溪",
+  "syllables": [
+   "brook"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Fish live in the brook.",
+    "zh": "鱼生活在小溪里。",
+    "g": 1,
+    "cz": [
+     [
+      "鱼",
+      0
+     ],
+     [
+      "小溪",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Clear water runs down the little brook.",
+    "zh": "清澈的水沿着小溪流下。",
+    "g": 2,
+    "cz": [
+     [
+      "清澈的水",
+      0
+     ],
+     [
+      "小溪",
+      6
+     ],
+     [
+      "流下",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "In spring, the little brook behind our school runs down to the river.",
+    "zh": "春天，我们学校后面的小溪流向大河。",
+    "g": 3,
+    "cz": [
+     [
+      "春天",
+      1
+     ],
+     [
+      "学校",
+      7
+     ],
+     [
+      "小溪",
+      4
+     ],
+     [
+      "大河",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brow",
+  "zh": "眉毛",
+  "syllables": [
+   "brow"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He has thick black brows.",
+    "zh": "他有浓黑的眉毛。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "浓黑的",
+      2
+     ],
+     [
+      "眉毛",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa raises his brow when he hears the news.",
+    "zh": "爷爷听到消息时扬起眉毛。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "消息",
+      8
+     ],
+     [
+      "扬起",
+      1
+     ],
+     [
+      "眉毛",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The little girl wipes the sweat from her hot brow after the long race.",
+    "zh": "跑了长长的一路，小女孩擦掉热眉毛上的汗。",
+    "g": 3,
+    "cz": [
+     [
+      "小女孩",
+      2
+     ],
+     [
+      "擦掉",
+      3
+     ],
+     [
+      "眉毛",
+      9
+     ],
+     [
+      "汗",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bruise",
+  "zh": "瘀伤",
+  "syllables": [
+   "bruise"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I have a bruise.",
+    "zh": "我有一处瘀伤。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "有",
+      1
+     ],
+     [
+      "瘀伤",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Tom got a big bruise on his leg today.",
+    "zh": "汤姆今天腿上碰出一大块瘀伤。",
+    "g": 2,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "今天",
+      8
+     ],
+     [
+      "腿",
+      7
+     ],
+     [
+      "瘀伤",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Little sister fell off a swing and got a dark bruise on her arm.",
+    "zh": "妹妹从秋千上摔下来，手臂上碰出一块黑黑的瘀伤。",
+    "g": 3,
+    "cz": [
+     [
+      "妹妹",
+      1
+     ],
+     [
+      "秋千",
+      5
+     ],
+     [
+      "手臂",
+      13
+     ],
+     [
+      "瘀伤",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brute",
+  "zh": "野兽",
+  "syllables": [
+   "brute"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The story has a big brute.",
+    "zh": "故事里有一头大野兽。",
+    "g": 1,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "大",
+      4
+     ],
+     [
+      "野兽",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A fierce brute scares the animals in the tale.",
+    "zh": "故事里一只凶猛的野兽吓坏了动物们。",
+    "g": 2,
+    "cz": [
+     [
+      "故事",
+      8
+     ],
+     [
+      "野兽",
+      2
+     ],
+     [
+      "吓坏",
+      3
+     ],
+     [
+      "动物",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The brave boy helps the animals drive the brute out of the forest.",
+    "zh": "勇敢的男孩帮助动物们把野兽赶出森林。",
+    "g": 3,
+    "cz": [
+     [
+      "男孩",
+      2
+     ],
+     [
+      "动物",
+      5
+     ],
+     [
+      "野兽",
+      8
+     ],
+     [
+      "森林",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bubble",
+  "zh": "泡泡",
+  "syllables": [
+   "bub",
+   "ble"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I blow a big bubble.",
+    "zh": "我吹出一个大泡泡。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "吹出",
+      1
+     ],
+     [
+      "大",
+      3
+     ],
+     [
+      "泡泡",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The soap bubbles float up into the sky.",
+    "zh": "肥皂泡泡飘上了天空。",
+    "g": 2,
+    "cz": [
+     [
+      "肥皂",
+      1
+     ],
+     [
+      "泡泡",
+      2
+     ],
+     [
+      "天空",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "We blow soap bubbles in the yard and watch them fly over the fence.",
+    "zh": "我们在院子里吹肥皂泡泡，看它们飞过篱笆。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "院子",
+      6
+     ],
+     [
+      "泡泡",
+      3
+     ],
+     [
+      "篱笆",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bud",
+  "zh": "花蕾",
+  "syllables": [
+   "bud"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The bud opens in spring.",
+    "zh": "花蕾在春天开放。",
+    "g": 1,
+    "cz": [
+     [
+      "花蕾",
+      1
+     ],
+     [
+      "春天",
+      4
+     ],
+     [
+      "开放",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A green bud grows on the old tree.",
+    "zh": "老树上长出一个绿色花蕾。",
+    "g": 2,
+    "cz": [
+     [
+      "老树",
+      7
+     ],
+     [
+      "长出",
+      3
+     ],
+     [
+      "绿色",
+      1
+     ],
+     [
+      "花蕾",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Every morning we check the rose bush to see if a new bud opened.",
+    "zh": "每天早上我们都去看玫瑰丛里新的花蕾。",
+    "g": 3,
+    "cz": [
+     [
+      "每天早上",
+      1
+     ],
+     [
+      "玫瑰丛",
+      5
+     ],
+     [
+      "花蕾",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bulb",
+  "zh": "灯泡",
+  "syllables": [
+   "bulb"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This bulb is too bright.",
+    "zh": "这个灯泡太亮了。",
+    "g": 1,
+    "cz": [
+     [
+      "灯泡",
+      1
+     ],
+     [
+      "亮",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad changes the bulb in the desk lamp.",
+    "zh": "爸爸换台灯里的灯泡。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "台灯",
+      7
+     ],
+     [
+      "灯泡",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma buys a new bulb for the lamp so she can read at night.",
+    "zh": "奶奶给台灯买一个新灯泡，晚上好看书。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "台灯",
+      7
+     ],
+     [
+      "灯泡",
+      4
+     ],
+     [
+      "看书",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bulk",
+  "zh": "巨大身躯",
+  "syllables": [
+   "bulk"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The elephant has a big bulk.",
+    "zh": "大象的块头很大。",
+    "g": 1,
+    "cz": [
+     [
+      "大象",
+      1
+     ],
+     [
+      "块头",
+      5
+     ],
+     [
+      "很大",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The whale's huge bulk swims slowly in the sea.",
+    "zh": "鲸鱼庞大的身躯在海里慢慢游。",
+    "g": 2,
+    "cz": [
+     [
+      "鲸鱼",
+      1
+     ],
+     [
+      "身躯",
+      3
+     ],
+     [
+      "海",
+      8
+     ],
+     [
+      "慢慢",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "An elephant's great bulk can push heavy logs, but it walks very quietly.",
+    "zh": "大象庞大的身躯能推开沉重的木头，走路却很轻。",
+    "g": 3,
+    "cz": [
+     [
+      "大象",
+      1
+     ],
+     [
+      "身躯",
+      3
+     ],
+     [
+      "木头",
+      7
+     ],
+     [
+      "走路",
+      10
+     ],
+     [
+      "轻",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bullet",
+  "zh": "子弹",
+  "syllables": [
+   "bul",
+   "let"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The bullet train is fast.",
+    "zh": "子弹头列车跑得快。",
+    "g": 1,
+    "cz": [
+     [
+      "子弹头列车",
+      1
+     ],
+     [
+      "快",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A bullet train runs faster than a car.",
+    "zh": "子弹头列车比汽车跑得快。",
+    "g": 2,
+    "cz": [
+     [
+      "子弹头列车",
+      1
+     ],
+     [
+      "汽车",
+      7
+     ],
+     [
+      "快",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We ride the shiny bullet train to grandma's city and get there before lunch.",
+    "zh": "我们坐闪亮的子弹头列车去奶奶的城市，午饭前就到。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "子弹头列车",
+      4
+     ],
+     [
+      "奶奶",
+      7
+     ],
+     [
+      "午饭前",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bundle",
+  "zh": "一捆",
+  "syllables": [
+   "bun",
+   "dle"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad carries a bundle of sticks.",
+    "zh": "爸爸扛着一捆木棍。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "一捆",
+      3
+     ],
+     [
+      "木棍",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mom ties the newspapers into a big bundle.",
+    "zh": "妈妈把报纸捆成一大捆。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "报纸",
+      3
+     ],
+     [
+      "捆",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The farmer carries a heavy bundle of corn home for his hungry pig.",
+    "zh": "农夫把沉重的一捆玉米带回家喂他饿坏的猪。",
+    "g": 3,
+    "cz": [
+     [
+      "农夫",
+      1
+     ],
+     [
+      "一捆",
+      5
+     ],
+     [
+      "玉米",
+      7
+     ],
+     [
+      "猪",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bureau",
+  "zh": "五斗柜",
+  "syllables": [
+   "bu",
+   "reau"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My socks are in the bureau.",
+    "zh": "我的袜子在五斗柜里。",
+    "g": 1,
+    "cz": [
+     [
+      "袜子",
+      1
+     ],
+     [
+      "五斗柜",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma puts her warm scarves in the bureau.",
+    "zh": "奶奶把暖和的围巾放进五斗柜。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "围巾",
+      4
+     ],
+     [
+      "五斗柜",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Every winter, grandma fills the bureau with thick sweaters to keep them soft.",
+    "zh": "每到冬天，奶奶都把厚毛衣收进五斗柜，让它们保持柔软。",
+    "g": 3,
+    "cz": [
+     [
+      "冬天",
+      1
+     ],
+     [
+      "奶奶",
+      2
+     ],
+     [
+      "毛衣",
+      8
+     ],
+     [
+      "五斗柜",
+      5
+     ],
+     [
+      "柔软",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cabin",
+  "zh": "小木屋",
+  "syllables": [
+   "ca",
+   "bin"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We sleep in a cabin.",
+    "zh": "我们在小木屋里睡觉。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "小木屋",
+      4
+     ],
+     [
+      "睡觉",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Uncle Ben builds a small cabin by the lake.",
+    "zh": "本叔叔在湖边盖了一间小木屋。",
+    "g": 2,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "湖",
+      8
+     ],
+     [
+      "小木屋",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In summer we stay in a cabin by the lake and hear birds sing.",
+    "zh": "夏天我们住在湖边的小木屋里，听鸟儿唱歌。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天",
+      1
+     ],
+     [
+      "湖",
+      9
+     ],
+     [
+      "小木屋",
+      6
+     ],
+     [
+      "鸟",
+      12
+     ],
+     [
+      "唱歌",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cabinet",
+  "zh": "橱柜",
+  "syllables": [
+   "ca",
+   "bi",
+   "net"
+  ],
+  "tones": [
+   2,
+   4,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cups are in the cabinet.",
+    "zh": "杯子在橱柜里。",
+    "g": 1,
+    "cz": [
+     [
+      "杯子",
+      1
+     ],
+     [
+      "橱柜",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mom keeps the clean dishes in the kitchen cabinet.",
+    "zh": "妈妈把干净的盘子放在厨房橱柜里。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "盘子",
+      4
+     ],
+     [
+      "厨房",
+      7
+     ],
+     [
+      "橱柜",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Please put the cups back into the cabinet so nobody knocks them over easily.",
+    "zh": "请把杯子放回橱柜，免得有人不小心碰倒它们。",
+    "g": 3,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "杯子",
+      3
+     ],
+     [
+      "橱柜",
+      7
+     ],
+     [
+      "碰倒",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cable",
+  "zh": "电缆",
+  "syllables": [
+   "ca",
+   "ble"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cable is too long.",
+    "zh": "这根电缆太长了。",
+    "g": 1,
+    "cz": [
+     [
+      "电缆",
+      1
+     ],
+     [
+      "长",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A strong cable holds the big bridge.",
+    "zh": "一根结实的电缆吊着大桥。",
+    "g": 2,
+    "cz": [
+     [
+      "结实的",
+      1
+     ],
+     [
+      "电缆",
+      2
+     ],
+     [
+      "大桥",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Workers use a thick cable to lift the heavy boxes onto the tall truck.",
+    "zh": "工人用一根粗电缆把重箱子吊上高高的卡车。",
+    "g": 3,
+    "cz": [
+     [
+      "工人",
+      0
+     ],
+     [
+      "电缆",
+      4
+     ],
+     [
+      "箱子",
+      9
+     ],
+     [
+      "卡车",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cafe",
+  "zh": "咖啡馆",
+  "syllables": [
+   "ca",
+   "fe"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Mom drinks tea at the cafe.",
+    "zh": "妈妈在咖啡馆喝茶。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "咖啡馆",
+      5
+     ],
+     [
+      "喝茶",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "This little cafe sells warm milk and cakes.",
+    "zh": "这家小咖啡馆卖热牛奶和蛋糕。",
+    "g": 2,
+    "cz": [
+     [
+      "咖啡馆",
+      2
+     ],
+     [
+      "牛奶",
+      5
+     ],
+     [
+      "蛋糕",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After the walk, we sit in a warm cafe and drink hot chocolate together.",
+    "zh": "走了一段路后，我们坐在温暖的咖啡馆里一起喝热巧克力。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      3
+     ],
+     [
+      "咖啡馆",
+      8
+     ],
+     [
+      "一起",
+      13
+     ],
+     [
+      "热巧克力",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "calculation",
+  "zh": "计算",
+  "syllables": [
+   "cal",
+   "cu",
+   "la",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   5,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This calculation is not hard.",
+    "zh": "这道计算不难。",
+    "g": 1,
+    "cz": [
+     [
+      "计算",
+      1
+     ],
+     [
+      "不难",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My calculation shows the answer is twenty-four.",
+    "zh": "我的计算表明答案是二十四。",
+    "g": 2,
+    "cz": [
+     [
+      "计算",
+      1
+     ],
+     [
+      "答案",
+      4
+     ],
+     [
+      "二十四",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa does every calculation twice so that his small shop never loses any money.",
+    "zh": "爷爷每次计算都算两遍，小店从不亏钱。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "计算",
+      3
+     ],
+     [
+      "两遍",
+      4
+     ],
+     [
+      "小店",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "calculator",
+  "zh": "计算器",
+  "syllables": [
+   "cal",
+   "cu",
+   "la",
+   "tor"
+  ],
+  "tones": [
+   2,
+   1,
+   5,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I use my calculator at school.",
+    "zh": "我在学校用计算器。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "学校",
+      5
+     ],
+     [
+      "计算器",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This little calculator fits inside my pencil box.",
+    "zh": "这个小计算器能装进我的文具盒。",
+    "g": 2,
+    "cz": [
+     [
+      "计算器",
+      2
+     ],
+     [
+      "文具盒",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The teacher lets us check problems with the calculator after we try them ourselves.",
+    "zh": "老师让我们自己先试，之后可以用计算器检查难题。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "自己",
+      13
+     ],
+     [
+      "计算器",
+      8
+     ],
+     [
+      "难题",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "calendar",
+  "zh": "日历",
+  "syllables": [
+   "ca",
+   "len",
+   "dar"
+  ],
+  "tones": [
+   2,
+   4,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My calendar has cute cats.",
+    "zh": "我的日历上有可爱的猫。",
+    "g": 1,
+    "cz": [
+     [
+      "日历",
+      1
+     ],
+     [
+      "可爱的",
+      3
+     ],
+     [
+      "猫",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We mark Dad's birthday on the red calendar.",
+    "zh": "我们在红色日历上标出爸爸的生日。",
+    "g": 2,
+    "cz": [
+     [
+      "红色",
+      6
+     ],
+     [
+      "日历",
+      7
+     ],
+     [
+      "生日",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma marks our family trips on her paper calendar so she never forgets them.",
+    "zh": "奶奶把我们家的出游写在纸质日历上，免得忘掉。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "出游",
+      4
+     ],
+     [
+      "日历",
+      8
+     ],
+     [
+      "忘掉",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "campus",
+  "zh": "校园",
+  "syllables": [
+   "cam",
+   "pus"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our campus has many trees.",
+    "zh": "我们校园里有很多树。",
+    "g": 1,
+    "cz": [
+     [
+      "校园",
+      1
+     ],
+     [
+      "树",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The students play football on the big campus.",
+    "zh": "学生们在大校园里踢足球。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      1
+     ],
+     [
+      "校园",
+      7
+     ],
+     [
+      "足球",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "On the first day, we walk around the campus and find our new classroom.",
+    "zh": "开学第一天，我们绕着校园走走，找到我们的新教室。",
+    "g": 3,
+    "cz": [
+     [
+      "第一天",
+      3
+     ],
+     [
+      "校园",
+      8
+     ],
+     [
+      "走走",
+      5
+     ],
+     [
+      "教室",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cannon",
+  "zh": "大炮",
+  "syllables": [
+   "can",
+   "non"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old cannon is very big.",
+    "zh": "这尊老式大炮非常大。",
+    "g": 1,
+    "cz": [
+     [
+      "大炮",
+      2
+     ],
+     [
+      "非常大",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A clown jumps from a big cannon.",
+    "zh": "小丑从一门大炮里跳出。",
+    "g": 2,
+    "cz": [
+     [
+      "小丑",
+      1
+     ],
+     [
+      "大炮",
+      6
+     ],
+     [
+      "跳出",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "In the castle, we see a rusty cannon that guarded the city long ago.",
+    "zh": "在城堡里，我们看到一门锈迹斑斑的大炮，它很久以前守卫过这座城市。",
+    "g": 3,
+    "cz": [
+     [
+      "城堡",
+      2
+     ],
+     [
+      "大炮",
+      7
+     ],
+     [
+      "很久以前",
+      12
+     ],
+     [
+      "城市",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "canoe",
+  "zh": "独木舟",
+  "syllables": [
+   "ca",
+   "noe"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We paddle a small canoe.",
+    "zh": "我们划一艘小独木舟。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "划",
+      1
+     ],
+     [
+      "独木舟",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Uncle Joe paddles his canoe across the quiet lake.",
+    "zh": "乔叔叔划独木舟穿过安静的湖。",
+    "g": 2,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "独木舟",
+      4
+     ],
+     [
+      "穿过",
+      5
+     ],
+     [
+      "湖",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Last Sunday, our family paddled the canoe down the river and watched fish below.",
+    "zh": "上周日，我们全家划独木舟顺流而下，看下面的鱼。",
+    "g": 3,
+    "cz": [
+     [
+      "上周日",
+      1
+     ],
+     [
+      "全家",
+      3
+     ],
+     [
+      "独木舟",
+      6
+     ],
+     [
+      "鱼",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "canvas",
+  "zh": "画布",
+  "syllables": [
+   "can",
+   "vas"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I paint on a canvas.",
+    "zh": "我在画布上画画。",
+    "g": 1,
+    "cz": [
+     [
+      "画布",
+      4
+     ],
+     [
+      "画画",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The artist draws a red sun on her canvas.",
+    "zh": "画家在画布上画了一个红太阳。",
+    "g": 2,
+    "cz": [
+     [
+      "画家",
+      1
+     ],
+     [
+      "画布",
+      8
+     ],
+     [
+      "红太阳",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our art teacher hangs each canvas on the wall for the parents to see.",
+    "zh": "美术老师把每幅画布挂在墙上，给家长看。",
+    "g": 3,
+    "cz": [
+     [
+      "美术老师",
+      2
+     ],
+     [
+      "画布",
+      5
+     ],
+     [
+      "墙",
+      8
+     ],
+     [
+      "家长",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "capable",
+  "zh": "有能力的",
+  "syllables": [
+   "ca",
+   "pa",
+   "ble"
+  ],
+  "tones": [
+   2,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She is capable of swimming.",
+    "zh": "她很能干，会游泳。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "能干",
+      2
+     ],
+     [
+      "游泳",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My sister is capable of cooking dinner for us.",
+    "zh": "我姐姐能为我们做晚饭。",
+    "g": 2,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "能",
+      3
+     ],
+     [
+      "我们",
+      8
+     ],
+     [
+      "做晚饭",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After practice, the shy girl is capable of speaking in front of the class.",
+    "zh": "练习之后，害羞的女孩能够在全班面前讲话。",
+    "g": 3,
+    "cz": [
+     [
+      "练习",
+      1
+     ],
+     [
+      "害羞",
+      3
+     ],
+     [
+      "女孩",
+      4
+     ],
+     [
+      "能够",
+      6
+     ],
+     [
+      "全班",
+      13
+     ],
+     [
+      "讲话",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

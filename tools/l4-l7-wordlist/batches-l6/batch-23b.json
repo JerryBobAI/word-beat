@@ -1,0 +1,327 @@
+[
+ {
+  "word": "rust",
+  "zh": "生锈",
+  "syllables": ["rust"],
+  "tones": [3],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "The old gate has rust.", "zh": "这扇旧门已经生锈了。", "g": 1, "cz": [["这扇旧门", 0], ["生锈", 4]]},
+   {"t": "Rain water made the old iron fence rust quickly.", "zh": "雨水让旧铁栅栏很快生锈了。", "g": 2, "cz": [["雨水", 0], ["旧铁栅栏", 5], ["很快", 8], ["生锈", 7]]},
+   {"t": "If you leave your bike outside in the rain, it will rust very fast.", "zh": "如果你把自行车留在外面淋雨，它会很快生锈的。", "g": 3, "cz": [["如果你把自行车留在外面淋雨", 0], ["它会", 9], ["很快生锈", 11]]}
+  ]
+ },
+ {
+  "word": "rusty",
+  "zh": "生锈的",
+  "syllables": ["rust", "y"],
+  "tones": [4, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "My old bike looks rusty.", "zh": "我的旧自行车看起来生锈了。", "g": 1, "cz": [["我的旧自行车", 0], ["看起来", 3], ["生锈", 4]]},
+   {"t": "Grandpa keeps a rusty key in his pocket.", "zh": "爷爷口袋里放着一把生锈的钥匙。", "g": 2, "cz": [["爷爷", 0], ["口袋里", 5], ["生锈的", 3], ["钥匙", 4]]},
+   {"t": "The old spoon was rusty, so Mom bought a shiny new one yesterday.", "zh": "旧勺子生锈了，所以妈妈昨天买了一把闪亮的新勺子。", "g": 3, "cz": [["旧勺子", 0], ["生锈了", 4], ["所以", 5], ["妈妈", 6], ["昨天", 12], ["买了", 7], ["闪亮的新勺子", 9]]}
+  ]
+ },
+ {
+  "word": "sack",
+  "zh": "麻袋",
+  "syllables": ["sack"],
+  "tones": [4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad carried a heavy sack.", "zh": "爸爸扛着一个很重的麻袋。", "g": 1, "cz": [["爸爸", 0], ["扛着", 1], ["很重的麻袋", 4]]},
+   {"t": "The farmer filled each sack with rice.", "zh": "农民把每个麻袋都装满了大米。", "g": 2, "cz": [["农民", 0], ["每个麻袋", 4], ["装满", 2], ["大米", 6]]},
+   {"t": "Grandma bought a big sack of oranges from the market near her home.", "zh": "奶奶从她家附近的市场买了一大袋橙子。", "g": 3, "cz": [["奶奶", 0], ["市场", 9], ["一大袋", 4], ["橙子", 6]]}
+  ]
+ },
+ {
+  "word": "saddle",
+  "zh": "马鞍",
+  "syllables": ["sad", "dle"],
+  "tones": [3, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The horse has a new saddle.", "zh": "这匹马有一个新马鞍。", "g": 1, "cz": [["这匹马", 0], ["新马鞍", 5]]},
+   {"t": "She cleaned the leather saddle after her ride.", "zh": "她骑完马后把皮马鞍擦干净。", "g": 2, "cz": [["她", 0], ["骑完马后", 6], ["皮马鞍", 4], ["擦干净", 1]]},
+   {"t": "Before you climb onto the horse, check that the saddle is tight and safe.", "zh": "上马之前，先检查马鞍是否又紧又安全。", "g": 3, "cz": [["上马之前", 0], ["先检查", 6], ["马鞍是否", 9], ["又紧又安全", 11]]}
+  ]
+ },
+ {
+  "word": "sadly",
+  "zh": "伤心地",
+  "syllables": ["sad", "ly"],
+  "tones": [1, 4],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "Sadly, the little bird flew away.", "zh": "可惜，小鸟飞走了。", "g": 1, "cz": [["可惜", 0], ["小鸟", 2], ["飞走", 4]]},
+   {"t": "The dog sadly watched his owner leave.", "zh": "小狗伤心地看着主人离开。", "g": 2, "cz": [["小狗", 0], ["伤心地", 2], ["看着", 3], ["主人", 4], ["离开", 6]]},
+   {"t": "Sadly, our class trip to the farm was canceled because of the heavy rain.", "zh": "可惜，我们班的农场之旅因为大雨取消了。", "g": 3, "cz": [["可惜", 0], ["我们班的农场之旅", 1], ["因为", 9], ["大雨", 11], ["取消", 8]]}
+  ]
+ },
+ {
+  "word": "safely",
+  "zh": "安全地",
+  "syllables": ["safe", "ly"],
+  "tones": [4, 2],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "The kids crossed the street safely.", "zh": "孩子们安全地过马路。", "g": 1, "cz": [["孩子们", 0], ["安全地", 5], ["过马路", 2]]},
+   {"t": "Please hold the rail and walk safely.", "zh": "请抓住扶手，安全地走路。", "g": 2, "cz": [["请", 0], ["抓住扶手", 1], ["安全地", 6], ["走路", 5]]},
+   {"t": "The lifeguard watched carefully, and every child swam safely back to the side.", "zh": "救生员仔细看着，每个孩子都安全地游回了池边。", "g": 3, "cz": [["救生员", 0], ["仔细看着", 2], ["每个孩子", 5], ["安全地", 8], ["游回", 7]]}
+  ]
+ },
+ {
+  "word": "saint",
+  "zh": "圣人",
+  "syllables": ["saint"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Mom says Grandma is a saint.", "zh": "妈妈说奶奶是个圣人。", "g": 1, "cz": [["妈妈", 0], ["说", 1], ["奶奶", 2], ["圣人", 5]]},
+   {"t": "In stories, a saint helps poor people.", "zh": "在故事里，圣人会帮助穷人。", "g": 2, "cz": [["在故事里", 0], ["圣人", 3], ["帮助", 4], ["穷人", 5]]},
+   {"t": "The book tells how a famous saint spent his life helping poor people.", "zh": "这本书讲了一位著名圣人一生帮助穷人的故事。", "g": 3, "cz": [["这本书", 0], ["讲了", 1], ["著名", 5], ["圣人", 6], ["帮助", 10]]}
+  ]
+ },
+ {
+  "word": "sake",
+  "zh": "缘故",
+  "syllables": ["sake"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Please be quiet for my sake.", "zh": "为了我，请安静一点。", "g": 1, "cz": [["为了我", 5], ["请安静一点", 2]]},
+   {"t": "He skips candy for the sake of his teeth.", "zh": "为了牙齿健康，他不吃糖。", "g": 2, "cz": [["为了", 5], ["牙齿健康", 8], ["他不吃糖", 6]]},
+   {"t": "For the sake of safety, everyone must wear a helmet when riding a bike.", "zh": "为了安全，每个人骑自行车时都必须戴头盔。", "g": 3, "cz": [["为了", 2], ["安全", 4], ["每个人", 5], ["骑自行车时", 10], ["必须", 6], ["戴头盔", 7]]}
+  ]
+ },
+ {
+  "word": "sandy",
+  "zh": "多沙的",
+  "syllables": ["sand", "y"],
+  "tones": [1, 2],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Camels walk on the sandy desert.", "zh": "骆驼走在多沙的沙漠上。", "g": 1, "cz": [["骆驼", 0], ["走在", 1], ["多沙的", 4], ["沙漠", 5]]},
+   {"t": "After the beach trip, everything felt sandy.", "zh": "海滩之旅后，一切都沾满了沙。", "g": 2, "cz": [["海滩之旅后", 1], ["一切都", 4], ["沾满了沙", 6]]},
+   {"t": "The wind blew the sandy dust into our eyes, so we put on sunglasses.", "zh": "风吹起沙尘进了我们的眼睛，所以我们戴上了太阳镜。", "g": 3, "cz": [["风吹起", 1], ["沙", 4], ["我们的眼睛", 7], ["所以", 9], ["戴上了太阳镜", 11]]}
+  ]
+ },
+ {
+  "word": "satisfactory",
+  "zh": "令人满意",
+  "syllables": ["sat", "is", "fac", "to", "ry"],
+  "tones": [2, 1, 3, 1, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Her test score was satisfactory.", "zh": "她的考试成绩令人满意。", "g": 1, "cz": [["她的", 0], ["考试成绩", 1], ["令人满意", 4]]},
+   {"t": "The teacher said my homework was satisfactory.", "zh": "老师说我的作业令人满意。", "g": 2, "cz": [["老师", 0], ["说", 1], ["我的作业", 3], ["令人满意", 6]]},
+   {"t": "Mom checked my room and said the cleaning was quite satisfactory.", "zh": "妈妈检查了我的房间，说打扫得挺令人满意。", "g": 3, "cz": [["妈妈", 0], ["检查了", 1], ["我的房间", 2], ["说", 5], ["打扫得", 7], ["令人满意", 10]]}
+  ]
+ },
+ {
+  "word": "saving",
+  "zh": "储蓄",
+  "syllables": ["sav", "ing"],
+  "tones": [2, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "My savings are growing slowly.", "zh": "我的积蓄慢慢变多了。", "g": 1, "cz": [["我的", 0], ["积蓄", 1], ["慢慢", 4], ["变多", 3]]},
+   {"t": "Tom puts part of his savings in a jar.", "zh": "汤姆把一部分积蓄放进罐子里。", "g": 2, "cz": [["汤姆", 0], ["一部分积蓄", 5], ["放进", 1], ["罐子", 7]]},
+   {"t": "Each week she adds a dollar to her savings for new skates.", "zh": "她每周往积蓄里加一美元，想买新溜冰鞋。", "g": 3, "cz": [["她", 0], ["每周", 1], ["往积蓄里", 8], ["加一美元", 3], ["想买", 10], ["新溜冰鞋", 11]]}
+  ]
+ },
+ {
+  "word": "saw",
+  "zh": "锯子",
+  "syllables": ["saw"],
+  "tones": [4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad cut wood with a saw.", "zh": "爸爸用锯子锯木头。", "g": 1, "cz": [["爸爸", 0], ["锯子", 5], ["锯木头", 2]]},
+   {"t": "Grandpa used his sharp saw to cut boards.", "zh": "爷爷用锋利的锯子锯木板。", "g": 2, "cz": [["爷爷", 0], ["锋利的", 3], ["锯子", 4], ["木板", 7]]},
+   {"t": "In shop class, we learned how to use a saw without hurting our fingers.", "zh": "在手工课上，我们学会了如何使用锯子而不伤到手指。", "g": 3, "cz": [["在手工课上", 0], ["我们", 2], ["学会了", 4], ["锯子", 9], ["手指", 13]]}
+  ]
+ },
+ {
+  "word": "scandal",
+  "zh": "丑闻",
+  "syllables": ["scan", "dal"],
+  "tones": [1, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The mayor's lie caused a scandal.", "zh": "市长的谎言引发了一桩丑闻。", "g": 1, "cz": [["市长", 1], ["谎言", 2], ["引发了", 3], ["丑闻", 5]]},
+   {"t": "The newspaper wrote a long story about the scandal.", "zh": "报纸写了一篇关于这桩丑闻的长报道。", "g": 2, "cz": [["报纸", 0], ["写了", 1], ["关于", 6], ["丑闻", 8], ["长报道", 5]]},
+   {"t": "In history class, we read how a scandal forced a dishonest leader to quit.", "zh": "历史课上，我们读到一桩丑闻如何迫使一个不诚实的领导辞职。", "g": 3, "cz": [["历史课上", 0], ["我们读到", 2], ["丑闻", 7], ["迫使", 8], ["不诚实的领导", 10], ["辞职", 12]]}
+  ]
+ },
+ {
+  "word": "scarce",
+  "zh": "稀少的",
+  "syllables": ["scarce"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Clean water is scarce here.", "zh": "这里干净的水很稀少。", "g": 1, "cz": [["这里", 0], ["干净的水", 1], ["稀少", 3]]},
+   {"t": "Food became scarce after the long winter.", "zh": "漫长冬天过后食物变得稀少。", "g": 2, "cz": [["漫长冬天", 6], ["食物", 0], ["变得", 1], ["稀少", 2]]},
+   {"t": "During the drought, vegetables were scarce, so the whole town shared its food.", "zh": "干旱期间蔬菜稀少，所以全镇的人分享了食物。", "g": 3, "cz": [["干旱期间", 1], ["蔬菜", 3], ["稀少", 5], ["所以", 6], ["全镇", 8], ["分享了食物", 10]]}
+  ]
+ },
+ {
+  "word": "scarcely",
+  "zh": "几乎不",
+  "syllables": ["scarce", "ly"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "He scarcely touched his dinner.", "zh": "他几乎没碰他的晚饭。", "g": 1, "cz": [["他", 0], ["几乎", 1], ["晚饭", 4]]},
+   {"t": "There was scarcely any snow this winter.", "zh": "今年冬天几乎没下雪。", "g": 2, "cz": [["今年", 4], ["冬天", 5], ["几乎没", 2]]},
+   {"t": "The room was so quiet that we could scarcely hear the clock.", "zh": "房间里非常安静，我们几乎听不到钟声。", "g": 3, "cz": [["房间里", 0], ["非常安静", 2], ["我们", 8], ["几乎", 9], ["听不到", 10], ["钟声", 11]]}
+  ]
+ },
+ {
+  "word": "scatter",
+  "zh": "散开",
+  "syllables": ["scat", "ter"],
+  "tones": [1, 3],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Chickens scatter when I run.", "zh": "我一跑鸡群就散开。", "g": 1, "cz": [["我", 0], ["鸡群", 1], ["散开", 4]]},
+   {"t": "The wind will scatter the leaves everywhere.", "zh": "风会把树叶吹得四处飘散。", "g": 2, "cz": [["风", 0], ["树叶", 4], ["吹得四处飘散", 3]]},
+   {"t": "The farmer likes to scatter seeds across the field before the spring rains begin.", "zh": "农民喜欢在春雨来临之前把种子撒遍田地。", "g": 3, "cz": [["农民", 0], ["喜欢", 1], ["在春雨来临之前", 9], ["把种子", 5], ["撒遍", 4], ["田地", 8]]}
+  ]
+ },
+ {
+  "word": "scent",
+  "zh": "气味",
+  "syllables": ["scent"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The rose has a sweet scent.", "zh": "玫瑰有甜甜的香味。", "g": 1, "cz": [["玫瑰", 1], ["甜甜的", 3], ["香味", 5]]},
+   {"t": "Dogs follow the scent of food easily.", "zh": "狗很容易跟着食物的气味走。", "g": 2, "cz": [["狗", 0], ["跟着", 1], ["食物", 4], ["气味", 3], ["走", 6]]},
+   {"t": "The hunter said a deer can smell human scent from far away.", "zh": "猎人说鹿在很远的地方就能闻到人的气味。", "g": 3, "cz": [["猎人", 0], ["说", 1], ["鹿", 2], ["很远的地方", 10], ["闻到", 6], ["人的气味", 8]]}
+  ]
+ },
+ {
+  "word": "scheme",
+  "zh": "方案",
+  "syllables": ["scheme"],
+  "tones": [3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Our school started a new scheme.", "zh": "我们学校启动了一个新方案。", "g": 1, "cz": [["我们学校", 0], ["启动了", 2], ["新方案", 5]]},
+   {"t": "The city made a scheme to plant more trees.", "zh": "城市制定了一个种更多树的方案。", "g": 2, "cz": [["城市", 0], ["制定了", 1], ["种更多树", 6], ["方案", 4]]},
+   {"t": "The library began a reading scheme to help younger kids enjoy books after school.", "zh": "图书馆启动了阅读方案，帮低年级孩子放学后爱上读书。", "g": 3, "cz": [["图书馆", 0], ["启动了", 1], ["阅读方案", 5], ["帮", 6], ["低年级孩子", 7], ["放学后", 12], ["爱上读书", 10]]}
+  ]
+ },
+ {
+  "word": "scope",
+  "zh": "范围",
+  "syllables": ["scope"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "That question is beyond my scope.", "zh": "那个问题超出了我的范围。", "g": 1, "cz": [["那个问题", 0], ["超出了", 2], ["我的", 4], ["范围", 5]]},
+   {"t": "The scope of the book is wild animals.", "zh": "这本书的范围是野生动物。", "g": 2, "cz": [["这本书的", 3], ["范围", 1], ["野生动物", 7]]},
+   {"t": "Our science project has a wide scope, from tiny insects to tall forest trees.", "zh": "我们的科学项目范围很广，从微小昆虫到高大森林树木。", "g": 3, "cz": [["我们的科学项目", 0], ["范围", 6], ["很广", 5], ["微小昆虫", 9], ["高大森林树木", 12]]}
+  ]
+ },
+ {
+  "word": "scorn",
+  "zh": "轻蔑",
+  "syllables": ["scorn"],
+  "tones": [4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "He showed scorn for my drawing.", "zh": "他对我的画表示轻蔑。", "g": 1, "cz": [["他", 0], ["我的画", 4], ["表示", 1], ["轻蔑", 2]]},
+   {"t": "She felt the scorn of the older kids.", "zh": "她感受到了大孩子的轻蔑。", "g": 2, "cz": [["她", 0], ["感受到了", 1], ["大孩子", 6], ["轻蔑", 3]]},
+   {"t": "A kind player never shows scorn for a teammate still learning the game.", "zh": "善良的球员从不对还在学球的队友表示轻蔑。", "g": 3, "cz": [["善良的球员", 0], ["从不", 2], ["学球的队友", 8], ["表示", 4], ["轻蔑", 5]]}
+  ]
+ },
+ {
+  "word": "scout",
+  "zh": "童子军",
+  "syllables": ["scout"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The scout helped an old lady.", "zh": "这名童子军帮助了一位老奶奶。", "g": 1, "cz": [["这名童子军", 1], ["帮助了", 2], ["老奶奶", 5]]},
+   {"t": "Every scout must learn to tie strong knots.", "zh": "每个童子军都必须学会打牢固的绳结。", "g": 2, "cz": [["每个童子军", 1], ["必须", 2], ["学会打", 3], ["牢固的绳结", 6]]},
+   {"t": "During the camping trip, each scout cooked dinner over a fire they built.", "zh": "露营期间，每个童子军都在自己生的火堆上做晚饭。", "g": 3, "cz": [["露营期间", 0], ["每个童子军", 5], ["自己生的火堆上", 10], ["做晚饭", 7]]}
+  ]
+ },
+ {
+  "word": "scrape",
+  "zh": "擦伤；刮",
+  "syllables": ["scrape"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "I might scrape my knee.", "zh": "我可能会擦伤膝盖。", "g": 1, "cz": [["我", 0], ["可能会", 1], ["擦伤", 2], ["膝盖", 4]]},
+   {"t": "He fell and scraped his knee at the park.", "zh": "他在公园摔了一跤，擦伤了膝盖。", "g": 2, "cz": [["他在公园", 6], ["摔了一跤", 1], ["擦伤了", 3], ["膝盖", 5]]},
+   {"t": "Dad used a special tool to scrape the old paint off the wooden door.", "zh": "爸爸用一种特别的工具把木门上的旧漆刮掉。", "g": 3, "cz": [["爸爸", 0], ["特别的工具", 3], ["木门", 12], ["旧漆", 9], ["刮掉", 6]]}
+  ]
+ },
+ {
+  "word": "seaport",
+  "zh": "海港",
+  "syllables": ["sea", "port"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Our ship reached the busy seaport.", "zh": "我们的船到达了繁忙的海港。", "g": 1, "cz": [["我们的船", 0], ["到达了", 1], ["繁忙的海港", 5]]},
+   {"t": "Big ships from many countries stop at this seaport.", "zh": "来自许多国家的大船都停在这个海港。", "g": 2, "cz": [["来自许多国家", 2], ["大船", 1], ["停在", 5], ["这个海港", 8]]},
+   {"t": "Grandpa remembers when the fishing village grew into a noisy seaport full of ships.", "zh": "爷爷还记得渔村变成热闹海港、停满船只的时候。", "g": 3, "cz": [["爷爷", 0], ["还记得", 1], ["渔村", 4], ["变成", 5], ["热闹海港", 10], ["停满船只", 11]]}
+  ]
+ },
+ {
+  "word": "secondary",
+  "zh": "中等的",
+  "syllables": ["sec", "ond", "ary"],
+  "tones": [1, 2, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "My sister goes to secondary school.", "zh": "我姐姐上中学。", "g": 1, "cz": [["我姐姐", 0], ["上", 2], ["中学", 4]]},
+   {"t": "Winning is secondary, having fun matters more.", "zh": "赢是次要的，玩得开心更重要。", "g": 2, "cz": [["赢", 0], ["次要的", 2], ["玩得开心", 3], ["更重要", 6]]},
+   {"t": "After primary school, students move to secondary school, where classes get harder.", "zh": "小学之后，学生升入中学，那里的课业更难。", "g": 3, "cz": [["小学", 1], ["之后", 2], ["学生", 3], ["升入", 5], ["中学", 6], ["课业", 10], ["更难", 11]]}
+  ]
+ },
+ {
+  "word": "secondly",
+  "zh": "第二",
+  "syllables": ["sec", "ond", "ly"],
+  "tones": [1, 2, 4],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "First we plan; secondly, we build.", "zh": "我们先计划，第二再建造。", "g": 1, "cz": [["我们", 0], ["先计划", 1], ["第二", 3], ["再建造", 5]]},
+   {"t": "First, wash the rice; secondly, add clean water.", "zh": "第一步洗米，第二步加干净的水。", "g": 2, "cz": [["第一步", 0], ["洗米", 1], ["第二步", 4], ["加干净的水", 6]]},
+   {"t": "To stay healthy, eat breakfast daily; secondly, go to bed early every night.", "zh": "为了保持健康，第一每天吃早餐，第二每晚早点睡觉。", "g": 3, "cz": [["为了保持健康", 0], ["第一", 4], ["每天吃早餐", 5], ["第二", 6], ["每晚", 11], ["早点睡觉", 8]]}
+  ]
+ }
+]

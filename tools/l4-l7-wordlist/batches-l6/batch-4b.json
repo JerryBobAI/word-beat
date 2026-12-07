@@ -1,0 +1,1839 @@
+[
+ {
+  "word": "council",
+  "zh": "理事会；委员会",
+  "syllables": [
+   "coun",
+   "cil"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The city council builds parks.",
+    "zh": "市议会修建公园。",
+    "g": 1,
+    "cz": [
+     [
+      "市议会",
+      2
+     ],
+     [
+      "修建",
+      3
+     ],
+     [
+      "公园",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our school council meets every Monday afternoon.",
+    "zh": "我们学校的委员会每周一下午开会。",
+    "g": 2,
+    "cz": [
+     [
+      "我们学校",
+      1
+     ],
+     [
+      "委员会",
+      2
+     ],
+     [
+      "开会",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The student council asked the school to add more books to the library.",
+    "zh": "学生会请求学校给图书馆增添更多的书。",
+    "g": 3,
+    "cz": [
+     [
+      "学生会",
+      2
+     ],
+     [
+      "请求",
+      3
+     ],
+     [
+      "学校",
+      5
+     ],
+     [
+      "图书馆",
+      12
+     ],
+     [
+      "书",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "county",
+  "zh": "县；郡",
+  "syllables": [
+   "coun",
+   "ty"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our county has two big farms.",
+    "zh": "我们县有两个大农场。",
+    "g": 1,
+    "cz": [
+     [
+      "我们县",
+      1
+     ],
+     [
+      "农场",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My uncle lives on a farm in the county.",
+    "zh": "我叔叔住在县里的一个农场。",
+    "g": 2,
+    "cz": [
+     [
+      "我叔叔",
+      1
+     ],
+     [
+      "县里",
+      8
+     ],
+     [
+      "农场",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The farmers in our county grow sweet corn and big pumpkins every summer.",
+    "zh": "我们县的农民每年夏天都种甜玉米和大南瓜。",
+    "g": 3,
+    "cz": [
+     [
+      "我们县",
+      4
+     ],
+     [
+      "农民",
+      1
+     ],
+     [
+      "夏天",
+      11
+     ],
+     [
+      "玉米",
+      7
+     ],
+     [
+      "南瓜",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "coward",
+  "zh": "胆小鬼；懦夫",
+  "syllables": [
+   "cow",
+   "ard"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Don't be a coward, Tim.",
+    "zh": "别做胆小鬼，蒂姆。",
+    "g": 1,
+    "cz": [
+     [
+      "胆小鬼",
+      3
+     ],
+     [
+      "蒂姆",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The brave mouse was not a coward at all.",
+    "zh": "勇敢的小老鼠根本不是胆小鬼。",
+    "g": 2,
+    "cz": [
+     [
+      "勇敢",
+      1
+     ],
+     [
+      "小老鼠",
+      2
+     ],
+     [
+      "胆小鬼",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "He felt like a coward when he ran away from the big dog.",
+    "zh": "当他从大狗身边跑开时，他觉得自己像个胆小鬼。",
+    "g": 3,
+    "cz": [
+     [
+      "大狗",
+      11
+     ],
+     [
+      "跑开",
+      7
+     ],
+     [
+      "胆小鬼",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "craft",
+  "zh": "手艺；工艺",
+  "syllables": [
+   "craft"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandma's paper craft is famous.",
+    "zh": "奶奶的纸艺很有名。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "纸艺",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The children learned the craft of making kites.",
+    "zh": "孩子们学习了做风筝的手艺。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "风筝",
+      6
+     ],
+     [
+      "手艺",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My aunt turned her craft of sewing into a small shop last year.",
+    "zh": "去年，我姑姑把缝纫手艺变成了一家小店。",
+    "g": 3,
+    "cz": [
+     [
+      "去年",
+      0
+     ],
+     [
+      "我姑姑",
+      2
+     ],
+     [
+      "缝纫",
+      5
+     ],
+     [
+      "手艺",
+      4
+     ],
+     [
+      "小店",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crane",
+  "zh": "鹤；起重机",
+  "syllables": [
+   "crane"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A white crane flies south.",
+    "zh": "一只白鹤飞往南方。",
+    "g": 1,
+    "cz": [
+     [
+      "白鹤",
+      2
+     ],
+     [
+      "南方",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We saw a tall crane standing in the river.",
+    "zh": "我们看见一只高高的鹤站在河里。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "鹤",
+      4
+     ],
+     [
+      "河里",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The children watched a crane catch a fish and fly away quickly.",
+    "zh": "孩子们看着一只鹤抓住一条鱼，然后很快飞走了。",
+    "g": 3,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "鹤",
+      4
+     ],
+     [
+      "鱼",
+      7
+     ],
+     [
+      "飞走",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crawl",
+  "zh": "爬；爬行",
+  "syllables": [
+   "crawl"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Babies learn to crawl first.",
+    "zh": "宝宝们先学会爬。",
+    "g": 1,
+    "cz": [
+     [
+      "宝宝",
+      0
+     ],
+     [
+      "爬",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The little turtle began to crawl toward the sea.",
+    "zh": "小海龟开始向大海爬去。",
+    "g": 2,
+    "cz": [
+     [
+      "小海龟",
+      1
+     ],
+     [
+      "大海",
+      6
+     ],
+     [
+      "爬去",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "When the cat sleeps, the spider will crawl slowly across the wall.",
+    "zh": "猫睡觉的时候，蜘蛛会在墙上慢慢爬过。",
+    "g": 3,
+    "cz": [
+     [
+      "猫",
+      2
+     ],
+     [
+      "蜘蛛",
+      5
+     ],
+     [
+      "墙上",
+      10
+     ],
+     [
+      "爬过",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "creative",
+  "zh": "有创造力的",
+  "syllables": [
+   "cre",
+   "a",
+   "tive"
+  ],
+  "tones": [
+   2,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My sister is very creative.",
+    "zh": "我姐姐很有创造力。",
+    "g": 1,
+    "cz": [
+     [
+      "我姐姐",
+      1
+     ],
+     [
+      "创造力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The creative boy built a robot from old boxes.",
+    "zh": "那个有创造力的男孩用旧盒子做了一个机器人。",
+    "g": 2,
+    "cz": [
+     [
+      "有创造力的男孩",
+      1
+     ],
+     [
+      "旧盒子",
+      7
+     ],
+     [
+      "机器人",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Our art teacher gives us creative ideas for drawing funny animals every week.",
+    "zh": "美术老师每周都给我们一些画有趣动物的创意点子。",
+    "g": 3,
+    "cz": [
+     [
+      "美术老师",
+      2
+     ],
+     [
+      "每周",
+      11
+     ],
+     [
+      "有趣动物",
+      9
+     ],
+     [
+      "创意",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "creep",
+  "zh": "悄悄爬行",
+  "syllables": [
+   "creep"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The bug can creep quietly.",
+    "zh": "虫子能悄悄爬行。",
+    "g": 1,
+    "cz": [
+     [
+      "虫子",
+      1
+     ],
+     [
+      "悄悄爬行",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Cats creep slowly when they hunt little birds.",
+    "zh": "猫捉小鸟时会悄悄地爬近。",
+    "g": 2,
+    "cz": [
+     [
+      "猫",
+      0
+     ],
+     [
+      "小鸟",
+      4
+     ],
+     [
+      "悄悄地爬近",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The snail will creep along the garden path after the rain stops.",
+    "zh": "雨停之后，蜗牛会沿着花园的小路慢慢爬行。",
+    "g": 3,
+    "cz": [
+     [
+      "雨停之后",
+      8
+     ],
+     [
+      "蜗牛",
+      1
+     ],
+     [
+      "花园",
+      6
+     ],
+     [
+      "慢慢爬行",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cricket",
+  "zh": "蟋蟀；板球",
+  "syllables": [
+   "crick",
+   "et"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A cricket sings at night.",
+    "zh": "蟋蟀在夜里唱歌。",
+    "g": 1,
+    "cz": [
+     [
+      "蟋蟀",
+      1
+     ],
+     [
+      "唱歌",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My brother caught a cricket in the garden.",
+    "zh": "我哥哥在花园里抓到一只蟋蟀。",
+    "g": 2,
+    "cz": [
+     [
+      "我哥哥",
+      1
+     ],
+     [
+      "花园",
+      5
+     ],
+     [
+      "蟋蟀",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa plays cricket with his friends on the grass every Sunday morning.",
+    "zh": "爷爷每周日早上都和朋友们在草地上打板球。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "朋友",
+      5
+     ],
+     [
+      "草地",
+      8
+     ],
+     [
+      "板球",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cripple",
+  "zh": "使伤残；削弱",
+  "syllables": [
+   "crip",
+   "ple"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The storm can cripple boats.",
+    "zh": "风暴会损坏船只。",
+    "g": 1,
+    "cz": [
+     [
+      "风暴",
+      1
+     ],
+     [
+      "损坏",
+      3
+     ],
+     [
+      "船只",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The big wave crippled our small fishing boat.",
+    "zh": "大浪使我们的小渔船严重损坏。",
+    "g": 2,
+    "cz": [
+     [
+      "大浪",
+      1
+     ],
+     [
+      "小渔船",
+      5
+     ],
+     [
+      "严重损坏",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Heavy snow crippled the trains, so the children could not get home.",
+    "zh": "大雪使火车瘫痪了，所以孩子们无法回家。",
+    "g": 3,
+    "cz": [
+     [
+      "大雪",
+      1
+     ],
+     [
+      "火车",
+      4
+     ],
+     [
+      "瘫痪",
+      2
+     ],
+     [
+      "孩子",
+      7
+     ],
+     [
+      "回家",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crisis",
+  "zh": "危机",
+  "syllables": [
+   "cri",
+   "sis"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The flood made a crisis.",
+    "zh": "洪水造成了危机。",
+    "g": 1,
+    "cz": [
+     [
+      "洪水",
+      1
+     ],
+     [
+      "危机",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The village faced a water crisis last summer.",
+    "zh": "去年夏天，村子面临用水危机。",
+    "g": 2,
+    "cz": [
+     [
+      "去年夏天",
+      6
+     ],
+     [
+      "村子",
+      1
+     ],
+     [
+      "用水危机",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "When the little panda got lost, the zoo workers handled the crisis calmly.",
+    "zh": "小熊猫走失时，动物园的工作人员冷静地处理了危机。",
+    "g": 3,
+    "cz": [
+     [
+      "小熊猫",
+      2
+     ],
+     [
+      "走失",
+      4
+     ],
+     [
+      "动物园",
+      7
+     ],
+     [
+      "工作人员",
+      8
+     ],
+     [
+      "危机",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "critic",
+  "zh": "批评家；评论员",
+  "syllables": [
+   "crit",
+   "ic"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The critic liked our play.",
+    "zh": "这位评论家喜欢我们的戏剧。",
+    "g": 1,
+    "cz": [
+     [
+      "评论家",
+      1
+     ],
+     [
+      "戏剧",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A food critic visits our family restaurant today.",
+    "zh": "一位美食评论员今天来参观我们的家庭餐馆。",
+    "g": 2,
+    "cz": [
+     [
+      "美食评论员",
+      2
+     ],
+     [
+      "今天",
+      7
+     ],
+     [
+      "餐馆",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The kind critic wrote that the children's show was funny and full of color.",
+    "zh": "这位和气的评论家写道，孩子们的演出既有趣又色彩丰富。",
+    "g": 3,
+    "cz": [
+     [
+      "和气的评论家",
+      2
+     ],
+     [
+      "写道",
+      3
+     ],
+     [
+      "演出",
+      6
+     ],
+     [
+      "有趣",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "critical",
+  "zh": "关键的；批评的",
+  "syllables": [
+   "crit",
+   "i",
+   "cal"
+  ],
+  "tones": [
+   1,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Water is critical for life.",
+    "zh": "水对生命很关键。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "生命",
+      3
+     ],
+     [
+      "关键",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Good sleep is critical for a child's growth.",
+    "zh": "良好的睡眠对孩子的成长很关键。",
+    "g": 2,
+    "cz": [
+     [
+      "睡眠",
+      1
+     ],
+     [
+      "孩子",
+      5
+     ],
+     [
+      "成长",
+      6
+     ],
+     [
+      "关键",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Wearing a helmet is critical when you ride your bike down the hill.",
+    "zh": "骑车下山时，戴头盔是很关键的。",
+    "g": 3,
+    "cz": [
+     [
+      "骑车",
+      7
+     ],
+     [
+      "下山",
+      9
+     ],
+     [
+      "头盔",
+      2
+     ],
+     [
+      "关键",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "criticism",
+  "zh": "批评；指责",
+  "syllables": [
+   "crit",
+   "i",
+   "cism"
+  ],
+  "tones": [
+   1,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Tom can accept criticism well.",
+    "zh": "汤姆能虚心接受批评。",
+    "g": 1,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "接受",
+      2
+     ],
+     [
+      "批评",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The coach gave the team some fair criticism.",
+    "zh": "教练给了球队一些公正的批评。",
+    "g": 2,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "球队",
+      3
+     ],
+     [
+      "批评",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After the show, my teacher's criticism helped me dance much better than before.",
+    "zh": "演出结束后，老师的批评帮助我舞跳得比以前好多了。",
+    "g": 3,
+    "cz": [
+     [
+      "演出结束",
+      2
+     ],
+     [
+      "老师",
+      4
+     ],
+     [
+      "批评",
+      5
+     ],
+     [
+      "舞跳得比以前好多了",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "criticize",
+  "zh": "批评；指责",
+  "syllables": [
+   "crit",
+   "i",
+   "cize"
+  ],
+  "tones": [
+   1,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please do not criticize him.",
+    "zh": "请不要批评他。",
+    "g": 1,
+    "cz": [
+     [
+      "批评",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad never criticizes me when I make mistakes.",
+    "zh": "我犯错时，爸爸从不批评我。",
+    "g": 2,
+    "cz": [
+     [
+      "犯错",
+      5
+     ],
+     [
+      "爸爸",
+      3
+     ],
+     [
+      "批评",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The referee criticized the player for being late, but he forgave him quickly.",
+    "zh": "裁判批评球员迟到，但很快就原谅了他。",
+    "g": 3,
+    "cz": [
+     [
+      "裁判",
+      1
+     ],
+     [
+      "批评",
+      2
+     ],
+     [
+      "球员",
+      3
+     ],
+     [
+      "迟到",
+      5
+     ],
+     [
+      "原谅",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crow",
+  "zh": "乌鸦",
+  "syllables": [
+   "crow"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A black crow is smart.",
+    "zh": "一只黑乌鸦很聪明。",
+    "g": 1,
+    "cz": [
+     [
+      "黑乌鸦",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The thirsty crow found a bottle with little water.",
+    "zh": "那只口渴的乌鸦找到一个装了少量水的瓶子。",
+    "g": 2,
+    "cz": [
+     [
+      "口渴的乌鸦",
+      2
+     ],
+     [
+      "水",
+      7
+     ],
+     [
+      "瓶子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the clever crow dropped stones into the bottle to drink water.",
+    "zh": "在故事里，聪明的乌鸦把石头扔进瓶子喝水。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "乌鸦",
+      5
+     ],
+     [
+      "石头",
+      6
+     ],
+     [
+      "瓶子",
+      8
+     ],
+     [
+      "喝水",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crown",
+  "zh": "王冠；王位",
+  "syllables": [
+   "crown"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The king lost his crown.",
+    "zh": "国王丢失了他的王冠。",
+    "g": 1,
+    "cz": [
+     [
+      "国王",
+      1
+     ],
+     [
+      "王冠",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The princess wore a golden crown on her head.",
+    "zh": "公主头上戴着一顶金王冠。",
+    "g": 2,
+    "cz": [
+     [
+      "公主",
+      1
+     ],
+     [
+      "头",
+      7
+     ],
+     [
+      "金王冠",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The little bird found the shiny crown and brought it back to the king.",
+    "zh": "小鸟捡到闪亮的王冠，把它带回了国王那里。",
+    "g": 3,
+    "cz": [
+     [
+      "小鸟",
+      1
+     ],
+     [
+      "王冠",
+      6
+     ],
+     [
+      "国王",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crucial",
+  "zh": "关键的",
+  "syllables": [
+   "cru",
+   "cial"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Sunlight is crucial for plants.",
+    "zh": "阳光对植物很关键。",
+    "g": 1,
+    "cz": [
+     [
+      "阳光",
+      0
+     ],
+     [
+      "植物",
+      3
+     ],
+     [
+      "关键",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Practice is crucial if you want to swim well.",
+    "zh": "如果想游得好，练习很关键。",
+    "g": 2,
+    "cz": [
+     [
+      "练习",
+      4
+     ],
+     [
+      "关键",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Clean water is crucial for little fish, so we must keep the river tidy.",
+    "zh": "干净的水对小鱼很关键，所以我们必须保持河流整洁。",
+    "g": 3,
+    "cz": [
+     [
+      "干净的水",
+      1
+     ],
+     [
+      "小鱼",
+      6
+     ],
+     [
+      "关键",
+      3
+     ],
+     [
+      "河流",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crude",
+  "zh": "天然的；简陋的",
+  "syllables": [
+   "crude"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This crude tent looks funny.",
+    "zh": "这个简陋的帐篷看起来很好笑。",
+    "g": 1,
+    "cz": [
+     [
+      "简陋的帐篷",
+      1
+     ],
+     [
+      "好笑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad built a crude little house for the dog.",
+    "zh": "爸爸为小狗搭了一间简陋的小屋。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "小狗",
+      7
+     ],
+     [
+      "简陋的小屋",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, people used crude stone tools to cut fruit and open nuts.",
+    "zh": "很久以前，人们用粗糙的石器切水果、砸坚果。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "人们",
+      3
+     ],
+     [
+      "粗糙的",
+      4
+     ],
+     [
+      "水果",
+      9
+     ],
+     [
+      "坚果",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crush",
+  "zh": "压碎；压坏",
+  "syllables": [
+   "crush"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't crush the eggs.",
+    "zh": "别把鸡蛋压碎了。",
+    "g": 1,
+    "cz": [
+     [
+      "鸡蛋",
+      3
+     ],
+     [
+      "压碎",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Careful! You may crush the flowers.",
+    "zh": "小心！你可能会压坏花朵。",
+    "g": 2,
+    "cz": [
+     [
+      "小心",
+      0
+     ],
+     [
+      "压坏",
+      3
+     ],
+     [
+      "花朵",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The heavy truck could crush the old bridge, so it takes a longer road.",
+    "zh": "重型卡车可能会压坏旧桥，所以它走更长的路。",
+    "g": 3,
+    "cz": [
+     [
+      "重型卡车",
+      2
+     ],
+     [
+      "压坏",
+      4
+     ],
+     [
+      "旧桥",
+      6
+     ],
+     [
+      "路",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crust",
+  "zh": "面包皮；地壳",
+  "syllables": [
+   "crust"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like the pizza crust.",
+    "zh": "我喜欢披萨的面包皮。",
+    "g": 1,
+    "cz": [
+     [
+      "披萨",
+      3
+     ],
+     [
+      "面包皮",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little mouse ate the bread crust first.",
+    "zh": "小老鼠先吃掉了面包皮。",
+    "g": 2,
+    "cz": [
+     [
+      "小老鼠",
+      1
+     ],
+     [
+      "面包皮",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Mom says the golden crust of fresh bread tastes the best in the morning.",
+    "zh": "妈妈说新鲜面包金黄的外皮在早上吃起来最香。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "面包",
+      5
+     ],
+     [
+      "金黄的外皮",
+      4
+     ],
+     [
+      "早上",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crystal",
+  "zh": "水晶",
+  "syllables": [
+   "crys",
+   "tal"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her crystal is very clear.",
+    "zh": "她的水晶非常透明。",
+    "g": 1,
+    "cz": [
+     [
+      "她的",
+      0
+     ],
+     [
+      "水晶",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The magic cave is full of shiny crystals.",
+    "zh": "魔法洞穴里满是闪亮的水晶。",
+    "g": 2,
+    "cz": [
+     [
+      "洞穴",
+      2
+     ],
+     [
+      "水晶",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The ice on the window looked like tiny crystals in the cold winter morning.",
+    "zh": "在寒冷的冬日早晨，窗上的冰看起来像小小的水晶。",
+    "g": 3,
+    "cz": [
+     [
+      "冬日早晨",
+      12
+     ],
+     [
+      "冰",
+      2
+     ],
+     [
+      "水晶",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cucumber",
+  "zh": "黄瓜",
+  "syllables": [
+   "cu",
+   "cum",
+   "ber"
+  ],
+  "tones": [
+   2,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Rabbits love fresh cucumbers.",
+    "zh": "兔子爱吃新鲜黄瓜。",
+    "g": 1,
+    "cz": [
+     [
+      "兔子",
+      0
+     ],
+     [
+      "黄瓜",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma grows green cucumbers in her small garden.",
+    "zh": "奶奶在她的小菜园里种绿黄瓜。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "菜园",
+      6
+     ],
+     [
+      "绿黄瓜",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom cut a cold cucumber into thin pieces and put them in my salad.",
+    "zh": "妈妈把一根冰凉黄瓜切成薄片，放进我的沙拉里。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "黄瓜",
+      4
+     ],
+     [
+      "薄片",
+      6
+     ],
+     [
+      "沙拉",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cue",
+  "zh": "提示；信号",
+  "syllables": [
+   "cue"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Wait for my cue.",
+    "zh": "等我的提示。",
+    "g": 1,
+    "cz": [
+     [
+      "提示",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The singer missed her cue at the start.",
+    "zh": "歌手开始时错过了她的提示。",
+    "g": 2,
+    "cz": [
+     [
+      "歌手",
+      1
+     ],
+     [
+      "开始",
+      6
+     ],
+     [
+      "提示",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "When the music stops, that is your cue to open the magic box.",
+    "zh": "音乐停下时，就是你打开魔法箱子的提示。",
+    "g": 3,
+    "cz": [
+     [
+      "音乐",
+      1
+     ],
+     [
+      "魔法箱子",
+      10
+     ],
+     [
+      "提示",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cultivate",
+  "zh": "培养；耕种",
+  "syllables": [
+   "cul",
+   "ti",
+   "vate"
+  ],
+  "tones": [
+   1,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Farmers cultivate rice here.",
+    "zh": "农民们在这里耕种水稻。",
+    "g": 1,
+    "cz": [
+     [
+      "农民",
+      0
+     ],
+     [
+      "耕种",
+      1
+     ],
+     [
+      "水稻",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Reading every day cultivates a good habit.",
+    "zh": "每天阅读能培养好习惯。",
+    "g": 2,
+    "cz": [
+     [
+      "阅读",
+      1
+     ],
+     [
+      "培养",
+      3
+     ],
+     [
+      "好习惯",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher helps us cultivate patience by asking us to grow vegetables slowly.",
+    "zh": "老师通过让我们慢慢种菜来帮助我们培养耐心。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "种菜",
+      10
+     ],
+     [
+      "培养",
+      4
+     ],
+     [
+      "耐心",
+      5
+     ]
+    ]
+   }
+  ]
+ }
+]

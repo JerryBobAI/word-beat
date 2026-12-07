@@ -1,0 +1,1905 @@
+[
+ {
+  "word": "survey",
+  "zh": "调查",
+  "syllables": [
+   "sur",
+   "vey"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We did a survey yesterday.",
+    "zh": "我们昨天做了一次调查。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "调查",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our class did a survey about favorite food.",
+    "zh": "我们班做了一次关于最喜欢的食物的调查。",
+    "g": 2,
+    "cz": [
+     [
+      "我们班",
+      0
+     ],
+     [
+      "调查",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The students made a big survey about reading habits last month.",
+    "zh": "上个月，学生们做了一项关于阅读习惯的大型调查。",
+    "g": 3,
+    "cz": [
+     [
+      "上个月",
+      9
+     ],
+     [
+      "学生们",
+      1
+     ],
+     [
+      "大型调查",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "suspend",
+  "zh": "暂停",
+  "syllables": [
+   "sus",
+   "pend"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The teacher will suspend the game.",
+    "zh": "老师会暂停这个游戏。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "暂停",
+      3
+     ],
+     [
+      "游戏",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "They will suspend the match if it rains.",
+    "zh": "如果下雨，他们会暂停这场比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "如果下雨",
+      7
+     ],
+     [
+      "暂停",
+      2
+     ],
+     [
+      "这场比赛",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher said they would suspend the show because it was too windy.",
+    "zh": "老师说，因为风太大，他们会暂停这场演出。",
+    "g": 3,
+    "cz": [
+     [
+      "老师说",
+      1
+     ],
+     [
+      "因为风太大",
+      8
+     ],
+     [
+      "暂停",
+      5
+     ],
+     [
+      "演出",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "suspicion",
+  "zh": "怀疑",
+  "syllables": [
+   "sus",
+   "pi",
+   "cion"
+  ],
+  "tones": [
+   3,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He looked at it with suspicion.",
+    "zh": "他怀疑地看着它。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "怀疑",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The dog barked at the stranger with great suspicion.",
+    "zh": "那只狗满怀疑心地对着陌生人叫。",
+    "g": 2,
+    "cz": [
+     [
+      "那只狗",
+      1
+     ],
+     [
+      "满怀疑心",
+      8
+     ],
+     [
+      "陌生人",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma had a strong suspicion that someone had eaten the cookies in the kitchen.",
+    "zh": "奶奶强烈怀疑有人把厨房里的饼干吃了。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "强烈怀疑",
+      4
+     ],
+     [
+      "厨房里的饼干",
+      10
+     ],
+     [
+      "吃了",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "suspicious",
+  "zh": "可疑的",
+  "syllables": [
+   "sus",
+   "pi",
+   "cious"
+  ],
+  "tones": [
+   3,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That man looks very suspicious.",
+    "zh": "那个人看起来很可疑。",
+    "g": 1,
+    "cz": [
+     [
+      "那个人",
+      0
+     ],
+     [
+      "很可疑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The quiet box in the corner looked suspicious.",
+    "zh": "角落里那个安静的盒子看起来很可疑。",
+    "g": 2,
+    "cz": [
+     [
+      "角落里",
+      5
+     ],
+     [
+      "盒子",
+      2
+     ],
+     [
+      "很可疑",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My brother gave me a suspicious smile when I asked about the missing cake.",
+    "zh": "当我问起不见的蛋糕时，我哥哥给了我一个可疑的微笑。",
+    "g": 3,
+    "cz": [
+     [
+      "问起",
+      9
+     ],
+     [
+      "蛋糕",
+      13
+     ],
+     [
+      "我哥哥",
+      1
+     ],
+     [
+      "可疑的微笑",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sustain",
+  "zh": "维持",
+  "syllables": [
+   "sus",
+   "tain"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Plants cannot sustain life without water.",
+    "zh": "没有水，植物无法维持生命。",
+    "g": 1,
+    "cz": [
+     [
+      "没有水",
+      4
+     ],
+     [
+      "植物",
+      0
+     ],
+     [
+      "维持",
+      2
+     ],
+     [
+      "生命",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The young trees need water to sustain their growth.",
+    "zh": "小树需要水来维持生长。",
+    "g": 2,
+    "cz": [
+     [
+      "小树",
+      1
+     ],
+     [
+      "水",
+      4
+     ],
+     [
+      "维持",
+      6
+     ],
+     [
+      "生长",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The team worked hard all day to sustain their lead in the final game.",
+    "zh": "全队努力了一整天来维持决赛中的领先。",
+    "g": 3,
+    "cz": [
+     [
+      "全队",
+      1
+     ],
+     [
+      "一整天",
+      5
+     ],
+     [
+      "维持",
+      7
+     ],
+     [
+      "决赛",
+      12
+     ],
+     [
+      "领先",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "swamp",
+  "zh": "沼泽",
+  "syllables": [
+   "swamp"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The frog jumped into the swamp.",
+    "zh": "青蛙跳进了沼泽。",
+    "g": 1,
+    "cz": [
+     [
+      "青蛙",
+      1
+     ],
+     [
+      "沼泽",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Many frogs live in the swamp near our school.",
+    "zh": "许多青蛙住在我们学校附近的沼泽里。",
+    "g": 2,
+    "cz": [
+     [
+      "青蛙",
+      1
+     ],
+     [
+      "住在",
+      2
+     ],
+     [
+      "我们学校附近",
+      7
+     ],
+     [
+      "沼泽",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old map showed a deep swamp full of tall grass behind the village.",
+    "zh": "那张旧地图显示村子后面有一片长满高草的深沼泽。",
+    "g": 3,
+    "cz": [
+     [
+      "旧地图",
+      2
+     ],
+     [
+      "村子后面",
+      12
+     ],
+     [
+      "高草",
+      10
+     ],
+     [
+      "深沼泽",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "swan",
+  "zh": "天鹅",
+  "syllables": [
+   "swan"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The swan swims on the lake.",
+    "zh": "天鹅在湖里游。",
+    "g": 1,
+    "cz": [
+     [
+      "天鹅",
+      1
+     ],
+     [
+      "湖里",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We fed the beautiful swan some bread.",
+    "zh": "我们喂了那只美丽的天鹅一些面包。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "喂了",
+      1
+     ],
+     [
+      "天鹅",
+      4
+     ],
+     [
+      "面包",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In the story, a kind girl helped a small swan find its way home.",
+    "zh": "故事里，一个善良的女孩帮小天鹅找到了回家的路。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "女孩",
+      5
+     ],
+     [
+      "天鹅",
+      9
+     ],
+     [
+      "回家",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "swarm",
+  "zh": "一大群",
+  "syllables": [
+   "swarm"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A swarm of bees flew past.",
+    "zh": "一大群蜜蜂飞了过去。",
+    "g": 1,
+    "cz": [
+     [
+      "一大群",
+      1
+     ],
+     [
+      "蜜蜂",
+      3
+     ],
+     [
+      "飞",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A big swarm of ants crossed the garden path.",
+    "zh": "一大群蚂蚁穿过了花园小路。",
+    "g": 2,
+    "cz": [
+     [
+      "一大群",
+      2
+     ],
+     [
+      "蚂蚁",
+      4
+     ],
+     [
+      "穿过",
+      5
+     ],
+     [
+      "花园小路",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The boy hit the tree, and a huge swarm of bees flew out.",
+    "zh": "男孩敲了一下树，一大群蜜蜂立刻飞了出来。",
+    "g": 3,
+    "cz": [
+     [
+      "男孩",
+      1
+     ],
+     [
+      "一大群",
+      8
+     ],
+     [
+      "蜜蜂",
+      10
+     ],
+     [
+      "飞了出来",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sway",
+  "zh": "摇摆",
+  "syllables": [
+   "sway"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The trees sway in the wind.",
+    "zh": "树在风中摇摆。",
+    "g": 1,
+    "cz": [
+     [
+      "树",
+      1
+     ],
+     [
+      "风中",
+      5
+     ],
+     [
+      "摇摆",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The tall grass sways gently when the wind blows.",
+    "zh": "风吹来的时候，高草轻轻地摇摆。",
+    "g": 2,
+    "cz": [
+     [
+      "风吹来",
+      7
+     ],
+     [
+      "高草",
+      1
+     ],
+     [
+      "摇摆",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The little dancer moved her arms slowly, making the ribbons sway in the air.",
+    "zh": "小舞者慢慢挥动手臂，让丝带在空中摇摆。",
+    "g": 3,
+    "cz": [
+     [
+      "舞者",
+      2
+     ],
+     [
+      "手臂",
+      5
+     ],
+     [
+      "丝带",
+      9
+     ],
+     [
+      "空中",
+      12
+     ],
+     [
+      "摇摆",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sympathetic",
+  "zh": "有同情心的",
+  "syllables": [
+   "sym",
+   "pa",
+   "thet",
+   "ic"
+  ],
+  "tones": [
+   3,
+   2,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She gave me a sympathetic smile.",
+    "zh": "她给了我一个同情的微笑。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "同情",
+      4
+     ],
+     [
+      "微笑",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The kind nurse was sympathetic to the sick boy.",
+    "zh": "善良的护士对生病的男孩充满同情。",
+    "g": 2,
+    "cz": [
+     [
+      "护士",
+      2
+     ],
+     [
+      "男孩",
+      8
+     ],
+     [
+      "同情",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My teacher gave me a sympathetic look when I said my dog was lost.",
+    "zh": "当我说我的狗丢了时，老师向我投来同情的目光。",
+    "g": 3,
+    "cz": [
+     [
+      "说",
+      9
+     ],
+     [
+      "狗",
+      11
+     ],
+     [
+      "丢了",
+      13
+     ],
+     [
+      "老师",
+      1
+     ],
+     [
+      "同情",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sympathize",
+  "zh": "同情",
+  "syllables": [
+   "sym",
+   "pa",
+   "thize"
+  ],
+  "tones": [
+   3,
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We all sympathize with poor Tim.",
+    "zh": "我们都同情可怜的蒂姆。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "同情",
+      2
+     ],
+     [
+      "可怜的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Everyone sympathized with the boy who lost his hat.",
+    "zh": "大家都同情那个丢了帽子的男孩。",
+    "g": 2,
+    "cz": [
+     [
+      "大家",
+      0
+     ],
+     [
+      "同情",
+      1
+     ],
+     [
+      "帽子",
+      8
+     ],
+     [
+      "男孩",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "I could not help, but I truly sympathized with the farmer whose crops died.",
+    "zh": "虽然帮不上忙，但我真心同情庄稼枯死的农民。",
+    "g": 3,
+    "cz": [
+     [
+      "帮不上忙",
+      3
+     ],
+     [
+      "同情",
+      7
+     ],
+     [
+      "庄稼",
+      12
+     ],
+     [
+      "枯死",
+      13
+     ],
+     [
+      "农民",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "synthetic",
+  "zh": "合成的",
+  "syllables": [
+   "syn",
+   "thet",
+   "ic"
+  ],
+  "tones": [
+   3,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "These flowers are synthetic, not real.",
+    "zh": "这些花是合成的，不是真的。",
+    "g": 1,
+    "cz": [
+     [
+      "这些花",
+      1
+     ],
+     [
+      "合成",
+      3
+     ],
+     [
+      "真的",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The toy car uses synthetic rubber for its wheels.",
+    "zh": "这辆玩具车的轮子用的是合成橡胶。",
+    "g": 2,
+    "cz": [
+     [
+      "玩具车",
+      1
+     ],
+     [
+      "轮子",
+      8
+     ],
+     [
+      "合成橡胶",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Scientists made a new synthetic material that feels soft like real silk.",
+    "zh": "科学家造出了一种摸起来像真丝一样柔软的合成材料。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "真丝",
+      11
+     ],
+     [
+      "柔软",
+      8
+     ],
+     [
+      "合成材料",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tablet",
+  "zh": "平板电脑",
+  "syllables": [
+   "tab",
+   "let"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I draw pictures on my tablet.",
+    "zh": "我用平板电脑画画。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "平板电脑",
+      5
+     ],
+     [
+      "画画",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa reads the news on his new tablet.",
+    "zh": "爷爷在新平板电脑上看新闻。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "平板电脑",
+      7
+     ],
+     [
+      "新闻",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She used her tablet to watch cartoons on the long train ride home.",
+    "zh": "在坐火车回家的漫长路上，她用平板电脑看动画片。",
+    "g": 3,
+    "cz": [
+     [
+      "火车",
+      10
+     ],
+     [
+      "她",
+      0
+     ],
+     [
+      "平板电脑",
+      3
+     ],
+     [
+      "动画片",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tag",
+  "zh": "标签",
+  "syllables": [
+   "tag"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The tag shows the price.",
+    "zh": "标签上写着价格。",
+    "g": 1,
+    "cz": [
+     [
+      "标签",
+      1
+     ],
+     [
+      "价格",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad tied a wooden tag to the little tree.",
+    "zh": "爸爸在小树上系了一个木制标签。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "小树",
+      7
+     ],
+     [
+      "木制标签",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Each player wears a number tag so the referee can see them clearly.",
+    "zh": "每个球员都戴着数字标签，好让裁判看清他们。",
+    "g": 3,
+    "cz": [
+     [
+      "球员",
+      1
+     ],
+     [
+      "数字标签",
+      5
+     ],
+     [
+      "裁判",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tame",
+  "zh": "温顺的",
+  "syllables": [
+   "tame"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The rabbit is very tame.",
+    "zh": "这只兔子很温顺。",
+    "g": 1,
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "温顺",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our tame dog lets the cat sleep on it.",
+    "zh": "我们温顺的狗让猫睡在它身上。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "温顺的",
+      1
+     ],
+     [
+      "猫",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The keeper said the deer was so tame that children could feed it.",
+    "zh": "饲养员说这只鹿很温顺，孩子们可以亲手喂它。",
+    "g": 3,
+    "cz": [
+     [
+      "饲养员",
+      1
+     ],
+     [
+      "鹿",
+      4
+     ],
+     [
+      "温顺",
+      7
+     ],
+     [
+      "孩子们",
+      9
+     ],
+     [
+      "喂",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tan",
+  "zh": "晒黑",
+  "syllables": [
+   "tan"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I got a tan in summer.",
+    "zh": "夏天我晒黑了。",
+    "g": 1,
+    "cz": [
+     [
+      "夏天",
+      5
+     ],
+     [
+      "晒黑",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The beach sun gave me a light tan.",
+    "zh": "海边的阳光让我晒黑了一点。",
+    "g": 2,
+    "cz": [
+     [
+      "海边的阳光",
+      2
+     ],
+     [
+      "晒黑",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My cousin played outside all summer and came home with a deep tan.",
+    "zh": "我表哥整个夏天都在外面玩，回家时晒得黑黑的。",
+    "g": 3,
+    "cz": [
+     [
+      "表哥",
+      1
+     ],
+     [
+      "夏天",
+      5
+     ],
+     [
+      "外面",
+      3
+     ],
+     [
+      "晒得黑黑的",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "teaching",
+  "zh": "教学",
+  "syllables": [
+   "teach",
+   "ing"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Teaching children makes her happy.",
+    "zh": "教学让她很开心。",
+    "g": 1,
+    "cz": [
+     [
+      "教学",
+      0
+     ],
+     [
+      "开心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My aunt's teaching makes math easy to understand.",
+    "zh": "我姑姑的教学让数学容易懂。",
+    "g": 2,
+    "cz": [
+     [
+      "姑姑",
+      1
+     ],
+     [
+      "教学",
+      2
+     ],
+     [
+      "数学",
+      4
+     ],
+     [
+      "容易懂",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma spent thirty years teaching music in a small school near the mountains.",
+    "zh": "奶奶在山区一所小学校教了三十年音乐。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "教了",
+      4
+     ],
+     [
+      "三十年",
+      3
+     ],
+     [
+      "音乐",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "technician",
+  "zh": "技术员",
+  "syllables": [
+   "tech",
+   "ni",
+   "cian"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The technician fixed our TV quickly.",
+    "zh": "技术员很快修好了我们的电视。",
+    "g": 1,
+    "cz": [
+     [
+      "技术员",
+      1
+     ],
+     [
+      "修好",
+      2
+     ],
+     [
+      "电视",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A friendly technician came to fix the computer.",
+    "zh": "一位友好的技术员来修电脑。",
+    "g": 2,
+    "cz": [
+     [
+      "技术员",
+      2
+     ],
+     [
+      "修",
+      5
+     ],
+     [
+      "电脑",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The young technician checked every wire carefully before the science show started.",
+    "zh": "演出开始前，年轻的技术员仔细检查了每根电线。",
+    "g": 3,
+    "cz": [
+     [
+      "演出开始前",
+      7
+     ],
+     [
+      "技术员",
+      2
+     ],
+     [
+      "电线",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tedious",
+  "zh": "乏味的",
+  "syllables": [
+   "te",
+   "di",
+   "ous"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Cleaning the big yard is tedious.",
+    "zh": "打扫大院子很乏味。",
+    "g": 1,
+    "cz": [
+     [
+      "打扫大院子",
+      0
+     ],
+     [
+      "乏味",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Copying the long words by hand felt really tedious.",
+    "zh": "用手抄长单词让人觉得特别乏味。",
+    "g": 2,
+    "cz": [
+     [
+      "抄",
+      0
+     ],
+     [
+      "长单词",
+      3
+     ],
+     [
+      "乏味",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The long bus ride became tedious, so Dad told us funny stories.",
+    "zh": "漫长的公交车旅程变得很乏味，于是爸爸给我们讲有趣的故事。",
+    "g": 3,
+    "cz": [
+     [
+      "漫长的",
+      1
+     ],
+     [
+      "公交车",
+      2
+     ],
+     [
+      "乏味",
+      5
+     ],
+     [
+      "爸爸",
+      7
+     ],
+     [
+      "有趣的故事",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "temper",
+  "zh": "脾气",
+  "syllables": [
+   "tem",
+   "per"
+  ],
+  "tones": [
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Try to keep your temper today.",
+    "zh": "今天别发脾气。",
+    "g": 1,
+    "cz": [
+     [
+      "今天",
+      5
+     ],
+     [
+      "脾气",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The boy lost his temper when his tower fell.",
+    "zh": "塔倒了，小男孩发了脾气。",
+    "g": 2,
+    "cz": [
+     [
+      "塔",
+      7
+     ],
+     [
+      "小男孩",
+      1
+     ],
+     [
+      "脾气",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa never loses his temper, even when we make a big mess at home.",
+    "zh": "即使我们把家里弄得一团糟，爷爷也从不发脾气。",
+    "g": 3,
+    "cz": [
+     [
+      "一团糟",
+      11
+     ],
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "从不发脾气",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tempt",
+  "zh": "诱惑",
+  "syllables": [
+   "tempt"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The cookies tempt me every day.",
+    "zh": "饼干每天都在诱惑我。",
+    "g": 1,
+    "cz": [
+     [
+      "饼干",
+      1
+     ],
+     [
+      "每天",
+      4
+     ],
+     [
+      "诱惑",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The smell of fresh bread tempted the hungry children.",
+    "zh": "新鲜面包的香味诱惑着饥饿的孩子们。",
+    "g": 2,
+    "cz": [
+     [
+      "面包",
+      4
+     ],
+     [
+      "香味",
+      1
+     ],
+     [
+      "诱惑",
+      5
+     ],
+     [
+      "孩子们",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The shiny bike in the window did tempt me, but I saved my money.",
+    "zh": "橱窗里那辆闪亮的自行车确实诱惑了我，但我还是把钱存了起来。",
+    "g": 3,
+    "cz": [
+     [
+      "橱窗",
+      5
+     ],
+     [
+      "自行车",
+      2
+     ],
+     [
+      "诱惑",
+      7
+     ],
+     [
+      "钱",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tenant",
+  "zh": "房客",
+  "syllables": [
+   "ten",
+   "ant"
+  ],
+  "tones": [
+   4,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The tenant has a cute dog.",
+    "zh": "房客养了一只可爱的狗。",
+    "g": 1,
+    "cz": [
+     [
+      "房客",
+      1
+     ],
+     [
+      "狗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The kind tenant waters the flowers when we travel.",
+    "zh": "我们出门时，好心的房客会给花浇水。",
+    "g": 2,
+    "cz": [
+     [
+      "好心的",
+      1
+     ],
+     [
+      "房客",
+      2
+     ],
+     [
+      "浇水",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old tenant moved out, and a young family will move in on Sunday.",
+    "zh": "老房客搬走了，周日会有一户年轻人家搬进来。",
+    "g": 3,
+    "cz": [
+     [
+      "老房客",
+      2
+     ],
+     [
+      "搬走",
+      3
+     ],
+     [
+      "周日",
+      13
+     ],
+     [
+      "年轻人家",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "terrific",
+  "zh": "极好的",
+  "syllables": [
+   "ter",
+   "rif",
+   "ic"
+  ],
+  "tones": [
+   3,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "You did a terrific job today.",
+    "zh": "你今天干得极好。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "今天",
+      5
+     ],
+     [
+      "极好",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The magic show was terrific from start to end.",
+    "zh": "魔术表演从头到尾都棒极了。",
+    "g": 2,
+    "cz": [
+     [
+      "魔术表演",
+      1
+     ],
+     [
+      "棒极了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our team played a terrific game and every player scored at least one goal.",
+    "zh": "我们队打得极其出色，每个球员都至少进了一个球。",
+    "g": 3,
+    "cz": [
+     [
+      "我们队",
+      1
+     ],
+     [
+      "极其出色",
+      4
+     ],
+     [
+      "球员",
+      8
+     ],
+     [
+      "进了一个球",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "territory",
+  "zh": "领土",
+  "syllables": [
+   "ter",
+   "ri",
+   "to",
+   "ry"
+  ],
+  "tones": [
+   4,
+   1,
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cat guards its territory.",
+    "zh": "猫守卫着自己的地盘。",
+    "g": 1,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "守卫",
+      2
+     ],
+     [
+      "地盘",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Each bird family keeps its own territory.",
+    "zh": "每窝鸟都守着自己的领地。",
+    "g": 2,
+    "cz": [
+     [
+      "每窝鸟",
+      1
+     ],
+     [
+      "领地",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The two countries drew a line on the map to mark their territory.",
+    "zh": "两个国家在地图上画了一条线来划分领土。",
+    "g": 3,
+    "cz": [
+     [
+      "两个国家",
+      1
+     ],
+     [
+      "地图",
+      8
+     ],
+     [
+      "画了一条线",
+      5
+     ],
+     [
+      "领土",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "textile",
+  "zh": "纺织品",
+  "syllables": [
+   "tex",
+   "tile"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This textile feels very soft.",
+    "zh": "这种纺织品摸起来很软。",
+    "g": 1,
+    "cz": [
+     [
+      "这种",
+      0
+     ],
+     [
+      "纺织品",
+      1
+     ],
+     [
+      "很软",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The factory sells many kinds of textiles.",
+    "zh": "这家工厂出售各种各样的纺织品。",
+    "g": 2,
+    "cz": [
+     [
+      "这家",
+      0
+     ],
+     [
+      "工厂",
+      1
+     ],
+     [
+      "纺织品",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The museum shows how people made beautiful textiles by hand long ago.",
+    "zh": "博物馆展示了很久以前人们如何用手制作精美的纺织品。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      0
+     ],
+     [
+      "人们",
+      4
+     ],
+     [
+      "纺织品",
+      7
+     ]
+    ]
+   }
+  ]
+ }
+]
