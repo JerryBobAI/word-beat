@@ -1,0 +1,1987 @@
+[
+  {
+    "word": "improper",
+    "zh": "不恰当的",
+    "syllables": [
+      "im",
+      "prop",
+      "er"
+    ],
+    "tones": [
+      1,
+      4,
+      2
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "That answer is improper.",
+        "zh": "那个答案不恰当。",
+        "g": 1,
+        "cz": [
+          [
+            "答案",
+            1
+          ],
+          [
+            "恰当",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Wearing jeans to the wedding seemed improper.",
+        "zh": "穿牛仔裤去参加婚礼显得不恰当。",
+        "g": 2,
+        "cz": [
+          [
+            "牛仔裤",
+            1
+          ],
+          [
+            "婚礼",
+            4
+          ],
+          [
+            "恰当",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The teacher said it was improper to laugh at students who answer slowly.",
+        "zh": "老师说嘲笑答题慢的学生是不恰当的。",
+        "g": 3,
+        "cz": [
+          [
+            "老师",
+            1
+          ],
+          [
+            "学生",
+            9
+          ],
+          [
+            "恰当",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "impulse",
+    "zh": "冲动",
+    "syllables": [
+      "im",
+      "pulse"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Don't act on impulse.",
+        "zh": "别凭冲动行事。",
+        "g": 1,
+        "cz": [
+          [
+            "冲动",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "She bought the dress on a sudden impulse.",
+        "zh": "她一时冲动买下了那条连衣裙。",
+        "g": 2,
+        "cz": [
+          [
+            "冲动",
+            7
+          ],
+          [
+            "连衣裙",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "He felt a strong impulse to open the mysterious box hidden in the attic.",
+        "zh": "他有种强烈的冲动，想去打开藏在阁楼里的神秘盒子。",
+        "g": 3,
+        "cz": [
+          [
+            "冲动",
+            4
+          ],
+          [
+            "阁楼",
+            13
+          ],
+          [
+            "盒子",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "impurity",
+    "zh": "杂质",
+    "syllables": [
+      "im",
+      "pu",
+      "ri",
+      "ty"
+    ],
+    "tones": [
+      1,
+      2,
+      4,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This water has impurities.",
+        "zh": "这水有杂质。",
+        "g": 1,
+        "cz": [
+          [
+            "水",
+            1
+          ],
+          [
+            "杂质",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The filter removes impurities from drinking water.",
+        "zh": "过滤器能去除饮用水中的杂质。",
+        "g": 2,
+        "cz": [
+          [
+            "过滤器",
+            1
+          ],
+          [
+            "水",
+            6
+          ],
+          [
+            "杂质",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Scientists tested the gold bar and found several hidden impurities inside it.",
+        "zh": "科学家检测了金锭，发现里面有几处隐藏的杂质。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "金锭",
+            4
+          ],
+          [
+            "杂质",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inaccessible",
+    "zh": "无法接近的",
+    "syllables": [
+      "in",
+      "ac",
+      "ces",
+      "si",
+      "ble"
+    ],
+    "tones": [
+      2,
+      1,
+      4,
+      3,
+      5
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The cave is inaccessible.",
+        "zh": "那个洞穴无法接近。",
+        "g": 1,
+        "cz": [
+          [
+            "洞穴",
+            1
+          ],
+          [
+            "接近",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Heavy snow made the mountain road inaccessible.",
+        "zh": "大雪使山路无法通行。",
+        "g": 2,
+        "cz": [
+          [
+            "大雪",
+            0
+          ],
+          [
+            "山路",
+            4
+          ],
+          [
+            "无法通行",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The old library upstairs was inaccessible to visitors until the new elevator was installed.",
+        "zh": "在新电梯装好之前，楼上的老图书馆对访客来说无法进入。",
+        "g": 3,
+        "cz": [
+          [
+            "电梯",
+            11
+          ],
+          [
+            "图书馆",
+            2
+          ],
+          [
+            "访客",
+            7
+          ],
+          [
+            "进入",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inaccurate",
+    "zh": "不准确的",
+    "syllables": [
+      "in",
+      "ac",
+      "cu",
+      "rate"
+    ],
+    "tones": [
+      2,
+      4,
+      1,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This map is inaccurate.",
+        "zh": "这张地图不准确。",
+        "g": 1,
+        "cz": [
+          [
+            "地图",
+            1
+          ],
+          [
+            "准确",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The old weather report turned out inaccurate.",
+        "zh": "那份旧天气预报结果不准确。",
+        "g": 2,
+        "cz": [
+          [
+            "天气预报",
+            2
+          ],
+          [
+            "准确",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "His guess about the number of stars was completely inaccurate, according to the scientist.",
+        "zh": "据科学家说，他对星星数量的猜测完全不准确。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            13
+          ],
+          [
+            "星星",
+            6
+          ],
+          [
+            "猜测",
+            1
+          ],
+          [
+            "准确",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inadequate",
+    "zh": "不足的",
+    "syllables": [
+      "in",
+      "ad",
+      "e",
+      "quate"
+    ],
+    "tones": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Our snacks are inadequate.",
+        "zh": "我们的零食不足。",
+        "g": 1,
+        "cz": [
+          [
+            "零食",
+            1
+          ],
+          [
+            "不足",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The small blanket proved inadequate in winter.",
+        "zh": "这条小毯子在冬天显得不足。",
+        "g": 2,
+        "cz": [
+          [
+            "毯子",
+            2
+          ],
+          [
+            "冬天",
+            6
+          ],
+          [
+            "不足",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The city's emergency supplies were inadequate after the storm knocked out the power lines.",
+        "zh": "暴风雨切断电线后，这座城市的应急物资显得不足。",
+        "g": 3,
+        "cz": [
+          [
+            "暴风雨",
+            8
+          ],
+          [
+            "电线",
+            12
+          ],
+          [
+            "城市",
+            1
+          ],
+          [
+            "物资",
+            3
+          ],
+          [
+            "不足",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inasmuch",
+    "zh": "既然；鉴于",
+    "syllables": [
+      "in",
+      "as",
+      "much"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "conj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Inasmuch as you tried, congratulations.",
+        "zh": "既然你努力了，就该祝贺。",
+        "g": 1,
+        "cz": [
+          [
+            "既然",
+            0
+          ],
+          [
+            "祝贺",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The plan succeeded inasmuch as everyone worked together.",
+        "zh": "这项计划成功，是因为大家齐心协力。",
+        "g": 2,
+        "cz": [
+          [
+            "计划",
+            1
+          ],
+          [
+            "因为",
+            3
+          ],
+          [
+            "齐心协力",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The project was a success inasmuch as it taught the children how to cooperate.",
+        "zh": "就其教会孩子如何合作而言，这个项目是成功的。",
+        "g": 3,
+        "cz": [
+          [
+            "就",
+            5
+          ],
+          [
+            "孩子",
+            10
+          ],
+          [
+            "合作",
+            13
+          ],
+          [
+            "项目",
+            1
+          ],
+          [
+            "成功",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inaugurate",
+    "zh": "使就职；开创",
+    "syllables": [
+      "in",
+      "au",
+      "gu",
+      "rate"
+    ],
+    "tones": [
+      2,
+      1,
+      3,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "They will inaugurate the president.",
+        "zh": "他们将为总统举行就职典礼。",
+        "g": 1,
+        "cz": [
+          [
+            "总统",
+            4
+          ],
+          [
+            "就职典礼",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The city inaugurated its new mayor last week.",
+        "zh": "这座城市上周为新市长举行了就职仪式。",
+        "g": 2,
+        "cz": [
+          [
+            "城市",
+            1
+          ],
+          [
+            "市长",
+            5
+          ],
+          [
+            "就职仪式",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The university inaugurated its first female president during a big ceremony last Friday.",
+        "zh": "上周五，这所大学在盛大典礼上为首位女校长举行了就职仪式。",
+        "g": 3,
+        "cz": [
+          [
+            "大学",
+            1
+          ],
+          [
+            "典礼",
+            10
+          ],
+          [
+            "就职仪式",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "incandescent",
+    "zh": "白炽的",
+    "syllables": [
+      "in",
+      "can",
+      "des",
+      "cent"
+    ],
+    "tones": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The incandescent bulb glowed.",
+        "zh": "白炽灯泡发光了。",
+        "g": 1,
+        "cz": [
+          [
+            "白炽",
+            1
+          ],
+          [
+            "灯泡",
+            2
+          ],
+          [
+            "发光",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "An incandescent lamp lit the whole room softly.",
+        "zh": "一盏白炽灯柔和地照亮了整个房间。",
+        "g": 2,
+        "cz": [
+          [
+            "白炽灯",
+            1
+          ],
+          [
+            "房间",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Old street lamps with incandescent bulbs give the town a warm golden glow.",
+        "zh": "带白炽灯泡的老街灯给小镇镀上一层温暖的金光。",
+        "g": 3,
+        "cz": [
+          [
+            "白炽灯泡",
+            4
+          ],
+          [
+            "街灯",
+            2
+          ],
+          [
+            "小镇",
+            8
+          ],
+          [
+            "金光",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "incapable",
+    "zh": "无能力的",
+    "syllables": [
+      "in",
+      "ca",
+      "pa",
+      "ble"
+    ],
+    "tones": [
+      2,
+      1,
+      3,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "He is incapable of swimming.",
+        "zh": "他没有能力游泳。",
+        "g": 1,
+        "cz": [
+          [
+            "没有",
+            1
+          ],
+          [
+            "能力",
+            2
+          ],
+          [
+            "游泳",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The damaged robot was incapable of moving.",
+        "zh": "损坏的机器人无法移动。",
+        "g": 2,
+        "cz": [
+          [
+            "损坏",
+            1
+          ],
+          [
+            "机器人",
+            2
+          ],
+          [
+            "无法",
+            4
+          ],
+          [
+            "移动",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The old printer proved incapable of handling the huge file and kept freezing.",
+        "zh": "那台旧打印机处理不了大文件，总是卡死。",
+        "g": 3,
+        "cz": [
+          [
+            "打印机",
+            2
+          ],
+          [
+            "处理不了",
+            4
+          ],
+          [
+            "文件",
+            9
+          ],
+          [
+            "卡死",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "incense",
+    "zh": "香；熏香",
+    "syllables": [
+      "in",
+      "cense"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The incense smells nice.",
+        "zh": "这炷香很好闻。",
+        "g": 1,
+        "cz": [
+          [
+            "香",
+            1
+          ],
+          [
+            "好闻",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Grandpa lights incense sticks every morning quietly.",
+        "zh": "爷爷每天早晨安静地点香。",
+        "g": 2,
+        "cz": [
+          [
+            "爷爷",
+            0
+          ],
+          [
+            "早晨",
+            5
+          ],
+          [
+            "安静地",
+            6
+          ],
+          [
+            "香",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Sweet incense smoke drifted through the temple while monks prepared for evening prayers.",
+        "zh": "甜香的烟雾飘过寺庙，僧人们正为晚祷做准备。",
+        "g": 3,
+        "cz": [
+          [
+            "香",
+            1
+          ],
+          [
+            "寺庙",
+            6
+          ],
+          [
+            "僧人",
+            8
+          ],
+          [
+            "晚祷",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "incentive",
+    "zh": "动力",
+    "syllables": [
+      "in",
+      "cen",
+      "tive"
+    ],
+    "tones": [
+      1,
+      3,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Prizes are good incentives.",
+        "zh": "奖品是很好的动力。",
+        "g": 1,
+        "cz": [
+          [
+            "奖品",
+            0
+          ],
+          [
+            "动力",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The team offered a prize as an incentive.",
+        "zh": "团队提供奖品作为动力。",
+        "g": 2,
+        "cz": [
+          [
+            "团队",
+            1
+          ],
+          [
+            "奖品",
+            4
+          ],
+          [
+            "动力",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Extra playtime is a powerful incentive for students who finish their homework early.",
+        "zh": "对早完成作业的学生来说，额外游戏时间是强大的动力。",
+        "g": 3,
+        "cz": [
+          [
+            "作业",
+            11
+          ],
+          [
+            "学生",
+            7
+          ],
+          [
+            "游戏时间",
+            1
+          ],
+          [
+            "动力",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "incidence",
+    "zh": "发生率",
+    "syllables": [
+      "in",
+      "ci",
+      "dence"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The incidence increased this year.",
+        "zh": "今年发生率上升了。",
+        "g": 1,
+        "cz": [
+          [
+            "今年",
+            4
+          ],
+          [
+            "发生率",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "Doctors studied the incidence of flu in schools.",
+        "zh": "医生研究学校里的流感发生率。",
+        "g": 2,
+        "cz": [
+          [
+            "医生",
+            0
+          ],
+          [
+            "学校",
+            7
+          ],
+          [
+            "流感",
+            5
+          ],
+          [
+            "发生率",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The incidence of smoking among teenagers has dropped since the new school program started.",
+        "zh": "自从学校开展新项目以来，青少年吸烟的发生率下降了。",
+        "g": 3,
+        "cz": [
+          [
+            "学校",
+            11
+          ],
+          [
+            "青少年",
+            5
+          ],
+          [
+            "吸烟",
+            3
+          ],
+          [
+            "发生率",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "incidentally",
+    "zh": "顺便地",
+    "syllables": [
+      "in",
+      "ci",
+      "dent",
+      "al",
+      "ly"
+    ],
+    "tones": [
+      2,
+      3,
+      1,
+      4,
+      5
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Incidentally, I love noodles.",
+        "zh": "顺便说一句，我爱吃面条。",
+        "g": 1,
+        "cz": [
+          [
+            "顺便",
+            0
+          ],
+          [
+            "面条",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Incidentally, the library closes early on Fridays.",
+        "zh": "顺便说一下，图书馆周五提早关门。",
+        "g": 2,
+        "cz": [
+          [
+            "顺便",
+            0
+          ],
+          [
+            "图书馆",
+            2
+          ],
+          [
+            "提早",
+            4
+          ],
+          [
+            "关门",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Incidentally, the scientist who discovered this comet grew up in a small farming town.",
+        "zh": "顺便一提，发现这颗彗星的科学家在一个小农镇长大。",
+        "g": 3,
+        "cz": [
+          [
+            "顺便",
+            0
+          ],
+          [
+            "彗星",
+            6
+          ],
+          [
+            "科学家",
+            2
+          ],
+          [
+            "小农镇",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inclination",
+    "zh": "意愿；倾向",
+    "syllables": [
+      "in",
+      "cli",
+      "na",
+      "tion"
+    ],
+    "tones": [
+      2,
+      4,
+      1,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "She has artistic inclinations.",
+        "zh": "她有艺术方面的倾向。",
+        "g": 1,
+        "cz": [
+          [
+            "艺术",
+            2
+          ],
+          [
+            "倾向",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "His inclination to help others impressed everyone.",
+        "zh": "他帮助别人的意愿打动了所有人。",
+        "g": 2,
+        "cz": [
+          [
+            "意愿",
+            1
+          ],
+          [
+            "打动",
+            5
+          ],
+          [
+            "所有人",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Despite her strong inclination to stay home, she joined the hiking trip last weekend.",
+        "zh": "尽管她很想待在家里，上周末还是参加了徒步旅行。",
+        "g": 3,
+        "cz": [
+          [
+            "想",
+            3
+          ],
+          [
+            "周末",
+            13
+          ],
+          [
+            "徒步旅行",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inclusive",
+    "zh": "包容的",
+    "syllables": [
+      "in",
+      "clu",
+      "sive"
+    ],
+    "tones": [
+      2,
+      3,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Our club is inclusive.",
+        "zh": "我们的社团很包容。",
+        "g": 1,
+        "cz": [
+          [
+            "社团",
+            1
+          ],
+          [
+            "包容",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The inclusive team welcomed every new idea.",
+        "zh": "包容的团队欢迎每一个新想法。",
+        "g": 2,
+        "cz": [
+          [
+            "包容",
+            1
+          ],
+          [
+            "团队",
+            2
+          ],
+          [
+            "欢迎",
+            3
+          ],
+          [
+            "想法",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The school promised an inclusive environment where children of all backgrounds learn together happily.",
+        "zh": "学校承诺营造包容的环境，让各种背景的孩子一起快乐学习。",
+        "g": 3,
+        "cz": [
+          [
+            "学校",
+            1
+          ],
+          [
+            "包容",
+            4
+          ],
+          [
+            "环境",
+            5
+          ],
+          [
+            "孩子",
+            7
+          ],
+          [
+            "学习",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "incompatible",
+    "zh": "不兼容的",
+    "syllables": [
+      "in",
+      "com",
+      "pat",
+      "i",
+      "ble"
+    ],
+    "tones": [
+      2,
+      1,
+      4,
+      3,
+      5
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "These parts are incompatible.",
+        "zh": "这些零件不兼容。",
+        "g": 1,
+        "cz": [
+          [
+            "零件",
+            1
+          ],
+          [
+            "兼容",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Those two apps are incompatible with old phones.",
+        "zh": "那两个应用与旧手机不兼容。",
+        "g": 2,
+        "cz": [
+          [
+            "应用",
+            2
+          ],
+          [
+            "手机",
+            7
+          ],
+          [
+            "兼容",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The new software proved incompatible with the ancient computer in the school office.",
+        "zh": "新软件与学校办公室那台老电脑不兼容。",
+        "g": 3,
+        "cz": [
+          [
+            "软件",
+            2
+          ],
+          [
+            "办公室",
+            12
+          ],
+          [
+            "电脑",
+            8
+          ],
+          [
+            "兼容",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "incomplete",
+    "zh": "不完整的",
+    "syllables": [
+      "in",
+      "com",
+      "plete"
+    ],
+    "tones": [
+      2,
+      1,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "My puzzle is incomplete.",
+        "zh": "我的拼图不完整。",
+        "g": 1,
+        "cz": [
+          [
+            "拼图",
+            1
+          ],
+          [
+            "完整",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "He submitted an incomplete form yesterday afternoon.",
+        "zh": "他昨天下午提交了一份不完整的表格。",
+        "g": 2,
+        "cz": [
+          [
+            "提交",
+            1
+          ],
+          [
+            "完整",
+            3
+          ],
+          [
+            "表格",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The story ended on an incomplete note, so readers demanded a sequel.",
+        "zh": "故事结尾不完整，所以读者要求出续集。",
+        "g": 3,
+        "cz": [
+          [
+            "故事",
+            1
+          ],
+          [
+            "结尾",
+            2
+          ],
+          [
+            "完整",
+            5
+          ],
+          [
+            "读者",
+            8
+          ],
+          [
+            "续集",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "incorporate",
+    "zh": "纳入；合并",
+    "syllables": [
+      "in",
+      "cor",
+      "po",
+      "rate"
+    ],
+    "tones": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Good recipes incorporate vegetables.",
+        "zh": "好菜谱纳入蔬菜。",
+        "g": 1,
+        "cz": [
+          [
+            "菜谱",
+            1
+          ],
+          [
+            "纳入",
+            2
+          ],
+          [
+            "蔬菜",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The design incorporated ideas from three children.",
+        "zh": "这个设计纳入了三个孩子的想法。",
+        "g": 2,
+        "cz": [
+          [
+            "设计",
+            1
+          ],
+          [
+            "纳入",
+            2
+          ],
+          [
+            "孩子",
+            6
+          ],
+          [
+            "想法",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The final plan incorporated suggestions from parents, teachers, and students across every grade.",
+        "zh": "最终方案纳入了各年级家长、老师和学生的建议。",
+        "g": 3,
+        "cz": [
+          [
+            "方案",
+            2
+          ],
+          [
+            "纳入",
+            3
+          ],
+          [
+            "年级",
+            12
+          ],
+          [
+            "家长",
+            6
+          ],
+          [
+            "老师",
+            7
+          ],
+          [
+            "学生",
+            9
+          ],
+          [
+            "建议",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "incur",
+    "zh": "招致",
+    "syllables": [
+      "in",
+      "cur"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Careless drivers incur fines.",
+        "zh": "粗心的司机招致罚款。",
+        "g": 1,
+        "cz": [
+          [
+            "司机",
+            1
+          ],
+          [
+            "招致",
+            2
+          ],
+          [
+            "罚款",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Bad habits often incur extra costs.",
+        "zh": "坏习惯常常招致额外费用。",
+        "g": 2,
+        "cz": [
+          [
+            "坏习惯",
+            1
+          ],
+          [
+            "招致",
+            3
+          ],
+          [
+            "费用",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Travelers who cancel late may incur significant fees at many hotels around the world.",
+        "zh": "晚取消的旅客可能在全世界许多酒店招致高额费用。",
+        "g": 3,
+        "cz": [
+          [
+            "旅客",
+            0
+          ],
+          [
+            "酒店",
+            10
+          ],
+          [
+            "招致",
+            5
+          ],
+          [
+            "费用",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "indefinitely",
+    "zh": "无限期地",
+    "syllables": [
+      "in",
+      "def",
+      "i",
+      "nite",
+      "ly"
+    ],
+    "tones": [
+      2,
+      3,
+      1,
+      4,
+      5
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Rain delayed the match indefinitely.",
+        "zh": "大雨使比赛无限期推迟。",
+        "g": 1,
+        "cz": [
+          [
+            "大雨",
+            0
+          ],
+          [
+            "比赛",
+            3
+          ],
+          [
+            "无限期",
+            4
+          ],
+          [
+            "推迟",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The bridge repair was postponed indefinitely for safety.",
+        "zh": "出于安全考虑，桥梁维修被无限期推迟。",
+        "g": 2,
+        "cz": [
+          [
+            "安全",
+            7
+          ],
+          [
+            "桥梁",
+            1
+          ],
+          [
+            "无限期",
+            5
+          ],
+          [
+            "推迟",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The museum announced that the famous painting would stay overseas indefinitely for study.",
+        "zh": "博物馆宣布，这幅名画将为研究而无限期留在海外。",
+        "g": 3,
+        "cz": [
+          [
+            "博物馆",
+            1
+          ],
+          [
+            "名画",
+            6
+          ],
+          [
+            "研究",
+            12
+          ],
+          [
+            "无限期",
+            10
+          ],
+          [
+            "海外",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "indicative",
+    "zh": "表明的",
+    "syllables": [
+      "in",
+      "dic",
+      "a",
+      "tive"
+    ],
+    "tones": [
+      2,
+      1,
+      3,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Frowns are indicative of anger.",
+        "zh": "皱眉表明了愤怒。",
+        "g": 1,
+        "cz": [
+          [
+            "皱眉",
+            0
+          ],
+          [
+            "表明",
+            2
+          ],
+          [
+            "愤怒",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "High test scores are indicative of hard work.",
+        "zh": "高分表明了刻苦的努力。",
+        "g": 2,
+        "cz": [
+          [
+            "高分",
+            2
+          ],
+          [
+            "表明",
+            4
+          ],
+          [
+            "刻苦",
+            6
+          ],
+          [
+            "努力",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The empty shelves in every store were indicative of a supply problem that winter.",
+        "zh": "那年冬天，每家店里空空的货架都表明供应出了问题。",
+        "g": 3,
+        "cz": [
+          [
+            "冬天",
+            13
+          ],
+          [
+            "货架",
+            2
+          ],
+          [
+            "表明",
+            7
+          ],
+          [
+            "供应",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "indignation",
+    "zh": "愤慨",
+    "syllables": [
+      "in",
+      "dig",
+      "na",
+      "tion"
+    ],
+    "tones": [
+      2,
+      4,
+      1,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The unfair rule caused indignation.",
+        "zh": "不公平的规则引起了愤慨。",
+        "g": 1,
+        "cz": [
+          [
+            "不公平",
+            1
+          ],
+          [
+            "规则",
+            2
+          ],
+          [
+            "愤慨",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "She felt deep indignation at the unfair decision.",
+        "zh": "她对这个不公平的决定深感愤慨。",
+        "g": 2,
+        "cz": [
+          [
+            "不公平",
+            6
+          ],
+          [
+            "决定",
+            7
+          ],
+          [
+            "愤慨",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "News of the unfair layoffs filled the workers with indignation and quiet anger.",
+        "zh": "裁员不公的新闻让工人们满怀愤慨和无声的怒火。",
+        "g": 3,
+        "cz": [
+          [
+            "新闻",
+            0
+          ],
+          [
+            "工人",
+            7
+          ],
+          [
+            "愤慨",
+            9
+          ],
+          [
+            "怒火",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "indiscriminately",
+    "zh": "不加区分地",
+    "syllables": [
+      "in",
+      "dis",
+      "crim",
+      "i",
+      "nate",
+      "ly"
+    ],
+    "tones": [
+      2,
+      1,
+      4,
+      3,
+      5,
+      2
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "He never spends money indiscriminately.",
+        "zh": "他从不滥花钱。",
+        "g": 1,
+        "cz": [
+          [
+            "从不",
+            1
+          ],
+          [
+            "滥",
+            4
+          ],
+          [
+            "花钱",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Protesters threw paint indiscriminately at the walls.",
+        "zh": "抗议者不加区分地往墙上扔油漆。",
+        "g": 2,
+        "cz": [
+          [
+            "抗议者",
+            0
+          ],
+          [
+            "不加区分地",
+            3
+          ],
+          [
+            "墙",
+            6
+          ],
+          [
+            "扔油漆",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The hungry locusts ate every crop indiscriminately, leaving nothing green for the farmers.",
+        "zh": "饥饿的蝗虫不加区分地吃光庄稼，没给农民留下绿色。",
+        "g": 3,
+        "cz": [
+          [
+            "蝗虫",
+            2
+          ],
+          [
+            "不加区分地",
+            6
+          ],
+          [
+            "庄稼",
+            5
+          ],
+          [
+            "农民",
+            12
+          ],
+          [
+            "绿色",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "induce",
+    "zh": "诱导",
+    "syllables": [
+      "in",
+      "duce"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Doctors induce sleep safely.",
+        "zh": "医生安全地诱导睡眠。",
+        "g": 1,
+        "cz": [
+          [
+            "医生",
+            0
+          ],
+          [
+            "诱导",
+            1
+          ],
+          [
+            "睡眠",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Warm milk can induce sleep quickly.",
+        "zh": "温牛奶能快速诱导睡眠。",
+        "g": 2,
+        "cz": [
+          [
+            "温牛奶",
+            1
+          ],
+          [
+            "诱导",
+            3
+          ],
+          [
+            "睡眠",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Scientists induced rain clouds using special machines during the long drought last summer.",
+        "zh": "去年夏天长期干旱期间，科学家用特殊机器诱导了雨云。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "机器",
+            6
+          ],
+          [
+            "诱导",
+            1
+          ],
+          [
+            "雨云",
+            3
+          ]
+        ]
+      }
+    ]
+  }
+]

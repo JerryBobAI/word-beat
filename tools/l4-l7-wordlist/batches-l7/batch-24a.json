@@ -1,0 +1,1921 @@
+[
+ {
+  "word": "premise",
+  "zh": "前提",
+  "syllables": [
+   "pre",
+   "mise"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The premise sounds interesting.",
+    "zh": "前提很有趣。",
+    "g": 1,
+    "cz": [
+     [
+      "前提",
+      1
+     ],
+     [
+      "有趣",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The story has a simple premise about friendship.",
+    "zh": "这个故事有一个关于友谊的简单前提。",
+    "g": 2,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "友谊",
+      7
+     ],
+     [
+      "前提",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The movie has an interesting premise, but the ending disappoints many viewers.",
+    "zh": "这部电影前提很有趣，但结局让许多观众失望。",
+    "g": 3,
+    "cz": [
+     [
+      "电影",
+      1
+     ],
+     [
+      "前提",
+      5
+     ],
+     [
+      "有趣",
+      4
+     ],
+     [
+      "结局",
+      8
+     ],
+     [
+      "观众",
+      11
+     ],
+     [
+      "失望",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "premium",
+  "zh": "保费",
+  "syllables": [
+   "pre",
+   "mi",
+   "um"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The insurance premium rises every year.",
+    "zh": "保险保费每年都上涨。",
+    "g": 1,
+    "cz": [
+     [
+      "保费",
+      2
+     ],
+     [
+      "每年",
+      5
+     ],
+     [
+      "上涨",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Drivers pay a higher premium after an accident.",
+    "zh": "出了事故后，司机的保费会更高。",
+    "g": 2,
+    "cz": [
+     [
+      "事故",
+      7
+     ],
+     [
+      "司机",
+      0
+     ],
+     [
+      "保费",
+      4
+     ],
+     [
+      "更高",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Because he drives in the city, his car insurance premium is quite expensive.",
+    "zh": "因为他在市区开车，他的汽车保险保费相当贵。",
+    "g": 3,
+    "cz": [
+     [
+      "市区",
+      5
+     ],
+     [
+      "开车",
+      2
+     ],
+     [
+      "汽车",
+      7
+     ],
+     [
+      "保费",
+      9
+     ],
+     [
+      "贵",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prerequisite",
+  "zh": "先决条件",
+  "syllables": [
+   "pre",
+   "req",
+   "ui",
+   "site"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Practice is a prerequisite for success.",
+    "zh": "练习是成功的先决条件。",
+    "g": 1,
+    "cz": [
+     [
+      "练习",
+      0
+     ],
+     [
+      "成功",
+      5
+     ],
+     [
+      "先决条件",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A basic math course is a prerequisite for physics.",
+    "zh": "基础数学课是学物理的先决条件。",
+    "g": 2,
+    "cz": [
+     [
+      "基础数学课",
+      2
+     ],
+     [
+      "物理",
+      8
+     ],
+     [
+      "先决条件",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Finishing the beginner class is a prerequisite for joining the advanced swimming team.",
+    "zh": "上完初级班是加入高级游泳队的先决条件。",
+    "g": 3,
+    "cz": [
+     [
+      "初级班",
+      3
+     ],
+     [
+      "高级游泳队",
+      12
+     ],
+     [
+      "先决条件",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "preservation",
+  "zh": "保护",
+  "syllables": [
+   "pre",
+   "ser",
+   "va",
+   "tion"
+  ],
+  "tones": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We support the preservation of forests.",
+    "zh": "我们支持森林保护。",
+    "g": 1,
+    "cz": [
+     [
+      "支持",
+      1
+     ],
+     [
+      "森林",
+      5
+     ],
+     [
+      "保护",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The museum works on the preservation of old paintings.",
+    "zh": "博物馆致力于古老油画的保护。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "油画",
+      8
+     ],
+     [
+      "保护",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The group raised money for the preservation of historic buildings in the old town.",
+    "zh": "这个组织为老城区历史建筑的保护筹了钱。",
+    "g": 3,
+    "cz": [
+     [
+      "组织",
+      1
+     ],
+     [
+      "老城区",
+      13
+     ],
+     [
+      "历史建筑",
+      9
+     ],
+     [
+      "保护",
+      6
+     ],
+     [
+      "筹了钱",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "preset",
+  "zh": "预设",
+  "syllables": [
+   "pre",
+   "set"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "This robot presets the temperature automatically.",
+    "zh": "这个机器人自动预设温度。",
+    "g": 1,
+    "cz": [
+     [
+      "机器人",
+      1
+     ],
+     [
+      "自动",
+      5
+     ],
+     [
+      "预设",
+      2
+     ],
+     [
+      "温度",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom presets the oven for the cake.",
+    "zh": "妈妈为蛋糕预设烤箱。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "蛋糕",
+      6
+     ],
+     [
+      "预设",
+      1
+     ],
+     [
+      "烤箱",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The washing machine presets the water level and time for each load of clothes.",
+    "zh": "这台洗衣机为每桶衣服预设水位和时间。",
+    "g": 3,
+    "cz": [
+     [
+      "洗衣机",
+      2
+     ],
+     [
+      "衣服",
+      13
+     ],
+     [
+      "预设",
+      3
+     ],
+     [
+      "水位",
+      6
+     ],
+     [
+      "时间",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "preside",
+  "zh": "主持",
+  "syllables": [
+   "pre",
+   "side"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The mayor presides at meetings.",
+    "zh": "市长主持会议。",
+    "g": 1,
+    "cz": [
+     [
+      "市长",
+      1
+     ],
+     [
+      "主持",
+      2
+     ],
+     [
+      "会议",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Judge Brown presides over the court every day.",
+    "zh": "布朗法官每天主持法庭。",
+    "g": 2,
+    "cz": [
+     [
+      "法官",
+      1
+     ],
+     [
+      "每天",
+      7
+     ],
+     [
+      "主持",
+      2
+     ],
+     [
+      "法庭",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Last year the vice president presided over twelve important meetings about school rules.",
+    "zh": "去年副校长主持了十二场关于校规的重要会议。",
+    "g": 3,
+    "cz": [
+     [
+      "去年",
+      1
+     ],
+     [
+      "副校长",
+      4
+     ],
+     [
+      "主持",
+      5
+     ],
+     [
+      "校规",
+      12
+     ],
+     [
+      "会议",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "presidency",
+  "zh": "总统任期",
+  "syllables": [
+   "pres",
+   "i",
+   "den",
+   "cy"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "His presidency lasted eight years.",
+    "zh": "他的总统任期长达八年。",
+    "g": 1,
+    "cz": [
+     [
+      "任期",
+      1
+     ],
+     [
+      "八年",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The presidency brings many hard decisions.",
+    "zh": "总统任期带来许多艰难决定。",
+    "g": 2,
+    "cz": [
+     [
+      "任期",
+      1
+     ],
+     [
+      "决定",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "During his presidency, the country built new roads, schools, and hospitals for its people.",
+    "zh": "在他的总统任期内，国家为人民修建了新道路、学校和医院。",
+    "g": 3,
+    "cz": [
+     [
+      "任期",
+      2
+     ],
+     [
+      "国家",
+      4
+     ],
+     [
+      "人民",
+      13
+     ],
+     [
+      "修建",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prestige",
+  "zh": "威望",
+  "syllables": [
+   "pres",
+   "tige"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The award brings great prestige.",
+    "zh": "这个奖项带来巨大威望。",
+    "g": 1,
+    "cz": [
+     [
+      "奖项",
+      1
+     ],
+     [
+      "威望",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Winning the gold medal gave her real prestige.",
+    "zh": "赢得金牌给她带来了真正的威望。",
+    "g": 2,
+    "cz": [
+     [
+      "金牌",
+      3
+     ],
+     [
+      "威望",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The university has a long history and great prestige in the world of science.",
+    "zh": "这所大学历史悠久，在科学界享有巨大威望。",
+    "g": 3,
+    "cz": [
+     [
+      "大学",
+      1
+     ],
+     [
+      "历史悠久",
+      5
+     ],
+     [
+      "科学界",
+      13
+     ],
+     [
+      "威望",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "presume",
+  "zh": "假定",
+  "syllables": [
+   "pre",
+   "sume"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I presume you are tired.",
+    "zh": "我假定你累了。",
+    "g": 1,
+    "cz": [
+     [
+      "假定",
+      1
+     ],
+     [
+      "累",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We presume the trip will take three hours.",
+    "zh": "我们假定这趟旅程要三个小时。",
+    "g": 2,
+    "cz": [
+     [
+      "假定",
+      1
+     ],
+     [
+      "旅程",
+      3
+     ],
+     [
+      "小时",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Since nobody answered the phone, I presumed that the family had gone out together.",
+    "zh": "因为没人接电话，我假定全家人都一起出门了。",
+    "g": 3,
+    "cz": [
+     [
+      "接电话",
+      4
+     ],
+     [
+      "假定",
+      6
+     ],
+     [
+      "出门",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pretext",
+  "zh": "借口",
+  "syllables": [
+   "pre",
+   "text"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He used a silly pretext.",
+    "zh": "他用了一个愚蠢的借口。",
+    "g": 1,
+    "cz": [
+     [
+      "愚蠢",
+      3
+     ],
+     [
+      "借口",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Tom invented a pretext to skip the meeting.",
+    "zh": "汤姆编了个借口逃避会议。",
+    "g": 2,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "借口",
+      3
+     ],
+     [
+      "会议",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The salesman used a question as a pretext to start talking about his products.",
+    "zh": "销售员用一个问题作借口，开始聊他的产品。",
+    "g": 3,
+    "cz": [
+     [
+      "销售员",
+      1
+     ],
+     [
+      "问题",
+      4
+     ],
+     [
+      "借口",
+      7
+     ],
+     [
+      "产品",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prevailing",
+  "zh": "盛行的",
+  "syllables": [
+   "pre",
+   "vail",
+   "ing"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The prevailing wind is strong.",
+    "zh": "盛行风很强劲。",
+    "g": 1,
+    "cz": [
+     [
+      "盛行",
+      1
+     ],
+     [
+      "强劲",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Blue is the prevailing colour in her paintings.",
+    "zh": "蓝色是她画中盛行的颜色。",
+    "g": 2,
+    "cz": [
+     [
+      "蓝色",
+      0
+     ],
+     [
+      "盛行",
+      3
+     ],
+     [
+      "颜色",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The prevailing opinion was that the class trip should visit the science museum.",
+    "zh": "班上盛行的意见是集体去参观科学博物馆。",
+    "g": 3,
+    "cz": [
+     [
+      "盛行",
+      1
+     ],
+     [
+      "意见",
+      2
+     ],
+     [
+      "博物馆",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prevalence",
+  "zh": "流行程度",
+  "syllables": [
+   "prev",
+   "a",
+   "lence"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We studied the prevalence of colds.",
+    "zh": "我们研究了感冒的流行程度。",
+    "g": 1,
+    "cz": [
+     [
+      "感冒",
+      5
+     ],
+     [
+      "流行程度",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Doctors worry about the prevalence of junk food.",
+    "zh": "医生担心垃圾食品的流行程度。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "垃圾食品",
+      7
+     ],
+     [
+      "流行程度",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The prevalence of smartphones among children has grown quickly during the last five years.",
+    "zh": "在过去五年里，智能手机在儿童中的流行程度增长很快。",
+    "g": 3,
+    "cz": [
+     [
+      "五年",
+      13
+     ],
+     [
+      "智能手机",
+      3
+     ],
+     [
+      "儿童",
+      5
+     ],
+     [
+      "流行程度",
+      1
+     ],
+     [
+      "增长",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prevalent",
+  "zh": "普遍的",
+  "syllables": [
+   "prev",
+   "a",
+   "lent"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Colds are prevalent in winter.",
+    "zh": "冬天感冒很普遍。",
+    "g": 1,
+    "cz": [
+     [
+      "冬天",
+      4
+     ],
+     [
+      "普遍",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Smart watches are prevalent among young people.",
+    "zh": "智能手表在年轻人中很普遍。",
+    "g": 2,
+    "cz": [
+     [
+      "智能手表",
+      1
+     ],
+     [
+      "年轻人",
+      6
+     ],
+     [
+      "普遍",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Online learning became prevalent after more families bought computers for their children.",
+    "zh": "更多家庭为孩子买了电脑后，网上学习变得普遍。",
+    "g": 3,
+    "cz": [
+     [
+      "家庭",
+      6
+     ],
+     [
+      "电脑",
+      8
+     ],
+     [
+      "网上学习",
+      1
+     ],
+     [
+      "普遍",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prevention",
+  "zh": "预防",
+  "syllables": [
+   "pre",
+   "ven",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Prevention is better than cure.",
+    "zh": "预防胜于治疗。",
+    "g": 1,
+    "cz": [
+     [
+      "预防",
+      0
+     ],
+     [
+      "治疗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Washing hands helps in the prevention of illness.",
+    "zh": "洗手有助于疾病的预防。",
+    "g": 2,
+    "cz": [
+     [
+      "洗手",
+      0
+     ],
+     [
+      "疾病",
+      7
+     ],
+     [
+      "预防",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The doctor gave a talk about the prevention of heart disease through daily exercise.",
+    "zh": "医生讲了通过每天锻炼预防心脏病的方法。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "锻炼",
+      13
+     ],
+     [
+      "预防",
+      7
+     ],
+     [
+      "心脏病",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prey",
+  "zh": "猎物",
+  "syllables": [
+   "prey"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The fox chased its prey.",
+    "zh": "狐狸追赶它的猎物。",
+    "g": 1,
+    "cz": [
+     [
+      "狐狸",
+      1
+     ],
+     [
+      "猎物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Owls hunt small prey at night.",
+    "zh": "猫头鹰在夜里捕食小猎物。",
+    "g": 2,
+    "cz": [
+     [
+      "猫头鹰",
+      0
+     ],
+     [
+      "夜里",
+      5
+     ],
+     [
+      "捕食",
+      1
+     ],
+     [
+      "猎物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Lions wait quietly in tall grass before they attack their prey near the river.",
+    "zh": "狮子在高草中安静等待，然后在河边攻击猎物。",
+    "g": 3,
+    "cz": [
+     [
+      "狮子",
+      0
+     ],
+     [
+      "高草",
+      5
+     ],
+     [
+      "等待",
+      1
+     ],
+     [
+      "河边",
+      13
+     ],
+     [
+      "攻击",
+      8
+     ],
+     [
+      "猎物",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prick",
+  "zh": "刺",
+  "syllables": [
+   "prick"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Thorns prick your fingers.",
+    "zh": "荆棘会扎手指。",
+    "g": 1,
+    "cz": [
+     [
+      "荆棘",
+      0
+     ],
+     [
+      "扎",
+      1
+     ],
+     [
+      "手指",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Be careful or the needle will prick you.",
+    "zh": "小心，别让针扎到你。",
+    "g": 2,
+    "cz": [
+     [
+      "小心",
+      1
+     ],
+     [
+      "针",
+      4
+     ],
+     [
+      "扎",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Yesterday I pricked my thumb with a pin while I was sewing a button.",
+    "zh": "昨天我缝扣子时被别针扎到了大拇指。",
+    "g": 3,
+    "cz": [
+     [
+      "昨天",
+      0
+     ],
+     [
+      "缝",
+      11
+     ],
+     [
+      "别针",
+      7
+     ],
+     [
+      "扎",
+      2
+     ],
+     [
+      "大拇指",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "primate",
+  "zh": "灵长类动物",
+  "syllables": [
+   "pri",
+   "mate"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A monkey is a primate.",
+    "zh": "猴子是灵长类动物。",
+    "g": 1,
+    "cz": [
+     [
+      "猴子",
+      1
+     ],
+     [
+      "灵长类动物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Scientists study how primates use simple tools.",
+    "zh": "科学家研究灵长类动物如何使用简单工具。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "灵长类动物",
+      3
+     ],
+     [
+      "工具",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The zoo opened a house for its primates last spring, and visitors loved it.",
+    "zh": "去年春天动物园为灵长类动物开放了新馆，游客很喜欢。",
+    "g": 3,
+    "cz": [
+     [
+      "春天",
+      9
+     ],
+     [
+      "动物园",
+      1
+     ],
+     [
+      "灵长类动物",
+      7
+     ],
+     [
+      "游客",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "principally",
+  "zh": "主要地",
+  "syllables": [
+   "prin",
+   "ci",
+   "pal",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The book is principally about animals.",
+    "zh": "这本书主要讲动物。",
+    "g": 1,
+    "cz": [
+     [
+      "主要",
+      3
+     ],
+     [
+      "动物",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The team works principally with young athletes.",
+    "zh": "这支队伍主要和年轻运动员打交道。",
+    "g": 2,
+    "cz": [
+     [
+      "队伍",
+      1
+     ],
+     [
+      "主要",
+      3
+     ],
+     [
+      "运动员",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The money from the concert was used principally to buy books for the school.",
+    "zh": "音乐会的收入主要用于给学校买书。",
+    "g": 3,
+    "cz": [
+     [
+      "音乐会",
+      4
+     ],
+     [
+      "收入",
+      1
+     ],
+     [
+      "主要",
+      7
+     ],
+     [
+      "学校",
+      13
+     ],
+     [
+      "买书",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prism",
+  "zh": "棱镜",
+  "syllables": [
+   "prism"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The prism makes a rainbow.",
+    "zh": "棱镜能造出彩虹。",
+    "g": 1,
+    "cz": [
+     [
+      "棱镜",
+      1
+     ],
+     [
+      "彩虹",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Light changes direction inside a glass prism.",
+    "zh": "光在玻璃棱镜里改变方向。",
+    "g": 2,
+    "cz": [
+     [
+      "光",
+      0
+     ],
+     [
+      "棱镜",
+      6
+     ],
+     [
+      "方向",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher showed how a prism splits white light into seven different colours.",
+    "zh": "老师演示了棱镜如何把白光分成七种颜色。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "棱镜",
+      5
+     ],
+     [
+      "白光",
+      8
+     ],
+     [
+      "颜色",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "privacy",
+  "zh": "隐私",
+  "syllables": [
+   "pri",
+   "va",
+   "cy"
+  ],
+  "tones": [
+   1,
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Please respect my privacy.",
+    "zh": "请尊重我的隐私。",
+    "g": 1,
+    "cz": [
+     [
+      "尊重",
+      1
+     ],
+     [
+      "隐私",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The fence gives our garden more privacy.",
+    "zh": "这道篱笆保护花园的隐私。",
+    "g": 2,
+    "cz": [
+     [
+      "篱笆",
+      1
+     ],
+     [
+      "花园",
+      4
+     ],
+     [
+      "隐私",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "People close the curtains of their rooms because everyone needs a little privacy sometimes.",
+    "zh": "人们拉上房间窗帘，因为每个人有时都需要一点隐私。",
+    "g": 3,
+    "cz": [
+     [
+      "房间",
+      6
+     ],
+     [
+      "窗帘",
+      3
+     ],
+     [
+      "隐私",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "probe",
+  "zh": "探针",
+  "syllables": [
+   "probe"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The doctor used a small probe.",
+    "zh": "医生用了一根小探针。",
+    "g": 1,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "探针",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Scientists send probes to study the planet Mars.",
+    "zh": "科学家发射探测器研究火星。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "探测器",
+      2
+     ],
+     [
+      "火星",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The space probe sent back photos of the distant comet after travelling for years.",
+    "zh": "太空探测器飞行多年后传回了那颗遥远彗星的照片。",
+    "g": 3,
+    "cz": [
+     [
+      "太空",
+      1
+     ],
+     [
+      "探测器",
+      2
+     ],
+     [
+      "彗星",
+      9
+     ],
+     [
+      "照片",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "proceeding",
+  "zh": "程序",
+  "syllables": [
+   "pro",
+   "ceed",
+   "ing"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The court began the proceeding.",
+    "zh": "法院开始了诉讼程序。",
+    "g": 1,
+    "cz": [
+     [
+      "法院",
+      1
+     ],
+     [
+      "诉讼程序",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The lawyer explained each proceeding to her client.",
+    "zh": "律师向客户解释每一步程序。",
+    "g": 2,
+    "cz": [
+     [
+      "律师",
+      1
+     ],
+     [
+      "客户",
+      7
+     ],
+     [
+      "程序",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Careful records were kept during the whole legal proceeding so nothing would be forgotten.",
+    "zh": "整个法律程序期间都仔细记录，以免遗忘。",
+    "g": 3,
+    "cz": [
+     [
+      "法律程序",
+      8
+     ],
+     [
+      "记录",
+      1
+     ],
+     [
+      "遗忘",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "producer",
+  "zh": "制作人",
+  "syllables": [
+   "pro",
+   "du",
+   "cer"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The producer liked our song.",
+    "zh": "制作人喜欢我们的歌。",
+    "g": 1,
+    "cz": [
+     [
+      "制作人",
+      1
+     ],
+     [
+      "歌",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The farmer is a producer of fresh milk.",
+    "zh": "农民是新鲜牛奶的生产者。",
+    "g": 2,
+    "cz": [
+     [
+      "农民",
+      1
+     ],
+     [
+      "牛奶",
+      7
+     ],
+     [
+      "生产者",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The producer of the school play thanked every student who helped with the scenery.",
+    "zh": "校园演出的制作人感谢了每一位帮忙布置布景的学生。",
+    "g": 3,
+    "cz": [
+     [
+      "演出",
+      5
+     ],
+     [
+      "制作人",
+      1
+     ],
+     [
+      "布景",
+      13
+     ],
+     [
+      "学生",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "productivity",
+  "zh": "效率",
+  "syllables": [
+   "pro",
+   "duc",
+   "tiv",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   2,
+   4,
+   1,
+   3,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Rest improves your productivity.",
+    "zh": "休息能提升效率。",
+    "g": 1,
+    "cz": [
+     [
+      "提升",
+      1
+     ],
+     [
+      "效率",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Good lighting can raise productivity in offices.",
+    "zh": "好的照明能提高办公室的效率。",
+    "g": 2,
+    "cz": [
+     [
+      "照明",
+      1
+     ],
+     [
+      "办公室",
+      6
+     ],
+     [
+      "效率",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The factory bought new machines because workers there wanted higher productivity with less effort.",
+    "zh": "工厂买了新机器，因为工人想用更少的力气换来更高的效率。",
+    "g": 3,
+    "cz": [
+     [
+      "工厂",
+      1
+     ],
+     [
+      "机器",
+      4
+     ],
+     [
+      "工人",
+      6
+     ],
+     [
+      "效率",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "proficiency",
+  "zh": "熟练度",
+  "syllables": [
+   "pro",
+   "fi",
+   "cien",
+   "cy"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Practice builds real proficiency.",
+    "zh": "练习造就熟练度。",
+    "g": 1,
+    "cz": [
+     [
+      "练习",
+      0
+     ],
+     [
+      "熟练度",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She passed the test with high proficiency.",
+    "zh": "她以高熟练度通过了测试。",
+    "g": 2,
+    "cz": [
+     [
+      "熟练度",
+      6
+     ],
+     [
+      "测试",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Students must show proficiency in both English and maths before they enter the programme.",
+    "zh": "学生在英语和数学上展现熟练度后才能进入该课程。",
+    "g": 3,
+    "cz": [
+     [
+      "学生",
+      0
+     ],
+     [
+      "英语",
+      6
+     ],
+     [
+      "数学",
+      8
+     ],
+     [
+      "熟练度",
+      3
+     ],
+     [
+      "课程",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

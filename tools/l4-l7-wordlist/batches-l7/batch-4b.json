@@ -1,0 +1,1999 @@
+[
+ {
+  "word": "completion",
+  "zh": "完成",
+  "syllables": [
+   "com",
+   "ple",
+   "tion"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The puzzle is near completion.",
+    "zh": "拼图接近完成了。",
+    "g": 1,
+    "cz": [
+     [
+      "拼图",
+      1
+     ],
+     [
+      "完成",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The completion of the bridge took two years.",
+    "zh": "大桥的完成花了两年的时间。",
+    "g": 2,
+    "cz": [
+     [
+      "大桥",
+      4
+     ],
+     [
+      "完成",
+      1
+     ],
+     [
+      "两年",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The completion of the big library made everyone in our town proud last spring.",
+    "zh": "去年春天，大图书馆的完成让镇上每个人都感到自豪。",
+    "g": 3,
+    "cz": [
+     [
+      "去年春天",
+      12
+     ],
+     [
+      "图书馆",
+      5
+     ],
+     [
+      "完成",
+      1
+     ],
+     [
+      "自豪",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "complexity",
+  "zh": "复杂性",
+  "syllables": [
+   "com",
+   "plex",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   3,
+   4,
+   2,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This maze has real complexity.",
+    "zh": "这个迷宫真有复杂性。",
+    "g": 1,
+    "cz": [
+     [
+      "迷宫",
+      1
+     ],
+     [
+      "复杂性",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma says the city map has much complexity.",
+    "zh": "奶奶说城市地图复杂性很大。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "城市地图",
+      4
+     ],
+     [
+      "复杂性",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The little ant found its way home, showing us the complexity of nature.",
+    "zh": "小蚂蚁找到了回家的路，向我们展示了大自然的复杂性。",
+    "g": 3,
+    "cz": [
+     [
+      "小蚂蚁",
+      2
+     ],
+     [
+      "回家的路",
+      6
+     ],
+     [
+      "大自然",
+      12
+     ],
+     [
+      "复杂性",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "complication",
+  "zh": "并发症",
+  "syllables": [
+   "com",
+   "pli",
+   "ca",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The flu caused a complication.",
+    "zh": "流感引起了一个并发症。",
+    "g": 1,
+    "cz": [
+     [
+      "流感",
+      1
+     ],
+     [
+      "并发症",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The doctor watched for any complication after the operation.",
+    "zh": "医生在手术后留意任何并发症。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "手术",
+      8
+     ],
+     [
+      "并发症",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After the operation, the nurse checked Grandpa every hour for a complication.",
+    "zh": "手术后，护士每小时检查一次爷爷有没有并发症。",
+    "g": 3,
+    "cz": [
+     [
+      "手术",
+      2
+     ],
+     [
+      "护士",
+      4
+     ],
+     [
+      "爷爷",
+      6
+     ],
+     [
+      "并发症",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "compliment",
+  "zh": "称赞",
+  "syllables": [
+   "com",
+   "pli",
+   "ment"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Mom gave my drawing a compliment.",
+    "zh": "妈妈称赞了我的画。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "称赞",
+      5
+     ],
+     [
+      "画",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher paid Lily a compliment for her homework.",
+    "zh": "老师称赞了莉莉的作业。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "称赞",
+      5
+     ],
+     [
+      "莉莉",
+      3
+     ],
+     [
+      "作业",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "My sister cooked noodles for dinner, and Dad gave her a big compliment.",
+    "zh": "姐姐晚饭做了面条，爸爸给了她大大的称赞。",
+    "g": 3,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "晚饭",
+      5
+     ],
+     [
+      "面条",
+      3
+     ],
+     [
+      "爸爸",
+      7
+     ],
+     [
+      "称赞",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comply",
+  "zh": "遵守",
+  "syllables": [
+   "com",
+   "ply"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Good students comply with rules.",
+    "zh": "好学生遵守规则。",
+    "g": 1,
+    "cz": [
+     [
+      "学生",
+      1
+     ],
+     [
+      "遵守",
+      2
+     ],
+     [
+      "规则",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We must comply with the pool safety rules.",
+    "zh": "我们必须遵守泳池安全规则。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "遵守",
+      2
+     ],
+     [
+      "泳池",
+      5
+     ],
+     [
+      "安全",
+      6
+     ],
+     [
+      "规则",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Everyone in class must comply with the library rules or lose reading time.",
+    "zh": "班里每个人都要遵守图书馆规则，否则会失去阅读时间。",
+    "g": 3,
+    "cz": [
+     [
+      "每个人",
+      0
+     ],
+     [
+      "遵守",
+      4
+     ],
+     [
+      "图书馆",
+      7
+     ],
+     [
+      "规则",
+      8
+     ],
+     [
+      "阅读",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "composer",
+  "zh": "作曲家",
+  "syllables": [
+   "com",
+   "pos",
+   "er"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My uncle is a composer.",
+    "zh": "我叔叔是一位作曲家。",
+    "g": 1,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "作曲家",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The composer wrote a happy song for our school.",
+    "zh": "这位作曲家为我们学校写了一首欢快的歌。",
+    "g": 2,
+    "cz": [
+     [
+      "作曲家",
+      1
+     ],
+     [
+      "学校",
+      8
+     ],
+     [
+      "歌",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Beethoven was a great composer who wrote music even when he could not hear.",
+    "zh": "贝多芬是一位伟大的作曲家，听不见时也能写出音乐。",
+    "g": 3,
+    "cz": [
+     [
+      "贝多芬",
+      0
+     ],
+     [
+      "作曲家",
+      4
+     ],
+     [
+      "音乐",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "composite",
+  "zh": "混合物",
+  "syllables": [
+   "com",
+   "pos",
+   "ite"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The wall uses a composite.",
+    "zh": "这面墙用了混合材料。",
+    "g": 1,
+    "cz": [
+     [
+      "墙",
+      1
+     ],
+     [
+      "混合材料",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad made a strong composite from plastic and wood.",
+    "zh": "爸爸用塑料和木头做了一种坚固的混合物。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "塑料",
+      6
+     ],
+     [
+      "木头",
+      8
+     ],
+     [
+      "混合物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The new desk uses a composite of wood and plastic, so it never breaks.",
+    "zh": "新桌子用了木头和塑料的混合物，所以很结实。",
+    "g": 3,
+    "cz": [
+     [
+      "桌子",
+      2
+     ],
+     [
+      "木头",
+      7
+     ],
+     [
+      "塑料",
+      9
+     ],
+     [
+      "混合物",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comprehend",
+  "zh": "理解",
+  "syllables": [
+   "com",
+   "pre",
+   "hend"
+  ],
+  "tones": [
+   3,
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Can you comprehend this story?",
+    "zh": "你能理解这个故事吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "理解",
+      2
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little panda can comprehend simple signs.",
+    "zh": "小熊猫能理解简单的手势。",
+    "g": 2,
+    "cz": [
+     [
+      "小熊猫",
+      2
+     ],
+     [
+      "理解",
+      4
+     ],
+     [
+      "简单",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Reading the same book twice helped me comprehend every part of the difficult story.",
+    "zh": "把同一本书读两遍帮助我理解了这个难懂故事的每个部分。",
+    "g": 3,
+    "cz": [
+     [
+      "书",
+      3
+     ],
+     [
+      "读两遍",
+      4
+     ],
+     [
+      "理解",
+      7
+     ],
+     [
+      "故事",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "compression",
+  "zh": "压缩",
+  "syllables": [
+   "com",
+   "pres",
+   "sion"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Squeezing snow makes compression.",
+    "zh": "挤压雪就是压缩。",
+    "g": 1,
+    "cz": [
+     [
+      "挤压",
+      0
+     ],
+     [
+      "雪",
+      1
+     ],
+     [
+      "压缩",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The machine uses compression to make the bag smaller.",
+    "zh": "机器用压缩把袋子变小。",
+    "g": 2,
+    "cz": [
+     [
+      "机器",
+      1
+     ],
+     [
+      "压缩",
+      3
+     ],
+     [
+      "袋子",
+      7
+     ],
+     [
+      "变小",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Dad showed me how compression turns a box of clothes into a small bag.",
+    "zh": "爸爸给我看压缩怎么把一大箱衣服变成一个小袋子。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "压缩",
+      4
+     ],
+     [
+      "衣服",
+      9
+     ],
+     [
+      "小袋子",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "concede",
+  "zh": "承认",
+  "syllables": [
+   "con",
+   "cede"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I concede that I forgot.",
+    "zh": "我承认我忘了。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "承认",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The player must concede that the shot was hard.",
+    "zh": "球员必须承认这一投篮很难。",
+    "g": 2,
+    "cz": [
+     [
+      "球员",
+      1
+     ],
+     [
+      "必须",
+      2
+     ],
+     [
+      "承认",
+      3
+     ],
+     [
+      "投篮",
+      6
+     ],
+     [
+      "难",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After losing the chess game, Ken had to concede that his friend played better.",
+    "zh": "下棋输了以后，肯不得不承认朋友下得更好。",
+    "g": 3,
+    "cz": [
+     [
+      "下棋",
+      3
+     ],
+     [
+      "肯",
+      5
+     ],
+     [
+      "承认",
+      8
+     ],
+     [
+      "朋友",
+      11
+     ],
+     [
+      "更好",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "conceit",
+  "zh": "自负",
+  "syllables": [
+   "con",
+   "ceit"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "His conceit made him lonely.",
+    "zh": "他的自负让他孤单。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "自负",
+      1
+     ],
+     [
+      "孤单",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The peacock is a symbol of conceit in stories.",
+    "zh": "在故事里孔雀是自负的象征。",
+    "g": 2,
+    "cz": [
+     [
+      "故事",
+      8
+     ],
+     [
+      "孔雀",
+      1
+     ],
+     [
+      "自负",
+      6
+     ],
+     [
+      "象征",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The hare lost the race because his conceit made him sleep on the way.",
+    "zh": "兔子输了比赛，因为自负让他在路上睡着了。",
+    "g": 3,
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "比赛",
+      4
+     ],
+     [
+      "自负",
+      7
+     ],
+     [
+      "路上",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "conceive",
+  "zh": "构想",
+  "syllables": [
+   "con",
+   "ceive"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Can you conceive a new game?",
+    "zh": "你能构想一个新游戏吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "构想",
+      2
+     ],
+     [
+      "游戏",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The class must conceive a plan for the fair.",
+    "zh": "班级必须为集市构想一个计划。",
+    "g": 2,
+    "cz": [
+     [
+      "班级",
+      1
+     ],
+     [
+      "必须",
+      2
+     ],
+     [
+      "构想",
+      3
+     ],
+     [
+      "计划",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My sister sat quietly to conceive an idea for her science project about plants.",
+    "zh": "姐姐安静地坐着，为她的植物科学项目构想一个点子。",
+    "g": 3,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "植物",
+      13
+     ],
+     [
+      "科学",
+      10
+     ],
+     [
+      "项目",
+      11
+     ],
+     [
+      "构想",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "concentrated",
+  "zh": "浓缩的",
+  "syllables": [
+   "con",
+   "cen",
+   "trat",
+   "ed"
+  ],
+  "tones": [
+   3,
+   5,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This concentrated juice tastes sour.",
+    "zh": "这种浓缩果汁很酸。",
+    "g": 1,
+    "cz": [
+     [
+      "浓缩",
+      1
+     ],
+     [
+      "果汁",
+      2
+     ],
+     [
+      "酸",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom mixed the concentrated juice with cool water.",
+    "zh": "妈妈把浓缩果汁和凉水混合。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "浓缩",
+      3
+     ],
+     [
+      "果汁",
+      4
+     ],
+     [
+      "凉水",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The concentrated soap is strong, so we only need a little each time.",
+    "zh": "浓缩皂液很强，所以我们每次只需要一点。",
+    "g": 3,
+    "cz": [
+     [
+      "浓缩",
+      1
+     ],
+     [
+      "强",
+      4
+     ],
+     [
+      "一点",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "conception",
+  "zh": "概念",
+  "syllables": [
+   "con",
+   "cep",
+   "tion"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Fish have no conception of cats.",
+    "zh": "鱼没有猫的概念。",
+    "g": 1,
+    "cz": [
+     [
+      "鱼",
+      0
+     ],
+     [
+      "概念",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This picture gives a clear conception of the park.",
+    "zh": "这幅图清晰地给出了公园的概念。",
+    "g": 2,
+    "cz": [
+     [
+      "图",
+      1
+     ],
+     [
+      "公园",
+      8
+     ],
+     [
+      "概念",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The book gave me a clear conception of how big the desert is.",
+    "zh": "这本书让我对沙漠有多大有了清晰的概念。",
+    "g": 3,
+    "cz": [
+     [
+      "书",
+      1
+     ],
+     [
+      "沙漠",
+      11
+     ],
+     [
+      "清晰",
+      5
+     ],
+     [
+      "概念",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "concession",
+  "zh": "让步",
+  "syllables": [
+   "con",
+   "ces",
+   "sion"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad made a small concession.",
+    "zh": "爸爸做了一个小小的让步。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "让步",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom made a concession and let Tom play longer.",
+    "zh": "妈妈做出了让步，让汤姆多玩一会儿。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "让步",
+      3
+     ],
+     [
+      "汤姆",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "After a long talk, the two teams made a concession and shared the playground.",
+    "zh": "长谈之后，两队都做了让步，公平地共用操场。",
+    "g": 3,
+    "cz": [
+     [
+      "长谈",
+      3
+     ],
+     [
+      "两队",
+      6
+     ],
+     [
+      "让步",
+      9
+     ],
+     [
+      "操场",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "concise",
+  "zh": "简洁的",
+  "syllables": [
+   "con",
+   "cise"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Her answer was short and concise.",
+    "zh": "她的回答很简洁。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "回答",
+      1
+     ],
+     [
+      "简洁",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Please keep your story concise for the little kids.",
+    "zh": "请把你的故事写得简洁些，给小孩子听。",
+    "g": 2,
+    "cz": [
+     [
+      "故事",
+      3
+     ],
+     [
+      "简洁",
+      4
+     ],
+     [
+      "小孩子",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The best book reports are concise, so the whole class can enjoy them quickly.",
+    "zh": "最好的读书报告很简洁，全班都能很快读完它们。",
+    "g": 3,
+    "cz": [
+     [
+      "读书报告",
+      3
+     ],
+     [
+      "简洁",
+      5
+     ],
+     [
+      "全班",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "confer",
+  "zh": "授予",
+  "syllables": [
+   "con",
+   "fer"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The school will confer a medal.",
+    "zh": "学校将授予一枚奖章。",
+    "g": 1,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "授予",
+      3
+     ],
+     [
+      "奖章",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The queen will confer a prize on the boy.",
+    "zh": "女王将授予男孩一个奖项。",
+    "g": 2,
+    "cz": [
+     [
+      "女王",
+      1
+     ],
+     [
+      "授予",
+      3
+     ],
+     [
+      "男孩",
+      8
+     ],
+     [
+      "奖项",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The school will confer a special award on the kind girl who helped everyone.",
+    "zh": "学校将授予帮助过每个人的善良女孩一个特别奖。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "授予",
+      3
+     ],
+     [
+      "女孩",
+      10
+     ],
+     [
+      "特别奖",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "configuration",
+  "zh": "配置",
+  "syllables": [
+   "con",
+   "fi",
+   "gu",
+   "ra",
+   "tion"
+  ],
+  "tones": [
+   3,
+   5,
+   2,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The robot has a new configuration.",
+    "zh": "机器人有了新配置。",
+    "g": 1,
+    "cz": [
+     [
+      "机器人",
+      1
+     ],
+     [
+      "配置",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad changed the configuration of my toy train track.",
+    "zh": "爸爸改了我的玩具火车轨道的配置。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "玩具火车",
+      7
+     ],
+     [
+      "轨道",
+      8
+     ],
+     [
+      "配置",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We tried a new configuration of blocks, and the tower did not fall.",
+    "zh": "我们试了积木的新配置，塔就没有倒。",
+    "g": 3,
+    "cz": [
+     [
+      "积木",
+      6
+     ],
+     [
+      "配置",
+      4
+     ],
+     [
+      "塔",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "confirmation",
+  "zh": "确认",
+  "syllables": [
+   "con",
+   "fir",
+   "ma",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I got a confirmation email.",
+    "zh": "我收到了确认邮件。",
+    "g": 1,
+    "cz": [
+     [
+      "收到",
+      1
+     ],
+     [
+      "确认",
+      3
+     ],
+     [
+      "邮件",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom asked for a confirmation of our train tickets.",
+    "zh": "妈妈要求确认我们的火车票。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "确认",
+      4
+     ],
+     [
+      "火车票",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The worker needed a confirmation of our height before the roller coaster ride.",
+    "zh": "在坐过山车之前，工作人员需要确认我们的身高。",
+    "g": 3,
+    "cz": [
+     [
+      "过山车",
+      11
+     ],
+     [
+      "工作人员",
+      1
+     ],
+     [
+      "确认",
+      4
+     ],
+     [
+      "身高",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "conform",
+  "zh": "符合",
+  "syllables": [
+   "con",
+   "form"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Helmets must conform to the rule.",
+    "zh": "头盔必须符合规则。",
+    "g": 1,
+    "cz": [
+     [
+      "头盔",
+      0
+     ],
+     [
+      "必须",
+      1
+     ],
+     [
+      "符合",
+      2
+     ],
+     [
+      "规则",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "All new houses must conform to the city plan.",
+    "zh": "所有新房子都必须符合城市规划。",
+    "g": 2,
+    "cz": [
+     [
+      "新房子",
+      2
+     ],
+     [
+      "必须",
+      3
+     ],
+     [
+      "符合",
+      4
+     ],
+     [
+      "城市",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Every player must conform to the team rules or sit out the game.",
+    "zh": "每个球员都必须符合队规，否则这场比赛就要坐冷板凳。",
+    "g": 3,
+    "cz": [
+     [
+      "球员",
+      1
+     ],
+     [
+      "必须",
+      2
+     ],
+     [
+      "符合",
+      3
+     ],
+     [
+      "队规",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "conformity",
+  "zh": "一致",
+  "syllables": [
+   "con",
+   "form",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Check your work for conformity.",
+    "zh": "检查你的作业是否一致。",
+    "g": 1,
+    "cz": [
+     [
+      "检查",
+      0
+     ],
+     [
+      "作业",
+      2
+     ],
+     [
+      "一致",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The copy shows great conformity with the original picture.",
+    "zh": "这幅临摹与原图非常一致。",
+    "g": 2,
+    "cz": [
+     [
+      "临摹",
+      1
+     ],
+     [
+      "原图",
+      8
+     ],
+     [
+      "一致",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher checked each drawing for conformity with the example on the big whiteboard.",
+    "zh": "老师检查每幅画是否与白板上的例子一致。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "画",
+      4
+     ],
+     [
+      "白板",
+      13
+     ],
+     [
+      "例子",
+      9
+     ],
+     [
+      "一致",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "confront",
+  "zh": "面对",
+  "syllables": [
+   "con",
+   "front"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Brave Tim will confront his fear.",
+    "zh": "勇敢的蒂姆会面对恐惧。",
+    "g": 1,
+    "cz": [
+     [
+      "勇敢",
+      0
+     ],
+     [
+      "蒂姆",
+      1
+     ],
+     [
+      "面对",
+      3
+     ],
+     [
+      "恐惧",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The small mouse had to confront a big cat.",
+    "zh": "小老鼠不得不面对一只大猫。",
+    "g": 2,
+    "cz": [
+     [
+      "老鼠",
+      2
+     ],
+     [
+      "面对",
+      5
+     ],
+     [
+      "猫",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the young knight must confront a dragon to save the village.",
+    "zh": "故事里，年轻的骑士必须面对一条巨龙来拯救村庄。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "骑士",
+      5
+     ],
+     [
+      "面对",
+      7
+     ],
+     [
+      "巨龙",
+      9
+     ],
+     [
+      "村庄",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "confrontation",
+  "zh": "对抗",
+  "syllables": [
+   "con",
+   "fron",
+   "ta",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The two goats had a confrontation.",
+    "zh": "两只山羊发生了对抗。",
+    "g": 1,
+    "cz": [
+     [
+      "山羊",
+      2
+     ],
+     [
+      "对抗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The referee stopped the confrontation before anyone got hurt.",
+    "zh": "裁判在有人受伤之前制止了对抗。",
+    "g": 2,
+    "cz": [
+     [
+      "裁判",
+      1
+     ],
+     [
+      "受伤",
+      8
+     ],
+     [
+      "对抗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The two robots bumped into each other, and the confrontation made kids laugh.",
+    "zh": "两个机器人撞在一起，这场对抗逗得孩子们大笑。",
+    "g": 3,
+    "cz": [
+     [
+      "机器人",
+      2
+     ],
+     [
+      "对抗",
+      9
+     ],
+     [
+      "孩子们",
+      11
+     ],
+     [
+      "大笑",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "congest",
+  "zh": "堵塞",
+  "syllables": [
+   "con",
+   "gest"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Too many cars congest the road.",
+    "zh": "太多汽车堵塞了道路。",
+    "g": 1,
+    "cz": [
+     [
+      "汽车",
+      2
+     ],
+     [
+      "堵塞",
+      3
+     ],
+     [
+      "道路",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Leaves can congest the drain after a rainy day.",
+    "zh": "雨天过后，落叶会堵塞下水道。",
+    "g": 2,
+    "cz": [
+     [
+      "雨天",
+      8
+     ],
+     [
+      "落叶",
+      0
+     ],
+     [
+      "堵塞",
+      2
+     ],
+     [
+      "下水道",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "When everyone leaves school together, the bikes congest the small gate.",
+    "zh": "大家一起放学时，自行车会堵塞小门。",
+    "g": 3,
+    "cz": [
+     [
+      "放学",
+      2
+     ],
+     [
+      "自行车",
+      6
+     ],
+     [
+      "堵塞",
+      7
+     ],
+     [
+      "小门",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "conqueror",
+  "zh": "征服者",
+  "syllables": [
+   "con",
+   "quer",
+   "or"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The story tells about a conqueror.",
+    "zh": "这个故事讲一位征服者。",
+    "g": 1,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "征服者",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the game, the conqueror wins every battle.",
+    "zh": "在游戏里，征服者赢了每一场战斗。",
+    "g": 2,
+    "cz": [
+     [
+      "游戏",
+      2
+     ],
+     [
+      "征服者",
+      4
+     ],
+     [
+      "战斗",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, a famous conqueror built a great wall to keep his land safe.",
+    "zh": "很久以前，一位著名的征服者修建了长城来保护他的土地。",
+    "g": 3,
+    "cz": [
+     [
+      "征服者",
+      4
+     ],
+     [
+      "长城",
+      8
+     ],
+     [
+      "土地",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

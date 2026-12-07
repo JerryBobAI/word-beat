@@ -1,0 +1,2287 @@
+[
+ {
+  "word": "supervise",
+  "zh": "监督",
+  "syllables": [
+   "su",
+   "per",
+   "vise"
+  ],
+  "tones": [
+   2,
+   2,
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The teacher supervised our class.",
+    "zh": "老师监督了我们班。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "监督",
+      2
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "班",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom supervised the kids while they painted.",
+    "zh": "孩子们画画时，妈妈监督着他们。",
+    "g": 2,
+    "cz": [
+     [
+      "画画",
+      6
+     ],
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "监督",
+      1
+     ],
+     [
+      "他们",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The coach supervised every training session and wrote notes about each player's progress.",
+    "zh": "教练监督每次训练课，并记录每位学员的进步。",
+    "g": 3,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "监督",
+      2
+     ],
+     [
+      "训练",
+      4
+     ],
+     [
+      "记录",
+      7
+     ],
+     [
+      "学员",
+      11
+     ],
+     [
+      "进步",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "supervision",
+  "zh": "监管",
+  "syllables": [
+   "su",
+   "per",
+   "vi",
+   "sion"
+  ],
+  "tones": [
+   2,
+   2,
+   3,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The baby needs supervision.",
+    "zh": "宝宝需要监管。",
+    "g": 1,
+    "cz": [
+     [
+      "宝宝",
+      1
+     ],
+     [
+      "需要",
+      2
+     ],
+     [
+      "监管",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Young children should not swim without adult supervision.",
+    "zh": "小孩子游泳时不应缺少大人的监管。",
+    "g": 2,
+    "cz": [
+     [
+      "小孩子",
+      1
+     ],
+     [
+      "游泳",
+      4
+     ],
+     [
+      "大人",
+      6
+     ],
+     [
+      "监管",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The museum asks school groups to tour the halls with adult supervision.",
+    "zh": "博物馆要求学生团体在成人监督下参观展厅。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "学生",
+      3
+     ],
+     [
+      "成人",
+      10
+     ],
+     [
+      "监督",
+      11
+     ],
+     [
+      "展厅",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "supplementary",
+  "zh": "补充的",
+  "syllables": [
+   "sup",
+   "ple",
+   "men",
+   "ta",
+   "ry"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   1,
+   2
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "This is a supplementary book.",
+    "zh": "这是一本补充的书。",
+    "g": 1,
+    "cz": [
+     [
+      "这是",
+      0
+     ],
+     [
+      "补充的",
+      3
+     ],
+     [
+      "书",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The school offers supplementary workbooks for extra practice.",
+    "zh": "学校提供补充练习册，用于课后加练。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "提供",
+      2
+     ],
+     [
+      "补充",
+      3
+     ],
+     [
+      "练习册",
+      4
+     ],
+     [
+      "课后",
+      6
+     ],
+     [
+      "加练",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Students who want deeper knowledge can borrow supplementary reading materials from the library.",
+    "zh": "想学得更深的学生可以从图书馆借阅补充阅读材料。",
+    "g": 3,
+    "cz": [
+     [
+      "学生",
+      0
+     ],
+     [
+      "图书馆",
+      12
+     ],
+     [
+      "补充",
+      7
+     ],
+     [
+      "阅读",
+      8
+     ],
+     [
+      "材料",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "suppress",
+  "zh": "压制",
+  "syllables": [
+   "sup",
+   "press"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "I suppressed my laugh.",
+    "zh": "我压制住笑声。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "压制",
+      1
+     ],
+     [
+      "笑声",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The government tried to suppress the news report quickly.",
+    "zh": "政府试图迅速压制这则新闻报道。",
+    "g": 2,
+    "cz": [
+     [
+      "政府",
+      1
+     ],
+     [
+      "试图",
+      2
+     ],
+     [
+      "压制",
+      4
+     ],
+     [
+      "新闻",
+      6
+     ],
+     [
+      "报道",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Doctors gave him medicine to suppress the cough so he could sleep well.",
+    "zh": "医生给他吃药来压制咳嗽，让他睡个好觉。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "药",
+      3
+     ],
+     [
+      "压制",
+      5
+     ],
+     [
+      "咳嗽",
+      7
+     ],
+     [
+      "睡",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surge",
+  "zh": "激增",
+  "syllables": [
+   "surge"
+  ],
+  "tones": [
+   3
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The power surge broke the lamp.",
+    "zh": "电流激增烧坏了台灯。",
+    "g": 1,
+    "cz": [
+     [
+      "电流",
+      1
+     ],
+     [
+      "激增",
+      2
+     ],
+     [
+      "烧坏",
+      3
+     ],
+     [
+      "台灯",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "There was a sudden surge in sales last month.",
+    "zh": "上个月销量突然激增。",
+    "g": 2,
+    "cz": [
+     [
+      "上个月",
+      8
+     ],
+     [
+      "销量",
+      6
+     ],
+     [
+      "突然",
+      3
+     ],
+     [
+      "激增",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Engineers installed a new device to protect computers from sudden power surge during storms.",
+    "zh": "工程师安装了新装置，在暴风雨期间保护电脑免受电涌。",
+    "g": 3,
+    "cz": [
+     [
+      "工程师",
+      0
+     ],
+     [
+      "新",
+      3
+     ],
+     [
+      "装置",
+      4
+     ],
+     [
+      "保护",
+      6
+     ],
+     [
+      "电脑",
+      7
+     ],
+     [
+      "电涌",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surpass",
+  "zh": "超越",
+  "syllables": [
+   "sur",
+   "pass"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "She surpassed her old score.",
+    "zh": "她超越了自己的旧分数。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "超越",
+      1
+     ],
+     [
+      "旧",
+      3
+     ],
+     [
+      "分数",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This year the team surpassed last season's win total.",
+    "zh": "今年球队超越了上赛季的胜场总数。",
+    "g": 2,
+    "cz": [
+     [
+      "今年",
+      0
+     ],
+     [
+      "球队",
+      3
+     ],
+     [
+      "超越",
+      4
+     ],
+     [
+      "上赛季",
+      6
+     ],
+     [
+      "胜场",
+      7
+     ],
+     [
+      "总数",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After months of practice, the young pianist surpassed her teacher's expectations at the concert.",
+    "zh": "经过几个月的练习，年轻钢琴家的表现超越了老师的期望。",
+    "g": 3,
+    "cz": [
+     [
+      "练习",
+      3
+     ],
+     [
+      "年轻",
+      5
+     ],
+     [
+      "钢琴家",
+      6
+     ],
+     [
+      "超越",
+      7
+     ],
+     [
+      "老师",
+      9
+     ],
+     [
+      "期望",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "susceptible",
+  "zh": "易受影响的",
+  "syllables": [
+   "sus",
+   "cep",
+   "ti",
+   "ble"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   4
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Young plants are susceptible.",
+    "zh": "幼苗很容易受影响。",
+    "g": 1,
+    "cz": [
+     [
+      "幼苗",
+      0
+     ],
+     [
+      "容易",
+      2
+     ],
+     [
+      "受影响",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Tired people are more susceptible to colds in winter.",
+    "zh": "疲惫的人在冬天更容易受感染而感冒。",
+    "g": 2,
+    "cz": [
+     [
+      "疲惫",
+      0
+     ],
+     [
+      "人",
+      1
+     ],
+     [
+      "冬天",
+      8
+     ],
+     [
+      "易受感染",
+      4
+     ],
+     [
+      "感冒",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Doctors say children with weak bodies are susceptible to many illnesses in cold winters.",
+    "zh": "医生说，体质弱的孩子在寒冷冬天易受疾病影响。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "孩子",
+      2
+     ],
+     [
+      "寒冷",
+      12
+     ],
+     [
+      "冬天",
+      13
+     ],
+     [
+      "易受疾病影响",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sweeten",
+  "zh": "加糖",
+  "syllables": [
+   "sweet",
+   "en"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Mom will sweeten the tea.",
+    "zh": "妈妈要给茶加糖。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "茶",
+      4
+     ],
+     [
+      "加糖",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandma likes to sweeten her lemonade with sugar.",
+    "zh": "奶奶喜欢给柠檬水加糖。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "柠檬水",
+      5
+     ],
+     [
+      "加糖",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The cook added sugar to sweeten the sauce before serving dinner to the guests.",
+    "zh": "开饭前，厨师加糖让酱汁变甜，用来招待客人。",
+    "g": 3,
+    "cz": [
+     [
+      "开饭",
+      10
+     ],
+     [
+      "厨师",
+      1
+     ],
+     [
+      "加糖",
+      5
+     ],
+     [
+      "酱汁",
+      7
+     ],
+     [
+      "招待",
+      9
+     ],
+     [
+      "客人",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sweetness",
+  "zh": "甜味",
+  "syllables": [
+   "sweet",
+   "ness"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "I love the sweetness of fruit.",
+    "zh": "我喜欢水果的甜味。",
+    "g": 1,
+    "cz": [
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "水果",
+      5
+     ],
+     [
+      "甜味",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Bees make honey full of natural sweetness.",
+    "zh": "蜜蜂酿的蜜充满天然甜味。",
+    "g": 2,
+    "cz": [
+     [
+      "蜜蜂",
+      0
+     ],
+     [
+      "蜜",
+      2
+     ],
+     [
+      "充满",
+      3
+     ],
+     [
+      "天然",
+      5
+     ],
+     [
+      "甜味",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our baker chose ripe bananas because their natural sweetness means less sugar in cakes.",
+    "zh": "面包师选熟香蕉，因为香蕉的天然甜味能让蛋糕少放糖。",
+    "g": 3,
+    "cz": [
+     [
+      "面包师",
+      1
+     ],
+     [
+      "熟香蕉",
+      4
+     ],
+     [
+      "天然甜味",
+      8
+     ],
+     [
+      "蛋糕",
+      13
+     ],
+     [
+      "糖",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "symmetrical",
+  "zh": "对称的",
+  "syllables": [
+   "sym",
+   "met",
+   "ri",
+   "cal"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   2
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The butterfly looks symmetrical.",
+    "zh": "这只蝴蝶看起来是对称的。",
+    "g": 1,
+    "cz": [
+     [
+      "蝴蝶",
+      1
+     ],
+     [
+      "看起来",
+      2
+     ],
+     [
+      "对称的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The paper snowflake shows a perfectly symmetrical shape.",
+    "zh": "这张纸雪花呈现出完全对称的形状。",
+    "g": 2,
+    "cz": [
+     [
+      "纸雪花",
+      2
+     ],
+     [
+      "完全",
+      5
+     ],
+     [
+      "对称的",
+      6
+     ],
+     [
+      "形状",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The old temple has a symmetrical design, so its two towers match exactly.",
+    "zh": "这座古庙是对称设计，所以两座塔完全一样。",
+    "g": 3,
+    "cz": [
+     [
+      "古庙",
+      2
+     ],
+     [
+      "对称设计",
+      5
+     ],
+     [
+      "两座塔",
+      10
+     ],
+     [
+      "一样",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "symmetry",
+  "zh": "对称",
+  "syllables": [
+   "sym",
+   "me",
+   "try"
+  ],
+  "tones": [
+   3,
+   4,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Check the symmetry of this leaf.",
+    "zh": "看看这片叶子的对称。",
+    "g": 1,
+    "cz": [
+     [
+      "看看",
+      0
+     ],
+     [
+      "这片",
+      4
+     ],
+     [
+      "叶子",
+      5
+     ],
+     [
+      "对称",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The butterfly's wings show perfect symmetry on both sides.",
+    "zh": "蝴蝶翅膀两侧展现出完美的对称。",
+    "g": 2,
+    "cz": [
+     [
+      "蝴蝶翅膀",
+      1
+     ],
+     [
+      "两侧",
+      8
+     ],
+     [
+      "完美",
+      4
+     ],
+     [
+      "对称",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Artists often use symmetry in pictures because a balanced design makes people feel calm.",
+    "zh": "艺术家常在画中使用对称，因为平衡的设计让人平静。",
+    "g": 3,
+    "cz": [
+     [
+      "艺术家",
+      0
+     ],
+     [
+      "画",
+      5
+     ],
+     [
+      "对称",
+      3
+     ],
+     [
+      "平衡的",
+      8
+     ],
+     [
+      "设计",
+      9
+     ],
+     [
+      "平静",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "symposium",
+  "zh": "研讨会",
+  "syllables": [
+   "sym",
+   "po",
+   "si",
+   "um"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Dad spoke at a symposium.",
+    "zh": "爸爸在一个研讨会上发言。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "研讨会",
+      4
+     ],
+     [
+      "发言",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The science symposium welcomed two hundred visitors this year.",
+    "zh": "今年的科学研讨会迎来两百名访客。",
+    "g": 2,
+    "cz": [
+     [
+      "今年",
+      8
+     ],
+     [
+      "科学",
+      1
+     ],
+     [
+      "研讨会",
+      2
+     ],
+     [
+      "两百",
+      5
+     ],
+     [
+      "访客",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "At an international medicine symposium, doctors from many countries shared research about children's health.",
+    "zh": "在国际医学研讨会上，多国医生分享了关于儿童健康的研究。",
+    "g": 3,
+    "cz": [
+     [
+      "国际",
+      2
+     ],
+     [
+      "医学",
+      3
+     ],
+     [
+      "研讨会",
+      4
+     ],
+     [
+      "医生",
+      5
+     ],
+     [
+      "儿童",
+      12
+     ],
+     [
+      "健康",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "synthesis",
+  "zh": "合成",
+  "syllables": [
+   "syn",
+   "the",
+   "sis"
+  ],
+  "tones": [
+   3,
+   4,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The class studied chemical synthesis.",
+    "zh": "全班学习了化学合成。",
+    "g": 1,
+    "cz": [
+     [
+      "全班",
+      1
+     ],
+     [
+      "学习",
+      2
+     ],
+     [
+      "化学",
+      3
+     ],
+     [
+      "合成",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Plants use sunlight for the synthesis of sugar.",
+    "zh": "植物利用阳光合成糖分。",
+    "g": 2,
+    "cz": [
+     [
+      "植物",
+      0
+     ],
+     [
+      "阳光",
+      2
+     ],
+     [
+      "合成",
+      5
+     ],
+     [
+      "糖分",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "We learned that the synthesis of water happens when hydrogen and oxygen join together.",
+    "zh": "我们学到，水的合成发生在氢和氧结合在一起的时候。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "学到",
+      1
+     ],
+     [
+      "水",
+      6
+     ],
+     [
+      "合成",
+      4
+     ],
+     [
+      "氢",
+      9
+     ],
+     [
+      "氧",
+      11
+     ],
+     [
+      "结合",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "synthesize",
+  "zh": "合成",
+  "syllables": [
+   "syn",
+   "the",
+   "size"
+  ],
+  "tones": [
+   3,
+   4,
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Plants synthesize food from light.",
+    "zh": "植物用光合成养分。",
+    "g": 1,
+    "cz": [
+     [
+      "植物",
+      0
+     ],
+     [
+      "光",
+      4
+     ],
+     [
+      "合成",
+      1
+     ],
+     [
+      "养分",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The factory can synthesize this medicine in large amounts.",
+    "zh": "这家工厂能大量合成这种药物。",
+    "g": 2,
+    "cz": [
+     [
+      "工厂",
+      1
+     ],
+     [
+      "大量",
+      8
+     ],
+     [
+      "合成",
+      3
+     ],
+     [
+      "药物",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Scientists now know how to synthesize materials lighter than metal but stronger than steel.",
+    "zh": "科学家已知道如何合成比金属轻却比钢更结实的材料。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "合成",
+      5
+     ],
+     [
+      "金属",
+      9
+     ],
+     [
+      "钢",
+      13
+     ],
+     [
+      "材料",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "systematically",
+  "zh": "系统地",
+  "syllables": [
+   "sys",
+   "tem",
+   "at",
+   "i",
+   "cal",
+   "ly"
+  ],
+  "tones": [
+   2,
+   3,
+   4,
+   1,
+   2,
+   2
+  ],
+  "pos": "adv",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "He cleaned the room systematically.",
+    "zh": "他系统地打扫房间。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "系统地",
+      4
+     ],
+     [
+      "打扫",
+      1
+     ],
+     [
+      "房间",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The librarian systematically sorts every new book by subject.",
+    "zh": "图书管理员系统地按主题给每本新书分类。",
+    "g": 2,
+    "cz": [
+     [
+      "图书管理员",
+      1
+     ],
+     [
+      "系统地",
+      2
+     ],
+     [
+      "主题",
+      8
+     ],
+     [
+      "新书",
+      6
+     ],
+     [
+      "分类",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The scientist systematically recorded the temperature every hour to keep her final report accurate.",
+    "zh": "科学家系统地每小时记录温度，让最终报告准确无误。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "系统地",
+      2
+     ],
+     [
+      "温度",
+      5
+     ],
+     [
+      "报告",
+      12
+     ],
+     [
+      "准确",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tabulate",
+  "zh": "制表",
+  "syllables": [
+   "tab",
+   "u",
+   "late"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Please tabulate these numbers.",
+    "zh": "请把这些数字制表。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "这些",
+      2
+     ],
+     [
+      "数字",
+      3
+     ],
+     [
+      "制表",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The class will tabulate all the survey answers today.",
+    "zh": "今天全班要把所有调查答案制成表格。",
+    "g": 2,
+    "cz": [
+     [
+      "今天",
+      8
+     ],
+     [
+      "全班",
+      1
+     ],
+     [
+      "调查",
+      6
+     ],
+     [
+      "答案",
+      7
+     ],
+     [
+      "制成表格",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "After the experiment, the students tabulated hundreds of results and compared them carefully.",
+    "zh": "实验结束后，学生们把数百个结果制成了表格，并仔细比较。",
+    "g": 3,
+    "cz": [
+     [
+      "实验",
+      2
+     ],
+     [
+      "学生们",
+      4
+     ],
+     [
+      "制成了表格",
+      5
+     ],
+     [
+      "比较",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tack",
+  "zh": "图钉",
+  "syllables": [
+   "tack"
+  ],
+  "tones": [
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "One tack holds my poster.",
+    "zh": "一颗图钉固定住我的海报。",
+    "g": 1,
+    "cz": [
+     [
+      "一颗",
+      0
+     ],
+     [
+      "图钉",
+      1
+     ],
+     [
+      "固定住",
+      2
+     ],
+     [
+      "海报",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She pushed the tack into the board carefully.",
+    "zh": "她小心地把图钉按进软木板。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "小心地",
+      7
+     ],
+     [
+      "图钉",
+      3
+     ],
+     [
+      "按进",
+      1
+     ],
+     [
+      "软木板",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The teacher fixed the loose map with two brass tacks so it stays flat.",
+    "zh": "老师用两颗黄铜图钉固定松掉的地图，让它保持平整。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "两颗",
+      7
+     ],
+     [
+      "黄铜图钉",
+      9
+     ],
+     [
+      "地图",
+      5
+     ],
+     [
+      "平整",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tackle",
+  "zh": "处理",
+  "syllables": [
+   "tack",
+   "le"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "I can tackle this problem.",
+    "zh": "我能处理这个问题。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "能",
+      1
+     ],
+     [
+      "处理",
+      2
+     ],
+     [
+      "问题",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The whole family tackled the messy garage on Saturday.",
+    "zh": "周六全家一起处理了乱糟糟的车库。",
+    "g": 2,
+    "cz": [
+     [
+      "周六",
+      8
+     ],
+     [
+      "全家",
+      2
+     ],
+     [
+      "处理",
+      3
+     ],
+     [
+      "车库",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our school started a club to tackle the trash problem in the playground.",
+    "zh": "我们学校成立了一个社团，来处理操场的垃圾问题。",
+    "g": 3,
+    "cz": [
+     [
+      "我们学校",
+      1
+     ],
+     [
+      "社团",
+      4
+     ],
+     [
+      "处理",
+      6
+     ],
+     [
+      "操场",
+      12
+     ],
+     [
+      "垃圾",
+      8
+     ],
+     [
+      "问题",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tact",
+  "zh": "得体",
+  "syllables": [
+   "tact"
+  ],
+  "tones": [
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "She answered with tact.",
+    "zh": "她回答得很得体。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "回答",
+      1
+     ],
+     [
+      "得体",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A good doctor speaks to sick children with tact.",
+    "zh": "好医生对生病的孩子说话很得体。",
+    "g": 2,
+    "cz": [
+     [
+      "好",
+      1
+     ],
+     [
+      "医生",
+      2
+     ],
+     [
+      "孩子",
+      6
+     ],
+     [
+      "得体",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The manager used tact when telling the new worker about his mistake.",
+    "zh": "经理很得体地向新员工指出了他的错误。",
+    "g": 3,
+    "cz": [
+     [
+      "经理",
+      1
+     ],
+     [
+      "得体地",
+      3
+     ],
+     [
+      "新员工",
+      8
+     ],
+     [
+      "错误",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tactics",
+  "zh": "战术",
+  "syllables": [
+   "tac",
+   "tics"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Our team learned new tactics.",
+    "zh": "我们队学习了新战术。",
+    "g": 1,
+    "cz": [
+     [
+      "我们队",
+      0
+     ],
+     [
+      "学习",
+      2
+     ],
+     [
+      "新",
+      3
+     ],
+     [
+      "战术",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The chess player tried clever tactics to win quickly.",
+    "zh": "棋手用巧妙的战术快速取胜。",
+    "g": 2,
+    "cz": [
+     [
+      "棋手",
+      2
+     ],
+     [
+      "巧妙",
+      4
+     ],
+     [
+      "战术",
+      5
+     ],
+     [
+      "快速",
+      8
+     ],
+     [
+      "取胜",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The coach changed his team's tactics at halftime, and the players scored two goals.",
+    "zh": "教练中场时改变了球队战术，队员们随后进了两球。",
+    "g": 3,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "中场",
+      7
+     ],
+     [
+      "改变",
+      2
+     ],
+     [
+      "战术",
+      5
+     ],
+     [
+      "队员",
+      10
+     ],
+     [
+      "两球",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tangle",
+  "zh": "缠结",
+  "syllables": [
+   "tan",
+   "gle"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "My headphones are in a tangle.",
+    "zh": "我的耳机线缠成一团。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "耳机",
+      1
+     ],
+     [
+      "缠成一团",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The puppy tangled the yarn while playing with it.",
+    "zh": "小狗玩耍时把毛线缠结成一团。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "玩耍",
+      6
+     ],
+     [
+      "毛线",
+      4
+     ],
+     [
+      "缠结",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom untangled all the cables and tied them so they would not tangle again.",
+    "zh": "妈妈把所有电线解开缠结并捆好，这样它们就不会再缠在一起。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "电线",
+      4
+     ],
+     [
+      "解开缠结",
+      1
+     ],
+     [
+      "捆好",
+      6
+     ],
+     [
+      "缠",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "taper",
+  "zh": "逐渐变细",
+  "syllables": [
+   "ta",
+   "per"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The candle tapers at the top.",
+    "zh": "蜡烛顶部逐渐变细。",
+    "g": 1,
+    "cz": [
+     [
+      "蜡烛",
+      1
+     ],
+     [
+      "顶部",
+      5
+     ],
+     [
+      "逐渐变细",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The wooden leg tapers toward the bottom end.",
+    "zh": "木桌腿往底端逐渐变细。",
+    "g": 2,
+    "cz": [
+     [
+      "木桌腿",
+      2
+     ],
+     [
+      "底端",
+      7
+     ],
+     [
+      "逐渐变细",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The pencil tapered from years of writing until only a short piece was left.",
+    "zh": "这支铅笔因多年写字逐渐变细，最后只剩短短一截。",
+    "g": 3,
+    "cz": [
+     [
+      "铅笔",
+      1
+     ],
+     [
+      "写字",
+      6
+     ],
+     [
+      "逐渐变细",
+      2
+     ],
+     [
+      "一截",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tar",
+  "zh": "沥青",
+  "syllables": [
+   "tar"
+  ],
+  "tones": [
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Black tar covers the road.",
+    "zh": "黑色的沥青盖住路面。",
+    "g": 1,
+    "cz": [
+     [
+      "黑色",
+      0
+     ],
+     [
+      "沥青",
+      1
+     ],
+     [
+      "盖住",
+      2
+     ],
+     [
+      "路面",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Workers spread hot tar on the old road.",
+    "zh": "工人在旧路上铺热沥青。",
+    "g": 2,
+    "cz": [
+     [
+      "工人",
+      0
+     ],
+     [
+      "旧路",
+      7
+     ],
+     [
+      "铺",
+      1
+     ],
+     [
+      "热沥青",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In summer the tar on the new road smells strong and sticks to shoes.",
+    "zh": "夏天，新路上的沥青气味很重，还会粘鞋。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天",
+      1
+     ],
+     [
+      "新路",
+      7
+     ],
+     [
+      "沥青",
+      3
+     ],
+     [
+      "气味",
+      8
+     ],
+     [
+      "粘",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tariff",
+  "zh": "关税",
+  "syllables": [
+   "tar",
+   "iff"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The country raised its tariff.",
+    "zh": "这个国家提高了关税。",
+    "g": 1,
+    "cz": [
+     [
+      "国家",
+      1
+     ],
+     [
+      "提高",
+      2
+     ],
+     [
+      "关税",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A new tariff makes imported toys cost more money.",
+    "zh": "新关税让进口玩具更贵。",
+    "g": 2,
+    "cz": [
+     [
+      "新关税",
+      2
+     ],
+     [
+      "进口",
+      4
+     ],
+     [
+      "玩具",
+      5
+     ],
+     [
+      "更贵",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The government added a tariff to foreign cars so local factories could sell more.",
+    "zh": "政府对外国汽车加征关税，好让本地工厂多卖一些。",
+    "g": 3,
+    "cz": [
+     [
+      "政府",
+      1
+     ],
+     [
+      "外国",
+      6
+     ],
+     [
+      "汽车",
+      7
+     ],
+     [
+      "加征关税",
+      4
+     ],
+     [
+      "本地",
+      9
+     ],
+     [
+      "工厂",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "telex",
+  "zh": "电传",
+  "syllables": [
+   "te",
+   "lex"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Grandpa once sent a telex.",
+    "zh": "爷爷从前发过电传。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "从前",
+      1
+     ],
+     [
+      "发过",
+      2
+     ],
+     [
+      "电传",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Offices used the telex to send messages very fast.",
+    "zh": "办公室用电传快速发送讯息。",
+    "g": 2,
+    "cz": [
+     [
+      "办公室",
+      0
+     ],
+     [
+      "电传",
+      3
+     ],
+     [
+      "快速",
+      8
+     ],
+     [
+      "发送",
+      5
+     ],
+     [
+      "讯息",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Before email existed, offices used the telex machine to send typed messages far away.",
+    "zh": "在电子邮件出现之前，办公室用电传机把打好的讯息发到远方。",
+    "g": 3,
+    "cz": [
+     [
+      "电子邮件",
+      1
+     ],
+     [
+      "出现之前",
+      2
+     ],
+     [
+      "办公室",
+      3
+     ],
+     [
+      "电传机",
+      6
+     ],
+     [
+      "讯息",
+      11
+     ],
+     [
+      "远方",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

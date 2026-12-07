@@ -1,0 +1,1937 @@
+[
+  {
+    "word": "polarity",
+    "zh": "极性",
+    "syllables": [
+      "po",
+      "lar",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This battery shows clear polarity.",
+        "zh": "这块电池显示出明显的极性。",
+        "g": 1,
+        "cz": [
+          [
+            "电池",
+            1
+          ],
+          [
+            "极性",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The polarity of a magnet never changes.",
+        "zh": "磁铁的极性永远不会改变。",
+        "g": 2,
+        "cz": [
+          [
+            "磁铁",
+            4
+          ],
+          [
+            "极性",
+            1
+          ],
+          [
+            "改变",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Scientists studied the polarity of each crystal under a powerful microscope last week.",
+        "zh": "上周，科学家在强力显微镜下研究了每种晶体的极性。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "显微镜",
+            10
+          ],
+          [
+            "晶体",
+            6
+          ],
+          [
+            "极性",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "polymer",
+    "zh": "聚合物",
+    "syllables": [
+      "po",
+      "ly",
+      "mer"
+    ],
+    "tones": [
+      1,
+      3,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Plastic is a common polymer.",
+        "zh": "塑料是一种常见的聚合物。",
+        "g": 1,
+        "cz": [
+          [
+            "塑料",
+            0
+          ],
+          [
+            "聚合物",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "This new polymer stays strong after heating.",
+        "zh": "这种新聚合物受热后依然保持坚固。",
+        "g": 2,
+        "cz": [
+          [
+            "聚合物",
+            2
+          ],
+          [
+            "坚固",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The company invented a polymer that bends easily and never cracks in cold weather.",
+        "zh": "这家公司发明了一种聚合物，它容易弯曲，在寒冷天气里也从不开裂。",
+        "g": 3,
+        "cz": [
+          [
+            "公司",
+            1
+          ],
+          [
+            "聚合物",
+            4
+          ],
+          [
+            "弯曲",
+            6
+          ],
+          [
+            "开裂",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ponder",
+    "zh": "沉思",
+    "syllables": [
+      "pon",
+      "der"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "I ponder the big question.",
+        "zh": "我思索着这个大问题。",
+        "g": 1,
+        "cz": [
+          [
+            "思索",
+            1
+          ],
+          [
+            "问题",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "She sat quietly, pondering her next move.",
+        "zh": "她安静地坐着，思考着下一步该怎么走。",
+        "g": 2,
+        "cz": [
+          [
+            "安静",
+            2
+          ],
+          [
+            "思考",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Before making his final decision, the manager pondered over every detail of the report.",
+        "zh": "在做最终决定之前，经理对报告的每个细节都细细思量。",
+        "g": 3,
+        "cz": [
+          [
+            "决定",
+            4
+          ],
+          [
+            "经理",
+            6
+          ],
+          [
+            "细节",
+            10
+          ],
+          [
+            "思量",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "pope",
+    "zh": "教皇",
+    "syllables": [
+      "pope"
+    ],
+    "tones": [
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The pope lives in Rome.",
+        "zh": "教皇住在罗马。",
+        "g": 1,
+        "cz": [
+          [
+            "教皇",
+            1
+          ],
+          [
+            "罗马",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "In 2013, a new pope was chosen.",
+        "zh": "2013年，一位新教皇被选出。",
+        "g": 2,
+        "cz": [
+          [
+            "教皇",
+            4
+          ],
+          [
+            "选出",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Thousands of visitors gathered in the square to hear the pope speak each Sunday.",
+        "zh": "成千上万的游客聚集在广场上，聆听教皇每周日的讲话。",
+        "g": 3,
+        "cz": [
+          [
+            "游客",
+            2
+          ],
+          [
+            "广场",
+            6
+          ],
+          [
+            "教皇",
+            10
+          ],
+          [
+            "讲话",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "popularity",
+    "zh": "人气",
+    "syllables": [
+      "pop",
+      "u",
+      "lar",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      1,
+      2,
+      3,
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The song won great popularity.",
+        "zh": "这首歌大受欢迎。",
+        "g": 1,
+        "cz": [
+          [
+            "歌",
+            1
+          ],
+          [
+            "受欢迎",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Its popularity grew quickly among young readers.",
+        "zh": "它在年轻读者中人气迅速上升。",
+        "g": 2,
+        "cz": [
+          [
+            "读者",
+            6
+          ],
+          [
+            "人气",
+            1
+          ],
+          [
+            "上升",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The cafe's popularity soared after a famous singer posted photos of her visit online.",
+        "zh": "一位著名歌手在网上晒出她的到访照片后，这家咖啡馆人气暴涨。",
+        "g": 3,
+        "cz": [
+          [
+            "歌手",
+            7
+          ],
+          [
+            "照片",
+            9
+          ],
+          [
+            "人气",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "porcelain",
+    "zh": "瓷器",
+    "syllables": [
+      "por",
+      "ce",
+      "lain"
+    ],
+    "tones": [
+      1,
+      2,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This bowl is fine porcelain.",
+        "zh": "这只碗是精美的瓷器。",
+        "g": 1,
+        "cz": [
+          [
+            "碗",
+            1
+          ],
+          [
+            "瓷器",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Grandma keeps her porcelain on the top shelf.",
+        "zh": "奶奶把她的瓷器放在最上层的架子上。",
+        "g": 2,
+        "cz": [
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "瓷器",
+            3
+          ],
+          [
+            "架子",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Ancient Chinese porcelain traveled along trade routes to Europe, where kings collected it eagerly.",
+        "zh": "中国古代瓷器沿贸易路线运往欧洲，国王们热衷收藏。",
+        "g": 3,
+        "cz": [
+          [
+            "古代",
+            0
+          ],
+          [
+            "瓷器",
+            2
+          ],
+          [
+            "贸易",
+            5
+          ],
+          [
+            "欧洲",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "pore",
+    "zh": "毛孔",
+    "syllables": [
+      "pore"
+    ],
+    "tones": [
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Sweat leaves through your pores.",
+        "zh": "汗水从毛孔里排出。",
+        "g": 1,
+        "cz": [
+          [
+            "汗水",
+            0
+          ],
+          [
+            "毛孔",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Wash your face daily to keep the pores clean.",
+        "zh": "每天洗脸能让毛孔保持干净。",
+        "g": 2,
+        "cz": [
+          [
+            "洗脸",
+            2
+          ],
+          [
+            "毛孔",
+            7
+          ],
+          [
+            "干净",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "In hot weather, tiny pores in the skin release sweat to cool the body.",
+        "zh": "天热时，皮肤上微小的毛孔会排汗，为身体降温。",
+        "g": 3,
+        "cz": [
+          [
+            "天热",
+            1
+          ],
+          [
+            "皮肤",
+            7
+          ],
+          [
+            "毛孔",
+            4
+          ],
+          [
+            "排汗",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "portray",
+    "zh": "描绘",
+    "syllables": [
+      "por",
+      "tray"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Artists portray heroes in paintings.",
+        "zh": "画家在画中描绘英雄。",
+        "g": 1,
+        "cz": [
+          [
+            "画家",
+            0
+          ],
+          [
+            "描绘",
+            1
+          ],
+          [
+            "英雄",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The movie portrays village life with warm detail.",
+        "zh": "这部电影以温暖的细节描绘乡村生活。",
+        "g": 2,
+        "cz": [
+          [
+            "电影",
+            1
+          ],
+          [
+            "细节",
+            7
+          ],
+          [
+            "描绘",
+            2
+          ],
+          [
+            "生活",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The museum exhibit portrays how sailors lived aboard wooden ships hundreds of years ago.",
+        "zh": "博物馆的展览描绘了几百年前水手在木船上的生活。",
+        "g": 3,
+        "cz": [
+          [
+            "博物馆",
+            1
+          ],
+          [
+            "展览",
+            2
+          ],
+          [
+            "描绘",
+            3
+          ],
+          [
+            "水手",
+            5
+          ],
+          [
+            "木船",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "positively",
+    "zh": "积极地",
+    "syllables": [
+      "pos",
+      "i",
+      "tive",
+      "ly"
+    ],
+    "tones": [
+      1,
+      2,
+      3,
+      1
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Think positively and try again.",
+        "zh": "积极地思考，再试一次。",
+        "g": 1,
+        "cz": [
+          [
+            "积极地",
+            1
+          ],
+          [
+            "思考",
+            0
+          ],
+          [
+            "一次",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The coach spoke positively about the team's progress.",
+        "zh": "教练积极地评价了球队的进步。",
+        "g": 2,
+        "cz": [
+          [
+            "教练",
+            1
+          ],
+          [
+            "积极地",
+            3
+          ],
+          [
+            "进步",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Even after losing, the young players spoke positively about their chances next season.",
+        "zh": "即使输了比赛，年轻队员们仍积极地谈论下赛季的机会。",
+        "g": 3,
+        "cz": [
+          [
+            "比赛",
+            2
+          ],
+          [
+            "队员",
+            5
+          ],
+          [
+            "积极地",
+            7
+          ],
+          [
+            "机会",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "postal",
+    "zh": "邮政的",
+    "syllables": [
+      "pos",
+      "tal"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The postal worker rides a bike.",
+        "zh": "邮政人员骑着自行车送信。",
+        "g": 1,
+        "cz": [
+          [
+            "邮政",
+            1
+          ],
+          [
+            "自行车",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Our postal service delivers packages every morning.",
+        "zh": "我们的邮政服务每天早上派送包裹。",
+        "g": 2,
+        "cz": [
+          [
+            "邮政",
+            1
+          ],
+          [
+            "早上",
+            6
+          ],
+          [
+            "包裹",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "A century ago, the postal system carried letters across the country by train.",
+        "zh": "一个世纪前，邮政系统靠火车把信件送往全国各地。",
+        "g": 3,
+        "cz": [
+          [
+            "世纪",
+            1
+          ],
+          [
+            "邮政",
+            4
+          ],
+          [
+            "火车",
+            12
+          ],
+          [
+            "信件",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "postulate",
+    "zh": "假定",
+    "syllables": [
+      "pos",
+      "tu",
+      "late"
+    ],
+    "tones": [
+      1,
+      2,
+      3
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Scientists postulate before they test.",
+        "zh": "科学家在实验前先作假定。",
+        "g": 1,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "实验",
+            4
+          ],
+          [
+            "假定",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The theory postulates that water once flowed here.",
+        "zh": "该理论假定这里曾经有水流过。",
+        "g": 2,
+        "cz": [
+          [
+            "理论",
+            1
+          ],
+          [
+            "假定",
+            2
+          ],
+          [
+            "水",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "In his paper, the physicist postulated that light bends near massive objects like stars.",
+        "zh": "在这篇论文中，物理学家假定光会在恒星等巨大天体附近弯曲。",
+        "g": 3,
+        "cz": [
+          [
+            "论文",
+            2
+          ],
+          [
+            "物理学家",
+            4
+          ],
+          [
+            "假定",
+            5
+          ],
+          [
+            "恒星",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "poultry",
+    "zh": "家禽",
+    "syllables": [
+      "poul",
+      "try"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Chickens and ducks are poultry.",
+        "zh": "鸡和鸭都是家禽。",
+        "g": 1,
+        "cz": [
+          [
+            "鸡",
+            0
+          ],
+          [
+            "鸭",
+            2
+          ],
+          [
+            "家禽",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The farm raises poultry and sells fresh eggs.",
+        "zh": "这家农场饲养家禽，出售新鲜鸡蛋。",
+        "g": 2,
+        "cz": [
+          [
+            "农场",
+            1
+          ],
+          [
+            "家禽",
+            3
+          ],
+          [
+            "鸡蛋",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Doctors advise cooking poultry thoroughly, because raw meat can sometimes carry harmful bacteria.",
+        "zh": "医生建议把家禽彻底煮熟，因为生肉有时可能带有害细菌。",
+        "g": 3,
+        "cz": [
+          [
+            "医生",
+            0
+          ],
+          [
+            "家禽",
+            3
+          ],
+          [
+            "煮熟",
+            2
+          ],
+          [
+            "细菌",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "preach",
+    "zh": "布道",
+    "syllables": [
+      "preach"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The pastor preaches every Sunday.",
+        "zh": "牧师每周日讲道。",
+        "g": 1,
+        "cz": [
+          [
+            "牧师",
+            1
+          ],
+          [
+            "周日",
+            4
+          ],
+          [
+            "讲道",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Grandpa often preaches patience to us kids.",
+        "zh": "爷爷常对孩子们讲要有耐心的道理。",
+        "g": 2,
+        "cz": [
+          [
+            "爷爷",
+            0
+          ],
+          [
+            "讲",
+            2
+          ],
+          [
+            "耐心",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Coaches preach teamwork all season, reminding players that passing matters more than personal scores.",
+        "zh": "教练整个赛季都在宣讲团队合作，提醒球员传球比个人得分更重要。",
+        "g": 3,
+        "cz": [
+          [
+            "教练",
+            0
+          ],
+          [
+            "宣讲",
+            1
+          ],
+          [
+            "团队合作",
+            2
+          ],
+          [
+            "球员",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "precede",
+    "zh": "先于",
+    "syllables": [
+      "pre",
+      "cede"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Lunch precedes the afternoon class.",
+        "zh": "午餐先于下午的课。",
+        "g": 1,
+        "cz": [
+          [
+            "午餐",
+            0
+          ],
+          [
+            "先于",
+            1
+          ],
+          [
+            "下午",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "A short speech precedes the award ceremony.",
+        "zh": "颁奖仪式前先有一段简短致辞。",
+        "g": 2,
+        "cz": [
+          [
+            "颁奖仪式",
+            6
+          ],
+          [
+            "先有",
+            3
+          ],
+          [
+            "致辞",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "At the wedding, a folk dance preceded the speeches and delighted every guest.",
+        "zh": "在婚礼上，一段民间舞蹈先于致辞登场，每位来宾都很高兴。",
+        "g": 3,
+        "cz": [
+          [
+            "婚礼",
+            2
+          ],
+          [
+            "民间舞蹈",
+            5
+          ],
+          [
+            "先于",
+            6
+          ],
+          [
+            "致辞",
+            8
+          ],
+          [
+            "高兴",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "precedent",
+    "zh": "先例",
+    "syllables": [
+      "prec",
+      "e",
+      "dent"
+    ],
+    "tones": [
+      1,
+      2,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This case sets a precedent.",
+        "zh": "这个案子开创了先例。",
+        "g": 1,
+        "cz": [
+          [
+            "案子",
+            1
+          ],
+          [
+            "先例",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The judge followed an earlier precedent carefully.",
+        "zh": "法官谨慎地遵循了早前的先例。",
+        "g": 2,
+        "cz": [
+          [
+            "法官",
+            1
+          ],
+          [
+            "遵循",
+            2
+          ],
+          [
+            "先例",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "By allowing the first school garden, the principal set a precedent other schools copied.",
+        "zh": "校长批准了第一个校园菜园，开创了其他学校纷纷效仿的先例。",
+        "g": 3,
+        "cz": [
+          [
+            "校长",
+            7
+          ],
+          [
+            "菜园",
+            5
+          ],
+          [
+            "学校",
+            12
+          ],
+          [
+            "先例",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "precipitate",
+    "zh": "使突然发生",
+    "syllables": [
+      "pre",
+      "cip",
+      "i",
+      "tate"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      3
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "One spark precipitated a huge fire.",
+        "zh": "一点火星突然引发了一场大火。",
+        "g": 1,
+        "cz": [
+          [
+            "火星",
+            1
+          ],
+          [
+            "突然引发",
+            2
+          ],
+          [
+            "大火",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "His rude words precipitated a serious argument.",
+        "zh": "他无礼的言辞引发了一场激烈的争吵。",
+        "g": 2,
+        "cz": [
+          [
+            "言辞",
+            2
+          ],
+          [
+            "引发",
+            3
+          ],
+          [
+            "争吵",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The bank's failure precipitated a crisis that spread through the small town's shops.",
+        "zh": "银行的倒闭引发了一场危机，迅速蔓延到小镇的商铺。",
+        "g": 3,
+        "cz": [
+          [
+            "银行",
+            1
+          ],
+          [
+            "倒闭",
+            2
+          ],
+          [
+            "引发",
+            3
+          ],
+          [
+            "危机",
+            5
+          ],
+          [
+            "商铺",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "preclude",
+    "zh": "阻止",
+    "syllables": [
+      "pre",
+      "clude"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Rain precludes our picnic plans.",
+        "zh": "下雨使我们的野餐计划告吹。",
+        "g": 1,
+        "cz": [
+          [
+            "下雨",
+            0
+          ],
+          [
+            "野餐",
+            3
+          ],
+          [
+            "告吹",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "A tight budget precludes any overseas travel.",
+        "zh": "紧张的预算使海外旅行无法实现。",
+        "g": 2,
+        "cz": [
+          [
+            "预算",
+            2
+          ],
+          [
+            "海外旅行",
+            5
+          ],
+          [
+            "无法实现",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "His injured knee precluded him from joining the long mountain hike with his classmates.",
+        "zh": "受伤的膝盖使他无法和同学们一起参加漫长的登山远足。",
+        "g": 3,
+        "cz": [
+          [
+            "膝盖",
+            2
+          ],
+          [
+            "无法",
+            3
+          ],
+          [
+            "同学",
+            13
+          ],
+          [
+            "登山",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "predecessor",
+    "zh": "前任",
+    "syllables": [
+      "pre",
+      "de",
+      "ces",
+      "sor"
+    ],
+    "tones": [
+      1,
+      2,
+      3,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Her predecessor left messy notes.",
+        "zh": "她的前任留下了杂乱的笔记。",
+        "g": 1,
+        "cz": [
+          [
+            "前任",
+            1
+          ],
+          [
+            "笔记",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The new director changed every rule his predecessor made.",
+        "zh": "新主管改变了前任定下的每条规矩。",
+        "g": 2,
+        "cz": [
+          [
+            "主管",
+            2
+          ],
+          [
+            "改变",
+            3
+          ],
+          [
+            "前任",
+            7
+          ],
+          [
+            "规矩",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Unlike his predecessor, the young mayor holds open meetings with citizens every month.",
+        "zh": "与前任不同，年轻市长每个月都与市民举行公开会面。",
+        "g": 3,
+        "cz": [
+          [
+            "前任",
+            2
+          ],
+          [
+            "市长",
+            5
+          ],
+          [
+            "市民",
+            10
+          ],
+          [
+            "会面",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "predestine",
+    "zh": "预定",
+    "syllables": [
+      "pre",
+      "des",
+      "tine"
+    ],
+    "tones": [
+      1,
+      2,
+      3
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Some believe our future is predestined.",
+        "zh": "有人相信我们的未来是注定的。",
+        "g": 1,
+        "cz": [
+          [
+            "相信",
+            1
+          ],
+          [
+            "未来",
+            3
+          ],
+          [
+            "注定",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The tale says the prince was predestined to rule.",
+        "zh": "故事说王子注定要继承王位。",
+        "g": 2,
+        "cz": [
+          [
+            "故事",
+            1
+          ],
+          [
+            "王子",
+            4
+          ],
+          [
+            "注定",
+            6
+          ],
+          [
+            "王位",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "In the old legend, the hero's path was predestined long before his first battle.",
+        "zh": "在古老的传说中，英雄的道路在他第一场战斗前就已注定。",
+        "g": 3,
+        "cz": [
+          [
+            "传说",
+            3
+          ],
+          [
+            "英雄",
+            5
+          ],
+          [
+            "道路",
+            6
+          ],
+          [
+            "注定",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "prediction",
+    "zh": "预测",
+    "syllables": [
+      "pre",
+      "dic",
+      "tion"
+    ],
+    "tones": [
+      1,
+      3,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Her prediction about rain was right.",
+        "zh": "她对下雨的预测是对的。",
+        "g": 1,
+        "cz": [
+          [
+            "下雨",
+            3
+          ],
+          [
+            "预测",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The weather team's prediction proved wrong again.",
+        "zh": "气象组的预测又一次出错了。",
+        "g": 2,
+        "cz": [
+          [
+            "气象",
+            1
+          ],
+          [
+            "预测",
+            3
+          ],
+          [
+            "出错",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Using years of records, the scientist's prediction about the volcano surprised the village.",
+        "zh": "凭借多年的记录，科学家对火山的预测让整个村子惊讶。",
+        "g": 3,
+        "cz": [
+          [
+            "记录",
+            3
+          ],
+          [
+            "科学家",
+            5
+          ],
+          [
+            "火山",
+            9
+          ],
+          [
+            "预测",
+            6
+          ],
+          [
+            "村子",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "predominant",
+    "zh": "主要的",
+    "syllables": [
+      "pre",
+      "dom",
+      "i",
+      "nant"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Green is the predominant color here.",
+        "zh": "绿色是这里占主导的颜色。",
+        "g": 1,
+        "cz": [
+          [
+            "绿色",
+            0
+          ],
+          [
+            "占主导",
+            3
+          ],
+          [
+            "颜色",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Oak trees are predominant in this ancient forest.",
+        "zh": "橡树是这片古老森林中的优势树种。",
+        "g": 2,
+        "cz": [
+          [
+            "橡树",
+            0
+          ],
+          [
+            "森林",
+            7
+          ],
+          [
+            "优势",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Spanish is the predominant language here, though other tongues echo in the streets.",
+        "zh": "西班牙语是这里的主要语言，不过街上也回荡着别的语言。",
+        "g": 3,
+        "cz": [
+          [
+            "西班牙语",
+            0
+          ],
+          [
+            "主要",
+            3
+          ],
+          [
+            "回荡",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "predominantly",
+    "zh": "主要地",
+    "syllables": [
+      "pre",
+      "dom",
+      "i",
+      "nant",
+      "ly"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      1,
+      3
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The class is predominantly girls.",
+        "zh": "这个班主要由女生组成。",
+        "g": 1,
+        "cz": [
+          [
+            "班",
+            1
+          ],
+          [
+            "主要",
+            3
+          ],
+          [
+            "女生",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The audience was predominantly made up of students.",
+        "zh": "观众主要是由学生组成的。",
+        "g": 2,
+        "cz": [
+          [
+            "观众",
+            1
+          ],
+          [
+            "主要",
+            3
+          ],
+          [
+            "学生",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The town's population is predominantly farmers, and nearly every family owns land.",
+        "zh": "镇上的居民主要是农民，几乎每户人家都拥有土地。",
+        "g": 3,
+        "cz": [
+          [
+            "居民",
+            2
+          ],
+          [
+            "主要",
+            4
+          ],
+          [
+            "农民",
+            5
+          ],
+          [
+            "土地",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "predominate",
+    "zh": "占主导",
+    "syllables": [
+      "pre",
+      "dom",
+      "i",
+      "nate"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      3
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Pines predominate on this mountain.",
+        "zh": "这座山上松树占多数。",
+        "g": 1,
+        "cz": [
+          [
+            "山",
+            4
+          ],
+          [
+            "松树",
+            0
+          ],
+          [
+            "占多数",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "Old buildings predominate in the historic quarter.",
+        "zh": "老建筑在历史街区里占主导地位。",
+        "g": 2,
+        "cz": [
+          [
+            "老建筑",
+            1
+          ],
+          [
+            "历史",
+            5
+          ],
+          [
+            "街区",
+            6
+          ],
+          [
+            "占主导",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "During the festival, red lanterns predominate, hanging over every doorway along the stone streets.",
+        "zh": "节日期间，红灯笼占多数，悬挂在石板街的每户门前。",
+        "g": 3,
+        "cz": [
+          [
+            "节日",
+            2
+          ],
+          [
+            "红灯笼",
+            4
+          ],
+          [
+            "占多数",
+            5
+          ],
+          [
+            "石板街",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "pregnancy",
+    "zh": "怀孕",
+    "syllables": [
+      "preg",
+      "nan",
+      "cy"
+    ],
+    "tones": [
+      1,
+      2,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Pregnancy changed her daily habits.",
+        "zh": "怀孕改变了她的日常习惯。",
+        "g": 1,
+        "cz": [
+          [
+            "怀孕",
+            0
+          ],
+          [
+            "习惯",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Doctors advise gentle exercise during a healthy pregnancy.",
+        "zh": "医生建议在健康的孕期进行温和运动。",
+        "g": 2,
+        "cz": [
+          [
+            "医生",
+            0
+          ],
+          [
+            "孕期",
+            7
+          ],
+          [
+            "温和",
+            2
+          ],
+          [
+            "运动",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Regular checkups during pregnancy help doctors spot problems before they harm the mother.",
+        "zh": "孕期的定期检查能帮助医生在问题伤害母亲之前发现它们。",
+        "g": 3,
+        "cz": [
+          [
+            "孕期",
+            3
+          ],
+          [
+            "定期检查",
+            1
+          ],
+          [
+            "医生",
+            5
+          ],
+          [
+            "母亲",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "premature",
+    "zh": "过早的",
+    "syllables": [
+      "pre",
+      "ma",
+      "ture"
+    ],
+    "tones": [
+      1,
+      2,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Their celebration was a bit premature.",
+        "zh": "他们的庆祝有点为时过早。",
+        "g": 1,
+        "cz": [
+          [
+            "庆祝",
+            1
+          ],
+          [
+            "过早",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Selling the house now would be a premature decision.",
+        "zh": "现在卖房是个过早的决定。",
+        "g": 2,
+        "cz": [
+          [
+            "卖房",
+            0
+          ],
+          [
+            "过早",
+            7
+          ],
+          [
+            "决定",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The premature announcement confused fans, because the final contract had not been signed.",
+        "zh": "过早的声明让球迷困惑，因为最终合同还没有签署。",
+        "g": 3,
+        "cz": [
+          [
+            "过早",
+            1
+          ],
+          [
+            "声明",
+            2
+          ],
+          [
+            "球迷",
+            4
+          ],
+          [
+            "合同",
+            8
+          ]
+        ]
+      }
+    ]
+  }
+]

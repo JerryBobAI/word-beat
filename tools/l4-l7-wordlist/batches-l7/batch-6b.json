@@ -1,0 +1,152 @@
+[
+ {"word": "dean", "zh": "系主任，院长", "syllables": ["dean"], "tones": [2], "lv": 7, "pos": "n",
+  "sents": [
+   {"t": "The dean loves our school.", "zh": "系主任热爱我们的学校。", "g": 1, "cz": [["系主任", 1], ["热爱", 2], ["学校", 4]]},
+   {"t": "The kind dean helps every student in our school.", "zh": "那位和蔼的系主任帮助学校里的每一个学生。", "g": 2, "cz": [["系主任", 2], ["帮助", 3], ["学校", 8]]},
+   {"t": "Our dean welcomed the new students with a big smile this morning.", "zh": "今天早上，我们的系主任笑容满面地欢迎了新生。", "g": 3, "cz": [["今天早上", 10], ["系主任", 1], ["欢迎", 2]]}
+  ]},
+ {"word": "deceptive", "zh": "骗人的", "syllables": ["de", "cep", "tive"], "tones": [4, 2, 4], "lv": 7, "pos": "adj",
+  "sents": [
+   {"t": "That magic trick is deceptive.", "zh": "那个魔术是骗人的。", "g": 1, "cz": [["魔术", 2], ["骗人的", 4]]},
+   {"t": "The calm river looks deceptive but is very deep.", "zh": "平静的河看起来骗人，其实很深。", "g": 2, "cz": [["河", 2], ["看起来", 3], ["骗人", 4], ["很深", 8]]},
+   {"t": "The shiny box looks deceptive because it is made of cheap paper.", "zh": "这个闪亮的盒子很骗人，因为它是用便宜的纸做的。", "g": 3, "cz": [["盒子", 2], ["骗人", 4], ["因为", 5], ["纸", 11]]}
+  ]},
+ {"word": "decidedly", "zh": "显然，果断地", "syllables": ["de", "cid", "ed", "ly"], "tones": [4, 3, 2, 5], "lv": 7, "pos": "adv",
+  "sents": [
+   {"t": "He walked decidedly to school.", "zh": "他果断地走去学校。", "g": 1, "cz": [["他", 0], ["果断地", 2], ["学校", 4]]},
+   {"t": "The team played decidedly better in the second game.", "zh": "这支队伍第二场踢得明显更好。", "g": 2, "cz": [["队伍", 1], ["第二场", 7], ["明显", 3], ["更好", 4]]},
+   {"t": "She walked decidedly to the front of the classroom and read her poem.", "zh": "她果断地走到教室前面，读了自己的诗。", "g": 3, "cz": [["她", 0], ["果断地", 2], ["教室", 8], ["诗", 12]]}
+  ]},
+ {"word": "decimal", "zh": "小数", "syllables": ["dec", "i", "mal"], "tones": [4, 1, 2], "lv": 7, "pos": "n",
+  "sents": [
+   {"t": "We learned about decimal numbers today.", "zh": "今天我们学了小数。", "g": 1, "cz": [["今天", 5], ["学", 1], ["小数", 3]]},
+   {"t": "Please write your answer as a decimal.", "zh": "请把你的答案写成小数。", "g": 2, "cz": [["请", 0], ["答案", 3], ["小数", 6]]},
+   {"t": "The math teacher showed us how to change a fraction into a decimal.", "zh": "数学老师教我们怎么把分数变成小数。", "g": 3, "cz": [["数学", 1], ["老师", 2], ["分数", 9], ["小数", 12]]}
+  ]},
+ {"word": "decisive", "zh": "果断的", "syllables": ["de", "ci", "sive"], "tones": [4, 3, 5], "lv": 7, "pos": "adj",
+  "sents": [
+   {"t": "The decisive boy chose quickly.", "zh": "果断的男孩选得很快。", "g": 1, "cz": [["果断的", 1], ["男孩", 2], ["很快", 4]]},
+   {"t": "Her decisive answer helped the team win the game.", "zh": "她果断的回答帮助球队赢了比赛。", "g": 2, "cz": [["果断", 1], ["回答", 2], ["球队", 5], ["比赛", 8]]},
+   {"t": "The decisive goalkeeper jumped up and caught the ball at once.", "zh": "果断的守门员跳起来，一下子接住了球。", "g": 3, "cz": [["果断的", 1], ["守门员", 2], ["球", 8]]}
+  ]},
+ {"word": "declaration", "zh": "宣言，声明", "syllables": ["dec", "la", "ra", "tion"], "tones": [3, 2, 2, 5], "lv": 7, "pos": "n",
+  "sents": [
+   {"t": "Our class wrote a kind declaration.", "zh": "我们班写了一份友爱宣言。", "g": 1, "cz": [["班", 1], ["写", 2], ["宣言", 5]]},
+   {"t": "Students read a declaration about keeping the park clean.", "zh": "同学们读了一份关于保持公园整洁的宣言。", "g": 2, "cz": [["同学们", 0], ["宣言", 3]]},
+   {"t": "In history class we read a famous declaration about freedom for all people.", "zh": "历史课上，我们读了一份关于所有人自由的著名宣言。", "g": 3, "cz": [["历史课", 1], ["读", 4], ["宣言", 7]]}
+  ]},
+ {"word": "decompose", "zh": "分解，腐烂", "syllables": ["de", "com", "pose"], "tones": [4, 2, 3], "lv": 7, "pos": "v",
+  "sents": [
+   {"t": "Old leaves decompose in autumn.", "zh": "枯叶在秋天分解。", "g": 1, "cz": [["枯叶", 1], ["秋天", 4], ["分解", 2]]},
+   {"t": "Leftover food will decompose slowly in the soil.", "zh": "剩饭会在土壤里慢慢分解。", "g": 2, "cz": [["剩饭", 0], ["土壤", 7], ["慢慢", 4], ["分解", 3]]},
+   {"t": "The science teacher told us that dead plants decompose and help new flowers grow.", "zh": "科学老师告诉我们，枯死的植物会分解，还能帮新花生长。", "g": 3, "cz": [["科学", 1], ["老师", 2], ["植物", 7], ["分解", 8], ["花", 12]]}
+  ]},
+ {"word": "decorative", "zh": "装饰性的", "syllables": ["dec", "o", "ra", "tive"], "tones": [4, 1, 2, 5], "lv": 7, "pos": "adj",
+  "sents": [
+   {"t": "The cake has decorative flowers.", "zh": "蛋糕上有装饰性的花朵。", "g": 1, "cz": [["蛋糕", 1], ["装饰性的", 3], ["花朵", 4]]},
+   {"t": "Grandma put a decorative rug on the floor.", "zh": "奶奶在地板上铺了装饰性的地毯。", "g": 2, "cz": [["奶奶", 0], ["地板", 7], ["装饰性的", 3], ["地毯", 4]]},
+   {"t": "Students made decorative paper chains for the classroom party wall.", "zh": "同学们为教室派对的墙面做了装饰性的纸链。", "g": 3, "cz": [["同学们", 0], ["教室", 7], ["装饰性的", 2], ["纸链", 4]]}
+  ]},
+ {"word": "decree", "zh": "法令", "syllables": ["de", "cree"], "tones": [2, 5], "lv": 7, "pos": "n",
+  "sents": [
+   {"t": "The king made a decree.", "zh": "国王下达了一道法令。", "g": 1, "cz": [["国王", 1], ["法令", 4]]},
+   {"t": "The queen's decree closed all the city parks.", "zh": "王后的法令关闭了所有的城市公园。", "g": 2, "cz": [["王后", 1], ["法令", 2], ["公园", 7]]},
+   {"t": "A new decree said every child in the town must go to school.", "zh": "一道新法令规定镇上每个孩子都必须上学。", "g": 3, "cz": [["法令", 2], ["镇上", 8], ["孩子", 5], ["上学", 12]]}
+  ]},
+ {"word": "dedicate", "zh": "献给，奉献", "syllables": ["ded", "i", "cate"], "tones": [4, 1, 2], "lv": 7, "pos": "v",
+  "sents": [
+   {"t": "I dedicate this drawing to Mom.", "zh": "我把这幅画献给妈妈。", "g": 1, "cz": [["我", 0], ["画", 3], ["献给", 1], ["妈妈", 5]]},
+   {"t": "The writer will dedicate her new book to us.", "zh": "作家要把她的新书献给我们。", "g": 2, "cz": [["作家", 1], ["新书", 6], ["献给", 3]]},
+   {"t": "The team will dedicate this win to their coach who was sick.", "zh": "球队要把这场胜利献给生过病的教练。", "g": 3, "cz": [["球队", 1], ["胜利", 5], ["献给", 3], ["教练", 8]]}
+  ]},
+ {"word": "deduct", "zh": "扣除", "syllables": ["de", "duct"], "tones": [2, 4], "lv": 7, "pos": "v",
+  "sents": [
+   {"t": "The teacher will deduct points.", "zh": "老师会扣分数。", "g": 1, "cz": [["老师", 1], ["扣", 3], ["分数", 4]]},
+   {"t": "If homework is late, the teacher will deduct points.", "zh": "如果作业迟交，老师会扣分数。", "g": 2, "cz": [["如果", 0], ["作业", 1], ["老师", 5], ["扣", 7], ["分数", 8]]},
+   {"t": "The referee said he must deduct one point because the player touched the net.", "zh": "裁判说他必须扣一分，因为那个球员碰了网。", "g": 3, "cz": [["裁判", 1], ["扣", 5], ["因为", 8], ["球员", 10], ["网", 13]]}
+  ]},
+ {"word": "deem", "zh": "认为", "syllables": ["deem"], "tones": [2], "lv": 7, "pos": "v",
+  "sents": [
+   {"t": "The teacher will deem it fine.", "zh": "老师会认为它不错。", "g": 1, "cz": [["老师", 1], ["认为", 3], ["不错", 5]]},
+   {"t": "The coach will deem her ready for the race.", "zh": "教练会认为她准备好比赛了。", "g": 2, "cz": [["教练", 1], ["认为", 3], ["比赛", 8]]},
+   {"t": "Everyone will deem the dog smart because it opens the door itself.", "zh": "大家都会认为这只狗聪明，因为它自己会开门。", "g": 3, "cz": [["大家", 0], ["认为", 2], ["狗", 4], ["聪明", 5], ["开门", 10]]}
+  ]},
+ {"word": "default", "zh": "默认", "syllables": ["de", "fault"], "tones": [2, 4], "lv": 7, "pos": "n",
+  "sents": [
+   {"t": "Blue is the default color.", "zh": "蓝色是默认颜色。", "g": 1, "cz": [["蓝色", 0], ["默认", 3], ["颜色", 4]]},
+   {"t": "The game plays a default song if you wait.", "zh": "如果你一直等，游戏会放默认歌曲。", "g": 2, "cz": [["游戏", 1], ["默认", 4], ["歌曲", 5]]},
+   {"t": "If you do not choose a picture, the app uses its default one.", "zh": "如果你不选图片，应用就会用默认的那张。", "g": 3, "cz": [["图片", 6], ["应用", 8], ["默认", 11]]}
+  ]},
+ {"word": "defendant", "zh": "被告", "syllables": ["de", "fen", "dant"], "tones": [2, 1, 5], "lv": 7, "pos": "n",
+  "sents": [
+   {"t": "The defendant sat very quietly.", "zh": "被告坐得很安静。", "g": 1, "cz": [["被告", 1], ["安静", 4]]},
+   {"t": "In the play, my brother plays the defendant.", "zh": "在话剧里，我哥哥扮演被告。", "g": 2, "cz": [["话剧", 2], ["哥哥", 4], ["扮演", 5], ["被告", 7]]},
+   {"t": "The judge listened carefully before the defendant told his side of the story.", "zh": "法官先认真倾听，然后被告讲述了自己的情况。", "g": 3, "cz": [["法官", 1], ["被告", 6], ["讲述", 7]]}
+  ]},
+ {"word": "deferential", "zh": "恭敬的", "syllables": ["def", "er", "en", "tial"], "tones": [3, 1, 2, 5], "lv": 7, "pos": "adj",
+  "sents": [
+   {"t": "The deferential boy bows politely.", "zh": "恭敬的男孩鞠躬很有礼貌。", "g": 1, "cz": [["恭敬", 1], ["男孩", 2], ["鞠躬", 3], ["礼貌", 4]]},
+   {"t": "The class stays deferential when the headmaster walks in.", "zh": "校长走进来时，全班都很恭敬。", "g": 2, "cz": [["校长", 6], ["全班", 1], ["恭敬", 3]]},
+   {"t": "The waiter was deferential to the old lady and poured her tea slowly.", "zh": "服务员对老奶奶很恭敬，慢慢地给她倒茶。", "g": 3, "cz": [["服务员", 1], ["老奶奶", 6], ["恭敬", 3], ["倒茶", 11]]}
+  ]},
+ {"word": "deficiency", "zh": "缺乏，不足", "syllables": ["de", "fi", "cien", "cy"], "tones": [2, 1, 5, 4], "lv": 7, "pos": "n",
+  "sents": [
+   {"t": "Sleep deficiency makes Tom sleepy.", "zh": "睡眠不足让汤姆犯困。", "g": 1, "cz": [["睡眠", 0], ["不足", 1], ["犯困", 4]]},
+   {"t": "A vitamin deficiency made her hair dry.", "zh": "缺乏维生素让她的头发干枯。", "g": 2, "cz": [["缺乏", 2], ["维生素", 1], ["头发", 5]]},
+   {"t": "Eating only candy can cause a deficiency of vitamins that children need.", "zh": "只吃糖果会造成孩子所需维生素的缺乏。", "g": 3, "cz": [["糖果", 2], ["造成", 4], ["孩子", 10], ["维生素", 8], ["缺乏", 6]]}
+  ]},
+ {"word": "deficient", "zh": "缺乏的，不足的", "syllables": ["de", "fi", "cient"], "tones": [2, 1, 5], "lv": 7, "pos": "adj",
+  "sents": [
+   {"t": "The soil is deficient in nutrients.", "zh": "这片土壤缺乏养分。", "g": 1, "cz": [["土壤", 1], ["缺乏", 3], ["养分", 5]]},
+   {"t": "A diet deficient in iron can make you tired.", "zh": "缺铁的饮食会让你疲倦。", "g": 2, "cz": [["缺铁", 2], ["饮食", 1], ["疲倦", 8]]},
+   {"t": "The vet said the horse's diet was deficient, so we added fresh carrots.", "zh": "兽医说马的饮食缺乏营养，所以我们加了新鲜胡萝卜。", "g": 3, "cz": [["兽医", 1], ["饮食", 5], ["缺乏", 7], ["胡萝卜", 12]]}
+  ]},
+ {"word": "deficit", "zh": "亏损，赤字", "syllables": ["def", "i", "cit"], "tones": [4, 1, 2], "lv": 7, "pos": "n",
+  "sents": [
+   {"t": "My piggy bank has a deficit.", "zh": "我的存钱罐出现了亏损。", "g": 1, "cz": [["存钱罐", 2], ["亏损", 5]]},
+   {"t": "The team worked hard to erase the two-point deficit.", "zh": "球队努力追赶两分的落后分差。", "g": 2, "cz": [["球队", 1], ["努力", 2], ["落后分差", 8]]},
+   {"t": "Grandpa's small shop had a money deficit after the slow month.", "zh": "生意冷清的那个月后，爷爷的小店出现了亏损。", "g": 3, "cz": [["生意冷清", 9], ["小店", 2], ["亏损", 6]]}
+  ]},
+ {"word": "deflect", "zh": "使转向，挡开", "syllables": ["de", "flect"], "tones": [2, 4], "lv": 7, "pos": "v",
+  "sents": [
+   {"t": "The goalie can deflect balls.", "zh": "守门员能挡开球。", "g": 1, "cz": [["守门员", 1], ["挡开", 3], ["球", 4]]},
+   {"t": "The defender can deflect the ball from the goal.", "zh": "后卫能把球从球门挡开。", "g": 2, "cz": [["后卫", 1], ["球门", 8], ["挡开", 3]]},
+   {"t": "The clever goalie raised his glove to deflect the hard shot over the fence.", "zh": "聪明的守门员抬起手套，把射门挡出了围栏外。", "g": 3, "cz": [["守门员", 2], ["手套", 5], ["挡", 7], ["围栏", 13]]}
+  ]},
+ {"word": "deflection", "zh": "偏转，挡开", "syllables": ["de", "flec", "tion"], "tones": [2, 1, 5], "lv": 7, "pos": "n",
+  "sents": [
+   {"t": "His deflection saved the goal.", "zh": "他的一次偏转救了球门。", "g": 1, "cz": [["他", 0], ["偏转", 1], ["球门", 4]]},
+   {"t": "A lucky deflection sent the ball into the net.", "zh": "一次幸运的偏转让球飞进了网。", "g": 2, "cz": [["幸运", 1], ["偏转", 2], ["网", 8]]},
+   {"t": "The coach showed how a small deflection can change where the ball goes.", "zh": "教练演示了小小的偏转怎样改变球的去向。", "g": 3, "cz": [["教练", 1], ["演示", 2], ["偏转", 6], ["球", 11]]}
+  ]},
+ {"word": "deform", "zh": "使变形", "syllables": ["de", "form"], "tones": [2, 4], "lv": 7, "pos": "v",
+  "sents": [
+   {"t": "Heat can deform plastic.", "zh": "热能让塑料变形。", "g": 1, "cz": [["热", 0], ["塑料", 3], ["变形", 2]]},
+   {"t": "The heavy box will deform the soft hat.", "zh": "重箱子会把软帽子压变形。", "g": 2, "cz": [["重箱子", 1], ["软帽子", 6], ["变形", 4]]},
+   {"t": "Leave the clay toy near the hot window and the sun will deform it.", "zh": "把泥玩具放在热窗边，太阳会把它晒变形。", "g": 3, "cz": [["泥玩具", 2], ["热窗", 6], ["太阳", 10], ["变形", 12]]}
+  ]},
+ {"word": "deformation", "zh": "变形", "syllables": ["def", "or", "ma", "tion"], "tones": [3, 4, 2, 5], "lv": 7, "pos": "n",
+  "sents": [
+   {"t": "The ball shows small deformation.", "zh": "球显示出小小的变形。", "g": 1, "cz": [["球", 1], ["变形", 4]]},
+   {"t": "The photo showed the deformation of the squashed ball.", "zh": "照片显示了被压扁的球的变形。", "g": 2, "cz": [["照片", 1], ["球", 8], ["变形", 4]]},
+   {"t": "The art teacher explained the deformation of clay when she pressed it flat.", "zh": "美术老师讲解了按压黏土时产生的变形。", "g": 3, "cz": [["美术老师", 1], ["黏土", 7], ["变形", 5]]}
+  ]},
+ {"word": "defy", "zh": "违抗，反抗", "syllables": ["de", "fy"], "tones": [2, 5], "lv": 7, "pos": "v",
+  "sents": [
+   {"t": "The cat will defy orders.", "zh": "这只猫会违抗命令。", "g": 1, "cz": [["猫", 1], ["违抗", 3], ["命令", 4]]},
+   {"t": "The kitten will defy its owner at bath time.", "zh": "洗澡时小猫会违抗主人。", "g": 2, "cz": [["小猫", 1], ["违抗", 3], ["主人", 5]]},
+   {"t": "The brave mouse dared to defy the old cat and walked past slowly.", "zh": "勇敢的老鼠敢违抗老公猫，慢慢地从它身边走过。", "g": 3, "cz": [["老鼠", 2], ["违抗", 5], ["老公猫", 7], ["慢慢", 12]]}
+  ]},
+ {"word": "degenerate", "zh": "退化，变坏", "syllables": ["de", "gen", "er", "ate"], "tones": [2, 1, 4, 5], "lv": 7, "pos": "v",
+  "sents": [
+   {"t": "The game degenerated into noise.", "zh": "游戏最后恶化成吵闹。", "g": 1, "cz": [["游戏", 1], ["恶化", 2], ["吵闹", 4]]},
+   {"t": "The friendly match degenerated into loud arguing between teams.", "zh": "友谊比赛恶化成两队的大声争吵。", "g": 2, "cz": [["比赛", 2], ["恶化", 3], ["争吵", 6]]},
+   {"t": "Without rules, the calm party degenerated into a mess of spilled juice.", "zh": "没有规矩，平静的派对恶化成一片狼藉。", "g": 3, "cz": [["规矩", 1], ["派对", 4], ["恶化", 5], ["狼藉", 8]]}
+  ]},
+ {"word": "degradation", "zh": "恶化，退化", "syllables": ["deg", "ra", "da", "tion"], "tones": [3, 2, 2, 5], "lv": 7, "pos": "n",
+  "sents": [
+   {"t": "Pollution causes river degradation.", "zh": "污染让河流退化。", "g": 1, "cz": [["污染", 0], ["河流", 2], ["退化", 3]]},
+   {"t": "The poster warned us about soil degradation near farms.", "zh": "海报提醒我们注意农田附近的土壤退化。", "g": 2, "cz": [["海报", 1], ["土壤", 5], ["退化", 6]]},
+   {"t": "The film showed how fast degradation happens when people throw trash into rivers.", "zh": "影片展示了人们往河里扔垃圾时河流恶化有多快。", "g": 3, "cz": [["影片", 1], ["垃圾", 10], ["河流", 12], ["恶化", 5]]}
+  ]}
+]

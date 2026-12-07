@@ -1,0 +1,1983 @@
+[
+  {
+    "word": "temperament",
+    "zh": "气质；性情",
+    "syllables": [
+      "tem",
+      "per",
+      "a",
+      "ment"
+    ],
+    "tones": [
+      1,
+      2,
+      4,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The puppy has a sweet temperament.",
+        "g": 1,
+        "zh": "这只小狗的性情很温和。",
+        "cz": [
+          [
+            "小狗",
+            1
+          ],
+          [
+            "性情",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Her calm temperament helps her stay patient with kids.",
+        "g": 2,
+        "zh": "她性情平和，对孩子很有耐心。",
+        "cz": [
+          [
+            "性情",
+            2
+          ],
+          [
+            "耐心",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "A gentle temperament makes Grandpa a favorite with all the children in our family.",
+        "g": 3,
+        "zh": "温和的性情让爷爷成为我们家所有孩子最喜欢的长辈。",
+        "cz": [
+          [
+            "性情",
+            2
+          ],
+          [
+            "爷爷",
+            4
+          ],
+          [
+            "孩子",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "tempo",
+    "zh": "节奏速度",
+    "syllables": [
+      "tem",
+      "po"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The song has a fast tempo.",
+        "g": 1,
+        "zh": "这首歌节奏很快。",
+        "cz": [
+          [
+            "节奏",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The drummer changed the tempo during the song.",
+        "g": 2,
+        "zh": "鼓手在曲子中途改变了节奏。",
+        "cz": [
+          [
+            "鼓手",
+            1
+          ],
+          [
+            "节奏",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "In music class, tempo tells the players how fast or slow to play.",
+        "g": 3,
+        "zh": "在音乐课上，节奏告诉演奏者要弹得快还是慢。",
+        "cz": [
+          [
+            "音乐",
+            1
+          ],
+          [
+            "节奏",
+            3
+          ],
+          [
+            "演奏者",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "tenable",
+    "zh": "站得住脚的",
+    "syllables": [
+      "ten",
+      "a",
+      "ble"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Your idea is still tenable.",
+        "g": 1,
+        "zh": "你的想法还是站得住脚的。",
+        "cz": [
+          [
+            "想法",
+            1
+          ],
+          [
+            "站得住脚",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "His excuse was not tenable after a few questions.",
+        "g": 2,
+        "zh": "几个问题之后，他的借口就站不住脚了。",
+        "cz": [
+          [
+            "借口",
+            1
+          ],
+          [
+            "站不住脚",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The scientist kept testing her theory until its main claim was clearly tenable.",
+        "g": 3,
+        "zh": "这位科学家不断检验她的理论，直到主要论点显然站得住脚。",
+        "cz": [
+          [
+            "科学家",
+            1
+          ],
+          [
+            "理论",
+            5
+          ],
+          [
+            "站得住脚",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "tensile",
+    "zh": "张力的",
+    "syllables": [
+      "ten",
+      "sile"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This rope has great tensile strength.",
+        "g": 1,
+        "zh": "这根绳子抗拉强度很大。",
+        "cz": [
+          [
+            "绳子",
+            1
+          ],
+          [
+            "抗拉",
+            4
+          ],
+          [
+            "强度",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Engineers test the tensile strength of each bridge cable.",
+        "g": 2,
+        "zh": "工程师会测试每根桥梁缆绳的抗拉强度。",
+        "cz": [
+          [
+            "工程师",
+            0
+          ],
+          [
+            "缆绳",
+            8
+          ],
+          [
+            "抗拉",
+            3
+          ],
+          [
+            "强度",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The old rope looked fine, but its tensile strength was too weak for climbing.",
+        "g": 3,
+        "zh": "这根旧绳子看着还行，但抗拉强度已经弱得不能攀爬了。",
+        "cz": [
+          [
+            "绳子",
+            2
+          ],
+          [
+            "抗拉",
+            7
+          ],
+          [
+            "攀爬",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "terminate",
+    "zh": "终止",
+    "syllables": [
+      "ter",
+      "mi",
+      "nate"
+    ],
+    "tones": [
+      3,
+      2,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The program will terminate now.",
+        "g": 1,
+        "zh": "程序现在会终止。",
+        "cz": [
+          [
+            "程序",
+            1
+          ],
+          [
+            "现在",
+            4
+          ],
+          [
+            "终止",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The two companies decided to terminate their agreement peacefully.",
+        "g": 2,
+        "zh": "两家公司决定和平终止他们的协议。",
+        "cz": [
+          [
+            "公司",
+            2
+          ],
+          [
+            "终止",
+            5
+          ],
+          [
+            "协议",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "When the road work ends, the bus line will terminate that old route.",
+        "g": 3,
+        "zh": "道路施工结束后，公交线路将终止那条老线路。",
+        "cz": [
+          [
+            "道路",
+            2
+          ],
+          [
+            "线路",
+            7
+          ],
+          [
+            "终止",
+            9
+          ],
+          [
+            "线路",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "terminology",
+    "zh": "术语",
+    "syllables": [
+      "ter",
+      "mi",
+      "nol",
+      "o",
+      "gy"
+    ],
+    "tones": [
+      3,
+      2,
+      1,
+      4,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Doctors use special terminology every day.",
+        "g": 1,
+        "zh": "医生每天都用专门的术语。",
+        "cz": [
+          [
+            "医生",
+            0
+          ],
+          [
+            "每天",
+            5
+          ],
+          [
+            "术语",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Learning the terminology makes the science book much easier.",
+        "g": 2,
+        "zh": "掌握术语让科学书容易多了。",
+        "cz": [
+          [
+            "术语",
+            2
+          ],
+          [
+            "科学",
+            5
+          ],
+          [
+            "书",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The coach explained the terminology first, so the new players could follow the plays.",
+        "g": 3,
+        "zh": "教练先讲解了术语，这样新队员才能看懂这些战术。",
+        "cz": [
+          [
+            "教练",
+            1
+          ],
+          [
+            "术语",
+            4
+          ],
+          [
+            "队员",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "terrace",
+    "zh": "露台；梯田",
+    "syllables": [
+      "ter",
+      "race"
+    ],
+    "tones": [
+      3,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "We eat breakfast on the terrace.",
+        "g": 1,
+        "zh": "我们在露台上吃早餐。",
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "露台",
+            5
+          ],
+          [
+            "早餐",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Farmers grow rice on terraces cut into hillsides.",
+        "g": 2,
+        "zh": "农民在山坡开出的梯田上种水稻。",
+        "cz": [
+          [
+            "农民",
+            0
+          ],
+          [
+            "山坡",
+            7
+          ],
+          [
+            "梯田",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "From our hotel terrace we could see the whole valley and the river below.",
+        "g": 3,
+        "zh": "从旅馆的露台上，我们能看到整座山谷和下方的河流。",
+        "cz": [
+          [
+            "旅馆",
+            2
+          ],
+          [
+            "露台",
+            3
+          ],
+          [
+            "山谷",
+            9
+          ],
+          [
+            "河流",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "terrain",
+    "zh": "地形",
+    "syllables": [
+      "ter",
+      "rain"
+    ],
+    "tones": [
+      1,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Mountain bikes handle rough terrain well.",
+        "g": 1,
+        "zh": "山地车很擅长应付崎岖地形。",
+        "cz": [
+          [
+            "山地车",
+            1
+          ],
+          [
+            "崎岖",
+            3
+          ],
+          [
+            "地形",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The map shows the terrain of the whole park.",
+        "g": 2,
+        "zh": "这张地图展示了整座公园的地形。",
+        "cz": [
+          [
+            "地图",
+            1
+          ],
+          [
+            "公园",
+            8
+          ],
+          [
+            "地形",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The hikers studied the terrain carefully before choosing a safe path down.",
+        "g": 3,
+        "zh": "徒步者们仔细研究了地形，才选好一条安全下山的小路。",
+        "cz": [
+          [
+            "徒步者",
+            1
+          ],
+          [
+            "地形",
+            4
+          ],
+          [
+            "小路",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "terrorist",
+    "zh": "恐怖分子",
+    "syllables": [
+      "ter",
+      "ror",
+      "ist"
+    ],
+    "tones": [
+      3,
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Airport checks stop terrorists.",
+        "g": 1,
+        "zh": "机场安检能拦住坏人。",
+        "cz": [
+          [
+            "机场",
+            0
+          ],
+          [
+            "安检",
+            1
+          ],
+          [
+            "坏人",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Security training helps stop terrorists before flights.",
+        "g": 2,
+        "zh": "安检训练能在起飞前拦住坏人。",
+        "cz": [
+          [
+            "安检",
+            0
+          ],
+          [
+            "训练",
+            1
+          ],
+          [
+            "坏人",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "History class taught us that stronger airport rules keep terrorists away from planes.",
+        "g": 3,
+        "zh": "历史课告诉我们，更严格的机场规定能让坏人远离飞机。",
+        "cz": [
+          [
+            "历史课",
+            0
+          ],
+          [
+            "机场",
+            6
+          ],
+          [
+            "规定",
+            7
+          ],
+          [
+            "坏人",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "testify",
+    "zh": "作证",
+    "syllables": [
+      "tes",
+      "ti",
+      "fy"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The witness will testify today.",
+        "g": 1,
+        "zh": "证人今天要出庭作证。",
+        "cz": [
+          [
+            "证人",
+            1
+          ],
+          [
+            "今天",
+            4
+          ],
+          [
+            "作证",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "She testified calmly in court about what she saw.",
+        "g": 2,
+        "zh": "她在法庭上平静地作证。",
+        "cz": [
+          [
+            "法庭",
+            4
+          ],
+          [
+            "平静地",
+            2
+          ],
+          [
+            "作证",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "Because the scientist testified honestly, the judge could make a fair decision.",
+        "g": 3,
+        "zh": "因为科学家诚实地作了证，法官才能作出公正的裁决。",
+        "cz": [
+          [
+            "科学家",
+            2
+          ],
+          [
+            "作了证",
+            3
+          ],
+          [
+            "法官",
+            6
+          ],
+          [
+            "裁决",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "testimony",
+    "zh": "证词",
+    "syllables": [
+      "tes",
+      "ti",
+      "mo",
+      "ny"
+    ],
+    "tones": [
+      2,
+      1,
+      4,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Her testimony was clear and true.",
+        "g": 1,
+        "zh": "她的证词清楚且真实。",
+        "cz": [
+          [
+            "她",
+            0
+          ],
+          [
+            "证词",
+            1
+          ],
+          [
+            "真实",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The judge listened to every word of the testimony.",
+        "g": 2,
+        "zh": "法官认真听取了证词的每一个字。",
+        "cz": [
+          [
+            "法官",
+            1
+          ],
+          [
+            "证词",
+            8
+          ],
+          [
+            "字",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The honest testimony of one brave witness helped the court find the truth.",
+        "g": 3,
+        "zh": "一位勇敢证人诚实的证词帮助法庭找到了真相。",
+        "cz": [
+          [
+            "证人",
+            6
+          ],
+          [
+            "证词",
+            2
+          ],
+          [
+            "法庭",
+            9
+          ],
+          [
+            "真相",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "texture",
+    "zh": "质感",
+    "syllables": [
+      "tex",
+      "ture"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Feel the smooth texture of silk.",
+        "g": 1,
+        "zh": "摸摸丝绸光滑的质感。",
+        "cz": [
+          [
+            "摸摸",
+            0
+          ],
+          [
+            "丝绸",
+            5
+          ],
+          [
+            "质感",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Our touch game asks us to guess each texture.",
+        "g": 2,
+        "zh": "触摸游戏要我们蒙眼猜出每种质感。",
+        "cz": [
+          [
+            "触摸",
+            1
+          ],
+          [
+            "游戏",
+            2
+          ],
+          [
+            "猜出",
+            6
+          ],
+          [
+            "质感",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The pinecone's rough texture surprised the children, who had only touched smooth stones before.",
+        "g": 3,
+        "zh": "松果粗糙的质感让孩子们很惊讶，因为他们之前只摸过光滑的石头。",
+        "cz": [
+          [
+            "松果",
+            1
+          ],
+          [
+            "质感",
+            3
+          ],
+          [
+            "孩子",
+            6
+          ],
+          [
+            "光滑",
+            11
+          ],
+          [
+            "石头",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "thanksgiving",
+    "zh": "感恩节",
+    "syllables": [
+      "thanks",
+      "giv",
+      "ing"
+    ],
+    "tones": [
+      2,
+      3,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "We eat turkey on Thanksgiving.",
+        "g": 1,
+        "zh": "感恩节我们吃火鸡。",
+        "cz": [
+          [
+            "感恩节",
+            4
+          ],
+          [
+            "我们",
+            0
+          ],
+          [
+            "火鸡",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Every Thanksgiving, our whole family gathers at Grandma's house.",
+        "g": 2,
+        "zh": "每年感恩节，我们全家都聚在奶奶家。",
+        "cz": [
+          [
+            "感恩节",
+            1
+          ],
+          [
+            "全家",
+            4
+          ],
+          [
+            "奶奶",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Thanksgiving teaches us to give thanks for food, family, and the warm year.",
+        "g": 3,
+        "zh": "感恩节教我们为食物、家人和温暖的一年表达感谢。",
+        "cz": [
+          [
+            "感恩节",
+            0
+          ],
+          [
+            "食物",
+            7
+          ],
+          [
+            "家人",
+            8
+          ],
+          [
+            "感谢",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "theorem",
+    "zh": "定理",
+    "syllables": [
+      "the",
+      "o",
+      "rem"
+    ],
+    "tones": [
+      1,
+      4,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This math theorem is famous.",
+        "g": 1,
+        "zh": "这条数学定理很有名。",
+        "cz": [
+          [
+            "数学",
+            1
+          ],
+          [
+            "定理",
+            2
+          ],
+          [
+            "有名",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The teacher proved the theorem step by step.",
+        "g": 2,
+        "zh": "老师一步一步地证明了这条定理。",
+        "cz": [
+          [
+            "老师",
+            1
+          ],
+          [
+            "证明",
+            2
+          ],
+          [
+            "定理",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Pythagoras built his famous theorem long ago, and students still use it today.",
+        "g": 3,
+        "zh": "毕达哥拉斯很久以前建立了那条著名定理，学生们今天仍在使用。",
+        "cz": [
+          [
+            "毕达哥拉斯",
+            0
+          ],
+          [
+            "著名",
+            3
+          ],
+          [
+            "定理",
+            4
+          ],
+          [
+            "学生们",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "therapy",
+    "zh": "治疗",
+    "syllables": [
+      "ther",
+      "a",
+      "py"
+    ],
+    "tones": [
+      1,
+      3,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The doctor suggested physical therapy.",
+        "g": 1,
+        "zh": "医生建议做物理治疗。",
+        "cz": [
+          [
+            "医生",
+            1
+          ],
+          [
+            "物理",
+            3
+          ],
+          [
+            "治疗",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "After her leg hurt, gentle therapies helped it heal.",
+        "g": 2,
+        "zh": "腿受伤后，温和的理疗帮它康复了。",
+        "cz": [
+          [
+            "腿",
+            2
+          ],
+          [
+            "理疗",
+            5
+          ],
+          [
+            "康复",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The hospital offers music therapy so children can relax while they get better.",
+        "g": 3,
+        "zh": "医院提供音乐治疗，让孩子们在康复时放松心情。",
+        "cz": [
+          [
+            "医院",
+            1
+          ],
+          [
+            "治疗",
+            4
+          ],
+          [
+            "孩子们",
+            6
+          ],
+          [
+            "放松",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "thereafter",
+    "zh": "此后",
+    "syllables": [
+      "there",
+      "af",
+      "ter"
+    ],
+    "tones": [
+      1,
+      3,
+      2
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Thereafter, the puppy followed him everywhere.",
+        "g": 1,
+        "zh": "此后，小狗到处跟着他。",
+        "cz": [
+          [
+            "此后",
+            0
+          ],
+          [
+            "小狗",
+            2
+          ],
+          [
+            "到处",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The bridge was repaired, and traffic flowed smoothly thereafter.",
+        "g": 2,
+        "zh": "桥修好后，此后交通一路顺畅。",
+        "cz": [
+          [
+            "桥",
+            1
+          ],
+          [
+            "此后",
+            8
+          ],
+          [
+            "交通",
+            5
+          ],
+          [
+            "顺畅",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The city planted trees, and thereafter the shaded path became a favorite walk.",
+        "g": 3,
+        "zh": "城市种下了树木，此后这条林荫小路成了大家最爱散步的地方。",
+        "cz": [
+          [
+            "城市",
+            1
+          ],
+          [
+            "树木",
+            3
+          ],
+          [
+            "此后",
+            5
+          ],
+          [
+            "散步",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "therein",
+    "zh": "在其中",
+    "syllables": [
+      "there",
+      "in"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The box has a treasure therein.",
+        "g": 1,
+        "zh": "盒子里就有宝藏。",
+        "cz": [
+          [
+            "盒子",
+            1
+          ],
+          [
+            "里",
+            5
+          ],
+          [
+            "宝藏",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The old map showed an island with caves therein.",
+        "g": 2,
+        "zh": "旧地图上那座岛里就有洞穴。",
+        "cz": [
+          [
+            "旧地图",
+            2
+          ],
+          [
+            "岛",
+            5
+          ],
+          [
+            "里",
+            8
+          ],
+          [
+            "洞穴",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The library kept a locked case of rare maps, and a clue lay therein.",
+        "g": 3,
+        "zh": "图书馆保存着一柜上锁的稀有地图，其中藏着一条线索。",
+        "cz": [
+          [
+            "图书馆",
+            1
+          ],
+          [
+            "地图",
+            8
+          ],
+          [
+            "其中",
+            13
+          ],
+          [
+            "线索",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "thereof",
+    "zh": "据此",
+    "syllables": [
+      "there",
+      "of"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "He owned the farm, all thereof.",
+        "g": 1,
+        "zh": "他拥有农场及其一切。",
+        "cz": [
+          [
+            "他",
+            0
+          ],
+          [
+            "农场",
+            3
+          ],
+          [
+            "及其",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The office needs the form or a copy thereof.",
+        "g": 2,
+        "zh": "办公室需要那张表格或其复印件。",
+        "cz": [
+          [
+            "办公室",
+            1
+          ],
+          [
+            "表格",
+            4
+          ],
+          [
+            "其",
+            8
+          ],
+          [
+            "复印件",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The contract described the playground plan, and the drawing attached showed every corner thereof.",
+        "g": 3,
+        "zh": "合同描述了操场方案，所附图纸展示了它的每个角落。",
+        "cz": [
+          [
+            "合同",
+            1
+          ],
+          [
+            "操场",
+            4
+          ],
+          [
+            "图纸",
+            8
+          ],
+          [
+            "它的",
+            13
+          ],
+          [
+            "角落",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "thermal",
+    "zh": "保暖的",
+    "syllables": [
+      "ther",
+      "mal"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Thermal socks keep feet warm.",
+        "g": 1,
+        "zh": "保暖袜让脚很暖和。",
+        "cz": [
+          [
+            "保暖",
+            0
+          ],
+          [
+            "袜",
+            1
+          ],
+          [
+            "脚",
+            3
+          ],
+          [
+            "暖和",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "On the snowy trip, we put on thermal underwear.",
+        "g": 2,
+        "zh": "雪天出行时，我们穿上保暖内衣。",
+        "cz": [
+          [
+            "雪天",
+            2
+          ],
+          [
+            "保暖",
+            7
+          ],
+          [
+            "内衣",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "A thin thermal layer traps warm air and keeps hikers comfortable in deep snow.",
+        "g": 3,
+        "zh": "薄的保暖层能锁住暖空气，让徒步者在深雪里保持舒适。",
+        "cz": [
+          [
+            "保暖",
+            2
+          ],
+          [
+            "层",
+            3
+          ],
+          [
+            "暖空气",
+            6
+          ],
+          [
+            "徒步者",
+            9
+          ],
+          [
+            "深雪",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "thesis",
+    "zh": "论文",
+    "syllables": [
+      "the",
+      "sis"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "My cousin is writing her thesis.",
+        "g": 1,
+        "zh": "我表姐正在写论文。",
+        "cz": [
+          [
+            "表姐",
+            1
+          ],
+          [
+            "写",
+            3
+          ],
+          [
+            "论文",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "He finished his thesis about pandas and printed it.",
+        "g": 2,
+        "zh": "他完成了关于熊猫的论文并打印出来。",
+        "cz": [
+          [
+            "完成",
+            1
+          ],
+          [
+            "熊猫",
+            5
+          ],
+          [
+            "论文",
+            3
+          ],
+          [
+            "打印",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Before her thesis was accepted, the student explained every chart to the teachers.",
+        "g": 3,
+        "zh": "论文被接受之前，这位学生向老师们讲解了每张图表。",
+        "cz": [
+          [
+            "论文",
+            2
+          ],
+          [
+            "学生",
+            6
+          ],
+          [
+            "老师",
+            12
+          ],
+          [
+            "图表",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "thicken",
+    "zh": "变稠",
+    "syllables": [
+      "thick",
+      "en"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Watch the soup slowly thicken.",
+        "g": 1,
+        "zh": "看汤慢慢变稠。",
+        "cz": [
+          [
+            "汤",
+            2
+          ],
+          [
+            "慢慢",
+            3
+          ],
+          [
+            "变稠",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The sauce thickened after Grandma added a little flour.",
+        "g": 2,
+        "zh": "奶奶加了一点面粉后，酱汁变稠了。",
+        "cz": [
+          [
+            "奶奶",
+            4
+          ],
+          [
+            "面粉",
+            8
+          ],
+          [
+            "酱汁",
+            1
+          ],
+          [
+            "变稠",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The chef stirred the fruit mix until it slowly thickened into smooth jam.",
+        "g": 3,
+        "zh": "厨师搅拌水果混合物，直到它慢慢变稠成顺滑的果酱。",
+        "cz": [
+          [
+            "厨师",
+            1
+          ],
+          [
+            "搅拌",
+            2
+          ],
+          [
+            "水果",
+            4
+          ],
+          [
+            "变稠",
+            9
+          ],
+          [
+            "果酱",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "thigh",
+    "zh": "大腿",
+    "syllables": [
+      "thigh"
+    ],
+    "tones": [
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The swimmer has strong thighs.",
+        "g": 1,
+        "zh": "这位游泳者大腿很有力。",
+        "cz": [
+          [
+            "游泳者",
+            1
+          ],
+          [
+            "大腿",
+            4
+          ],
+          [
+            "有力",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Climbing stairs every day made his thigh muscles strong.",
+        "g": 2,
+        "zh": "每天爬楼梯让他的大腿肌肉变强壮了。",
+        "cz": [
+          [
+            "每天",
+            3
+          ],
+          [
+            "爬楼梯",
+            1
+          ],
+          [
+            "大腿",
+            6
+          ],
+          [
+            "肌肉",
+            7
+          ],
+          [
+            "强壮",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "After the long bike ride, the muscles in her thighs felt sore but happy.",
+        "g": 3,
+        "zh": "长途骑车之后，她大腿的肌肉感到酸痛却很开心。",
+        "cz": [
+          [
+            "骑车",
+            3
+          ],
+          [
+            "大腿",
+            9
+          ],
+          [
+            "肌肉",
+            6
+          ],
+          [
+            "酸痛",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "thoroughly",
+    "zh": "彻底地",
+    "syllables": [
+      "thor",
+      "ough",
+      "ly"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Wash your hands thoroughly before dinner.",
+        "g": 1,
+        "zh": "晚饭前要彻底洗手。",
+        "cz": [
+          [
+            "晚饭",
+            5
+          ],
+          [
+            "彻底",
+            3
+          ],
+          [
+            "洗手",
+            0
+          ]
+        ]
+      },
+      {
+        "t": "Mom cleaned the kitchen thoroughly before the guests arrived.",
+        "g": 2,
+        "zh": "客人到之前，妈妈把厨房彻底打扫了。",
+        "cz": [
+          [
+            "客人",
+            7
+          ],
+          [
+            "妈妈",
+            0
+          ],
+          [
+            "厨房",
+            3
+          ],
+          [
+            "彻底",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The detective searched the garden thoroughly and found the missing key under a bush.",
+        "g": 3,
+        "zh": "侦探彻底搜查了花园，在灌木下找到了丢失的钥匙。",
+        "cz": [
+          [
+            "侦探",
+            1
+          ],
+          [
+            "彻底",
+            5
+          ],
+          [
+            "花园",
+            4
+          ],
+          [
+            "灌木",
+            13
+          ],
+          [
+            "钥匙",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "thoughtless",
+    "zh": "欠考虑的",
+    "syllables": [
+      "thought",
+      "less"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "A thoughtless word can hurt.",
+        "g": 1,
+        "zh": "欠考虑的话会伤人。",
+        "cz": [
+          [
+            "欠考虑",
+            1
+          ],
+          [
+            "话",
+            2
+          ],
+          [
+            "伤人",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "His thoughtless joke made his little sister cry.",
+        "g": 2,
+        "zh": "他欠考虑的玩笑让妹妹哭了。",
+        "cz": [
+          [
+            "欠考虑",
+            1
+          ],
+          [
+            "玩笑",
+            2
+          ],
+          [
+            "妹妹",
+            6
+          ],
+          [
+            "哭",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Though he meant no harm, one thoughtless comment spoiled the whole surprise party plan.",
+        "g": 3,
+        "zh": "虽然他没有恶意，一句欠考虑的话却毁掉了整个惊喜派对计划。",
+        "cz": [
+          [
+            "恶意",
+            4
+          ],
+          [
+            "欠考虑",
+            6
+          ],
+          [
+            "话",
+            7
+          ],
+          [
+            "派对",
+            12
+          ],
+          [
+            "计划",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "thrash",
+    "zh": "拍打",
+    "syllables": [
+      "thrash"
+    ],
+    "tones": [
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The fish thrashed in the net.",
+        "g": 1,
+        "zh": "鱼在网里拍打着水。",
+        "cz": [
+          [
+            "鱼",
+            1
+          ],
+          [
+            "网",
+            5
+          ],
+          [
+            "拍打",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The fish kept thrashing its tail in shallow water.",
+        "g": 2,
+        "zh": "鱼在浅水里不停地拍打尾巴。",
+        "cz": [
+          [
+            "鱼",
+            1
+          ],
+          [
+            "浅水",
+            7
+          ],
+          [
+            "拍打",
+            3
+          ],
+          [
+            "尾巴",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The trout thrashed so hard in the bucket that water sprayed onto Dad's boots.",
+        "g": 3,
+        "zh": "鳟鱼在桶里拍打得太猛，水都溅到了爸爸的靴子上。",
+        "cz": [
+          [
+            "鳟鱼",
+            1
+          ],
+          [
+            "桶",
+            7
+          ],
+          [
+            "拍打",
+            2
+          ],
+          [
+            "水",
+            9
+          ],
+          [
+            "靴子",
+            13
+          ]
+        ]
+      }
+    ]
+  }
+]

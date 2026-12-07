@@ -1,0 +1,1771 @@
+[
+ {
+  "word": "rinse",
+  "zh": "冲洗",
+  "syllables": [
+   "rinse"
+  ],
+  "tones": [
+   1
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Rinse your hands well.",
+    "zh": "把你的手冲洗干净。",
+    "g": 1,
+    "cz": [
+     [
+      "手",
+      2
+     ],
+     [
+      "冲洗",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Please rinse the plates with clean water.",
+    "zh": "请用清水把盘子冲洗干净。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "清水",
+      6
+     ],
+     [
+      "冲洗",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "After painting the picture, you should rinse the brush until the water is clear.",
+    "zh": "画完画以后，你应该把画笔冲洗到水变清为止。",
+    "g": 3,
+    "cz": [
+     [
+      "画完画",
+      1
+     ],
+     [
+      "冲洗",
+      6
+     ],
+     [
+      "水",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "riot",
+  "zh": "骚乱",
+  "syllables": [
+   "ri",
+   "ot"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Never join a riot.",
+    "zh": "永远不要参加骚乱。",
+    "g": 1,
+    "cz": [
+     [
+      "参加",
+      1
+     ],
+     [
+      "骚乱",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The police stopped the riot in the old city.",
+    "zh": "警察在老城平息了那场骚乱。",
+    "g": 2,
+    "cz": [
+     [
+      "警察",
+      1
+     ],
+     [
+      "骚乱",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In history class we learned that a big riot happened long ago in England.",
+    "zh": "历史课上我们了解到，很久以前英国发生过一场大骚乱。",
+    "g": 3,
+    "cz": [
+     [
+      "历史课",
+      1
+     ],
+     [
+      "大骚乱",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rip",
+  "zh": "撕开",
+  "syllables": [
+   "rip"
+  ],
+  "tones": [
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Don't rip the paper.",
+    "zh": "不要撕破纸。",
+    "g": 1,
+    "cz": [
+     [
+      "撕破",
+      1
+     ],
+     [
+      "纸",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Be careful or you will rip your new shirt.",
+    "zh": "小心点，不然你会撕破新衬衫。",
+    "g": 2,
+    "cz": [
+     [
+      "小心",
+      1
+     ],
+     [
+      "撕破",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The strong wind can rip the old flag from the top of the tower.",
+    "zh": "强风能把旧旗子从塔顶撕下来。",
+    "g": 3,
+    "cz": [
+     [
+      "强风",
+      2
+     ],
+     [
+      "撕下来",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ripple",
+  "zh": "波纹",
+  "syllables": [
+   "rip",
+   "ple"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The stone made a ripple.",
+    "zh": "石头激起了一圈波纹。",
+    "g": 1,
+    "cz": [
+     [
+      "石头",
+      1
+     ],
+     [
+      "波纹",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A soft wind made a ripple on the lake.",
+    "zh": "微风在湖面上激起一圈波纹。",
+    "g": 2,
+    "cz": [
+     [
+      "微风",
+      2
+     ],
+     [
+      "波纹",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Drop a stone in a pond and watch each ripple spread across the water.",
+    "zh": "往池塘里丢颗石头，看着每圈波纹在水面上扩散开。",
+    "g": 3,
+    "cz": [
+     [
+      "石头",
+      2
+     ],
+     [
+      "波纹",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ritual",
+  "zh": "仪式",
+  "syllables": [
+   "rit",
+   "u",
+   "al"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "This is an old ritual.",
+    "zh": "这是一个古老的仪式。",
+    "g": 1,
+    "cz": [
+     [
+      "古老",
+      3
+     ],
+     [
+      "仪式",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Washing hands before dinner is a family ritual.",
+    "zh": "饭前洗手是家里的仪式。",
+    "g": 2,
+    "cz": [
+     [
+      "饭前",
+      3
+     ],
+     [
+      "洗手",
+      1
+     ],
+     [
+      "仪式",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Every morning grandpa follows the same ritual: water the flowers, then read the paper.",
+    "zh": "每天早上爷爷都遵循同样的仪式：先浇花，再读报。",
+    "g": 3,
+    "cz": [
+     [
+      "每天早上",
+      1
+     ],
+     [
+      "仪式",
+      6
+     ],
+     [
+      "浇花",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "roam",
+  "zh": "漫步",
+  "syllables": [
+   "roam"
+  ],
+  "tones": [
+   3
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Cats love to roam.",
+    "zh": "猫咪喜欢四处游荡。",
+    "g": 1,
+    "cz": [
+     [
+      "猫咪",
+      0
+     ],
+     [
+      "游荡",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The sheep roam freely across the green hills.",
+    "zh": "羊群自由自在地漫步在绿色山丘间。",
+    "g": 2,
+    "cz": [
+     [
+      "羊群",
+      1
+     ],
+     [
+      "漫步",
+      2
+     ],
+     [
+      "绿色",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Long ago wild horses were free to roam the wide grasslands for many miles.",
+    "zh": "很久以前，野马自由地漫游在广阔的草原上。",
+    "g": 3,
+    "cz": [
+     [
+      "野马",
+      3
+     ],
+     [
+      "漫游",
+      7
+     ],
+     [
+      "草原",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "robust",
+  "zh": "强健的",
+  "syllables": [
+   "ro",
+   "bust"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "My old bike is robust.",
+    "zh": "我的旧自行车很结实耐用。",
+    "g": 1,
+    "cz": [
+     [
+      "自行车",
+      2
+     ],
+     [
+      "结实耐用",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This robust little truck can carry heavy rocks.",
+    "zh": "这辆结实的小卡车能装很重的石头。",
+    "g": 2,
+    "cz": [
+     [
+      "结实的",
+      1
+     ],
+     [
+      "卡车",
+      3
+     ],
+     [
+      "石头",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The farmer chose that robust horse because it could work all day without rest.",
+    "zh": "农夫选了那匹强健的马，因为它能整天地干活不休息。",
+    "g": 3,
+    "cz": [
+     [
+      "农夫",
+      1
+     ],
+     [
+      "强健",
+      4
+     ],
+     [
+      "马",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "romance",
+  "zh": "浪漫",
+  "syllables": [
+   "ro",
+   "mance"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "This movie is a romance.",
+    "zh": "这部电影是个爱情故事。",
+    "g": 1,
+    "cz": [
+     [
+      "电影",
+      1
+     ],
+     [
+      "爱情故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old book tells a sweet romance story.",
+    "zh": "这本旧书讲了一个甜甜的爱情故事。",
+    "g": 2,
+    "cz": [
+     [
+      "旧书",
+      2
+     ],
+     [
+      "爱情故事",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In the movie, a sweet romance grows between two friends during the long journey.",
+    "zh": "在电影里，一段甜甜的恋情在两个朋友的旅途中慢慢生长。",
+    "g": 3,
+    "cz": [
+     [
+      "恋情",
+      5
+     ],
+     [
+      "朋友",
+      9
+     ],
+     [
+      "旅途",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "royalty",
+  "zh": "王室",
+  "syllables": [
+   "roy",
+   "al",
+   "ty"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The king is royalty.",
+    "zh": "国王是王室成员。",
+    "g": 1,
+    "cz": [
+     [
+      "国王",
+      1
+     ],
+     [
+      "王室",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "People waved flags to welcome the visiting royalty.",
+    "zh": "人们挥舞旗帜欢迎来访的王室。",
+    "g": 2,
+    "cz": [
+     [
+      "人们",
+      0
+     ],
+     [
+      "旗帜",
+      2
+     ],
+     [
+      "王室",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The young prince grew up inside the castle with other members of the royalty.",
+    "zh": "小王子在城堡里和其他王室成员一起长大。",
+    "g": 3,
+    "cz": [
+     [
+      "王子",
+      2
+     ],
+     [
+      "城堡",
+      7
+     ],
+     [
+      "王室",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ruby",
+  "zh": "红宝石",
+  "syllables": [
+   "ru",
+   "by"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "This red gem is a ruby.",
+    "zh": "这颗红色的宝石是红宝石。",
+    "g": 1,
+    "cz": [
+     [
+      "宝石",
+      2
+     ],
+     [
+      "红宝石",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The queen wore a shiny ruby on her crown.",
+    "zh": "女王在王冠上戴着一颗闪亮的红宝石。",
+    "g": 2,
+    "cz": [
+     [
+      "女王",
+      1
+     ],
+     [
+      "王冠",
+      8
+     ],
+     [
+      "红宝石",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The story says a huge ruby glows like fire deep inside the dark cave.",
+    "zh": "故事说有一颗巨大的红宝石在黑暗洞穴深处像火一样发光。",
+    "g": 3,
+    "cz": [
+     [
+      "红宝石",
+      5
+     ],
+     [
+      "黑暗",
+      12
+     ],
+     [
+      "洞穴",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rupture",
+  "zh": "破裂",
+  "syllables": [
+   "rup",
+   "ture"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The dam could rupture.",
+    "zh": "大坝可能会破裂。",
+    "g": 1,
+    "cz": [
+     [
+      "大坝",
+      1
+     ],
+     [
+      "破裂",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Too much pressure made the old pipe rupture.",
+    "zh": "太大的压力使旧水管破裂了。",
+    "g": 2,
+    "cz": [
+     [
+      "压力",
+      2
+     ],
+     [
+      "水管",
+      6
+     ],
+     [
+      "破裂",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "If the water keeps rising, the old dam could rupture and flood the fields.",
+    "zh": "如果水继续上涨，旧坝可能破裂，淹没下面的田地。",
+    "g": 3,
+    "cz": [
+     [
+      "水",
+      2
+     ],
+     [
+      "上涨",
+      4
+     ],
+     [
+      "破裂",
+      9
+     ],
+     [
+      "田地",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ruthless",
+  "zh": "无情的",
+  "syllables": [
+   "ruth",
+   "less"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The pirate captain was ruthless.",
+    "zh": "海盗船长非常无情。",
+    "g": 1,
+    "cz": [
+     [
+      "海盗船长",
+      1
+     ],
+     [
+      "无情",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The ruthless wind knocked down the old fence.",
+    "zh": "无情的狂风吹倒了旧篱笆。",
+    "g": 2,
+    "cz": [
+     [
+      "无情",
+      1
+     ],
+     [
+      "狂风",
+      2
+     ],
+     [
+      "篱笆",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The ruthless frost killed all the flowers the children had planted in the garden.",
+    "zh": "无情的霜冻冻死了孩子们种在花园里的所有花。",
+    "g": 3,
+    "cz": [
+     [
+      "无情",
+      1
+     ],
+     [
+      "霜冻",
+      2
+     ],
+     [
+      "孩子",
+      8
+     ],
+     [
+      "花园",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "safeguard",
+  "zh": "保护",
+  "syllables": [
+   "safe",
+   "guard"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Seat belts safeguard us.",
+    "zh": "安全带保护我们。",
+    "g": 1,
+    "cz": [
+     [
+      "安全带",
+      1
+     ],
+     [
+      "保护",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "New laws safeguard the animals in the forest.",
+    "zh": "新法律保护森林里的动物。",
+    "g": 2,
+    "cz": [
+     [
+      "法律",
+      1
+     ],
+     [
+      "保护",
+      2
+     ],
+     [
+      "森林",
+      7
+     ],
+     [
+      "动物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Strong rules were written to safeguard the young turtles until they reach the sea.",
+    "zh": "人们制定了严格的规定，在小海龟游到大海前保护它们。",
+    "g": 3,
+    "cz": [
+     [
+      "规定",
+      1
+     ],
+     [
+      "海龟",
+      8
+     ],
+     [
+      "保护",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "salmon",
+  "zh": "鲑鱼",
+  "syllables": [
+   "sal",
+   "mon"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Bears love to eat salmon.",
+    "zh": "熊爱吃鲑鱼。",
+    "g": 1,
+    "cz": [
+     [
+      "熊",
+      0
+     ],
+     [
+      "鲑鱼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The salmon swim up the river to lay eggs.",
+    "zh": "鲑鱼游上河去产卵。",
+    "g": 2,
+    "cz": [
+     [
+      "鲑鱼",
+      1
+     ],
+     [
+      "游",
+      2
+     ],
+     [
+      "产卵",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The salmon swim upstream to lay their eggs in the same cool river pool.",
+    "zh": "鲑鱼逆流而上，到同一个清凉的河湾里产卵。",
+    "g": 3,
+    "cz": [
+     [
+      "鲑鱼",
+      1
+     ],
+     [
+      "逆流而上",
+      3
+     ],
+     [
+      "产卵",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "salvation",
+  "zh": "拯救",
+  "syllables": [
+   "sal",
+   "va",
+   "tion"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The rain was our salvation.",
+    "zh": "这场雨是我们的救星。",
+    "g": 1,
+    "cz": [
+     [
+      "雨",
+      1
+     ],
+     [
+      "救星",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The rescue boat brought salvation to the family.",
+    "zh": "救援船给这家人带来了拯救。",
+    "g": 2,
+    "cz": [
+     [
+      "救援船",
+      2
+     ],
+     [
+      "家人",
+      7
+     ],
+     [
+      "拯救",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "When the flood hit, a brave pilot brought salvation to people on the roofs.",
+    "zh": "洪水袭来时，一位勇敢的飞行员给屋顶上的人们带来了拯救。",
+    "g": 3,
+    "cz": [
+     [
+      "洪水",
+      2
+     ],
+     [
+      "飞行员",
+      6
+     ],
+     [
+      "屋顶",
+      13
+     ],
+     [
+      "拯救",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sanction",
+  "zh": "制裁",
+  "syllables": [
+   "sanc",
+   "tion"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The sanction stopped all trade.",
+    "zh": "制裁让贸易停了下来。",
+    "g": 1,
+    "cz": [
+     [
+      "制裁",
+      1
+     ],
+     [
+      "贸易",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Several countries placed a sanction on trade.",
+    "zh": "几个国家对贸易实施了制裁。",
+    "g": 2,
+    "cz": [
+     [
+      "国家",
+      1
+     ],
+     [
+      "贸易",
+      6
+     ],
+     [
+      "制裁",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Many countries voted to sanction trade until the two sides agreed to peace.",
+    "zh": "许多国家投票决定制裁贸易，直到双方同意和谈。",
+    "g": 3,
+    "cz": [
+     [
+      "国家",
+      1
+     ],
+     [
+      "制裁",
+      4
+     ],
+     [
+      "贸易",
+      5
+     ],
+     [
+      "和谈",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sardine",
+  "zh": "沙丁鱼",
+  "syllables": [
+   "sar",
+   "dine"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "I ate a tiny sardine.",
+    "zh": "我吃了一条小沙丁鱼。",
+    "g": 1,
+    "cz": [
+     [
+      "吃",
+      1
+     ],
+     [
+      "沙丁鱼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The pizza was covered with cheese and sardines.",
+    "zh": "披萨上铺满了奶酪和沙丁鱼。",
+    "g": 2,
+    "cz": [
+     [
+      "披萨",
+      1
+     ],
+     [
+      "奶酪",
+      5
+     ],
+     [
+      "沙丁鱼",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The fisherman packed each sardine into a small tin for the market.",
+    "zh": "渔夫把每条沙丁鱼装进小罐头，拿去市场卖。",
+    "g": 3,
+    "cz": [
+     [
+      "渔夫",
+      1
+     ],
+     [
+      "沙丁鱼",
+      4
+     ],
+     [
+      "罐头",
+      8
+     ],
+     [
+      "市场",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "satisfactorily",
+  "zh": "令人满意地",
+  "syllables": [
+   "sat",
+   "is",
+   "fac",
+   "tor",
+   "i",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4,
+   1,
+   4
+  ],
+  "pos": "adv",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "He finished the work satisfactorily.",
+    "zh": "他令人满意地完成了工作。",
+    "g": 1,
+    "cz": [
+     [
+      "令人满意地",
+      4
+     ],
+     [
+      "完成",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The young student answered every question satisfactorily.",
+    "zh": "这个年轻的学生令人满意地回答了每个问题。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      2
+     ],
+     [
+      "令人满意地",
+      6
+     ],
+     [
+      "问题",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The mechanic repaired the engine satisfactorily, so the family could drive to the lake.",
+    "zh": "技师令人满意地修好了发动机，一家人终于能开车去湖边了。",
+    "g": 3,
+    "cz": [
+     [
+      "技师",
+      1
+     ],
+     [
+      "令人满意地",
+      5
+     ],
+     [
+      "发动机",
+      4
+     ],
+     [
+      "湖边",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "saturate",
+  "zh": "浸透",
+  "syllables": [
+   "sat",
+   "u",
+   "rate"
+  ],
+  "tones": [
+   1,
+   4,
+   2
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Water can saturate a sponge.",
+    "zh": "水能把海绵浸透。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "海绵",
+      4
+     ],
+     [
+      "浸透",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The heavy rain will saturate the dry ground.",
+    "zh": "大雨将浸透干燥的地面。",
+    "g": 2,
+    "cz": [
+     [
+      "大雨",
+      2
+     ],
+     [
+      "浸透",
+      4
+     ],
+     [
+      "地面",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After the storm, the rain continued to saturate the soft ground in the garden.",
+    "zh": "暴雨过后，雨水继续浸透花园里松软的地面。",
+    "g": 3,
+    "cz": [
+     [
+      "雨水",
+      4
+     ],
+     [
+      "浸透",
+      7
+     ],
+     [
+      "花园",
+      13
+     ],
+     [
+      "地面",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "saturation",
+  "zh": "饱和",
+  "syllables": [
+   "sat",
+   "u",
+   "ra",
+   "tion"
+  ],
+  "tones": [
+   1,
+   4,
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The sponge reached saturation.",
+    "zh": "海绵达到了饱和。",
+    "g": 1,
+    "cz": [
+     [
+      "海绵",
+      1
+     ],
+     [
+      "饱和",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The long rain brought the field to saturation.",
+    "zh": "连绵的降雨使田地达到饱和。",
+    "g": 2,
+    "cz": [
+     [
+      "降雨",
+      2
+     ],
+     [
+      "田地",
+      5
+     ],
+     [
+      "饱和",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The soil reached saturation after days of rain, so no seeds could be planted.",
+    "zh": "下了几天雨后土壤达到饱和，所以还不能播种。",
+    "g": 3,
+    "cz": [
+     [
+      "雨",
+      7
+     ],
+     [
+      "土壤",
+      1
+     ],
+     [
+      "饱和",
+      3
+     ],
+     [
+      "播种",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "saturn",
+  "zh": "土星",
+  "syllables": [
+   "sat",
+   "urn"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Saturn has bright rings.",
+    "zh": "土星有明亮的光环。",
+    "g": 1,
+    "cz": [
+     [
+      "土星",
+      0
+     ],
+     [
+      "光环",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Saturn is the sixth planet from the sun.",
+    "zh": "土星是离太阳第六近的行星。",
+    "g": 2,
+    "cz": [
+     [
+      "土星",
+      0
+     ],
+     [
+      "太阳",
+      7
+     ],
+     [
+      "行星",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Scientists say Saturn has bright rings of ice that circle the giant planet.",
+    "zh": "科学家说，土星有冰构成的明亮光环环绕这颗巨大行星。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "土星",
+      2
+     ],
+     [
+      "光环",
+      5
+     ],
+     [
+      "行星",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scarcity",
+  "zh": "短缺",
+  "syllables": [
+   "scar",
+   "ci",
+   "ty"
+  ],
+  "tones": [
+   1,
+   4,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "A scarcity of rain hurts farms.",
+    "zh": "雨水短缺会伤害农田。",
+    "g": 1,
+    "cz": [
+     [
+      "短缺",
+      1
+     ],
+     [
+      "农田",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The scarcity of clean water is a serious problem.",
+    "zh": "清洁水的短缺是个严重问题。",
+    "g": 2,
+    "cz": [
+     [
+      "清洁水",
+      4
+     ],
+     [
+      "短缺",
+      1
+     ],
+     [
+      "问题",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "During the dry summer, the scarcity of vegetables made prices rise in every market.",
+    "zh": "干燥的夏天蔬菜稀缺，使每个市场的价格都上涨了。",
+    "g": 3,
+    "cz": [
+     [
+      "蔬菜",
+      7
+     ],
+     [
+      "稀缺",
+      5
+     ],
+     [
+      "市场",
+      13
+     ],
+     [
+      "价格",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scarlet",
+  "zh": "猩红色",
+  "syllables": [
+   "scar",
+   "let"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The maple leaf is scarlet.",
+    "zh": "枫叶是猩红色的。",
+    "g": 1,
+    "cz": [
+     [
+      "枫叶",
+      2
+     ],
+     [
+      "猩红色",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She wore a scarlet ribbon in her hair.",
+    "zh": "她头发上系着一条猩红色的缎带。",
+    "g": 2,
+    "cz": [
+     [
+      "头发",
+      7
+     ],
+     [
+      "猩红色",
+      3
+     ],
+     [
+      "缎带",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In autumn the hillside turns scarlet as the maple leaves change color.",
+    "zh": "秋天，山坡随着枫叶变色变成猩红色。",
+    "g": 3,
+    "cz": [
+     [
+      "秋天",
+      1
+     ],
+     [
+      "山坡",
+      3
+     ],
+     [
+      "枫叶",
+      9
+     ],
+     [
+      "猩红色",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scoff",
+  "zh": "嘲笑",
+  "syllables": [
+   "scoff"
+  ],
+  "tones": [
+   2
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Don't scoff at others.",
+    "zh": "不要嘲笑别人。",
+    "g": 1,
+    "cz": [
+     [
+      "嘲笑",
+      1
+     ],
+     [
+      "别人",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Some people scoffed at his strange new idea.",
+    "zh": "有人嘲笑他奇怪的新想法。",
+    "g": 2,
+    "cz": [
+     [
+      "嘲笑",
+      2
+     ],
+     [
+      "想法",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The older boys would scoff at her plan, but later they all joined it.",
+    "zh": "大男孩们本来嘲笑她的计划，后来全都加入了。",
+    "g": 3,
+    "cz": [
+     [
+      "大男孩",
+      2
+     ],
+     [
+      "嘲笑",
+      4
+     ],
+     [
+      "计划",
+      7
+     ],
+     [
+      "加入",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scorch",
+  "zh": "烧焦",
+  "syllables": [
+   "scorch"
+  ],
+  "tones": [
+   1
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The hot sun can scorch grass.",
+    "zh": "烈日能把青草烤焦。",
+    "g": 1,
+    "cz": [
+     [
+      "烈日",
+      2
+     ],
+     [
+      "青草",
+      5
+     ],
+     [
+      "烤焦",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Careless sparks from the fire scorched the dry leaves.",
+    "zh": "火星不小心烧焦了干树叶。",
+    "g": 2,
+    "cz": [
+     [
+      "火星",
+      1
+     ],
+     [
+      "烧焦",
+      5
+     ],
+     [
+      "树叶",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The desert sun is so strong it can scorch the leaves of small plants.",
+    "zh": "沙漠的太阳非常猛烈，能烧焦小植物的叶子。",
+    "g": 3,
+    "cz": [
+     [
+      "沙漠",
+      1
+     ],
+     [
+      "太阳",
+      2
+     ],
+     [
+      "烧焦",
+      8
+     ],
+     [
+      "叶子",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]

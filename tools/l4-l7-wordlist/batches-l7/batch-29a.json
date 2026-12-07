@@ -1,0 +1,1943 @@
+[
+  {
+    "word": "softness",
+    "zh": "柔软",
+    "syllables": [
+      "soft",
+      "ness"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Feel the softness of the cat.",
+        "zh": "感受小猫毛的柔软。",
+        "g": 1,
+        "cz": [
+          [
+            "猫",
+            5
+          ],
+          [
+            "柔软",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "We all enjoyed the softness of the new pillows.",
+        "zh": "我们都很喜欢新枕头的柔软。",
+        "g": 2,
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "枕头",
+            8
+          ],
+          [
+            "柔软",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The baby fell asleep quickly because of the softness of the warm blanket.",
+        "zh": "因为温暖的毯子很柔软，宝宝很快就睡着了。",
+        "g": 3,
+        "cz": [
+          [
+            "毯子",
+            12
+          ],
+          [
+            "柔软",
+            8
+          ],
+          [
+            "宝宝",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "solidarity",
+    "zh": "团结",
+    "syllables": [
+      "so",
+      "li",
+      "da",
+      "ri",
+      "ty"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Teamwork shows our solidarity.",
+        "zh": "团队合作展现我们的团结。",
+        "g": 1,
+        "cz": [
+          [
+            "我们",
+            2
+          ],
+          [
+            "团结",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The team showed great solidarity during the hard times.",
+        "zh": "在困难时期，团队表现出极大的团结。",
+        "g": 2,
+        "cz": [
+          [
+            "困难",
+            7
+          ],
+          [
+            "团队",
+            1
+          ],
+          [
+            "团结",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "When the flood came, the solidarity of the whole town helped everyone stay safe.",
+        "zh": "洪水来的时候，全镇的团结帮助每个人平安渡过难关。",
+        "g": 3,
+        "cz": [
+          [
+            "洪水",
+            2
+          ],
+          [
+            "团结",
+            5
+          ],
+          [
+            "每个人",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "solidify",
+    "zh": "凝固",
+    "syllables": [
+      "so",
+      "lid",
+      "i",
+      "fy"
+    ],
+    "tones": [
+      1,
+      2,
+      4,
+      2
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The jelly will solidify soon.",
+        "zh": "果冻很快会凝固。",
+        "g": 1,
+        "cz": [
+          [
+            "果冻",
+            1
+          ],
+          [
+            "凝固",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Melted chocolate will solidify in the cool air.",
+        "zh": "融化的巧克力在凉爽空气中会凝固。",
+        "g": 2,
+        "cz": [
+          [
+            "巧克力",
+            1
+          ],
+          [
+            "空气",
+            7
+          ],
+          [
+            "凝固",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The volcano's hot lava will slowly solidify into dark rock as it cools down.",
+        "zh": "火山的热岩浆冷却时会慢慢凝固成深色岩石。",
+        "g": 3,
+        "cz": [
+          [
+            "火山",
+            1
+          ],
+          [
+            "岩浆",
+            3
+          ],
+          [
+            "凝固",
+            6
+          ],
+          [
+            "岩石",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "solitary",
+    "zh": "独居的",
+    "syllables": [
+      "sol",
+      "i",
+      "tar",
+      "y"
+    ],
+    "tones": [
+      1,
+      2,
+      3,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "That bear is a solitary animal.",
+        "zh": "那只熊是独居的动物。",
+        "g": 1,
+        "cz": [
+          [
+            "熊",
+            1
+          ],
+          [
+            "独居的",
+            4
+          ],
+          [
+            "动物",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "A solitary owl hunted quietly in the night woods.",
+        "zh": "一只独居的猫头鹰在夜晚的树林里安静捕猎。",
+        "g": 2,
+        "cz": [
+          [
+            "独居的",
+            1
+          ],
+          [
+            "猫头鹰",
+            2
+          ],
+          [
+            "树林",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "He enjoyed his solitary walk in the quiet forest, thinking about his long day.",
+        "zh": "他喜欢独自走在安静的森林里，思考这漫长的一天。",
+        "g": 3,
+        "cz": [
+          [
+            "独自",
+            3
+          ],
+          [
+            "安静",
+            7
+          ],
+          [
+            "森林",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "solo",
+    "zh": "独奏",
+    "syllables": [
+      "so",
+      "lo"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "She played a piano solo.",
+        "zh": "她弹了一首钢琴独奏。",
+        "g": 1,
+        "cz": [
+          [
+            "弹",
+            1
+          ],
+          [
+            "钢琴",
+            3
+          ],
+          [
+            "独奏",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "His drum solo surprised everyone at the show.",
+        "zh": "演出上他的独奏让每个人都很惊讶。",
+        "g": 2,
+        "cz": [
+          [
+            "演出",
+            7
+          ],
+          [
+            "独奏",
+            2
+          ],
+          [
+            "每个人",
+            4
+          ],
+          [
+            "惊讶",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "After months of practice, she played her piano solo perfectly in front of everyone.",
+        "zh": "经过数月练习，她在大家面前完美地完成了钢琴独奏。",
+        "g": 3,
+        "cz": [
+          [
+            "练习",
+            3
+          ],
+          [
+            "大家",
+            13
+          ],
+          [
+            "钢琴",
+            7
+          ],
+          [
+            "独奏",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "solvable",
+    "zh": "可解决的",
+    "syllables": [
+      "solv",
+      "a",
+      "ble"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This math problem is solvable.",
+        "zh": "这道数学题是可解的。",
+        "g": 1,
+        "cz": [
+          [
+            "数学题",
+            2
+          ],
+          [
+            "可解的",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "This puzzle is solvable if you think carefully.",
+        "zh": "只要仔细思考，这道谜题就是可解的。",
+        "g": 2,
+        "cz": [
+          [
+            "思考",
+            6
+          ],
+          [
+            "谜题",
+            1
+          ],
+          [
+            "可解的",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The teacher promised that every problem on the test would be solvable for us.",
+        "zh": "老师保证考试里的每道题对我们来说都是可解的。",
+        "g": 3,
+        "cz": [
+          [
+            "老师",
+            1
+          ],
+          [
+            "考试",
+            8
+          ],
+          [
+            "题",
+            5
+          ],
+          [
+            "可解的",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "sophisticate",
+    "zh": "老练的人",
+    "syllables": [
+      "so",
+      "phis",
+      "ti",
+      "cate"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Uncle Li is a sophisticate.",
+        "zh": "李叔叔是个老练的人。",
+        "g": 1,
+        "cz": [
+          [
+            "李叔叔",
+            0
+          ],
+          [
+            "老练的人",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "That well-traveled writer is a sophisticate with fine taste.",
+        "zh": "那位阅历丰富的作家是位老练的人。",
+        "g": 2,
+        "cz": [
+          [
+            "阅历丰富的",
+            1
+          ],
+          [
+            "作家",
+            2
+          ],
+          [
+            "老练的人",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Living in many capitals made the ambassador a sophisticate who could talk with anyone.",
+        "zh": "在多个首都生活让这位大使成为能与任何人交谈的老练的人。",
+        "g": 3,
+        "cz": [
+          [
+            "首都",
+            3
+          ],
+          [
+            "大使",
+            6
+          ],
+          [
+            "老练的人",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "sorrowful",
+    "zh": "悲伤的",
+    "syllables": [
+      "sor",
+      "row",
+      "ful"
+    ],
+    "tones": [
+      1,
+      2,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The sad song sounded sorrowful.",
+        "zh": "这首哀歌听起来很悲伤。",
+        "g": 1,
+        "cz": [
+          [
+            "歌",
+            2
+          ],
+          [
+            "悲伤",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "She felt sorrowful after her best friend moved away.",
+        "zh": "最好的朋友搬走后，她感到很悲伤。",
+        "g": 2,
+        "cz": [
+          [
+            "朋友",
+            6
+          ],
+          [
+            "悲伤",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The family felt sorrowful while saying goodbye to their old house on moving day.",
+        "zh": "搬家那天，全家人告别老房子时都感到很悲伤。",
+        "g": 3,
+        "cz": [
+          [
+            "搬家",
+            12
+          ],
+          [
+            "老房子",
+            10
+          ],
+          [
+            "悲伤",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "southwards",
+    "zh": "向南",
+    "syllables": [
+      "south",
+      "wards"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The birds flew southwards.",
+        "zh": "鸟儿们向南飞去。",
+        "g": 1,
+        "cz": [
+          [
+            "鸟儿",
+            1
+          ],
+          [
+            "向南",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "We drove southwards to find warmer weather for winter.",
+        "zh": "为了寻找温暖的冬天，我们开车向南。",
+        "g": 2,
+        "cz": [
+          [
+            "为了",
+            0
+          ],
+          [
+            "温暖的",
+            5
+          ],
+          [
+            "开车",
+            1
+          ],
+          [
+            "向南",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Each autumn, geese fly southwards to spend the cold winter in warm southern places.",
+        "zh": "每年秋天，鹅群向南飞到温暖的南方过寒冷的冬天。",
+        "g": 3,
+        "cz": [
+          [
+            "每年秋天",
+            1
+          ],
+          [
+            "向南",
+            4
+          ],
+          [
+            "温暖的",
+            11
+          ],
+          [
+            "冬天",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "souvenir",
+    "zh": "纪念品",
+    "syllables": [
+      "sou",
+      "ve",
+      "nir"
+    ],
+    "tones": [
+      3,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "I bought a small souvenir.",
+        "zh": "我买了一件小纪念品。",
+        "g": 1,
+        "cz": [
+          [
+            "买",
+            1
+          ],
+          [
+            "纪念品",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Dad bought me a toy souvenir at the airport.",
+        "zh": "爸爸在机场给我买了个玩具纪念品。",
+        "g": 2,
+        "cz": [
+          [
+            "爸爸",
+            0
+          ],
+          [
+            "机场",
+            8
+          ],
+          [
+            "玩具",
+            4
+          ],
+          [
+            "纪念品",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "At the trip's end, each child picked a souvenir to remember the happy week.",
+        "zh": "旅程结束时，每个孩子都挑了一件纪念品来记住快乐的一周。",
+        "g": 3,
+        "cz": [
+          [
+            "旅程",
+            2
+          ],
+          [
+            "孩子",
+            5
+          ],
+          [
+            "纪念品",
+            8
+          ],
+          [
+            "快乐",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "sovereign",
+    "zh": "君主",
+    "syllables": [
+      "sov",
+      "er",
+      "eign"
+    ],
+    "tones": [
+      1,
+      4,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The queen ruled as a sovereign.",
+        "zh": "女王作为君主统治国家。",
+        "g": 1,
+        "cz": [
+          [
+            "女王",
+            1
+          ],
+          [
+            "君主",
+            5
+          ],
+          [
+            "统治",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "A wise sovereign once ruled this land long ago.",
+        "zh": "一位英明的君主很久以前统治这片土地。",
+        "g": 2,
+        "cz": [
+          [
+            "英明的",
+            1
+          ],
+          [
+            "君主",
+            2
+          ],
+          [
+            "统治",
+            4
+          ],
+          [
+            "土地",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Museum coins showed the face of the sovereign who ruled three hundred years ago.",
+        "zh": "博物馆的硬币上印着三百年前统治这里的君主的面孔。",
+        "g": 3,
+        "cz": [
+          [
+            "博物馆",
+            0
+          ],
+          [
+            "硬币",
+            1
+          ],
+          [
+            "君主",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "soy",
+    "zh": "酱油",
+    "syllables": [
+      "soy"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "I love soy sauce on rice.",
+        "zh": "我喜欢米饭上加酱油。",
+        "g": 1,
+        "cz": [
+          [
+            "喜欢",
+            1
+          ],
+          [
+            "米饭",
+            5
+          ],
+          [
+            "酱油",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Grandma adds a little soy to her tasty soup.",
+        "zh": "奶奶往美味的汤里加一点酱油。",
+        "g": 2,
+        "cz": [
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "汤",
+            8
+          ],
+          [
+            "一点",
+            3
+          ],
+          [
+            "酱油",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Local farmers grow soy and corn, and much of the soy becomes cooking oil.",
+        "zh": "当地农民种植大豆和玉米，很多大豆被做成食用油。",
+        "g": 3,
+        "cz": [
+          [
+            "当地",
+            0
+          ],
+          [
+            "农民",
+            1
+          ],
+          [
+            "大豆",
+            3
+          ],
+          [
+            "玉米",
+            5
+          ],
+          [
+            "食用油",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "spacious",
+    "zh": "宽敞的",
+    "syllables": [
+      "spa",
+      "cious"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Our new classroom is spacious.",
+        "zh": "我们的新教室很宽敞。",
+        "g": 1,
+        "cz": [
+          [
+            "新",
+            1
+          ],
+          [
+            "教室",
+            2
+          ],
+          [
+            "宽敞",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Our spacious new apartment is near the city park.",
+        "zh": "我们宽敞的新公寓在城市公园附近。",
+        "g": 2,
+        "cz": [
+          [
+            "宽敞的",
+            1
+          ],
+          [
+            "新",
+            2
+          ],
+          [
+            "公寓",
+            3
+          ],
+          [
+            "公园",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The spacious reading room gave every student a comfortable place to study before exams.",
+        "zh": "宽敞的阅览室给每个学生一个舒适的地方来复习。",
+        "g": 3,
+        "cz": [
+          [
+            "宽敞的",
+            1
+          ],
+          [
+            "阅览室",
+            3
+          ],
+          [
+            "学生",
+            6
+          ],
+          [
+            "复习",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "spatial",
+    "zh": "空间的",
+    "syllables": [
+      "spa",
+      "tial"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This game tests spatial thinking.",
+        "zh": "这个游戏考验空间思维。",
+        "g": 1,
+        "cz": [
+          [
+            "游戏",
+            1
+          ],
+          [
+            "考验",
+            2
+          ],
+          [
+            "空间",
+            3
+          ],
+          [
+            "思维",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Good drivers have strong spatial awareness on busy roads.",
+        "zh": "好的司机在繁忙道路上空间感知力很强。",
+        "g": 2,
+        "cz": [
+          [
+            "司机",
+            1
+          ],
+          [
+            "道路",
+            8
+          ],
+          [
+            "空间",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Tangram puzzles help children build spatial skills by turning shapes in their minds first.",
+        "zh": "七巧板谜题帮助儿童先在脑中转动图形来建立空间技能。",
+        "g": 3,
+        "cz": [
+          [
+            "七巧板",
+            0
+          ],
+          [
+            "谜题",
+            1
+          ],
+          [
+            "儿童",
+            3
+          ],
+          [
+            "空间",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "specifically",
+    "zh": "特地",
+    "syllables": [
+      "spe",
+      "ci",
+      "fi",
+      "cal",
+      "ly"
+    ],
+    "tones": [
+      4,
+      1,
+      3,
+      2,
+      4
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "He joined specifically to help us.",
+        "zh": "他加入就是为了特地帮助我们。",
+        "g": 1,
+        "cz": [
+          [
+            "加入",
+            1
+          ],
+          [
+            "特地",
+            2
+          ],
+          [
+            "帮助",
+            4
+          ],
+          [
+            "我们",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The gym was built specifically for students in wheelchairs.",
+        "zh": "这座体育馆是特地给坐轮椅的学生建的。",
+        "g": 2,
+        "cz": [
+          [
+            "体育馆",
+            1
+          ],
+          [
+            "特地",
+            4
+          ],
+          [
+            "学生",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The playground was designed specifically for younger children, with low slides and soft ground.",
+        "zh": "这座游乐场特地设计给年幼的孩子，滑梯低矮地面柔软。",
+        "g": 3,
+        "cz": [
+          [
+            "游乐场",
+            1
+          ],
+          [
+            "特地",
+            4
+          ],
+          [
+            "孩子",
+            7
+          ],
+          [
+            "滑梯",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "specification",
+    "zh": "规格",
+    "syllables": [
+      "spec",
+      "i",
+      "fi",
+      "ca",
+      "tion"
+    ],
+    "tones": [
+      1,
+      2,
+      3,
+      4,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Read the specification before building.",
+        "zh": "先读规格再搭建。",
+        "g": 1,
+        "cz": [
+          [
+            "规格",
+            2
+          ],
+          [
+            "搭建",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The builder followed the specification for the new treehouse.",
+        "zh": "建造者按照新树屋的规格来施工。",
+        "g": 2,
+        "cz": [
+          [
+            "建造者",
+            1
+          ],
+          [
+            "树屋",
+            8
+          ],
+          [
+            "规格",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Before the factory builds the new model, each specification is checked by the engineer.",
+        "zh": "工厂投产新模型之前，每项规格都要经过工程师检查。",
+        "g": 3,
+        "cz": [
+          [
+            "工厂",
+            2
+          ],
+          [
+            "模型",
+            6
+          ],
+          [
+            "规格",
+            8
+          ],
+          [
+            "工程师",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "spectacular",
+    "zh": "壮观的",
+    "syllables": [
+      "spec",
+      "tac",
+      "u",
+      "lar"
+    ],
+    "tones": [
+      2,
+      1,
+      4,
+      2
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The fireworks were spectacular.",
+        "zh": "烟花表演很壮观。",
+        "g": 1,
+        "cz": [
+          [
+            "烟花",
+            1
+          ],
+          [
+            "壮观",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The sunset over the sea was truly spectacular tonight.",
+        "zh": "今晚海上日落真的非常壮观。",
+        "g": 2,
+        "cz": [
+          [
+            "今晚",
+            8
+          ],
+          [
+            "海上日落",
+            1
+          ],
+          [
+            "壮观",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "From the lookout, we saw the spectacular waterfall dropping between two tall misty mountains.",
+        "zh": "从瞭望台我们看到壮观的瀑布从两座高山间落下。",
+        "g": 3,
+        "cz": [
+          [
+            "瞭望台",
+            2
+          ],
+          [
+            "壮观的",
+            6
+          ],
+          [
+            "瀑布",
+            7
+          ],
+          [
+            "高山",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "spectator",
+    "zh": "观众",
+    "syllables": [
+      "spec",
+      "ta",
+      "tor"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Each spectator clapped and cheered.",
+        "zh": "每位观众都鼓掌欢呼。",
+        "g": 1,
+        "cz": [
+          [
+            "观众",
+            1
+          ],
+          [
+            "鼓掌",
+            2
+          ],
+          [
+            "欢呼",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Every spectator watched the exciting final game closely.",
+        "zh": "每位观众都聚精会神地看这场激动人心的决赛。",
+        "g": 2,
+        "cz": [
+          [
+            "观众",
+            1
+          ],
+          [
+            "激动人心的",
+            4
+          ],
+          [
+            "决赛",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The referee stopped the match when one excited spectator ran onto the field.",
+        "zh": "一名激动的观众跑进球场时，裁判中止了比赛。",
+        "g": 3,
+        "cz": [
+          [
+            "观众",
+            8
+          ],
+          [
+            "裁判",
+            1
+          ],
+          [
+            "比赛",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "spectrum",
+    "zh": "光谱",
+    "syllables": [
+      "spec",
+      "trum"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "A rainbow shows a spectrum.",
+        "zh": "彩虹展现出光谱。",
+        "g": 1,
+        "cz": [
+          [
+            "彩虹",
+            1
+          ],
+          [
+            "光谱",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Prisms can split white light into a colorful spectrum.",
+        "zh": "棱镜能把白光分成彩色光谱。",
+        "g": 2,
+        "cz": [
+          [
+            "棱镜",
+            0
+          ],
+          [
+            "白光",
+            4
+          ],
+          [
+            "光谱",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "Sunlight through raindrops makes a spectrum of colors that looks like a rainbow.",
+        "zh": "阳光穿过雨滴形成彩色光谱，看起来就像彩虹。",
+        "g": 3,
+        "cz": [
+          [
+            "阳光",
+            0
+          ],
+          [
+            "雨滴",
+            2
+          ],
+          [
+            "光谱",
+            5
+          ],
+          [
+            "彩虹",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "speculate",
+    "zh": "推测",
+    "syllables": [
+      "spec",
+      "u",
+      "late"
+    ],
+    "tones": [
+      1,
+      3,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Scientists speculate about distant stars.",
+        "zh": "科学家们推测遥远的恒星。",
+        "g": 1,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "推测",
+            1
+          ],
+          [
+            "恒星",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "We can only speculate why the old ship sank.",
+        "zh": "我们只能推测那艘古船沉没的原因。",
+        "g": 2,
+        "cz": [
+          [
+            "只能",
+            2
+          ],
+          [
+            "推测",
+            3
+          ],
+          [
+            "古船",
+            7
+          ],
+          [
+            "沉没",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "With no records left, scientists must speculate how ancient people built the stone circle.",
+        "zh": "由于没有留下记录，科学家只能推测古人如何建造巨石阵。",
+        "g": 3,
+        "cz": [
+          [
+            "记录",
+            2
+          ],
+          [
+            "科学家",
+            4
+          ],
+          [
+            "推测",
+            6
+          ],
+          [
+            "古人",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "spherical",
+    "zh": "球形的",
+    "syllables": [
+      "spher",
+      "i",
+      "cal"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The globe is a spherical map.",
+        "zh": "地球仪是球形的地图。",
+        "g": 1,
+        "cz": [
+          [
+            "地球仪",
+            1
+          ],
+          [
+            "球形的",
+            4
+          ],
+          [
+            "地图",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Planets are usually spherical because gravity pulls them evenly.",
+        "zh": "行星通常是球形的，因为引力均匀地拉着它们。",
+        "g": 2,
+        "cz": [
+          [
+            "行星",
+            0
+          ],
+          [
+            "球形的",
+            3
+          ],
+          [
+            "引力",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Watching ships return over the sea, sailors believed the earth was spherical.",
+        "zh": "看着船只从海上归来，水手们相信地球是球形的。",
+        "g": 3,
+        "cz": [
+          [
+            "船只",
+            1
+          ],
+          [
+            "水手",
+            6
+          ],
+          [
+            "地球",
+            9
+          ],
+          [
+            "球形的",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "spice",
+    "zh": "香料",
+    "syllables": [
+      "spice"
+    ],
+    "tones": [
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This soup needs more spice.",
+        "zh": "这汤需要更多香料。",
+        "g": 1,
+        "cz": [
+          [
+            "汤",
+            1
+          ],
+          [
+            "香料",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Pepper is a common spice found in many kitchens.",
+        "zh": "胡椒是许多厨房里常见的香料。",
+        "g": 2,
+        "cz": [
+          [
+            "胡椒",
+            0
+          ],
+          [
+            "厨房",
+            8
+          ],
+          [
+            "常见",
+            3
+          ],
+          [
+            "香料",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Long ago, ships sailed far to bring rare spice plants from Asia to Europe.",
+        "zh": "很久以前，船只远航把稀有香料从亚洲带到欧洲。",
+        "g": 3,
+        "cz": [
+          [
+            "很久以前",
+            1
+          ],
+          [
+            "船只",
+            2
+          ],
+          [
+            "香料",
+            8
+          ],
+          [
+            "亚洲",
+            11
+          ],
+          [
+            "欧洲",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "spinal",
+    "zh": "脊椎的",
+    "syllables": [
+      "spi",
+      "nal"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Doctors study the spinal column.",
+        "zh": "医生研究脊柱的结构。",
+        "g": 1,
+        "cz": [
+          [
+            "医生",
+            0
+          ],
+          [
+            "研究",
+            1
+          ],
+          [
+            "脊柱的",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The spinal column protects the nerves inside our backs.",
+        "zh": "脊柱保护我们背部的神经。",
+        "g": 2,
+        "cz": [
+          [
+            "脊柱",
+            1
+          ],
+          [
+            "保护",
+            3
+          ],
+          [
+            "背部",
+            8
+          ],
+          [
+            "神经",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Lift boxes with a straight back to protect your spinal bones from getting hurt.",
+        "zh": "搬箱子时要挺直后背，保护你的脊椎骨骼不受伤害。",
+        "g": 3,
+        "cz": [
+          [
+            "搬箱子",
+            1
+          ],
+          [
+            "挺直",
+            4
+          ],
+          [
+            "保护",
+            7
+          ],
+          [
+            "脊椎",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "spiral",
+    "zh": "螺旋",
+    "syllables": [
+      "spi",
+      "ral"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The snail shell is a spiral.",
+        "zh": "蜗牛壳是螺旋形的。",
+        "g": 1,
+        "cz": [
+          [
+            "蜗牛壳",
+            2
+          ],
+          [
+            "螺旋形的",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "We climbed the spiral stairs inside the old tower.",
+        "zh": "我们爬上古塔里面的螺旋楼梯。",
+        "g": 2,
+        "cz": [
+          [
+            "爬上",
+            1
+          ],
+          [
+            "古塔",
+            8
+          ],
+          [
+            "螺旋楼梯",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "A snail carries its spiral shell, which grows from the center outward.",
+        "zh": "蜗牛随身背着螺旋壳，这壳从中心向外生长。",
+        "g": 3,
+        "cz": [
+          [
+            "蜗牛",
+            1
+          ],
+          [
+            "螺旋壳",
+            4
+          ],
+          [
+            "中心",
+            10
+          ],
+          [
+            "生长",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "spokesman",
+    "zh": "发言人",
+    "syllables": [
+      "spokes",
+      "man"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The spokesman answered our questions.",
+        "zh": "发言人回答了我们的问题。",
+        "g": 1,
+        "cz": [
+          [
+            "发言人",
+            1
+          ],
+          [
+            "回答",
+            2
+          ],
+          [
+            "问题",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The team's spokesman told everyone about the big win.",
+        "zh": "球队发言人向大家宣布了大胜的消息。",
+        "g": 2,
+        "cz": [
+          [
+            "球队",
+            1
+          ],
+          [
+            "发言人",
+            2
+          ],
+          [
+            "宣布",
+            3
+          ],
+          [
+            "消息",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "At the press meeting, the company spokesman explained the new safety rules to reporters.",
+        "zh": "在新闻发布会上，公司发言人向记者们解释了新的安全规则。",
+        "g": 3,
+        "cz": [
+          [
+            "新闻发布会",
+            3
+          ],
+          [
+            "公司",
+            5
+          ],
+          [
+            "发言人",
+            6
+          ],
+          [
+            "记者",
+            13
+          ]
+        ]
+      }
+    ]
+  }
+]
