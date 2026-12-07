@@ -1885,19 +1885,36 @@ function draw() {
   }
   cx.globalAlpha = 1;
   cx.restore(); cx.save();             // UI layer: HUD/pads/banner stay screen-pinned — punch/shake only shake the playfield
-  // HUD: combo capsule (kid, left) / progress pill (parent, right)
+  // HUD: combo capsule (kid, left) / score pill with coin / progress pill (parent, right)
   cx.textBaseline = 'middle'; cx.textAlign = 'left';
   var cbTxt = combo > 1 ? 'COMBO x' + combo : 'COMBO';
   var hot = combo >= 5;
   cx.font = '600 18px ' + FONT;
-  var cbW = cx.measureText(cbTxt).width + 30;
+  var cbW = 140;                                        // fixed — combo counting up must not nudge the score pill beside it (user call 2026-12-07)
   cx.fillStyle = hot ? 'rgba(255,94,156,0.20)' : 'rgba(255,255,255,0.07)';
   roundRect(14, 14, cbW, 36, 18); cx.fill();
   cx.strokeStyle = hot ? 'rgba(255,94,156,0.75)' : 'rgba(255,255,255,0.16)';
   cx.lineWidth = 2; roundRect(14, 14, cbW, 36, 18); cx.stroke();
   cx.fillStyle = hot ? '#ff8fc0' : combo > 1 ? '#e8e8f0' : 'rgba(232,232,240,0.4)';
   cx.fillText(cbTxt, 29, 33);
-  var prTxt = 'word ' + (wordIx + 1) + ' / ' + WORDS.length + (W < 560 ? '' : '  ·  ' + score);   // phones drop the score here: three HUD items + pause + gear can't share 393px (the result page shows the big score)
+  if (W >= 560) {                                       // score rides beside combo on wide screens; phones keep the three-item HUD — the result page still shows the big score
+    var scX = 14 + cbW + 10, scW = 86;                  // fixed width too — 4-digit scores fit, nothing reflows as it counts up
+    cx.fillStyle = 'rgba(255,255,255,0.07)';
+    roundRect(scX, 14, scW, 36, 18); cx.fill();
+    cx.strokeStyle = 'rgba(255,255,255,0.16)';
+    cx.lineWidth = 2; roundRect(scX, 14, scW, 36, 18); cx.stroke();
+    cx.fillStyle = '#ffe14d';                           // coin mark: same gold as the payoff float
+    cx.beginPath(); cx.arc(scX + 17, 32, 8.5, 0, 7); cx.fill();
+    cx.strokeStyle = 'rgba(10,12,26,0.4)';
+    cx.beginPath(); cx.arc(scX + 17, 32, 8.5, 0, 7); cx.stroke();
+    cx.fillStyle = 'rgba(255,255,255,0.6)';
+    cx.beginPath(); cx.arc(scX + 14, 29.5, 2.2, 0, 7); cx.fill();   // glint, same trick as the payoff coin
+    cx.font = '600 15px ' + FONT;
+    cx.fillStyle = '#e8e8f0'; cx.textAlign = 'right';
+    cx.fillText('' + score, scX + scW - 12, 33);
+    cx.textAlign = 'left';
+  }
+  var prTxt = 'word ' + (wordIx + 1) + ' / ' + WORDS.length;   // score moved beside combo — this pill is word progress only
   cx.font = (W < 560 ? 12 : 14) + 'px ' + FONT;
   var prW = cx.measureText(prTxt).width + 26;
   cx.fillStyle = 'rgba(255,255,255,0.07)';
