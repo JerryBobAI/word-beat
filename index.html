@@ -1383,16 +1383,16 @@ var vkPress = null;                     // {ch, t0} — the tapped cap sinks and
 var VK_ROWS = ['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM'];   // three letter rows; the space bar lives below on its own row — a real keyboard's space is a wide centre bar at the board's foot, not a sliver squeezed to row 3's end (user call, 2026-12-07)
 function vkKeys() {                     // geometry, recomputed per call — W/H are live
   var gap = 7, kh = Math.max(38, Math.min(48, H * 0.055)), kbTop = H - 4 * kh - 3 * gap - 16;
-  var out = [];
+  var out = [], row3W = 0;
   for (var r = 0; r < 3; r++) {
     var row = VK_ROWS[r], n = row.length;
     var wk = Math.min(58, (W - 24 - (n - 1) * gap) / n);
     var rowW = n * wk + (n - 1) * gap;
+    if (r === 2) row3W = rowW;         // remember the bottom letter row's width — the space bar is sized to it
     var x0 = (W - rowW) / 2, y0 = kbTop + r * (kh + gap);
     for (var k = 0; k < n; k++) out.push({ ch: row[k], x: x0 + k * (wk + gap), y: y0, w: wk, h: kh });
   }
-  var spaceW = (W - 24) * 0.58;        // the bar takes a real keyboard's width (~58% of the board, centred) — it's the confirm key in every echo flow, thumbs land on it blind
-  out.push({ ch: ' ', x: (W - spaceW) / 2, y: kbTop + 3 * (kh + gap), w: spaceW, h: kh });
+  out.push({ ch: ' ', x: (W - row3W) / 2, y: kbTop + 3 * (kh + gap), w: row3W, h: kh });   // the bar spans exactly Z-to-M, centred — a real keyboard's space matches its bottom letter row, never wider than the letters however wide the screen gets (user call 2026-12-07, landscape blowup fix)
   return out;
 }
 function vkHit(x, y) {                  // null when the keyboard isn't up or the tap misses it — nearest-key-centre wins, the iOS-keyboard trick: 10 caps per row can't each own 44px on a 390pt phone, so the gap becomes a boundary instead of a dead zone (review 2026-12-06)
