@@ -2796,8 +2796,6 @@ function drawSettingsPanel() {
   if (settingsTab === 3) drawScoreTab(b, m);   // badge wall + lifetime counters + how scoring works — read-only, no rows
   if (settingsTab === 4) drawHistTab(b, m);    // the run log: list, tap a row to replay its result card
   cx.textAlign = 'center';
-  cx.fillStyle = 'rgba(255,255,255,0.4)'; cx.font = '13px ' + FONT;
-  cx.fillText('点开关切换 · 点空白处关闭', W / 2, b.y + b.h + 18);   // outside the panel: never crowds the last row on squeezed screens
 }
 function tabCaption(txt, y) {             // small section caption inside the score tab
   cx.fillStyle = 'rgba(255,255,255,0.35)'; cx.font = '600 11px ' + FONT;
@@ -3296,8 +3294,6 @@ function drawStart() {
     drawSettingsIcon(ic2, hy, ir, t);
     cx.fillText(segs[2], ic2 + pad + ir, hy);
     cx.textAlign = 'center';
-  } else {
-    cx.fillText('键盘 D F J K  ·  空格 确认 / 暂停', W / 2, BY + 58 * S);
   }
   var bp = bookPill();                                   // card-book door: the collection loop gets its own page
   cx.strokeStyle = 'rgba(255,255,255,0.3)';              // steady, not breathing — the start screen already has the pill glowing to tap (user call, 2026-12-07)
