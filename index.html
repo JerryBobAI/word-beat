@@ -1438,6 +1438,7 @@ function tap(x, y) {
     return;
   }
   if (state === 'book') {                // the book owns its taps even mid-pause (bookFrom='play'): every click resuming the run behind the page would be chaos
+    bookVel = 0;                         // a finger back on the page kills the coast — grabbing a moving list stops it dead
     bookDrag = { x: x, y: y, s: bookScroll, moved: false };
     bookPress = bookButtonAt(x, y);
     return;
@@ -1485,7 +1486,12 @@ window.addEventListener('pointermove', function (e) {   // card book scroll: poi
   }
   var dy = e.clientY - bookDrag.y;
   if (Math.abs(dy) > 6) bookDrag.moved = true;
-  if (bookDrag.moved) bookScroll = Math.max(0, Math.min(bookScrollMax(), bookDrag.s - dy));
+  if (bookDrag.moved) {
+    bookScroll = Math.max(0, Math.min(bookScrollMax(), bookDrag.s - dy));
+    var nw = performance.now(), md = Math.max(8, nw - (bookDrag.mt || nw - 16));
+    bookDrag.vy = 0.6 * (bookDrag.vy || 0) + 0.4 * (-(e.clientY - (bookDrag.my == null ? bookDrag.y : bookDrag.my)) / md * 1000);   // EMA-smoothed px/s (positive = scroll down) — single-sample velocity jitters on ProMotion
+    bookDrag.mt = nw; bookDrag.my = e.clientY;
+  }
 });
 window.addEventListener('pointerup', function (e) {   // staged row changes land on release — a physical-switch feel with real press feedback
   if (settingsOpen && setPress >= 0 && (setPress >= 100 ? panelHit(e.clientX, e.clientY) < 0 : panelHit(e.clientX, e.clientY) === setPress)) settingsTap(e.clientX, e.clientY);   // staged history rows (100+i) hand any panel release to settingsTap — it re-finds the row under the finger, so sliding off cancels
@@ -1505,6 +1511,7 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
         }
       }
     }
+    if (bookDrag.moved) bookVel = Math.max(-4500, Math.min(4500, bookDrag.vy || 0));   // hand the finger's last velocity to the coast — a flick keeps gliding like native scroll
     bookDrag = null;
     bookPress = null;
   }
@@ -3034,7 +3041,7 @@ function startPill() {                                    // the start button's 
 // ---------------------------------------------------------------- card book
 // 词卡册收集页（docs/2026-12-06-词卡册收集页-实现计划.md）：四态卡（掌握/救援/见过/未见过），
 // 错词以「待救援」乌云贴出现，不做错误清单、不做进度图表——收集循环是长线钩子，家长只看一行摘要。
-var bookScroll = 0, bookDrag = null, bookFrom = 'start';   // where to walk back to: 'start', or 'play' (paused) when entered from the settings panel mid-game    // scroll offset + pending pointer drag (moved=true means it was a scroll, not a tap)
+var bookScroll = 0, bookDrag = null, bookFrom = 'start', bookVel = 0;   // where to walk back to: 'start', or 'play' (paused) when entered from the settings panel mid-game    // scroll offset + pending pointer drag (moved=true means it was a scroll, not a tap) + flick momentum in px/s (positive = scroll down)
 var bookPress = null;                   // which book button the finger is down on ('back'/'all'/'lvl'/'save'/'share') — lights until release
 var bookHover = null;                   // desktop pointer rest — same ids, lights fainter than press
 var bookView = -1;                      // -1 = every level · settings.difficulty = this level only — the two views the parent asked for (2026-12-06)
@@ -3916,6 +3923,14 @@ function frame() {
   if (lastFrame && nw - lastFrame > 200) healBoost = 60;   // rAF just woke from starvation (occlusion/tab boundary even when no event fired) — dense re-texture from the next frame
   if (healBoost > 0) { healBoost--; resize(); }            // fresh buffer right after a visibility boundary: a compositor that froze the layer re-rasterizes within a frame or two
   else if (++frames % 240 === 0) resize();                 // steady-state fallback on a 4s cadence
+  if (state === 'book' && !bookDrag && bookVel) {          // flick momentum: the page coasts after the finger lifts (user call, 2026-12-07) — here, not in update(): its play-state guard returns before the book is ever reached; exp(-2.8·dt) ≈ ×0.955/frame @60Hz, a 2000px/s flick glides ~600px and settles
+    var bdt = Math.min(0.05, lastFrame ? (nw - lastFrame) / 1000 : 0.016);
+    bookScroll += bookVel * bdt;
+    bookVel *= Math.exp(-2.8 * bdt);
+    if (Math.abs(bookVel) < 60) bookVel = 0;               // below a crawl just stop — endless micro-drift reads as lag
+    if (bookScroll <= 0) { bookScroll = 0; bookVel = 0; }
+    else if (bookScroll >= bookScrollMax()) { bookScroll = bookScrollMax(); bookVel = 0; }   // hard clamp at both ends: coasting into the edge halts instead of rubber-banding
+  }
   try { update(); draw(); } catch (e) {                    // a thrown error kills the rest of this frame and every frame after it — pin it on-screen so any screenshot IS the diagnosis
     lastErr = e;
     cx.setTransform(DPR, 0, 0, DPR, 0, 0);                 // draw died between its save and its restore — drop the orphaned transform, or every later frame compounds it into a giant smear (shot=9 real-world catch, 2026-12-07)
