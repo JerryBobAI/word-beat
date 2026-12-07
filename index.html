@@ -1358,6 +1358,11 @@ function tap(x, y) {
     setPress = hit;
     return;
   }
+  if (state === 'book') {                // the book owns its taps even mid-pause (bookFrom='play'): every click resuming the run behind the page would be chaos
+    bookDrag = { x: x, y: y, s: bookScroll, moved: false };
+    bookPress = bookButtonAt(x, y);
+    return;
+  }
   if (paused) {                          // frozen: the gear still answers, any other tap resumes — touch-only kids have no spacebar
     if (Math.abs(x - (W - 36)) < 28 && Math.abs(y - 30) < 28) { openSettings(); return; }
     togglePause();
@@ -1376,13 +1381,8 @@ function tap(x, y) {
     var sp = startPill();                // the same box drawStart paints — hit-testing can never drift from the drawing
     if (x >= sp.x && x <= sp.x + sp.w && y >= sp.y && y <= sp.y + sp.h) { startGame(); return; }
     var bp = bookPill();
-    if (WORDS_ALL && x >= bp.x && x <= bp.x + bp.w && y >= bp.y && y <= bp.y + bp.h) { state = 'book'; bookScroll = 0; return; }
+    if (WORDS_ALL && x >= bp.x && x <= bp.x + bp.w && y >= bp.y && y <= bp.y + bp.h) { bookFrom = 'start'; state = 'book'; bookScroll = 0; return; }
     tryLogoTap(x, y); return;
-  }
-  if (state === 'book') {                // pointerdown only starts a drag — the tap-or-scroll verdict lands on pointerup
-    bookDrag = { x: x, y: y, s: bookScroll, moved: false };
-    bookPress = bookButtonAt(x, y);
-    return;
   }
   if (state === 'result') {              // the pill exports the share card; anywhere else restarts — the hint says so, and touch-only kids need it
     if (now() - resultAt < 0.8) return;  // the last chart's splash clicks must not throw the card away — a beat of arrival time before restart fires (review 2026-12-06)
@@ -1414,7 +1414,7 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
   if (state === 'book' && bookDrag) {
     if (!bookDrag.moved) {
       var bx = e.clientX, by = e.clientY, bk = bookBack();
-      if (bx >= bk.x && bx <= bk.x + bk.w && by >= bk.y && by <= bk.y + bk.h) state = 'start';
+      if (bx >= bk.x && bx <= bk.x + bk.w && by >= bk.y && by <= bk.y + bk.h) state = bookFrom;
       else if (hitBox(bx, by, bookSeg().all)) { bookView = -1; bookScroll = 0; }
       else if (hitBox(bx, by, bookSeg().lvl)) { bookView = settings.difficulty; bookScroll = 0; }
       else if (hitBox(bx, by, bookSave())) doSaveBook();
@@ -1445,7 +1445,7 @@ window.addEventListener('keydown', function (e) {
     if (settingsOpen) { closeSettings(); return; } // space closes the panel instead of pausing/starting
     if (awaitRepeat) { confirmRepeat(); return; } // space confirms the repeat, not pause
     if (typing && state === 'play') { handleType(' '); return; }   // space types a space — or sails on when done
-    if (state === 'book') { state = 'start'; return; }   // space and Esc both walk out of the book — space must NOT fall through to startGame
+    if (state === 'book') { state = bookFrom; return; }   // space and Esc both walk out of the book — space must NOT fall through to startGame
     if (state === 'play') {
       if (performance.now() - confirmAt > 400) togglePause();
     } else startGame();                            // space is the only way in — no stray key, no stray tap
@@ -1453,7 +1453,7 @@ window.addEventListener('keydown', function (e) {
   }
   if (k === 'escape') {
     if (settingsOpen) { closeSettings(); return; }
-    if (state === 'book') { state = 'start'; return; }
+    if (state === 'book') { state = bookFrom; return; }
   }
   if (k === 'enter' && replayView && replayView.forceDone) {   // wedged playback: Enter force-continues
     replayView.forceDone();
@@ -2819,7 +2819,7 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
   for (var i = 0; i < rows.length; i++) {
     var r = rows[i], ry = b.y + b.m.headH + b.m.tabH + i * b.m.rowH + b.m.rowH / 2;
     if (Math.abs(y - ry) > b.m.rowH / 2 - 6) continue;
-    if (r.nav) { closeSettings(); state = 'book'; bookScroll = 0; return; }   // in-app page: panel hands off to the card book
+    if (r.nav) { bookFrom = settingsFromPlay ? 'play' : 'start'; settingsOpen = false; settingsFromPlay = false; uiSnd('close'); state = 'book'; bookScroll = 0; return; }   // in-app page: panel hands off to the card book — NEVER closeSettings() here, its fromPlay path un-pauses and the run keeps playing blind behind the book
     if (r.link) { window.open(r.link, '_blank'); return; }   // about rows jump out — a tap is a user gesture, so no popup block
     if (r.info) return;                               // display-only: version row ignores taps
     if (r.tone) {
@@ -2869,13 +2869,22 @@ function startPill() {                                    // the start button's 
 // ---------------------------------------------------------------- card book
 // 词卡册收集页（docs/2026-12-06-词卡册收集页-实现计划.md）：四态卡（掌握/救援/见过/未见过），
 // 错词以「待救援」乌云贴出现，不做错误清单、不做进度图表——收集循环是长线钩子，家长只看一行摘要。
-var bookScroll = 0, bookDrag = null;    // scroll offset + pending pointer drag (moved=true means it was a scroll, not a tap)
+var bookScroll = 0, bookDrag = null, bookFrom = 'start';   // where to walk back to: 'start', or 'play' (paused) when entered from the settings panel mid-game    // scroll offset + pending pointer drag (moved=true means it was a scroll, not a tap)
 var bookPress = null;                   // which book button the finger is down on ('back'/'all'/'lvl'/'save'/'share') — lights until release
 var bookHover = null;                   // desktop pointer rest — same ids, lights fainter than press
 var bookView = -1;                      // -1 = every level · settings.difficulty = this level only — the two views the parent asked for (2026-12-06)
+function bookCount() {                                    // "owned / total" for the pill label — one truth for draw and width
+  if (!WORDS_ALL) return '…';
+  var n = 0;
+  for (var i = 0; i < WORDS_ALL.length; i++) if (ACH.words[WORDS_ALL[i].word]) n++;
+  return n + ' / ' + WORDS_ALL.length;
+}
 function bookPill() {                                     // the card-book door on the start page — drawStart paints it, tap() hits it, one truth
   var S = startScale(), BY = H * 0.52 + 150 * S;
-  return { x: W / 2 - 100 * S, y: BY + 84 * S, w: 200 * S, h: 36 * S };
+  var label = '词卡册 · CARD BOOK · ' + bookCount();      // width follows the text — the pool grew 651→1595 and the fixed 200 box went tight (真机 2026-12-07)
+  cx.font = '600 ' + Math.round(14 * S) + 'px ' + FONT;
+  var w = Math.max(200 * S, cx.measureText(label).width + 44 * S);
+  return { x: W / 2 - w / 2, y: BY + 84 * S, w: w, h: 36 * S };
 }
 function bookBack() {                                     // the ← pill inside the book page, same shared-box pattern
   return { x: 14, y: 14, w: 74, h: 40 };
@@ -3161,15 +3170,13 @@ function drawStart() {
     cx.fillText('键盘 D F J K  ·  空格 确认 / 暂停', W / 2, BY + 58 * S);
   }
   var bp = bookPill();                                   // card-book door: the collection loop gets its own page
-  var bOwn = 0;
-  if (WORDS_ALL) for (var bo = 0; bo < WORDS_ALL.length; bo++) if (ACH.words[WORDS_ALL[bo].word]) bOwn++;   // always the whole collection, whatever view the book was left in
   var bpa = 0.5 + 0.5 * Math.sin(t * 2.2);
   cx.strokeStyle = 'rgba(255,255,255,' + (0.16 + 0.14 * bpa) + ')';
   cx.lineWidth = 2;
   roundRect(bp.x, bp.y, bp.w, bp.h, bp.h / 2); cx.stroke();
   cx.fillStyle = 'rgba(255,255,255,' + (0.45 + 0.3 * bpa) + ')';
   cx.font = '600 ' + Math.round(14 * S) + 'px ' + FONT;
-  cx.fillText('词卡册 · CARD BOOK · ' + (WORDS_ALL ? bOwn + ' / ' + WORDS_ALL.length : '…'), W / 2, bp.y + bp.h / 2);
+  cx.fillText('词卡册 · CARD BOOK · ' + bookCount(), W / 2, bp.y + bp.h / 2);
   drawMark();                                          // provenance stamp: survives screenshots and reuploads
 }
 function drawMark() {                  // bottom-right provenance: quiet enough to ignore, persistent enough to trace
