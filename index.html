@@ -3083,9 +3083,12 @@ function bookGrid() {                                     // card book layout �
   var gridW = cols * cw + (cols - 1) * 10;
   return { cols: cols, cw: cw, ch: ch, cgx: 10, cgy: 12, x0: W / 2 - gridW / 2, y0: 152 };
 }
-function bookPool() {                                     // the words the open view collects: -1 shows every level, else just the playing level
+function bookPool() {                                     // the words the open view collects: -1 shows every level, else just the playing level — grouped by card state so a page reads 掌握→救援→碰过→未见过 in one sweep (user call, 2026-12-07); stable sort keeps wordlist order inside a group
   if (!WORDS_ALL) return [];
-  return bookView < 0 ? WORDS_ALL : WORDS_ALL.filter(function (w) { return (w.lv || 1) === bookView + 1; });
+  var pool = bookView < 0 ? WORDS_ALL.slice() : WORDS_ALL.filter(function (w) { return (w.lv || 1) === bookView + 1; });
+  var rank = {};
+  for (var pi = 0; pi < pool.length; pi++) rank[pool[pi].word] = bookCardState(pool[pi]);
+  return pool.sort(function (a, b) { return rank[a.word] - rank[b.word]; });
 }
 function bookScrollMax() {
   var g = bookGrid();
