@@ -531,7 +531,7 @@ var wordIx = 0, notes = [], wordStart = 0, wordDone = false, wordEndAt = 0;
 var runDeck = [];                        // the shuffled tier pool this run was dealt from — mid-run length changes pull/trim here (user call 2026-12-07)
 var wordMissed = false;                 // the just-finished word's chart had a miss — drives the Ebbinghaus queue in nextWord()
 var combo = 0, maxCombo = 0, perfectN = 0, goodN = 0, missN = 0, score = 0;
-var runDefuses = 0, savePill = null, resultAt = 0;    // per-run defuses feed the score card; savePill is the result screen's export hitbox; resultAt gates restart clicks
+var runDefuses = 0, savePill = null, replayPill = null, resultAt = 0;    // per-run defuses feed the score card; savePill/replayPill are the result screen's two buttons; resultAt gates restart clicks
 var particles = [], floats = [], rings = [];
 var lastPt = 0;                                           // previous update's clock for the particle integrator
 var orbs = [];                                        // neon candy: drifting glow orbs
@@ -584,7 +584,8 @@ var runSave = null;                                     // today's unfinished ru
 try { runSave = JSON.parse(localStorage.getItem('wb-run') || 'null'); } catch (e) {}
 function saveRun() {
   if (SHOT) return;
-  runSave = { day: todayStr(), diff: settings.difficulty, words: WORDS.map(function (w) { return w.word; }), ix: wordIx };
+  runSave = { day: todayStr(), diff: settings.difficulty, words: WORDS.map(function (w) { return w.word; }), ix: wordIx,
+              sc: score, mc: maxCombo, pf: perfectN, gd: goodN, ms: missN, df: runDefuses };   // the scoreboard rides the snapshot — a resumed run must keep its points (user catch, 2026-12-07)
   try { localStorage.setItem('wb-run', JSON.stringify(runSave)); } catch (e) {}
 }
 function clearRun() { runSave = null; try { localStorage.removeItem('wb-run'); } catch (e) {} }
@@ -865,7 +866,11 @@ function startGame() {
   var resumed = false;                  // today's unfinished run resumes where it left off — a reload must not redeal from word 1 (user call 2026-12-07)
   if (runSave && runSave.day === todayStr() && runSave.diff === settings.difficulty && runSave.ix > 0 && runSave.ix < runSave.words.length) {
     var rw = runSave.words.map(function (s) { for (var i = 0; i < deck.length; i++) if (deck[i].word === s) return deck[i]; return null; });
-    if (rw.indexOf(null) < 0) { WORDS = rw; wordIx = runSave.ix; resumed = true; }   // every word still in this tier's pool — resume; otherwise fall through to a fresh deal
+    if (rw.indexOf(null) < 0) {
+      WORDS = rw; wordIx = runSave.ix;   // every word still in this tier's pool — resume; otherwise fall through to a fresh deal
+      score = runSave.sc | 0; maxCombo = runSave.mc | 0; perfectN = runSave.pf | 0; goodN = runSave.gd | 0; missN = runSave.ms | 0; runDefuses = runSave.df | 0;   // old snapshots without these just resume at 0 — same fields, one shape
+      resumed = true;
+    }
   }
   if (!resumed) {
     wordIx = 0;
@@ -3572,9 +3577,11 @@ function drawResult() {
   while (titleFs > 24 && cx.measureText('SESSION COMPLETE').width > W - 32) { titleFs -= 2; cx.font = '600 ' + titleFs + 'px ' + FONT; }
   cx.fillStyle = '#fff';
   cx.fillText('SESSION COMPLETE', W / 2, H * 0.185);
-  cx.font = '19px ' + FONT;
   var metaLine = dateStr + ' · L' + (settings.difficulty + 1) + ' · 第 ' + ACH.games + ' 局 · ' +
     (runRecFlag === 'new' ? '★ 新纪录 · 原最佳 ' + runRecPrev : runRecFlag === 'first' ? '首次成绩' : '最佳 ' + (ACH.best || 0));
+  var metaFs = 19;
+  cx.font = metaFs + 'px ' + FONT;
+  while (metaFs > 12 && cx.measureText(metaLine).width > W - 24) { metaFs -= 1; cx.font = metaFs + 'px ' + FONT; }   // the record line can outrun a 320pt screen — shrink to fit, same gate as the title
   cx.fillStyle = runRecFlag === 'new' ? '#ffe14d' : '#8a93ad';
   cx.fillText(metaLine, W / 2, H * 0.228);
   cx.font = '700 58px ' + FONT; cx.fillStyle = '#ffe14d';
@@ -3643,26 +3650,27 @@ function drawResult() {
   var a = 0.5 + 0.5 * Math.sin(t * 3);
   var drawnRows = Math.ceil(Math.min(wordIx - cfrom, showN) / ccols);
   var tapY = cy0 + drawnRows * (ch + cgy) + 40;                 // hugs the wall's DRAWN rows — wordIx alone counts rows the grid never shows
-  tapY = Math.min(tapY, H - 90);                                 // the pill's floor never crosses Safari's bottom bar, even when content runs tall
-  if (W < 560) {                                                // phone: stack the restart line and the pill — side by side ran 83px off-screen (review 2026-12-06)
-    savePill = { x: W / 2 - 107, y: tapY + 22, w: 214, h: 46 };
-    cx.fillStyle = 'rgba(255,255,255,' + (0.35 + 0.4 * a) + ')';
-    cx.font = '600 21px ' + FONT;
-    cx.fillText('再玩一局 · PLAY AGAIN', W / 2, tapY);
-  } else {
-    savePill = { x: W / 2 + 64, y: tapY - 23, w: 214, h: 46 };    // the share artifact's door
-    cx.fillStyle = 'rgba(255,255,255,' + (0.35 + 0.4 * a) + ')';
-    cx.font = '600 21px ' + FONT;
-    cx.fillText('再玩一局 · PLAY AGAIN', W / 2 - 150, tapY);
-  }
-  var pillCy = savePill.y + savePill.h / 2;
+  tapY = Math.min(tapY, H - 90);                                 // the pills' floor never crosses Safari's bottom bar, even when content runs tall
+  var pw = Math.min(236, (W - 40 - 12) / 2), ph = 46, py = tapY - ph / 2;   // both actions wear the same pill, side by side, centred — the pair never outgrows the card (user call, 2026-12-07)
+  replayPill = { x: W / 2 - pw - 6, y: py, w: pw, h: ph };
+  savePill = { x: W / 2 + 6, y: py, w: pw, h: ph };
+  var rCy = py + ph / 2;
+  var pillFs = pw < 160 ? 17 : 19, pillIc = pw >= 150;          // the narrowest phones drop the icons before the text clips
+  cx.save();                                                    // replay pill: white-outline twin of the save pill — the ▶ glyph is the same triangle the pause pad shows
+  cx.fillStyle = 'rgba(255,255,255,' + (0.10 + 0.05 * a) + ')';
+  roundRect(replayPill.x, replayPill.y, pw, ph, 23); cx.fill();
+  cx.strokeStyle = 'rgba(255,255,255,0.5)'; cx.lineWidth = 2; roundRect(replayPill.x, replayPill.y, pw, ph, 23); cx.stroke();
+  cx.fillStyle = '#e8e8f0'; cx.font = '600 ' + pillFs + 'px ' + FONT;
+  cx.fillText('再玩一局', replayPill.x + pw / 2 + (pillIc ? 11 : 0), rCy);
+  if (pillIc) drawPauseIcon(replayPill.x + pw / 2 - 40, rCy - 1, 9, t, false);
+  cx.restore();
   cx.save();                                                    // save pill: teal like the defuse relief — the relief of a finished run
   cx.fillStyle = 'rgba(78,205,196,' + (0.16 + 0.1 * a) + ')';
-  roundRect(savePill.x, savePill.y, savePill.w, savePill.h, 23); cx.fill();
-  cx.strokeStyle = 'rgba(78,205,196,0.7)'; cx.lineWidth = 2; roundRect(savePill.x, savePill.y, savePill.w, savePill.h, 23); cx.stroke();
-  cx.fillStyle = '#4ecdc4'; cx.font = '600 20px ' + FONT;
-  cx.fillText('保存成绩卡', savePill.x + savePill.w / 2 + 12, pillCy);
-  drawCameraIcon(savePill.x + savePill.w / 2 - 62, pillCy - 1, 10, '#4ecdc4');
+  roundRect(savePill.x, savePill.y, pw, ph, 23); cx.fill();
+  cx.strokeStyle = 'rgba(78,205,196,0.7)'; cx.lineWidth = 2; roundRect(savePill.x, savePill.y, pw, ph, 23); cx.stroke();
+  cx.fillStyle = '#4ecdc4'; cx.font = '600 ' + pillFs + 'px ' + FONT;
+  cx.fillText('保存成绩卡', savePill.x + pw / 2 + (pillIc ? 12 : 0), rCy);
+  if (pillIc) drawCameraIcon(savePill.x + pw / 2 - 56, rCy - 1, 10, '#4ecdc4');
   cx.restore();
   drawMark();                                          // provenance stamp: survives screenshots and reuploads
 }
