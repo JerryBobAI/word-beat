@@ -3058,8 +3058,8 @@ function bookPill() {                                     // the card-book door 
   var w = Math.max(200 * S, cx.measureText(label).width + 44 * S);
   return { x: W / 2 - w / 2, y: BY + 84 * S, w: w, h: 36 * S };
 }
-function bookBack() {                                     // the ← pill inside the book page, same shared-box pattern
-  return { x: 14, y: 14, w: 74, h: 40 };
+function bookBack() {                                     // the ← pill inside the book page — icon only, centered on the title's 44px line (user call, 2026-12-07)
+  return { x: 14, y: 24, w: 40, h: 40 };
 }
 function bookSeg() {                                      // the 全部/本档 view switch — two pills between the title and the summary line
   var w2 = 118, h2 = 32, gap = 12, tot = w2 * 2 + gap;
@@ -3179,13 +3179,19 @@ function cardAt(x, y) {                  // which card sits under the pointer �
 function drawBook() {
   var t = now();
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
-  var bk = bookBack();                   // ← pill
+  var bk = bookBack();                   // ← pill — icon only, the label said 返回 but the arrow already means it (user call, 2026-12-07)
   cx.fillStyle = btnFill('back');
   roundRect(bk.x, bk.y, bk.w, bk.h, 20); cx.fill();
   cx.strokeStyle = btnStroke('back'); cx.lineWidth = 1.5;
   roundRect(bk.x, bk.y, bk.w, bk.h, 20); cx.stroke();
-  cx.fillStyle = 'rgba(255,255,255,0.85)'; cx.font = '600 15px ' + FONT;
-  cx.fillText('← 返回', bk.x + bk.w / 2 + 4, bk.y + bk.h / 2);
+  var acx = bk.x + bk.w / 2, acy = bk.y + bk.h / 2;   // inline arrow, same glyph family as the panel chevrons
+  cx.strokeStyle = 'rgba(255,255,255,0.85)'; cx.lineWidth = 2.5; cx.lineCap = 'round'; cx.lineJoin = 'round';
+  cx.beginPath();
+  cx.moveTo(acx + 8, acy); cx.lineTo(acx - 8, acy);
+  cx.moveTo(acx - 8, acy); cx.lineTo(acx - 2, acy - 6);
+  cx.moveTo(acx - 8, acy); cx.lineTo(acx - 2, acy + 6);
+  cx.stroke();
+  cx.lineCap = 'butt';
   cx.fillStyle = '#fff'; cx.font = '600 22px ' + FONT;
   cx.fillText('词卡册 · CARD BOOK', W / 2, 44);
   function btnFill(id) { return bookPress === id ? 'rgba(255,255,255,0.26)' : bookHover === id ? 'rgba(255,255,255,0.17)' : 'rgba(255,255,255,0.10)'; }   // press > hover > rest
@@ -3245,8 +3251,7 @@ function drawBook() {
     cx.fillText(fl.txt, fl.x, fl.y - pr * 26);
     cx.globalAlpha = 1;
   }
-  drawMark();
-}
+}   // no drawMark() here — the stamp sat under the share button's edge; exported PNGs keep it (user call, 2026-12-07)
 function hitBox(x, y, b) { return x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h; }   // the shared-box pattern's tiny sibling
 function bookButtonAt(x, y) {            // which book button sits under the point — press on down, hover on move, one truth for both
   var bsg = bookSeg();
