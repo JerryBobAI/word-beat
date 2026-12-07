@@ -1800,7 +1800,7 @@ function draw() {
     bg.addColorStop(0, 'rgba(255,255,255,0)');
     bg.addColorStop(1, LANE_BEAM[nextN.lane]);
     cx.fillStyle = bg;
-    var bw2 = lw * 0.8;                  // same width as the hit flash — guide and answer read as one ribbon
+    var bw2 = Math.min(lw * 0.8, lw - 28);   // same width as the hit flash, and never wider than the pad's inner width — a full-width ribbon put hard corners past the keycap's rounded ones (user call, 2026-12-07)
     cx.fillRect(laneX(nextN.lane) - bw2 / 2, 0, bw2, beamEnd);
   }
   var la = t - laneFlash.at;                           // guard: a clock that jumps back must never relight the lane
@@ -1811,7 +1811,7 @@ function draw() {
     flg.addColorStop(1, 'rgba(' + LANE_RGB[laneFlash.lane] + ',' + fa.toFixed(3) + ')');
     cx.fillStyle = flg;
     var fwk = 0.8 + 0.25 * Math.exp(-la * 9) * Math.cos(la * 20);   // Q-bounce: bursts past the ribbon width, settles back to 0.8
-    var fw = lw * fwk;
+    var fw = Math.min(lw * fwk, lw - 28);   // Q-bounce bursts inside the cap, not past it — pad is lw-16 with 16px corners, 14px per side keeps the ribbon's square edges clear of the arc
     cx.fillRect(laneX(laneFlash.lane) - fw / 2, 0, fw, H - 78);
   }
   // blocks in flight — clipped above the judge line so nothing ever leaks into the pad gaps
@@ -2114,7 +2114,7 @@ function draw() {
           cz0 += cw0[cu] + cg;
         }
       } else {
-        drawZhWrapped(curSent.zh, heroZhY, 'rgba(255,255,255,0.5)', 20);
+        drawZhWrapped(curSent.zh, heroZhY, 'rgba(255,255,255,0.5)', Math.min(20, heroFs * 0.82));   // zh rides the title's shrink — CJK squares read ~25% bigger, so a fixed 20 towered over a floor-shrunk 22 title (user call, 2026-12-07)
       }
     } else {                             // word stage: zh stays neutral grey — a whole word has no single lane to inherit
       drawZhWrapped(wd.zh, heroZhY, 'rgba(255,255,255,0.5)', 20);
@@ -2144,7 +2144,7 @@ function draw() {
     var siL = sentIntro.lay || (sentIntro.lay = layoutSent(sentIntro.t));   // the panel, the glide and the banner share ONE layout — nothing reflows between them (user call, 2026-12-06)
     cx.fillStyle = 'rgba(255,255,255,0.9)';
     drawSentLayout(siL, H * 0.42, siL.fs);          // already the title's final shape: the size and row count it will land in
-    drawZhWrapped(sentIntro.zh, H * 0.42 + siL.rows * siL.lineH + 26, 'rgba(255,255,255,0.5)', 24);   // zh clears the wrapped rows, wraps inside the safe area itself
+    drawZhWrapped(sentIntro.zh, H * 0.42 + siL.rows * siL.lineH + 26, 'rgba(255,255,255,0.5)', Math.min(24, siL.fs * 0.82));   // zh clears the wrapped rows and tracks the title's size — 0.82 keeps the CJK square from out-sizing its Latin line
   }
   if (sentFly) {                                   // the read sentence glides up into the hero slot as the drop starts — a handoff, not a cut
     var fp2 = Math.min(1, (t - sentFly.t0) / 0.6);
@@ -2154,8 +2154,8 @@ function draw() {
       var L7 = sentFly.lay;
       cx.fillStyle = 'rgba(255,255,255,0.9)';
       drawSentLayout(L7, H * 0.42 + (heroY - H * 0.42) * fe, L7.fs);   // rows are final from frame one — only y travels (user call, 2026-12-06)
-      var z0 = H * 0.42 + L7.rows * L7.lineH + 26;
-      drawZhWrapped(sentFly.zh, z0 + (heroZhY - z0) * fe, 'rgba(255,255,255,0.5)', 24 + (20 - 24) * fe);   // the glide keeps its interpolated size; the wrap rides along
+      var z0 = H * 0.42 + L7.rows * L7.lineH + 26, zFs0 = Math.min(24, L7.fs * 0.82), zFs1 = Math.min(20, heroFs * 0.82);   // both ends track their own layout — the shrink is now a glide, not a step
+      drawZhWrapped(sentFly.zh, z0 + (heroZhY - z0) * fe, 'rgba(255,255,255,0.5)', zFs0 + (zFs1 - zFs0) * fe);   // the wrap rides along
     }
   }
   if (heroOut) {                                   // the old sentence lifts out of the title as the next word takes over — a relay, not a swap
@@ -2166,7 +2166,7 @@ function draw() {
       var L6 = heroOut.lay;
       cx.fillStyle = 'rgba(255,255,255,' + (0.9 * (1 - fo)) + ')';
       drawSentLayout(L6, heroY - 30 * oe, L6.fs);  // lifts out in the exact shape it sat in — the relay is seamless
-      drawZhWrapped(heroOut.zh, L6.zhY - 22 * oe, 'rgba(255,255,255,' + (0.5 * (1 - fo)) + ')', 20);   // the lift-out keeps its fade; the wrap rides along
+      drawZhWrapped(heroOut.zh, L6.zhY - 22 * oe, 'rgba(255,255,255,' + (0.5 * (1 - fo)) + ')', Math.min(20, L6.fs * 0.82));   // the lift-out keeps its fade and the title's shrink; the wrap rides along
     }
   }
   // typing stage: the sentence you just played, now spelled out letter by letter
