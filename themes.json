@@ -1,0 +1,308 @@
+{
+ "groups": [
+  {
+   "id": "动物",
+   "kind": "scene",
+   "icon": "animal"
+  },
+  {
+   "id": "食物",
+   "kind": "scene",
+   "icon": "apple"
+  },
+  {
+   "id": "身体健康",
+   "kind": "scene",
+   "icon": "heart"
+  },
+  {
+   "id": "家庭与人",
+   "kind": "scene",
+   "icon": "family"
+  },
+  {
+   "id": "学校学习",
+   "kind": "scene",
+   "icon": "school"
+  },
+  {
+   "id": "家与家居",
+   "kind": "scene",
+   "icon": "house"
+  },
+  {
+   "id": "服装",
+   "kind": "scene",
+   "icon": "shirt"
+  },
+  {
+   "id": "城市场所",
+   "kind": "scene",
+   "icon": "city"
+  },
+  {
+   "id": "交通出行",
+   "kind": "scene",
+   "icon": "car"
+  },
+  {
+   "id": "自然天气",
+   "kind": "scene",
+   "icon": "cloud"
+  },
+  {
+   "id": "运动游戏",
+   "kind": "scene",
+   "icon": "ball"
+  },
+  {
+   "id": "时间日常",
+   "kind": "scene",
+   "icon": "clock"
+  },
+  {
+   "id": "科技媒体",
+   "kind": "scene",
+   "icon": "robot"
+  },
+  {
+   "id": "职业",
+   "kind": "scene",
+   "icon": "doctor"
+  },
+  {
+   "id": "音乐艺术",
+   "kind": "scene",
+   "icon": "music"
+  },
+  {
+   "id": "购物金钱",
+   "kind": "scene",
+   "icon": "money"
+  },
+  {
+   "id": "社会规则",
+   "kind": "scene",
+   "icon": "community"
+  },
+  {
+   "id": "颜色数字",
+   "kind": "scene",
+   "icon": "color"
+  },
+  {
+   "id": "科学与测量",
+   "kind": "scene",
+   "icon": "science"
+  },
+  {
+   "id": "动作",
+   "kind": "type",
+   "icon": "run"
+  },
+  {
+   "id": "功能词",
+   "kind": "type",
+   "icon": "letter"
+  },
+  {
+   "id": "外观描述",
+   "kind": "type",
+   "icon": "eye"
+  },
+  {
+   "id": "思考认知",
+   "kind": "type",
+   "icon": "brain"
+  },
+  {
+   "id": "感受性格",
+   "kind": "type",
+   "icon": "happy"
+  }
+ ],
+ "conf": [
+  [
+   "their",
+   "there"
+  ],
+  [
+   "quite",
+   "quiet"
+  ],
+  [
+   "then",
+   "than"
+  ],
+  [
+   "to",
+   "too"
+  ],
+  [
+   "to",
+   "two"
+  ],
+  [
+   "hear",
+   "here"
+  ],
+  [
+   "see",
+   "sea"
+  ],
+  [
+   "meet",
+   "meat"
+  ],
+  [
+   "right",
+   "write"
+  ],
+  [
+   "know",
+   "no"
+  ],
+  [
+   "for",
+   "four"
+  ],
+  [
+   "sun",
+   "son"
+  ],
+  [
+   "where",
+   "wear"
+  ],
+  [
+   "brake",
+   "break"
+  ],
+  [
+   "whether",
+   "weather"
+  ],
+  [
+   "peace",
+   "piece"
+  ],
+  [
+   "through",
+   "thought"
+  ],
+  [
+   "ride",
+   "read"
+  ],
+  [
+   "ship",
+   "sheep"
+  ],
+  [
+   "cat",
+   "cut"
+  ],
+  [
+   "big",
+   "pig"
+  ],
+  [
+   "fun",
+   "fan"
+  ],
+  [
+   "thing",
+   "think"
+  ],
+  [
+   "sing",
+   "wing"
+  ],
+  [
+   "be",
+   "bee"
+  ],
+  [
+   "two",
+   "too"
+  ]
+ ],
+ "fam": [
+  [
+   "teach",
+   "teacher"
+  ],
+  [
+   "drive",
+   "driver"
+  ],
+  [
+   "farm",
+   "farmer"
+  ],
+  [
+   "build",
+   "building"
+  ],
+  [
+   "engine",
+   "engineer"
+  ],
+  [
+   "direct",
+   "direction"
+  ],
+  [
+   "invent",
+   "invention"
+  ],
+  [
+   "measure",
+   "measurement"
+  ],
+  [
+   "treat",
+   "treatment"
+  ],
+  [
+   "kind",
+   "kindness"
+  ],
+  [
+   "help",
+   "helpful"
+  ],
+  [
+   "wonder",
+   "wonderful"
+  ],
+  [
+   "friend",
+   "friendly"
+  ],
+  [
+   "love",
+   "lovely"
+  ],
+  [
+   "feel",
+   "feeling"
+  ],
+  [
+   "climb",
+   "climbing"
+  ],
+  [
+   "dance",
+   "dancing"
+  ],
+  [
+   "cross",
+   "crossing"
+  ],
+  [
+   "meet",
+   "meeting"
+  ]
+ ]
+}
