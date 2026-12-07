@@ -1,0 +1,1871 @@
+[
+ {
+  "word": "poetry",
+  "zh": "诗歌",
+  "syllables": [
+   "po",
+   "et",
+   "ry"
+  ],
+  "tones": [
+   2,
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like reading poetry.",
+    "zh": "我喜欢读诗。",
+    "g": 1,
+    "cz": [
+     [
+      "诗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My teacher loves reading poetry to us in class.",
+    "zh": "老师喜欢在课上给我们读诗。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "课",
+      8
+     ],
+     [
+      "读诗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "At school today, we wrote our own poetry about the pretty spring flowers.",
+    "zh": "今天在学校，我们写了关于美丽春花的诗。",
+    "g": 3,
+    "cz": [
+     [
+      "今天在学校",
+      0
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "春花",
+      12
+     ],
+     [
+      "诗",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "poke",
+  "zh": "戳",
+  "syllables": [
+   "poke"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't poke your sister.",
+    "zh": "别戳你的妹妹。",
+    "g": 1,
+    "cz": [
+     [
+      "戳",
+      1
+     ],
+     [
+      "妹妹",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The kitten will poke the ball with its paw.",
+    "zh": "小猫会用爪子戳球。",
+    "g": 2,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "爪子",
+      8
+     ],
+     [
+      "戳",
+      3
+     ],
+     [
+      "球",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Tom used a stick to gently poke the sleeping dog in the park.",
+    "zh": "汤姆在公园里用棍子轻轻戳了睡着的狗。",
+    "g": 3,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "棍子",
+      3
+     ],
+     [
+      "戳",
+      6
+     ],
+     [
+      "睡着的狗",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "poll",
+  "zh": "民意调查",
+  "syllables": [
+   "poll"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We took a class poll.",
+    "zh": "我们在班里做了一次调查。",
+    "g": 1,
+    "cz": [
+     [
+      "班里",
+      3
+     ],
+     [
+      "调查",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher held a poll for the class pet.",
+    "zh": "老师为选班级宠物做了一次调查。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "班级宠物",
+      8
+     ],
+     [
+      "调查",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Last week our school held a poll to choose the new library name.",
+    "zh": "上周我们学校做了一次调查，来选图书馆的新名字。",
+    "g": 3,
+    "cz": [
+     [
+      "上周",
+      0
+     ],
+     [
+      "学校",
+      3
+     ],
+     [
+      "调查",
+      6
+     ],
+     [
+      "图书馆",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "porch",
+  "zh": "门廊",
+  "syllables": [
+   "porch"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cat sleeps on the porch.",
+    "zh": "猫睡在门廊上。",
+    "g": 1,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "门廊",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa sits on the porch and tells us stories.",
+    "zh": "爷爷坐在门廊上给我们讲故事。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "门廊",
+      4
+     ],
+     [
+      "故事",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In summer we drink juice and watch the rain from the old porch.",
+    "zh": "夏天，我们坐在旧门廊上喝果汁、看雨。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天",
+      1
+     ],
+     [
+      "旧门廊",
+      12
+     ],
+     [
+      "果汁",
+      4
+     ],
+     [
+      "雨",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "portion",
+  "zh": "一部分",
+  "syllables": [
+   "por",
+   "tion"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I ate a small portion.",
+    "zh": "我吃了一小部分。",
+    "g": 1,
+    "cz": [
+     [
+      "一小部分",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She gave a big portion of cake to Amy.",
+    "zh": "她把蛋糕的一大部分给了艾米。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "蛋糕",
+      6
+     ],
+     [
+      "一大部分",
+      4
+     ],
+     [
+      "艾米",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Mom always saves the best portion of dinner for grandpa when he visits us.",
+    "zh": "爷爷来我们家时，妈妈总把晚餐最好的部分留给他。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      9
+     ],
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "晚餐",
+      7
+     ],
+     [
+      "部分",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "portrait",
+  "zh": "肖像画",
+  "syllables": [
+   "por",
+   "trait"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He drew a portrait.",
+    "zh": "他画了一幅肖像。",
+    "g": 1,
+    "cz": [
+     [
+      "肖像",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The artist painted a portrait of our class.",
+    "zh": "画家给我们班画了一幅肖像。",
+    "g": 2,
+    "cz": [
+     [
+      "画家",
+      1
+     ],
+     [
+      "班",
+      7
+     ],
+     [
+      "肖像",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My uncle keeps an old portrait of grandpa on the wall of his study.",
+    "zh": "叔叔书房的墙上挂着一幅爷爷的旧肖像。",
+    "g": 3,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "墙上",
+      10
+     ],
+     [
+      "爷爷",
+      7
+     ],
+     [
+      "旧肖像",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "portuguese",
+  "zh": "葡萄牙语",
+  "syllables": [
+   "por",
+   "tu",
+   "guese"
+  ],
+  "tones": [
+   2,
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My friend speaks Portuguese.",
+    "zh": "我的朋友说葡萄牙语。",
+    "g": 1,
+    "cz": [
+     [
+      "朋友",
+      1
+     ],
+     [
+      "葡萄牙语",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Ana is from Brazil and speaks Portuguese at home.",
+    "zh": "安娜来自巴西，在家说葡萄牙语。",
+    "g": 2,
+    "cz": [
+     [
+      "安娜",
+      0
+     ],
+     [
+      "巴西",
+      3
+     ],
+     [
+      "家",
+      8
+     ],
+     [
+      "葡萄牙语",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Last summer I learned some easy Portuguese words from my new friend in Lisbon.",
+    "zh": "去年夏天，我从里斯本的新朋友那里学了些简单的葡萄牙语单词。",
+    "g": 3,
+    "cz": [
+     [
+      "去年夏天",
+      0
+     ],
+     [
+      "里斯本",
+      13
+     ],
+     [
+      "新朋友",
+      11
+     ],
+     [
+      "葡萄牙语",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pose",
+  "zh": "摆姿势",
+  "syllables": [
+   "pose"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Pose for the photo!",
+    "zh": "为拍照摆个姿势！",
+    "g": 1,
+    "cz": [
+     [
+      "摆个姿势",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "The pandas like to pose for visitors.",
+    "zh": "熊猫们喜欢向游客摆姿势。",
+    "g": 2,
+    "cz": [
+     [
+      "熊猫",
+      1
+     ],
+     [
+      "游客",
+      6
+     ],
+     [
+      "摆姿势",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "At the show, my sister will pose for the camera in a red dress.",
+    "zh": "演出时，妹妹会穿着红裙子对着相机摆姿势。",
+    "g": 3,
+    "cz": [
+     [
+      "妹妹",
+      4
+     ],
+     [
+      "红裙子",
+      13
+     ],
+     [
+      "相机",
+      9
+     ],
+     [
+      "摆姿势",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "positive",
+  "zh": "积极的",
+  "syllables": [
+   "pos",
+   "i",
+   "tive"
+  ],
+  "tones": [
+   1,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Be positive about the test.",
+    "zh": "对考试要保持积极。",
+    "g": 1,
+    "cz": [
+     [
+      "考试",
+      4
+     ],
+     [
+      "积极",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Keep a positive mind before the big game.",
+    "zh": "大赛前要保持积极的心态。",
+    "g": 2,
+    "cz": [
+     [
+      "大赛",
+      7
+     ],
+     [
+      "积极",
+      2
+     ],
+     [
+      "心态",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Even when it rained, the players stayed positive and finished the whole game happily.",
+    "zh": "即使下雨，队员们也很积极，开心地打完了整场比赛。",
+    "g": 3,
+    "cz": [
+     [
+      "下雨",
+      3
+     ],
+     [
+      "队员",
+      5
+     ],
+     [
+      "积极",
+      7
+     ],
+     [
+      "比赛",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "possibly",
+  "zh": "也许",
+  "syllables": [
+   "pos",
+   "si",
+   "bly"
+  ],
+  "tones": [
+   1,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "It may possibly rain today.",
+    "zh": "今天也许会下雨。",
+    "g": 1,
+    "cz": [
+     [
+      "今天",
+      4
+     ],
+     [
+      "也许",
+      2
+     ],
+     [
+      "下雨",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We can possibly finish our project before Friday.",
+    "zh": "我们也许能在周五前完成项目。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "也许",
+      2
+     ],
+     [
+      "周五",
+      7
+     ],
+     [
+      "项目",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "If we leave now, we can possibly catch the early train to grandma's town.",
+    "zh": "如果现在出发，我们也许能赶上早班车去奶奶住的镇上。",
+    "g": 3,
+    "cz": [
+     [
+      "现在",
+      3
+     ],
+     [
+      "出发",
+      2
+     ],
+     [
+      "也许",
+      6
+     ],
+     [
+      "早班车",
+      10
+     ],
+     [
+      "奶奶",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "poverty",
+  "zh": "贫穷",
+  "syllables": [
+   "pov",
+   "er",
+   "ty"
+  ],
+  "tones": [
+   1,
+   2,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Poor families live in poverty.",
+    "zh": "穷人家生活在贫穷中。",
+    "g": 1,
+    "cz": [
+     [
+      "穷人",
+      0
+     ],
+     [
+      "贫穷",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Kind people give food to families living in poverty.",
+    "zh": "好心人给贫穷的家庭送食物。",
+    "g": 2,
+    "cz": [
+     [
+      "好心人",
+      0
+     ],
+     [
+      "贫穷",
+      8
+     ],
+     [
+      "食物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our school collects old books and warm clothes for children in poverty every winter.",
+    "zh": "每年冬天，我们学校都为贫穷的孩子收集旧书和暖衣。",
+    "g": 3,
+    "cz": [
+     [
+      "冬天",
+      13
+     ],
+     [
+      "学校",
+      1
+     ],
+     [
+      "贫穷",
+      11
+     ],
+     [
+      "孩子",
+      9
+     ],
+     [
+      "旧书",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "practicable",
+  "zh": "可行的",
+  "syllables": [
+   "prac",
+   "ti",
+   "ca",
+   "ble"
+  ],
+  "tones": [
+   1,
+   2,
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Is this plan practicable?",
+    "zh": "这个计划可行吗？",
+    "g": 1,
+    "cz": [
+     [
+      "计划",
+      2
+     ],
+     [
+      "可行",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad says the simple way is more practicable.",
+    "zh": "爸爸说简单的办法更可行。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "办法",
+      4
+     ],
+     [
+      "可行",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "We asked if our big idea was practicable for the small school garden.",
+    "zh": "我们问过，这个大点子用在小小的校园花园里是否可行。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "大点子",
+      5
+     ],
+     [
+      "校园花园",
+      12
+     ],
+     [
+      "可行",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "practically",
+  "zh": "实际上",
+  "syllables": [
+   "prac",
+   "ti",
+   "cal",
+   "ly"
+  ],
+  "tones": [
+   1,
+   2,
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The bag is practically empty.",
+    "zh": "这个包几乎是空的。",
+    "g": 1,
+    "cz": [
+     [
+      "包",
+      1
+     ],
+     [
+      "几乎",
+      3
+     ],
+     [
+      "空的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We practically finished all our homework at school.",
+    "zh": "我们实际上在校就做完了全部作业。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "实际上",
+      1
+     ],
+     [
+      "作业",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old car was so slow that we practically walked faster than it.",
+    "zh": "那辆旧车太慢了，到后来我们几乎走得比它还快。",
+    "g": 3,
+    "cz": [
+     [
+      "旧车",
+      2
+     ],
+     [
+      "慢",
+      5
+     ],
+     [
+      "几乎",
+      8
+     ],
+     [
+      "走得",
+      9
+     ],
+     [
+      "快",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "precaution",
+  "zh": "预防措施",
+  "syllables": [
+   "pre",
+   "cau",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Wearing a helmet is a precaution.",
+    "zh": "戴头盔是一种预防措施。",
+    "g": 1,
+    "cz": [
+     [
+      "头盔",
+      2
+     ],
+     [
+      "预防措施",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Wash your hands as a precaution against the flu.",
+    "zh": "为预防流感，要洗好你的手。",
+    "g": 2,
+    "cz": [
+     [
+      "预防",
+      5
+     ],
+     [
+      "流感",
+      8
+     ],
+     [
+      "手",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Before the long hike, Dad checked the map twice as a precaution.",
+    "zh": "远足前，爸爸把地图查了两遍，作为预防。",
+    "g": 3,
+    "cz": [
+     [
+      "远足前",
+      3
+     ],
+     [
+      "爸爸",
+      4
+     ],
+     [
+      "地图",
+      7
+     ],
+     [
+      "预防",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "preceding",
+  "zh": "前面的",
+  "syllables": [
+   "pre",
+   "ced",
+   "ing"
+  ],
+  "tones": [
+   2,
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Read the preceding page again.",
+    "zh": "把前面那页再读一遍。",
+    "g": 1,
+    "cz": [
+     [
+      "前面",
+      2
+     ],
+     [
+      "再读",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The picture on the preceding page shows a farm.",
+    "zh": "前面那页的图画是一座农场。",
+    "g": 2,
+    "cz": [
+     [
+      "前面",
+      4
+     ],
+     [
+      "图画",
+      1
+     ],
+     [
+      "农场",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "On the preceding day we painted all the boxes blue for our play.",
+    "zh": "前一天，我们为演出把所有的箱子都刷成了蓝色。",
+    "g": 3,
+    "cz": [
+     [
+      "前一天",
+      2
+     ],
+     [
+      "演出",
+      12
+     ],
+     [
+      "箱子",
+      8
+     ],
+     [
+      "蓝色",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "precision",
+  "zh": "精确",
+  "syllables": [
+   "pre",
+   "ci",
+   "sion"
+  ],
+  "tones": [
+   1,
+   2,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Cut it with precision.",
+    "zh": "精确地把它剪开。",
+    "g": 1,
+    "cz": [
+     [
+      "精确",
+      3
+     ],
+     [
+      "剪开",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "A good watch keeps time with great precision.",
+    "zh": "好手表走时非常精确。",
+    "g": 2,
+    "cz": [
+     [
+      "手表",
+      2
+     ],
+     [
+      "精确",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The little robot moves with such precision that it never knocks over the blocks.",
+    "zh": "小机器人移动得非常精确，从来不会碰倒积木。",
+    "g": 3,
+    "cz": [
+     [
+      "机器人",
+      2
+     ],
+     [
+      "移动",
+      3
+     ],
+     [
+      "精确",
+      6
+     ],
+     [
+      "碰倒积木",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "preface",
+  "zh": "前言",
+  "syllables": [
+   "pre",
+   "face"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I read the preface first.",
+    "zh": "我先读了前言。",
+    "g": 1,
+    "cz": [
+     [
+      "前言",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She wrote a short preface for her new book.",
+    "zh": "她为自己的新书写了简短的前言。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "新书",
+      8
+     ],
+     [
+      "前言",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to read the preface before the first chapter.",
+    "zh": "老师让我们在读第一章之前先读前言。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "第一章",
+      11
+     ],
+     [
+      "前言",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "preferable",
+  "zh": "更好的",
+  "syllables": [
+   "pref",
+   "er",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   1,
+   2,
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Warm milk is preferable.",
+    "zh": "热牛奶更好。",
+    "g": 1,
+    "cz": [
+     [
+      "热牛奶",
+      1
+     ],
+     [
+      "更好",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Walking to school is preferable to taking the bus.",
+    "zh": "走路上学比坐公交更好。",
+    "g": 2,
+    "cz": [
+     [
+      "走路上学",
+      0
+     ],
+     [
+      "公交",
+      8
+     ],
+     [
+      "更好",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "On rainy days, staying inside with a warm drink is preferable to playing outside.",
+    "zh": "下雨天，室内捧着热饮比在外面玩更好。",
+    "g": 3,
+    "cz": [
+     [
+      "下雨天",
+      1
+     ],
+     [
+      "室内",
+      4
+     ],
+     [
+      "热饮",
+      8
+     ],
+     [
+      "更好",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "preliminary",
+  "zh": "初步的",
+  "syllables": [
+   "pre",
+   "lim",
+   "i",
+   "na",
+   "ry"
+  ],
+  "tones": [
+   2,
+   1,
+   2,
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is a preliminary plan.",
+    "zh": "这是一个初步计划。",
+    "g": 1,
+    "cz": [
+     [
+      "初步",
+      3
+     ],
+     [
+      "计划",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The team made a preliminary drawing of the park.",
+    "zh": "小组给公园画了初步的草图。",
+    "g": 2,
+    "cz": [
+     [
+      "小组",
+      1
+     ],
+     [
+      "公园",
+      8
+     ],
+     [
+      "初步",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After the preliminary round, ten children will sing again in the contest next week.",
+    "zh": "初赛结束后，十个孩子下周将在比赛中再唱一次。",
+    "g": 3,
+    "cz": [
+     [
+      "初赛",
+      2
+     ],
+     [
+      "十个孩子",
+      5
+     ],
+     [
+      "下周",
+      12
+     ],
+     [
+      "比赛",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "preposition",
+  "zh": "介词",
+  "syllables": [
+   "prep",
+   "o",
+   "si",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   2,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Under is a preposition.",
+    "zh": "Under 是一个介词。",
+    "g": 1,
+    "cz": [
+     [
+      "介词",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We learned a new preposition in English class.",
+    "zh": "我们在英语课上学了一个新介词。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "英语课",
+      7
+     ],
+     [
+      "学",
+      1
+     ],
+     [
+      "介词",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Words like in, on, and under are each a preposition that shows place.",
+    "zh": "像in、on、under这样的词都是表示位置的介词。",
+    "g": 3,
+    "cz": [
+     [
+      "这样的词",
+      5
+     ],
+     [
+      "位置",
+      12
+     ],
+     [
+      "介词",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prescribe",
+  "zh": "开处方",
+  "syllables": [
+   "pre",
+   "scribe"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The doctor will prescribe medicine.",
+    "zh": "医生会开药。",
+    "g": 1,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "开药",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The doctor may prescribe medicine for my bad cough.",
+    "zh": "医生可能给我咳嗽开点药。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "咳嗽",
+      8
+     ],
+     [
+      "开",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The eye doctor did not prescribe new glasses until she checked my eyes carefully.",
+    "zh": "眼科医生仔细检查了我的眼睛之后，才给我开新眼镜。",
+    "g": 3,
+    "cz": [
+     [
+      "眼科医生",
+      2
+     ],
+     [
+      "检查",
+      10
+     ],
+     [
+      "眼睛",
+      12
+     ],
+     [
+      "开",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "presence",
+  "zh": "在场",
+  "syllables": [
+   "pres",
+   "ence"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Your presence makes me happy.",
+    "zh": "有你在场我很开心。",
+    "g": 1,
+    "cz": [
+     [
+      "在场",
+      1
+     ],
+     [
+      "开心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The dog's calm presence helps the baby sleep well.",
+    "zh": "小狗在场的安静陪伴帮宝宝睡得香。",
+    "g": 2,
+    "cz": [
+     [
+      "在场",
+      3
+     ],
+     [
+      "宝宝",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The gentle presence of my old dog makes me feel safe on dark nights.",
+    "zh": "老狗安静的在场让我在黑夜里觉得安全。",
+    "g": 3,
+    "cz": [
+     [
+      "老狗",
+      6
+     ],
+     [
+      "在场",
+      2
+     ],
+     [
+      "安全",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "presently",
+  "zh": "目前",
+  "syllables": [
+   "pres",
+   "ent",
+   "ly"
+  ],
+  "tones": [
+   1,
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "He is presently at school.",
+    "zh": "他目前在学校。",
+    "g": 1,
+    "cz": [
+     [
+      "目前",
+      2
+     ],
+     [
+      "学校",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The rain is heavy now but will stop presently.",
+    "zh": "雨现在很大，但不久就会停。",
+    "g": 2,
+    "cz": [
+     [
+      "雨",
+      1
+     ],
+     [
+      "现在",
+      4
+     ],
+     [
+      "不久",
+      8
+     ],
+     [
+      "停",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandma was busy cooking, but she presently came out with warm cookies for us.",
+    "zh": "奶奶忙着做饭，但不久就端着热饼干出来给我们。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "做饭",
+      3
+     ],
+     [
+      "不久",
+      6
+     ],
+     [
+      "饼干",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "presumably",
+  "zh": "大概",
+  "syllables": [
+   "pre",
+   "sum",
+   "a",
+   "bly"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "He is presumably at home.",
+    "zh": "他大概在家。",
+    "g": 1,
+    "cz": [
+     [
+      "大概",
+      2
+     ],
+     [
+      "家",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The bus is late, presumably stuck in traffic.",
+    "zh": "公交车晚点了，大概是堵在路上了。",
+    "g": 2,
+    "cz": [
+     [
+      "公交车",
+      1
+     ],
+     [
+      "晚点",
+      3
+     ],
+     [
+      "大概",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The playground is empty, so the children are presumably still eating lunch inside.",
+    "zh": "操场空空的，孩子们大概还在里面吃午饭。",
+    "g": 3,
+    "cz": [
+     [
+      "操场",
+      1
+     ],
+     [
+      "孩子",
+      6
+     ],
+     [
+      "大概",
+      8
+     ],
+     [
+      "午饭",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prevail",
+  "zh": "获胜",
+  "syllables": [
+   "pre",
+   "vail"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The brave team will prevail.",
+    "zh": "勇敢的队伍会获胜。",
+    "g": 1,
+    "cz": [
+     [
+      "队伍",
+      2
+     ],
+     [
+      "获胜",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the end, truth and kindness will prevail.",
+    "zh": "最终，真理和善良会获胜。",
+    "g": 2,
+    "cz": [
+     [
+      "最终",
+      2
+     ],
+     [
+      "真理",
+      3
+     ],
+     [
+      "善良",
+      5
+     ],
+     [
+      "获胜",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "If we keep trying, our team can prevail in the final game on Friday.",
+    "zh": "只要我们坚持练习，队伍就能在周五的决赛中获胜。",
+    "g": 3,
+    "cz": [
+     [
+      "坚持",
+      3
+     ],
+     [
+      "队伍",
+      5
+     ],
+     [
+      "周五",
+      13
+     ],
+     [
+      "决赛",
+      10
+     ],
+     [
+      "获胜",
+      7
+     ]
+    ]
+   }
+  ]
+ }
+]

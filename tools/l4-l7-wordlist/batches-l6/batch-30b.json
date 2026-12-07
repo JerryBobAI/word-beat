@@ -1,0 +1,1357 @@
+[
+ {
+  "word": "wit",
+  "zh": "机智",
+  "syllables": [
+   "wit"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He spoke with sharp wit.",
+    "g": 1,
+    "zh": "他说话充满机智。",
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "说话",
+      1
+     ],
+     [
+      "机智",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old professor is famous for his quick wit.",
+    "g": 2,
+    "zh": "这位老教授以机智敏捷著称。",
+    "cz": [
+     [
+      "老教授",
+      2
+     ],
+     [
+      "机智",
+      8
+     ],
+     [
+      "著称",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her quick wit made everyone laugh, even in the most boring meetings.",
+    "g": 3,
+    "zh": "她的机智让每个人都笑了， 甚至在最无聊的会议上。",
+    "cz": [
+     [
+      "她的",
+      0
+     ],
+     [
+      "机智",
+      2
+     ],
+     [
+      "笑了",
+      5
+     ],
+     [
+      "无聊",
+      10
+     ],
+     [
+      "会议",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "withstand",
+  "zh": "承受",
+  "syllables": [
+   "with",
+   "stand"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Strong tents can withstand heavy rain.",
+    "g": 1,
+    "zh": "结实的帐篷能承受大雨。",
+    "cz": [
+     [
+      "帐篷",
+      1
+     ],
+     [
+      "承受",
+      3
+     ],
+     [
+      "大雨",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The new bridge can withstand strong earthquakes.",
+    "g": 2,
+    "zh": "新桥能承受强震。",
+    "cz": [
+     [
+      "新桥",
+      2
+     ],
+     [
+      "承受",
+      4
+     ],
+     [
+      "强震",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The tiny desert plant can withstand months of heat without any rain at all.",
+    "g": 3,
+    "zh": "这种微小的沙漠植物能承受几个月的炎热， 一点雨都没有。",
+    "cz": [
+     [
+      "这种",
+      0
+     ],
+     [
+      "微小",
+      1
+     ],
+     [
+      "沙漠",
+      2
+     ],
+     [
+      "植物",
+      3
+     ],
+     [
+      "承受",
+      5
+     ],
+     [
+      "炎热",
+      8
+     ],
+     [
+      "雨",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wool",
+  "zh": "羊毛",
+  "syllables": [
+   "wool"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The hat is soft wool.",
+    "g": 1,
+    "zh": "这顶帽子是柔软的羊毛。",
+    "cz": [
+     [
+      "帽子",
+      1
+     ],
+     [
+      "柔软",
+      3
+     ],
+     [
+      "羊毛",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa bought warm wool socks for the cold winter.",
+    "g": 2,
+    "zh": "爷爷为寒冷的冬天买了暖和的羊毛袜。",
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "寒冷",
+      7
+     ],
+     [
+      "冬天",
+      8
+     ],
+     [
+      "暖和",
+      2
+     ],
+     [
+      "羊毛",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The sheep grow thick wool that keeps farmers busy every spring.",
+    "g": 3,
+    "zh": "绵羊长出厚厚的羊毛， 让农民们每年春天都很忙碌。",
+    "cz": [
+     [
+      "绵羊",
+      1
+     ],
+     [
+      "厚厚",
+      3
+     ],
+     [
+      "羊毛",
+      4
+     ],
+     [
+      "农民",
+      7
+     ],
+     [
+      "忙碌",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "workman",
+  "zh": "工匠",
+  "syllables": [
+   "work",
+   "man"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The workman fixed our broken door.",
+    "g": 1,
+    "zh": "工匠修好了我们坏掉的门。",
+    "cz": [
+     [
+      "工匠",
+      1
+     ],
+     [
+      "修好",
+      2
+     ],
+     [
+      "门",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A skilled workman built this wooden table by hand.",
+    "g": 2,
+    "zh": "一位熟练的工匠手工做了这张木桌。",
+    "cz": [
+     [
+      "熟练",
+      1
+     ],
+     [
+      "工匠",
+      2
+     ],
+     [
+      "手工",
+      8
+     ],
+     [
+      "木桌",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Every workman in the village helped to build the new stone bridge last autumn.",
+    "g": 3,
+    "zh": "去年秋天， 村里的每位工匠都帮忙修建了新的石桥。",
+    "cz": [
+     [
+      "去年秋天",
+      13
+     ],
+     [
+      "村里",
+      4
+     ],
+     [
+      "工匠",
+      1
+     ],
+     [
+      "修建",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "workshop",
+  "zh": "工坊",
+  "syllables": [
+   "work",
+   "shop"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad works in a workshop.",
+    "g": 1,
+    "zh": "爸爸在工坊里工作。",
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "工坊",
+      4
+     ],
+     [
+      "工作",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The students built a birdhouse in the workshop.",
+    "g": 2,
+    "zh": "学生们在工坊里做了一个鸟屋。",
+    "cz": [
+     [
+      "学生们",
+      1
+     ],
+     [
+      "工坊",
+      7
+     ],
+     [
+      "鸟屋",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old workshop near the river now makes small wooden toys for children.",
+    "g": 3,
+    "zh": "河边那间旧工坊现在为孩子们制作小木玩具。",
+    "cz": [
+     [
+      "河边",
+      5
+     ],
+     [
+      "旧工坊",
+      2
+     ],
+     [
+      "孩子们",
+      12
+     ],
+     [
+      "玩具",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "worship",
+  "zh": "崇拜",
+  "syllables": [
+   "wor",
+   "ship"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They worship at the temple.",
+    "g": 1,
+    "zh": "他们在寺庙里做礼拜。",
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "寺庙",
+      4
+     ],
+     [
+      "做礼拜",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "People worship at the temple every week.",
+    "g": 2,
+    "zh": "人们每周都在寺庙做礼拜。",
+    "cz": [
+     [
+      "人们",
+      0
+     ],
+     [
+      "每周",
+      6
+     ],
+     [
+      "寺庙",
+      4
+     ],
+     [
+      "做礼拜",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "In many countries people worship in different ways, so we must respect them all.",
+    "g": 3,
+    "zh": "在许多国家， 人们以不同的方式做礼拜， 我们应该尊重他们。",
+    "cz": [
+     [
+      "国家",
+      2
+     ],
+     [
+      "人们",
+      3
+     ],
+     [
+      "做礼拜",
+      4
+     ],
+     [
+      "尊重",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wrap",
+  "zh": "包裹",
+  "syllables": [
+   "wrap"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please wrap the gift for me.",
+    "g": 1,
+    "zh": "请帮我包裹礼物。",
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "包裹",
+      1
+     ],
+     [
+      "礼物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom will wrap the warm scarf around my neck.",
+    "g": 2,
+    "zh": "妈妈会把暖和的围巾裹在我的脖子上。",
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "围巾",
+      5
+     ],
+     [
+      "裹",
+      2
+     ],
+     [
+      "脖子",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The assistant wrapped the plates in thick paper before putting them into the box.",
+    "g": 3,
+    "zh": "店员先用厚纸把盘子包好， 再放进箱子里。",
+    "cz": [
+     [
+      "店员",
+      1
+     ],
+     [
+      "厚纸",
+      7
+     ],
+     [
+      "盘子",
+      4
+     ],
+     [
+      "包好",
+      2
+     ],
+     [
+      "箱子",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wreath",
+  "zh": "花环",
+  "syllables": [
+   "wreath"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She made a flower wreath.",
+    "g": 1,
+    "zh": "她做了一个花环。",
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "花环",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The winners wore a green wreath of leaves.",
+    "g": 2,
+    "zh": "获胜者戴着树叶编的绿色花环。",
+    "cz": [
+     [
+      "获胜者",
+      1
+     ],
+     [
+      "树叶",
+      7
+     ],
+     [
+      "绿色",
+      4
+     ],
+     [
+      "花环",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Every winter we hang a bright wreath on the front door to welcome guests.",
+    "g": 3,
+    "zh": "每年冬天我们都在前门挂上鲜艳的花环欢迎客人。",
+    "cz": [
+     [
+      "冬天",
+      1
+     ],
+     [
+      "前门",
+      10
+     ],
+     [
+      "花环",
+      6
+     ],
+     [
+      "客人",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wreck",
+  "zh": "毁坏",
+  "syllables": [
+   "wreck"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The storm wrecked our sand castle.",
+    "g": 1,
+    "zh": "风暴毁坏了我们的沙堡。",
+    "cz": [
+     [
+      "风暴",
+      1
+     ],
+     [
+      "毁坏",
+      2
+     ],
+     [
+      "沙堡",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old ship was wrecked on the rocks.",
+    "g": 2,
+    "zh": "那艘旧船在礁石上失事了。",
+    "cz": [
+     [
+      "旧船",
+      2
+     ],
+     [
+      "礁石",
+      7
+     ],
+     [
+      "失事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The fierce storm wrecked many small fishing boats along the northern coast.",
+    "g": 3,
+    "zh": "猛烈的暴风雨毁坏了北方海岸沿线的许多小渔船。",
+    "cz": [
+     [
+      "暴风雨",
+      2
+     ],
+     [
+      "毁坏",
+      3
+     ],
+     [
+      "海岸",
+      11
+     ],
+     [
+      "渔船",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wreckage",
+  "zh": "残骸",
+  "syllables": [
+   "wreck",
+   "age"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Firefighters searched the wreckage carefully.",
+    "g": 1,
+    "zh": "消防员仔细搜寻残骸。",
+    "cz": [
+     [
+      "消防员",
+      0
+     ],
+     [
+      "仔细",
+      4
+     ],
+     [
+      "残骸",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The wreckage of the plane lay in the forest.",
+    "g": 2,
+    "zh": "飞机残骸躺在森林里。",
+    "cz": [
+     [
+      "飞机",
+      4
+     ],
+     [
+      "残骸",
+      1
+     ],
+     [
+      "森林",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Rescue teams walked through the smoking wreckage, hoping to find anyone still alive.",
+    "g": 3,
+    "zh": "救援队穿过冒着烟的残骸， 希望能找到还活着的人。",
+    "cz": [
+     [
+      "救援队",
+      1
+     ],
+     [
+      "残骸",
+      6
+     ],
+     [
+      "找到",
+      9
+     ],
+     [
+      "活着",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "writer",
+  "zh": "作家",
+  "syllables": [
+   "wri",
+   "ter"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My aunt is a writer.",
+    "g": 1,
+    "zh": "我的姑姑是一位作家。",
+    "cz": [
+     [
+      "姑姑",
+      1
+     ],
+     [
+      "作家",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young writer finished her first book last month.",
+    "g": 2,
+    "zh": "这位年轻作家上个月完成了她的第一本书。",
+    "cz": [
+     [
+      "年轻",
+      1
+     ],
+     [
+      "作家",
+      2
+     ],
+     [
+      "上个月",
+      8
+     ],
+     [
+      "书",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The famous writer spends every morning writing in a small room beside her garden.",
+    "g": 3,
+    "zh": "这位著名作家每天早上都在花园旁的小房间里写作。",
+    "cz": [
+     [
+      "作家",
+      2
+     ],
+     [
+      "早上",
+      5
+     ],
+     [
+      "花园",
+      13
+     ],
+     [
+      "写作",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "yearly",
+  "zh": "每年的",
+  "syllables": [
+   "year",
+   "ly"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We have a yearly picnic.",
+    "g": 1,
+    "zh": "我们每年都去野餐。",
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "每年",
+      3
+     ],
+     [
+      "野餐",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The town holds a big yearly festival in June.",
+    "g": 2,
+    "zh": "这座小镇每年六月举办大型节日。",
+    "cz": [
+     [
+      "小镇",
+      1
+     ],
+     [
+      "每年",
+      5
+     ],
+     [
+      "六月",
+      8
+     ],
+     [
+      "节日",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The school sends a yearly report to parents about how their children are doing.",
+    "g": 3,
+    "zh": "学校每年向家长发一份报告， 说明孩子们的情况。",
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "每年",
+      4
+     ],
+     [
+      "家长",
+      7
+     ],
+     [
+      "报告",
+      5
+     ],
+     [
+      "孩子",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "yield",
+  "zh": "产出",
+  "syllables": [
+   "yield"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "These fields yield big potatoes.",
+    "g": 1,
+    "zh": "这些田地产出大土豆。",
+    "cz": [
+     [
+      "田地",
+      1
+     ],
+     [
+      "产出",
+      2
+     ],
+     [
+      "土豆",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old apple trees still yield plenty of fruit.",
+    "g": 2,
+    "zh": "老苹果树仍然产出大量果实。",
+    "cz": [
+     [
+      "老苹果树",
+      3
+     ],
+     [
+      "仍然",
+      4
+     ],
+     [
+      "产出",
+      5
+     ],
+     [
+      "果实",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The new rice seeds yield twice as much grain as the old ones did.",
+    "g": 3,
+    "zh": "新稻种产出的粮食是旧稻种的两倍。",
+    "cz": [
+     [
+      "稻种",
+      3
+     ],
+     [
+      "产出",
+      4
+     ],
+     [
+      "粮食",
+      8
+     ],
+     [
+      "两倍",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "youngster",
+  "zh": "少年",
+  "syllables": [
+   "young",
+   "ster"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "That youngster helps old people.",
+    "g": 1,
+    "zh": "那个少年帮助老人。",
+    "cz": [
+     [
+      "少年",
+      1
+     ],
+     [
+      "老人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The local youngsters cleaned the park on Saturday morning.",
+    "g": 2,
+    "zh": "当地的少年们周六早上打扫了公园。",
+    "cz": [
+     [
+      "当地",
+      1
+     ],
+     [
+      "少年",
+      2
+     ],
+     [
+      "周六",
+      7
+     ],
+     [
+      "公园",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Many youngsters in our town learn to play musical instruments after school every day.",
+    "g": 3,
+    "zh": "我们镇的许多少年每天放学后都学习演奏乐器。",
+    "cz": [
+     [
+      "镇",
+      4
+     ],
+     [
+      "少年",
+      1
+     ],
+     [
+      "放学",
+      11
+     ],
+     [
+      "乐器",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "youthful",
+  "zh": "年轻的",
+  "syllables": [
+   "youth",
+   "ful"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Grandma has a youthful smile.",
+    "g": 1,
+    "zh": "奶奶有着年轻的笑容。",
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "年轻",
+      3
+     ],
+     [
+      "笑容",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Regular exercise keeps his body strong and youthful.",
+    "g": 2,
+    "zh": "经常锻炼让他身体强壮又年轻。",
+    "cz": [
+     [
+      "锻炼",
+      1
+     ],
+     [
+      "强壮",
+      5
+     ],
+     [
+      "年轻",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Even at seventy, the old teacher keeps a youthful spirit and plays ball games.",
+    "g": 3,
+    "zh": "即使七十岁了， 这位老教师仍怀着年轻的活力和我们一起玩球。",
+    "cz": [
+     [
+      "教师",
+      5
+     ],
+     [
+      "年轻",
+      8
+     ],
+     [
+      "活力",
+      9
+     ],
+     [
+      "玩球",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "zeal",
+  "zh": "热情",
+  "syllables": [
+   "zeal"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He studies English with zeal.",
+    "g": 1,
+    "zh": "他满怀热情地学英语。",
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "热情",
+      4
+     ],
+     [
+      "英语",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The young players showed real zeal in today's match.",
+    "g": 2,
+    "zh": "年轻球员们在今天的比赛中展现了真正的热情。",
+    "cz": [
+     [
+      "球员",
+      2
+     ],
+     [
+      "比赛",
+      8
+     ],
+     [
+      "热情",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Her zeal for science began when she got her first toy microscope at six.",
+    "g": 3,
+    "zh": "她对科学的热情始于六岁时收到第一台玩具显微镜。",
+    "cz": [
+     [
+      "科学",
+      3
+     ],
+     [
+      "热情",
+      1
+     ],
+     [
+      "六岁",
+      13
+     ],
+     [
+      "显微镜",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "zealous",
+  "zh": "热心的",
+  "syllables": [
+   "zeal",
+   "ous"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She is a zealous helper.",
+    "g": 1,
+    "zh": "她是一位热心的帮手。",
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "热心",
+      3
+     ],
+     [
+      "帮手",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The zealous fans cheered for their team all afternoon.",
+    "g": 2,
+    "zh": "热心的球迷们整个下午都在为他们的球队欢呼。",
+    "cz": [
+     [
+      "热心",
+      1
+     ],
+     [
+      "球迷",
+      2
+     ],
+     [
+      "下午",
+      8
+     ],
+     [
+      "欢呼",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The zealous young volunteers cleaned the whole beach and collected twenty bags of rubbish.",
+    "g": 3,
+    "zh": "热心的年轻志愿者打扫了整个海滩， 捡了二十袋垃圾。",
+    "cz": [
+     [
+      "热心",
+      1
+     ],
+     [
+      "志愿者",
+      3
+     ],
+     [
+      "海滩",
+      7
+     ],
+     [
+      "垃圾",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

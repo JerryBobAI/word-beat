@@ -1,0 +1,2019 @@
+[
+ {
+  "word": "highlight",
+  "zh": "强调；亮点",
+  "syllables": [
+   "high",
+   "light"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please highlight your name.",
+    "zh": "请把你的名字标出来。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "你的",
+      2
+     ],
+     [
+      "名字",
+      3
+     ],
+     [
+      "标出来",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The teacher will highlight the new words today.",
+    "zh": "老师今天会把新单词标出来。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "今天",
+      7
+     ],
+     [
+      "会",
+      2
+     ],
+     [
+      "新单词",
+      6
+     ],
+     [
+      "标出来",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to highlight the key answers in our science books carefully.",
+    "zh": "老师让我们认真地把科学书里的重点答案标出来。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "认真地",
+      13
+     ],
+     [
+      "科学书",
+      12
+     ],
+     [
+      "重点答案",
+      8
+     ],
+     [
+      "标出来",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "highly",
+  "zh": "非常；高度地",
+  "syllables": [
+   "high",
+   "ly"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "We highly recommend this book.",
+    "zh": "我们强烈推荐这本书。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "强烈",
+      1
+     ],
+     [
+      "推荐",
+      2
+     ],
+     [
+      "这本书",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher speaks highly of my little sister.",
+    "zh": "老师对我小妹妹评价很高。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "小妹妹",
+      7
+     ],
+     [
+      "评价很高",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Everyone speaks highly of the kind doctor who helped the old man.",
+    "zh": "大家都称赞那位帮助老人的好医生。",
+    "g": 3,
+    "cz": [
+     [
+      "大家",
+      0
+     ],
+     [
+      "称赞",
+      2
+     ],
+     [
+      "帮助",
+      8
+     ],
+     [
+      "老人",
+      11
+     ],
+     [
+      "好医生",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hint",
+  "zh": "暗示；提示",
+  "syllables": [
+   "hint"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She gave me a hint.",
+    "zh": "她给了我一个提示。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "给了",
+      1
+     ],
+     [
+      "一个",
+      3
+     ],
+     [
+      "提示",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher gave us a hint about the question.",
+    "zh": "老师给了我们一个关于这个问题的提示。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "给了",
+      2
+     ],
+     [
+      "一个",
+      4
+     ],
+     [
+      "问题",
+      8
+     ],
+     [
+      "提示",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My mother hinted that we would visit the zoo on my birthday next month.",
+    "zh": "妈妈暗示我们下个月我生日时会去动物园。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      1
+     ],
+     [
+      "暗示",
+      2
+     ],
+     [
+      "生日",
+      11
+     ],
+     [
+      "动物园",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "historical",
+  "zh": "历史的",
+  "syllables": [
+   "his",
+   "tor",
+   "i",
+   "cal"
+  ],
+  "tones": [
+   1,
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We visited a historical place.",
+    "zh": "我们参观了一个历史景点。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "参观了",
+      1
+     ],
+     [
+      "一个",
+      2
+     ],
+     [
+      "历史景点",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The museum keeps many old historical things from China.",
+    "zh": "博物馆保存着许多来自中国的历史文物。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "保存",
+      2
+     ],
+     [
+      "中国",
+      8
+     ],
+     [
+      "历史文物",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher told us about a famous historical event in Beijing long ago.",
+    "zh": "老师给我们讲了很久以前发生在北京的一个著名历史事件。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "很久以前",
+      12
+     ],
+     [
+      "北京",
+      10
+     ],
+     [
+      "历史事件",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hollow",
+  "zh": "空心的",
+  "syllables": [
+   "hol",
+   "low"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The bamboo is hollow.",
+    "zh": "竹子是空心的。",
+    "g": 1,
+    "cz": [
+     [
+      "竹子",
+      1
+     ],
+     [
+      "空心的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This chocolate rabbit is hollow, not solid.",
+    "zh": "这个巧克力兔子是空心的，不是实心的。",
+    "g": 2,
+    "cz": [
+     [
+      "巧克力兔子",
+      2
+     ],
+     [
+      "空心的",
+      4
+     ],
+     [
+      "实心的",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa cut a bamboo and showed me it was light and hollow inside.",
+    "zh": "爷爷砍下一根竹子给我看，里面是空的。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "竹子",
+      3
+     ],
+     [
+      "里面",
+      12
+     ],
+     [
+      "空的",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "honesty",
+  "zh": "诚实",
+  "syllables": [
+   "hon",
+   "es",
+   "ty"
+  ],
+  "tones": [
+   1,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Honesty is very important.",
+    "zh": "诚实非常重要。",
+    "g": 1,
+    "cz": [
+     [
+      "诚实",
+      0
+     ],
+     [
+      "非常重要",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "I showed honesty when I told the truth.",
+    "zh": "我说出真话时就表现出了诚实。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "说出真话",
+      5
+     ],
+     [
+      "表现出",
+      1
+     ],
+     [
+      "诚实",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The teacher praised the boy for his honesty after he returned the lost wallet.",
+    "zh": "男孩把捡到的钱包还回来后，老师表扬了他的诚实。",
+    "g": 3,
+    "cz": [
+     [
+      "钱包",
+      13
+     ],
+     [
+      "老师",
+      1
+     ],
+     [
+      "表扬",
+      2
+     ],
+     [
+      "诚实",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "honeymoon",
+  "zh": "蜜月",
+  "syllables": [
+   "hon",
+   "ey",
+   "moon"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "They went on their honeymoon.",
+    "zh": "他们去度蜜月了。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "蜜月",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The new couple spent their honeymoon by the sea.",
+    "zh": "新婚夫妇在海边度过了蜜月。",
+    "g": 2,
+    "cz": [
+     [
+      "新婚夫妇",
+      2
+     ],
+     [
+      "海边",
+      8
+     ],
+     [
+      "蜜月",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After the wedding, my aunt and uncle flew to Hawaii for their honeymoon.",
+    "zh": "婚礼之后，姑姑和姑父飞去夏威夷度蜜月了。",
+    "g": 3,
+    "cz": [
+     [
+      "婚礼",
+      2
+     ],
+     [
+      "姑姑",
+      4
+     ],
+     [
+      "姑父",
+      6
+     ],
+     [
+      "夏威夷",
+      9
+     ],
+     [
+      "蜜月",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "honourable",
+  "zh": "可敬的",
+  "syllables": [
+   "hon",
+   "our",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   1,
+   3,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He is an honourable man.",
+    "zh": "他是一位可敬的人。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "可敬",
+      3
+     ],
+     [
+      "人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The honourable judge listened to everyone in the court.",
+    "zh": "可敬的法官听取了法庭上每个人的话。",
+    "g": 2,
+    "cz": [
+     [
+      "可敬",
+      1
+     ],
+     [
+      "法官",
+      2
+     ],
+     [
+      "法庭",
+      8
+     ],
+     [
+      "每个人",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The mayor was an honourable man who built the new school for village children.",
+    "zh": "市长是一位为村里孩子们建了新学校的可敬人物。",
+    "g": 3,
+    "cz": [
+     [
+      "市长",
+      1
+     ],
+     [
+      "村里",
+      12
+     ],
+     [
+      "孩子们",
+      13
+     ],
+     [
+      "新学校",
+      10
+     ],
+     [
+      "可敬",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "horizon",
+  "zh": "地平线",
+  "syllables": [
+   "ho",
+   "ri",
+   "zon"
+  ],
+  "tones": [
+   2,
+   4,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A ship was on the horizon.",
+    "zh": "地平线上有一艘船。",
+    "g": 1,
+    "cz": [
+     [
+      "地平线",
+      5
+     ],
+     [
+      "一艘船",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The sun went down below the horizon at six.",
+    "zh": "太阳六点时落到地平线以下。",
+    "g": 2,
+    "cz": [
+     [
+      "太阳",
+      1
+     ],
+     [
+      "六点",
+      8
+     ],
+     [
+      "地平线",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "We stood on the hill and watched the red sun sink below the horizon.",
+    "zh": "我们站在山上，看着红太阳沉到地平线下。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "山上",
+      4
+     ],
+     [
+      "红太阳",
+      9
+     ],
+     [
+      "地平线",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "horizontal",
+  "zh": "水平的；横的",
+  "syllables": [
+   "hor",
+   "i",
+   "zon",
+   "tal"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Draw a horizontal line.",
+    "zh": "画一条横线。",
+    "g": 1,
+    "cz": [
+     [
+      "画",
+      0
+     ],
+     [
+      "横线",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The horizontal bars in the gym are very strong.",
+    "zh": "体育馆里的横杠非常结实。",
+    "g": 2,
+    "cz": [
+     [
+      "体育馆",
+      5
+     ],
+     [
+      "横杠",
+      1
+     ],
+     [
+      "结实",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The boy drew a horizontal line across the middle of the paper carefully.",
+    "zh": "男孩认真地在纸的中间画了一条横线。",
+    "g": 3,
+    "cz": [
+     [
+      "男孩",
+      1
+     ],
+     [
+      "认真地",
+      12
+     ],
+     [
+      "纸",
+      11
+     ],
+     [
+      "中间",
+      8
+     ],
+     [
+      "横线",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "horn",
+  "zh": "号角；角",
+  "syllables": [
+   "horn"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The goat has two horns.",
+    "zh": "山羊有两只角。",
+    "g": 1,
+    "cz": [
+     [
+      "山羊",
+      1
+     ],
+     [
+      "两只",
+      3
+     ],
+     [
+      "角",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The driver pressed the horn of the big bus.",
+    "zh": "司机按了大巴士的喇叭。",
+    "g": 2,
+    "cz": [
+     [
+      "司机",
+      1
+     ],
+     [
+      "按了",
+      2
+     ],
+     [
+      "大巴士",
+      8
+     ],
+     [
+      "喇叭",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The farmer blew his old horn to call all the sheep home at night.",
+    "zh": "农夫晚上吹起旧号角，把羊群都叫回家。",
+    "g": 3,
+    "cz": [
+     [
+      "农夫",
+      1
+     ],
+     [
+      "晚上",
+      13
+     ],
+     [
+      "吹起",
+      2
+     ],
+     [
+      "旧号角",
+      5
+     ],
+     [
+      "羊群",
+      10
+     ],
+     [
+      "叫回家",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "horror",
+  "zh": "恐怖",
+  "syllables": [
+   "hor",
+   "ror"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The movie was full of horror.",
+    "zh": "这部电影充满了恐怖。",
+    "g": 1,
+    "cz": [
+     [
+      "这部电影",
+      1
+     ],
+     [
+      "恐怖",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She screamed in horror when she saw the snake.",
+    "zh": "她看到蛇时吓得大叫。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "蛇",
+      8
+     ],
+     [
+      "吓得",
+      3
+     ],
+     [
+      "大叫",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "To his horror, the little mouse found the big cat sleeping beside its bed.",
+    "zh": "让小老鼠惊恐的是，它发现大猫正睡在它的床边。",
+    "g": 3,
+    "cz": [
+     [
+      "小老鼠",
+      5
+     ],
+     [
+      "惊恐",
+      2
+     ],
+     [
+      "大猫",
+      9
+     ],
+     [
+      "睡",
+      10
+     ],
+     [
+      "床边",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "horsepower",
+  "zh": "马力",
+  "syllables": [
+   "horse",
+   "pow",
+   "er"
+  ],
+  "tones": [
+   1,
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "That big car has more horsepower.",
+    "zh": "那辆大车的马力更大。",
+    "g": 1,
+    "cz": [
+     [
+      "那辆大车",
+      2
+     ],
+     [
+      "马力",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A fast racing car needs a lot of horsepower.",
+    "zh": "一辆高速赛车需要很大的马力。",
+    "g": 2,
+    "cz": [
+     [
+      "赛车",
+      3
+     ],
+     [
+      "需要",
+      4
+     ],
+     [
+      "很大",
+      6
+     ],
+     [
+      "马力",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "My uncle says this engine has more horsepower than ten big trucks working together.",
+    "zh": "叔叔说这台发动机的马力比十辆大卡车一起干活的马力还大。",
+    "g": 3,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "发动机",
+      4
+     ],
+     [
+      "马力",
+      7
+     ],
+     [
+      "十辆",
+      9
+     ],
+     [
+      "大卡车",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hostile",
+  "zh": "敌意的",
+  "syllables": [
+   "hos",
+   "tile"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Some dogs look hostile to strangers.",
+    "zh": "有些狗对陌生人充满敌意。",
+    "g": 1,
+    "cz": [
+     [
+      "有些狗",
+      1
+     ],
+     [
+      "陌生人",
+      5
+     ],
+     [
+      "敌意",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He gave me a hostile look in class today.",
+    "zh": "今天上课时他向我投来不友好的目光。",
+    "g": 2,
+    "cz": [
+     [
+      "今天",
+      8
+     ],
+     [
+      "上课",
+      7
+     ],
+     [
+      "不友好",
+      4
+     ],
+     [
+      "目光",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old swan looked hostile when the children got too close to her eggs.",
+    "zh": "孩子们靠得太近时，那只老天鹅露出了不友好的样子。",
+    "g": 3,
+    "cz": [
+     [
+      "孩子们",
+      7
+     ],
+     [
+      "老天鹅",
+      2
+     ],
+     [
+      "不友好",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "household",
+  "zh": "家庭；家用的",
+  "syllables": [
+   "house",
+   "hold"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This household loves football.",
+    "zh": "这家人都爱足球。",
+    "g": 1,
+    "cz": [
+     [
+      "这家人",
+      1
+     ],
+     [
+      "足球",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mum does all the household chores every Sunday morning.",
+    "zh": "妈妈每个周日早上都做家务。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "周日",
+      7
+     ],
+     [
+      "早上",
+      8
+     ],
+     [
+      "家务",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the countryside, every household grows vegetables behind its little house.",
+    "zh": "在乡下，每家每户都在自家小屋后面种蔬菜。",
+    "g": 3,
+    "cz": [
+     [
+      "乡下",
+      2
+     ],
+     [
+      "每家每户",
+      4
+     ],
+     [
+      "小屋",
+      10
+     ],
+     [
+      "蔬菜",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "humble",
+  "zh": "谦逊的",
+  "syllables": [
+   "hum",
+   "ble"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He is rich but humble.",
+    "zh": "他有钱但很谦逊。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "有钱",
+      2
+     ],
+     [
+      "谦逊",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The humble old man never talks about his success.",
+    "zh": "那位谦逊的老人从不谈自己的成功。",
+    "g": 2,
+    "cz": [
+     [
+      "谦逊",
+      1
+     ],
+     [
+      "老人",
+      2
+     ],
+     [
+      "成功",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "She won the gold medal, but the humble young skater thanked her coach first.",
+    "zh": "她赢得了金牌，但这位谦逊的年轻滑冰选手先感谢了教练。",
+    "g": 3,
+    "cz": [
+     [
+      "金牌",
+      4
+     ],
+     [
+      "谦逊",
+      7
+     ],
+     [
+      "教练",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "humid",
+  "zh": "潮湿的",
+  "syllables": [
+   "hu",
+   "mid"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Summer here is very humid.",
+    "zh": "这里夏天非常潮湿。",
+    "g": 1,
+    "cz": [
+     [
+      "夏天",
+      0
+     ],
+     [
+      "非常",
+      3
+     ],
+     [
+      "潮湿",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The air feels warm and humid after the rain.",
+    "zh": "下过雨后空气又暖又潮湿。",
+    "g": 2,
+    "cz": [
+     [
+      "下过雨",
+      8
+     ],
+     [
+      "空气",
+      1
+     ],
+     [
+      "潮湿",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma says it is so humid in June that the bread goes bad quickly.",
+    "zh": "奶奶说六月天气太潮湿，面包很快就变坏了。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "六月",
+      7
+     ],
+     [
+      "潮湿",
+      5
+     ],
+     [
+      "面包",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "humor",
+  "zh": "幽默",
+  "syllables": [
+   "hu",
+   "mor"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandpa is full of humor.",
+    "zh": "爷爷特别有幽默感。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "幽默",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My uncle uses humor to make everyone laugh.",
+    "zh": "叔叔用幽默逗大家开心大笑。",
+    "g": 2,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "幽默",
+      3
+     ],
+     [
+      "大家",
+      6
+     ],
+     [
+      "大笑",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The storybook is full of gentle humor that makes children and parents laugh together.",
+    "zh": "这本故事书充满温和的幽默，让孩子和父母一起开怀大笑。",
+    "g": 3,
+    "cz": [
+     [
+      "故事书",
+      1
+     ],
+     [
+      "幽默",
+      6
+     ],
+     [
+      "孩子",
+      9
+     ],
+     [
+      "父母",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hut",
+  "zh": "小屋",
+  "syllables": [
+   "hut"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "They live in a small hut.",
+    "zh": "他们住在一座小屋里。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "小屋",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The fisherman keeps his nets inside the wooden hut.",
+    "zh": "渔夫把渔网放在木屋里。",
+    "g": 2,
+    "cz": [
+     [
+      "渔夫",
+      1
+     ],
+     [
+      "渔网",
+      4
+     ],
+     [
+      "木屋",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "During the storm, the family stayed inside their little hut until the rain stopped.",
+    "zh": "暴风雨期间，一家人都待在小屋里，直到雨停。",
+    "g": 3,
+    "cz": [
+     [
+      "暴风雨",
+      2
+     ],
+     [
+      "一家人",
+      4
+     ],
+     [
+      "小屋",
+      9
+     ],
+     [
+      "雨停",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ideal",
+  "zh": "理想的",
+  "syllables": [
+   "i",
+   "de",
+   "al"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The park is an ideal place.",
+    "zh": "公园是个理想的地方。",
+    "g": 1,
+    "cz": [
+     [
+      "公园",
+      1
+     ],
+     [
+      "理想",
+      4
+     ],
+     [
+      "地方",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A quiet library is the ideal spot for reading.",
+    "zh": "安静的图书馆是读书的理想地点。",
+    "g": 2,
+    "cz": [
+     [
+      "安静",
+      1
+     ],
+     [
+      "图书馆",
+      2
+     ],
+     [
+      "读书",
+      8
+     ],
+     [
+      "理想",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The beach near our town is the ideal place for children to build sandcastles.",
+    "zh": "我们镇附近的海滩是孩子们堆沙堡的理想地方。",
+    "g": 3,
+    "cz": [
+     [
+      "海滩",
+      1
+     ],
+     [
+      "孩子们",
+      10
+     ],
+     [
+      "堆沙堡",
+      12
+     ],
+     [
+      "理想",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "identical",
+  "zh": "完全相同的",
+  "syllables": [
+   "i",
+   "den",
+   "ti",
+   "cal"
+  ],
+  "tones": [
+   1,
+   4,
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The twins wear identical shirts.",
+    "zh": "这对双胞胎穿着一模一样的衬衫。",
+    "g": 1,
+    "cz": [
+     [
+      "双胞胎",
+      1
+     ],
+     [
+      "一模一样",
+      3
+     ],
+     [
+      "衬衫",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We both bought identical red backpacks at the shop.",
+    "zh": "我们在商店买了一模一样的红色背包。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "商店",
+      8
+     ],
+     [
+      "一模一样",
+      3
+     ],
+     [
+      "背包",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The two robot toys looked identical, but only one could walk and talk.",
+    "zh": "这两个机器人玩具看起来一模一样，但只有一个会走路说话。",
+    "g": 3,
+    "cz": [
+     [
+      "机器人玩具",
+      3
+     ],
+     [
+      "一模一样",
+      5
+     ],
+     [
+      "走路",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "identify",
+  "zh": "识别；确认",
+  "syllables": [
+   "i",
+   "den",
+   "ti",
+   "fy"
+  ],
+  "tones": [
+   1,
+   4,
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Can you identify that bird?",
+    "zh": "你能识别出那只鸟吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "识别",
+      2
+     ],
+     [
+      "鸟",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The doctor quickly identified the illness and gave medicine.",
+    "zh": "医生很快识别出了疾病，开了药。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "很快",
+      2
+     ],
+     [
+      "识别",
+      3
+     ],
+     [
+      "疾病",
+      5
+     ],
+     [
+      "药",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The police officer used a camera to identify the person who took the bike.",
+    "zh": "警察用摄像头识别出拿走自行车的那个人。",
+    "g": 3,
+    "cz": [
+     [
+      "警察",
+      2
+     ],
+     [
+      "摄像头",
+      5
+     ],
+     [
+      "识别",
+      7
+     ],
+     [
+      "自行车",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "idle",
+  "zh": "闲置的；懒散的",
+  "syllables": [
+   "i",
+   "dle"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The old machine stands idle.",
+    "zh": "那台旧机器闲置着。",
+    "g": 1,
+    "cz": [
+     [
+      "旧机器",
+      2
+     ],
+     [
+      "闲置",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The workers were idle because the machine was broken.",
+    "zh": "工人们闲着，因为机器坏了。",
+    "g": 2,
+    "cz": [
+     [
+      "工人们",
+      1
+     ],
+     [
+      "闲着",
+      3
+     ],
+     [
+      "机器",
+      6
+     ],
+     [
+      "坏了",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The farmer never lets his good horse stand idle during the busy harvest season.",
+    "zh": "农忙季节，农夫从不让他的好马闲站着。",
+    "g": 3,
+    "cz": [
+     [
+      "农忙季节",
+      13
+     ],
+     [
+      "农夫",
+      1
+     ],
+     [
+      "好马",
+      6
+     ],
+     [
+      "闲站着",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ignorant",
+  "zh": "无知的",
+  "syllables": [
+   "ig",
+   "no",
+   "rant"
+  ],
+  "tones": [
+   4,
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He was ignorant of the rules.",
+    "zh": "他对那些规则一无所知。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "规则",
+      5
+     ],
+     [
+      "一无所知",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "She was ignorant of the new rules last week.",
+    "zh": "上周她还不知道那些新规则。",
+    "g": 2,
+    "cz": [
+     [
+      "上周",
+      8
+     ],
+     [
+      "她",
+      0
+     ],
+     [
+      "不知道",
+      2
+     ],
+     [
+      "新规则",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "He never reads books, so he is ignorant of many wonderful stories.",
+    "zh": "他从不读书，所以对许多精彩的故事一无所知。",
+    "g": 3,
+    "cz": [
+     [
+      "从不读书",
+      2
+     ],
+     [
+      "精彩",
+      10
+     ],
+     [
+      "故事",
+      11
+     ],
+     [
+      "一无所知",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "illusion",
+  "zh": "错觉；幻觉",
+  "syllables": [
+   "il",
+   "lu",
+   "sion"
+  ],
+  "tones": [
+   1,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Magic tricks use illusion.",
+    "zh": "魔术用的是错觉。",
+    "g": 1,
+    "cz": [
+     [
+      "魔术",
+      0
+     ],
+     [
+      "错觉",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This picture gives your eyes a strange illusion.",
+    "zh": "这幅画让你的眼睛产生奇怪的错觉。",
+    "g": 2,
+    "cz": [
+     [
+      "这幅画",
+      1
+     ],
+     [
+      "眼睛",
+      4
+     ],
+     [
+      "错觉",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The artist painted a picture that creates the illusion of a deep lake.",
+    "zh": "画家画了一幅让人产生深湖错觉的画。",
+    "g": 3,
+    "cz": [
+     [
+      "画家",
+      1
+     ],
+     [
+      "深湖",
+      12
+     ],
+     [
+      "错觉",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

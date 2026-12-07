@@ -1,0 +1,1510 @@
+[
+ {
+  "word": "weave",
+  "zh": "编织",
+  "syllables": [
+   "weave"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Grandma can weave soft scarves.",
+    "g": 1,
+    "zh": "奶奶会编织柔软的围巾。",
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "编织",
+      2
+     ],
+     [
+      "围巾",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The spiders weave webs between the branches.",
+    "g": 2,
+    "zh": "蜘蛛在树枝之间编织网。",
+    "cz": [
+     [
+      "蜘蛛",
+      1
+     ],
+     [
+      "树枝",
+      6
+     ],
+     [
+      "之间",
+      4
+     ],
+     [
+      "编织",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The women still weave cloth by hand and sell it at the busy market.",
+    "g": 3,
+    "zh": "妇女们仍然用手编织布料， 再拿到热闹的集市上卖。",
+    "cz": [
+     [
+      "妇女们",
+      1
+     ],
+     [
+      "仍然",
+      2
+     ],
+     [
+      "手",
+      6
+     ],
+     [
+      "编织",
+      3
+     ],
+     [
+      "集市",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "weld",
+  "zh": "焊接",
+  "syllables": [
+   "weld"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Dad can weld metal pipes.",
+    "g": 1,
+    "zh": "爸爸会焊接金属管子。",
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "焊接",
+      2
+     ],
+     [
+      "管子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The worker will weld the broken gate tomorrow morning.",
+    "g": 2,
+    "zh": "工人明天早上会焊接坏掉的大门。",
+    "cz": [
+     [
+      "工人",
+      1
+     ],
+     [
+      "明天",
+      7
+     ],
+     [
+      "早上",
+      8
+     ],
+     [
+      "焊接",
+      3
+     ],
+     [
+      "大门",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "A skilled worker can weld steel plates together so they never come apart again.",
+    "g": 3,
+    "zh": "熟练的工人能把钢板焊接在一起， 让它们永远不会分开。",
+    "cz": [
+     [
+      "熟练的",
+      1
+     ],
+     [
+      "工人",
+      2
+     ],
+     [
+      "钢板",
+      5
+     ],
+     [
+      "焊接",
+      4
+     ],
+     [
+      "一起",
+      7
+     ],
+     [
+      "分开",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "westward",
+  "zh": "向西",
+  "syllables": [
+   "west",
+   "ward"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The pioneers traveled westward in wagons.",
+    "g": 1,
+    "zh": "拓荒者乘大篷车向西旅行。",
+    "cz": [
+     [
+      "拓荒者",
+      1
+     ],
+     [
+      "向西",
+      3
+     ],
+     [
+      "旅行",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The ship sailed westward across the calm blue sea.",
+    "g": 2,
+    "zh": "轮船向西航行， 穿过平静的蓝色大海。",
+    "cz": [
+     [
+      "轮船",
+      1
+     ],
+     [
+      "向西",
+      3
+     ],
+     [
+      "航行",
+      2
+     ],
+     [
+      "大海",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After sunset the tired birds kept flying westward toward the warm hills to rest.",
+    "g": 3,
+    "zh": "日落之后， 疲倦的鸟群继续向西飞向温暖的山丘去休息。",
+    "cz": [
+     [
+      "日落之后",
+      0
+     ],
+     [
+      "疲倦",
+      3
+     ],
+     [
+      "鸟群",
+      4
+     ],
+     [
+      "向西",
+      7
+     ],
+     [
+      "温暖",
+      10
+     ],
+     [
+      "山丘",
+      11
+     ],
+     [
+      "休息",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "whatsoever",
+  "zh": "无论如何",
+  "syllables": [
+   "what",
+   "so",
+   "ev",
+   "er"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "I have no doubt whatsoever.",
+    "g": 1,
+    "zh": "我根本没有任何疑问。",
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "根本",
+      4
+     ],
+     [
+      "疑问",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The children had no food whatsoever in the kitchen.",
+    "g": 2,
+    "zh": "厨房里压根一点食物都没有。",
+    "cz": [
+     [
+      "厨房",
+      8
+     ],
+     [
+      "压根",
+      5
+     ],
+     [
+      "食物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old man refused any money whatsoever for the kind help he gave us.",
+    "g": 3,
+    "zh": "老人拒绝为他的帮助接受任何报酬。",
+    "cz": [
+     [
+      "老人",
+      2
+     ],
+     [
+      "拒绝",
+      3
+     ],
+     [
+      "帮助",
+      10
+     ],
+     [
+      "任何",
+      6
+     ],
+     [
+      "报酬",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "whereas",
+  "zh": "然而",
+  "syllables": [
+   "where",
+   "as"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "conj",
+  "sents": [
+   {
+    "t": "Birds fly, whereas penguins swim.",
+    "g": 1,
+    "zh": "鸟会飞， 然而企鹅会游泳。",
+    "cz": [
+     [
+      "鸟",
+      0
+     ],
+     [
+      "飞",
+      1
+     ],
+     [
+      "然而",
+      2
+     ],
+     [
+      "游泳",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My brother is tall, whereas my sister is short.",
+    "g": 2,
+    "zh": "哥哥个子高， 然而妹妹个子矮。",
+    "cz": [
+     [
+      "哥哥",
+      1
+     ],
+     [
+      "高",
+      3
+     ],
+     [
+      "然而",
+      4
+     ],
+     [
+      "矮",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The north is cold and wet, whereas the south enjoys warm sunshine all year.",
+    "g": 3,
+    "zh": "北方寒冷潮湿， 然而南方一年到头享受温暖阳光。",
+    "cz": [
+     [
+      "北方",
+      1
+     ],
+     [
+      "寒冷",
+      3
+     ],
+     [
+      "潮湿",
+      5
+     ],
+     [
+      "然而",
+      6
+     ],
+     [
+      "南方",
+      8
+     ],
+     [
+      "温暖",
+      10
+     ],
+     [
+      "阳光",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "whilst",
+  "zh": "当…时",
+  "syllables": [
+   "whilst"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "conj",
+  "sents": [
+   {
+    "t": "Wait here whilst I check.",
+    "g": 1,
+    "zh": "我查看的时候你在这儿等着。",
+    "cz": [
+     [
+      "查看",
+      4
+     ],
+     [
+      "的时候",
+      2
+     ],
+     [
+      "等着",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "The dog slept whilst the children played outside.",
+    "g": 2,
+    "zh": "狗睡觉的时候， 孩子们在外面玩。",
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "睡觉",
+      2
+     ],
+     [
+      "的时候",
+      3
+     ],
+     [
+      "玩",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandmother hummed a soft tune whilst she knitted a warm scarf for my birthday.",
+    "g": 3,
+    "zh": "祖母一边哼着轻柔的曲子， 一边为我的生日织温暖的围巾。",
+    "cz": [
+     [
+      "一边",
+      5
+     ],
+     [
+      "哼",
+      1
+     ],
+     [
+      "曲子",
+      4
+     ],
+     [
+      "生日",
+      13
+     ],
+     [
+      "织",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "whip",
+  "zh": "鞭子",
+  "syllables": [
+   "whip"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cowboy held a leather whip.",
+    "g": 1,
+    "zh": "牛仔拿着一条皮鞭子。",
+    "cz": [
+     [
+      "牛仔",
+      1
+     ],
+     [
+      "拿着",
+      2
+     ],
+     [
+      "皮鞭子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The trainer used a whip to guide the horse.",
+    "g": 2,
+    "zh": "驯兽师用鞭子引导这匹马。",
+    "cz": [
+     [
+      "驯兽师",
+      1
+     ],
+     [
+      "鞭子",
+      4
+     ],
+     [
+      "引导",
+      6
+     ],
+     [
+      "马",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In old stories the coachman carried a long whip and shouted at his horses.",
+    "g": 3,
+    "zh": "在老故事里， 车夫带着长长的鞭子， 向他的马匹大喊。",
+    "cz": [
+     [
+      "老故事",
+      2
+     ],
+     [
+      "车夫",
+      4
+     ],
+     [
+      "鞭子",
+      8
+     ],
+     [
+      "大喊",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "whirl",
+  "zh": "旋转",
+  "syllables": [
+   "whirl"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The leaves whirl in the wind.",
+    "g": 1,
+    "zh": "树叶在风中旋转。",
+    "cz": [
+     [
+      "树叶",
+      1
+     ],
+     [
+      "风",
+      5
+     ],
+     [
+      "旋转",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Snowflakes whirled around us as we walked home.",
+    "g": 2,
+    "zh": "我们走路回家时， 雪花围着我们旋转。",
+    "cz": [
+     [
+      "回家",
+      7
+     ],
+     [
+      "雪花",
+      0
+     ],
+     [
+      "旋转",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The dancer made her bright skirt whirl like a spinning top on stage.",
+    "g": 3,
+    "zh": "舞者让亮丽的裙子在台上旋转， 像陀螺一样。",
+    "cz": [
+     [
+      "舞者",
+      1
+     ],
+     [
+      "裙子",
+      5
+     ],
+     [
+      "台上",
+      12
+     ],
+     [
+      "旋转",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "whisky",
+  "zh": "威士忌",
+  "syllables": [
+   "whis",
+   "ky"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandpa keeps a bottle of whisky.",
+    "g": 1,
+    "zh": "爷爷存着一瓶威士忌。",
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "存着",
+      1
+     ],
+     [
+      "威士忌",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A bottle of whisky stood on the top shelf.",
+    "g": 2,
+    "zh": "一瓶威士忌静静地立在最高层的架子上。",
+    "cz": [
+     [
+      "威士忌",
+      3
+     ],
+     [
+      "架子",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In Scotland some centers show how people make whisky from water and barley.",
+    "g": 3,
+    "zh": "在苏格兰， 一些中心展示人们如何用水和大麦酿造威士忌。",
+    "cz": [
+     [
+      "苏格兰",
+      1
+     ],
+     [
+      "中心",
+      3
+     ],
+     [
+      "大麦",
+      12
+     ],
+     [
+      "威士忌",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "whitewash",
+  "zh": "粉刷",
+  "syllables": [
+   "white",
+   "wash"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They whitewashed the old fence white.",
+    "g": 1,
+    "zh": "他们把旧篱笆粉刷白了。",
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "旧",
+      3
+     ],
+     [
+      "篱笆",
+      4
+     ],
+     [
+      "粉刷",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Grandfather whitewashed the garden wall last sunny Saturday.",
+    "g": 2,
+    "zh": "爷爷在晴朗的周六粉刷了花园围墙。",
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "周六",
+      7
+     ],
+     [
+      "粉刷",
+      1
+     ],
+     [
+      "围墙",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every spring villagers whitewashed the stone houses so they shone under the mountain sun.",
+    "g": 3,
+    "zh": "每年春天， 村民们都粉刷石头房子， 让它们在山下的阳光下闪闪发亮。",
+    "cz": [
+     [
+      "村民",
+      2
+     ],
+     [
+      "粉刷",
+      3
+     ],
+     [
+      "房子",
+      6
+     ],
+     [
+      "闪闪发亮",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "whoever",
+  "zh": "无论谁",
+  "syllables": [
+   "who",
+   "ev",
+   "er"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "Whoever wins gets a big prize.",
+    "g": 1,
+    "zh": "无论谁赢都能得大奖。",
+    "cz": [
+     [
+      "无论谁",
+      0
+     ],
+     [
+      "赢",
+      1
+     ],
+     [
+      "大奖",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Whoever comes first can choose the biggest apple.",
+    "g": 2,
+    "zh": "无论谁先来都能挑最大的苹果。",
+    "cz": [
+     [
+      "无论谁",
+      0
+     ],
+     [
+      "先",
+      2
+     ],
+     [
+      "苹果",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Teacher said whoever finishes the hard puzzles may pick a story for the class.",
+    "g": 3,
+    "zh": "老师说， 无论谁完成这些难题， 就可以为全班挑一个故事。",
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "无论谁",
+      2
+     ],
+     [
+      "难题",
+      6
+     ],
+     [
+      "全班",
+      13
+     ],
+     [
+      "故事",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wholly",
+  "zh": "完全地",
+  "syllables": [
+   "whol",
+   "ly"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "I am not wholly sure yet.",
+    "g": 1,
+    "zh": "我还不完全确定。",
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "不完全",
+      3
+     ],
+     [
+      "确定",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old story is not wholly true, but exciting.",
+    "g": 2,
+    "zh": "这个老故事不完全真实， 但很精彩。",
+    "cz": [
+     [
+      "老故事",
+      2
+     ],
+     [
+      "不完全",
+      5
+     ],
+     [
+      "真实",
+      6
+     ],
+     [
+      "精彩",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The plan was not wholly bad, because half of the ideas saved us time.",
+    "g": 3,
+    "zh": "这个计划并不完全糟糕， 因为其中一半的点子为我们节省了时间。",
+    "cz": [
+     [
+      "计划",
+      1
+     ],
+     [
+      "不完全",
+      4
+     ],
+     [
+      "糟糕",
+      5
+     ],
+     [
+      "点子",
+      10
+     ],
+     [
+      "时间",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wicked",
+  "zh": "邪恶的",
+  "syllables": [
+   "wick",
+   "ed"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The wicked witch lost her magic.",
+    "g": 1,
+    "zh": "邪恶的女巫失去了魔法。",
+    "cz": [
+     [
+      "邪恶",
+      1
+     ],
+     [
+      "女巫",
+      2
+     ],
+     [
+      "魔法",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A wicked storm broke windows in our street.",
+    "g": 2,
+    "zh": "一场凶猛的暴风雨打坏了我们街上的窗户。",
+    "cz": [
+     [
+      "凶猛",
+      1
+     ],
+     [
+      "暴风雨",
+      2
+     ],
+     [
+      "街上",
+      7
+     ],
+     [
+      "窗户",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the tale a wicked giant kept a poor boy inside a tall tower.",
+    "g": 3,
+    "zh": "在故事里， 一个邪恶的巨人把可怜的男孩关在高塔里。",
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "邪恶",
+      4
+     ],
+     [
+      "巨人",
+      5
+     ],
+     [
+      "男孩",
+      9
+     ],
+     [
+      "高塔",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "widely",
+  "zh": "广泛地",
+  "syllables": [
+   "wide",
+   "ly"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "This song is widely known here.",
+    "g": 1,
+    "zh": "这首歌在这里广为人知。",
+    "cz": [
+     [
+      "歌",
+      1
+     ],
+     [
+      "这里",
+      5
+     ],
+     [
+      "广为人知",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Smartphones are widely used by people of all ages.",
+    "g": 2,
+    "zh": "智能手机如今被各年龄段的人广泛使用。",
+    "cz": [
+     [
+      "智能手机",
+      0
+     ],
+     [
+      "年龄段",
+      8
+     ],
+     [
+      "广泛",
+      2
+     ],
+     [
+      "使用",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Her idea spread widely after she showed careful results at the big science meeting.",
+    "g": 3,
+    "zh": "她在大型科学会议上展示了细致的结果后， 想法广泛传播开来。",
+    "cz": [
+     [
+      "科学会议",
+      13
+     ],
+     [
+      "展示",
+      6
+     ],
+     [
+      "想法",
+      1
+     ],
+     [
+      "广泛",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "widen",
+  "zh": "拓宽",
+  "syllables": [
+   "widen"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They will widen the small road.",
+    "g": 1,
+    "zh": "他们将拓宽那条小路。",
+    "cz": [
+     [
+      "拓宽",
+      2
+     ],
+     [
+      "小路",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Workers widened the bridge so two trucks could pass.",
+    "g": 2,
+    "zh": "工人拓宽了桥， 让两辆卡车能通过。",
+    "cz": [
+     [
+      "工人",
+      0
+     ],
+     [
+      "拓宽",
+      1
+     ],
+     [
+      "桥",
+      3
+     ],
+     [
+      "卡车",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The city will widen the main street because too many cars jam it daily.",
+    "g": 3,
+    "zh": "因为每天车辆太多造成堵塞， 市政府将拓宽这条大街。",
+    "cz": [
+     [
+      "车辆",
+      10
+     ],
+     [
+      "堵塞",
+      11
+     ],
+     [
+      "市政府",
+      1
+     ],
+     [
+      "拓宽",
+      3
+     ],
+     [
+      "大街",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "widow",
+  "zh": "寡妇",
+  "syllables": [
+   "widow"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The kind widow feeds many cats.",
+    "g": 1,
+    "zh": "善良的寡妇喂许多猫。",
+    "cz": [
+     [
+      "善良",
+      1
+     ],
+     [
+      "寡妇",
+      2
+     ],
+     [
+      "猫",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The widow planted roses beside her small house.",
+    "g": 2,
+    "zh": "寡妇在小房子旁边种了玫瑰。",
+    "cz": [
+     [
+      "寡妇",
+      1
+     ],
+     [
+      "房子",
+      7
+     ],
+     [
+      "种",
+      2
+     ],
+     [
+      "玫瑰",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The widow in our village sold fresh eggs every morning at the market.",
+    "g": 3,
+    "zh": "我们村里的寡妇每天早上在集市卖新鲜鸡蛋。",
+    "cz": [
+     [
+      "寡妇",
+      1
+     ],
+     [
+      "集市",
+      12
+     ],
+     [
+      "卖",
+      5
+     ],
+     [
+      "鸡蛋",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "width",
+  "zh": "宽度",
+  "syllables": [
+   "width"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The river has great width.",
+    "g": 1,
+    "zh": "这条河宽度很大。",
+    "cz": [
+     [
+      "河",
+      1
+     ],
+     [
+      "宽度",
+      4
+     ],
+     [
+      "很大",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Please measure the width of the door before buying.",
+    "g": 2,
+    "zh": "买之前请量一下门的宽度。",
+    "cz": [
+     [
+      "量",
+      1
+     ],
+     [
+      "门",
+      6
+     ],
+     [
+      "宽度",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The workers checked the width of each lane so large trucks could cross safely.",
+    "g": 3,
+    "zh": "工人们检查每条车道的宽度， 好让大卡车安全通过。",
+    "cz": [
+     [
+      "工人",
+      1
+     ],
+     [
+      "检查",
+      2
+     ],
+     [
+      "车道",
+      7
+     ],
+     [
+      "宽度",
+      4
+     ],
+     [
+      "卡车",
+      10
+     ],
+     [
+      "安全",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wireless",
+  "zh": "无线的",
+  "syllables": [
+   "wire",
+   "less"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My wireless mouse needs no wire.",
+    "g": 1,
+    "zh": "我的无线鼠标不需要电线。",
+    "cz": [
+     [
+      "无线",
+      1
+     ],
+     [
+      "鼠标",
+      2
+     ],
+     [
+      "电线",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our house enjoys fast wireless internet in every room.",
+    "g": 2,
+    "zh": "我们家每个房间都有快速的无线网络。",
+    "cz": [
+     [
+      "家",
+      1
+     ],
+     [
+      "房间",
+      8
+     ],
+     [
+      "无线",
+      4
+     ],
+     [
+      "网络",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Wireless headphones let children move around the library freely while listening to their stories.",
+    "g": 3,
+    "zh": "无线耳机让孩子们在图书馆里自由走动， 同时听故事。",
+    "cz": [
+     [
+      "无线",
+      0
+     ],
+     [
+      "耳机",
+      1
+     ],
+     [
+      "孩子",
+      3
+     ],
+     [
+      "图书馆",
+      7
+     ],
+     [
+      "听",
+      10
+     ],
+     [
+      "故事",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

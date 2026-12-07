@@ -1,0 +1,327 @@
+[
+ {
+  "word": "conserve",
+  "zh": "保护；节约",
+  "syllables": ["con", "serve"],
+  "tones": [3, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "We must conserve water.", "zh": "我们必须节约用水。", "g": 1, "cz": [["我们", 0], ["节约用水", 2]]},
+   {"t": "My family tries to conserve energy at home.", "zh": "我的家人努力在家节约能源。", "g": 2, "cz": [["我的家人", 0], ["节约", 4]]},
+   {"t": "The city asks everyone to conserve water during the long dry summer.", "zh": "在漫长干燥的夏天，这个城市要求每个人节约用水。", "g": 3, "cz": [["在漫长干燥的夏天", 7], ["这个城市", 2], ["要求每个人", 3], ["节约用水", 5]]}
+  ]
+ },
+ {
+  "word": "considerable",
+  "zh": "相当多的",
+  "syllables": ["con", "sid", "er", "a", "ble"],
+  "tones": [3, 2, 3, 1, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "That is a considerable amount.", "zh": "那是一笔相当多的钱。", "g": 1, "cz": [["那是", 0], ["相当多的", 3], ["钱", 4]]},
+   {"t": "The storm caused considerable damage to our school building.", "zh": "暴风雨对我们学校的教学楼造成了相当大的破坏。", "g": 2, "cz": [["暴风雨", 0], ["造成了", 2], ["相当大的", 3], ["破坏", 4]]},
+   {"t": "Saving the lost hikers took a considerable amount of time and effort.", "zh": "搜救迷路的远足者花了相当多的时间和力气。", "g": 3, "cz": [["搜救", 0], ["迷路的远足者", 2], ["花了", 4], ["相当多的", 6], ["时间和力气", 9]]}
+  ]
+ },
+ {
+  "word": "consumer",
+  "zh": "消费者",
+  "syllables": ["con", "su", "mer"],
+  "tones": [3, 4, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Every consumer needs good information.", "zh": "每个消费者都需要好的信息。", "g": 1, "cz": [["每个", 0], ["消费者", 1], ["需要", 2]]},
+   {"t": "The new shop gives each consumer a free gift.", "zh": "这家新商店送给每位消费者一份免费礼物。", "g": 2, "cz": [["这家新商店", 1], ["送给", 3], ["消费者", 5], ["免费礼物", 7]]},
+   {"t": "Companies watch what each consumer buys so they can make better toys.", "zh": "公司观察每个消费者买什么，这样他们就能做出更好的玩具。", "g": 3, "cz": [["公司", 0], ["观察", 1], ["消费者", 4], ["买什么", 5], ["做出更好的玩具", 9]]}
+  ]
+ },
+ {
+  "word": "consumption",
+  "zh": "消耗；消费",
+  "syllables": ["con", "sump", "tion"],
+  "tones": [3, 1, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "We should cut down energy consumption.", "zh": "我们应该减少能源消耗。", "g": 1, "cz": [["我们", 0], ["减少", 2], ["能源", 4], ["消耗", 5]]},
+   {"t": "The chart shows our daily water consumption at school.", "zh": "这张图表显示了我们在学校的每日水消耗。", "g": 2, "cz": [["这张图表", 0], ["显示了", 2], ["每日水", 5], ["消耗", 6]]},
+   {"t": "Turning off the lights at night lowers our home's electricity consumption a lot.", "zh": "晚上关灯能大大降低我们家的电力消耗。", "g": 3, "cz": [["晚上关灯", 3], ["降低", 6], ["我们家的", 7], ["电力", 9], ["消耗", 10]]}
+  ]
+ },
+ {
+  "word": "contact",
+  "zh": "联系",
+  "syllables": ["con", "tact"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Please contact your teacher today.", "zh": "请今天联系你的老师。", "g": 1, "cz": [["请", 0], ["联系", 1], ["你的老师", 2]]},
+   {"t": "If you feel sick, contact the school nurse quickly.", "zh": "如果你感到不舒服，请赶快联系学校护士。", "g": 2, "cz": [["如果你", 1], ["感到不舒服", 2], ["联系", 4], ["学校护士", 6]]},
+   {"t": "Remember to contact your aunt before you visit her farm next weekend.", "zh": "下周末去参观她的农场之前，记得先联系你的姑姑。", "g": 3, "cz": [["下周末去参观她的农场", 9], ["记得", 0], ["联系", 2], ["你的姑姑", 3]]}
+  ]
+ },
+ {
+  "word": "contempt",
+  "zh": "轻视；蔑视",
+  "syllables": ["con", "tempt"],
+  "tones": [3, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "He felt contempt for cheating.", "zh": "他对作弊行为充满蔑视。", "g": 1, "cz": [["他", 0], ["作弊", 3], ["蔑视", 2]]},
+   {"t": "The proud prince showed contempt for the old clothes.", "zh": "骄傲的王子对旧衣服表现出蔑视。", "g": 2, "cz": [["骄傲的王子", 2], ["旧衣服", 7], ["蔑视", 4]]},
+   {"t": "The cat looked at the cheap toy with contempt and walked away to nap.", "zh": "那只猫轻蔑地看了便宜的玩具一眼，然后走开去打盹。", "g": 3, "cz": [["那只猫", 1], ["轻蔑", 8], ["便宜的玩具", 5], ["走开去打盹", 10]]}
+  ]
+ },
+ {
+  "word": "continual",
+  "zh": "不停的",
+  "syllables": ["con", "tin", "u", "al"],
+  "tones": [3, 2, 1, 2],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The continual rain made us sad.", "zh": "不停的雨让我们很难过。", "g": 1, "cz": [["不停的", 1], ["雨", 2], ["让我们", 3], ["难过", 5]]},
+   {"t": "Her continual questions made the busy waiter smile.", "zh": "她不断的提问让忙碌的服务员笑了。", "g": 2, "cz": [["她", 0], ["不断的", 1], ["提问", 2], ["忙碌的服务员", 5], ["笑了", 7]]},
+   {"t": "The continual noise from the street kept the tired baby awake all night.", "zh": "街上不断的吵闹声让疲惫的宝宝整晚都睡不着。", "g": 3, "cz": [["不断的", 1], ["吵闹声", 2], ["疲惫的宝宝", 9], ["整晚", 11], ["睡不着", 10]]}
+  ]
+ },
+ {
+  "word": "continuous",
+  "zh": "连续的",
+  "syllables": ["con", "tin", "u", "ous"],
+  "tones": [3, 2, 1, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The continuous rain flooded the streets.", "zh": "连续的雨水淹没了街道。", "g": 1, "cz": [["连续的", 1], ["雨水", 2], ["淹没了", 3], ["街道", 5]]},
+   {"t": "The machine makes a continuous low sound all day.", "zh": "这台机器整天发出连续的低鸣。", "g": 2, "cz": [["这台机器", 1], ["发出", 2], ["连续的", 4], ["低鸣", 6]]},
+   {"t": "There was continuous snow for three days, so school stayed closed until Friday.", "zh": "连续下了三天雪，所以学校一直停课到星期五。", "g": 3, "cz": [["连续", 2], ["三天", 5], ["学校", 8], ["停课", 10], ["星期五", 12]]}
+  ]
+ },
+ {
+  "word": "contract",
+  "zh": "合同",
+  "syllables": ["con", "tract"],
+  "tones": [3, 2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad signed a work contract.", "zh": "爸爸签了一份工作合同。", "g": 1, "cz": [["爸爸", 0], ["签了", 1], ["工作", 3], ["合同", 4]]},
+   {"t": "The two teams finally signed the contract this morning.", "zh": "这两个队伍今天早上终于签了合同。", "g": 2, "cz": [["这两个队伍", 2], ["今天早上", 7], ["终于", 3], ["签了", 4], ["合同", 6]]},
+   {"t": "Our family read every page of the house contract before Dad signed his name.", "zh": "在爸爸签名之前，我们全家读了房屋合同的每一页。", "g": 3, "cz": [["在爸爸签名之前", 10], ["我们全家", 1], ["读了", 2], ["房屋", 7], ["合同", 8], ["每一页", 3]]}
+  ]
+ },
+ {
+  "word": "contradiction",
+  "zh": "矛盾",
+  "syllables": ["con", "tra", "dic", "tion"],
+  "tones": [2, 1, 3, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "His story has a contradiction.", "zh": "他的故事里有一处矛盾。", "g": 1, "cz": [["他的故事", 1], ["有", 2], ["矛盾", 4]]},
+   {"t": "Saying yes and no together is a clear contradiction.", "zh": "同时说是和不是，这是明显的矛盾。", "g": 2, "cz": [["同时说是和不是", 0], ["明显的", 7], ["矛盾", 8]]},
+   {"t": "There is a contradiction between what he said yesterday and today.", "zh": "他昨天说的话和今天说的之间有矛盾。", "g": 3, "cz": [["昨天", 8], ["之间有", 4], ["矛盾", 3]]}
+  ]
+ },
+ {
+  "word": "contrast",
+  "zh": "对比",
+  "syllables": ["con", "trast"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The contrast between them is big.", "zh": "它们之间的对比很大。", "g": 1, "cz": [["它们之间的", 2], ["对比", 1], ["很大", 4]]},
+   {"t": "The contrast between day and night is amazing.", "zh": "白天和黑夜之间的对比很惊人。", "g": 2, "cz": [["白天和黑夜", 3], ["对比", 1], ["惊人", 7]]},
+   {"t": "The teacher showed us the contrast between city life and quiet country life.", "zh": "老师给我们展示了城市生活和安静的乡村生活的对比。", "g": 3, "cz": [["老师", 1], ["展示了", 2], ["城市生活", 7], ["安静的乡村生活", 10], ["对比", 5]]}
+  ]
+ },
+ {
+  "word": "convention",
+  "zh": "惯例；习俗",
+  "syllables": ["con", "ven", "tion"],
+  "tones": [2, 4, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Shaking hands is a common convention.", "zh": "握手是一种常见的惯例。", "g": 1, "cz": [["握手", 0], ["常见的", 4], ["惯例", 5]]},
+   {"t": "In Japan, taking off shoes indoors is a convention.", "zh": "在日本，进屋脱鞋是一种习俗。", "g": 2, "cz": [["在日本", 0], ["进屋脱鞋", 2], ["是一种", 6], ["习俗", 8]]},
+   {"t": "At the big meeting, following the old convention made everyone feel comfortable and calm.", "zh": "在大会上，遵循旧的惯例让每个人都感到舒服和安心。", "g": 3, "cz": [["在大会上", 3], ["遵循", 4], ["旧的", 6], ["惯例", 7], ["让每个人", 9], ["感到舒服和安心", 10]]}
+  ]
+ },
+ {
+  "word": "conversely",
+  "zh": "相反地",
+  "syllables": ["con", "verse", "ly"],
+  "tones": [2, 1, 4],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "Conversely, cold weather sells more soup.", "zh": "相反地，冷天卖出的汤更多。", "g": 1, "cz": [["相反地", 0], ["冷天", 1], ["卖出的汤更多", 3]]},
+   {"t": "Summer sells ice cream; conversely, winter sells hot chocolate.", "zh": "夏天卖冰淇淋；相反地，冬天卖热巧克力。", "g": 2, "cz": [["夏天", 0], ["冰淇淋", 2], ["相反地", 4], ["冬天", 5], ["热巧克力", 7]]},
+   {"t": "More sleep helps you learn faster; conversely, too little sleep makes learning much harder.", "zh": "多睡觉能让你学得更快；相反地，睡得太少会让学习难得多。", "g": 3, "cz": [["多睡觉", 1], ["学得更快", 4], ["相反地", 6], ["睡得太少", 9], ["学习难得多", 11]]}
+  ]
+ },
+ {
+  "word": "conversion",
+  "zh": "转换；改造",
+  "syllables": ["con", "ver", "sion"],
+  "tones": [3, 2, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The old barn's conversion is finished.", "zh": "旧谷仓的改造已经完成了。", "g": 1, "cz": [["旧谷仓", 1], ["改造", 3], ["完成了", 5]]},
+   {"t": "The spare room's conversion into a library is done.", "zh": "空房间改造成图书馆的工作完成了。", "g": 2, "cz": [["空房间", 1], ["改造", 3], ["图书馆", 6], ["完成了", 8]]},
+   {"t": "We helped with the conversion of the old bus into a small home.", "zh": "我们帮忙把旧巴士改造成一个小家。", "g": 3, "cz": [["我们", 0], ["帮忙", 1], ["旧巴士", 8], ["改造成", 4], ["一个小家", 10]]}
+  ]
+ },
+ {
+  "word": "convert",
+  "zh": "转换",
+  "syllables": ["con", "vert"],
+  "tones": [1, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "They convert old tires into swings.", "zh": "他们把旧轮胎改造成秋千。", "g": 1, "cz": [["他们", 0], ["旧轮胎", 2], ["改造成", 1], ["秋千", 5]]},
+   {"t": "This machine can convert salt water into fresh water.", "zh": "这台机器能把咸水转换成淡水。", "g": 2, "cz": [["这台机器", 1], ["咸水", 4], ["转换成", 3], ["淡水", 7]]},
+   {"t": "The workers will convert the empty parking lot into a pretty garden for kids.", "zh": "工人们将把空停车场转换成孩子们的美丽花园。", "g": 3, "cz": [["工人们", 1], ["空停车场", 5], ["转换成", 3], ["孩子们的美丽花园", 10]]}
+  ]
+ },
+ {
+  "word": "cooperate",
+  "zh": "合作",
+  "syllables": ["co", "op", "er", "ate"],
+  "tones": [2, 1, 3, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "The two classes cooperate every year.", "zh": "这两个班每年都合作。", "g": 1, "cz": [["这两个班", 2], ["每年", 4], ["合作", 3]]},
+   {"t": "Bees cooperate to find flowers and make honey.", "zh": "蜜蜂合作找花并酿蜜。", "g": 2, "cz": [["蜜蜂", 0], ["合作", 1], ["找花", 3], ["酿蜜", 6]]},
+   {"t": "The students will cooperate on the science project to finish it faster.", "zh": "学生们将在科学项目上合作，以便更快完成它。", "g": 3, "cz": [["学生们", 1], ["科学项目", 6], ["合作", 3], ["更快完成", 9]]}
+  ]
+ },
+ {
+  "word": "coordinate",
+  "zh": "协调",
+  "syllables": ["co", "or", "di", "nate"],
+  "tones": [2, 3, 4, 1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Coaches coordinate the runners' practice times.", "zh": "教练们协调跑步者的练习时间。", "g": 1, "cz": [["教练们", 0], ["协调", 1], ["练习时间", 4]]},
+   {"t": "The teacher will coordinate our games for sports day.", "zh": "老师将为运动会协调我们的比赛。", "g": 2, "cz": [["老师", 1], ["运动会", 7], ["协调", 3], ["比赛", 5]]},
+   {"t": "The two schools coordinate their holiday dates so friends can celebrate together every year.", "zh": "这两所学校协调各自的假期日期，好让朋友们每年一起庆祝。", "g": 3, "cz": [["这两所学校", 2], ["协调", 3], ["假期日期", 5], ["一起庆祝", 10]]}
+  ]
+ },
+ {
+  "word": "cope",
+  "zh": "应对",
+  "syllables": ["cope"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Can you cope with the cold?", "zh": "你能应对寒冷吗？", "g": 1, "cz": [["你", 1], ["应对", 2], ["寒冷", 5]]},
+   {"t": "The panda copes with heat by resting in shade.", "zh": "熊猫靠待在阴凉处应对炎热。", "g": 2, "cz": [["熊猫", 1], ["待在阴凉处", 8], ["应对", 2], ["炎热", 4]]},
+   {"t": "Grandma copes with the cold winter by wearing thick socks every day.", "zh": "奶奶每天穿厚袜子来应对寒冷的冬天。", "g": 3, "cz": [["奶奶", 0], ["每天", 10], ["厚袜子", 8], ["应对", 1], ["寒冷的冬天", 4]]}
+  ]
+ },
+ {
+  "word": "copper",
+  "zh": "铜",
+  "syllables": ["cop", "per"],
+  "tones": [3, 2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The old coin is pure copper.", "zh": "这枚旧硬币是纯铜的。", "g": 1, "cz": [["这枚旧硬币", 2], ["纯", 4], ["铜", 5]]},
+   {"t": "The shiny copper bell rings loudly every morning.", "zh": "闪亮的铜钟每天早上大声地响起。", "g": 2, "cz": [["闪亮的", 1], ["铜钟", 2], ["每天早上", 6], ["响起", 4]]},
+   {"t": "The artist chose copper for the statue because it shines in the sun.", "zh": "艺术家选择铜来做雕像，因为它在阳光下闪闪发光。", "g": 3, "cz": [["艺术家", 1], ["选择", 2], ["铜", 3], ["雕像", 6], ["阳光下", 12], ["闪闪发光", 9]]}
+  ]
+ },
+ {
+  "word": "cord",
+  "zh": "绳；电线",
+  "syllables": ["cord"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The lamp cord is too short.", "zh": "这盏灯的电线太短了。", "g": 1, "cz": [["这盏灯", 1], ["电线", 2], ["太短了", 4]]},
+   {"t": "Tie the boxes with a strong cord, please.", "zh": "请用一根结实的绳子捆这些箱子。", "g": 2, "cz": [["请", 7], ["结实的", 5], ["绳子", 6], ["捆", 0]]},
+   {"t": "Grandpa fixed the broken cord on the old radio with tape this afternoon.", "zh": "今天下午，爷爷用胶带修好了旧收音机上断掉的电线。", "g": 3, "cz": [["今天下午", 11], ["爷爷", 0], ["修好了", 1], ["旧收音机", 8], ["断掉的电线", 4]]}
+  ]
+ },
+ {
+  "word": "cordial",
+  "zh": "热情友好的",
+  "syllables": ["cor", "dial"],
+  "tones": [2, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Our guide gave a cordial welcome.", "zh": "我们的导游热情友好地欢迎我们。", "g": 1, "cz": [["我们的导游", 1], ["热情友好", 4], ["欢迎", 5]]},
+   {"t": "The new student got a cordial hello from everyone.", "zh": "新同学得到了每个人的热情问候。", "g": 2, "cz": [["新同学", 2], ["每个人", 8], ["热情", 5], ["问候", 6]]},
+   {"t": "The hotel staff gave us a cordial greeting and showed us the rooms.", "zh": "酒店员工热情地迎接我们，还带我们看了房间。", "g": 3, "cz": [["酒店员工", 1], ["热情", 6], ["迎接", 7], ["房间", 12]]}
+  ]
+ },
+ {
+  "word": "correspondent",
+  "zh": "记者",
+  "syllables": ["cor", "re", "spond", "ent"],
+  "tones": [3, 2, 4, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The TV correspondent interviewed the mayor.", "zh": "电视台记者采访了市长。", "g": 1, "cz": [["电视台", 1], ["记者", 2], ["采访了", 3], ["市长", 5]]},
+   {"t": "Our school newspaper has a new correspondent this term.", "zh": "我们校报这学期有一名新记者。", "g": 2, "cz": [["我们校报", 1], ["这学期", 7], ["新记者", 6]]},
+   {"t": "The brave correspondent traveled far to report the storm news to everyone.", "zh": "勇敢的记者远行去向大家报道暴风雨的消息。", "g": 3, "cz": [["勇敢的", 1], ["记者", 2], ["大家", 11], ["报道", 6], ["暴风雨的消息", 8]]}
+  ]
+ },
+ {
+  "word": "corresponding",
+  "zh": "相应的",
+  "syllables": ["cor", "re", "spond", "ing"],
+  "tones": [2, 1, 4, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Each key has a corresponding sound.", "zh": "每个按键都有对应的声音。", "g": 1, "cz": [["每个按键", 1], ["对应的", 4], ["声音", 5]]},
+   {"t": "Match each animal to its corresponding food.", "zh": "把每种动物和它对应的食物连起来。", "g": 2, "cz": [["把每种动物", 2], ["对应的食物", 5], ["连起来", 0]]},
+   {"t": "Write your name on the list and find your corresponding seat number.", "zh": "把名字写在名单上，然后找到你相应的座位号。", "g": 3, "cz": [["名字写在名单上", 2], ["找到", 7], ["相应的", 9], ["座位号", 10]]}
+  ]
+ },
+ {
+  "word": "corridor",
+  "zh": "走廊",
+  "syllables": ["cor", "ri", "dor"],
+  "tones": [1, 2, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Walk quietly in the corridor.", "zh": "在走廊里要安静地走。", "g": 1, "cz": [["走廊", 4], ["安静地", 1]]},
+   {"t": "The classroom doors all open into one long corridor.", "zh": "教室的门都开向一条长走廊。", "g": 2, "cz": [["教室的门", 1], ["开向", 4], ["长走廊", 8]]},
+   {"t": "We hung our paintings along the school corridor for all visitors to see.", "zh": "我们把画挂在学校的走廊上，让所有参观者都能看到。", "g": 3, "cz": [["我们", 0], ["画", 2], ["学校的", 6], ["走廊", 7], ["参观者", 10], ["看到", 12]]}
+  ]
+ },
+ {
+  "word": "costly",
+  "zh": "昂贵的",
+  "syllables": ["cost", "ly"],
+  "tones": [3, 2],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "This diamond ring is too costly.", "zh": "这枚钻戒太昂贵了。", "g": 1, "cz": [["这枚钻戒", 2], ["太", 4], ["昂贵了", 5]]},
+   {"t": "The team's costly mistake lost them the final game.", "zh": "球队代价惨重的失误让他们输掉了决赛。", "g": 2, "cz": [["球队", 1], ["代价惨重的", 2], ["失误", 3], ["输掉了决赛", 6]]},
+   {"t": "Buying the wrong bricks was a costly mistake that delayed our treehouse.", "zh": "买错砖块是一个代价很大的失误，耽误了我们的树屋。", "g": 3, "cz": [["买错砖块", 3], ["代价很大的", 6], ["失误", 8], ["耽误了", 9], ["树屋", 11]]}
+  ]
+ }
+]

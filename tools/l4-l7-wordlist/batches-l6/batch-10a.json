@@ -1,0 +1,2353 @@
+[
+ {
+  "word": "furthermore",
+  "zh": "此外；而且",
+  "syllables": [
+   "fur",
+   "ther",
+   "more"
+  ],
+  "tones": [
+   3,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Furthermore, we need more sleep.",
+    "zh": "而且，我们需要更多的睡眠。",
+    "g": 1,
+    "cz": [
+     [
+      "而且",
+      0
+     ],
+     [
+      "我们",
+      1
+     ],
+     [
+      "需要",
+      2
+     ],
+     [
+      "更多的睡眠",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The plan is cheap; furthermore, it is easy.",
+    "zh": "这个计划很便宜；而且，它很容易。",
+    "g": 2,
+    "cz": [
+     [
+      "这个计划",
+      0
+     ],
+     [
+      "很便宜",
+      2
+     ],
+     [
+      "而且",
+      4
+     ],
+     [
+      "它",
+      5
+     ],
+     [
+      "很容易",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The game is fun; furthermore, it helps children learn many new words every day.",
+    "zh": "这个游戏很好玩；而且，它每天都能帮助孩子学到很多新单词。",
+    "g": 3,
+    "cz": [
+     [
+      "这个游戏",
+      0
+     ],
+     [
+      "很好玩",
+      2
+     ],
+     [
+      "而且",
+      4
+     ],
+     [
+      "它",
+      5
+     ],
+     [
+      "帮助孩子",
+      7
+     ],
+     [
+      "学到",
+      8
+     ],
+     [
+      "很多新单词",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gang",
+  "zh": "一伙；一群",
+  "syllables": [
+   "gang"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our gang plays in the park.",
+    "zh": "我们这伙人在公园里玩。",
+    "g": 1,
+    "cz": [
+     [
+      "我们这伙人",
+      1
+     ],
+     [
+      "在公园里",
+      4
+     ],
+     [
+      "玩",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A friendly gang of kids built a sand castle.",
+    "zh": "一伙友好的孩子堆了一座沙堡。",
+    "g": 2,
+    "cz": [
+     [
+      "一伙",
+      2
+     ],
+     [
+      "友好的孩子",
+      4
+     ],
+     [
+      "堆了",
+      5
+     ],
+     [
+      "一座沙堡",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "My little sister joined our gang and we rode bikes together around the lake.",
+    "zh": "我妹妹加入了我们这伙，我们一起绕着湖骑自行车。",
+    "g": 3,
+    "cz": [
+     [
+      "我妹妹",
+      0
+     ],
+     [
+      "加入了",
+      3
+     ],
+     [
+      "我们这伙",
+      5
+     ],
+     [
+      "一起",
+      7
+     ],
+     [
+      "绕着湖",
+      11
+     ],
+     [
+      "骑自行车",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gap",
+  "zh": "缺口；差距",
+  "syllables": [
+   "gap"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cat ran through the gap.",
+    "zh": "那只猫从缺口跑了过去。",
+    "g": 1,
+    "cz": [
+     [
+      "那只猫",
+      1
+     ],
+     [
+      "从缺口",
+      5
+     ],
+     [
+      "跑了过去",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "There is a small gap between the two gates.",
+    "zh": "两扇大门之间有一个小缺口。",
+    "g": 2,
+    "cz": [
+     [
+      "两扇大门",
+      6
+     ],
+     [
+      "之间",
+      5
+     ],
+     [
+      "有一个",
+      2
+     ],
+     [
+      "小缺口",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Practice every day and the gap between you and top players will get smaller.",
+    "zh": "每天练习，你和高手之间的差距就会变小。",
+    "g": 3,
+    "cz": [
+     [
+      "每天练习",
+      1
+     ],
+     [
+      "你",
+      7
+     ],
+     [
+      "和高手之间",
+      8
+     ],
+     [
+      "差距",
+      5
+     ],
+     [
+      "就会变小",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gardener",
+  "zh": "园丁",
+  "syllables": [
+   "gar",
+   "den",
+   "er"
+  ],
+  "tones": [
+   4,
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The gardener waters the flowers.",
+    "zh": "园丁给花浇水。",
+    "g": 1,
+    "cz": [
+     [
+      "园丁",
+      1
+     ],
+     [
+      "给花浇水",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A kind gardener grows vegetables behind the school.",
+    "zh": "一位好心的园丁在学校后面种蔬菜。",
+    "g": 2,
+    "cz": [
+     [
+      "一位",
+      0
+     ],
+     [
+      "好心的",
+      1
+     ],
+     [
+      "园丁",
+      2
+     ],
+     [
+      "在学校后面",
+      6
+     ],
+     [
+      "种蔬菜",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old gardener taught us how to plant seeds and take care of roses.",
+    "zh": "老园丁教我们如何播种，如何照料玫瑰。",
+    "g": 3,
+    "cz": [
+     [
+      "老",
+      1
+     ],
+     [
+      "园丁",
+      2
+     ],
+     [
+      "教我们",
+      3
+     ],
+     [
+      "如何播种",
+      7
+     ],
+     [
+      "如何照料",
+      10
+     ],
+     [
+      "玫瑰",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gaseous",
+  "zh": "气态的",
+  "syllables": [
+   "ga",
+   "se",
+   "ous"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Steam is gaseous water.",
+    "zh": "蒸汽是气态的水。",
+    "g": 1,
+    "cz": [
+     [
+      "蒸汽",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "气态的",
+      2
+     ],
+     [
+      "水",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "When water boils, it turns into gaseous steam.",
+    "zh": "水烧开时，就变成气态的蒸汽。",
+    "g": 2,
+    "cz": [
+     [
+      "水",
+      1
+     ],
+     [
+      "烧开时",
+      2
+     ],
+     [
+      "就变成",
+      4
+     ],
+     [
+      "气态的",
+      6
+     ],
+     [
+      "蒸汽",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Ice, water and steam are solid, liquid and gaseous forms of the same thing.",
+    "zh": "冰、水和蒸汽是同一种东西的固态、液态和气态形式。",
+    "g": 3,
+    "cz": [
+     [
+      "冰、水和蒸汽",
+      0
+     ],
+     [
+      "是",
+      4
+     ],
+     [
+      "同一种东西",
+      10
+     ],
+     [
+      "固态",
+      5
+     ],
+     [
+      "液态",
+      6
+     ],
+     [
+      "气态",
+      8
+     ],
+     [
+      "形式",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gasoline",
+  "zh": "汽油",
+  "syllables": [
+   "ga",
+   "so",
+   "line"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad puts gasoline in the car.",
+    "zh": "爸爸给汽车加汽油。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "给汽车",
+      4
+     ],
+     [
+      "加",
+      1
+     ],
+     [
+      "汽油",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The lawn mower needs gasoline to run every Sunday.",
+    "zh": "割草机每个星期天都要加汽油才能运转。",
+    "g": 2,
+    "cz": [
+     [
+      "割草机",
+      0
+     ],
+     [
+      "每个星期天",
+      7
+     ],
+     [
+      "都要",
+      3
+     ],
+     [
+      "加汽油",
+      4
+     ],
+     [
+      "才能运转",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "We stopped once, and Dad filled the tank with gasoline for our trip.",
+    "zh": "我们停了一次车，爸爸给油箱加满汽油准备出行。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "停了一次车",
+      2
+     ],
+     [
+      "爸爸",
+      4
+     ],
+     [
+      "给油箱",
+      6
+     ],
+     [
+      "加满汽油",
+      9
+     ],
+     [
+      "准备出行",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gasp",
+  "zh": "倒吸气；喘气",
+  "syllables": [
+   "gasp"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "People gasp at magic tricks.",
+    "zh": "人们看到魔术会倒吸一口气。",
+    "g": 1,
+    "cz": [
+     [
+      "人们",
+      0
+     ],
+     [
+      "看到魔术",
+      2
+     ],
+     [
+      "倒吸一口气",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The whole class will gasp at the big surprise.",
+    "zh": "全班同学看到这个大惊喜都会倒吸一口气。",
+    "g": 2,
+    "cz": [
+     [
+      "全班同学",
+      2
+     ],
+     [
+      "看到",
+      5
+     ],
+     [
+      "这个大惊喜",
+      6
+     ],
+     [
+      "都会",
+      3
+     ],
+     [
+      "倒吸一口气",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "When the magician pulled a rabbit out of his hat, everyone began to gasp.",
+    "zh": "当魔术师从帽子里拿出一只兔子时，大家都倒吸了一口气。",
+    "g": 3,
+    "cz": [
+     [
+      "当魔术师",
+      2
+     ],
+     [
+      "从帽子里",
+      8
+     ],
+     [
+      "拿出一只兔子",
+      4
+     ],
+     [
+      "时",
+      9
+     ],
+     [
+      "大家都",
+      11
+     ],
+     [
+      "倒吸了一口气",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gauge",
+  "zh": "测量；判断",
+  "syllables": [
+   "gauge"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Teachers gauge how much we learn.",
+    "zh": "老师测量我们学了多少。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "测量",
+      1
+     ],
+     [
+      "我们",
+      4
+     ],
+     [
+      "学了多少",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "You can gauge the wind by watching the flags.",
+    "zh": "你可以通过看旗子来判断风力。",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "可以通过",
+      3
+     ],
+     [
+      "看旗子",
+      7
+     ],
+     [
+      "判断",
+      2
+     ],
+     [
+      "风力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Scientists use special tools to gauge the temperature inside the greenhouse every single morning.",
+    "zh": "科学家每天早上都用特殊工具测量温室里的温度。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "每天早上",
+      11
+     ],
+     [
+      "都用",
+      1
+     ],
+     [
+      "特殊工具",
+      2
+     ],
+     [
+      "测量",
+      5
+     ],
+     [
+      "温室里的",
+      10
+     ],
+     [
+      "温度",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gaze",
+  "zh": "凝视；注视",
+  "syllables": [
+   "gaze"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We gaze at the stars.",
+    "zh": "我们凝视着星星。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "凝视着",
+      1
+     ],
+     [
+      "星星",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My cat loves to gaze at the fish bowl.",
+    "zh": "我的猫喜欢盯着鱼缸看。",
+    "g": 2,
+    "cz": [
+     [
+      "我的猫",
+      1
+     ],
+     [
+      "喜欢",
+      2
+     ],
+     [
+      "盯着",
+      4
+     ],
+     [
+      "鱼缸看",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "On summer nights we sit in the yard and gaze at thousands of stars.",
+    "zh": "夏天的夜晚，我们坐在院子里凝视满天繁星。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天的夜晚",
+      1
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "坐在院子里",
+      6
+     ],
+     [
+      "凝视",
+      9
+     ],
+     [
+      "满天繁星",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gene",
+  "zh": "基因",
+  "syllables": [
+   "gene"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A gene can decide eye color.",
+    "zh": "一个基因能决定眼睛的颜色。",
+    "g": 1,
+    "cz": [
+     [
+      "一个",
+      0
+     ],
+     [
+      "基因",
+      1
+     ],
+     [
+      "能决定",
+      2
+     ],
+     [
+      "眼睛的颜色",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "You get one gene for eye color from Dad.",
+    "zh": "你从爸爸那里得到一个决定眼睛颜色的基因。",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "从爸爸那里",
+      7
+     ],
+     [
+      "得到",
+      1
+     ],
+     [
+      "一个",
+      2
+     ],
+     [
+      "决定眼睛颜色的",
+      6
+     ],
+     [
+      "基因",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Scientists study genes to learn why some people are tall and others are short.",
+    "zh": "科学家研究基因，想弄明白为什么有人高有人矮。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "研究",
+      1
+     ],
+     [
+      "基因",
+      2
+     ],
+     [
+      "想弄明白",
+      4
+     ],
+     [
+      "为什么",
+      7
+     ],
+     [
+      "有人高有人矮",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "generally",
+  "zh": "通常；一般来说",
+  "syllables": [
+   "gen",
+   "er",
+   "al",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "We generally eat lunch at noon.",
+    "zh": "我们通常在中午吃午饭。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "通常",
+      1
+     ],
+     [
+      "在中午",
+      5
+     ],
+     [
+      "吃午饭",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "It generally snows here in January, but not always.",
+    "zh": "这里一月份通常下雪，但不一定。",
+    "g": 2,
+    "cz": [
+     [
+      "这里",
+      3
+     ],
+     [
+      "一月份",
+      5
+     ],
+     [
+      "通常",
+      1
+     ],
+     [
+      "下雪",
+      2
+     ],
+     [
+      "但不一定",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Grandma generally tells us a story, but tonight we must go to bed early.",
+    "zh": "奶奶通常给我们讲故事，但今晚我们必须早点睡觉。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "通常",
+      1
+     ],
+     [
+      "给我们讲故事",
+      3
+     ],
+     [
+      "但今晚",
+      7
+     ],
+     [
+      "我们必须早点睡觉",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "generate",
+  "zh": "产生；发电",
+  "syllables": [
+   "gen",
+   "er",
+   "ate"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Windmills generate power for the farm.",
+    "zh": "风车为农场产生电力。",
+    "g": 1,
+    "cz": [
+     [
+      "风车",
+      0
+     ],
+     [
+      "为农场",
+      5
+     ],
+     [
+      "产生",
+      1
+     ],
+     [
+      "电力",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "This machine can generate clean power from sunlight.",
+    "zh": "这台机器能用阳光产生清洁的电力。",
+    "g": 2,
+    "cz": [
+     [
+      "这台机器",
+      0
+     ],
+     [
+      "能",
+      2
+     ],
+     [
+      "用阳光",
+      7
+     ],
+     [
+      "产生",
+      3
+     ],
+     [
+      "清洁的电力",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Riding that bike can generate enough power to light a lamp in our tent.",
+    "zh": "骑那辆自行车能产生足够的电，点亮我们帐篷里的灯。",
+    "g": 3,
+    "cz": [
+     [
+      "骑那辆自行车",
+      2
+     ],
+     [
+      "能产生",
+      4
+     ],
+     [
+      "足够的电",
+      6
+     ],
+     [
+      "点亮",
+      8
+     ],
+     [
+      "帐篷里的灯",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "generator",
+  "zh": "发电机",
+  "syllables": [
+   "gen",
+   "er",
+   "a",
+   "tor"
+  ],
+  "tones": [
+   2,
+   1,
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The generator gives us light.",
+    "zh": "发电机给我们供电。",
+    "g": 1,
+    "cz": [
+     [
+      "发电机",
+      1
+     ],
+     [
+      "给我们",
+      3
+     ],
+     [
+      "供电",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The noisy generator kept our lights on.",
+    "zh": "那台吵闹的发电机让我们的灯一直亮着。",
+    "g": 2,
+    "cz": [
+     [
+      "那台",
+      0
+     ],
+     [
+      "吵闹的",
+      1
+     ],
+     [
+      "发电机",
+      2
+     ],
+     [
+      "让我们的灯",
+      4
+     ],
+     [
+      "一直亮着",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The camp teacher started the generator so we could watch the movie after dark.",
+    "zh": "营地老师启动了发电机，天黑后我们就能看电影了。",
+    "g": 3,
+    "cz": [
+     [
+      "营地老师",
+      2
+     ],
+     [
+      "启动了",
+      3
+     ],
+     [
+      "发电机",
+      5
+     ],
+     [
+      "天黑后",
+      13
+     ],
+     [
+      "我们",
+      8
+     ],
+     [
+      "就能看电影了",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "genetic",
+  "zh": "遗传的",
+  "syllables": [
+   "ge",
+   "net",
+   "ic"
+  ],
+  "tones": [
+   2,
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Eye color is a genetic trait.",
+    "zh": "眼睛的颜色是一种遗传特征。",
+    "g": 1,
+    "cz": [
+     [
+      "眼睛的颜色",
+      0
+     ],
+     [
+      "是一种",
+      2
+     ],
+     [
+      "遗传",
+      4
+     ],
+     [
+      "特征",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Scientists found the genetic reason for blue flowers.",
+    "zh": "科学家找到了花呈蓝色的遗传原因。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "找到了",
+      1
+     ],
+     [
+      "花呈蓝色的",
+      6
+     ],
+     [
+      "遗传",
+      3
+     ],
+     [
+      "原因",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Genetic information made the puppy look like its mother with the same curly tail.",
+    "zh": "遗传信息让小狗长得像妈妈，连卷尾巴都一样。",
+    "g": 3,
+    "cz": [
+     [
+      "遗传信息",
+      0
+     ],
+     [
+      "让小狗",
+      3
+     ],
+     [
+      "长得像",
+      5
+     ],
+     [
+      "妈妈",
+      8
+     ],
+     [
+      "连",
+      10
+     ],
+     [
+      "卷尾巴都一样",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "genius",
+  "zh": "天才",
+  "syllables": [
+   "ge",
+   "nius"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My cousin is a math genius.",
+    "zh": "我的表哥是个数学天才。",
+    "g": 1,
+    "cz": [
+     [
+      "我的表哥",
+      1
+     ],
+     [
+      "是个",
+      3
+     ],
+     [
+      "数学",
+      5
+     ],
+     [
+      "天才",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The young genius fixed the robot in five minutes.",
+    "zh": "那位小天才五分钟就修好了机器人。",
+    "g": 2,
+    "cz": [
+     [
+      "那位",
+      0
+     ],
+     [
+      "小天才",
+      2
+     ],
+     [
+      "五分钟",
+      7
+     ],
+     [
+      "就修好了",
+      3
+     ],
+     [
+      "机器人",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Everyone says Edison was a genius, but he also worked harder than anybody else.",
+    "zh": "人人都说爱迪生是天才，但他也比几乎所有人都努力。",
+    "g": 3,
+    "cz": [
+     [
+      "人人都说",
+      1
+     ],
+     [
+      "爱迪生",
+      2
+     ],
+     [
+      "是",
+      3
+     ],
+     [
+      "天才",
+      5
+     ],
+     [
+      "但他也比几乎所有人都努力",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gently",
+  "zh": "轻轻地",
+  "syllables": [
+   "gent",
+   "ly"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "She holds the kitten gently.",
+    "zh": "她轻轻地抱着小猫。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "轻轻地",
+      4
+     ],
+     [
+      "抱着",
+      1
+     ],
+     [
+      "小猫",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Put the baby bird gently back into its nest.",
+    "zh": "把小鸟轻轻地放回它的巢里。",
+    "g": 2,
+    "cz": [
+     [
+      "把小鸟",
+      3
+     ],
+     [
+      "轻轻地",
+      4
+     ],
+     [
+      "放回",
+      5
+     ],
+     [
+      "它的巢里",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The wind blew gently through the trees, and the leaves danced like green birds.",
+    "zh": "风轻轻地吹过树林，叶子像绿色的小鸟一样跳舞。",
+    "g": 3,
+    "cz": [
+     [
+      "风",
+      0
+     ],
+     [
+      "轻轻地",
+      3
+     ],
+     [
+      "吹过树林",
+      6
+     ],
+     [
+      "叶子像",
+      10
+     ],
+     [
+      "绿色的小鸟",
+      13
+     ],
+     [
+      "一样跳舞",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "genuine",
+  "zh": "真的；真诚的",
+  "syllables": [
+   "gen",
+   "u",
+   "ine"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is a genuine pearl.",
+    "zh": "这是一颗真珍珠。",
+    "g": 1,
+    "cz": [
+     [
+      "这是",
+      1
+     ],
+     [
+      "一颗",
+      2
+     ],
+     [
+      "真",
+      3
+     ],
+     [
+      "珍珠",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her smile was genuine when she saw the puppy.",
+    "zh": "看到小狗时，她的笑容很真诚。",
+    "g": 2,
+    "cz": [
+     [
+      "看到小狗时",
+      6
+     ],
+     [
+      "她的笑容",
+      1
+     ],
+     [
+      "很真诚",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The shop owner showed us a genuine leather bag that will last many years.",
+    "zh": "店主给我们看了一个真皮包，能用很多年。",
+    "g": 3,
+    "cz": [
+     [
+      "店主",
+      2
+     ],
+     [
+      "给我们看了一个",
+      4
+     ],
+     [
+      "真皮",
+      6
+     ],
+     [
+      "包",
+      8
+     ],
+     [
+      "能用",
+      10
+     ],
+     [
+      "很多年",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "geology",
+  "zh": "地质学",
+  "syllables": [
+   "ge",
+   "ol",
+   "o",
+   "gy"
+  ],
+  "tones": [
+   2,
+   1,
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We study rocks in geology class.",
+    "zh": "我们在地质课上研究岩石。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "在",
+      3
+     ],
+     [
+      "地质",
+      4
+     ],
+     [
+      "课上",
+      5
+     ],
+     [
+      "研究",
+      1
+     ],
+     [
+      "岩石",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Geology tells us how mountains and rivers were formed.",
+    "zh": "地质学告诉我们高山和河流是怎么形成的。",
+    "g": 2,
+    "cz": [
+     [
+      "地质学",
+      0
+     ],
+     [
+      "告诉我们",
+      1
+     ],
+     [
+      "高山和河流",
+      5
+     ],
+     [
+      "是怎么形成的",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The guide used geology to explain the colorful stripes in the canyon walls.",
+    "zh": "导游用地质学解释峡谷岩壁上彩色条纹的来历。",
+    "g": 3,
+    "cz": [
+     [
+      "导游",
+      1
+     ],
+     [
+      "用",
+      2
+     ],
+     [
+      "地质学",
+      3
+     ],
+     [
+      "解释",
+      5
+     ],
+     [
+      "峡谷岩壁上",
+      10
+     ],
+     [
+      "彩色条纹的来历",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "germ",
+  "zh": "细菌",
+  "syllables": [
+   "germ"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This soap can kill every germ.",
+    "zh": "这块肥皂能杀死每个细菌。",
+    "g": 1,
+    "cz": [
+     [
+      "这块肥皂",
+      1
+     ],
+     [
+      "能杀死",
+      3
+     ],
+     [
+      "每个",
+      5
+     ],
+     [
+      "细菌",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A tiny germ can make you sick very fast.",
+    "zh": "一个小细菌就能很快让你生病。",
+    "g": 2,
+    "cz": [
+     [
+      "一个",
+      0
+     ],
+     [
+      "小细菌",
+      2
+     ],
+     [
+      "就能",
+      4
+     ],
+     [
+      "很快让你生病",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Doctor Lee showed us a picture of a germ under the microscope.",
+    "zh": "李医生给我们看了一张显微镜下的细菌照片。",
+    "g": 3,
+    "cz": [
+     [
+      "李医生",
+      1
+     ],
+     [
+      "给我们看了",
+      3
+     ],
+     [
+      "一张",
+      4
+     ],
+     [
+      "显微镜下的",
+      9
+     ],
+     [
+      "细菌",
+      8
+     ],
+     [
+      "照片",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ghost",
+  "zh": "幽灵；鬼",
+  "syllables": [
+   "ghost"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I drew a white ghost.",
+    "zh": "我画了一个白色的幽灵。",
+    "g": 1,
+    "cz": [
+     [
+      "我画了",
+      1
+     ],
+     [
+      "一个",
+      3
+     ],
+     [
+      "白色的",
+      4
+     ],
+     [
+      "幽灵",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A kind ghost helps a small boy go home.",
+    "zh": "一个善良的幽灵帮助小男孩回家。",
+    "g": 2,
+    "cz": [
+     [
+      "一个",
+      0
+     ],
+     [
+      "善良的",
+      2
+     ],
+     [
+      "幽灵",
+      3
+     ],
+     [
+      "帮助",
+      4
+     ],
+     [
+      "小男孩回家",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "On Halloween, my brother wore a white sheet and pretended to be a ghost.",
+    "zh": "万圣节那天，我哥哥披着白床单装扮成幽灵。",
+    "g": 3,
+    "cz": [
+     [
+      "万圣节那天",
+      1
+     ],
+     [
+      "我哥哥",
+      3
+     ],
+     [
+      "披着白床单",
+      6
+     ],
+     [
+      "装扮成",
+      9
+     ],
+     [
+      "幽灵",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "giant",
+  "zh": "巨大的",
+  "syllables": [
+   "gi",
+   "ant"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Jack climbed the giant beanstalk.",
+    "zh": "杰克爬上了巨大的豆茎。",
+    "g": 1,
+    "cz": [
+     [
+      "杰克",
+      1
+     ],
+     [
+      "爬上了",
+      2
+     ],
+     [
+      "巨大的",
+      4
+     ],
+     [
+      "豆茎",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We saw a giant panda eating fresh bamboo.",
+    "zh": "我们看到一只大熊猫在吃新鲜的竹子。",
+    "g": 2,
+    "cz": [
+     [
+      "我们看到",
+      1
+     ],
+     [
+      "一只",
+      3
+     ],
+     [
+      "大熊猫",
+      4
+     ],
+     [
+      "在吃",
+      6
+     ],
+     [
+      "新鲜的竹子",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The giant pumpkin we grew won first prize at the autumn fair this year.",
+    "zh": "我们种的巨型南瓜在今年的秋季集市上得了一等奖。",
+    "g": 3,
+    "cz": [
+     [
+      "我们种的",
+      4
+     ],
+     [
+      "巨型",
+      1
+     ],
+     [
+      "南瓜",
+      2
+     ],
+     [
+      "在今年的",
+      12
+     ],
+     [
+      "秋季集市上",
+      10
+     ],
+     [
+      "得了一等奖",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "glide",
+  "zh": "滑行；滑翔",
+  "syllables": [
+   "glide"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Skaters glide across the ice.",
+    "zh": "滑冰者在冰上滑行。",
+    "g": 1,
+    "cz": [
+     [
+      "滑冰者",
+      0
+     ],
+     [
+      "在冰上",
+      4
+     ],
+     [
+      "滑行",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The swan can glide smoothly across the calm lake.",
+    "zh": "天鹅能平稳地滑过平静的湖面。",
+    "g": 2,
+    "cz": [
+     [
+      "天鹅",
+      1
+     ],
+     [
+      "能",
+      3
+     ],
+     [
+      "平稳地",
+      5
+     ],
+     [
+      "滑过",
+      4
+     ],
+     [
+      "平静的湖面",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The paper plane will glide through the air all the way to the door.",
+    "zh": "纸飞机会在空中一路滑翔到门口。",
+    "g": 3,
+    "cz": [
+     [
+      "纸飞机",
+      0
+     ],
+     [
+      "会在",
+      4
+     ],
+     [
+      "空中",
+      7
+     ],
+     [
+      "一路滑翔",
+      5
+     ],
+     [
+      "到门口",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "glimpse",
+  "zh": "瞥见",
+  "syllables": [
+   "glimpse"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "You can glimpse deer at dawn.",
+    "zh": "你可以在黎明时瞥见鹿。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "可以在黎明时",
+      4
+     ],
+     [
+      "瞥见",
+      2
+     ],
+     [
+      "鹿",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "From the train window, we glimpsed the blue sea.",
+    "zh": "从火车车窗，我们瞥见了蓝色的大海。",
+    "g": 2,
+    "cz": [
+     [
+      "从火车车窗",
+      2
+     ],
+     [
+      "我们",
+      4
+     ],
+     [
+      "瞥见了",
+      5
+     ],
+     [
+      "蓝色的大海",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "We hid behind a tree and glimpsed the shy fox before it ran away.",
+    "zh": "我们躲在树后，在那只害羞的狐狸跑开前瞥了它一眼。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "躲在树后",
+      2
+     ],
+     [
+      "在",
+      10
+     ],
+     [
+      "那只害羞的狐狸",
+      8
+     ],
+     [
+      "跑开前",
+      12
+     ],
+     [
+      "瞥了它一眼",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "glitter",
+  "zh": "闪耀",
+  "syllables": [
+   "glit",
+   "ter"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The stars glitter in the sky.",
+    "zh": "星星在天空中闪耀。",
+    "g": 1,
+    "cz": [
+     [
+      "星星",
+      1
+     ],
+     [
+      "在天空中",
+      4
+     ],
+     [
+      "闪耀",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The snow will glitter like diamonds in the sun.",
+    "zh": "雪在阳光下会像钻石一样闪耀。",
+    "g": 2,
+    "cz": [
+     [
+      "雪",
+      1
+     ],
+     [
+      "在阳光下",
+      7
+     ],
+     [
+      "会像钻石一样",
+      5
+     ],
+     [
+      "闪耀",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "On New Year's Eve, the city lights glitter beside the river all night long.",
+    "zh": "跨年夜那晚，城市灯光在河边闪耀了一整夜。",
+    "g": 3,
+    "cz": [
+     [
+      "跨年夜那晚",
+      3
+     ],
+     [
+      "城市灯光",
+      6
+     ],
+     [
+      "在河边",
+      9
+     ],
+     [
+      "闪耀",
+      7
+     ],
+     [
+      "了一整夜",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "global",
+  "zh": "全球的",
+  "syllables": [
+   "glo",
+   "bal"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The Olympics is a global event.",
+    "zh": "奥运会是一项全球性的活动。",
+    "g": 1,
+    "cz": [
+     [
+      "奥运会",
+      1
+     ],
+     [
+      "是一项",
+      3
+     ],
+     [
+      "全球性的",
+      4
+     ],
+     [
+      "活动",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Weather teams share global data every single hour.",
+    "zh": "气象团队每小时共享全球数据。",
+    "g": 2,
+    "cz": [
+     [
+      "气象团队",
+      0
+     ],
+     [
+      "每小时",
+      6
+     ],
+     [
+      "共享",
+      2
+     ],
+     [
+      "全球",
+      3
+     ],
+     [
+      "数据",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "World scientists work together to study global climate and protect the planet.",
+    "zh": "各国科学家一起研究全球气候，保护地球。",
+    "g": 3,
+    "cz": [
+     [
+      "各国科学家",
+      1
+     ],
+     [
+      "一起",
+      3
+     ],
+     [
+      "研究",
+      5
+     ],
+     [
+      "全球",
+      6
+     ],
+     [
+      "气候",
+      7
+     ],
+     [
+      "保护",
+      9
+     ],
+     [
+      "地球",
+      11
+     ]
+    ]
+   }
+  ]
+ }
+]

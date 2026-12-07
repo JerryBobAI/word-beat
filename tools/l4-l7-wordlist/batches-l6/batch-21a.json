@@ -1,0 +1,127 @@
+[
+ {"word": "rack", "zh": "架子", "syllables": ["rack"], "tones": [3], "lv": 6, "pos": "n", "sents": [
+  {"t": "My bike is on the rack.", "zh": "我的自行车在架子上。", "g": 1, "cz": [["我的自行车", 0], ["在", 3], ["架子", 5]]},
+  {"t": "Dad puts his tools on the rack.", "zh": "爸爸把他的工具放在架子上。", "g": 2, "cz": [["爸爸", 0], ["工具", 3], ["放在", 4], ["架子", 6]]},
+  {"t": "Please hang your schoolbag on the rack after you come home.", "zh": "你回家后，请把书包挂在架子上。", "g": 3, "cz": [["你", 0], ["回家后", 7], ["书包", 3], ["挂在", 4], ["架子", 6]]}
+ ]},
+ {"word": "racket", "zh": "球拍", "syllables": ["rack", "et"], "tones": [2, 3], "lv": 6, "pos": "n", "sents": [
+  {"t": "This tennis racket is new.", "zh": "这个网球拍是新的。", "g": 1, "cz": [["这个", 0], ["球拍", 2], ["是新的", 3]]},
+  {"t": "She takes her racket to the park.", "zh": "她带着球拍去公园。", "g": 2, "cz": [["她", 0], ["带着", 1], ["球拍", 3], ["去公园", 6]]},
+  {"t": "Tom broke his old racket, so he will buy a new one.", "zh": "汤姆弄坏了他的旧球拍，所以他要买一个新的。", "g": 3, "cz": [["汤姆", 0], ["弄坏了", 1], ["旧球拍", 4], ["买一个", 9], ["新的", 11]]}
+ ]},
+ {"word": "radar", "zh": "雷达", "syllables": ["ra", "dar"], "tones": [1, 3], "lv": 6, "pos": "n", "sents": [
+  {"t": "The airport uses a big radar.", "zh": "机场使用一台大雷达。", "g": 1, "cz": [["机场", 1], ["使用", 2], ["大雷达", 5]]},
+  {"t": "The plane flies at night with radar.", "zh": "飞机靠雷达在夜间飞行。", "g": 2, "cz": [["飞机", 1], ["靠雷达", 6], ["夜间", 3], ["飞行", 2]]},
+  {"t": "The airport radar shows every plane in the sky on its screen.", "zh": "机场雷达在屏幕上显示空中的每一架飞机。", "g": 3, "cz": [["机场雷达", 2], ["屏幕", 6], ["显示", 3], ["飞机", 4]]}
+ ]},
+ {"word": "radiate", "zh": "散发", "syllables": ["ra", "di", "ate"], "tones": [1, 2, 4], "lv": 6, "pos": "v", "sents": [
+  {"t": "The sun radiates heat and light.", "zh": "太阳散发光和热。", "g": 1, "cz": [["太阳", 1], ["散发", 2], ["光和热", 5]]},
+  {"t": "A warm fire radiates heat in the room.", "zh": "温暖的炉火在房间里散发热量。", "g": 2, "cz": [["温暖的炉火", 2], ["房间", 6], ["散发", 3], ["热量", 4]]},
+  {"t": "On a cold night, the small stove radiates warmth to everyone around it.", "zh": "寒冷的夜晚，小炉子向周围的每个人散发温暖。", "g": 3, "cz": [["寒冷", 1], ["夜晚", 3], ["小炉子", 6], ["周围", 9], ["散发", 7], ["温暖", 8]]}
+ ]},
+ {"word": "radical", "zh": "激进的", "syllables": ["ra", "di", "cal"], "tones": [1, 2, 3], "lv": 6, "pos": "adj", "sents": [
+  {"t": "That is a radical idea.", "zh": "那是一个激进的想法。", "g": 1, "cz": [["那", 0], ["一个", 2], ["激进", 3], ["想法", 4]]},
+  {"t": "The school made a radical change to its rules.", "zh": "学校对规则做了激进的改变。", "g": 2, "cz": [["学校", 1], ["规则", 7], ["做了", 3], ["激进", 4], ["改变", 5]]},
+  {"t": "The new coach made radical changes, and now our team wins every game.", "zh": "新教练做了激进的改变，现在我们队每场比赛都赢。", "g": 3, "cz": [["新教练", 2], ["做了", 3], ["激进", 4], ["改变", 5], ["我们队", 8], ["每场比赛都赢", 10]]}
+ ]},
+ {"word": "radioactivity", "zh": "放射性", "syllables": ["ra", "di", "o", "ac", "ti", "vi", "ty"], "tones": [1, 2, 3, 2, 2, 1, 5], "lv": 6, "pos": "n", "sents": [
+  {"t": "The lab studies radioactivity very carefully.", "zh": "实验室非常仔细地研究放射性。", "g": 1, "cz": [["实验室", 1], ["仔细地", 4], ["研究", 2], ["放射性", 3]]},
+  {"t": "Scientists wear special suits near radioactivity.", "zh": "科学家在放射性旁边穿特殊防护服。", "g": 2, "cz": [["科学家", 0], ["放射性", 5], ["穿", 1], ["特殊防护服", 3]]},
+  {"t": "In science class we learned that radioactivity comes from tiny parts inside atoms.", "zh": "在科学课上，我们得知放射性来自原子内部的微小部分。", "g": 3, "cz": [["科学课", 1], ["得知", 4], ["放射性", 6], ["原子", 10], ["内部", 11]]}
+ ]},
+ {"word": "radish", "zh": "萝卜", "syllables": ["ra", "dish"], "tones": [2, 1], "lv": 6, "pos": "n", "sents": [
+  {"t": "Grandpa grows red radishes.", "zh": "爷爷种红萝卜。", "g": 1, "cz": [["爷爷", 0], ["种", 1], ["红萝卜", 3]]},
+  {"t": "I put some radish in my soup.", "zh": "我在汤里放了一些萝卜。", "g": 2, "cz": [["我", 0], ["汤", 4], ["放了", 2], ["萝卜", 3]]},
+  {"t": "The white radish from our garden tastes sweet after the autumn rain.", "zh": "秋雨过后，我们园子里的白萝卜尝起来很甜。", "g": 3, "cz": [["秋雨过后", 0], ["园子", 5], ["白萝卜", 2], ["尝起来", 6], ["很甜", 7]]}
+ ]},
+ {"word": "radius", "zh": "半径", "syllables": ["ra", "di", "us"], "tones": [1, 2, 3], "lv": 6, "pos": "n", "sents": [
+  {"t": "The circle has a radius.", "zh": "这个圆有一个半径。", "g": 1, "cz": [["这个圆", 1], ["有", 2], ["一个", 3], ["半径", 4]]},
+  {"t": "Draw a circle with a radius of three.", "zh": "画一个半径为三的圆。", "g": 2, "cz": [["画一个", 0], ["半径", 5], ["圆", 2]]},
+  {"t": "The teacher said the radius of this circle is five centimeters long.", "zh": "老师说这个圆的半径是五厘米长。", "g": 3, "cz": [["老师", 1], ["说", 2], ["圆", 6], ["半径", 4], ["五厘米", 9]]}
+ ]},
+ {"word": "rage", "zh": "暴怒", "syllables": ["rage"], "tones": [2], "lv": 6, "pos": "n", "sents": [
+  {"t": "He shouted in his rage.", "zh": "他暴怒地大喊。", "g": 1, "cz": [["他", 0], ["暴怒", 4], ["大喊", 1]]},
+  {"t": "The king flew into a rage at the news.", "zh": "国王听到消息后暴怒起来。", "g": 2, "cz": [["国王", 1], ["听到消息后", 6], ["暴怒", 5]]},
+  {"t": "In the story, the giant jumps into a rage when someone wakes him up.", "zh": "在故事里，巨人被人吵醒时会陷入暴怒。", "g": 3, "cz": [["故事", 2], ["巨人", 4], ["吵醒", 10], ["陷入暴怒", 8]]}
+ ]},
+ {"word": "raid", "zh": "袭击", "syllables": ["raid"], "tones": [4], "lv": 6, "pos": "n", "sents": [
+  {"t": "The fox made a raid.", "zh": "狐狸发动了一次袭击。", "g": 1, "cz": [["狐狸", 1], ["发动了", 2], ["一次", 3], ["袭击", 4]]},
+  {"t": "The cat made a raid on the fish basket.", "zh": "猫对鱼篮发动了一次袭击。", "g": 2, "cz": [["猫", 1], ["对", 5], ["鱼篮", 7], ["发动了", 2], ["袭击", 4]]},
+  {"t": "In the story, knights made a raid on the castle to save the king.", "zh": "在故事里，骑士们袭击城堡去救国王。", "g": 3, "cz": [["故事", 2], ["骑士们", 3], ["袭击", 6], ["城堡", 9], ["救国王", 12]]}
+ ]},
+ {"word": "railroad", "zh": "铁路", "syllables": ["rail", "road"], "tones": [1, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "The railroad goes to my town.", "zh": "铁路通到我的小镇。", "g": 1, "cz": [["铁路", 1], ["通到", 2], ["我的", 4], ["小镇", 5]]},
+  {"t": "A long railroad runs across the country.", "zh": "一条长长的铁路横穿全国。", "g": 2, "cz": [["一条", 0], ["长长的", 1], ["铁路", 2], ["横穿", 3], ["全国", 6]]},
+  {"t": "Workers built the railroad through the mountains more than a hundred years ago.", "zh": "工人们在一百多年前把铁路修过了群山。", "g": 3, "cz": [["工人们", 0], ["一百多年前", 10], ["铁路", 3], ["修过", 1], ["群山", 6]]}
+ ]},
+ {"word": "rake", "zh": "耙子", "syllables": ["rake"], "tones": [2], "lv": 6, "pos": "n", "sents": [
+  {"t": "This garden rake is old.", "zh": "这把耙子很旧。", "g": 1, "cz": [["这把", 0], ["耙子", 2], ["很旧", 4]]},
+  {"t": "Dad uses a rake to clean the leaves.", "zh": "爸爸用耙子清理落叶。", "g": 2, "cz": [["爸爸", 0], ["用", 1], ["耙子", 3], ["清理", 4], ["落叶", 7]]},
+  {"t": "After the wind stopped, we gathered the fallen leaves with a big rake.", "zh": "风停后，我们用一把大耙子把落叶聚拢。", "g": 3, "cz": [["风停后", 2], ["我们", 4], ["大耙子", 12], ["落叶", 8], ["聚拢", 5]]}
+ ]},
+ {"word": "rapidly", "zh": "迅速地", "syllables": ["ra", "pid", "ly"], "tones": [1, 2, 5], "lv": 6, "pos": "adv", "sents": [
+  {"t": "The rabbit ran rapidly away.", "zh": "兔子迅速地跑开了。", "g": 1, "cz": [["兔子", 1], ["迅速地", 3], ["跑开了", 4]]},
+  {"t": "The plant grew rapidly in the warm sun.", "zh": "植物在温暖的阳光下迅速生长。", "g": 2, "cz": [["植物", 1], ["温暖的阳光", 5], ["迅速", 3], ["生长", 2]]},
+  {"t": "When the rain started, everyone rapidly ran back into the classroom.", "zh": "下雨一开始，每个人都迅速跑回教室。", "g": 3, "cz": [["下雨", 1], ["每个人", 4], ["迅速", 5], ["跑回", 6], ["教室", 10]]}
+ ]},
+ {"word": "rarely", "zh": "很少", "syllables": ["rare", "ly"], "tones": [1, 5], "lv": 6, "pos": "adv", "sents": [
+  {"t": "We rarely see snow here.", "zh": "我们这里很少见雪。", "g": 1, "cz": [["我们", 0], ["这里", 4], ["很少", 1], ["见雪", 2]]},
+  {"t": "He is rarely late for school.", "zh": "他上学很少迟到。", "g": 2, "cz": [["他", 0], ["上学", 4], ["很少", 2], ["迟到", 3]]},
+  {"t": "My uncle lives far away, so we rarely visit him during the school year.", "zh": "我叔叔住得很远，所以上学期间我们很少去看他。", "g": 3, "cz": [["我叔叔", 2], ["住得", 1], ["很远", 3], ["上学期间", 11], ["很少", 7], ["看他", 9]]}
+ ]},
+ {"word": "ratio", "zh": "比率", "syllables": ["ra", "ti", "o"], "tones": [1, 2, 3], "lv": 6, "pos": "n", "sents": [
+  {"t": "The ratio is one to two.", "zh": "比率是一比二。", "g": 1, "cz": [["比率", 1], ["一比二", 3]]},
+  {"t": "Mix juice and water in this ratio.", "zh": "按这个比率混合果汁和水。", "g": 2, "cz": [["按", 0], ["这个比率", 6], ["混合", 2], ["果汁和水", 1]]},
+  {"t": "In our class, the ratio of boys to girls is ten to nine.", "zh": "我们班男生和女生的比率是十比九。", "g": 3, "cz": [["我们班", 1], ["男生", 6], ["女生", 8], ["比率", 4], ["十比九", 10]]}
+ ]},
+ {"word": "rational", "zh": "理性的", "syllables": ["ra", "tion", "al"], "tones": [1, 2, 3], "lv": 6, "pos": "adj", "sents": [
+  {"t": "Be rational and stay calm.", "zh": "理性一点，保持冷静。", "g": 1, "cz": [["理性", 1], ["保持冷静", 3]]},
+  {"t": "She gave a rational answer to the hard question.", "zh": "她对难题给出了理性的回答。", "g": 2, "cz": [["她", 0], ["难题", 6], ["给出了", 1], ["理性的", 3], ["回答", 4]]},
+  {"t": "Tom stayed rational and helped his angry friends find a fair answer.", "zh": "汤姆保持理性，帮生气的朋友们找到了公平的答案。", "g": 3, "cz": [["汤姆", 0], ["保持理性", 2], ["生气", 6], ["朋友们", 7], ["公平", 10], ["答案", 11]]}
+ ]},
+ {"word": "reaction", "zh": "反应", "syllables": ["re", "ac", "tion"], "tones": [2, 1, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "My reaction was very quick.", "zh": "我的反应非常快。", "g": 1, "cz": [["我的", 0], ["反应", 1], ["非常快", 3]]},
+  {"t": "Her quick reaction saved the falling cup.", "zh": "她的快速反应接住了落下的杯子。", "g": 2, "cz": [["她", 0], ["快速", 1], ["反应", 2], ["接住", 3], ["杯子", 6]]},
+  {"t": "The scientist watched the mouse's reaction to the new food for a whole week.", "zh": "科学家整整一周观察老鼠对新食物的反应。", "g": 3, "cz": [["科学家", 1], ["整整一周", 10], ["观察", 2], ["老鼠", 4], ["新食物", 9], ["反应", 5]]}
+ ]},
+ {"word": "reader", "zh": "读者", "syllables": ["rea", "der"], "tones": [1, 2], "lv": 6, "pos": "n", "sents": [
+  {"t": "The reader reads every night.", "zh": "这位读者每晚都读书。", "g": 1, "cz": [["这位读者", 1], ["每晚", 3], ["读书", 2]]},
+  {"t": "The young reader finished two books this week.", "zh": "这位小读者这周读完了两本书。", "g": 2, "cz": [["小读者", 2], ["这周", 6], ["读完", 3], ["两本书", 5]]},
+  {"t": "Every good reader keeps a list of new words from the books they love.", "zh": "每个好的读者都会把心爱的书里的生词列成清单。", "g": 3, "cz": [["每个", 0], ["读者", 2], ["心爱的书", 11], ["生词", 8], ["清单", 12]]}
+ ]},
+ {"word": "readily", "zh": "乐意地", "syllables": ["rea", "di", "ly"], "tones": [1, 2, 5], "lv": 6, "pos": "adv", "sents": [
+  {"t": "She readily helps her friends.", "zh": "她乐意地帮助朋友。", "g": 1, "cz": [["她", 0], ["乐意地", 1], ["帮助", 2], ["朋友", 4]]},
+  {"t": "The dog readily follows me on walks.", "zh": "狗散步时乐意地跟着我。", "g": 2, "cz": [["狗", 1], ["散步时", 6], ["乐意地", 2], ["跟着我", 3]]},
+  {"t": "Because Kim practiced every day, she could answer the teacher's questions readily in class.", "zh": "因为金每天都练习，课堂上她乐意地回答老师的问题。", "g": 3, "cz": [["因为", 0], ["每天都练习", 2], ["课堂上", 12], ["乐意地", 11], ["回答", 7], ["老师的问题", 9]]}
+ ]},
+ {"word": "realize", "zh": "意识到", "syllables": ["rea", "li", "ze"], "tones": [1, 2, 3], "lv": 6, "pos": "v", "sents": [
+  {"t": "I realize my mistake now.", "zh": "我现在意识到了错误。", "g": 1, "cz": [["我", 0], ["现在", 4], ["意识到", 1], ["错误", 3]]},
+  {"t": "Do you realize how fast the time goes?", "zh": "你意识到时间过得有多快吗？", "g": 2, "cz": [["你", 0], ["意识到", 2], ["时间", 5], ["有多快", 4]]},
+  {"t": "When Sam saw the dark clouds, he realized that he had forgotten his umbrella.", "zh": "当萨姆看到乌云时，他意识到自己忘了带伞。", "g": 3, "cz": [["当", 0], ["萨姆", 1], ["乌云", 4], ["意识到", 7], ["忘了带伞", 10]]}
+ ]},
+ {"word": "realm", "zh": "领域；王国", "syllables": ["realm"], "tones": [4], "lv": 6, "pos": "n", "sents": [
+  {"t": "A dragon guards the magic realm.", "zh": "一条龙守卫着魔法国度。", "g": 1, "cz": [["一条龙", 1], ["守卫", 2], ["魔法国度", 5]]},
+  {"t": "The brave knight rode into the dark realm.", "zh": "勇敢的骑士骑马进入黑暗的国度。", "g": 2, "cz": [["勇敢", 1], ["骑士", 2], ["骑马进入", 3], ["黑暗", 6], ["国度", 7]]},
+  {"t": "In math class, we enter the realm of shapes, lines, and big numbers.", "zh": "在数学课上，我们进入图形、线条和大数的领域。", "g": 3, "cz": [["数学课", 1], ["进入", 4], ["图形", 8], ["线条", 9], ["大数", 11], ["领域", 6]]}
+ ]},
+ {"word": "reap", "zh": "收获", "syllables": ["reap"], "tones": [2], "lv": 6, "pos": "v", "sents": [
+  {"t": "Farmers reap wheat in autumn.", "zh": "农民秋天收获小麦。", "g": 1, "cz": [["农民", 0], ["秋天", 4], ["收获", 1], ["小麦", 2]]},
+  {"t": "We reap the rice when it turns gold.", "zh": "当稻子变金时，我们收获稻子。", "g": 2, "cz": [["当", 0], ["稻子", 3], ["变金", 6], ["收获", 1]]},
+  {"t": "If you plant seeds in spring and water them, you will reap a harvest.", "zh": "如果你春天播种浇水，就会有收获。", "g": 3, "cz": [["如果", 0], ["春天", 4], ["播种", 2], ["浇水", 7], ["收获", 11]]}
+ ]},
+ {"word": "rear", "zh": "后面", "syllables": ["rear"], "tones": [3], "lv": 6, "pos": "n", "sents": [
+  {"t": "My seat is at the rear.", "zh": "我的座位在后面。", "g": 1, "cz": [["我的座位", 1], ["在", 3], ["后面", 5]]},
+  {"t": "The exit is at the rear of the bus.", "zh": "出口在公共汽车的后面。", "g": 2, "cz": [["出口", 1], ["公共汽车", 8], ["后面", 5]]},
+  {"t": "The teacher asked the quiet boy at the rear to read the first line.", "zh": "老师请坐在后面的安静男孩读第一行。", "g": 3, "cz": [["老师", 1], ["请", 2], ["坐在", 6], ["后面", 8], ["安静", 4], ["男孩", 5], ["读第一行", 9]]}
+ ]},
+ {"word": "rebel", "zh": "反叛者", "syllables": ["reb", "el"], "tones": [1, 2], "lv": 6, "pos": "n", "sents": [
+  {"t": "The rebel fights the bad king.", "zh": "反叛者对抗坏国王。", "g": 1, "cz": [["反叛者", 1], ["对抗", 2], ["坏", 4], ["国王", 5]]},
+  {"t": "In the story, a brave rebel saves the village.", "zh": "在故事里，一位勇敢的反叛者救了村庄。", "g": 2, "cz": [["故事", 2], ["勇敢", 4], ["反叛者", 5], ["救了", 6], ["村庄", 8]]},
+  {"t": "The young rebels planted flowers on the wall to show their hope for peace.", "zh": "年轻的反叛者们在墙上种花，表达他们对和平的希望。", "g": 3, "cz": [["年轻", 1], ["反叛者们", 2], ["墙", 7], ["种花", 3], ["希望", 12]]}
+ ]},
+ {"word": "rebellion", "zh": "叛乱", "syllables": ["re", "bel", "li", "on"], "tones": [2, 1, 2, 3], "lv": 6, "pos": "n", "sents": [
+  {"t": "The animals started a rebellion.", "zh": "动物们发动了一场叛乱。", "g": 1, "cz": [["动物们", 1], ["发动了", 2], ["一场", 3], ["叛乱", 4]]},
+  {"t": "The story tells about a rebellion on the farm.", "zh": "这个故事讲了一场农场上的叛乱。", "g": 2, "cz": [["这个故事", 0], ["讲了", 2], ["农场", 7], ["叛乱", 5]]},
+  {"t": "Long ago, people began a rebellion because the king was too cruel.", "zh": "很久以前，因为国王太残暴，人们发动了叛乱。", "g": 3, "cz": [["很久以前", 0], ["因为", 6], ["国王", 8], ["太残暴", 10], ["人们", 2], ["发动了", 3], ["叛乱", 5]]}
+ ]}
+]

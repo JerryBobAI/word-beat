@@ -1,0 +1,1947 @@
+[
+ {
+  "word": "compile",
+  "zh": "编写；汇编",
+  "syllables": [
+   "com",
+   "pile"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Dad can compile a photo album.",
+    "zh": "爸爸能汇编一本相册。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "汇编",
+      2
+     ],
+     [
+      "相册",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher will compile a word list for us.",
+    "zh": "老师会为我们汇编一份单词表。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "汇编",
+      3
+     ],
+     [
+      "单词表",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My cousin spent all weekend trying to compile his stickers into one big book.",
+    "zh": "我表哥花了整个周末把他的贴纸汇编成一本大书。",
+    "g": 3,
+    "cz": [
+     [
+      "我表哥",
+      1
+     ],
+     [
+      "贴纸",
+      9
+     ],
+     [
+      "汇编",
+      7
+     ],
+     [
+      "大书",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "complaint",
+  "zh": "投诉；抱怨",
+  "syllables": [
+   "com",
+   "plaint"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She wrote a complaint letter.",
+    "zh": "她写了一封投诉信。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "投诉",
+      3
+     ],
+     [
+      "信",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The customer made a complaint about the cold food.",
+    "zh": "顾客就冰冷的食物提出了投诉。",
+    "g": 2,
+    "cz": [
+     [
+      "顾客",
+      1
+     ],
+     [
+      "冰冷的食物",
+      6
+     ],
+     [
+      "投诉",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our class sent a complaint about the broken swings in the playground.",
+    "zh": "我们班就操场上的坏秋千提出了投诉。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班",
+      1
+     ],
+     [
+      "操场",
+      11
+     ],
+     [
+      "秋千",
+      8
+     ],
+     [
+      "投诉",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "completely",
+  "zh": "完全地",
+  "syllables": [
+   "com",
+   "plete",
+   "ly"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The room was completely dark.",
+    "zh": "房间完全黑了。",
+    "g": 1,
+    "cz": [
+     [
+      "房间",
+      1
+     ],
+     [
+      "完全",
+      3
+     ],
+     [
+      "黑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The magic trick completely surprised everyone at the party.",
+    "zh": "魔术完全惊到了派对上的每一个人。",
+    "g": 2,
+    "cz": [
+     [
+      "魔术",
+      1
+     ],
+     [
+      "完全",
+      3
+     ],
+     [
+      "派对",
+      8
+     ],
+     [
+      "每一个人",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After the big storm, the little bird's nest was completely gone from the tree.",
+    "zh": "暴风雨过后，小鸟的窝完全从树上不见了。",
+    "g": 3,
+    "cz": [
+     [
+      "暴风雨",
+      3
+     ],
+     [
+      "窝",
+      7
+     ],
+     [
+      "完全",
+      9
+     ],
+     [
+      "树上",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "complicate",
+  "zh": "使复杂化",
+  "syllables": [
+   "com",
+   "pli",
+   "cate"
+  ],
+  "tones": [
+   2,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't complicate the simple game.",
+    "zh": "别把这个简单的游戏复杂化。",
+    "g": 1,
+    "cz": [
+     [
+      "别",
+      0
+     ],
+     [
+      "游戏",
+      4
+     ],
+     [
+      "复杂化",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Too many rules complicate this fun board game.",
+    "zh": "太多规则把这个有趣的棋盘游戏复杂化了。",
+    "g": 2,
+    "cz": [
+     [
+      "太多规则",
+      2
+     ],
+     [
+      "棋盘游戏",
+      6
+     ],
+     [
+      "复杂化",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Do not complicate the science project with steps that are too hard for kids.",
+    "zh": "别用对孩子来说太难的步骤把科学项目复杂化。",
+    "g": 3,
+    "cz": [
+     [
+      "别",
+      0
+     ],
+     [
+      "步骤",
+      8
+     ],
+     [
+      "科学项目",
+      5
+     ],
+     [
+      "复杂化",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "compose",
+  "zh": "创作；组成",
+  "syllables": [
+   "com",
+   "pose"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Grandpa can compose a little song.",
+    "zh": "爷爷能创作一首小歌。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "创作",
+      2
+     ],
+     [
+      "歌",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My sister likes to compose short poems after school.",
+    "zh": "我姐姐放学后喜欢创作短诗。",
+    "g": 2,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "放学后",
+      7
+     ],
+     [
+      "创作",
+      4
+     ],
+     [
+      "诗",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our music teacher will compose a happy song for us to sing together.",
+    "zh": "我们的音乐老师会创作一首歌让我们大家合唱。",
+    "g": 3,
+    "cz": [
+     [
+      "音乐老师",
+      2
+     ],
+     [
+      "创作",
+      4
+     ],
+     [
+      "歌",
+      7
+     ],
+     [
+      "合唱",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "compound",
+  "zh": "化合物",
+  "syllables": [
+   "com",
+   "pound"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Water is a simple compound.",
+    "zh": "水是一种简单的化合物。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "化合物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Salt is a compound made from two elements.",
+    "zh": "盐是一种由两种元素组成的化合物。",
+    "g": 2,
+    "cz": [
+     [
+      "盐",
+      0
+     ],
+     [
+      "元素",
+      7
+     ],
+     [
+      "化合物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In science class we learned that every compound is made of two elements.",
+    "zh": "科学课上我们学到每种化合物都是由元素组成的。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      1
+     ],
+     [
+      "化合物",
+      7
+     ],
+     [
+      "元素",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comprehensive",
+  "zh": "全面的",
+  "syllables": [
+   "com",
+   "pre",
+   "hen",
+   "sive"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This book gives a comprehensive guide.",
+    "zh": "这本书给出了全面的指南。",
+    "g": 1,
+    "cz": [
+     [
+      "这本书",
+      1
+     ],
+     [
+      "全面的",
+      4
+     ],
+     [
+      "指南",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The zoo has a comprehensive map for visitors.",
+    "zh": "动物园为游客准备了全面的地图。",
+    "g": 2,
+    "cz": [
+     [
+      "动物园",
+      1
+     ],
+     [
+      "游客",
+      7
+     ],
+     [
+      "全面的",
+      4
+     ],
+     [
+      "地图",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma made a comprehensive list of everything we need for our camping trip.",
+    "zh": "奶奶为我们的露营之旅列了一份全面的清单。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "露营",
+      11
+     ],
+     [
+      "全面的",
+      3
+     ],
+     [
+      "清单",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "compress",
+  "zh": "压缩",
+  "syllables": [
+   "com",
+   "press"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please compress the big file.",
+    "zh": "请压缩这个大文件。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "压缩",
+      1
+     ],
+     [
+      "文件",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "You can compress the video before sending it.",
+    "zh": "发送前你可以先压缩视频。",
+    "g": 2,
+    "cz": [
+     [
+      "发送",
+      6
+     ],
+     [
+      "压缩",
+      2
+     ],
+     [
+      "视频",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom showed me how to compress my photos so they take less phone space.",
+    "zh": "妈妈教我压缩照片，好让它们少占空间。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "压缩",
+      5
+     ],
+     [
+      "照片",
+      7
+     ],
+     [
+      "空间",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comprise",
+  "zh": "包含；构成",
+  "syllables": [
+   "com",
+   "prise"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The team comprises ten players.",
+    "zh": "这支队伍包括十名运动员。",
+    "g": 1,
+    "cz": [
+     [
+      "队伍",
+      1
+     ],
+     [
+      "包括",
+      2
+     ],
+     [
+      "运动员",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our class comprises thirty happy students this year.",
+    "zh": "我们班今年包括三十名快乐的学生。",
+    "g": 2,
+    "cz": [
+     [
+      "我们班",
+      1
+     ],
+     [
+      "包括",
+      2
+     ],
+     [
+      "学生",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The big park comprises a lake, two playgrounds and many green trees.",
+    "zh": "这个大公园包括一个湖、两个游乐场和许多绿树。",
+    "g": 3,
+    "cz": [
+     [
+      "公园",
+      2
+     ],
+     [
+      "包括",
+      3
+     ],
+     [
+      "湖",
+      5
+     ],
+     [
+      "树",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "compute",
+  "zh": "计算",
+  "syllables": [
+   "com",
+   "pute"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The robot can compute fast.",
+    "zh": "机器人能快速计算。",
+    "g": 1,
+    "cz": [
+     [
+      "机器人",
+      1
+     ],
+     [
+      "计算",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Please compute the total cost of these books.",
+    "zh": "请计算这些书的总费用。",
+    "g": 2,
+    "cz": [
+     [
+      "计算",
+      1
+     ],
+     [
+      "书",
+      7
+     ],
+     [
+      "总费用",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The little computer inside the toy can compute your score after every game round.",
+    "zh": "玩具里的小电脑能在每轮游戏后计算你的得分。",
+    "g": 3,
+    "cz": [
+     [
+      "玩具",
+      5
+     ],
+     [
+      "每轮",
+      11
+     ],
+     [
+      "计算",
+      7
+     ],
+     [
+      "得分",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "conceal",
+  "zh": "隐藏；隐瞒",
+  "syllables": [
+   "con",
+   "ceal"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Foxes conceal in tall grass.",
+    "zh": "狐狸隐藏在高高的草丛里。",
+    "g": 1,
+    "cz": [
+     [
+      "狐狸",
+      0
+     ],
+     [
+      "隐藏",
+      1
+     ],
+     [
+      "草丛",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The octopus can conceal itself among the rocks.",
+    "zh": "章鱼能把自己隐藏在岩石中间。",
+    "g": 2,
+    "cz": [
+     [
+      "章鱼",
+      1
+     ],
+     [
+      "隐藏",
+      3
+     ],
+     [
+      "岩石",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Leopards conceal themselves in tall grass so other animals cannot see them coming.",
+    "zh": "豹把自己隐藏在高草丛里，别的动物看不见它们过来。",
+    "g": 3,
+    "cz": [
+     [
+      "豹",
+      0
+     ],
+     [
+      "隐藏",
+      1
+     ],
+     [
+      "草丛",
+      5
+     ],
+     [
+      "动物",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "concentration",
+  "zh": "专注；浓度",
+  "syllables": [
+   "con",
+   "cen",
+   "tra",
+   "tion"
+  ],
+  "tones": [
+   2,
+   4,
+   5,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Good concentration helps you learn.",
+    "zh": "好的专注力帮助你学习。",
+    "g": 1,
+    "cz": [
+     [
+      "好的",
+      0
+     ],
+     [
+      "专注力",
+      1
+     ],
+     [
+      "学习",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Reading quietly improves your concentration every day.",
+    "zh": "每天安静阅读能提高你的专注力。",
+    "g": 2,
+    "cz": [
+     [
+      "每天",
+      5
+     ],
+     [
+      "阅读",
+      0
+     ],
+     [
+      "专注",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Playing chess for an hour needs deep concentration, so players rest between the games.",
+    "zh": "下一小时棋需要高度专注，所以棋手们在局间休息。",
+    "g": 3,
+    "cz": [
+     [
+      "下一小时棋",
+      1
+     ],
+     [
+      "专注",
+      7
+     ],
+     [
+      "棋手",
+      9
+     ],
+     [
+      "休息",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "concerning",
+  "zh": "关于",
+  "syllables": [
+   "con",
+   "cern",
+   "ing"
+  ],
+  "tones": [
+   2,
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "prep",
+  "sents": [
+   {
+    "t": "Ask the teacher concerning homework.",
+    "zh": "去问老师关于作业的事。",
+    "g": 1,
+    "cz": [
+     [
+      "问",
+      0
+     ],
+     [
+      "老师",
+      2
+     ],
+     [
+      "关于",
+      3
+     ],
+     [
+      "作业",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad gave me advice concerning my new bike.",
+    "zh": "爸爸给了我关于新自行车的建议。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "关于",
+      4
+     ],
+     [
+      "自行车",
+      7
+     ],
+     [
+      "建议",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The principal sent parents a letter concerning the school sports day next Friday.",
+    "zh": "校长给家长们发了一封关于下周五学校运动会的信。",
+    "g": 3,
+    "cz": [
+     [
+      "校长",
+      1
+     ],
+     [
+      "关于",
+      6
+     ],
+     [
+      "运动会",
+      10
+     ],
+     [
+      "信",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "condense",
+  "zh": "冷凝；浓缩",
+  "syllables": [
+   "con",
+   "dense"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Steam can condense into water.",
+    "zh": "水蒸气能冷凝成水。",
+    "g": 1,
+    "cz": [
+     [
+      "水蒸气",
+      0
+     ],
+     [
+      "冷凝",
+      2
+     ],
+     [
+      "水",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The cold glass makes steam condense into drops.",
+    "zh": "冷玻璃杯让水蒸气冷凝成一颗颗水珠。",
+    "g": 2,
+    "cz": [
+     [
+      "玻璃杯",
+      2
+     ],
+     [
+      "水蒸气",
+      4
+     ],
+     [
+      "冷凝",
+      5
+     ],
+     [
+      "水珠",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "When hot shower steam touches the cold mirror, it will condense into drops.",
+    "zh": "热腾腾的淋浴水蒸气碰到冷镜子，就会冷凝成水珠。",
+    "g": 3,
+    "cz": [
+     [
+      "淋浴",
+      2
+     ],
+     [
+      "水蒸气",
+      3
+     ],
+     [
+      "冷凝",
+      10
+     ],
+     [
+      "水珠",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "confess",
+  "zh": "坦白；承认",
+  "syllables": [
+   "con",
+   "fess"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "He will confess his mistake.",
+    "zh": "他会坦白自己的错误。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "坦白",
+      2
+     ],
+     [
+      "错误",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The boy confessed that he broke the vase.",
+    "zh": "男孩承认自己打碎了花瓶。",
+    "g": 2,
+    "cz": [
+     [
+      "男孩",
+      1
+     ],
+     [
+      "承认",
+      2
+     ],
+     [
+      "花瓶",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After thinking all night, she decided to confess about the lost library book.",
+    "zh": "想了一整夜之后，她决定坦白弄丢图书馆书的事。",
+    "g": 3,
+    "cz": [
+     [
+      "想了一整夜",
+      1
+     ],
+     [
+      "坦白",
+      7
+     ],
+     [
+      "图书馆",
+      11
+     ],
+     [
+      "书",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "confine",
+  "zh": "限制；监禁",
+  "syllables": [
+   "con",
+   "fine"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Confine your toys to this box.",
+    "zh": "把你的玩具限制在这个盒子里。",
+    "g": 1,
+    "cz": [
+     [
+      "玩具",
+      2
+     ],
+     [
+      "限制",
+      0
+     ],
+     [
+      "盒子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The zoo confines the monkeys to their island.",
+    "zh": "动物园把猴子限制在它们的小岛上。",
+    "g": 2,
+    "cz": [
+     [
+      "动物园",
+      1
+     ],
+     [
+      "猴子",
+      4
+     ],
+     [
+      "限制",
+      2
+     ],
+     [
+      "岛",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The sick puppy was confined to the clinic until it got much better.",
+    "zh": "生病的小狗被限制在诊所里，直到它好多了。",
+    "g": 3,
+    "cz": [
+     [
+      "生病的小狗",
+      2
+     ],
+     [
+      "限制",
+      4
+     ],
+     [
+      "诊所",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "confusion",
+  "zh": "混乱；困惑",
+  "syllables": [
+   "con",
+   "fu",
+   "sion"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The rules caused much confusion.",
+    "zh": "这些规则引起了混乱。",
+    "g": 1,
+    "cz": [
+     [
+      "规则",
+      1
+     ],
+     [
+      "混乱",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "There was great confusion when the two buses came.",
+    "zh": "两辆公交车同时进站，大家一片混乱。",
+    "g": 2,
+    "cz": [
+     [
+      "公交车",
+      7
+     ],
+     [
+      "混乱",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "To avoid confusion, our teacher wrote each team's color on a big white card.",
+    "zh": "为了避免混乱，我们老师把每队的颜色写在大白卡上。",
+    "g": 3,
+    "cz": [
+     [
+      "避免",
+      1
+     ],
+     [
+      "混乱",
+      2
+     ],
+     [
+      "老师",
+      4
+     ],
+     [
+      "颜色",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "congress",
+  "zh": "国会；代表大会",
+  "syllables": [
+   "con",
+   "gress"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Congress makes laws for the country.",
+    "zh": "国会为国家制定法律。",
+    "g": 1,
+    "cz": [
+     [
+      "国会",
+      0
+     ],
+     [
+      "国家",
+      5
+     ],
+     [
+      "法律",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The president spoke to congress about schools.",
+    "zh": "总统向国会谈到了学校的事。",
+    "g": 2,
+    "cz": [
+     [
+      "总统",
+      1
+     ],
+     [
+      "国会",
+      4
+     ],
+     [
+      "学校",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Every year, the students' congress chooses new helpers for the school library and playground.",
+    "zh": "每年，学生代表大会都会为学校图书馆和操场选出新的小助手。",
+    "g": 3,
+    "cz": [
+     [
+      "学生代表大会",
+      4
+     ],
+     [
+      "图书馆",
+      11
+     ],
+     [
+      "操场",
+      13
+     ],
+     [
+      "选出",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "conjunction",
+  "zh": "连词",
+  "syllables": [
+   "con",
+   "junc",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "And is a common little conjunction.",
+    "zh": "and 是一个常见的小连词。",
+    "g": 1,
+    "cz": [
+     [
+      "连词",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The conjunction 'but' joins two different ideas together.",
+    "zh": "连词 but 把两个不同的意思连接在一起。",
+    "g": 2,
+    "cz": [
+     [
+      "连词",
+      1
+     ],
+     [
+      "两个",
+      4
+     ],
+     [
+      "意思",
+      6
+     ],
+     [
+      "连接",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We must underline every conjunction and circle all the verbs in our story.",
+    "zh": "我们要给每个连词画下划线，并圈出故事里的所有动词。",
+    "g": 3,
+    "cz": [
+     [
+      "连词",
+      4
+     ],
+     [
+      "下划线",
+      2
+     ],
+     [
+      "圈出",
+      6
+     ],
+     [
+      "动词",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "conquer",
+  "zh": "征服；克服",
+  "syllables": [
+   "con",
+   "quer"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "You can conquer your fear.",
+    "zh": "你能克服自己的恐惧。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "克服",
+      2
+     ],
+     [
+      "恐惧",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The climbers hope to conquer the tall mountain.",
+    "zh": "登山者们希望征服那座高山。",
+    "g": 2,
+    "cz": [
+     [
+      "登山者",
+      1
+     ],
+     [
+      "征服",
+      4
+     ],
+     [
+      "高山",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Wei practiced every evening until he could conquer the hardest level of the game.",
+    "zh": "小伟每天晚上都练习，直到能征服游戏里最难的那一关。",
+    "g": 3,
+    "cz": [
+     [
+      "小伟",
+      1
+     ],
+     [
+      "征服",
+      7
+     ],
+     [
+      "游戏",
+      13
+     ],
+     [
+      "那一关",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "conquest",
+  "zh": "征服；占领",
+  "syllables": [
+   "con",
+   "quest"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The map shows his conquest.",
+    "zh": "地图展示了他的征服之旅。",
+    "g": 1,
+    "cz": [
+     [
+      "地图",
+      1
+     ],
+     [
+      "征服",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "People built a museum about the king's conquest.",
+    "zh": "人们建了一座博物馆，纪念国王的征服。",
+    "g": 2,
+    "cz": [
+     [
+      "人们",
+      0
+     ],
+     [
+      "博物馆",
+      3
+     ],
+     [
+      "征服",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In history class we drew a map of the Roman conquest of many lands.",
+    "zh": "历史课上我们画了一张罗马征服许多土地的地图。",
+    "g": 3,
+    "cz": [
+     [
+      "历史课",
+      1
+     ],
+     [
+      "征服",
+      10
+     ],
+     [
+      "地图",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "conscious",
+  "zh": "清醒的；有意识的",
+  "syllables": [
+   "con",
+   "scious"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The driver was still conscious.",
+    "zh": "那位司机还是清醒的。",
+    "g": 1,
+    "cz": [
+     [
+      "司机",
+      1
+     ],
+     [
+      "清醒",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma was conscious and smiling after the operation.",
+    "zh": "手术后奶奶是清醒的，还笑着。",
+    "g": 2,
+    "cz": [
+     [
+      "手术",
+      7
+     ],
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "清醒",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The player stayed conscious of the clock and passed the ball just in time.",
+    "zh": "球员一直留意着时间，在最后一刻把球传了出去。",
+    "g": 3,
+    "cz": [
+     [
+      "球员",
+      1
+     ],
+     [
+      "留意",
+      3
+     ],
+     [
+      "时间",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "consciousness",
+  "zh": "意识；知觉",
+  "syllables": [
+   "con",
+   "scious",
+   "ness"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He lost consciousness after the fall.",
+    "zh": "他摔倒后失去了知觉。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "摔倒",
+      2
+     ],
+     [
+      "知觉",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Cold water brought the swimmer back to consciousness.",
+    "zh": "冷水让游泳者恢复了知觉。",
+    "g": 2,
+    "cz": [
+     [
+      "冷水",
+      0
+     ],
+     [
+      "游泳者",
+      4
+     ],
+     [
+      "知觉",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The teacher showed us how to check a person's consciousness before calling for help.",
+    "zh": "老师教我们在呼救之前怎么检查一个人的意识。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "呼救",
+      13
+     ],
+     [
+      "检查",
+      6
+     ],
+     [
+      "意识",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "consent",
+  "zh": "同意；许可",
+  "syllables": [
+   "con",
+   "sent"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad gave his consent happily.",
+    "zh": "爸爸高兴地表示了同意。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "高兴地",
+      4
+     ],
+     [
+      "同意",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "You need a parent's consent to join the club.",
+    "zh": "你需要家长的同意才能加入俱乐部。",
+    "g": 2,
+    "cz": [
+     [
+      "家长",
+      3
+     ],
+     [
+      "同意",
+      4
+     ],
+     [
+      "俱乐部",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked our parents for consent before we could swim in the pool.",
+    "zh": "老师要先征得我们父母的同意，我们才能去游泳池游泳。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "父母",
+      4
+     ],
+     [
+      "同意",
+      6
+     ],
+     [
+      "游泳",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "consequently",
+  "zh": "因此",
+  "syllables": [
+   "con",
+   "se",
+   "quent",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "I practiced, and consequently I won.",
+    "zh": "我坚持练习，因此我赢了。",
+    "g": 1,
+    "cz": [
+     [
+      "练习",
+      1
+     ],
+     [
+      "因此",
+      3
+     ],
+     [
+      "赢了",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She studied hard and consequently passed the easy test.",
+    "zh": "她努力学习，因此轻松通过了考试。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "努力学习",
+      1
+     ],
+     [
+      "因此",
+      4
+     ],
+     [
+      "通过",
+      5
+     ],
+     [
+      "考试",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The seed got sunshine and water, and consequently it grew into a tall sunflower.",
+    "zh": "种子得到了阳光和水，因此长成了高高的向日葵。",
+    "g": 3,
+    "cz": [
+     [
+      "种子",
+      1
+     ],
+     [
+      "阳光",
+      3
+     ],
+     [
+      "水",
+      5
+     ],
+     [
+      "因此",
+      7
+     ],
+     [
+      "向日葵",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

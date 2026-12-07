@@ -1,0 +1,127 @@
+[
+ {"word": "revolutionary", "zh": "革命的", "syllables": ["rev", "o", "lu", "tion", "a", "ry"], "tones": [2, 3, 4, 1, 2, 3], "lv": 6, "pos": "adj", "sents": [
+  {"t": "The revolutionary idea changed history.", "zh": "这个革命性的想法改变了历史。", "g": 1, "cz": [["这个", 0], ["革命性的", 1], ["想法", 2], ["改变", 3], ["历史", 4]]},
+  {"t": "That revolutionary new phone is very popular.", "zh": "那款革命性的新手机非常受欢迎。", "g": 2, "cz": [["那款", 0], ["革命性的", 1], ["新手机", 2], ["非常", 5], ["受欢迎", 6]]},
+  {"t": "The scientist wrote a revolutionary paper about how plants make food from sunlight.", "zh": "这位科学家写了一篇革命性的论文，讲植物如何利用阳光制造养分。", "g": 3, "cz": [["这位科学家", 0], ["写了一篇", 2], ["革命性的论文", 4], ["植物", 8], ["阳光", 11], ["制造养分", 9]]}
+ ]},
+ {"word": "rhythm", "zh": "节奏", "syllables": ["rhy", "thm"], "tones": [2, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "Clap your hands to the rhythm.", "zh": "跟着节奏拍拍手。", "g": 1, "cz": [["跟着", 3], ["节奏", 5], ["拍拍手", 0]]},
+  {"t": "This song has a really fun rhythm.", "zh": "这首歌的节奏真有趣。", "g": 2, "cz": [["这首歌", 0], ["节奏", 6], ["真有趣", 5]]},
+  {"t": "Our music teacher says every good song needs a strong beat and rhythm.", "zh": "我们的音乐老师说，每首好歌都需要有力的节拍和节奏。", "g": 3, "cz": [["我们的音乐老师", 0], ["说", 3], ["每首好歌", 4], ["需要", 7], ["节拍", 10], ["节奏", 12]]}
+ ]},
+ {"word": "rib", "zh": "肋骨", "syllables": ["rib"], "tones": [2], "lv": 6, "pos": "n", "sents": [
+  {"t": "The doctor checked my sore rib.", "zh": "医生检查了我疼痛的肋骨。", "g": 1, "cz": [["医生", 1], ["检查了", 2], ["疼痛的", 4], ["肋骨", 5]]},
+  {"t": "He broke a rib when he fell.", "zh": "他摔倒时折断了一根肋骨。", "g": 2, "cz": [["他", 0], ["摔倒", 6], ["折断了", 1], ["一根肋骨", 3]]},
+  {"t": "The x-ray showed that my little brother did not break any rib at all.", "zh": "X光片显示，我弟弟一根肋骨都没断。", "g": 3, "cz": [["显示", 2], ["我弟弟", 4], ["一根肋骨", 11], ["都没断", 7]]}
+ ]},
+ {"word": "ribbon", "zh": "丝带", "syllables": ["rib", "bon"], "tones": [2, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "She tied a red ribbon.", "zh": "她系了一条红丝带。", "g": 1, "cz": [["她", 0], ["系了", 1], ["一条", 2], ["红丝带", 4]]},
+  {"t": "The gift box has a shiny gold ribbon.", "zh": "礼物盒上有一条闪亮的金色丝带。", "g": 2, "cz": [["礼物盒", 0], ["有", 3], ["一条", 4], ["闪亮的", 5], ["金色丝带", 7]]},
+  {"t": "Grandma put a pretty ribbon in my hair before we took a family photo.", "zh": "拍全家福之前，奶奶在我的头发上别了一条漂亮的丝带。", "g": 3, "cz": [["拍全家福", 10], ["之前", 8], ["奶奶", 0], ["我的头发", 6], ["别了", 1], ["一条", 11], ["漂亮的", 3], ["丝带", 4]]}
+ ]},
+ {"word": "rider", "zh": "骑手", "syllables": ["ri", "der"], "tones": [2, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "The rider wears a safe helmet.", "zh": "骑手戴着安全头盔。", "g": 1, "cz": [["骑手", 1], ["戴着", 2], ["安全头盔", 4]]},
+  {"t": "Every rider must stop at the red light.", "zh": "每个骑手都必须在红灯前停下。", "g": 2, "cz": [["每个", 0], ["骑手", 1], ["必须", 2], ["停下", 3]]},
+  {"t": "The young rider waved to us as she rode her horse around the field.", "zh": "年轻的骑手绕着场地骑马时，向我们挥手。", "g": 3, "cz": [["年轻的", 1], ["骑手", 2], ["骑马", 8], ["向我们", 5], ["挥手", 3]]}
+ ]},
+ {"word": "ridge", "zh": "山脊", "syllables": ["ridge"], "tones": [3], "lv": 6, "pos": "n", "sents": [
+  {"t": "We hiked along the mountain ridge.", "zh": "我们沿着山脊徒步。", "g": 1, "cz": [["我们", 0], ["沿着", 2], ["山脊", 5], ["徒步", 1]]},
+  {"t": "A narrow ridge runs between the two valleys.", "zh": "一条狭窄的山脊横跨两座山谷之间。", "g": 2, "cz": [["一条狭窄的", 1], ["山脊", 2], ["两座山谷", 6], ["之间", 4]]},
+  {"t": "From the ridge we could see the whole town and the blue sea.", "zh": "从山脊上我们可以看见整座小镇和蓝色的大海。", "g": 3, "cz": [["从", 0], ["山脊", 2], ["我们", 3], ["看见", 5], ["整座小镇", 8], ["蓝色的大海", 11]]}
+ ]},
+ {"word": "rifle", "zh": "步枪", "syllables": ["ri", "fle"], "tones": [2, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "The museum shows an old rifle.", "zh": "博物馆展出一只旧步枪。", "g": 1, "cz": [["博物馆", 0], ["展出", 2], ["旧步枪", 5]]},
+  {"t": "The soldier in the picture holds a rifle.", "zh": "画中的士兵拿着一支步枪。", "g": 2, "cz": [["画中", 4], ["士兵", 1], ["拿着", 5], ["步枪", 7]]},
+  {"t": "In history class we learned that soldiers long ago each carried a heavy rifle.", "zh": "历史课上我们了解到，很久以前的士兵每人都背着一把沉重的步枪。", "g": 3, "cz": [["历史课", 1], ["我们", 3], ["了解到", 4], ["士兵", 6], ["背着", 10], ["沉重的步枪", 13]]}
+ ]},
+ {"word": "rival", "zh": "对手", "syllables": ["ri", "val"], "tones": [2, 3], "lv": 6, "pos": "n", "sents": [
+  {"t": "My rival runs very fast too.", "zh": "我的对手也跑得很快。", "g": 1, "cz": [["我的", 0], ["对手", 1], ["跑得很快", 2]]},
+  {"t": "Our school team beat its old rival yesterday.", "zh": "我们校队昨天打败了老对手。", "g": 2, "cz": [["我们校队", 1], ["昨天", 7], ["打败了", 3], ["老对手", 6]]},
+  {"t": "Although Tom is his rival on the field, they are good friends.", "zh": "虽然汤姆在场上是他的对手，但他们还是好朋友。", "g": 3, "cz": [["汤姆", 1], ["场上", 6], ["对手", 4], ["好朋友", 10]]}
+ ]},
+ {"word": "roar", "zh": "吼声", "syllables": ["roar"], "tones": [3], "lv": 6, "pos": "n", "sents": [
+  {"t": "We heard the lion's roar.", "zh": "我们听到了狮子的吼声。", "g": 1, "cz": [["我们", 0], ["听到", 1], ["狮子", 3], ["吼声", 4]]},
+  {"t": "The roar of the train scared the little cat.", "zh": "火车的轰鸣声吓到了小猫。", "g": 2, "cz": [["火车", 4], ["轰鸣声", 1], ["吓到了", 5], ["小猫", 7]]},
+  {"t": "The crowd gave a loud roar when our class won the relay race.", "zh": "我们班赢得接力赛时，人群发出响亮的呐喊声。", "g": 3, "cz": [["我们班", 7], ["赢得", 9], ["接力赛", 10], ["人群", 1], ["发出", 2], ["响亮的", 4], ["呐喊声", 5]]}
+ ]},
+ {"word": "robber", "zh": "强盗", "syllables": ["rob", "ber"], "tones": [2, 3], "lv": 6, "pos": "n", "sents": [
+  {"t": "The robber ran down the street.", "zh": "强盗沿着街道跑了。", "g": 1, "cz": [["强盗", 1], ["沿着街道", 3], ["跑了", 2]]},
+  {"t": "A masked robber took the money from the shop.", "zh": "一个蒙面强盗拿走了店里的钱。", "g": 2, "cz": [["一个蒙面", 1], ["强盗", 2], ["拿走了", 3], ["钱", 5]]},
+  {"t": "In the story, a clever dog helps the police catch the robber at last.", "zh": "故事里，一只聪明的狗最终帮助警察抓住了强盗。", "g": 3, "cz": [["故事里", 2], ["一只聪明的狗", 4], ["警察", 8], ["抓住了", 9], ["强盗", 11]]}
+ ]},
+ {"word": "robbery", "zh": "抢劫案", "syllables": ["rob", "ber", "y"], "tones": [2, 4, 1], "lv": 6, "pos": "n", "sents": [
+  {"t": "The robbery happened late at night.", "zh": "抢劫案发生在深夜。", "g": 1, "cz": [["抢劫案", 1], ["发生", 2], ["深夜", 5]]},
+  {"t": "The police quickly arrived after the bank robbery.", "zh": "银行抢劫案发生后，警察很快赶到。", "g": 2, "cz": [["银行", 6], ["抢劫案", 7], ["发生后", 4], ["警察", 1], ["很快", 2], ["赶到", 3]]},
+  {"t": "Grandpa told us how the town was shocked by the big robbery last year.", "zh": "爷爷告诉我们，去年那起大抢劫案让全镇都很震惊。", "g": 3, "cz": [["爷爷", 0], ["告诉我们", 1], ["去年", 12], ["大抢劫案", 11], ["全镇", 5], ["震惊", 7]]}
+ ]},
+ {"word": "robe", "zh": "长袍", "syllables": ["robe"], "tones": [3], "lv": 6, "pos": "n", "sents": [
+  {"t": "The king wears a golden robe.", "zh": "国王穿着金色长袍。", "g": 1, "cz": [["国王", 1], ["穿着", 2], ["金色长袍", 5]]},
+  {"t": "Dad puts on his warm robe after a shower.", "zh": "爸爸洗完澡后穿上暖和的睡袍。", "g": 2, "cz": [["爸爸", 0], ["洗完澡后", 6], ["穿上", 1], ["暖和的", 4], ["睡袍", 5]]},
+  {"t": "The actor in the play changed into a long robe before walking on stage.", "zh": "演出前，演员换上了一件长袍才走上舞台。", "g": 3, "cz": [["演出前", 10], ["演员", 1], ["换上了", 5], ["一件长袍", 9], ["走上舞台", 12]]}
+ ]},
+ {"word": "rod", "zh": "杆子", "syllables": ["rod"], "tones": [2], "lv": 6, "pos": "n", "sents": [
+  {"t": "My fishing rod is very long.", "zh": "我的钓鱼竿很长。", "g": 1, "cz": [["我的", 0], ["钓鱼竿", 2], ["很长", 4]]},
+  {"t": "Grandpa holds the rod quietly by the river.", "zh": "爷爷在河边静静地握着钓竿。", "g": 2, "cz": [["爷爷", 0], ["河边", 6], ["静静地", 4], ["握着", 1], ["钓竿", 3]]},
+  {"t": "Dad bought a new fishing rod, so we can go fishing this weekend.", "zh": "爸爸买了一根新钓竿，所以这周末我们可以去钓鱼。", "g": 3, "cz": [["爸爸", 0], ["买了", 1], ["一根", 2], ["新钓竿", 5], ["这周末", 11], ["钓鱼", 10]]}
+ ]},
+ {"word": "roman", "zh": "古罗马的", "syllables": ["ro", "man"], "tones": [2, 3], "lv": 6, "pos": "adj", "sents": [
+  {"t": "We read a Roman story today.", "zh": "今天我们读罗马故事。", "g": 1, "cz": [["今天", 5], ["我们读", 1], ["罗马", 3], ["故事", 4]]},
+  {"t": "The Roman soldiers marched in long lines.", "zh": "罗马士兵排成长队行进。", "g": 2, "cz": [["罗马", 1], ["士兵", 2], ["排成", 3], ["长队", 5]]},
+  {"t": "In the museum we saw Roman coins that people used two thousand years ago.", "zh": "在博物馆里，我们看到了两千年前人们使用的罗马硬币。", "g": 3, "cz": [["博物馆", 2], ["我们看到", 3], ["两千年前", 10], ["人们", 8], ["使用", 9], ["罗马", 5], ["硬币", 6]]}
+ ]},
+ {"word": "romantic", "zh": "浪漫的", "syllables": ["ro", "man", "tic"], "tones": [2, 4, 1], "lv": 6, "pos": "adj", "sents": [
+  {"t": "The sunset looks very romantic.", "zh": "日落看起来很浪漫。", "g": 1, "cz": [["日落", 1], ["看起来", 2], ["浪漫", 4]]},
+  {"t": "Mom calls the old love song romantic.", "zh": "妈妈说那首老情歌很浪漫。", "g": 2, "cz": [["妈妈", 0], ["说", 1], ["那首", 2], ["老情歌", 4], ["浪漫", 6]]},
+  {"t": "Grandpa says the moonlight by the lake was so romantic that evening.", "zh": "爷爷说那天晚上湖边的月光真是太浪漫了。", "g": 3, "cz": [["爷爷", 0], ["说", 1], ["那天晚上", 10], ["湖边", 4], ["月光", 3], ["浪漫", 9]]}
+ ]},
+ {"word": "rotary", "zh": "旋转的", "syllables": ["ro", "ta", "ry"], "tones": [2, 4, 1], "lv": 6, "pos": "adj", "sents": [
+  {"t": "Grandpa has an old rotary phone.", "zh": "爷爷有一台旧旋转电话。", "g": 1, "cz": [["爷爷", 0], ["有", 1], ["旧", 3], ["旋转", 4], ["电话", 5]]},
+  {"t": "The rotary blade of the mower spins very fast.", "zh": "割草机的旋转刀片转得非常快。", "g": 2, "cz": [["割草机", 5], ["旋转刀片", 1], ["转得", 6], ["非常快", 8]]},
+  {"t": "The toy has a rotary part that turns round and round in the wind.", "zh": "这个玩具有一个旋转部件，风一吹就转个不停。", "g": 3, "cz": [["玩具", 1], ["有", 2], ["旋转", 4], ["部件", 5], ["风", 12], ["转个不停", 7]]}
+ ]},
+ {"word": "rotate", "zh": "旋转", "syllables": ["ro", "tate"], "tones": [2, 3], "lv": 6, "pos": "v", "sents": [
+  {"t": "The wheels rotate very quickly.", "zh": "轮子旋转得非常快。", "g": 1, "cz": [["轮子", 1], ["旋转", 2], ["非常快", 4]]},
+  {"t": "The earth rotates around the sun each year.", "zh": "地球每年绕着太阳旋转。", "g": 2, "cz": [["地球", 1], ["每年", 7], ["绕着太阳", 3], ["旋转", 2]]},
+  {"t": "The teacher showed us how the model plane rotates slowly in the air.", "zh": "老师给我们演示模型飞机如何在空中慢慢旋转。", "g": 3, "cz": [["老师", 1], ["给我们", 3], ["演示", 2], ["模型飞机", 7], ["空中", 11], ["慢慢", 9], ["旋转", 8]]}
+ ]},
+ {"word": "rotation", "zh": "旋转", "syllables": ["ro", "ta", "tion"], "tones": [2, 4, 1], "lv": 6, "pos": "n", "sents": [
+  {"t": "The fan makes a quick rotation.", "zh": "风扇快速地旋转。", "g": 1, "cz": [["风扇", 1], ["快速地", 4], ["旋转", 5]]},
+  {"t": "One full rotation of the earth takes one day.", "zh": "地球自转一圈需要一天。", "g": 2, "cz": [["地球", 5], ["自转", 2], ["一圈", 1], ["需要", 6], ["一天", 8]]},
+  {"t": "The science book says the rotation of the moon is very slow.", "zh": "科学书上说，月球的自转非常慢。", "g": 3, "cz": [["科学书", 1], ["说", 3], ["月球", 8], ["自转", 5], ["非常慢", 10]]}
+ ]},
+ {"word": "rotten", "zh": "腐烂的", "syllables": ["rot", "ten"], "tones": [2, 3], "lv": 6, "pos": "adj", "sents": [
+  {"t": "This apple smells really rotten.", "zh": "这个苹果闻起来已经腐烂了。", "g": 1, "cz": [["苹果", 1], ["闻起来", 2], ["腐烂", 4]]},
+  {"t": "Don't eat that banana; it is rotten.", "zh": "别吃那根香蕉，它腐烂了。", "g": 2, "cz": [["别吃", 1], ["那根", 2], ["香蕉", 3], ["它", 4], ["腐烂了", 6]]},
+  {"t": "We threw away the rotten vegetables because bad food can make us sick.", "zh": "我们把腐烂的蔬菜扔掉了，因为坏食物会让我们生病。", "g": 3, "cz": [["我们", 0], ["腐烂的蔬菜", 4], ["扔掉了", 2], ["坏食物", 7], ["让我们", 9], ["生病", 11]]}
+ ]},
+ {"word": "roughly", "zh": "大约", "syllables": ["rough", "ly"], "tones": [2, 3], "lv": 6, "pos": "adv", "sents": [
+  {"t": "The bag weighs roughly five kilos.", "zh": "这个包大约重五公斤。", "g": 1, "cz": [["这个包", 1], ["大约", 3], ["重", 2], ["五公斤", 5]]},
+  {"t": "There are roughly twenty books on the shelf.", "zh": "书架上大约有二十本书。", "g": 2, "cz": [["书架", 7], ["大约", 2], ["二十本书", 4]]},
+  {"t": "The bus ride takes roughly half an hour, so we leave home early.", "zh": "坐公交车大约要半小时，所以我们很早就出门。", "g": 3, "cz": [["坐公交车", 1], ["大约", 4], ["半小时", 5], ["很早", 11], ["出门", 10]]}
+ ]},
+ {"word": "rouse", "zh": "唤醒", "syllables": ["rouse"], "tones": [4], "lv": 6, "pos": "v", "sents": [
+  {"t": "Mother will rouse the sleepy baby.", "zh": "妈妈会唤醒瞌睡的宝宝。", "g": 1, "cz": [["妈妈", 0], ["唤醒", 2], ["瞌睡的", 4], ["宝宝", 5]]},
+  {"t": "Loud music roused the whole family at dawn.", "zh": "吵闹的音乐一大早就唤醒了全家人。", "g": 2, "cz": [["吵闹的音乐", 1], ["一大早", 6], ["唤醒了", 2], ["全家人", 5]]},
+  {"t": "The teacher clapped her hands to rouse the students falling asleep in class.", "zh": "老师拍手唤醒课堂上打瞌睡的学生。", "g": 3, "cz": [["老师", 1], ["拍手", 2], ["唤醒", 6], ["课堂", 11], ["打瞌睡", 9], ["学生", 8]]}
+ ]},
+ {"word": "route", "zh": "路线", "syllables": ["route"], "tones": [2], "lv": 6, "pos": "n", "sents": [
+  {"t": "This route goes to the zoo.", "zh": "这条路线通往动物园。", "g": 1, "cz": [["这条", 0], ["路线", 1], ["通往", 2], ["动物园", 5]]},
+  {"t": "The bus takes a different route on Sundays.", "zh": "周日公交车走一条不同的路线。", "g": 2, "cz": [["周日", 7], ["公交车", 1], ["走", 2], ["不同的", 4], ["路线", 5]]},
+  {"t": "Dad checked the map because the route to the campsite goes through a forest.", "zh": "爸爸查了地图，因为去营地的路线要穿过一片森林。", "g": 3, "cz": [["爸爸", 0], ["查了地图", 2], ["因为", 4], ["营地", 9], ["路线", 6], ["穿过", 11], ["森林", 13]]}
+ ]},
+ {"word": "rug", "zh": "小地毯", "syllables": ["rug"], "tones": [2], "lv": 6, "pos": "n", "sents": [
+  {"t": "The cat sleeps on the rug.", "zh": "猫睡在小地毯上。", "g": 1, "cz": [["猫", 1], ["睡", 2], ["小地毯", 5]]},
+  {"t": "Mom shakes the dusty rug outside every week.", "zh": "妈妈每周到外面拍打落灰的小地毯。", "g": 2, "cz": [["妈妈", 0], ["每周", 6], ["外面", 5], ["拍打", 1], ["落灰的", 3], ["小地毯", 4]]},
+  {"t": "After painting, Tom cleaned the bright red paint off the living room rug.", "zh": "画完画后，汤姆把客厅小地毯上的鲜红颜料擦掉了。", "g": 3, "cz": [["画完画后", 1], ["汤姆", 2], ["客厅", 10], ["小地毯", 12], ["颜料", 7], ["擦掉了", 3]]}
+ ]},
+ {"word": "rumour", "zh": "谣言", "syllables": ["ru", "mour"], "tones": [2, 1], "lv": 6, "pos": "n", "sents": [
+  {"t": "Don't believe a silly rumour.", "zh": "别相信愚蠢的谣言。", "g": 1, "cz": [["别相信", 1], ["愚蠢的", 3], ["谣言", 4]]},
+  {"t": "A strange rumour spread quickly around our school.", "zh": "一个奇怪的谣言在学校里很快传开。", "g": 2, "cz": [["一个奇怪的", 1], ["谣言", 2], ["学校", 7], ["很快", 4], ["传开", 3]]},
+  {"t": "The class monitor said the rumour about no homework was not true at all.", "zh": "班长说，关于明天没有作业的谣言完全不真实。", "g": 3, "cz": [["班长", 2], ["说", 3], ["作业", 8], ["谣言", 5], ["不真实", 11]]}
+ ]},
+ {"word": "rural", "zh": "乡村的", "syllables": ["ru", "ral"], "tones": [2, 4], "lv": 6, "pos": "adj", "sents": [
+  {"t": "Uncle lives in a rural area.", "zh": "叔叔住在乡村地区。", "g": 1, "cz": [["叔叔", 0], ["住在", 1], ["乡村", 4], ["地区", 5]]},
+  {"t": "The rural school has only thirty students.", "zh": "这所乡村学校只有三十名学生。", "g": 2, "cz": [["这所", 0], ["乡村", 1], ["学校", 2], ["只有", 3], ["三十名", 5], ["学生", 6]]},
+  {"t": "Grandma's rural home has a big yard where we grow corn every summer.", "zh": "奶奶的乡村家里有个大院，每年夏天我们都在那里种玉米。", "g": 3, "cz": [["奶奶的", 0], ["乡村", 1], ["家", 2], ["大院", 6], ["每年夏天", 11], ["种玉米", 9]]}
+ ]}
+]

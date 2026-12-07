@@ -1,0 +1,327 @@
+[
+ {
+  "word": "attribute",
+  "zh": "属性",
+  "syllables": ["at", "tri", "bute"],
+  "tones": [2, 4, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "My card has an attribute.", "zh": "我的卡片有一个属性。", "g": 1, "cz": [["我的", 0], ["卡片", 1], ["属性", 4]]},
+   {"t": "Every shape in this game has an attribute.", "zh": "这个游戏里的每个形状都有一个属性。", "g": 2, "cz": [["游戏", 4], ["形状", 1], ["属性", 7]]},
+   {"t": "Color is an attribute of every picture that we draw in class.", "zh": "颜色是我们画的每幅画的一种属性。", "g": 3, "cz": [["颜色", 0], ["是", 1], ["每幅画", 6], ["属性", 3]]}
+  ]
+ },
+ {
+  "word": "audio",
+  "zh": "音频",
+  "syllables": ["au", "di", "o"],
+  "tones": [4, 1, 2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "I like this audio.", "zh": "我喜欢这段音频。", "g": 1, "cz": [["我", 0], ["喜欢", 1], ["音频", 3]]},
+   {"t": "The audio in this cartoon is very funny.", "zh": "这部卡通的音频非常有趣。", "g": 2, "cz": [["卡通", 4], ["音频", 1], ["有趣", 7]]},
+   {"t": "Please turn up the audio so that grandma can hear the story clearly.", "zh": "请把音频调大，好让奶奶听清这个故事。", "g": 3, "cz": [["请", 0], ["音频", 4], ["调大", 1], ["奶奶", 7], ["听清", 9], ["故事", 11]]}
+  ]
+ },
+ {
+  "word": "aural",
+  "zh": "听觉的",
+  "syllables": ["au", "ral"],
+  "tones": [4, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Dogs have good aural skills.", "zh": "狗有很好的听觉。", "g": 1, "cz": [["狗", 0], ["很好的", 2], ["听觉", 3]]},
+   {"t": "The aural game asks us to listen and guess.", "zh": "这个听觉游戏让我们听声音猜答案。", "g": 2, "cz": [["听觉", 1], ["游戏", 2], ["听", 6], ["猜", 8]]},
+   {"t": "Our teacher uses aural tests where we close our eyes and name each sound.", "zh": "老师用听觉测试，我们闭上眼睛说出每种声音。", "g": 3, "cz": [["老师", 1], ["听觉", 3], ["闭上眼睛", 7], ["声音", 12]]}
+  ]
+ },
+ {
+  "word": "auto",
+  "zh": "汽车",
+  "syllables": ["au", "to"],
+  "tones": [4, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad drives a blue auto.", "zh": "爸爸开一辆蓝色汽车。", "g": 1, "cz": [["爸爸", 0], ["开", 1], ["蓝色", 3], ["汽车", 4]]},
+   {"t": "The new auto can drive itself on the road.", "zh": "这辆新汽车能在路上自己开。", "g": 2, "cz": [["新汽车", 2], ["路", 8], ["开", 4]]},
+   {"t": "Grandpa washes his old auto every Sunday morning to keep it clean and shiny.", "zh": "爷爷每个星期天早上都洗他的旧汽车，让它又干净又亮。", "g": 3, "cz": [["爷爷", 0], ["每个星期天早上", 6], ["洗", 1], ["旧汽车", 4], ["干净", 11]]}
+  ]
+ },
+ {
+  "word": "autobiography",
+  "zh": "自传",
+  "syllables": ["au", "to", "bi", "og", "raphy"],
+  "tones": [4, 1, 3, 2, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "I read an autobiography.", "zh": "我读了一本自传。", "g": 1, "cz": [["我", 0], ["读", 1], ["自传", 3]]},
+   {"t": "The star wrote an autobiography about her life.", "zh": "这位明星写了一本关于她生活的自传。", "g": 2, "cz": [["明星", 1], ["写", 2], ["生活", 6], ["自传", 4]]},
+   {"t": "My uncle wrote an autobiography about his years as a pilot in big mountains.", "zh": "我叔叔写了一本自传，讲他当飞行员跑大山的那几年。", "g": 3, "cz": [["叔叔", 1], ["写", 2], ["自传", 4], ["飞行员", 10]]}
+  ]
+ },
+ {
+  "word": "automatically",
+  "zh": "自动地",
+  "syllables": ["au", "to", "mat", "i", "cal", "ly"],
+  "tones": [4, 1, 1, 3, 1, 5],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "The door opens automatically.", "zh": "门自动打开。", "g": 1, "cz": [["门", 0], ["自动", 3], ["打开", 2]]},
+   {"t": "This app saves my pictures automatically every night.", "zh": "这个应用每晚自动保存我的照片。", "g": 2, "cz": [["应用", 1], ["自动", 5], ["保存", 2], ["照片", 4]]},
+   {"t": "When the movie ends, lights turn on automatically so nobody falls in the dark.", "zh": "电影结束时，灯自动亮起，这样没人在黑暗里摔倒。", "g": 3, "cz": [["电影", 2], ["灯", 4], ["自动", 7], ["黑暗", 13]]}
+  ]
+ },
+ {
+  "word": "automation",
+  "zh": "自动化",
+  "syllables": ["au", "to", "ma", "tion"],
+  "tones": [4, 1, 3, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Robots work by automation.", "zh": "机器人靠自动化工作。", "g": 1, "cz": [["机器人", 0], ["自动化", 3], ["工作", 1]]},
+   {"t": "The factory uses automation to make toys fast.", "zh": "工厂用自动化快速生产玩具。", "g": 2, "cz": [["工厂", 1], ["自动化", 3], ["玩具", 6]]},
+   {"t": "Automation helps the farm because machines can feed the animals before we wake up.", "zh": "自动化帮了农场，机器能在我们醒来前喂动物。", "g": 3, "cz": [["自动化", 0], ["农场", 3], ["机器", 5], ["醒来", 12], ["喂", 7], ["动物", 9]]}
+  ]
+ },
+ {
+  "word": "automobile",
+  "zh": "汽车",
+  "syllables": ["au", "to", "mo", "bile"],
+  "tones": [4, 1, 3, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The red automobile is new.", "zh": "那辆红色汽车是新的。", "g": 1, "cz": [["红色", 1], ["汽车", 2], ["新的", 4]]},
+   {"t": "Grandpa's old automobile still runs very well.", "zh": "爷爷的旧汽车还是跑得很好。", "g": 2, "cz": [["爷爷的", 0], ["旧", 1], ["汽车", 2], ["跑", 4], ["很好", 6]]},
+   {"t": "Many families buy an automobile so they can visit grandma in the countryside together.", "zh": "许多家庭买汽车，这样全家能一起去看望乡下的奶奶。", "g": 3, "cz": [["许多", 0], ["家庭", 1], ["买", 2], ["汽车", 4], ["看望", 8], ["乡下", 12], ["奶奶", 9]]}
+  ]
+ },
+ {
+  "word": "auxiliary",
+  "zh": "辅助的",
+  "syllables": ["aux", "il", "ia", "ry"],
+  "tones": [4, 3, 1, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "This is an auxiliary light.", "zh": "这是一盏辅助灯。", "g": 1, "cz": [["这是", 0], ["辅助", 3], ["灯", 4]]},
+   {"t": "The small fan is an auxiliary tool in summer.", "zh": "这个小风扇是夏天里的辅助工具。", "g": 2, "cz": [["小风扇", 1], ["辅助", 5], ["工具", 6]]},
+   {"t": "Our school has an auxiliary room where teachers keep books and maps for class.", "zh": "我们学校有个辅助房间，老师在那里放书和上课用的地图。", "g": 3, "cz": [["学校", 1], ["辅助", 4], ["房间", 5], ["老师", 7], ["书", 9], ["地图", 11]]}
+  ]
+ },
+ {
+  "word": "aviation",
+  "zh": "航空",
+  "syllables": ["a", "vi", "a", "tion"],
+  "tones": [1, 4, 1, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "My uncle loves aviation.", "zh": "我叔叔热爱航空。", "g": 1, "cz": [["叔叔", 1], ["热爱", 2], ["航空", 3]]},
+   {"t": "He works in aviation and flies big planes.", "zh": "他从事航空工作，开大飞机。", "g": 2, "cz": [["他", 0], ["航空", 3], ["开", 5], ["大飞机", 6]]},
+   {"t": "The aviation museum shows old planes, and kids can sit inside a real one.", "zh": "航空博物馆展出老飞机，孩子们还能坐进真飞机里。", "g": 3, "cz": [["航空", 1], ["博物馆", 2], ["老飞机", 5], ["坐", 9]]}
+  ]
+ },
+ {
+  "word": "await",
+  "zh": "等待",
+  "syllables": ["a", "wait"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "A big surprise awaits you.", "zh": "一个大惊喜在等着你。", "g": 1, "cz": [["大惊喜", 2], ["等着", 3], ["你", 4]]},
+   {"t": "Fun games and gifts await us at the party.", "zh": "派对上有好玩的游戏和礼物等着我们。", "g": 2, "cz": [["派对", 8], ["游戏", 1], ["礼物", 3], ["等着", 4]]},
+   {"t": "Exciting days await you at the new school, so pack your bag soon.", "zh": "精彩的日子在新学校等着你，快收拾好书包。", "g": 3, "cz": [["精彩", 0], ["日子", 1], ["新学校", 6], ["等着", 2], ["书包", 11]]}
+  ]
+ },
+ {
+  "word": "awfully",
+  "zh": "非常",
+  "syllables": ["aw", "ful", "ly"],
+  "tones": [4, 2, 5],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "It is awfully hot today.", "zh": "今天非常热。", "g": 1, "cz": [["今天", 4], ["非常", 2], ["热", 3]]},
+   {"t": "The line at the store is awfully long.", "zh": "商店排的队非常长。", "g": 2, "cz": [["商店", 4], ["队", 1], ["非常", 6], ["长", 7]]},
+   {"t": "My tooth hurt awfully last night, so mom took me to the dentist.", "zh": "昨晚我牙疼得厉害，妈妈带我去看牙医。", "g": 3, "cz": [["昨晚", 4], ["牙", 1], ["疼", 2], ["厉害", 3], ["妈妈", 7], ["牙医", 12]]}
+  ]
+ },
+ {
+  "word": "ax",
+  "zh": "斧头",
+  "syllables": ["ax"],
+  "tones": [3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad chops wood with an ax.", "zh": "爸爸用斧头砍柴。", "g": 1, "cz": [["爸爸", 0], ["斧头", 5], ["砍柴", 1]]},
+   {"t": "He uses a sharp ax to cut small trees.", "zh": "他用锋利的斧头砍小树。", "g": 2, "cz": [["锋利的", 3], ["斧头", 4], ["砍", 6], ["小树", 7]]},
+   {"t": "The woodcutter drops his ax into the river, and a kind fairy helps him.", "zh": "樵夫把斧头掉进了河里，好心的仙女帮了他。", "g": 3, "cz": [["樵夫", 1], ["斧头", 4], ["掉进", 2], ["河", 7], ["仙女", 11]]}
+  ]
+ },
+ {
+  "word": "axis",
+  "zh": "轴线",
+  "syllables": ["ax", "is"],
+  "tones": [4, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The Earth turns on an axis.", "zh": "地球绕着一根轴线转。", "g": 1, "cz": [["地球", 0], ["绕着", 2], ["轴线", 5], ["转", 2]]},
+   {"t": "The wheels spin around a metal axis.", "zh": "轮子绕金属轴转动。", "g": 2, "cz": [["轮子", 1], ["金属轴", 6], ["转动", 2]]},
+   {"t": "The teacher drew an axis on the board to show how numbers move.", "zh": "老师在黑板上画轴线，演示数字怎么移动。", "g": 3, "cz": [["老师", 1], ["黑板", 6], ["画", 2], ["轴线", 4], ["数字", 11]]}
+  ]
+ },
+ {
+  "word": "banner",
+  "zh": "横幅",
+  "syllables": ["ban", "ner"],
+  "tones": [1, 2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "A red banner hangs there.", "zh": "一条红色横幅挂在那里。", "g": 1, "cz": [["红色", 1], ["横幅", 2], ["挂", 3]]},
+   {"t": "Our class made a banner for sports day.", "zh": "我们班为运动会做了横幅。", "g": 2, "cz": [["班", 1], ["运动会", 6], ["做了", 2], ["横幅", 4]]},
+   {"t": "The winner carried a bright banner around the field while everyone cheered loudly.", "zh": "获胜者举着鲜艳的横幅绕场地跑，大家大声欢呼。", "g": 3, "cz": [["获胜者", 1], ["鲜艳", 4], ["横幅", 5], ["场地", 8], ["欢呼", 11]]}
+  ]
+ },
+ {
+  "word": "barely",
+  "zh": "几乎不",
+  "syllables": ["bare", "ly"],
+  "tones": [4, 5],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "I barely know that boy.", "zh": "我几乎不认识那个男孩。", "g": 1, "cz": [["几乎不", 1], ["认识", 2], ["男孩", 4]]},
+   {"t": "The old light is barely bright enough to read.", "zh": "这盏旧灯几乎不够亮，没法看书。", "g": 2, "cz": [["旧灯", 1], ["几乎不", 4], ["看书", 8]]},
+   {"t": "We barely finished the long race because our legs felt heavy at the end.", "zh": "我们勉强跑完这场长跑，因为最后腿沉重极了。", "g": 3, "cz": [["勉强", 1], ["跑完", 2], ["长跑", 4], ["最后", 13], ["沉重", 10]]}
+  ]
+ },
+ {
+  "word": "barn",
+  "zh": "谷仓",
+  "syllables": ["barn"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Cows sleep in the barn.", "zh": "奶牛睡在谷仓里。", "g": 1, "cz": [["奶牛", 0], ["睡", 1], ["谷仓", 4]]},
+   {"t": "The red barn on the farm is very old.", "zh": "农场上的红色谷仓非常旧。", "g": 2, "cz": [["农场", 5], ["红色", 1], ["谷仓", 2], ["旧", 8]]},
+   {"t": "We played hide and seek in the big barn until dad called us home.", "zh": "我们在大谷仓里玩捉迷藏，直到爸爸叫我们回家。", "g": 3, "cz": [["大谷仓", 8], ["捉迷藏", 4], ["爸爸", 10], ["叫", 11]]}
+  ]
+ },
+ {
+  "word": "barrel",
+  "zh": "桶",
+  "syllables": ["bar", "rel"],
+  "tones": [4, 2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Water fills the big barrel.", "zh": "水装满了大桶。", "g": 1, "cz": [["水", 0], ["装满", 1], ["大桶", 4]]},
+   {"t": "Rain drops drum on the wooden barrel outside.", "zh": "雨点敲着外面的木桶。", "g": 2, "cz": [["雨点", 0], ["敲", 2], ["外面", 7], ["木桶", 6]]},
+   {"t": "The farmer rolls a heavy barrel of apples to the market every autumn morning.", "zh": "农民每个秋天的早晨都把沉重的一桶苹果滚到市场。", "g": 3, "cz": [["农民", 1], ["秋天", 12], ["沉重的", 4], ["一桶", 5], ["苹果", 7], ["市场", 10]]}
+  ]
+ },
+ {
+  "word": "basically",
+  "zh": "基本上",
+  "syllables": ["ba", "si", "cal", "ly"],
+  "tones": [1, 4, 3, 5],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "Babies basically sleep all day.", "zh": "婴儿基本上整天睡觉。", "g": 1, "cz": [["婴儿", 0], ["基本上", 1], ["睡觉", 2]]},
+   {"t": "The two pictures are basically the same.", "zh": "这两幅画基本上一样。", "g": 2, "cz": [["两幅", 1], ["画", 2], ["基本上", 4], ["一样", 6]]},
+   {"t": "Practice every day and you can basically swim across the pool by summer.", "zh": "每天练习，到夏天你基本就能游过整个泳池了。", "g": 3, "cz": [["每天练习", 0], ["基本", 6], ["游过", 7], ["泳池", 10]]}
+  ]
+ },
+ {
+  "word": "beforehand",
+  "zh": "提前",
+  "syllables": ["be", "fore", "hand"],
+  "tones": [1, 4, 2],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "Please read the book beforehand.", "zh": "请提前读这本书。", "g": 1, "cz": [["提前", 4], ["读", 1], ["这本书", 3]]},
+   {"t": "Mom packs our bags beforehand for the long trip.", "zh": "旅行前妈妈提前收拾好我们的行李。", "g": 2, "cz": [["旅行", 8], ["妈妈", 0], ["提前", 4], ["收拾", 1], ["行李", 3]]},
+   {"t": "Think about what you need beforehand so you do not forget anything important.", "zh": "提前想想自己需要什么，就不会忘记重要的东西。", "g": 3, "cz": [["提前", 5], ["需要", 4], ["忘记", 10], ["重要的", 12]]}
+  ]
+ },
+ {
+  "word": "beggar",
+  "zh": "乞丐",
+  "syllables": ["beg", "gar"],
+  "tones": [4, 2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The old beggar smiled.", "zh": "老乞丐笑了。", "g": 1, "cz": [["老乞丐", 2], ["笑了", 3]]},
+   {"t": "The kind girl gives bread to the beggar.", "zh": "善良的女孩把面包给乞丐。", "g": 2, "cz": [["善良的", 1], ["女孩", 2], ["面包", 4], ["乞丐", 7]]},
+   {"t": "In an old story, a poor beggar finds a gold coin and shares it.", "zh": "在一个古老的故事里，穷乞丐捡到金币并把它分享出去。", "g": 3, "cz": [["故事", 3], ["穷", 5], ["乞丐", 6], ["金币", 10], ["分享", 12]]}
+  ]
+ },
+ {
+  "word": "beginner",
+  "zh": "初学者",
+  "syllables": ["be", "gin", "ner"],
+  "tones": [2, 1, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "She is a beginner swimmer.", "zh": "她是游泳初学者。", "g": 1, "cz": [["她", 0], ["游泳", 4], ["初学者", 3]]},
+   {"t": "This easy book is good for beginners.", "zh": "这本简单的书适合初学者。", "g": 2, "cz": [["简单的", 1], ["书", 2], ["适合", 4], ["初学者", 6]]},
+   {"t": "Every beginner makes small mistakes, but practice will make your drawing better each week.", "zh": "每个初学者都会犯小错误，但练习会让你的画每周进步。", "g": 3, "cz": [["初学者", 1], ["小错误", 4], ["练习", 6], ["画", 10]]}
+  ]
+ },
+ {
+  "word": "beloved",
+  "zh": "深爱的",
+  "syllables": ["be", "lov", "ed"],
+  "tones": [2, 1, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "My beloved dog runs fast.", "zh": "我深爱的狗跑得快。", "g": 1, "cz": [["深爱的", 1], ["狗", 2], ["跑得快", 3]]},
+   {"t": "Grandma tells stories to her beloved grandchildren.", "zh": "奶奶给她深爱的孙儿们讲故事。", "g": 2, "cz": [["奶奶", 0], ["深爱的", 5], ["孙儿们", 6], ["讲", 1]]},
+   {"t": "Our beloved old park will close, and everyone in town feels sad.", "zh": "我们深爱的旧公园要关闭了，镇上每个人都很难过。", "g": 3, "cz": [["深爱的", 1], ["旧公园", 3], ["关闭", 5], ["镇上", 9], ["难过", 11]]}
+  ]
+ },
+ {
+  "word": "berry",
+  "zh": "浆果",
+  "syllables": ["ber", "ry"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The bird eats a red berry.", "zh": "小鸟吃一颗红浆果。", "g": 1, "cz": [["小鸟", 1], ["吃", 2], ["红浆果", 5]]},
+   {"t": "Sweet berries grow on the bush in summer.", "zh": "夏天灌木上长出甜甜的浆果。", "g": 2, "cz": [["夏天", 7], ["灌木", 5], ["长", 2], ["浆果", 1]]},
+   {"t": "We picked berries by the river and made a sweet pie for our picnic.", "zh": "我们在河边摘浆果，为野餐做了甜甜的派。", "g": 3, "cz": [["河边", 5], ["摘", 1], ["浆果", 2], ["野餐", 13], ["派", 10]]}
+  ]
+ },
+ {
+  "word": "bible",
+  "zh": "圣经",
+  "syllables": ["bi", "ble"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandma reads the bible.", "zh": "奶奶读圣经。", "g": 1, "cz": [["奶奶", 0], ["读", 1], ["圣经", 3]]},
+   {"t": "This old bible sits on the wooden table.", "zh": "这本旧圣经放在木头桌子上。", "g": 2, "cz": [["旧", 1], ["圣经", 2], ["木头", 6], ["桌子", 7]]},
+   {"t": "In art class we drew pictures of stories from the bible that grandma reads.", "zh": "美术课上我们画了圣经故事的图画，是奶奶读的那本。", "g": 3, "cz": [["美术课", 1], ["画", 4], ["圣经", 10], ["故事", 7], ["奶奶", 12]]}
+  ]
+ }
+]

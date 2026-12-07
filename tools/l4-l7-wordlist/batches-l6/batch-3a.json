@@ -1,0 +1,1835 @@
+[
+ {
+  "word": "cloak",
+  "zh": "斗篷",
+  "syllables": [
+   "cloak"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cloak is red.",
+    "zh": "那件斗篷是红色的。",
+    "g": 1,
+    "cz": [
+     [
+      "斗篷",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "He wears a warm cloak in winter.",
+    "zh": "他冬天穿一件暖和的斗篷。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "斗篷",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The wizard put on his long cloak and walked into the dark forest.",
+    "zh": "巫师披上他的长斗篷，走进了黑暗的森林。",
+    "g": 3,
+    "cz": [
+     [
+      "巫师",
+      1
+     ],
+     [
+      "长斗篷",
+      6
+     ],
+     [
+      "走进",
+      8
+     ],
+     [
+      "黑暗的森林",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "closely",
+  "zh": "仔细地；紧密地",
+  "syllables": [
+   "close",
+   "ly"
+  ],
+  "tones": [
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Look closely at the picture.",
+    "zh": "仔细看这幅画。",
+    "g": 1,
+    "cz": [
+     [
+      "仔细",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The teacher watched the children closely all day.",
+    "zh": "老师整天密切地观察孩子们。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "密切地",
+      5
+     ],
+     [
+      "孩子们",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The police officer looked closely at the footprints near the garden gate.",
+    "zh": "警察仔细察看了花园门口附近的脚印。",
+    "g": 3,
+    "cz": [
+     [
+      "警察",
+      1
+     ],
+     [
+      "仔细",
+      4
+     ],
+     [
+      "脚印",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "clothe",
+  "zh": "穿衣；覆盖",
+  "syllables": [
+   "clothe"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Warm clothes keep us dry.",
+    "zh": "暖和的衣服让我们保持干爽。",
+    "g": 1,
+    "cz": [
+     [
+      "暖和的衣服",
+      1
+     ],
+     [
+      "保持干爽",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom clothes the baby in soft cotton.",
+    "zh": "妈妈给婴儿穿上柔软的棉衣。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "给婴儿穿上",
+      1
+     ],
+     [
+      "棉衣",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The charity clothes thousands of poor children every cold winter.",
+    "zh": "慈善机构每年冬天给数千名贫穷孩子穿衣。",
+    "g": 3,
+    "cz": [
+     [
+      "慈善机构",
+      1
+     ],
+     [
+      "冬天",
+      5
+     ],
+     [
+      "穿衣",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "coarse",
+  "zh": "粗糙的",
+  "syllables": [
+   "coarse"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This towel feels coarse.",
+    "zh": "这条毛巾摸起来很粗糙。",
+    "g": 1,
+    "cz": [
+     [
+      "毛巾",
+      1
+     ],
+     [
+      "粗糙",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "His coarse hands worked hard in the fields.",
+    "zh": "他那双粗糙的手在地里辛苦劳作。",
+    "g": 2,
+    "cz": [
+     [
+      "粗糙的",
+      1
+     ],
+     [
+      "手",
+      2
+     ],
+     [
+      "劳作",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma bought coarse salt for cooking because it was cheaper at the market.",
+    "zh": "奶奶买了粗盐用来做饭，因为它在市场上更便宜。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "粗盐",
+      2
+     ],
+     [
+      "做饭",
+      4
+     ],
+     [
+      "更便宜",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "code",
+  "zh": "代码；密码",
+  "syllables": [
+   "code"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I wrote a secret code.",
+    "zh": "我写了一个秘密代码。",
+    "g": 1,
+    "cz": [
+     [
+      "我写",
+      0
+     ],
+     [
+      "秘密代码",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She uses a secret code to talk with friends.",
+    "zh": "她用秘密代码和朋友交谈。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "秘密代码",
+      4
+     ],
+     [
+      "朋友",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The young programmer wrote clean code that made the game run faster.",
+    "zh": "这位年轻程序员写的简洁代码让游戏运行得更快。",
+    "g": 3,
+    "cz": [
+     [
+      "程序员",
+      2
+     ],
+     [
+      "代码",
+      5
+     ],
+     [
+      "游戏",
+      9
+     ],
+     [
+      "更快",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "coil",
+  "zh": "线圈；盘绕",
+  "syllables": [
+   "coil"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The snake coiled up.",
+    "zh": "蛇盘成一团。",
+    "g": 1,
+    "cz": [
+     [
+      "蛇",
+      1
+     ],
+     [
+      "盘成一团",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A coil of rope lay by the door.",
+    "zh": "门边放着一卷绳子。",
+    "g": 2,
+    "cz": [
+     [
+      "门边",
+      7
+     ],
+     [
+      "一卷绳子",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Dad coiled the garden hose neatly after washing the car outside.",
+    "zh": "爸爸洗完车后把花园水管整齐地盘卷起来。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "花园水管",
+      4
+     ],
+     [
+      "盘卷",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "collaborate",
+  "zh": "合作",
+  "syllables": [
+   "col",
+   "lab",
+   "o",
+   "rate"
+  ],
+  "tones": [
+   3,
+   4,
+   5,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We collaborate on science projects.",
+    "zh": "我们在科学项目上合作。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "科学项目",
+      3
+     ],
+     [
+      "合作",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Both classes collaborate to clean the park in spring.",
+    "zh": "两个班合作在春天打扫公园。",
+    "g": 2,
+    "cz": [
+     [
+      "两个班",
+      0
+     ],
+     [
+      "合作",
+      2
+     ],
+     [
+      "公园",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The students collaborate with a famous artist to paint a huge wall picture.",
+    "zh": "学生们和一位著名画家合作画一幅巨大的墙画。",
+    "g": 3,
+    "cz": [
+     [
+      "学生们",
+      1
+     ],
+     [
+      "画家",
+      6
+     ],
+     [
+      "合作",
+      2
+     ],
+     [
+      "墙画",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "collapse",
+  "zh": "倒塌；崩溃",
+  "syllables": [
+   "col",
+   "lapse"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The old tower collapsed.",
+    "zh": "那座古塔倒塌了。",
+    "g": 1,
+    "cz": [
+     [
+      "古塔",
+      2
+     ],
+     [
+      "倒塌",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The paper box collapsed under the heavy cat.",
+    "zh": "纸箱被肥猫压垮了。",
+    "g": 2,
+    "cz": [
+     [
+      "纸箱",
+      0
+     ],
+     [
+      "压垮",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The snow made the old barn collapse, and all the tools fell out.",
+    "zh": "雪把旧谷仓压塌了，工具全掉了出来。",
+    "g": 3,
+    "cz": [
+     [
+      "雪",
+      1
+     ],
+     [
+      "压塌",
+      6
+     ],
+     [
+      "工具",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "collective",
+  "zh": "集体的",
+  "syllables": [
+   "col",
+   "lec",
+   "tive"
+  ],
+  "tones": [
+   3,
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is our collective work.",
+    "zh": "这是我们的集体成果。",
+    "g": 1,
+    "cz": [
+     [
+      "我们的",
+      2
+     ],
+     [
+      "集体成果",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The team made a collective decision to try again.",
+    "zh": "全队共同决定再试一次。",
+    "g": 2,
+    "cz": [
+     [
+      "全队",
+      1
+     ],
+     [
+      "共同",
+      3
+     ],
+     [
+      "决定",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Cleaning the beach was a collective effort by the whole school last Friday.",
+    "zh": "上周五清理海滩是全校的集体行动。",
+    "g": 3,
+    "cz": [
+     [
+      "上周五",
+      11
+     ],
+     [
+      "清理海滩",
+      2
+     ],
+     [
+      "全校",
+      10
+     ],
+     [
+      "集体行动",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "colonel",
+  "zh": "上校",
+  "syllables": [
+   "col",
+   "o",
+   "nel"
+  ],
+  "tones": [
+   1,
+   5,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The colonel smiled proudly.",
+    "zh": "上校自豪地笑了。",
+    "g": 1,
+    "cz": [
+     [
+      "上校",
+      1
+     ],
+     [
+      "自豪地笑",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The young colonel led his soldiers across the river.",
+    "zh": "年轻的上校带领士兵们过河。",
+    "g": 2,
+    "cz": [
+     [
+      "上校",
+      2
+     ],
+     [
+      "带领",
+      3
+     ],
+     [
+      "士兵",
+      5
+     ],
+     [
+      "过河",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa was a colonel in the army and told us exciting stories.",
+    "zh": "爷爷曾是陆军上校，给我们讲过精彩的故事。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "陆军上校",
+      3
+     ],
+     [
+      "讲",
+      8
+     ],
+     [
+      "故事",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "colony",
+  "zh": "殖民地；群体",
+  "syllables": [
+   "col",
+   "o",
+   "ny"
+  ],
+  "tones": [
+   3,
+   5,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Ants live in a colony.",
+    "zh": "蚂蚁聚居在蚁群里。",
+    "g": 1,
+    "cz": [
+     [
+      "蚂蚁",
+      0
+     ],
+     [
+      "蚁群",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The ant colony works together to find food.",
+    "zh": "蚁群齐心协力寻找食物。",
+    "g": 2,
+    "cz": [
+     [
+      "蚁群",
+      2
+     ],
+     [
+      "食物",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "This island was once a colony of a faraway European country.",
+    "zh": "这座岛曾是遥远欧洲国家的殖民地。",
+    "g": 3,
+    "cz": [
+     [
+      "这座岛",
+      0
+     ],
+     [
+      "欧洲国家",
+      8
+     ],
+     [
+      "殖民地",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "column",
+  "zh": "柱子；列",
+  "syllables": [
+   "col",
+   "umn"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The white column is tall.",
+    "zh": "那根白柱子很高。",
+    "g": 1,
+    "cz": [
+     [
+      "白柱子",
+      2
+     ],
+     [
+      "高",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Add the numbers in each column carefully.",
+    "zh": "仔细地把每一列的数字加起来。",
+    "g": 2,
+    "cz": [
+     [
+      "仔细地",
+      6
+     ],
+     [
+      "列",
+      5
+     ],
+     [
+      "数字",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The ancient temple had tall stone columns that still stand today.",
+    "zh": "古庙有高大的石柱，至今依然矗立。",
+    "g": 3,
+    "cz": [
+     [
+      "古庙",
+      1
+     ],
+     [
+      "石柱",
+      6
+     ],
+     [
+      "矗立",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "combination",
+  "zh": "组合；结合",
+  "syllables": [
+   "com",
+   "bi",
+   "na",
+   "tion"
+  ],
+  "tones": [
+   3,
+   4,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "That color combination is nice.",
+    "zh": "那个颜色搭配很好看。",
+    "g": 1,
+    "cz": [
+     [
+      "颜色搭配",
+      2
+     ],
+     [
+      "好看",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Peanuts and rice make a tasty combination for lunch.",
+    "zh": "花生和米饭是美味的午餐搭配。",
+    "g": 2,
+    "cz": [
+     [
+      "花生",
+      0
+     ],
+     [
+      "米饭",
+      2
+     ],
+     [
+      "午餐",
+      7
+     ],
+     [
+      "搭配",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Hard work and a little luck are a powerful combination for success.",
+    "zh": "努力加一点运气是成功的强力组合。",
+    "g": 3,
+    "cz": [
+     [
+      "努力",
+      0
+     ],
+     [
+      "运气",
+      4
+     ],
+     [
+      "成功",
+      8
+     ],
+     [
+      "强力组合",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "commander",
+  "zh": "指挥官",
+  "syllables": [
+   "com",
+   "man",
+   "der"
+  ],
+  "tones": [
+   3,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The commander gave an order.",
+    "zh": "指挥官下达了命令。",
+    "g": 1,
+    "cz": [
+     [
+      "指挥官",
+      1
+     ],
+     [
+      "命令",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The fire commander told everyone to leave quickly.",
+    "zh": "消防指挥官叫大家赶快离开。",
+    "g": 2,
+    "cz": [
+     [
+      "消防指挥官",
+      2
+     ],
+     [
+      "大家",
+      4
+     ],
+     [
+      "离开",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The army commander visited our school and showed us his medals.",
+    "zh": "军队指挥官来我们学校参观，给我们看了他的勋章。",
+    "g": 3,
+    "cz": [
+     [
+      "指挥官",
+      2
+     ],
+     [
+      "我们学校",
+      5
+     ],
+     [
+      "勋章",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "commerce",
+  "zh": "贸易；商业",
+  "syllables": [
+   "com",
+   "merce"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The city grows with commerce.",
+    "zh": "这座城市随贸易发展。",
+    "g": 1,
+    "cz": [
+     [
+      "城市",
+      1
+     ],
+     [
+      "贸易",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Shops and markets bring busy commerce to the town.",
+    "zh": "商店和市场给小镇带来繁忙的商业。",
+    "g": 2,
+    "cz": [
+     [
+      "商店",
+      0
+     ],
+     [
+      "市场",
+      2
+     ],
+     [
+      "小镇",
+      7
+     ],
+     [
+      "商业",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, ships along this river carried most of the region's commerce.",
+    "zh": "很久以前，这条河上的船只承载着该地区的大部分贸易。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "这条河",
+      4
+     ],
+     [
+      "贸易",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "commercial",
+  "zh": "商业的；广告",
+  "syllables": [
+   "com",
+   "mer",
+   "cial"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is a commercial area.",
+    "zh": "这是一片商业区。",
+    "g": 1,
+    "cz": [
+     [
+      "这是",
+      0
+     ],
+     [
+      "商业区",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We watched a funny commercial before the cartoon started.",
+    "zh": "动画片开始前我们看了一个搞笑广告。",
+    "g": 2,
+    "cz": [
+     [
+      "动画片",
+      0
+     ],
+     [
+      "广告",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The company made a long commercial to sell its new toy cars.",
+    "zh": "这家公司制作了一支长广告来销售新款玩具车。",
+    "g": 3,
+    "cz": [
+     [
+      "公司",
+      2
+     ],
+     [
+      "长广告",
+      5
+     ],
+     [
+      "玩具车",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "commission",
+  "zh": "委员会；委托",
+  "syllables": [
+   "com",
+   "mis",
+   "sion"
+  ],
+  "tones": [
+   3,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The commission meets today.",
+    "zh": "委员会今天开会。",
+    "g": 1,
+    "cz": [
+     [
+      "委员会",
+      1
+     ],
+     [
+      "开会",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The art commission will choose the best painting.",
+    "zh": "艺术委员会将选出最好的画作。",
+    "g": 2,
+    "cz": [
+     [
+      "艺术委员会",
+      2
+     ],
+     [
+      "最好的",
+      5
+     ],
+     [
+      "画作",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The city commission plans new parks so children have places to play.",
+    "zh": "市委员会规划新公园，让孩子们有地方玩耍。",
+    "g": 3,
+    "cz": [
+     [
+      "市委员会",
+      2
+     ],
+     [
+      "规划",
+      3
+     ],
+     [
+      "公园",
+      5
+     ],
+     [
+      "玩耍",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "commonly",
+  "zh": "通常；普遍地",
+  "syllables": [
+   "com",
+   "mon",
+   "ly"
+  ],
+  "tones": [
+   3,
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Rice is commonly eaten here.",
+    "zh": "这里常吃米饭。",
+    "g": 1,
+    "cz": [
+     [
+      "常",
+      2
+     ],
+     [
+      "米饭",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This word is commonly used in daily English conversations.",
+    "zh": "这个词在日常英语对话中很常用。",
+    "g": 2,
+    "cz": [
+     [
+      "这个词",
+      0
+     ],
+     [
+      "英语",
+      7
+     ],
+     [
+      "常用",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Cold noodles are commonly sold at small shops during the hot summer.",
+    "zh": "在炎热的夏天，小商店里通常卖凉面。",
+    "g": 3,
+    "cz": [
+     [
+      "炎热的夏天",
+      8
+     ],
+     [
+      "商店",
+      7
+     ],
+     [
+      "通常卖",
+      3
+     ],
+     [
+      "凉面",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comparable",
+  "zh": "类似的；可比的",
+  "syllables": [
+   "com",
+   "pa",
+   "ra",
+   "ble"
+  ],
+  "tones": [
+   3,
+   4,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The two toys are comparable.",
+    "zh": "这两个玩具是类似的。",
+    "g": 1,
+    "cz": [
+     [
+      "玩具",
+      2
+     ],
+     [
+      "类似的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "His new bike is comparable to mine in size.",
+    "zh": "他的新自行车和我的在大小上类似。",
+    "g": 2,
+    "cz": [
+     [
+      "自行车",
+      2
+     ],
+     [
+      "大小",
+      8
+     ],
+     [
+      "类似",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Prices at this small shop are comparable to the big store near our school.",
+    "zh": "这家小店的物价和我们学校附近的大商店差不多。",
+    "g": 3,
+    "cz": [
+     [
+      "小店",
+      4
+     ],
+     [
+      "物价",
+      0
+     ],
+     [
+      "学校",
+      13
+     ],
+     [
+      "差不多",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comparative",
+  "zh": "比较的",
+  "syllables": [
+   "com",
+   "par",
+   "a",
+   "tive"
+  ],
+  "tones": [
+   3,
+   4,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Taller is a comparative form.",
+    "zh": "更高是比较级形式。",
+    "g": 1,
+    "cz": [
+     [
+      "更高",
+      0
+     ],
+     [
+      "比较级",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher explained comparative forms like taller and faster.",
+    "zh": "老师讲解了更高、更快这类比较级形式。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "讲解",
+      2
+     ],
+     [
+      "更高",
+      6
+     ],
+     [
+      "更快",
+      8
+     ],
+     [
+      "比较级",
+      3
+     ],
+     [
+      "形式",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In English class we learned how comparative adjectives compare two different things.",
+    "zh": "在英语课上我们学习了比较级形容词如何比较两个不同的事物。",
+    "g": 3,
+    "cz": [
+     [
+      "英语课",
+      1
+     ],
+     [
+      "学习",
+      4
+     ],
+     [
+      "比较级",
+      6
+     ],
+     [
+      "比较",
+      8
+     ],
+     [
+      "事物",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comparatively",
+  "zh": "相对地",
+  "syllables": [
+   "com",
+   "par",
+   "a",
+   "tive",
+   "ly"
+  ],
+  "tones": [
+   3,
+   4,
+   5,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Today is comparatively warm.",
+    "zh": "今天相对暖和。",
+    "g": 1,
+    "cz": [
+     [
+      "今天",
+      0
+     ],
+     [
+      "相对",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The panda house is comparatively quiet in the morning.",
+    "zh": "熊猫馆早上相对安静。",
+    "g": 2,
+    "cz": [
+     [
+      "熊猫馆",
+      1
+     ],
+     [
+      "相对",
+      4
+     ],
+     [
+      "安静",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The small village was comparatively safe when the storm passed through the valley.",
+    "zh": "风暴穿过山谷时，这个小村庄相对安全。",
+    "g": 3,
+    "cz": [
+     [
+      "风暴",
+      0
+     ],
+     [
+      "山谷",
+      4
+     ],
+     [
+      "小村庄",
+      6
+     ],
+     [
+      "相对安全",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comparison",
+  "zh": "比较；对比",
+  "syllables": [
+   "com",
+   "par",
+   "i",
+   "son"
+  ],
+  "tones": [
+   3,
+   4,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Let's make a comparison.",
+    "zh": "我们来做个比较。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "做个比较",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Please write a comparison of the two animals.",
+    "zh": "请对这两种动物做一个比较。",
+    "g": 2,
+    "cz": [
+     [
+      "两种动物",
+      6
+     ],
+     [
+      "比较",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In science class we made a comparison between plant cells and animal cells.",
+    "zh": "在科学课上我们比较了植物细胞和动物细胞。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      2
+     ],
+     [
+      "比较",
+      6
+     ],
+     [
+      "植物细胞",
+      8
+     ],
+     [
+      "动物细胞",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "compel",
+  "zh": "强迫；迫使",
+  "syllables": [
+   "com",
+   "pel"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Rules compel us to wait.",
+    "zh": "规则迫使我们等待。",
+    "g": 1,
+    "cz": [
+     [
+      "规则",
+      0
+     ],
+     [
+      "迫使",
+      1
+     ],
+     [
+      "等待",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Heavy rain compelled us to stay indoors all day.",
+    "zh": "大雨迫使我们整天待在室内。",
+    "g": 2,
+    "cz": [
+     [
+      "大雨",
+      0
+     ],
+     [
+      "迫使",
+      2
+     ],
+     [
+      "室内",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Laws compel factories to clean their smoke before it goes into the sky.",
+    "zh": "法律迫使工厂先净化烟雾再往外排。",
+    "g": 3,
+    "cz": [
+     [
+      "法律",
+      0
+     ],
+     [
+      "迫使",
+      1
+     ],
+     [
+      "工厂",
+      2
+     ],
+     [
+      "净化",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "competent",
+  "zh": "胜任的",
+  "syllables": [
+   "com",
+   "pe",
+   "tent"
+  ],
+  "tones": [
+   3,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She is a competent swimmer.",
+    "zh": "她是称职的游泳好手。",
+    "g": 1,
+    "cz": [
+     [
+      "称职的",
+      3
+     ],
+     [
+      "游泳好手",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our new coach is competent and plans fun games.",
+    "zh": "我们的新教练很胜任，会安排有趣的游戏。",
+    "g": 2,
+    "cz": [
+     [
+      "新教练",
+      2
+     ],
+     [
+      "胜任",
+      4
+     ],
+     [
+      "游戏",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "A competent pilot checks the plane carefully before every long flight.",
+    "zh": "称职的飞行员在每次长途飞行前都仔细检查飞机。",
+    "g": 3,
+    "cz": [
+     [
+      "称职的",
+      1
+     ],
+     [
+      "飞行员",
+      2
+     ],
+     [
+      "飞行",
+      10
+     ],
+     [
+      "检查",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "competitive",
+  "zh": "竞争的；好胜的",
+  "syllables": [
+   "com",
+   "pet",
+   "i",
+   "tive"
+  ],
+  "tones": [
+   3,
+   4,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Our class is very competitive.",
+    "zh": "我们班竞争意识很强。",
+    "g": 1,
+    "cz": [
+     [
+      "班",
+      1
+     ],
+     [
+      "竞争",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The two stores give competitive prices on school bags.",
+    "zh": "这两家店的书包价格很有竞争力。",
+    "g": 2,
+    "cz": [
+     [
+      "两家店",
+      2
+     ],
+     [
+      "书包",
+      7
+     ],
+     [
+      "价格",
+      5
+     ],
+     [
+      "竞争力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Swimming races are competitive, but the children still cheer for each other.",
+    "zh": "游泳比赛很有竞争性，但孩子们仍互相加油。",
+    "g": 3,
+    "cz": [
+     [
+      "游泳比赛",
+      1
+     ],
+     [
+      "竞争性",
+      3
+     ],
+     [
+      "孩子们",
+      6
+     ],
+     [
+      "加油",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

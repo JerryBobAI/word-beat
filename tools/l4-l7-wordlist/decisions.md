@@ -47,3 +47,31 @@
 - 修正：wordlist-l5.json 1804→1803；slice-6.txt 删该行（49 行）；batch-6a.json 删词条（24 词）
 - 连锁影响：slice-6 行数变奇后 merge 的固定对半切（ceil(49/2)=25）与产物（a=24+b=25）错位——batch-6b 交付后按新切分把词条在 6a/6b 间重新分流（前 25 行词=6a，其余=6b），merge 校验自然通过
 - 教训：差集词表落盘前先过一遍「同 csv 内其他常见词的错拼变体」检查；diff-1 启发式（去尾字母成词）信噪比太低不可用，直接对 csv 原文抽查 tag 罕见词
+### L7-013 attent 古体词保留（2026-12-08）
+- ecdict.csv 原生词条（"v. t. Attentive; heedful. / [古]注意的, 留意的"，cet6 标签），非 csv 错拼
+- 裁决：保留原形入表，zh「专心的」pos adj；不 patch 成 attentive（词表与考纲对齐优先，patch 无收益）
+### L6-013 reservior 换形 reservoir（2026-12-08）
+- ecdict.csv 双条目并存：reservior（错拼头词，cet4 tag，释义正常）+ reservoir（正确形）→ reservior 混进 L6 差集
+- 与 cance（无 tag 释义垃圾，直接删）不同：reservior 有正常释义，选换形不删词——词数 1535/slice 行数/22b 切分全不动
+- 操作：slice-22.txt 第 21 行 reservior|6→reservoir|6；batch-22a.json word/syllables(res-er-voir)/tones(2,1,4)/三句 token 同步换
+- L7 差集也含 reservoir：merge-l7 幂等去重会跳过，无害；届时 L7 slice 不改
+### L7-014 cigaret 删词（2026-12-08）
+- ecdict.csv 双条目：cigaret（cet6 ky tag）+ cigarette（gk cet4 tag）——正确形 cigarette 早期档已收进 words.json，cigaret 属重复错拼变体
+- 与 reservior 不同（reservoir 未在库 → 换形），cigarette 已在库 → 不能换形（会重复），照 cance 先例删词
+- 操作：slice-3.txt 删第 31 行（50→49 行，ceil(49/2)=25，a 半 1-25 不变，b 半变 26-49=24 词）；batch-3b.json 删词条（25→24）；3a/3b 复验 ALL GREEN
+- L7 总词数 1738→1737，半批总数 70 不变（批 3 = a25 + b24）
+
+### L6-014 systematical 删词（2026-12-08）
+
+- 现象：slice-27 原样含 systematical，batch-27a agent 照常收录后交主会话裁决
+- 词源：ecdict.csv 双条目并存——systematic（gk tag，「a. 有系统的」）与 systematical（「a. Of or pertaining to system」，无考纲 tag）
+- 裁决：正确形 systematic 已在游戏 words.json（gk 档）→ 换形会重复，照 cigaret 先例（L7-014）删词
+- 操作：slice-27 删 systematical 行（50→49 行，ceil(49/2)=25，a=25/b=24）；batch-27a 删该词条（24 词）
+- 连锁：新 a 半第 25 词 = 原 b 半首词 textile；27b 按原 b 半 25 词派发（textile→tragedy），交付后主会话把 textile 词条挪入 batch-27a（25 词），27b 剩 24 词对齐新 b 半——同 cance/slice-6 重分配先例
+
+### L7-015 equipe 保留（2026-12-08）
+
+- 现象：slice-9 原样含 equipe，batch-9b agent 照常收录后交主会话裁决
+- 词源：ecdict.csv 独立词条——`n. <法>运动队（或比赛队）及其装备`，cet6 tag，词形变化 d:equiped
+- 裁决：不是错拼变体（是词典正式收录的法语借词，同 encore/ballet 类），带 cet6 考纲 tag，不在游戏 words.json 无重复冲突——按 attent 先例保留，D2「严格按考纲定档」原样收录
+- 操作：无改动，batch-9b 25 词维持原样

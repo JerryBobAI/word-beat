@@ -1,0 +1,327 @@
+[
+ {
+  "word": "interpretation",
+  "zh": "解释；口译",
+  "syllables": ["in", "ter", "pre", "ta", "tion"],
+  "tones": [5, 5, 5, 3, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "My interpretation is different from yours.", "zh": "我的解释和你的不同。", "g": 1, "cz": [["我的", 0], ["解释", 1], ["不同", 5]]},
+   {"t": "Her interpretation of the song surprised the teacher.", "zh": "她对这首歌的解释让老师很惊讶。", "g": 2, "cz": [["她", 0], ["这首歌", 4], ["解释", 1], ["老师", 7]]},
+   {"t": "Our teacher asked us to write our interpretation of the poem in class.", "zh": "老师让我们在课堂上写下自己对这首诗的解释。", "g": 3, "cz": [["老师", 1], ["让我们", 3], ["在课堂上", 12], ["写下", 5], ["这首诗", 10], ["解释", 7]]}
+  ]
+ },
+ {
+  "word": "interruption",
+  "zh": "打断；中断",
+  "syllables": ["in", "ter", "ru", "ption"],
+  "tones": [5, 5, 3, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The interruption made him stop talking.", "zh": "这次打断让他不再说话了。", "g": 1, "cz": [["这次", 0], ["打断", 1], ["说话", 5]]},
+   {"t": "The phone call caused an interruption during dinner.", "zh": "晚饭时，一个电话造成了中断。", "g": 2, "cz": [["晚饭时", 6], ["一个电话", 2], ["中断", 5]]},
+   {"t": "Mom said that any interruption during her meeting would make her lose her place.", "zh": "妈妈说开会时任何打断都会让她忘记讲到哪里。", "g": 3, "cz": [["妈妈", 0], ["开会", 7], ["打断", 4], ["忘记", 10]]}
+  ]
+ },
+ {
+  "word": "intimate",
+  "zh": "亲密的",
+  "syllables": ["in", "ti", "mate"],
+  "tones": [3, 5, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "They are intimate friends.", "zh": "他们是亲密的朋友。", "g": 1, "cz": [["他们", 0], ["亲密的", 2], ["朋友", 3]]},
+   {"t": "She shares her secrets with intimate friends.", "zh": "她只和亲密的朋友分享秘密。", "g": 2, "cz": [["她", 0], ["亲密的", 5], ["朋友", 6], ["分享", 1], ["秘密", 3]]},
+   {"t": "Grandma said an intimate friend is someone you can really trust.", "zh": "奶奶说亲密的朋友就是你能真正信任的人。", "g": 3, "cz": [["奶奶", 0], ["亲密的", 3], ["朋友", 4], ["信任", 9]]}
+  ]
+ },
+ {
+  "word": "intimidate",
+  "zh": "吓唬；恐吓",
+  "syllables": ["in", "ti", "mi", "date"],
+  "tones": [5, 3, 5, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Don't intimidate your little sister.", "zh": "不要吓唬你的妹妹。", "g": 1, "cz": [["不要", 0], ["吓唬", 1], ["妹妹", 4]]},
+   {"t": "The big dog tried to intimidate the little cat.", "zh": "那只大狗试图吓唬小猫。", "g": 2, "cz": [["大狗", 2], ["试图", 3], ["吓唬", 5], ["小猫", 8]]},
+   {"t": "The older student used a loud voice to intimidate the younger children.", "zh": "那个高年级学生用很大的声音吓唬低年级的孩子们。", "g": 3, "cz": [["高年级学生", 2], ["声音", 5], ["吓唬", 8], ["孩子们", 10]]}
+  ]
+ },
+ {
+  "word": "invade",
+  "zh": "侵略；侵入",
+  "syllables": ["in", "vade"],
+  "tones": [5, 3],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Germs can invade your body.", "zh": "细菌会侵入你的身体。", "g": 1, "cz": [["细菌", 0], ["侵入", 2], ["身体", 4]]},
+   {"t": "Ants often invade our kitchen for sugar.", "zh": "蚂蚁经常侵入我们的厨房找糖。", "g": 2, "cz": [["蚂蚁", 0], ["侵入", 2], ["厨房", 4], ["糖", 6]]},
+   {"t": "In history class, we learned that enemies often tried to invade the old castle.", "zh": "在历史课上，我们学到敌人常常试图侵入那座古城堡。", "g": 3, "cz": [["历史课", 1], ["敌人", 6], ["常常", 7], ["试图", 8], ["侵入", 10], ["古城堡", 12]]}
+  ]
+ },
+ {
+  "word": "invasion",
+  "zh": "入侵；侵略",
+  "syllables": ["in", "va", "sion"],
+  "tones": [5, 3, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "My game is about alien invasion.", "zh": "我的游戏是关于外星人入侵的。", "g": 1, "cz": [["游戏", 1], ["外星人", 4], ["入侵", 5]]},
+   {"t": "The ants' invasion of the picnic surprised everyone.", "zh": "蚂蚁对野餐的入侵让大家都吃了一惊。", "g": 2, "cz": [["蚂蚁", 0], ["野餐", 5], ["入侵", 2], ["吃了一惊", 7]]},
+   {"t": "The story tells how mice planned an invasion of the kitchen to find cheese.", "zh": "故事讲了老鼠们如何计划入侵厨房去找奶酪。", "g": 3, "cz": [["故事", 1], ["老鼠", 4], ["计划", 6], ["入侵", 7], ["厨房", 10], ["奶酪", 12]]}
+  ]
+ },
+ {
+  "word": "inverse",
+  "zh": "相反；反面",
+  "syllables": ["in", "verse"],
+  "tones": [5, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The inverse of fast is slow.", "zh": "快的反面是慢。", "g": 1, "cz": [["快的", 0], ["反面", 1], ["慢", 4]]},
+   {"t": "The inverse of addition is subtraction in math.", "zh": "数学里加法的反面是减法。", "g": 2, "cz": [["数学里", 6], ["加法", 3], ["反面", 1], ["减法", 5]]},
+   {"t": "The teacher showed us that the inverse of doubling a number is halving it.", "zh": "老师告诉我们，把一个数翻倍的反面是把它减半。", "g": 3, "cz": [["老师", 1], ["翻倍", 8], ["反面", 6], ["减半", 12]]}
+  ]
+ },
+ {
+  "word": "investigate",
+  "zh": "调查；研究",
+  "syllables": ["in", "ves", "ti", "gate"],
+  "tones": [5, 3, 5, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Let us investigate the empty nest.", "zh": "让我们调查那个空鸟巢。", "g": 1, "cz": [["让我们", 0], ["调查", 2], ["空鸟巢", 4]]},
+   {"t": "The detective will investigate the missing cookie case.", "zh": "侦探要调查饼干失踪案。", "g": 2, "cz": [["侦探", 1], ["调查", 3], ["饼干失踪案", 6]]},
+   {"t": "Scientists investigate why some leaves turn red in autumn while others stay green.", "zh": "科学家调查为什么秋天有些叶子变红而有些还是绿色。", "g": 3, "cz": [["科学家", 0], ["调查", 1], ["秋天", 8], ["叶子", 4], ["变红", 6], ["绿色", 12]]}
+  ]
+ },
+ {
+  "word": "investigation",
+  "zh": "调查",
+  "syllables": ["in", "ves", "ti", "ga", "tion"],
+  "tones": [5, 5, 5, 3, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The investigation of the nest begins.", "zh": "对鸟巢的调查开始了。", "g": 1, "cz": [["鸟巢", 4], ["调查", 1], ["开始了", 5]]},
+   {"t": "The police started an investigation about the lost dog.", "zh": "警察开始了关于走丢小狗的调查。", "g": 2, "cz": [["警察", 1], ["走丢小狗", 8], ["调查", 4]]},
+   {"t": "After a long investigation, the scientists found out why the river became dirty.", "zh": "经过长时间调查，科学家们终于弄清了这条河变脏的原因。", "g": 3, "cz": [["长时间", 1], ["调查", 3], ["科学家们", 5], ["弄清", 6], ["变脏", 12]]}
+  ]
+ },
+ {
+  "word": "investment",
+  "zh": "投资",
+  "syllables": ["in", "vest", "ment"],
+  "tones": [5, 3, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Buying books is a good investment.", "zh": "买书是很好的投资。", "g": 1, "cz": [["买书", 0], ["投资", 5]]},
+   {"t": "Dad said planting trees is a smart investment.", "zh": "爸爸说种树是聪明的投资。", "g": 2, "cz": [["爸爸", 0], ["种树", 2], ["聪明的", 6], ["投资", 7]]},
+   {"t": "Grandpa believes that money spent on education is the best investment for a family.", "zh": "爷爷相信花在教育上的钱是家庭最好的投资。", "g": 3, "cz": [["爷爷", 0], ["教育", 6], ["钱", 3], ["最好的投资", 10]]}
+  ]
+ },
+ {
+  "word": "invisible",
+  "zh": "看不见的",
+  "syllables": ["in", "vi", "sible"],
+  "tones": [5, 3, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The wind is invisible but strong.", "zh": "风看不见但很强。", "g": 1, "cz": [["风", 0], ["看不见", 3], ["很强", 4]]},
+   {"t": "The ink made the words invisible under the light.", "zh": "那种墨水让字在灯下看不见。", "g": 2, "cz": [["墨水", 1], ["字", 3], ["灯", 8], ["看不见", 5]]},
+   {"t": "The magician wore a cloak that made him look invisible to everyone.", "zh": "魔术师披上斗篷，让所有的人都看不见他。", "g": 3, "cz": [["魔术师", 1], ["斗篷", 4], ["看不见", 9], ["他", 7]]}
+  ]
+ },
+ {
+  "word": "inward",
+  "zh": "向内的",
+  "syllables": ["in", "ward"],
+  "tones": [3, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "He took a deep inward breath.", "zh": "他向内做了深呼吸。", "g": 1, "cz": [["他", 0], ["向内", 4], ["深呼吸", 5]]},
+   {"t": "The door opens inward, so please step back.", "zh": "门向内开，请往后站。", "g": 2, "cz": [["门", 1], ["向内", 3], ["往后站", 6]]},
+   {"t": "The doctor asked her to feel the inward movement of her chest while breathing.", "zh": "医生让她呼吸时感觉胸膛向内的运动。", "g": 3, "cz": [["医生", 1], ["呼吸", 12], ["胸膛", 11], ["向内", 7], ["运动", 8]]}
+  ]
+ },
+ {
+  "word": "irregular",
+  "zh": "不规则的",
+  "syllables": ["ir", "re", "gu", "lar"],
+  "tones": [5, 3, 5, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The pattern looks irregular here.", "zh": "这个图案看起来不规则。", "g": 1, "cz": [["图案", 1], ["看起来", 2], ["不规则", 3]]},
+   {"t": "These verbs are irregular, so we must remember them.", "zh": "这些动词不规则，所以我们必须记住它们。", "g": 2, "cz": [["动词", 1], ["不规则", 3], ["记住", 7]]},
+   {"t": "Teacher said some English verbs are irregular and do not follow the usual rules.", "zh": "老师说有些英语动词不规则，不遵循通常的规则。", "g": 3, "cz": [["老师", 0], ["英语", 3], ["动词", 4], ["不规则", 6], ["规则", 13]]}
+  ]
+ },
+ {
+  "word": "isolate",
+  "zh": "隔离；孤立",
+  "syllables": ["i", "so", "late"],
+  "tones": [1, 5, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Please isolate the sick cat.", "zh": "请隔离那只生病的猫。", "g": 1, "cz": [["请", 0], ["隔离", 1], ["猫", 4]]},
+   {"t": "The vet will isolate the sick bird from others.", "zh": "兽医会把那只生病的鸟隔离开。", "g": 2, "cz": [["兽医", 1], ["生病的鸟", 6], ["隔离", 3]]},
+   {"t": "When one student got the flu, the school had to isolate him at home.", "zh": "一名学生得了流感，学校只好让他隔离在家。", "g": 3, "cz": [["学生", 2], ["流感", 5], ["学校", 7], ["隔离", 10], ["在家", 13]]}
+  ]
+ },
+ {
+  "word": "item",
+  "zh": "物品；项目",
+  "syllables": ["i", "tem"],
+  "tones": [1, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "This item is on sale.", "zh": "这件物品正在打折。", "g": 1, "cz": [["物品", 1], ["打折", 4]]},
+   {"t": "Each item in the store has a price tag.", "zh": "商店里的每件物品都有价格标签。", "g": 2, "cz": [["商店", 2], ["物品", 1], ["价格标签", 7]]},
+   {"t": "Mom asked me to check every item on the list before leaving the market.", "zh": "妈妈让我在离开市场前核对清单上的每一件物品。", "g": 3, "cz": [["妈妈", 0], ["离开市场前", 11], ["核对", 4], ["物品", 6]]}
+  ]
+ },
+ {
+  "word": "jail",
+  "zh": "监狱",
+  "syllables": ["jail"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The thief went to jail.", "zh": "小偷进了监狱。", "g": 1, "cz": [["小偷", 1], ["进了", 2], ["监狱", 4]]},
+   {"t": "The police took the bad man to jail.", "zh": "警察把那个坏人送进了监狱。", "g": 2, "cz": [["警察", 1], ["坏人", 4], ["送进", 2], ["监狱", 7]]},
+   {"t": "In the story, the kind king did not send the old man to jail.", "zh": "故事里，善良的国王没有把老人送进监狱。", "g": 3, "cz": [["故事里", 2], ["国王", 5], ["老人", 10], ["送进", 8], ["监狱", 13]]}
+  ]
+ },
+ {
+  "word": "jewish",
+  "zh": "犹太人的",
+  "syllables": ["jew", "ish"],
+  "tones": [3, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "We learned about Jewish New Year.", "zh": "我们了解了犹太人的新年。", "g": 1, "cz": [["我们", 0], ["犹太人的", 3], ["新年", 4]]},
+   {"t": "My friend's family follows Jewish food traditions.", "zh": "我朋友的家庭遵守犹太人的饮食传统。", "g": 2, "cz": [["朋友", 1], ["家庭", 2], ["犹太人的", 4], ["饮食传统", 5]]},
+   {"t": "Our class visited a museum and learned how Jewish people lived long ago.", "zh": "我们班参观了一家博物馆，了解犹太人很久以前怎么生活。", "g": 3, "cz": [["我们班", 0], ["博物馆", 4], ["犹太人", 8], ["生活", 10]]}
+  ]
+ },
+ {
+  "word": "joint",
+  "zh": "关节；联合的",
+  "syllables": ["joint"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "My knee joint hurts today.", "zh": "我的膝关节今天疼。", "g": 1, "cz": [["膝关节", 2], ["今天", 4], ["疼", 3]]},
+   {"t": "The doctor checked the joint in my finger.", "zh": "医生检查了我手指的关节。", "g": 2, "cz": [["医生", 1], ["检查了", 2], ["手指的", 7], ["关节", 4]]},
+   {"t": "Grandma says the joints in her hands ache when the weather turns cold.", "zh": "奶奶说天气变冷时她手上的关节会疼。", "g": 3, "cz": [["奶奶", 0], ["天气", 10], ["变冷", 12], ["手上", 6], ["关节", 3], ["疼", 7]]}
+  ]
+ },
+ {
+  "word": "jolly",
+  "zh": "快活的",
+  "syllables": ["jol", "ly"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Our jolly teacher loves jokes.", "zh": "我们快活的老师爱开玩笑。", "g": 1, "cz": [["快活的", 1], ["老师", 2], ["开玩笑", 3]]},
+   {"t": "The jolly old man greeted everyone with a smile.", "zh": "那位乐呵呵的老人笑着跟每个人打招呼。", "g": 2, "cz": [["乐呵呵的", 1], ["老人", 3], ["打招呼", 4]]},
+   {"t": "Santa is a jolly man in red who brings presents to children every year.", "zh": "圣诞老人是个穿红衣的快活人，每年都给孩子们带礼物。", "g": 3, "cz": [["圣诞老人", 0], ["快活", 3], ["礼物", 9]]}
+  ]
+ },
+ {
+  "word": "journal",
+  "zh": "日记；日志",
+  "syllables": ["jour", "nal"],
+  "tones": [3, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "I write in my journal nightly.", "zh": "我每晚在日记里写东西。", "g": 1, "cz": [["每晚", 5], ["日记", 4], ["写东西", 1]]},
+   {"t": "She keeps a journal about her school days.", "zh": "她坚持写关于校园生活的日记。", "g": 2, "cz": [["她", 0], ["坚持写", 1], ["校园生活", 6], ["日记", 3]]},
+   {"t": "My sister keeps a science journal to record what she learns each week.", "zh": "我姐姐记科学日记，记录她每周学到的东西。", "g": 3, "cz": [["姐姐", 1], ["科学日记", 5], ["记录", 7], ["每周", 11]]}
+  ]
+ },
+ {
+  "word": "joyful",
+  "zh": "高兴的",
+  "syllables": ["joy", "ful"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The joyful song made us dance.", "zh": "这首欢快的歌让我们跳舞。", "g": 1, "cz": [["欢快的", 1], ["歌", 2], ["跳舞", 5]]},
+   {"t": "Wedding days are joyful for the whole family.", "zh": "婚礼那天全家人都很高兴。", "g": 2, "cz": [["婚礼", 0], ["全家人", 7], ["高兴", 3]]},
+   {"t": "Our school was joyful when our team scored the final goal of the game.", "zh": "当我们队打进比赛的最后一个球时，全校都很高兴。", "g": 3, "cz": [["我们队", 5], ["打进", 7], ["最后一个球", 10], ["全校", 1], ["高兴", 3]]}
+  ]
+ },
+ {
+  "word": "jury",
+  "zh": "陪审团",
+  "syllables": ["ju", "ry"],
+  "tones": [3, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The jury listened very carefully.", "zh": "陪审团听得很认真。", "g": 1, "cz": [["陪审团", 1], ["听", 2], ["认真", 4]]},
+   {"t": "The jury said the little bear was innocent.", "zh": "陪审团说小熊是无辜的。", "g": 2, "cz": [["陪审团", 1], ["小熊", 4], ["无辜", 7]]},
+   {"t": "In the mock trial, the student jury decided if the wolf told the truth.", "zh": "在模拟法庭上，学生陪审团要判断狼有没有说真话。", "g": 3, "cz": [["模拟法庭", 2], ["学生", 5], ["陪审团", 6], ["判断", 7], ["真话", 13]]}
+  ]
+ },
+ {
+  "word": "justify",
+  "zh": "证明有理",
+  "syllables": ["jus", "ti", "fy"],
+  "tones": [3, 5, 5],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Can you justify your answer?", "zh": "你能证明你的答案有理吗？", "g": 1, "cz": [["你", 1], ["证明", 2], ["答案有理", 4]]},
+   {"t": "You must justify your choice before the whole class.", "zh": "你必须向全班证明你的选择有理。", "g": 2, "cz": [["你", 0], ["必须", 1], ["全班", 8], ["证明", 2], ["选择有理", 4]]},
+   {"t": "The student had to justify being late with a note from the doctor.", "zh": "那个学生要用医生的纸条来证明迟到有理。", "g": 3, "cz": [["学生", 1], ["医生的纸条", 12], ["证明", 4], ["迟到有理", 6]]}
+  ]
+ },
+ {
+  "word": "keen",
+  "zh": "热衷的",
+  "syllables": ["keen"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "She is keen on drawing.", "zh": "她热衷于画画。", "g": 1, "cz": [["她", 0], ["热衷于", 2], ["画画", 4]]},
+   {"t": "My brother is keen on football at school.", "zh": "我哥哥在学校热衷于踢足球。", "g": 2, "cz": [["哥哥", 1], ["学校", 6], ["热衷于", 3], ["足球", 5]]},
+   {"t": "The girl was keen on stars, so she saved money to buy a telescope.", "zh": "这个女孩热衷于星星，所以攒钱买了一台望远镜。", "g": 3, "cz": [["女孩", 1], ["热衷于", 3], ["星星", 5], ["攒钱", 8], ["望远镜", 13]]}
+  ]
+ },
+ {
+  "word": "kilometer",
+  "zh": "千米",
+  "syllables": ["kil", "o", "me", "ter"],
+  "tones": [3, 5, 5, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The park is one kilometer away.", "zh": "公园离这里一千米。", "g": 1, "cz": [["公园", 1], ["一千米", 4]]},
+   {"t": "We ran one kilometer around the school playground.", "zh": "我们绕着学校操场跑了一千米。", "g": 2, "cz": [["我们", 0], ["学校操场", 6], ["跑了", 1], ["一千米", 3]]},
+   {"t": "Dad says walking one kilometer to school every morning is good exercise.", "zh": "爸爸说每天早上走一千米去上学是很好的锻炼。", "g": 3, "cz": [["爸爸", 0], ["一千米", 4], ["上学", 6], ["锻炼", 11]]}
+  ]
+ }
+]

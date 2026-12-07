@@ -1,0 +1,2033 @@
+[
+ {
+  "word": "pant",
+  "zh": "喘气",
+  "syllables": [
+   "pant"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "My dog pants after the walk.",
+    "zh": "我的狗散步后直喘气。",
+    "g": 1,
+    "cz": [
+     [
+      "我的狗",
+      1
+     ],
+     [
+      "散步后",
+      5
+     ],
+     [
+      "喘气",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "He pants loudly after running around the playground.",
+    "zh": "他在操场跑了一圈后大声喘气。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "操场",
+      7
+     ],
+     [
+      "大声",
+      2
+     ],
+     [
+      "喘气",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "After chasing the ball for ten minutes, the puppy sits and pants happily.",
+    "zh": "追了十分钟球之后，小狗坐下来开心地喘气。",
+    "g": 3,
+    "cz": [
+     [
+      "追了十分钟球",
+      3
+     ],
+     [
+      "小狗",
+      8
+     ],
+     [
+      "坐下来",
+      9
+     ],
+     [
+      "开心地",
+      12
+     ],
+     [
+      "喘气",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "parade",
+  "zh": "游行",
+  "syllables": [
+   "pa",
+   "rade"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We watched a big parade.",
+    "zh": "我们看了一场大游行。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "大",
+      3
+     ],
+     [
+      "游行",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A colorful parade moves slowly down our street.",
+    "zh": "一支五彩的游行队伍慢慢走过我们的街道。",
+    "g": 2,
+    "cz": [
+     [
+      "五彩的",
+      1
+     ],
+     [
+      "游行",
+      2
+     ],
+     [
+      "慢慢",
+      4
+     ],
+     [
+      "街道",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Every spring, our town holds a big parade with bands, dancers, and colorful floats.",
+    "zh": "每年春天，我们镇都会举办一场有乐队、舞者和彩车的大游行。",
+    "g": 3,
+    "cz": [
+     [
+      "每年春天",
+      1
+     ],
+     [
+      "我们镇",
+      3
+     ],
+     [
+      "举办",
+      4
+     ],
+     [
+      "乐队",
+      9
+     ],
+     [
+      "舞者",
+      10
+     ],
+     [
+      "彩车",
+      12
+     ],
+     [
+      "大游行",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "paradise",
+  "zh": "乐园",
+  "syllables": [
+   "par",
+   "a",
+   "dise"
+  ],
+  "tones": [
+   5,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The library is my paradise.",
+    "zh": "图书馆就是我的乐园。",
+    "g": 1,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "乐园",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The island with white sand is a paradise.",
+    "zh": "那座有白色沙滩的岛就是一个乐园。",
+    "g": 2,
+    "cz": [
+     [
+      "白色沙滩",
+      4
+     ],
+     [
+      "岛",
+      1
+     ],
+     [
+      "乐园",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandma's garden is a little paradise full of roses, apples, and singing birds.",
+    "zh": "奶奶的花园是一个小乐园，满是玫瑰、苹果和唱歌的鸟儿。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶的花园",
+      1
+     ],
+     [
+      "小乐园",
+      5
+     ],
+     [
+      "玫瑰",
+      8
+     ],
+     [
+      "苹果",
+      9
+     ],
+     [
+      "唱歌的鸟儿",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "parliament",
+  "zh": "议会",
+  "syllables": [
+   "par",
+   "lia",
+   "ment"
+  ],
+  "tones": [
+   5,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The parliament makes new laws.",
+    "zh": "议会制定新的法律。",
+    "g": 1,
+    "cz": [
+     [
+      "议会",
+      1
+     ],
+     [
+      "制定",
+      2
+     ],
+     [
+      "法律",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Leaders from all over the country meet in parliament.",
+    "zh": "来自全国各地的领导人在议会里开会。",
+    "g": 2,
+    "cz": [
+     [
+      "全国各地",
+      2
+     ],
+     [
+      "领导人",
+      0
+     ],
+     [
+      "议会",
+      8
+     ],
+     [
+      "开会",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In history class, we learned that the English parliament started hundreds of years ago.",
+    "zh": "在历史课上，我们了解到英国议会始于几百年前。",
+    "g": 3,
+    "cz": [
+     [
+      "历史课",
+      1
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "英国议会",
+      8
+     ],
+     [
+      "始于",
+      9
+     ],
+     [
+      "几百年前",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "parlor",
+  "zh": "客厅",
+  "syllables": [
+   "par",
+   "lor"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandpa reads in the parlor.",
+    "zh": "爷爷在客厅里看书。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "客厅",
+      4
+     ],
+     [
+      "看书",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The whole family watches TV in the warm parlor.",
+    "zh": "一家人在温暖的客厅里看电视。",
+    "g": 2,
+    "cz": [
+     [
+      "一家人",
+      2
+     ],
+     [
+      "温暖的",
+      7
+     ],
+     [
+      "客厅",
+      8
+     ],
+     [
+      "看电视",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our parlor has a soft sofa, a small table, and old family photos.",
+    "zh": "我们家客厅有一张软沙发、一张小桌和一些旧的家庭照片。",
+    "g": 3,
+    "cz": [
+     [
+      "我们家客厅",
+      1
+     ],
+     [
+      "软沙发",
+      5
+     ],
+     [
+      "小桌",
+      8
+     ],
+     [
+      "家庭照片",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "partial",
+  "zh": "部分的",
+  "syllables": [
+   "par",
+   "tial"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My puzzle is still partial.",
+    "zh": "我的拼图还只是部分的。",
+    "g": 1,
+    "cz": [
+     [
+      "拼图",
+      1
+     ],
+     [
+      "部分的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Because of clouds, we saw a partial eclipse today.",
+    "zh": "因为云层遮挡，我们今天看到了一次日偏食。",
+    "g": 2,
+    "cz": [
+     [
+      "云层",
+      2
+     ],
+     [
+      "今天",
+      8
+     ],
+     [
+      "日偏食",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The eclipse was partial, so the moon covered only part of the bright sun.",
+    "zh": "那次日食是部分的，月亮只遮住了明亮太阳的一部分。",
+    "g": 3,
+    "cz": [
+     [
+      "日食",
+      1
+     ],
+     [
+      "部分的",
+      3
+     ],
+     [
+      "月亮",
+      6
+     ],
+     [
+      "遮住",
+      7
+     ],
+     [
+      "太阳的一部分",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "partially",
+  "zh": "部分地",
+  "syllables": [
+   "par",
+   "tial",
+   "ly"
+  ],
+  "tones": [
+   5,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The glass is partially full.",
+    "zh": "杯子是部分满的。",
+    "g": 1,
+    "cz": [
+     [
+      "杯子",
+      1
+     ],
+     [
+      "部分",
+      3
+     ],
+     [
+      "满",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The window was partially open, so air came in.",
+    "zh": "窗户只开了一部分，所以空气进来了。",
+    "g": 2,
+    "cz": [
+     [
+      "窗户",
+      1
+     ],
+     [
+      "一部分",
+      3
+     ],
+     [
+      "空气",
+      6
+     ],
+     [
+      "进来了",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The wall was partially covered with vines, so its red bricks still showed.",
+    "zh": "这面墙的一部分被藤蔓盖住，所以红砖还露出来一些。",
+    "g": 3,
+    "cz": [
+     [
+      "墙",
+      1
+     ],
+     [
+      "部分",
+      3
+     ],
+     [
+      "藤蔓",
+      6
+     ],
+     [
+      "盖住",
+      4
+     ],
+     [
+      "红砖",
+      9
+     ],
+     [
+      "露出来",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "particle",
+  "zh": "粒子",
+  "syllables": [
+   "par",
+   "ti",
+   "cle"
+  ],
+  "tones": [
+   5,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dust particles fill the air.",
+    "zh": "灰尘粒子充满空气。",
+    "g": 1,
+    "cz": [
+     [
+      "灰尘",
+      0
+     ],
+     [
+      "粒子",
+      1
+     ],
+     [
+      "空气",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A water particle is far too small to see.",
+    "zh": "一颗水粒子小得根本看不见。",
+    "g": 2,
+    "cz": [
+     [
+      "一颗",
+      0
+     ],
+     [
+      "水粒子",
+      2
+     ],
+     [
+      "小",
+      6
+     ],
+     [
+      "看不见",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Scientists use a special microscope to see particles too small for our eyes.",
+    "zh": "科学家用特殊的显微镜观察那些小得肉眼看不见的粒子。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "显微镜",
+      4
+     ],
+     [
+      "看不见",
+      9
+     ],
+     [
+      "粒子",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "particularly",
+  "zh": "尤其",
+  "syllables": [
+   "par",
+   "tic",
+   "u",
+   "lar",
+   "ly"
+  ],
+  "tones": [
+   3,
+   5,
+   1,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "I like fruit, particularly apples.",
+    "zh": "我喜欢水果，尤其是苹果。",
+    "g": 1,
+    "cz": [
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "水果",
+      2
+     ],
+     [
+      "尤其",
+      3
+     ],
+     [
+      "苹果",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My little sister is particularly afraid of loud thunder.",
+    "zh": "我妹妹特别害怕响亮的雷声。",
+    "g": 2,
+    "cz": [
+     [
+      "我妹妹",
+      2
+     ],
+     [
+      "特别",
+      4
+     ],
+     [
+      "害怕",
+      5
+     ],
+     [
+      "雷声",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Grandma makes delicious noodles, and her soup tastes particularly good on cold winter days.",
+    "zh": "奶奶做的面条很好吃，她的汤在寒冷的冬日里尝起来尤其美味。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "面条",
+      3
+     ],
+     [
+      "汤",
+      6
+     ],
+     [
+      "冬日",
+      12
+     ],
+     [
+      "尤其",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "passion",
+  "zh": "热情",
+  "syllables": [
+   "pas",
+   "sion"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She teaches dance with passion.",
+    "zh": "她满怀热情地教舞蹈。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "热情",
+      4
+     ],
+     [
+      "教舞蹈",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Our music teacher has a passion for piano.",
+    "zh": "我们的音乐老师对钢琴充满热情。",
+    "g": 2,
+    "cz": [
+     [
+      "音乐老师",
+      2
+     ],
+     [
+      "钢琴",
+      7
+     ],
+     [
+      "热情",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Tom reads everything about stars because the night sky is his great passion.",
+    "zh": "汤姆阅读一切关于星星的书，因为夜空是他最大的热情所在。",
+    "g": 3,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "星星",
+      4
+     ],
+     [
+      "夜空",
+      8
+     ],
+     [
+      "热情",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "paste",
+  "zh": "浆糊",
+  "syllables": [
+   "paste"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The paste feels cold and sticky.",
+    "zh": "浆糊摸起来又冷又黏。",
+    "g": 1,
+    "cz": [
+     [
+      "浆糊",
+      1
+     ],
+     [
+      "冷",
+      3
+     ],
+     [
+      "黏",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mix flour and water to make craft paste.",
+    "zh": "把面粉和水混合做成手工浆糊。",
+    "g": 2,
+    "cz": [
+     [
+      "面粉",
+      1
+     ],
+     [
+      "水",
+      3
+     ],
+     [
+      "浆糊",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "We spread smooth paste on paper and stuck bright leaves onto it.",
+    "zh": "我们把光滑的浆糊涂在纸上，把鲜亮的叶子粘上去。",
+    "g": 3,
+    "cz": [
+     [
+      "浆糊",
+      3
+     ],
+     [
+      "纸",
+      5
+     ],
+     [
+      "叶子",
+      9
+     ],
+     [
+      "粘",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pastime",
+  "zh": "消遣",
+  "syllables": [
+   "pas",
+   "time"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Reading is my favorite pastime.",
+    "zh": "阅读是我最爱的消遣。",
+    "g": 1,
+    "cz": [
+     [
+      "阅读",
+      0
+     ],
+     [
+      "最爱",
+      3
+     ],
+     [
+      "消遣",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Flying kites is a fun spring pastime in China.",
+    "zh": "在中国，放风筝是有趣的春日消遣。",
+    "g": 2,
+    "cz": [
+     [
+      "中国",
+      8
+     ],
+     [
+      "放风筝",
+      1
+     ],
+     [
+      "春日",
+      5
+     ],
+     [
+      "消遣",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa says fishing by the quiet lake is the best pastime for sunny days.",
+    "zh": "爷爷说，在安静的湖边钓鱼是晴天里最好的消遣。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "湖边",
+      6
+     ],
+     [
+      "钓鱼",
+      2
+     ],
+     [
+      "晴天",
+      12
+     ],
+     [
+      "消遣",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pat",
+  "zh": "轻拍",
+  "syllables": [
+   "pat"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I pat the cat gently.",
+    "zh": "我轻轻地拍猫。",
+    "g": 1,
+    "cz": [
+     [
+      "轻轻地",
+      4
+     ],
+     [
+      "拍",
+      1
+     ],
+     [
+      "猫",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom gives the sleepy baby a soft pat.",
+    "zh": "妈妈轻轻拍了拍瞌睡的宝宝。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "拍了拍",
+      7
+     ],
+     [
+      "瞌睡的",
+      3
+     ],
+     [
+      "宝宝",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little dog runs to Grandpa, wags its tail, and waits for a pat.",
+    "zh": "小狗跑向爷爷，摇着尾巴，等着一次友好的轻拍。",
+    "g": 3,
+    "cz": [
+     [
+      "小狗",
+      2
+     ],
+     [
+      "爷爷",
+      5
+     ],
+     [
+      "尾巴",
+      8
+     ],
+     [
+      "轻拍",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "patch",
+  "zh": "补丁",
+  "syllables": [
+   "patch"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My jeans have a blue patch.",
+    "zh": "我的牛仔裤有块蓝色补丁。",
+    "g": 1,
+    "cz": [
+     [
+      "牛仔裤",
+      1
+     ],
+     [
+      "蓝色",
+      4
+     ],
+     [
+      "补丁",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma sewed a warm patch onto my torn sleeve.",
+    "zh": "奶奶在我的破袖子上缝了块暖和的补丁。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "袖子",
+      8
+     ],
+     [
+      "暖和的",
+      3
+     ],
+     [
+      "补丁",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A small patch of sunlight falls on the floor where our cat sleeps.",
+    "zh": "一小块阳光照在地板上，我们家的猫就在那儿睡觉。",
+    "g": 3,
+    "cz": [
+     [
+      "一小块阳光",
+      2
+     ],
+     [
+      "地板",
+      8
+     ],
+     [
+      "猫",
+      11
+     ],
+     [
+      "睡觉",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pave",
+  "zh": "铺",
+  "syllables": [
+   "pave"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Workers pave the road outside.",
+    "zh": "工人在外面铺路。",
+    "g": 1,
+    "cz": [
+     [
+      "工人",
+      0
+     ],
+     [
+      "外面",
+      4
+     ],
+     [
+      "铺路",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "They will pave a new path through the park.",
+    "zh": "他们会铺一条穿过公园的小路。",
+    "g": 2,
+    "cz": [
+     [
+      "铺",
+      2
+     ],
+     [
+      "公园",
+      8
+     ],
+     [
+      "小路",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Next year the city will pave the dirt road so bikes can ride safely.",
+    "zh": "明年城市将铺这条土路，好让自行车安全骑行。",
+    "g": 3,
+    "cz": [
+     [
+      "明年",
+      1
+     ],
+     [
+      "城市",
+      3
+     ],
+     [
+      "铺",
+      5
+     ],
+     [
+      "土路",
+      8
+     ],
+     [
+      "自行车",
+      10
+     ],
+     [
+      "安全",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pavement",
+  "zh": "人行道",
+  "syllables": [
+   "pave",
+   "ment"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We draw pictures on the pavement.",
+    "zh": "我们在人行道上画画。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "人行道",
+      5
+     ],
+     [
+      "画画",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Chalk drawings cover the warm pavement after art time.",
+    "zh": "美术时间过后，温暖的人行道上满是粉笔画。",
+    "g": 2,
+    "cz": [
+     [
+      "美术",
+      7
+     ],
+     [
+      "温暖的",
+      4
+     ],
+     [
+      "人行道",
+      5
+     ],
+     [
+      "粉笔画",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "After the rain, the wet pavement shines, and little worms come out onto it.",
+    "zh": "雨后，湿湿的人行道闪闪发亮，小蚯蚓也爬到上面来。",
+    "g": 3,
+    "cz": [
+     [
+      "雨后",
+      2
+     ],
+     [
+      "人行道",
+      5
+     ],
+     [
+      "蚯蚓",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "paw",
+  "zh": "爪子",
+  "syllables": [
+   "paw"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The kitten lifts its paw.",
+    "zh": "小猫抬起它的爪子。",
+    "g": 1,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "抬起",
+      2
+     ],
+     [
+      "爪子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our puppy gives me his soft paw to shake.",
+    "zh": "我们家的小狗伸出软软的爪子跟我握手。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "伸出",
+      2
+     ],
+     [
+      "软软的",
+      5
+     ],
+     [
+      "爪子",
+      6
+     ],
+     [
+      "握手",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The bear prints in the mud show four big toes on each huge paw.",
+    "zh": "泥地上的熊印显示每只巨大的爪子上有四个大脚趾。",
+    "g": 3,
+    "cz": [
+     [
+      "熊印",
+      2
+     ],
+     [
+      "爪子",
+      13
+     ],
+     [
+      "脚趾",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "payment",
+  "zh": "付款",
+  "syllables": [
+   "pay",
+   "ment"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad made the payment online.",
+    "zh": "爸爸在网上完成了付款。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "网上",
+      4
+     ],
+     [
+      "付款",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom checks the payment for my swimming class.",
+    "zh": "妈妈查看我游泳课的付款。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "游泳课",
+      6
+     ],
+     [
+      "付款",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "At the bookshop the cashier smiles and says my payment went through fine.",
+    "zh": "在书店，收银员笑着说我的付款已经成功了。",
+    "g": 3,
+    "cz": [
+     [
+      "书店",
+      2
+     ],
+     [
+      "收银员",
+      4
+     ],
+     [
+      "付款",
+      9
+     ],
+     [
+      "成功",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "peak",
+  "zh": "山峰",
+  "syllables": [
+   "peak"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Snow covers the high peak.",
+    "zh": "雪覆盖着高高的山峰。",
+    "g": 1,
+    "cz": [
+     [
+      "雪",
+      0
+     ],
+     [
+      "覆盖",
+      1
+     ],
+     [
+      "山峰",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We climbed to the mountain peak before lunch.",
+    "zh": "我们在午饭前登上了山峰。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "午饭前",
+      7
+     ],
+     [
+      "登上",
+      1
+     ],
+     [
+      "山峰",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "From the tall peak, the valley looks tiny and the river shines like silver.",
+    "zh": "从高高的山峰望去，山谷显得很小，河流像银子一样闪亮。",
+    "g": 3,
+    "cz": [
+     [
+      "山峰",
+      3
+     ],
+     [
+      "山谷",
+      5
+     ],
+     [
+      "河流",
+      10
+     ],
+     [
+      "银子",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pearl",
+  "zh": "珍珠",
+  "syllables": [
+   "pearl"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The ring has a white pearl.",
+    "zh": "这枚戒指上有一颗白珍珠。",
+    "g": 1,
+    "cz": [
+     [
+      "戒指",
+      1
+     ],
+     [
+      "白珍珠",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Oysters make a shiny pearl inside their shells.",
+    "zh": "牡蛎在壳里育出闪亮的珍珠。",
+    "g": 2,
+    "cz": [
+     [
+      "牡蛎",
+      0
+     ],
+     [
+      "壳里",
+      7
+     ],
+     [
+      "闪亮的",
+      3
+     ],
+     [
+      "珍珠",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma's necklace has small pearls, and each pearl was a gift from Grandpa.",
+    "zh": "奶奶的项链上有小珍珠，每一颗珍珠都是爷爷送的礼物。",
+    "g": 3,
+    "cz": [
+     [
+      "项链",
+      1
+     ],
+     [
+      "小珍珠",
+      4
+     ],
+     [
+      "珍珠",
+      7
+     ],
+     [
+      "爷爷",
+      12
+     ],
+     [
+      "礼物",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pebble",
+  "zh": "卵石",
+  "syllables": [
+   "peb",
+   "ble"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I found a smooth pebble.",
+    "zh": "我找到一块光滑的卵石。",
+    "g": 1,
+    "cz": [
+     [
+      "光滑的",
+      3
+     ],
+     [
+      "卵石",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The stream makes a soft sound over the pebbles.",
+    "zh": "小溪流过卵石时发出轻柔的声音。",
+    "g": 2,
+    "cz": [
+     [
+      "小溪",
+      1
+     ],
+     [
+      "卵石",
+      8
+     ],
+     [
+      "轻柔的",
+      4
+     ],
+     [
+      "声音",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We picked colorful pebbles by the river and spelled our names with them.",
+    "zh": "我们在河边捡了彩色的卵石，用它们拼出自己的名字。",
+    "g": 3,
+    "cz": [
+     [
+      "河边",
+      6
+     ],
+     [
+      "彩色的卵石",
+      3
+     ],
+     [
+      "拼出",
+      8
+     ],
+     [
+      "名字",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "peculiar",
+  "zh": "奇怪的",
+  "syllables": [
+   "pe",
+   "cu",
+   "liar"
+  ],
+  "tones": [
+   3,
+   5,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That old box sounds peculiar.",
+    "zh": "那个旧盒子听起来很奇怪。",
+    "g": 1,
+    "cz": [
+     [
+      "旧盒子",
+      2
+     ],
+     [
+      "听起来",
+      3
+     ],
+     [
+      "奇怪",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My cat makes a peculiar face before it jumps.",
+    "zh": "我的猫在跳之前会做奇怪的表情。",
+    "g": 2,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "跳之前",
+      8
+     ],
+     [
+      "奇怪",
+      4
+     ],
+     [
+      "表情",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "I heard a peculiar noise upstairs, but it was only the cat.",
+    "zh": "我听到楼上传来奇怪的声音，但那只是猫。",
+    "g": 3,
+    "cz": [
+     [
+      "楼上传来",
+      5
+     ],
+     [
+      "奇怪",
+      3
+     ],
+     [
+      "声音",
+      4
+     ],
+     [
+      "猫",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "peel",
+  "zh": "剥皮",
+  "syllables": [
+   "peel"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please peel the banana first.",
+    "zh": "请先给香蕉剥皮。",
+    "g": 1,
+    "cz": [
+     [
+      "先",
+      4
+     ],
+     [
+      "香蕉",
+      3
+     ],
+     [
+      "剥皮",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Mom shows me how to peel an orange carefully.",
+    "zh": "妈妈教我怎么小心地剥橘子皮。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "小心地",
+      8
+     ],
+     [
+      "剥橘子皮",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa peels apples in one long strip, and we laugh when mine breaks.",
+    "zh": "爷爷削苹果皮能削出长长的一条，我削断了我们就笑。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "削苹果皮",
+      1
+     ],
+     [
+      "笑",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "peep",
+  "zh": "偷看",
+  "syllables": [
+   "peep"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't peep at my gift.",
+    "zh": "别偷看我的礼物。",
+    "g": 1,
+    "cz": [
+     [
+      "别",
+      0
+     ],
+     [
+      "偷看",
+      1
+     ],
+     [
+      "礼物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Tom likes to peep at his birthday presents.",
+    "zh": "汤姆喜欢偷看自己的生日礼物。",
+    "g": 2,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "偷看",
+      3
+     ],
+     [
+      "生日礼物",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "A shy rabbit peeps from its hole and then hops onto the green grass.",
+    "zh": "一只胆小的兔子从洞里偷看，然后跳到绿绿的草地上。",
+    "g": 3,
+    "cz": [
+     [
+      "兔子",
+      2
+     ],
+     [
+      "洞里",
+      6
+     ],
+     [
+      "偷看",
+      3
+     ],
+     [
+      "跳",
+      9
+     ],
+     [
+      "草地",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "penetrate",
+  "zh": "穿透",
+  "syllables": [
+   "pen",
+   "e",
+   "trate"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Sunlight can penetrate deep water.",
+    "zh": "阳光能穿透深水。",
+    "g": 1,
+    "cz": [
+     [
+      "阳光",
+      0
+     ],
+     [
+      "穿透",
+      2
+     ],
+     [
+      "深水",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The sharp nail can penetrate the thick board.",
+    "zh": "尖钉子能穿透厚木板。",
+    "g": 2,
+    "cz": [
+     [
+      "尖",
+      1
+     ],
+     [
+      "穿透",
+      4
+     ],
+     [
+      "厚木板",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Cold north wind can penetrate even the thickest coats on winter mornings.",
+    "zh": "寒冷的北风在冬天的早晨能穿透最厚的外套。",
+    "g": 3,
+    "cz": [
+     [
+      "北风",
+      2
+     ],
+     [
+      "冬天",
+      10
+     ],
+     [
+      "穿透",
+      4
+     ],
+     [
+      "外套",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]
