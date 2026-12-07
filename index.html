@@ -544,11 +544,11 @@ var settings = { difficulty: 0, runLen: 0, echoWord: false, echoSent: false, chu
 var IS_TOUCH = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);   // coarse pointer ONLY — 'ontouchstart' in window is always true on desktop Chrome and mis-fired every touch downgrade on Macs (fonts, copy, pads all shrank)
 if (/[?&]touch/.test(location.search)) IS_TOUCH = true;   // staging: audit the touch-only path on a desktop
 function saveSet() { try { localStorage.setItem('wb-settings', JSON.stringify(settings)); } catch (e) {} }
-var ACH = { unlocked: {}, defuseTotal: 0, words: {}, games: 0, best: 0, total: 0 };   // badge wall + lifetime counters + score memory (best/total, pov-ride-world's pov.best borrow) — the collection loop's long memory
+var ACH = { unlocked: {}, defuseTotal: 0, words: {}, games: 0, best: 0, total: 0, hist: [] };   // badge wall + lifetime counters + score memory (best/total/hist, pov-ride-world's pov.best + chHistory borrow) — the collection loop's long memory
 var runRecFlag = null, runRecPrev = 0;                 // this run vs the lifetime best: 'new' broke it, 'first' is the maiden run — the result card reads these
 try {                                                   // only known shapes merge back; stale or foreign payloads can't poison it
   var achSaved = JSON.parse(localStorage.getItem('wb-achievements') || 'null');
-  if (achSaved) { ACH.unlocked = achSaved.unlocked || {}; ACH.defuseTotal = achSaved.defuseTotal | 0; ACH.words = achSaved.words || {}; ACH.games = achSaved.games | 0; }
+  if (achSaved) { ACH.unlocked = achSaved.unlocked || {}; ACH.defuseTotal = achSaved.defuseTotal | 0; ACH.words = achSaved.words || {}; ACH.games = achSaved.games | 0; ACH.hist = Array.isArray(achSaved.hist) ? achSaved.hist : []; }
 } catch (e) {}
 function saveAch() { try { localStorage.setItem('wb-achievements', JSON.stringify(ACH)); } catch (e) {} }
 var BADGES = [                                          // v1 wall: five badges — the first lands within a sitting, that's the hook
@@ -827,6 +827,8 @@ function nextWord() {
     runRecFlag = score <= 0 ? null : !ACH.best ? 'first' : score > ACH.best ? 'new' : null;
     runRecPrev = ACH.best || 0;                          // captured BEFORE the best moves — the result card shows what the record was
     if (runRecFlag === 'new') ACH.best = score;
+    ACH.hist.unshift({ ts: Date.now(), sc: score, mc: maxCombo, pf: perfectN, gd: goodN, ms: missN, df: runDefuses, g: ACH.games, dl: settings.difficulty, rec: runRecFlag, pv: runRecPrev });   // the run's full snapshot — the history tab replays it verbatim (user call, 2026-12-07)
+    if (ACH.hist.length > 20) ACH.hist.length = 20;      // newest 20 stay; older runs age out like pov-ride-world's cap-30 log
     saveAch();
     unlockBadge('tier');                // a full run always lands Tier Clear — the finisher badge
     if (!missN) unlockBadge('clean');   // zero misses across the whole deck — the run of a life
@@ -2610,7 +2612,7 @@ var RUN_LENS = [                       // words dealt per run — short decks fo
   { n: 20, name: '20 词', en: 'COZY' },
   { n: 25, name: '25 词', en: 'FULL' }
 ];
-var TABS = [ { name: '玩法', en: 'PLAY' }, { name: '声音', en: 'SOUND' }, { name: '跟读', en: 'ECHO' }, { name: '成绩', en: 'SCORE' }, { name: '关于', en: 'ABOUT' } ];   // settings tabs: play / sound / echo trio / score wall / about
+var TABS = [ { name: '玩法', en: 'PLAY' }, { name: '声音', en: 'SOUND' }, { name: '跟读', en: 'ECHO' }, { name: '成绩', en: 'SCORE' }, { name: '历史', en: 'HISTORY' }, { name: '关于', en: 'ABOUT' } ];   // settings tabs: play / sound / echo trio / score wall / run history / about
 var settingsTab = 0;
 function tabRows() { return SETTING_ROWS.filter(function (r) { return r.tab === settingsTab && !(r.key === 'keycaps' && IS_TOUCH); }); }   // touch hides the keycap pick: caps are always initials there, nothing to choose
 var SETTING_ROWS = [
@@ -2626,11 +2628,11 @@ var SETTING_ROWS = [
   { key: 'chunkFirst', label: '句子先分块', en: 'CHUNK FIRST', needs: 'echoSent', tab: 2 },
   { key: 'bombs',      label: '炸弹关卡',   en: 'BOMBS', tab: 0 },
   { key: 'tick',       label: '节拍底音',   en: 'METRONOME', tab: 1 },
-  { key: 'book',   label: '词卡册',             en: 'CARD BOOK', tab: 4, nav: true },
-  { key: 'author', label: '作者 JerryBobAI',    en: 'AUTHOR',    tab: 4, link: 'https://github.com/JerryBobAI' },
-  { key: 'site',   label: '个人网站 jerrybob.com', en: 'WEBSITE',  tab: 4, link: 'https://jerrybob.com' },
-  { key: 'onemac', label: '造物站 onemac.fun',  en: 'CREATIONS', tab: 4, link: 'https://onemac.fun' },
-  { key: 'version', label: '版本',              en: 'BUILD',     tab: 4, info: true }
+  { key: 'book',   label: '词卡册',             en: 'CARD BOOK', tab: 5, nav: true },
+  { key: 'author', label: '作者 JerryBobAI',    en: 'AUTHOR',    tab: 5, link: 'https://github.com/JerryBobAI' },
+  { key: 'site',   label: '个人网站 jerrybob.com', en: 'WEBSITE',  tab: 5, link: 'https://jerrybob.com' },
+  { key: 'onemac', label: '造物站 onemac.fun',  en: 'CREATIONS', tab: 5, link: 'https://onemac.fun' },
+  { key: 'version', label: '版本',              en: 'BUILD',     tab: 5, info: true }
 ];
 SETTING_ROWS.forEach(function (r) {    // self-heal stale saved values: an out-of-range tier (saved before the list shrank) reads undefined at draw time and blanks the row
   if (!r.tone) return;
@@ -2787,6 +2789,7 @@ function drawSettingsPanel() {
     else drawToggle(b.x + b.w - 30, ry, settings[r.key], dim);
   }
   if (settingsTab === 3) drawScoreTab(b, m);   // badge wall + lifetime counters + how scoring works — read-only, no rows
+  if (settingsTab === 4) drawHistTab(b, m);    // the run log: list, tap a row to replay its result card
   cx.textAlign = 'center';
   cx.fillStyle = 'rgba(255,255,255,0.4)'; cx.font = '13px ' + FONT;
   cx.fillText('点开关切换 · 点空白处关闭', W / 2, b.y + b.h + 18);   // outside the panel: never crowds the last row on squeezed screens
@@ -2826,6 +2829,59 @@ function drawScoreTab(b, m) {            // the run's trophies and the rules tha
   var dim = 'rgba(255,255,255,0.62)';
   drawSegLine([{ txt: 'PERFECT ', col: '#ffe14d' }, { txt: '+2', col: dim }, { txt: '    GOOD ', col: '#4ecdc4' }, { txt: '+1', col: dim }], y3 + 40, tight ? 12 : 14);
   drawSegLine([{ txt: '拆雷 ', col: '#3dffc0' }, { txt: '+2', col: dim }, { txt: '    整词 ', col: '#ff5e9c' }, { txt: '全对+10/有好+7/漏+3', col: dim }, { txt: '    miss ', col: 'rgba(255,107,107,0.9)' }, { txt: '清零连击', col: dim }], y3 + 40 + (tight ? 22 : 27), tight ? 12 : 14);
+}
+var histOpen = -1;                       // history tab: the ACH.hist index being replayed (-1 = the list)
+var histRows = [];                       // row hitboxes the list pass publishes for settingsTap
+function histRowBox(b, m, i) {           // list row i's rectangle — the draw and the tap share one truth
+  var top = b.y + m.headH + m.tabH;
+  return { x: b.x + 14, y: top + 40 + i * 46, w: b.w - 28, h: 42 };
+}
+function drawHistTab(b, m) {             // the run log: one row per finished run, tap to see the card the run ended with (pov-ride-world's chHistory borrow, user call 2026-12-07)
+  var top = b.y + m.headH + m.tabH;
+  cx.textAlign = 'center'; cx.textBaseline = 'middle';
+  var pad2 = function (n) { return (n < 10 ? '0' : '') + n; };
+  if (histOpen >= 0) {                   // the replay card: the result screen's twin, rebuilt from the snapshot alone
+    var h = ACH.hist[histOpen];
+    if (!h) { histOpen = -1; return; }
+    var d = new Date(h.ts);
+    var tot = h.pf + h.gd + h.ms;
+    var acc = tot ? Math.round((h.pf * 1 + h.gd * 0.5) / tot * 100) : 0;
+    var mark = h.rec === 'new' ? '★ 新纪录 · 原最佳 ' + (h.pv || 0) : h.rec === 'first' ? '首次成绩' : '最佳 ' + (h.pv || 0);
+    cx.fillStyle = '#fff'; cx.font = '600 30px ' + FONT;
+    cx.fillText('SESSION COMPLETE', b.x + b.w / 2, top + 54);
+    cx.font = '15px ' + FONT; cx.fillStyle = h.rec === 'new' ? '#ffe14d' : '#8a93ad';
+    cx.fillText(d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()) + ' · L' + (h.dl + 1) + ' · 第 ' + h.g + ' 局 · ' + mark, b.x + b.w / 2, top + 86);
+    cx.font = '700 52px ' + FONT; cx.fillStyle = '#ffe14d';
+    cx.fillText(h.sc, b.x + b.w / 2, top + 132);
+    cx.font = '14px ' + FONT; cx.fillStyle = '#ccc';
+    cx.fillText('accuracy ' + acc + '% · max combo ' + h.mc, b.x + b.w / 2, top + 164);
+    drawSegLine([{ txt: 'perfect ', col: '#ccc' }, { txt: '' + h.pf, col: '#3dffc0' }, { txt: ' / good ', col: '#ccc' }, { txt: '' + h.gd, col: '#ffe14d' }, { txt: ' / miss ', col: '#ccc' }, { txt: '' + h.ms, col: '#ff5e9c' }, { txt: ' · 拆雷 ', col: '#ccc' }, { txt: '' + h.df, col: '#3dffc0' }], top + 192, 13);
+    cx.fillStyle = 'rgba(255,255,255,0.4)'; cx.font = '13px ' + FONT;
+    cx.fillText('点任意处返回列表', b.x + b.w / 2, b.y + b.h - 22);
+    return;
+  }
+  tabCaption('通关历史 · HISTORY · ' + ACH.hist.length + ' 局', top + 12);
+  histRows = [];
+  if (!ACH.hist.length) {
+    cx.fillStyle = 'rgba(255,255,255,0.35)'; cx.font = '15px ' + FONT;
+    cx.fillText('还没有通关记录 · 打完一局就出现在这里', b.x + b.w / 2, top + 84);
+    return;
+  }
+  var fit = Math.max(1, Math.floor((b.y + b.h - 22 - (top + 40)) / 46));   // rows the panel body can hold — the log never scrolls, 20 entries cap the memory anyway
+  for (var i = 0; i < Math.min(ACH.hist.length, fit); i++) {
+    var hr = ACH.hist[i], box = histRowBox(b, m, i);
+    histRows.push(box);
+    var hd = new Date(hr.ts);
+    if (i % 2 === 1) { cx.fillStyle = 'rgba(255,255,255,0.04)'; roundRect(box.x, box.y, box.w, box.h, 12); cx.fill(); }
+    cx.textAlign = 'left';
+    cx.fillStyle = 'rgba(255,255,255,0.75)'; cx.font = '600 14px ' + FONT;
+    cx.fillText('第 ' + hr.g + ' 局 · L' + (hr.dl + 1) + ' · ' + (hd.getMonth() + 1) + '-' + pad2(hd.getDate()) + ' ' + pad2(hd.getHours()) + ':' + pad2(hd.getMinutes()), box.x + 16, box.y + box.h / 2);
+    if (hr.rec === 'new') { cx.fillStyle = '#ffe14d'; cx.font = '700 15px ' + FONT; cx.fillText('★', box.x + box.w - 70, box.y + box.h / 2); }   // the record-breaking runs wear the star
+    cx.textAlign = 'right';
+    cx.fillStyle = hr.rec === 'new' ? '#ffe14d' : 'rgba(255,255,255,0.85)'; cx.font = '700 20px ' + FONT;
+    cx.fillText(hr.sc, box.x + box.w - 16, box.y + box.h / 2);
+    cx.textAlign = 'center';
+  }
 }
 function drawToggle(xRight, cy, on, dim) {
   var w2 = 56, h2 = 30, x0 = xRight - w2, y0 = cy - h2 / 2;
@@ -2873,6 +2929,15 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
   if (y > b.y + b.m.headH && y < b.y + b.m.headH + b.m.tabH) {   // tab rail: segments measured inside the track, same as drawn
     var segW = (b.w - 28) / TABS.length;
     settingsTab = Math.max(0, Math.min(TABS.length - 1, Math.floor((x - (b.x + 14)) / segW)));
+    histOpen = -1;                       // leaving the history tab always lands back on the list
+    return;
+  }
+  if (settingsTab === 4) {               // history tab: a row opens its replay card, the card closes on any tap
+    if (histOpen >= 0) { histOpen = -1; uiSnd('close'); return; }
+    for (var hi = 0; hi < histRows.length; hi++) {
+      var hb = histRows[hi];
+      if (x > hb.x && x < hb.x + hb.w && y > hb.y && y < hb.y + hb.h) { histOpen = hi; uiSnd('open'); return; }
+    }
     return;
   }
   var rows = tabRows();
@@ -3651,6 +3716,10 @@ if (SHOT) {
     if (/[?&]ach=1/.test(location.search)) {   // demo unlocks: three earned, one fresh-pulsing, two silhouettes
       ACH.unlocked = { clean: 1, combo: 1, tier: 1 }; ACH.games = 12; ACH.defuseTotal = 7;
       ACH.words = {}; for (var wi7 = 0; wi7 < 34; wi7++) ACH.words['w' + wi7] = 1;
+      ACH.best = 522; ACH.total = 3216;
+      ACH.hist = [ { ts: Date.now() - 3600e3, sc: 522, mc: 23, pf: 18, gd: 5, ms: 2, df: 4, g: 12, dl: 0, rec: 'new', pv: 480 },
+                   { ts: Date.now() - 86400e3, sc: 480, mc: 19, pf: 15, gd: 6, ms: 3, df: 2, g: 11, dl: 0, rec: 'new', pv: 451 },
+                   { ts: Date.now() - 172800e3, sc: 451, mc: 16, pf: 12, gd: 8, ms: 4, df: 1, g: 10, dl: 0, rec: null, pv: 451 } ];   // the score wall and the history tab pose with the same log
       newBadges = ['combo'];
     }
   }
@@ -3666,6 +3735,9 @@ if (SHOT) {
   else if (/[?&]shot=9/.test(location.search)) {   // result card staging: a finished run, two fresh badges, 97/100 learned
     state = 'result'; wordIx = 25; score = 522; maxCombo = 23; perfectN = 18; goodN = 5; missN = 2; runDefuses = 4; ACH.games = 12;
     runRecFlag = 'new'; runRecPrev = 480; ACH.best = 522; ACH.total = 3216;   // pose as the record-breaking run the meta line advertises
+    ACH.hist = [ { ts: Date.now() - 3600e3, sc: 522, mc: 23, pf: 18, gd: 5, ms: 2, df: 4, g: 12, dl: 0, rec: 'new', pv: 480 },
+                 { ts: Date.now() - 86400e3, sc: 480, mc: 19, pf: 15, gd: 6, ms: 3, df: 2, g: 11, dl: 0, rec: 'new', pv: 451 },
+                 { ts: Date.now() - 172800e3, sc: 451, mc: 16, pf: 12, gd: 8, ms: 4, df: 1, g: 10, dl: 0, rec: null, pv: 451 } ];   // the history tab's pose too
     for (var wi9 = 0; wi9 < 97; wi9++) ACH.words['w' + wi9] = 1;
     ACH.unlocked = { clean: 1, combo: 1, mines: 1, tier: 1 };
     newBadges = ['combo', 'mines'];
