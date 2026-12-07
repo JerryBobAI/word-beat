@@ -1829,6 +1829,11 @@ function draw() {
     var mblink = mclose > 0.5 ? (Math.sin(t * (7 + mclose * 26)) > 0 ? 1 : 0.3) : 1;
     var mpop = Math.min(1, Math.max(0, (TRAVEL - mdt) / 0.25));   // pop-in synced with the block's spawn
     var mpE = 1 - (1 - mpop) * (1 - mpop);                        // ease-out
+    if (Math.random() < 0.28 + mclose * 0.4)                      // the fuse spits live embers off its tip — sparse when calm, a spray as the block closes in (pov-ride-world's bomb feel)
+      particles.push({ x: mx + 10 * mpE + (Math.random() - 0.5) * 5, y: my - 31 * mpE + (Math.random() - 0.5) * 4,
+                       vx: (Math.random() - 0.5) * 150, vy: -60 - Math.random() * 120,
+                       t: t, col: ['#fff4d6', '#ffb347', '#ff7a3a'][Math.floor(Math.random() * 3)],
+                       g: 750, size: 1.8 + Math.random() * 2.2, life: 0.26 + Math.random() * 0.3 });
     cx.save();
     cx.translate(mx, my);
     cx.scale(mpE * (1 + Math.sin(t * 7 + mn.t * 5) * 0.05), mpE * (1 - Math.sin(t * 7 + mn.t * 5) * 0.05));   // nervous pulse
