@@ -1,0 +1,2009 @@
+[
+ {
+  "word": "american",
+  "zh": "美国的；美国人",
+  "syllables": [
+   "a",
+   "me",
+   "ri",
+   "can"
+  ],
+  "tones": [
+   4,
+   2,
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My friend is American.",
+    "zh": "我的朋友是美国人。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "朋友",
+      1
+     ],
+     [
+      "美国人",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She speaks English like an American girl.",
+    "zh": "她说话像个美国女孩一样。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "美国",
+      5
+     ],
+     [
+      "女孩",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Many American students visit China every summer with their families.",
+    "zh": "许多美国学生每年夏天和家人一起访问中国。",
+    "g": 3,
+    "cz": [
+     [
+      "许多",
+      0
+     ],
+     [
+      "美国",
+      1
+     ],
+     [
+      "学生",
+      2
+     ],
+     [
+      "夏天",
+      5
+     ],
+     [
+      "家人",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ant",
+  "zh": "蚂蚁",
+  "syllables": [
+   "ant"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The ant is very small.",
+    "zh": "蚂蚁非常小。",
+    "g": 1,
+    "cz": [
+     [
+      "蚂蚁",
+      1
+     ],
+     [
+      "非常",
+      3
+     ],
+     [
+      "小",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "An ant can carry things much heavier than itself.",
+    "zh": "蚂蚁能搬动比自己重得多的东西。",
+    "g": 2,
+    "cz": [
+     [
+      "蚂蚁",
+      1
+     ],
+     [
+      "搬动",
+      3
+     ],
+     [
+      "东西",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We watched a line of ants carrying food back to their home.",
+    "zh": "我们看见一队蚂蚁把食物搬回它们的家。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "蚂蚁",
+      5
+     ],
+     [
+      "食物",
+      7
+     ],
+     [
+      "家",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "anybody",
+  "zh": "任何人",
+  "syllables": [
+   "an",
+   "y",
+   "bo",
+   "dy"
+  ],
+  "tones": [
+   2,
+   4,
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "Does anybody like ice cream?",
+    "zh": "有人喜欢冰淇淋吗？",
+    "g": 1,
+    "cz": [
+     [
+      "有人",
+      1
+     ],
+     [
+      "喜欢",
+      2
+     ],
+     [
+      "冰淇淋",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Anybody can join our club if they like music.",
+    "zh": "任何人都可以加入我们的俱乐部，只要喜欢音乐。",
+    "g": 2,
+    "cz": [
+     [
+      "任何人",
+      0
+     ],
+     [
+      "加入",
+      2
+     ],
+     [
+      "俱乐部",
+      5
+     ],
+     [
+      "音乐",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The teacher said anybody who finishes the story can share it with the class.",
+    "zh": "老师说，任何写完这个故事的人都可以和全班分享。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "任何写完这个故事的人",
+      3
+     ],
+     [
+      "全班",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "anyone",
+  "zh": "任何人",
+  "syllables": [
+   "an",
+   "y",
+   "one"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "Is anyone at home?",
+    "zh": "有人在家吗？",
+    "g": 1,
+    "cz": [
+     [
+      "有人",
+      1
+     ],
+     [
+      "在",
+      2
+     ],
+     [
+      "家",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Anyone can learn to swim with good practice.",
+    "zh": "任何人都能通过练习学会游泳。",
+    "g": 2,
+    "cz": [
+     [
+      "任何人",
+      0
+     ],
+     [
+      "练习",
+      5
+     ],
+     [
+      "游泳",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "If anyone finds my lost dog, please call me at this number.",
+    "zh": "如果有人找到我丢失的狗，请拨打这个号码。",
+    "g": 3,
+    "cz": [
+     [
+      "如果",
+      0
+     ],
+     [
+      "有人",
+      1
+     ],
+     [
+      "找到",
+      2
+     ],
+     [
+      "狗",
+      5
+     ],
+     [
+      "号码",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "anyway",
+  "zh": "不管怎样",
+  "syllables": [
+   "an",
+   "y",
+   "way"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Anyway, thank you very much.",
+    "zh": "不管怎样，非常感谢你。",
+    "g": 1,
+    "cz": [
+     [
+      "不管怎样",
+      0
+     ],
+     [
+      "感谢",
+      2
+     ],
+     [
+      "你",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "It was raining, but we went out anyway.",
+    "zh": "外面在下雨，但我们还是出门了。",
+    "g": 2,
+    "cz": [
+     [
+      "下雨",
+      2
+     ],
+     [
+      "但",
+      3
+     ],
+     [
+      "还是",
+      7
+     ],
+     [
+      "出门",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The bus was late, but anyway we arrived at school before class started.",
+    "zh": "公交车晚点了，但不管怎样我们在上课前赶到了学校。",
+    "g": 3,
+    "cz": [
+     [
+      "公交车",
+      1
+     ],
+     [
+      "晚点",
+      2
+     ],
+     [
+      "但",
+      5
+     ],
+     [
+      "不管怎样",
+      6
+     ],
+     [
+      "学校",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "anywhere",
+  "zh": "任何地方",
+  "syllables": [
+   "an",
+   "y",
+   "where"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "I can sleep anywhere.",
+    "zh": "我随便在哪儿都能睡着。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "哪儿",
+      3
+     ],
+     [
+      "睡着",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "You can sit anywhere you like in this classroom.",
+    "zh": "在这间教室里，你可以坐在任何地方。",
+    "g": 2,
+    "cz": [
+     [
+      "这间",
+      7
+     ],
+     [
+      "教室",
+      8
+     ],
+     [
+      "坐在",
+      2
+     ],
+     [
+      "任何地方",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "With this map, you can find the museum from anywhere in town.",
+    "zh": "有了这张地图，从城里任何地方都能找到那家博物馆。",
+    "g": 3,
+    "cz": [
+     [
+      "地图",
+      2
+     ],
+     [
+      "任何地方",
+      9
+     ],
+     [
+      "博物馆",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "appear",
+  "zh": "出现",
+  "syllables": [
+   "ap",
+   "pear"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Stars appear at night.",
+    "zh": "星星在夜晚出现。",
+    "g": 1,
+    "cz": [
+     [
+      "星星",
+      0
+     ],
+     [
+      "夜晚",
+      3
+     ],
+     [
+      "出现",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "A rainbow will appear in the sky after rain.",
+    "zh": "雨后天空会出现一道彩虹。",
+    "g": 2,
+    "cz": [
+     [
+      "天空",
+      3
+     ],
+     [
+      "出现",
+      5
+     ],
+     [
+      "彩虹",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "When the curtain opened, a beautiful garden appeared on the stage.",
+    "zh": "幕布拉开时，一座美丽的花园出现在舞台上。",
+    "g": 3,
+    "cz": [
+     [
+      "幕布",
+      0
+     ],
+     [
+      "花园",
+      6
+     ],
+     [
+      "出现",
+      7
+     ],
+     [
+      "舞台",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "area",
+  "zh": "地区；面积",
+  "syllables": [
+   "ar",
+   "e",
+   "a"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This area is very quiet.",
+    "zh": "这个地区非常安静。",
+    "g": 1,
+    "cz": [
+     [
+      "这个",
+      0
+     ],
+     [
+      "地区",
+      1
+     ],
+     [
+      "安静",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our school play area is near the library.",
+    "zh": "我们学校的活动区在图书馆附近。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      2
+     ],
+     [
+      "活动区",
+      3
+     ],
+     [
+      "图书馆",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The new park in our area has a big lake and many tall trees.",
+    "zh": "我们地区的新公园里有一个大湖和许多高大的树。",
+    "g": 3,
+    "cz": [
+     [
+      "地区",
+      5
+     ],
+     [
+      "公园",
+      2
+     ],
+     [
+      "湖",
+      9
+     ],
+     [
+      "树",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "article",
+  "zh": "文章",
+  "syllables": [
+   "ar",
+   "ti",
+   "cle"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I read an article.",
+    "zh": "我读了一篇文章。",
+    "g": 1,
+    "cz": [
+     [
+      "读",
+      1
+     ],
+     [
+      "一篇",
+      2
+     ],
+     [
+      "文章",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He wrote an article about pandas yesterday.",
+    "zh": "他昨天写了一篇关于熊猫的文章。",
+    "g": 2,
+    "cz": [
+     [
+      "昨天",
+      6
+     ],
+     [
+      "熊猫",
+      5
+     ],
+     [
+      "文章",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked us to write a short article about our favourite festival.",
+    "zh": "老师让我们写一篇关于自己最喜欢的节日的文章。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "节日",
+      11
+     ],
+     [
+      "文章",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "asia",
+  "zh": "亚洲",
+  "syllables": [
+   "as",
+   "ia"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We live in Asia.",
+    "zh": "我们住在亚洲。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "住",
+      2
+     ],
+     [
+      "亚洲",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Asia is the biggest continent in the world.",
+    "zh": "亚洲是世界上最大的洲。",
+    "g": 2,
+    "cz": [
+     [
+      "亚洲",
+      0
+     ],
+     [
+      "世界",
+      7
+     ],
+     [
+      "最大",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Many people from Asia travel to other continents during the summer holidays.",
+    "zh": "暑假期间，许多来自亚洲的人去其他大洲旅行。",
+    "g": 3,
+    "cz": [
+     [
+      "暑假",
+      10
+     ],
+     [
+      "亚洲",
+      3
+     ],
+     [
+      "旅行",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "asian",
+  "zh": "亚洲的；亚洲人",
+  "syllables": [
+   "as",
+   "ian"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "I like Asian food.",
+    "zh": "我喜欢亚洲食物。",
+    "g": 1,
+    "cz": [
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "亚洲",
+      2
+     ],
+     [
+      "食物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This restaurant serves many tasty Asian dishes.",
+    "zh": "这家餐厅有很多好吃的亚洲菜。",
+    "g": 2,
+    "cz": [
+     [
+      "餐厅",
+      1
+     ],
+     [
+      "亚洲",
+      5
+     ],
+     [
+      "菜",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our school invited an Asian cook to show us how to make dumplings.",
+    "zh": "我们学校请了一位亚洲厨师教我们包饺子。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "亚洲",
+      4
+     ],
+     [
+      "厨师",
+      5
+     ],
+     [
+      "饺子",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "atlantic",
+  "zh": "大西洋",
+  "syllables": [
+   "at",
+   "lan",
+   "tic"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The Atlantic is a big ocean.",
+    "zh": "大西洋是一片很大的海洋。",
+    "g": 1,
+    "cz": [
+     [
+      "大西洋",
+      1
+     ],
+     [
+      "一片",
+      3
+     ],
+     [
+      "海洋",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My uncle sailed across the Atlantic last year.",
+    "zh": "我叔叔去年乘船横渡了大西洋。",
+    "g": 2,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "去年",
+      6
+     ],
+     [
+      "横渡",
+      2
+     ],
+     [
+      "大西洋",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Whales often swim across the Atlantic Ocean to find warmer water in winter.",
+    "zh": "冬天鲸鱼常常游过大西洋去寻找更温暖的海水。",
+    "g": 3,
+    "cz": [
+     [
+      "鲸鱼",
+      2
+     ],
+     [
+      "游过",
+      3
+     ],
+     [
+      "大西洋",
+      5
+     ],
+     [
+      "海水",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "australia",
+  "zh": "澳大利亚",
+  "syllables": [
+   "aus",
+   "tra",
+   "lia"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Kangaroos live in Australia.",
+    "zh": "袋鼠生活在澳大利亚。",
+    "g": 1,
+    "cz": [
+     [
+      "袋鼠",
+      0
+     ],
+     [
+      "生活",
+      1
+     ],
+     [
+      "澳大利亚",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My cousin moved to Australia with her family.",
+    "zh": "我表姐和家人一起搬到了澳大利亚。",
+    "g": 2,
+    "cz": [
+     [
+      "表姐",
+      1
+     ],
+     [
+      "家人",
+      3
+     ],
+     [
+      "搬到",
+      2
+     ],
+     [
+      "澳大利亚",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Australia is famous for its beaches, and many tourists visit them every year.",
+    "zh": "澳大利亚以海滩闻名，每年都有许多游客来这里参观。",
+    "g": 3,
+    "cz": [
+     [
+      "澳大利亚",
+      0
+     ],
+     [
+      "海滩",
+      5
+     ],
+     [
+      "游客",
+      8
+     ],
+     [
+      "参观",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "australian",
+  "zh": "澳大利亚的",
+  "syllables": [
+   "aus",
+   "tra",
+   "lian"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He is an Australian boy.",
+    "zh": "他是一个澳大利亚男孩。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "一个",
+      2
+     ],
+     [
+      "澳大利亚",
+      3
+     ],
+     [
+      "男孩",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Australian people love sports on the beach.",
+    "zh": "澳大利亚人喜欢在海滩上运动。",
+    "g": 2,
+    "cz": [
+     [
+      "澳大利亚人",
+      0
+     ],
+     [
+      "喜欢",
+      2
+     ],
+     [
+      "海滩",
+      4
+     ],
+     [
+      "运动",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "An Australian swimmer taught the children how to be safe in the sea.",
+    "zh": "一位澳大利亚游泳运动员教孩子们如何安全地在海里游泳。",
+    "g": 3,
+    "cz": [
+     [
+      "澳大利亚",
+      1
+     ],
+     [
+      "游泳",
+      2
+     ],
+     [
+      "孩子",
+      5
+     ],
+     [
+      "海",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "avoid",
+  "zh": "避免",
+  "syllables": [
+   "a",
+   "void"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Avoid the busy road.",
+    "zh": "避开那条繁忙的路。",
+    "g": 1,
+    "cz": [
+     [
+      "避开",
+      0
+     ],
+     [
+      "那条",
+      1
+     ],
+     [
+      "繁忙",
+      2
+     ],
+     [
+      "路",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Drivers should avoid using phones while driving.",
+    "zh": "司机开车时应避免使用手机。",
+    "g": 2,
+    "cz": [
+     [
+      "司机",
+      0
+     ],
+     [
+      "开车",
+      2
+     ],
+     [
+      "避免",
+      4
+     ],
+     [
+      "手机",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "We walked slowly across the ice to avoid falling into the cold water.",
+    "zh": "我们在冰上慢慢走，避免掉进冰冷的水里。",
+    "g": 3,
+    "cz": [
+     [
+      "冰",
+      5
+     ],
+     [
+      "慢慢走",
+      1
+     ],
+     [
+      "避免",
+      7
+     ],
+     [
+      "水",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "balloon",
+  "zh": "气球",
+  "syllables": [
+   "bal",
+   "loon"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My balloon is red.",
+    "zh": "我的气球是红色的。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "气球",
+      1
+     ],
+     [
+      "红色",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The children let their balloons fly into the sky.",
+    "zh": "孩子们让气球飞上天空。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子",
+      1
+     ],
+     [
+      "气球",
+      4
+     ],
+     [
+      "天空",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "At the birthday party, everyone got a colourful balloon with a smiley face.",
+    "zh": "在生日派对上，每个人都得到了一个画着笑脸的彩色气球。",
+    "g": 3,
+    "cz": [
+     [
+      "生日",
+      2
+     ],
+     [
+      "派对",
+      3
+     ],
+     [
+      "气球",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bank",
+  "zh": "银行；河岸",
+  "syllables": [
+   "bank"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad works at a bank.",
+    "zh": "爸爸在一家银行工作。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "银行",
+      3
+     ],
+     [
+      "工作",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We sat on the river bank and had lunch.",
+    "zh": "我们坐在河岸边吃了午饭。",
+    "g": 2,
+    "cz": [
+     [
+      "坐",
+      1
+     ],
+     [
+      "河岸",
+      5
+     ],
+     [
+      "午饭",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The old man saves part of his money in the bank every month.",
+    "zh": "这位老人每个月把一部分钱存进银行。",
+    "g": 3,
+    "cz": [
+     [
+      "老人",
+      1
+     ],
+     [
+      "每个月",
+      11
+     ],
+     [
+      "钱",
+      7
+     ],
+     [
+      "存",
+      3
+     ],
+     [
+      "银行",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "baseball",
+  "zh": "棒球",
+  "syllables": [
+   "base",
+   "ball"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I play baseball after school.",
+    "zh": "放学后我打棒球。",
+    "g": 1,
+    "cz": [
+     [
+      "放学后",
+      3
+     ],
+     [
+      "我",
+      0
+     ],
+     [
+      "打棒球",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My brother watches a baseball game every weekend.",
+    "zh": "我哥哥每个周末都看棒球比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "哥哥",
+      1
+     ],
+     [
+      "周末",
+      4
+     ],
+     [
+      "棒球",
+      5
+     ],
+     [
+      "比赛",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Last summer, our team won the baseball final, and the whole school cheered.",
+    "zh": "去年夏天我们的队赢了棒球决赛，全校都欢呼起来。",
+    "g": 3,
+    "cz": [
+     [
+      "去年夏天",
+      0
+     ],
+     [
+      "队",
+      3
+     ],
+     [
+      "棒球",
+      6
+     ],
+     [
+      "决赛",
+      7
+     ],
+     [
+      "全校",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "basic",
+  "zh": "基本的",
+  "syllables": [
+   "ba",
+   "sic"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "These are basic words.",
+    "zh": "这些是基础单词。",
+    "g": 1,
+    "cz": [
+     [
+      "这些",
+      0
+     ],
+     [
+      "基础",
+      2
+     ],
+     [
+      "单词",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Learning basic maths helps you shop quickly.",
+    "zh": "学习基础数学能帮你快速购物。",
+    "g": 2,
+    "cz": [
+     [
+      "学习",
+      0
+     ],
+     [
+      "基础",
+      1
+     ],
+     [
+      "数学",
+      2
+     ],
+     [
+      "购物",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Every player must learn the basic rules before joining a real football match.",
+    "zh": "每个球员都必须在参加正式足球比赛前学会基本规则。",
+    "g": 3,
+    "cz": [
+     [
+      "球员",
+      1
+     ],
+     [
+      "足球",
+      11
+     ],
+     [
+      "比赛",
+      12
+     ],
+     [
+      "基本规则",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "beach",
+  "zh": "海滩",
+  "syllables": [
+   "beach"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We swim at the beach.",
+    "zh": "我们在海滩游泳。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "海滩",
+      4
+     ],
+     [
+      "游泳",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The children built a sand castle on the beach.",
+    "zh": "孩子们在海滩上堆了一个沙堡。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子",
+      1
+     ],
+     [
+      "海滩",
+      8
+     ],
+     [
+      "堆",
+      2
+     ],
+     [
+      "沙堡",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "During the holiday, our family drove to a quiet beach and watched the sunset.",
+    "zh": "假期里我们全家开车去了一个安静的海滩看日落。",
+    "g": 3,
+    "cz": [
+     [
+      "假期",
+      1
+     ],
+     [
+      "全家",
+      4
+     ],
+     [
+      "海滩",
+      9
+     ],
+     [
+      "日落",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "behaviour",
+  "zh": "行为；举止",
+  "syllables": [
+   "be",
+   "ha",
+   "viour"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her behaviour is very good.",
+    "zh": "她的行为非常好。",
+    "g": 1,
+    "cz": [
+     [
+      "行为",
+      1
+     ],
+     [
+      "非常",
+      3
+     ],
+     [
+      "好",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher praised his polite behaviour in class.",
+    "zh": "老师表扬了他在课堂上礼貌的行为。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "表扬",
+      2
+     ],
+     [
+      "课堂",
+      7
+     ],
+     [
+      "礼貌",
+      4
+     ],
+     [
+      "行为",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Parents should teach children that good behaviour earns trust from others.",
+    "zh": "父母应该教导孩子，好的行为会赢得别人的信任。",
+    "g": 3,
+    "cz": [
+     [
+      "父母",
+      0
+     ],
+     [
+      "孩子",
+      3
+     ],
+     [
+      "行为",
+      6
+     ],
+     [
+      "信任",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bike",
+  "zh": "自行车",
+  "syllables": [
+   "bike"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My bike is new.",
+    "zh": "我的自行车是新的。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "自行车",
+      1
+     ],
+     [
+      "新",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She rides her bike to school every day.",
+    "zh": "她每天骑自行车去上学。",
+    "g": 2,
+    "cz": [
+     [
+      "每天",
+      1
+     ],
+     [
+      "骑",
+      2
+     ],
+     [
+      "自行车",
+      3
+     ],
+     [
+      "上学",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Tom cleaned his old bike carefully before he showed it to his friends.",
+    "zh": "汤姆在把旧自行车给朋友们看之前，仔细地把它擦干净。",
+    "g": 3,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "自行车",
+      4
+     ],
+     [
+      "朋友",
+      12
+     ],
+     [
+      "擦干净",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "birth",
+  "zh": "出生；诞生",
+  "syllables": [
+   "birth"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The baby's birth made us happy.",
+    "zh": "宝宝的出生让我们很开心。",
+    "g": 1,
+    "cz": [
+     [
+      "宝宝",
+      0
+     ],
+     [
+      "出生",
+      2
+     ],
+     [
+      "开心",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The baby panda's birth excited the whole zoo.",
+    "zh": "熊猫宝宝的出生让整个动物园都很兴奋。",
+    "g": 2,
+    "cz": [
+     [
+      "熊猫",
+      1
+     ],
+     [
+      "出生",
+      3
+     ],
+     [
+      "动物园",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The birth of my little sister was the happiest day for our family.",
+    "zh": "我妹妹的出生是我们全家最幸福的一天。",
+    "g": 3,
+    "cz": [
+     [
+      "妹妹",
+      5
+     ],
+     [
+      "出生",
+      1
+     ],
+     [
+      "全家",
+      12
+     ],
+     [
+      "幸福",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "biscuit",
+  "zh": "饼干",
+  "syllables": [
+   "bis",
+   "cuit"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I want a biscuit.",
+    "zh": "我想要一块饼干。",
+    "g": 1,
+    "cz": [
+     [
+      "想要",
+      1
+     ],
+     [
+      "一块",
+      2
+     ],
+     [
+      "饼干",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma baked sweet biscuits for us this morning.",
+    "zh": "奶奶今天早上为我们烤了甜饼干。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "早上",
+      7
+     ],
+     [
+      "烤",
+      1
+     ],
+     [
+      "饼干",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He dipped his biscuit into the warm milk and ate it quickly.",
+    "zh": "他把饼干浸到温热的牛奶里，很快就吃掉了。",
+    "g": 3,
+    "cz": [
+     [
+      "饼干",
+      3
+     ],
+     [
+      "浸",
+      1
+     ],
+     [
+      "牛奶",
+      7
+     ],
+     [
+      "吃掉",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bit",
+  "zh": "一点；少量",
+  "syllables": [
+   "bit"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I am a bit tired.",
+    "zh": "我有点累了。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "有点",
+      3
+     ],
+     [
+      "累",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This soup needs a bit more salt.",
+    "zh": "这道汤需要再多一点盐。",
+    "g": 2,
+    "cz": [
+     [
+      "汤",
+      1
+     ],
+     [
+      "一点",
+      4
+     ],
+     [
+      "盐",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "She felt a bit nervous before the concert, but her friends supported her.",
+    "zh": "音乐会开始前她有点紧张，但朋友们都支持她。",
+    "g": 3,
+    "cz": [
+     [
+      "音乐会",
+      7
+     ],
+     [
+      "有点",
+      3
+     ],
+     [
+      "紧张",
+      4
+     ],
+     [
+      "朋友",
+      10
+     ],
+     [
+      "支持",
+      11
+     ]
+    ]
+   }
+  ]
+ }
+]

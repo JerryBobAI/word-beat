@@ -1,0 +1,1987 @@
+[
+ {
+  "word": "mention",
+  "zh": "提到；说起",
+  "syllables": [
+   "men",
+   "tion"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Did you mention that?",
+    "zh": "你提到那件事了吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "提到",
+      2
+     ],
+     [
+      "那件事",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She did not mention the party to her parents.",
+    "zh": "她没有向父母提到那个聚会。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "父母",
+      8
+     ],
+     [
+      "提到",
+      3
+     ],
+     [
+      "聚会",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In his speech, the headmaster mentioned every helper who supported the school sports day.",
+    "zh": "在演讲中，校长提到了每一位支持学校运动日的帮手。",
+    "g": 3,
+    "cz": [
+     [
+      "演讲",
+      2
+     ],
+     [
+      "校长",
+      4
+     ],
+     [
+      "提到",
+      5
+     ],
+     [
+      "学校",
+      11
+     ],
+     [
+      "帮手",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "metal",
+  "zh": "金属",
+  "syllables": [
+   "met",
+   "al"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This key is metal.",
+    "zh": "这把钥匙是金属的。",
+    "g": 1,
+    "cz": [
+     [
+      "这把",
+      0
+     ],
+     [
+      "钥匙",
+      1
+     ],
+     [
+      "金属",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old bridge is built from strong metal.",
+    "zh": "这座旧桥是由坚固的金属建造的。",
+    "g": 2,
+    "cz": [
+     [
+      "旧桥",
+      2
+     ],
+     [
+      "坚固",
+      6
+     ],
+     [
+      "金属",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In art class, we used pieces of colorful metal to make small beautiful models.",
+    "zh": "在美术课上，我们用彩色的金属片制作了漂亮的小模型。",
+    "g": 3,
+    "cz": [
+     [
+      "美术课",
+      1
+     ],
+     [
+      "彩色",
+      7
+     ],
+     [
+      "金属",
+      8
+     ],
+     [
+      "模型",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "method",
+  "zh": "方法",
+  "syllables": [
+   "meth",
+   "od"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like this method.",
+    "zh": "我喜欢这个方法。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "这个",
+      2
+     ],
+     [
+      "方法",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher showed us a simple learning method.",
+    "zh": "老师给我们展示了一个简单的学习方法。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "展示",
+      2
+     ],
+     [
+      "简单",
+      5
+     ],
+     [
+      "方法",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Scientists developed a new method that helps blind people read books more easily.",
+    "zh": "科学家开发了一种新方法，帮助盲人更轻松地读书。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "新方法",
+      4
+     ],
+     [
+      "盲人",
+      7
+     ],
+     [
+      "读书",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "metre",
+  "zh": "米；公尺",
+  "syllables": [
+   "me",
+   "tre"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The rope is one metre long.",
+    "zh": "这根绳子有一米长。",
+    "g": 1,
+    "cz": [
+     [
+      "绳子",
+      1
+     ],
+     [
+      "一米",
+      4
+     ],
+     [
+      "长",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The new desk is about one metre wide.",
+    "zh": "这张新桌子大约一米宽。",
+    "g": 2,
+    "cz": [
+     [
+      "桌子",
+      2
+     ],
+     [
+      "大约",
+      4
+     ],
+     [
+      "一米",
+      6
+     ],
+     [
+      "宽",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The swimming pool in our park is twenty-five metres long and ten metres wide.",
+    "zh": "我们公园的游泳池长二十五米，宽十米。",
+    "g": 3,
+    "cz": [
+     [
+      "公园",
+      5
+     ],
+     [
+      "游泳池",
+      2
+     ],
+     [
+      "二十五米",
+      8
+     ],
+     [
+      "十米",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mile",
+  "zh": "英里",
+  "syllables": [
+   "mile"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The school is one mile away.",
+    "zh": "学校在一英里之外。",
+    "g": 1,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "一英里",
+      4
+     ],
+     [
+      "之外",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "They ran the last mile together as a team.",
+    "zh": "他们作为一个团队一起跑完了最后一英里。",
+    "g": 2,
+    "cz": [
+     [
+      "团队",
+      8
+     ],
+     [
+      "一起",
+      5
+     ],
+     [
+      "跑完",
+      1
+     ],
+     [
+      "一英里",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa walked two miles every morning when he was a young postman.",
+    "zh": "爷爷年轻时当邮递员，每天早上走两英里。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "邮递员",
+      11
+     ],
+     [
+      "早上",
+      5
+     ],
+     [
+      "两英里",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "minute",
+  "zh": "分钟",
+  "syllables": [
+   "min",
+   "ute"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Wait a minute, please.",
+    "zh": "请等一分钟。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      3
+     ],
+     [
+      "等",
+      0
+     ],
+     [
+      "一分钟",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The bus will arrive in five minutes.",
+    "zh": "公交车将在五分钟后到达。",
+    "g": 2,
+    "cz": [
+     [
+      "公交车",
+      1
+     ],
+     [
+      "五分钟",
+      6
+     ],
+     [
+      "到达",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Every minute of the school concert was exciting and full of joy.",
+    "zh": "学校音乐会的每一分钟都令人兴奋、充满欢乐。",
+    "g": 3,
+    "cz": [
+     [
+      "音乐会",
+      5
+     ],
+     [
+      "每一分钟",
+      1
+     ],
+     [
+      "兴奋",
+      7
+     ],
+     [
+      "欢乐",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "model",
+  "zh": "模型；榜样",
+  "syllables": [
+   "mod",
+   "el"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I built a model.",
+    "zh": "我做了个模型。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "做了个",
+      1
+     ],
+     [
+      "模型",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My brother made a model plane last weekend.",
+    "zh": "我哥哥上周末做了一个飞机模型。",
+    "g": 2,
+    "cz": [
+     [
+      "哥哥",
+      1
+     ],
+     [
+      "周末",
+      7
+     ],
+     [
+      "模型",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The science museum shows a huge model of the solar system that visitors love.",
+    "zh": "科学博物馆展示了一个游客们喜爱的巨大太阳系模型。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      2
+     ],
+     [
+      "游客",
+      12
+     ],
+     [
+      "太阳系",
+      9
+     ],
+     [
+      "模型",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "monitor",
+  "zh": "班长；显示器",
+  "syllables": [
+   "mo",
+   "ni",
+   "tor"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She is our monitor.",
+    "zh": "她是我们的班长。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "我们",
+      2
+     ],
+     [
+      "班长",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The class monitor collects the books every afternoon.",
+    "zh": "班长每天下午收集书本。",
+    "g": 2,
+    "cz": [
+     [
+      "班长",
+      2
+     ],
+     [
+      "收集",
+      3
+     ],
+     [
+      "书本",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our computer monitor stopped working, so the teacher moved our desks to another room.",
+    "zh": "我们的电脑显示器坏了，所以老师把我们的桌子搬到了另一个房间。",
+    "g": 3,
+    "cz": [
+     [
+      "显示器",
+      2
+     ],
+     [
+      "老师",
+      7
+     ],
+     [
+      "桌子",
+      10
+     ],
+     [
+      "房间",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "month",
+  "zh": "月；月份",
+  "syllables": [
+   "month"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This month is May.",
+    "zh": "这个月是五月。",
+    "g": 1,
+    "cz": [
+     [
+      "这个月",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "五月",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We visit our grandparents once a month.",
+    "zh": "我们每个月看望一次祖父母。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "每个月",
+      6
+     ],
+     [
+      "看望",
+      1
+     ],
+     [
+      "祖父母",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "After months of practice, the young football team won their first important match.",
+    "zh": "经过几个月的练习，这支年轻的足球队赢得了第一场重要比赛。",
+    "g": 3,
+    "cz": [
+     [
+      "几个月",
+      1
+     ],
+     [
+      "练习",
+      3
+     ],
+     [
+      "足球队",
+      7
+     ],
+     [
+      "重要",
+      11
+     ],
+     [
+      "比赛",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "most",
+  "zh": "最；大多数",
+  "syllables": [
+   "most"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "She reads the most.",
+    "zh": "她读得最多。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "读",
+      1
+     ],
+     [
+      "最多",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Most students in our class love music lessons.",
+    "zh": "我们班的大多数学生都喜爱音乐课。",
+    "g": 2,
+    "cz": [
+     [
+      "我们班",
+      3
+     ],
+     [
+      "大多数",
+      0
+     ],
+     [
+      "学生",
+      1
+     ],
+     [
+      "喜爱",
+      5
+     ],
+     [
+      "音乐",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The most exciting part of the trip was watching the sunset over the lake.",
+    "zh": "旅行中最激动人心的部分是在湖边看日落。",
+    "g": 3,
+    "cz": [
+     [
+      "旅行",
+      6
+     ],
+     [
+      "最",
+      1
+     ],
+     [
+      "激动人心",
+      2
+     ],
+     [
+      "湖",
+      13
+     ],
+     [
+      "日落",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "movie",
+  "zh": "电影",
+  "syllables": [
+   "mov",
+   "ie"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The movie was funny.",
+    "zh": "这部电影很有趣。",
+    "g": 1,
+    "cz": [
+     [
+      "这",
+      0
+     ],
+     [
+      "电影",
+      1
+     ],
+     [
+      "有趣",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We watched an exciting movie last night.",
+    "zh": "昨晚我们看了一部激动人心的电影。",
+    "g": 2,
+    "cz": [
+     [
+      "昨晚",
+      6
+     ],
+     [
+      "激动人心",
+      3
+     ],
+     [
+      "电影",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The whole family went to the cinema to see the new movie about animals.",
+    "zh": "全家人去电影院看那部关于动物的新电影。",
+    "g": 3,
+    "cz": [
+     [
+      "全家",
+      2
+     ],
+     [
+      "电影院",
+      6
+     ],
+     [
+      "动物",
+      13
+     ],
+     [
+      "新电影",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "murder",
+  "zh": "谋杀",
+  "syllables": [
+   "mur",
+   "der"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The book is about a murder.",
+    "zh": "这本书是关于一起谋杀案的。",
+    "g": 1,
+    "cz": [
+     [
+      "这",
+      0
+     ],
+     [
+      "书",
+      1
+     ],
+     [
+      "谋杀",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The young detective solved the murder case quickly.",
+    "zh": "年轻侦探很快破了谋杀案。",
+    "g": 2,
+    "cz": [
+     [
+      "侦探",
+      2
+     ],
+     [
+      "破",
+      3
+     ],
+     [
+      "谋杀案",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the famous novel, clever detective Holmes carefully solves a difficult murder in London.",
+    "zh": "在这部著名小说中，聪明的侦探福尔摩斯仔细地破获了伦敦的一起谋杀案。",
+    "g": 3,
+    "cz": [
+     [
+      "著名小说",
+      3
+     ],
+     [
+      "侦探",
+      5
+     ],
+     [
+      "伦敦",
+      13
+     ],
+     [
+      "谋杀案",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "my",
+  "zh": "我的",
+  "syllables": [
+   "my"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "det",
+  "sents": [
+   {
+    "t": "This is my book.",
+    "zh": "这是我的书。",
+    "g": 1,
+    "cz": [
+     [
+      "这",
+      0
+     ],
+     [
+      "我的",
+      2
+     ],
+     [
+      "书",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My best friend lives near my house.",
+    "zh": "我最好的朋友住在我家附近。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "朋友",
+      2
+     ],
+     [
+      "我家",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My grandmother tells my little cousin wonderful stories about her childhood in the countryside.",
+    "zh": "我的奶奶给我表弟讲她童年在乡下生活的精彩故事。",
+    "g": 3,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "奶奶",
+      1
+     ],
+     [
+      "表弟",
+      5
+     ],
+     [
+      "童年",
+      10
+     ],
+     [
+      "乡下",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "myself",
+  "zh": "我自己",
+  "syllables": [
+   "my",
+   "self"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "I can do it myself.",
+    "zh": "我能自己做。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "自己",
+      4
+     ],
+     [
+      "做",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "I taught myself how to play the guitar.",
+    "zh": "我自学了如何弹吉他。",
+    "g": 2,
+    "cz": [
+     [
+      "自学",
+      2
+     ],
+     [
+      "弹",
+      5
+     ],
+     [
+      "吉他",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After many failed tries, I finally taught myself to swim across the whole pool.",
+    "zh": "经过多次失败的尝试，我终于教会了自己游过整个泳池。",
+    "g": 3,
+    "cz": [
+     [
+      "失败",
+      2
+     ],
+     [
+      "尝试",
+      3
+     ],
+     [
+      "自己",
+      7
+     ],
+     [
+      "泳池",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "name",
+  "zh": "名字；命名",
+  "syllables": [
+   "name"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her name is Lily.",
+    "zh": "她的名字叫莉莉。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "名字",
+      1
+     ],
+     [
+      "叫",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "What is the name of your new puppy?",
+    "zh": "你的新小狗叫什么名字？",
+    "g": 2,
+    "cz": [
+     [
+      "你的",
+      5
+     ],
+     [
+      "小狗",
+      7
+     ],
+     [
+      "名字",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The young scientist named a newly discovered flower after her beloved primary school teacher.",
+    "zh": "这位年轻的科学家用她心爱的小学老师的名字命名了一朵新发现的花。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      2
+     ],
+     [
+      "命名",
+      3
+     ],
+     [
+      "花",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "natural",
+  "zh": "自然的；天然",
+  "syllables": [
+   "nat",
+   "u",
+   "ral"
+  ],
+  "tones": [
+   3,
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We use natural soap.",
+    "zh": "我们使用天然肥皂。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "天然",
+      2
+     ],
+     [
+      "肥皂",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The island has many natural hot springs.",
+    "zh": "这座岛有许多天然温泉。",
+    "g": 2,
+    "cz": [
+     [
+      "岛",
+      1
+     ],
+     [
+      "天然",
+      4
+     ],
+     [
+      "温泉",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The nature club teaches children to protect the natural homes of wild animals.",
+    "zh": "自然俱乐部教孩子们保护野生动物的天然家园。",
+    "g": 3,
+    "cz": [
+     [
+      "自然",
+      1
+     ],
+     [
+      "孩子",
+      4
+     ],
+     [
+      "野生动物",
+      11
+     ],
+     [
+      "天然",
+      8
+     ],
+     [
+      "家园",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nearly",
+  "zh": "几乎；差不多",
+  "syllables": [
+   "near",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "It is nearly ready.",
+    "zh": "它差不多好了。",
+    "g": 1,
+    "cz": [
+     [
+      "它",
+      0
+     ],
+     [
+      "差不多",
+      2
+     ],
+     [
+      "好",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The train arrived nearly ten minutes late.",
+    "zh": "火车晚点了将近十分钟。",
+    "g": 2,
+    "cz": [
+     [
+      "火车",
+      1
+     ],
+     [
+      "晚点",
+      6
+     ],
+     [
+      "将近",
+      3
+     ],
+     [
+      "十分钟",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After running for an hour, the tired runners had nearly reached the hill top.",
+    "zh": "跑了一个小时后，疲惫的赛跑者几乎到达了山顶。",
+    "g": 3,
+    "cz": [
+     [
+      "跑",
+      1
+     ],
+     [
+      "小时",
+      4
+     ],
+     [
+      "赛跑者",
+      7
+     ],
+     [
+      "几乎",
+      9
+     ],
+     [
+      "山顶",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "neighbour",
+  "zh": "邻居",
+  "syllables": [
+   "neigh",
+   "bour"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My neighbour is kind.",
+    "zh": "我的邻居很友善。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "邻居",
+      1
+     ],
+     [
+      "友善",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our friendly neighbour waters the flowers when we travel.",
+    "zh": "我们友善的邻居在我们旅行时给花浇水。",
+    "g": 2,
+    "cz": [
+     [
+      "邻居",
+      2
+     ],
+     [
+      "旅行",
+      8
+     ],
+     [
+      "花",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The kind old neighbour next door often shares fresh vegetables from her garden.",
+    "zh": "隔壁善良的老邻居经常分享她花园里的新鲜蔬菜。",
+    "g": 3,
+    "cz": [
+     [
+      "邻居",
+      3
+     ],
+     [
+      "分享",
+      7
+     ],
+     [
+      "花园",
+      12
+     ],
+     [
+      "蔬菜",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nervous",
+  "zh": "紧张的",
+  "syllables": [
+   "ner",
+   "vous"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "I feel nervous today.",
+    "zh": "我今天感到紧张。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "今天",
+      3
+     ],
+     [
+      "紧张",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "She was nervous before the piano contest.",
+    "zh": "钢琴比赛前她很紧张。",
+    "g": 2,
+    "cz": [
+     [
+      "钢琴",
+      5
+     ],
+     [
+      "比赛",
+      6
+     ],
+     [
+      "紧张",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Although he felt nervous on stage, the brave boy finished his song.",
+    "zh": "虽然在台上很紧张，但这个勇敢的男孩唱完了他的歌。",
+    "g": 3,
+    "cz": [
+     [
+      "紧张",
+      3
+     ],
+     [
+      "勇敢",
+      7
+     ],
+     [
+      "男孩",
+      8
+     ],
+     [
+      "歌",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "newspaper",
+  "zh": "报纸",
+  "syllables": [
+   "news",
+   "pa",
+   "per"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad reads the newspaper.",
+    "zh": "爸爸看报纸。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "看",
+      1
+     ],
+     [
+      "报纸",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa reads the morning newspaper with his tea.",
+    "zh": "爷爷边喝茶边看晨报。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "喝茶",
+      7
+     ],
+     [
+      "晨报",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The students wrote their own school newspaper to share news about clubs and sports.",
+    "zh": "学生们编写自己的学校报纸，分享俱乐部和体育的新闻。",
+    "g": 3,
+    "cz": [
+     [
+      "学生",
+      1
+     ],
+     [
+      "学校报纸",
+      6
+     ],
+     [
+      "俱乐部",
+      11
+     ],
+     [
+      "新闻",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ninety",
+  "zh": "九十",
+  "syllables": [
+   "nine",
+   "ty"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "num",
+  "sents": [
+   {
+    "t": "My grandpa is ninety.",
+    "zh": "我爷爷九十岁。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "爷爷",
+      1
+     ],
+     [
+      "九十",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The library holds nearly ninety thousand books.",
+    "zh": "图书馆藏书近九万册。",
+    "g": 2,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "藏书",
+      2
+     ],
+     [
+      "九万",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The famous writer finished her ninetieth birthday celebration surrounded by ninety warm letters.",
+    "zh": "这位著名作家在九十封温暖的信件陪伴下庆祝了九十岁生日。",
+    "g": 3,
+    "cz": [
+     [
+      "著名",
+      1
+     ],
+     [
+      "作家",
+      2
+     ],
+     [
+      "九十封",
+      10
+     ],
+     [
+      "信件",
+      12
+     ],
+     [
+      "生日",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ninth",
+  "zh": "第九",
+  "syllables": [
+   "ninth"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "num",
+  "sents": [
+   {
+    "t": "It is my ninth birthday.",
+    "zh": "这是我的九岁生日。",
+    "g": 1,
+    "cz": [
+     [
+      "这",
+      0
+     ],
+     [
+      "九岁",
+      3
+     ],
+     [
+      "生日",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her house is the ninth on the left.",
+    "zh": "她的家在左边第九个。",
+    "g": 2,
+    "cz": [
+     [
+      "家",
+      1
+     ],
+     [
+      "左边",
+      7
+     ],
+     [
+      "第九个",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "On the ninth day of camp, the children finally saw a shooting star.",
+    "zh": "在夏令营的第九天，孩子们终于看到了一颗流星。",
+    "g": 3,
+    "cz": [
+     [
+      "夏令营",
+      5
+     ],
+     [
+      "第九天",
+      2
+     ],
+     [
+      "孩子",
+      7
+     ],
+     [
+      "流星",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nobody",
+  "zh": "没有人",
+  "syllables": [
+   "no",
+   "bo",
+   "dy"
+  ],
+  "tones": [
+   5,
+   1,
+   3
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "Nobody is in the room.",
+    "zh": "房间里没有人。",
+    "g": 1,
+    "cz": [
+     [
+      "房间",
+      4
+     ],
+     [
+      "里",
+      2
+     ],
+     [
+      "没有人",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Nobody forgot to bring food to the picnic.",
+    "zh": "没有人忘记带食物去野餐。",
+    "g": 2,
+    "cz": [
+     [
+      "没有人",
+      0
+     ],
+     [
+      "忘记",
+      1
+     ],
+     [
+      "食物",
+      4
+     ],
+     [
+      "野餐",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "When the heavy rain started, nobody in the park complained about the weather.",
+    "zh": "当大雨开始下时，公园里没有人抱怨天气。",
+    "g": 3,
+    "cz": [
+     [
+      "大雨",
+      3
+     ],
+     [
+      "公园",
+      8
+     ],
+     [
+      "没有人",
+      5
+     ],
+     [
+      "抱怨",
+      9
+     ],
+     [
+      "天气",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nod",
+  "zh": "点头",
+  "syllables": [
+   "nod"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I nod and smile.",
+    "zh": "我点头微笑。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "点头",
+      1
+     ],
+     [
+      "微笑",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She gave me a friendly nod in class.",
+    "zh": "她在课堂上向我友好地点了点头。",
+    "g": 2,
+    "cz": [
+     [
+      "课堂",
+      7
+     ],
+     [
+      "友好",
+      4
+     ],
+     [
+      "点头",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The audience nodded with delight when the little dancers finished their cheerful performance.",
+    "zh": "当小舞者们结束欢乐的表演时，观众们高兴地点头。",
+    "g": 3,
+    "cz": [
+     [
+      "舞者",
+      8
+     ],
+     [
+      "表演",
+      12
+     ],
+     [
+      "观众",
+      1
+     ],
+     [
+      "点头",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "none",
+  "zh": "没有一个；毫无",
+  "syllables": [
+   "none"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "None of the apples are bad.",
+    "zh": "这些苹果没有一个坏。",
+    "g": 1,
+    "cz": [
+     [
+      "苹果",
+      3
+     ],
+     [
+      "一个",
+      0
+     ],
+     [
+      "坏",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "None of my friends missed the school concert.",
+    "zh": "我的朋友没有一个错过学校音乐会。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      2
+     ],
+     [
+      "朋友",
+      3
+     ],
+     [
+      "一个",
+      0
+     ],
+     [
+      "音乐会",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Although the journey was tiring, none of the young travellers wanted to stop exploring.",
+    "zh": "虽然旅程很累，但没有一个年轻旅行者想停止探索。",
+    "g": 3,
+    "cz": [
+     [
+      "旅程",
+      2
+     ],
+     [
+      "没有一个",
+      5
+     ],
+     [
+      "旅行者",
+      9
+     ],
+     [
+      "探索",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

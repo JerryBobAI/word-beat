@@ -1,0 +1,1873 @@
+[
+ {
+  "word": "cruel",
+  "zh": "残忍的；残酷的",
+  "syllables": [
+   "cru",
+   "el"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "It is cruel to hurt animals.",
+    "zh": "伤害动物是残忍的。",
+    "g": 1,
+    "cz": [
+     [
+      "伤害",
+      4
+     ],
+     [
+      "动物",
+      5
+     ],
+     [
+      "残忍",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Nobody likes people who are cruel to pets.",
+    "zh": "没有人喜欢对宠物残忍的人。",
+    "g": 2,
+    "cz": [
+     [
+      "没有人",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "宠物",
+      7
+     ],
+     [
+      "残忍",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Being cruel to others only makes everyone around us feel sad.",
+    "zh": "对别人残忍只会让我们身边的每个人都难过。",
+    "g": 3,
+    "cz": [
+     [
+      "别人",
+      3
+     ],
+     [
+      "残忍",
+      1
+     ],
+     [
+      "难过",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "daily",
+  "zh": "每日的；日常",
+  "syllables": [
+   "dai",
+   "ly"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Walking is my daily exercise.",
+    "zh": "散步是我的日常锻炼。",
+    "g": 1,
+    "cz": [
+     [
+      "散步",
+      0
+     ],
+     [
+      "我",
+      2
+     ],
+     [
+      "日常",
+      3
+     ],
+     [
+      "锻炼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Reading English news is part of his daily study.",
+    "zh": "读英语新闻是他日常学习的一部分。",
+    "g": 2,
+    "cz": [
+     [
+      "读",
+      0
+     ],
+     [
+      "英语",
+      1
+     ],
+     [
+      "日常",
+      7
+     ],
+     [
+      "学习",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Grandma says her daily walk by the river keeps her healthy.",
+    "zh": "奶奶说每天去河边散步让她保持健康。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "每天",
+      3
+     ],
+     [
+      "河边",
+      7
+     ],
+     [
+      "健康",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "danger",
+  "zh": "危险",
+  "syllables": [
+   "dan",
+   "ger"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The sign says danger here.",
+    "zh": "牌子上写着危险。",
+    "g": 1,
+    "cz": [
+     [
+      "牌子",
+      0
+     ],
+     [
+      "写着",
+      2
+     ],
+     [
+      "危险",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Swimming in this river is full of danger.",
+    "zh": "在这条河里游泳充满危险。",
+    "g": 2,
+    "cz": [
+     [
+      "河",
+      3
+     ],
+     [
+      "游泳",
+      0
+     ],
+     [
+      "危险",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The teacher warned us about the danger of red lights.",
+    "zh": "老师提醒我们注意红灯的危险。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "红灯",
+      8
+     ],
+     [
+      "危险",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dead",
+  "zh": "死的；枯萎的",
+  "syllables": [
+   "dead"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The old tree is dead.",
+    "zh": "那棵老树死了。",
+    "g": 1,
+    "cz": [
+     [
+      "那棵",
+      0
+     ],
+     [
+      "老树",
+      2
+     ],
+     [
+      "死",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We found a dead bird on the path.",
+    "zh": "我们在小路上发现一只死鸟。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "小路",
+      7
+     ],
+     [
+      "死鸟",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The gardener cut away the dead branches so new flowers could grow in spring.",
+    "zh": "园丁剪掉枯枝，好让新花在春天生长。",
+    "g": 3,
+    "cz": [
+     [
+      "园丁",
+      1
+     ],
+     [
+      "枯枝",
+      5
+     ],
+     [
+      "新花",
+      9
+     ],
+     [
+      "春天",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "deaf",
+  "zh": "聋的",
+  "syllables": [
+   "deaf"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My uncle is deaf.",
+    "zh": "我的叔叔是聋的。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "聋",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old dog has gone deaf and cannot hear.",
+    "zh": "那只老狗变聋了，听不见声音。",
+    "g": 2,
+    "cz": [
+     [
+      "老狗",
+      2
+     ],
+     [
+      "聋",
+      5
+     ],
+     [
+      "声音",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Our class learned sign language to talk with deaf students.",
+    "zh": "我们班学了手语来和聋哑学生交谈。",
+    "g": 3,
+    "cz": [
+     [
+      "班",
+      1
+     ],
+     [
+      "手语",
+      3
+     ],
+     [
+      "聋哑学生",
+      8
+     ],
+     [
+      "交谈",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "death",
+  "zh": "死亡",
+  "syllables": [
+   "death"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The book talks about death.",
+    "zh": "这本书谈论死亡。",
+    "g": 1,
+    "cz": [
+     [
+      "书",
+      1
+     ],
+     [
+      "谈论",
+      2
+     ],
+     [
+      "死亡",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The death of her goldfish made her very sad.",
+    "zh": "金鱼的死让她非常难过。",
+    "g": 2,
+    "cz": [
+     [
+      "金鱼",
+      4
+     ],
+     [
+      "死",
+      1
+     ],
+     [
+      "难过",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In many old stories, the death of winter brings a warm and colourful spring.",
+    "zh": "在许多古老的故事里，冬天的逝去带来温暖多彩的春天。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      3
+     ],
+     [
+      "逝去",
+      5
+     ],
+     [
+      "春天",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "decision",
+  "zh": "决定",
+  "syllables": [
+   "de",
+   "ci",
+   "sion"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "It is a hard decision.",
+    "zh": "这是个艰难的决定。",
+    "g": 1,
+    "cz": [
+     [
+      "这",
+      0
+     ],
+     [
+      "艰难",
+      3
+     ],
+     [
+      "决定",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "They made a quick decision to stay at home.",
+    "zh": "他们快速决定待在家里。",
+    "g": 2,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "快速",
+      3
+     ],
+     [
+      "决定",
+      4
+     ],
+     [
+      "家",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After talking with her parents, she made the decision to join the school band.",
+    "zh": "和父母商量后，她决定加入学校乐队。",
+    "g": 3,
+    "cz": [
+     [
+      "父母",
+      4
+     ],
+     [
+      "决定",
+      8
+     ],
+     [
+      "学校乐队",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dentist",
+  "zh": "牙医",
+  "syllables": [
+   "den",
+   "tist"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The dentist is very kind.",
+    "zh": "这位牙医很和善。",
+    "g": 1,
+    "cz": [
+     [
+      "这位",
+      0
+     ],
+     [
+      "牙医",
+      1
+     ],
+     [
+      "和善",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "I go to the dentist twice every year.",
+    "zh": "我每年看两次牙医。",
+    "g": 2,
+    "cz": [
+     [
+      "每年",
+      6
+     ],
+     [
+      "两次",
+      5
+     ],
+     [
+      "牙医",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My little brother was afraid of the dentist, but she gave him a sticker.",
+    "zh": "我弟弟害怕牙医，但她给了他一张贴纸。",
+    "g": 3,
+    "cz": [
+     [
+      "弟弟",
+      2
+     ],
+     [
+      "牙医",
+      7
+     ],
+     [
+      "贴纸",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "describe",
+  "zh": "描述；形容",
+  "syllables": [
+   "de",
+   "scribe"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Can you describe your dog?",
+    "zh": "你能描述你的狗吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "描述",
+      2
+     ],
+     [
+      "狗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Words cannot describe how beautiful the sunset was.",
+    "zh": "言语无法形容那日落有多美。",
+    "g": 2,
+    "cz": [
+     [
+      "言语",
+      0
+     ],
+     [
+      "形容",
+      2
+     ],
+     [
+      "日落",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The writer used simple words to describe the small village of her childhood.",
+    "zh": "作家用简单的词描述她童年的小村庄。",
+    "g": 3,
+    "cz": [
+     [
+      "作家",
+      1
+     ],
+     [
+      "词",
+      4
+     ],
+     [
+      "描述",
+      6
+     ],
+     [
+      "村庄",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "development",
+  "zh": "发展；开发",
+  "syllables": [
+   "de",
+   "ve",
+   "lop",
+   "ment"
+  ],
+  "tones": [
+   2,
+   3,
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Reading helps the development of minds.",
+    "zh": "阅读帮助思维的发展。",
+    "g": 1,
+    "cz": [
+     [
+      "阅读",
+      0
+     ],
+     [
+      "思维",
+      5
+     ],
+     [
+      "发展",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The development of the city took many years.",
+    "zh": "这座城市的发展花了许多年。",
+    "g": 2,
+    "cz": [
+     [
+      "城市",
+      4
+     ],
+     [
+      "发展",
+      1
+     ],
+     [
+      "许多年",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Good sleep is important for the healthy development of a child's body and brain.",
+    "zh": "良好的睡眠对孩子身体和大脑的健康发育很重要。",
+    "g": 3,
+    "cz": [
+     [
+      "良好",
+      0
+     ],
+     [
+      "睡眠",
+      1
+     ],
+     [
+      "发育",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dialogue",
+  "zh": "对话",
+  "syllables": [
+   "di",
+   "a",
+   "logue"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We read a funny dialogue.",
+    "zh": "我们读了一段有趣的对话。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "有趣",
+      3
+     ],
+     [
+      "对话",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked us to write a short dialogue.",
+    "zh": "老师让我们写一段简短的对话。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "写",
+      5
+     ],
+     [
+      "对话",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Most of the movie is a long dialogue between the boy and his grandfather.",
+    "zh": "这部电影大部分是男孩和爷爷之间的长对话。",
+    "g": 3,
+    "cz": [
+     [
+      "电影",
+      3
+     ],
+     [
+      "男孩",
+      10
+     ],
+     [
+      "爷爷",
+      13
+     ],
+     [
+      "对话",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dictionary",
+  "zh": "字典；词典",
+  "syllables": [
+   "dic",
+   "tion",
+   "ary"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Look it up in the dictionary.",
+    "zh": "在词典里查一查。",
+    "g": 1,
+    "cz": [
+     [
+      "词典",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She keeps an English dictionary on her desk.",
+    "zh": "她书桌上放着一本英语词典。",
+    "g": 2,
+    "cz": [
+     [
+      "书桌",
+      7
+     ],
+     [
+      "英语",
+      3
+     ],
+     [
+      "词典",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher says the dictionary is the best friend of every reader.",
+    "zh": "我们的老师说，词典是每位读者最好的朋友。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "词典",
+      4
+     ],
+     [
+      "朋友",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "difference",
+  "zh": "不同；差别",
+  "syllables": [
+   "dif",
+   "fe",
+   "rence"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "There is a big difference.",
+    "zh": "有很大的不同。",
+    "g": 1,
+    "cz": [
+     [
+      "很大",
+      3
+     ],
+     [
+      "不同",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Can you see the difference between the two pictures?",
+    "zh": "你能看出两幅画之间的差别吗？",
+    "g": 2,
+    "cz": [
+     [
+      "两幅",
+      7
+     ],
+     [
+      "画",
+      8
+     ],
+     [
+      "差别",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "One kind word can make a real difference to a sad friend.",
+    "zh": "一句善意的话能给难过的朋友带来真正的不同。",
+    "g": 3,
+    "cz": [
+     [
+      "话",
+      2
+     ],
+     [
+      "朋友",
+      11
+     ],
+     [
+      "不同",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "difficulty",
+  "zh": "困难",
+  "syllables": [
+   "dif",
+   "fi",
+   "cul",
+   "ty"
+  ],
+  "tones": [
+   2,
+   3,
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I have no difficulty at all.",
+    "zh": "我完全没有困难。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "完全",
+      2
+     ],
+     [
+      "困难",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He finished the work without any difficulty.",
+    "zh": "他毫无困难地完成了工作。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "困难",
+      6
+     ],
+     [
+      "工作",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Although learning a new language has its difficulty, daily practice really works.",
+    "zh": "虽然学新语言有困难，但每天练习真的很有效。",
+    "g": 3,
+    "cz": [
+     [
+      "语言",
+      4
+     ],
+     [
+      "困难",
+      7
+     ],
+     [
+      "练习",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "director",
+  "zh": "导演；主任",
+  "syllables": [
+   "di",
+   "rec",
+   "tor"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The director is my uncle.",
+    "zh": "这位导演是我叔叔。",
+    "g": 1,
+    "cz": [
+     [
+      "这位",
+      0
+     ],
+     [
+      "导演",
+      1
+     ],
+     [
+      "叔叔",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The film director worked on it for two years.",
+    "zh": "这位电影导演为它工作了两年。",
+    "g": 2,
+    "cz": [
+     [
+      "电影",
+      1
+     ],
+     [
+      "导演",
+      2
+     ],
+     [
+      "两年",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The young director thanked everyone who helped the school play succeed.",
+    "zh": "这位年轻导演感谢帮助学校话剧成功的每一个人。",
+    "g": 3,
+    "cz": [
+     [
+      "导演",
+      2
+     ],
+     [
+      "学校话剧",
+      9
+     ],
+     [
+      "成功",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "discovery",
+  "zh": "发现",
+  "syllables": [
+   "di",
+   "sco",
+   "very"
+  ],
+  "tones": [
+   2,
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "It is an exciting discovery.",
+    "zh": "这是一个激动人心的发现。",
+    "g": 1,
+    "cz": [
+     [
+      "激动人心",
+      3
+     ],
+     [
+      "发现",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The children made a surprising discovery in the garden.",
+    "zh": "孩子们在花园里有了惊人的发现。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "花园",
+      8
+     ],
+     [
+      "发现",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Every new discovery in science starts with a simple curious question.",
+    "zh": "科学里的每个新发现都始于一个简单的问题。",
+    "g": 3,
+    "cz": [
+     [
+      "科学",
+      4
+     ],
+     [
+      "发现",
+      2
+     ],
+     [
+      "问题",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "discuss",
+  "zh": "讨论",
+  "syllables": [
+   "dis",
+   "cuss"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Let's discuss the plan.",
+    "zh": "我们来讨论这个计划。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "讨论",
+      1
+     ],
+     [
+      "计划",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The class will discuss the book next week.",
+    "zh": "班级下周将讨论这本书。",
+    "g": 2,
+    "cz": [
+     [
+      "班级",
+      1
+     ],
+     [
+      "下周",
+      6
+     ],
+     [
+      "讨论",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "After dinner, the whole family sat together to discuss the spring holiday trip.",
+    "zh": "晚饭后，全家人坐在一起讨论春假旅行。",
+    "g": 3,
+    "cz": [
+     [
+      "晚饭",
+      1
+     ],
+     [
+      "全家人",
+      4
+     ],
+     [
+      "讨论",
+      8
+     ],
+     [
+      "春假",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "discussion",
+  "zh": "讨论",
+  "syllables": [
+   "dis",
+   "cus",
+   "sion"
+  ],
+  "tones": [
+   2,
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We had a long discussion.",
+    "zh": "我们进行了长时间的讨论。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "长时间",
+      3
+     ],
+     [
+      "讨论",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The discussion about the school trip was very lively.",
+    "zh": "关于学校旅行的讨论非常热烈。",
+    "g": 2,
+    "cz": [
+     [
+      "学校旅行",
+      4
+     ],
+     [
+      "讨论",
+      1
+     ],
+     [
+      "热烈",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After a calm discussion, the two friends agreed on the same plan.",
+    "zh": "经过平静的讨论，两个朋友同意了同一个计划。",
+    "g": 3,
+    "cz": [
+     [
+      "讨论",
+      3
+     ],
+     [
+      "朋友",
+      6
+     ],
+     [
+      "计划",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dismiss",
+  "zh": "解散；不予理会",
+  "syllables": [
+   "dis",
+   "miss"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The teacher will dismiss us soon.",
+    "zh": "老师很快就解散我们。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "很快",
+      2
+     ],
+     [
+      "解散",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Do not dismiss his idea before you hear it.",
+    "zh": "听到之前不要理会他的想法。",
+    "g": 2,
+    "cz": [
+     [
+      "听到",
+      7
+     ],
+     [
+      "理会",
+      2
+     ],
+     [
+      "想法",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The coach never dismissed the team early even after hard training.",
+    "zh": "即使刻苦训练后，教练也从不提前解散队伍。",
+    "g": 3,
+    "cz": [
+     [
+      "刻苦训练",
+      10
+     ],
+     [
+      "教练",
+      1
+     ],
+     [
+      "解散",
+      3
+     ],
+     [
+      "队伍",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "downstairs",
+  "zh": "楼下",
+  "syllables": [
+   "down",
+   "stairs"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Grandma is waiting downstairs.",
+    "zh": "奶奶在楼下等着。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "楼下",
+      3
+     ],
+     [
+      "等着",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "I heard a strange noise from downstairs.",
+    "zh": "我听到楼下传来奇怪的声音。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "楼下",
+      6
+     ],
+     [
+      "声音",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every morning, Dad goes downstairs first to make warm milk for the family.",
+    "zh": "每天早上，爸爸都先下楼为家人做热牛奶。",
+    "g": 3,
+    "cz": [
+     [
+      "每天早上",
+      1
+     ],
+     [
+      "爸爸",
+      2
+     ],
+     [
+      "下楼",
+      4
+     ],
+     [
+      "家人",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dozen",
+  "zh": "一打；十二个",
+  "syllables": [
+   "doz",
+   "en"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Please buy a dozen eggs.",
+    "zh": "请买一打鸡蛋。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "一打",
+      3
+     ],
+     [
+      "鸡蛋",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She baked two dozen cookies for the party.",
+    "zh": "她为派对烤了两打饼干。",
+    "g": 2,
+    "cz": [
+     [
+      "派对",
+      7
+     ],
+     [
+      "两打",
+      3
+     ],
+     [
+      "饼干",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "At the market, grandpa bought a dozen apples for the children.",
+    "zh": "在市场上，爷爷买了一打苹果给孩子们。",
+    "g": 3,
+    "cz": [
+     [
+      "市场",
+      2
+     ],
+     [
+      "爷爷",
+      3
+     ],
+     [
+      "一打",
+      6
+     ],
+     [
+      "苹果",
+      7
+     ],
+     [
+      "孩子们",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "drawer",
+  "zh": "抽屉",
+  "syllables": [
+   "drawer"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My keys are in the drawer.",
+    "zh": "我的钥匙在抽屉里。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "钥匙",
+      1
+     ],
+     [
+      "抽屉",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She keeps her secret notes in the top drawer.",
+    "zh": "她把秘密笔记放在最上面的抽屉里。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "笔记",
+      4
+     ],
+     [
+      "抽屉",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Cleaning the old desk, we found a lost photo inside its last drawer.",
+    "zh": "清理旧书桌时，我们在最底层的抽屉里找到一张丢失的照片。",
+    "g": 3,
+    "cz": [
+     [
+      "书桌",
+      3
+     ],
+     [
+      "抽屉",
+      12
+     ],
+     [
+      "照片",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "drug",
+  "zh": "药；药物",
+  "syllables": [
+   "drug"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This drug helps you sleep.",
+    "zh": "这种药帮助你入睡。",
+    "g": 1,
+    "cz": [
+     [
+      "这种",
+      0
+     ],
+     [
+      "药",
+      1
+     ],
+     [
+      "入睡",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The doctor gave him a new drug for coughs.",
+    "zh": "医生给了他一种治咳嗽的新药。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "咳嗽",
+      8
+     ],
+     [
+      "药",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Scientists spent ten years testing the new drug before it was safe.",
+    "zh": "科学家花了十年测试新药，直到它安全为止。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "新药",
+      7
+     ],
+     [
+      "安全",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "drum",
+  "zh": "鼓",
+  "syllables": [
+   "drum"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He plays the drum well.",
+    "zh": "他的鼓打得很好。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "鼓",
+      3
+     ],
+     [
+      "很好",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My brother joined the school drum team this term.",
+    "zh": "这学期我哥哥加入了学校鼓队。",
+    "g": 2,
+    "cz": [
+     [
+      "这学期",
+      8
+     ],
+     [
+      "哥哥",
+      1
+     ],
+     [
+      "鼓队",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "During the festival, the big drum could be heard from far away.",
+    "zh": "节日期间，远处都能听到大鼓的声音。",
+    "g": 3,
+    "cz": [
+     [
+      "节日",
+      2
+     ],
+     [
+      "远处",
+      10
+     ],
+     [
+      "大鼓",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dumpling",
+  "zh": "饺子",
+  "syllables": [
+   "dump",
+   "ling"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I love eating dumplings.",
+    "zh": "我爱吃饺子。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "饺子",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We made dumplings with grandma last weekend.",
+    "zh": "上周末我们和奶奶一起包饺子。",
+    "g": 2,
+    "cz": [
+     [
+      "上周末",
+      6
+     ],
+     [
+      "奶奶",
+      4
+     ],
+     [
+      "饺子",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "On the night of the spring festival, the whole family sat together making dumplings.",
+    "zh": "春节那天晚上，全家人坐在一起包饺子。",
+    "g": 3,
+    "cz": [
+     [
+      "春节",
+      6
+     ],
+     [
+      "全家人",
+      9
+     ],
+     [
+      "饺子",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

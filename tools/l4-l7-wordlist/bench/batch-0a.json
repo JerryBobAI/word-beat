@@ -1,0 +1,900 @@
+[
+ {
+  "word": "able",
+  "zh": "能够",
+  "syllables": [
+   "a",
+   "ble"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "I am able to swim.",
+    "zh": "我能游泳。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "能",
+      2
+     ],
+     [
+      "游泳",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She is able to speak three languages now.",
+    "zh": "她现在会说三种语言了。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "现在",
+      7
+     ],
+     [
+      "会说",
+      2
+     ],
+     [
+      "三种语言",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My brother was able to fix the old bike after school yesterday.",
+    "zh": "昨天放学后，我哥哥就能够把那辆旧自行车修好了。",
+    "g": 3,
+    "cz": [
+     [
+      "昨天放学后",
+      9
+     ],
+     [
+      "我哥哥",
+      1
+     ],
+     [
+      "就能够",
+      3
+     ],
+     [
+      "把那辆旧自行车",
+      7
+     ],
+     [
+      "修好了",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "abroad",
+  "zh": "国外",
+  "syllables": [
+   "a",
+   "broad"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "My uncle works abroad now.",
+    "zh": "我叔叔现在在国外工作。",
+    "g": 1,
+    "cz": [
+     [
+      "我叔叔",
+      0
+     ],
+     [
+      "现在",
+      4
+     ],
+     [
+      "在国外",
+      3
+     ],
+     [
+      "工作",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "She hopes to study abroad next year.",
+    "zh": "她希望明年出国留学。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "希望",
+      1
+     ],
+     [
+      "明年",
+      5
+     ],
+     [
+      "出国留学",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "His family will travel abroad during the summer holiday to visit grandma.",
+    "zh": "暑假期间，他将和家人一起出国看望奶奶。",
+    "g": 3,
+    "cz": [
+     [
+      "暑假期间",
+      5
+     ],
+     [
+      "他将和家人",
+      1
+     ],
+     [
+      "出国",
+      4
+     ],
+     [
+      "看望奶奶",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "absent",
+  "zh": "缺席",
+  "syllables": [
+   "ab",
+   "sent"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Tom was absent today.",
+    "zh": "汤姆今天缺席了。",
+    "g": 1,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "今天",
+      3
+     ],
+     [
+      "缺席",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "He was absent from class because he felt sick.",
+    "zh": "他因为生病而缺席了那节课。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "因为",
+      5
+     ],
+     [
+      "生病",
+      8
+     ],
+     [
+      "缺席",
+      2
+     ],
+     [
+      "那节课",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Linda was absent from school yesterday, but she sent her homework to the teacher.",
+    "zh": "琳达昨天缺席了，但她把作业发给了老师。",
+    "g": 3,
+    "cz": [
+     [
+      "琳达",
+      0
+     ],
+     [
+      "昨天",
+      5
+     ],
+     [
+      "缺席",
+      2
+     ],
+     [
+      "作业",
+      10
+     ],
+     [
+      "发给了老师",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "accent",
+  "zh": "口音",
+  "syllables": [
+   "ac",
+   "cent"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She has a sweet accent.",
+    "zh": "她的口音很好听。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "口音",
+      2
+     ],
+     [
+      "很好听",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My cousin speaks English with a strong accent.",
+    "zh": "我表哥说英语时口音很重。",
+    "g": 2,
+    "cz": [
+     [
+      "我表哥",
+      1
+     ],
+     [
+      "说英语",
+      2
+     ],
+     [
+      "口音",
+      7
+     ],
+     [
+      "很重",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "When our new teacher from London talks, we love her gentle accent.",
+    "zh": "当来自伦敦的新老师说话时，我们都很喜欢她温柔的口音。",
+    "g": 3,
+    "cz": [
+     [
+      "当",
+      0
+     ],
+     [
+      "来自伦敦",
+      4
+     ],
+     [
+      "说话时",
+      6
+     ],
+     [
+      "我们",
+      7
+     ],
+     [
+      "口音",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "accident",
+  "zh": "事故",
+  "syllables": [
+   "ac",
+   "ci",
+   "dent"
+  ],
+  "tones": [
+   3,
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Nobody was hurt in the accident.",
+    "zh": "事故中没有人受伤。",
+    "g": 1,
+    "cz": [
+     [
+      "事故",
+      5
+     ],
+     [
+      "没有人",
+      0
+     ],
+     [
+      "受伤",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The driver was careful, so there was no accident.",
+    "zh": "司机很小心，所以没有发生事故。",
+    "g": 2,
+    "cz": [
+     [
+      "司机",
+      1
+     ],
+     [
+      "小心",
+      3
+     ],
+     [
+      "所以",
+      4
+     ],
+     [
+      "没有发生",
+      5
+     ],
+     [
+      "事故",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Luckily, the doctor arrived quickly after the accident and helped everyone.",
+    "zh": "幸运的是，事故发生后医生很快赶到，帮助了每个人。",
+    "g": 3,
+    "cz": [
+     [
+      "幸运的是",
+      0
+     ],
+     [
+      "事故",
+      7
+     ],
+     [
+      "发生后",
+      5
+     ],
+     [
+      "医生",
+      2
+     ],
+     [
+      "很快赶到",
+      3
+     ],
+     [
+      "帮助了每个人",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ache",
+  "zh": "疼痛",
+  "syllables": [
+   "ache"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I have a stomach ache.",
+    "zh": "我胃疼。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "胃",
+      3
+     ],
+     [
+      "疼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After running, I felt an ache in my legs.",
+    "zh": "跑步后，我感到腿有点疼。",
+    "g": 2,
+    "cz": [
+     [
+      "跑步后",
+      1
+     ],
+     [
+      "我",
+      2
+     ],
+     [
+      "感到",
+      3
+     ],
+     [
+      "腿",
+      8
+     ],
+     [
+      "疼",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After carrying the heavy boxes, Dad felt an ache in his back.",
+    "zh": "搬完那些重箱子后，爸爸觉得背有点疼。",
+    "g": 3,
+    "cz": [
+     [
+      "搬完那些重箱子后",
+      1
+     ],
+     [
+      "爸爸",
+      5
+     ],
+     [
+      "觉得",
+      6
+     ],
+     [
+      "背",
+      11
+     ],
+     [
+      "疼",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "achieve",
+  "zh": "实现",
+  "syllables": [
+   "a",
+   "chieve"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "You can achieve your dream.",
+    "zh": "你能实现梦想。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "能",
+      1
+     ],
+     [
+      "实现",
+      2
+     ],
+     [
+      "梦想",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Work hard and you will achieve your goal.",
+    "zh": "努力工作，你就会实现目标。",
+    "g": 2,
+    "cz": [
+     [
+      "努力工作",
+      0
+     ],
+     [
+      "你",
+      3
+     ],
+     [
+      "就会",
+      4
+     ],
+     [
+      "实现",
+      5
+     ],
+     [
+      "目标",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "She studied every night so that she could achieve high marks in the exam.",
+    "zh": "她每天晚上都学习，以便在考试中取得好成绩。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "每天晚上",
+      2
+     ],
+     [
+      "都学习",
+      1
+     ],
+     [
+      "以便",
+      4
+     ],
+     [
+      "考试",
+      13
+     ],
+     [
+      "取得好成绩",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "action",
+  "zh": "行动",
+  "syllables": [
+   "ac",
+   "tion"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We need action now.",
+    "zh": "我们现在需要行动。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "现在",
+      3
+     ],
+     [
+      "需要",
+      1
+     ],
+     [
+      "行动",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to turn ideas into action.",
+    "zh": "老师让我们把想法变成行动。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "让我们",
+      3
+     ],
+     [
+      "把想法",
+      6
+     ],
+     [
+      "变成",
+      5
+     ],
+     [
+      "行动",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "When the alarm rang, quick action helped everyone leave the building safely.",
+    "zh": "警报响起时，迅速的行动帮助大家安全地离开了大楼。",
+    "g": 3,
+    "cz": [
+     [
+      "警报响起时",
+      3
+     ],
+     [
+      "迅速的行动",
+      5
+     ],
+     [
+      "帮助大家",
+      6
+     ],
+     [
+      "安全地离开",
+      8
+     ],
+     [
+      "大楼",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "active",
+  "zh": "活跃的",
+  "syllables": [
+   "ac",
+   "tive"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My grandpa is active and happy.",
+    "zh": "我爷爷又活跃又开心。",
+    "g": 1,
+    "cz": [
+     [
+      "我爷爷",
+      0
+     ],
+     [
+      "活跃",
+      3
+     ],
+     [
+      "开心",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Kids stay active by playing sports after school.",
+    "zh": "孩子们放学后做运动来保持活跃。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      0
+     ],
+     [
+      "放学后",
+      6
+     ],
+     [
+      "做运动",
+      4
+     ],
+     [
+      "保持活跃",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Even though my grandmother is eighty, she stays active by dancing in the park.",
+    "zh": "虽然我奶奶八十岁了，她仍通过在公园跳舞保持活跃。",
+    "g": 3,
+    "cz": [
+     [
+      "虽然",
+      1
+     ],
+     [
+      "我奶奶",
+      3
+     ],
+     [
+      "八十岁",
+      5
+     ],
+     [
+      "她仍",
+      6
+     ],
+     [
+      "在公园跳舞",
+      10
+     ],
+     [
+      "保持活跃",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "address",
+  "zh": "地址",
+  "syllables": [
+   "ad",
+   "dress"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I know her home address.",
+    "zh": "我知道她家的地址。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "知道",
+      1
+     ],
+     [
+      "她家",
+      2
+     ],
+     [
+      "地址",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please write your address on this card for me.",
+    "zh": "请把你的地址写在这张卡片上给我。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "把你的地址",
+      3
+     ],
+     [
+      "写",
+      1
+     ],
+     [
+      "在这张卡片上",
+      4
+     ],
+     [
+      "给我",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "He moved to a new house, so he shared his new address with us.",
+    "zh": "他搬了新家，所以把他的新地址分享给了我们。",
+    "g": 3,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "搬了新家",
+      1
+     ],
+     [
+      "所以",
+      6
+     ],
+     [
+      "把他的新地址",
+      11
+     ],
+     [
+      "分享给了我们",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,327 @@
+[
+ {
+  "word": "dvd",
+  "zh": "影碟；光盘",
+  "syllables": ["dvd"],
+  "tones": [4],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "This DVD is funny.", "zh": "这张影碟很有趣。", "g": 1, "cz": [["这张", 0], ["影碟", 1], ["有趣", 3]]},
+   {"t": "We watched a DVD together at home last night.", "zh": "昨晚我们一起在家看了一张影碟。", "g": 2, "cz": [["昨晚", 7], ["我们", 0], ["一起", 4], ["在家", 5], ["影碟", 3]]},
+   {"t": "My brother borrowed a DVD about wild animals from the library yesterday.", "zh": "我哥哥昨天从图书馆借了一张关于野生动物的影碟。", "g": 3, "cz": [["我哥哥", 0], ["昨天", 3], ["图书馆", 10], ["借", 2], ["野生动物的", 7], ["影碟", 4]]}
+  ]
+ },
+ {
+  "word": "earth",
+  "zh": "地球；大地",
+  "syllables": ["earth"],
+  "tones": [3],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "The earth is round.", "zh": "地球是圆的。", "g": 1, "cz": [["地球", 1], ["是", 2], ["圆的", 3]]},
+   {"t": "We must protect the earth for our children.", "zh": "我们必须为孩子们保护地球。", "g": 2, "cz": [["我们", 0], ["必须", 1], ["孩子们", 7], ["保护", 2], ["地球", 4]]},
+   {"t": "Scientists say the earth goes around the sun once every year.", "zh": "科学家说地球每年绕太阳转一圈。", "g": 3, "cz": [["科学家", 0], ["说", 1], ["地球", 3], ["每年", 9], ["太阳", 7]]}
+  ]
+ },
+ {
+  "word": "eighth",
+  "zh": "第八",
+  "syllables": ["eighth"],
+  "tones": [2],
+  "lv": 4,
+  "pos": "num",
+  "sents": [
+   {"t": "My birthday is on May eighth.", "zh": "我的生日在五月八日。", "g": 1, "cz": [["我的", 0], ["生日", 1], ["五月", 4], ["八日", 5]]},
+   {"t": "She lives on the eighth floor of this building.", "zh": "她住在这栋楼的八楼。", "g": 2, "cz": [["她", 0], ["住", 1], ["这栋楼的", 3], ["八楼", 4]]},
+   {"t": "Our team won the game in the eighth inning yesterday afternoon.", "zh": "昨天下午我们队在第八局赢得了比赛。", "g": 3, "cz": [["昨天下午", 9], ["我们队", 0], ["第八局", 7], ["赢得", 2], ["比赛", 4]]}
+  ]
+ },
+ {
+  "word": "elder",
+  "zh": "年长的",
+  "syllables": ["el", "der"],
+  "tones": [2, 5],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {"t": "He is my elder brother.", "zh": "他是我哥哥。", "g": 1, "cz": [["他", 0], ["我", 2], ["哥哥", 3]]},
+   {"t": "The elder members of our family eat first.", "zh": "我们家的长辈先吃饭。", "g": 2, "cz": [["我们家", 4], ["长辈", 1], ["先", 7], ["吃饭", 6]]},
+   {"t": "Respect for the elder people is an important tradition in China.", "zh": "尊敬长辈是中国的一项重要传统。", "g": 3, "cz": [["尊敬", 0], ["长辈", 3], ["中国", 10], ["重要传统", 7]]}
+  ]
+ },
+ {
+  "word": "electric",
+  "zh": "电动的",
+  "syllables": ["e", "lec", "tric"],
+  "tones": [3, 1, 4],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {"t": "This electric car is fast.", "zh": "这辆电动车很快。", "g": 1, "cz": [["这辆", 0], ["电动车", 1], ["快", 3]]},
+   {"t": "My father bought an electric guitar last month.", "zh": "我爸爸上个月买了一把电吉他。", "g": 2, "cz": [["我爸爸", 1], ["上个月", 6], ["电吉他", 4]]},
+   {"t": "Many families in our city drive electric cars to keep the air clean.", "zh": "我们市的许多家庭开电动车来保持空气清洁。", "g": 3, "cz": [["我们市", 3], ["家庭", 0], ["电动车", 6], ["空气", 11], ["清洁", 12]]}
+  ]
+ },
+ {
+  "word": "enemy",
+  "zh": "敌人",
+  "syllables": ["en", "e", "my"],
+  "tones": [2, 4, 1],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "The dog is not your enemy.", "zh": "这只狗不是你的敌人。", "g": 1, "cz": [["狗", 1], ["不是", 3], ["你的", 4], ["敌人", 5]]},
+   {"t": "In the game, you must beat the enemy team.", "zh": "在游戏中，你必须击败敌人。", "g": 2, "cz": [["游戏中", 2], ["必须", 4], ["击败", 5], ["敌人", 7]]},
+   {"t": "The clever rabbit tricked its enemy and ran back home safely.", "zh": "聪明的兔子骗过了它的敌人，安全地跑回了家。", "g": 3, "cz": [["聪明", 1], ["兔子", 2], ["敌人", 5], ["安全", 10], ["跑回", 7]]}
+  ]
+ },
+ {
+  "word": "england",
+  "zh": "英格兰",
+  "syllables": ["eng", "land"],
+  "tones": [3, 1],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "He lives in England now.", "zh": "他现在住在英格兰。", "g": 1, "cz": [["他", 0], ["现在", 4], ["住在", 1], ["英格兰", 3]]},
+   {"t": "My pen friend comes from England and loves football.", "zh": "我的笔友来自英格兰，喜欢足球。", "g": 2, "cz": [["笔友", 1], ["来自", 3], ["英格兰", 5], ["足球", 8]]},
+   {"t": "Last summer we visited England and saw many old castles there.", "zh": "去年夏天我们游览了英格兰，在那里看到了许多古老的城堡。", "g": 3, "cz": [["去年夏天", 0], ["游览", 3], ["英格兰", 4], ["城堡", 9]]}
+  ]
+ },
+ {
+  "word": "english",
+  "zh": "英语",
+  "syllables": ["eng", "lish"],
+  "tones": [4, 2],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "We speak English in class.", "zh": "我们在课堂上讲英语。", "g": 1, "cz": [["课堂", 4], ["讲", 1], ["英语", 2]]},
+   {"t": "Her English is good because she reads every day.", "zh": "她的英语很好，因为她每天都阅读。", "g": 2, "cz": [["英语", 1], ["很好", 3], ["因为", 4], ["阅读", 6]]},
+   {"t": "Learning English well helps us make friends around the world.", "zh": "学好英语帮助我们在世界各地交朋友。", "g": 3, "cz": [["英语", 1], ["帮助", 3], ["世界各地", 7], ["交朋友", 5]]}
+  ]
+ },
+ {
+  "word": "europe",
+  "zh": "欧洲",
+  "syllables": ["eu", "rope"],
+  "tones": [2, 4],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "France is in Europe.", "zh": "法国在欧洲。", "g": 1, "cz": [["法国", 0], ["在", 2], ["欧洲", 3]]},
+   {"t": "Many students from Europe visit our school every year.", "zh": "每年都有许多来自欧洲的学生参观我们学校。", "g": 2, "cz": [["每年", 7], ["欧洲", 3], ["学生", 1], ["参观", 4], ["学校", 6]]},
+   {"t": "During the holiday, my aunt traveled across Europe by train for two weeks.", "zh": "假期里，我姑姑乘火车用了两周时间游遍欧洲。", "g": 3, "cz": [["假期", 2], ["姑姑", 4], ["火车", 9], ["两周", 11], ["欧洲", 7]]}
+  ]
+ },
+ {
+  "word": "european",
+  "zh": "欧洲的",
+  "syllables": ["eu", "ro", "pe", "an"],
+  "tones": [2, 4, 3, 1],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {"t": "This is a European country.", "zh": "这是一个欧洲国家。", "g": 1, "cz": [["这是", 0], ["欧洲", 3], ["国家", 4]]},
+   {"t": "Football is a popular sport in many European countries.", "zh": "足球是许多欧洲国家流行的运动。", "g": 2, "cz": [["足球", 0], ["欧洲", 7], ["运动", 4]]},
+   {"t": "Our geography teacher showed us photos of famous European cities like Paris.", "zh": "我们的地理老师给我们看了巴黎等著名欧洲城市的照片。", "g": 3, "cz": [["地理老师", 2], ["巴黎", 11], ["著名", 7], ["欧洲", 8], ["照片", 5]]}
+  ]
+ },
+ {
+  "word": "everybody",
+  "zh": "每个人",
+  "syllables": ["ev", "ery", "bod", "y"],
+  "tones": [3, 1, 4, 2],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {"t": "Everybody likes this song.", "zh": "每个人都喜欢这首歌。", "g": 1, "cz": [["每个人", 0], ["喜欢", 1], ["这首歌", 2]]},
+   {"t": "Everybody in our class joined the sports meeting.", "zh": "我们班每个人都参加了运动会。", "g": 2, "cz": [["我们班", 2], ["每个人", 0], ["参加", 4], ["运动会", 6]]},
+   {"t": "When the music started, everybody stood up and danced together happily.", "zh": "音乐响起时，大家都开心地站起来一起跳舞。", "g": 3, "cz": [["音乐", 2], ["响起", 3], ["大家", 4], ["跳舞", 8]]}
+  ]
+ },
+ {
+  "word": "everyday",
+  "zh": "每天的；日常",
+  "syllables": ["ev", "ery", "day"],
+  "tones": [4, 2, 5],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {"t": "These are my everyday shoes.", "zh": "这些是我日常穿的鞋。", "g": 1, "cz": [["这些", 0], ["日常", 3], ["鞋", 4]]},
+   {"t": "Riding a bike is part of my everyday life.", "zh": "骑自行车是我日常生活的一部分。", "g": 2, "cz": [["骑自行车", 0], ["日常", 7], ["一部分", 4]]},
+   {"t": "Simple everyday habits, like reading before bed, can make us smarter.", "zh": "像睡前阅读这样简单的日常习惯能让我们更聪明。", "g": 3, "cz": [["睡前", 5], ["阅读", 4], ["简单", 0], ["日常习惯", 1], ["聪明", 10]]}
+  ]
+ },
+ {
+  "word": "everyone",
+  "zh": "每个人",
+  "syllables": ["ev", "ery", "one"],
+  "tones": [5, 2, 4],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {"t": "Everyone is here today.", "zh": "今天大家都到了。", "g": 1, "cz": [["今天", 3], ["大家", 0], ["到", 2]]},
+   {"t": "Everyone in the family loves grandma's dumplings.", "zh": "全家人都爱吃奶奶包的饺子。", "g": 2, "cz": [["全家人", 0], ["奶奶", 5], ["饺子", 6]]},
+   {"t": "At the party, everyone sang the birthday song for our teacher together.", "zh": "在聚会上，大家一起为我们的老师唱了生日歌。", "g": 3, "cz": [["聚会", 2], ["大家", 3], ["老师", 10], ["生日歌", 7]]}
+  ]
+ },
+ {
+  "word": "everything",
+  "zh": "一切；每件事",
+  "syllables": ["ev", "ery", "thing"],
+  "tones": [3, 1, 5],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {"t": "Everything looks new today.", "zh": "今天一切看起来都是新的。", "g": 1, "cz": [["今天", 3], ["一切", 0], ["新的", 2]]},
+   {"t": "Don't worry because everything will be fine soon.", "zh": "别担心，一切很快就会好起来的。", "g": 2, "cz": [["别担心", 0], ["一切", 3], ["好起来", 6]]},
+   {"t": "After the rain stopped, everything in the garden looked fresh and green.", "zh": "雨停之后，花园里的一切看起来清新翠绿。", "g": 3, "cz": [["雨停", 3], ["花园", 7], ["一切", 4], ["清新", 9], ["翠绿", 11]]}
+  ]
+ },
+ {
+  "word": "exam",
+  "zh": "考试",
+  "syllables": ["ex", "am"],
+  "tones": [4, 2],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "I have an exam today.", "zh": "我今天有一场考试。", "g": 1, "cz": [["今天", 4], ["有", 1], ["考试", 3]]},
+   {"t": "She studied hard for the math exam last week.", "zh": "上周她为了数学考试努力学习。", "g": 2, "cz": [["上周", 7], ["数学", 5], ["考试", 6], ["努力", 2]]},
+   {"t": "Although the English exam was difficult, everyone in our class passed it.", "zh": "虽然英语考试很难，但我们班每个人都通过了。", "g": 3, "cz": [["虽然", 0], ["英语", 2], ["考试", 3], ["很难", 5], ["通过", 10]]}
+  ]
+ },
+ {
+  "word": "examination",
+  "zh": "考试；检查",
+  "syllables": ["ex", "am", "i", "na", "tion"],
+  "tones": [4, 2, 3, 5, 1],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "He passed the examination easily.", "zh": "他轻松通过了考试。", "g": 1, "cz": [["他", 0], ["通过", 1], ["考试", 3]]},
+   {"t": "Students here take a physical examination every year.", "zh": "这里的学生每年都要做体检。", "g": 2, "cz": [["学生", 0], ["每年", 6], ["体检", 5]]},
+   {"t": "The doctor gave grandma a careful examination and said she was healthy.", "zh": "医生给奶奶做了仔细的检查，说她很健康。", "g": 3, "cz": [["医生", 1], ["奶奶", 3], ["仔细", 5], ["检查", 6], ["健康", 11]]}
+  ]
+ },
+ {
+  "word": "excite",
+  "zh": "使兴奋",
+  "syllables": ["ex", "cite"],
+  "tones": [1, 4],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {"t": "Balloons excite the children.", "zh": "气球让孩子们兴奋。", "g": 1, "cz": [["气球", 0], ["孩子", 3], ["兴奋", 1]]},
+   {"t": "The good news will excite everyone at school.", "zh": "这个好消息会让全校每个人都很兴奋。", "g": 2, "cz": [["好消息", 1], ["每个人", 5], ["兴奋", 4]]},
+   {"t": "Stories about space travel always excite the students in our science club.", "zh": "关于太空旅行的故事总能让我们科学俱乐部的学生们兴奋不已。", "g": 3, "cz": [["太空旅行", 3], ["故事", 0], ["科学", 10], ["学生", 7], ["兴奋", 5]]}
+  ]
+ },
+ {
+  "word": "famous",
+  "zh": "著名的",
+  "syllables": ["fa", "mous"],
+  "tones": [3, 5],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {"t": "He is a famous singer.", "zh": "他是一位著名的歌手。", "g": 1, "cz": [["他", 0], ["著名", 3], ["歌手", 4]]},
+   {"t": "That famous writer lives near our school.", "zh": "那位著名作家住在我们学校附近。", "g": 2, "cz": [["著名", 1], ["作家", 2], ["住在", 3], ["学校", 6]]},
+   {"t": "The Great Wall is famous around the world, and many visitors come every year.", "zh": "长城闻名世界，每年都有许多游客前来参观。", "g": 3, "cz": [["长城", 1], ["闻名世界", 4], ["每年", 12], ["游客", 10]]}
+  ]
+ },
+ {
+  "word": "fantastic",
+  "zh": "极好的",
+  "syllables": ["fan", "tas", "tic"],
+  "tones": [4, 2, 5],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {"t": "The magic show was fantastic.", "zh": "这场魔术演出棒极了。", "g": 1, "cz": [["魔术", 1], ["演出", 2], ["棒极了", 4]]},
+   {"t": "We had a fantastic time at the beach yesterday.", "zh": "昨天我们在海滩度过了一段美妙的时光。", "g": 2, "cz": [["昨天", 8], ["海滩", 7], ["美妙", 3]]},
+   {"t": "The magician performed fantastic tricks that surprised everyone at the party.", "zh": "魔术师表演了奇妙的戏法，让聚会上的每个人都很惊讶。", "g": 3, "cz": [["魔术师", 1], ["奇妙", 3], ["戏法", 4], ["聚会", 10], ["惊讶", 6]]}
+  ]
+ },
+ {
+  "word": "fear",
+  "zh": "恐惧；害怕",
+  "syllables": ["fear"],
+  "tones": [3],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "I have no fear.", "zh": "我毫无恐惧。", "g": 1, "cz": [["我", 0], ["毫无", 2], ["恐惧", 3]]},
+   {"t": "The little rabbit showed no fear of people.", "zh": "这只小兔子对人毫无恐惧。", "g": 2, "cz": [["小兔子", 2], ["人", 7], ["恐惧", 5]]},
+   {"t": "She learned that sharing her fears with friends helps the fear go away.", "zh": "她明白，和朋友分享恐惧能让恐惧感消失。", "g": 3, "cz": [["朋友", 7], ["分享", 3], ["恐惧", 5], ["恐惧感", 10], ["消失", 12]]}
+  ]
+ },
+ {
+  "word": "feed",
+  "zh": "喂养；喂",
+  "syllables": ["feed"],
+  "tones": [2],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {"t": "Please feed the cat.", "zh": "请喂这只猫。", "g": 1, "cz": [["请", 0], ["喂", 1], ["猫", 3]]},
+   {"t": "My job is to feed the chickens every morning.", "zh": "我的任务是每天早上喂鸡。", "g": 2, "cz": [["任务", 1], ["每天", 7], ["喂", 4], ["鸡", 6]]},
+   {"t": "The farmer wakes up early to feed all the animals on his farm.", "zh": "农夫起得很早，去喂他农场里所有的动物。", "g": 3, "cz": [["农夫", 1], ["喂", 6], ["农场", 11], ["动物", 9]]}
+  ]
+ },
+ {
+  "word": "fetch",
+  "zh": "取来；去拿",
+  "syllables": ["fetch"],
+  "tones": [4],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {"t": "Please fetch some water.", "zh": "请取些水来。", "g": 1, "cz": [["请", 0], ["取", 1], ["水", 3]]},
+   {"t": "Could you fetch my book from the classroom?", "zh": "你能帮我从教室取来我的书吗？", "g": 2, "cz": [["教室", 7], ["取来", 2], ["书", 4]]},
+   {"t": "Every afternoon, the dog fetches the newspaper for grandpa at the door.", "zh": "每天下午，狗都会在门口为爷爷取来报纸。", "g": 3, "cz": [["每天", 0], ["狗", 3], ["爷爷", 8], ["取来", 4], ["报纸", 6]]}
+  ]
+ },
+ {
+  "word": "fifty",
+  "zh": "五十",
+  "syllables": ["fif", "ty"],
+  "tones": [2, 5],
+  "lv": 4,
+  "pos": "num",
+  "sents": [
+   {"t": "Grandpa is fifty years old.", "zh": "爷爷五十岁了。", "g": 1, "cz": [["爷爷", 0], ["五十", 2], ["岁", 3]]},
+   {"t": "There are fifty students in our grade this year.", "zh": "今年我们年级有五十名学生。", "g": 2, "cz": [["今年", 7], ["年级", 6], ["五十", 2], ["学生", 3]]},
+   {"t": "The library bought fifty new picture books for the children last month.", "zh": "上个月图书馆为孩子们购买了五十本新图画书。", "g": 3, "cz": [["上个月", 10], ["图书馆", 1], ["孩子", 9], ["购买", 2], ["五十", 3], ["图画书", 5]]}
+  ]
+ },
+ {
+  "word": "final",
+  "zh": "最后的；决赛",
+  "syllables": ["fi", "nal"],
+  "tones": [3, 1],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {"t": "This is the final song.", "zh": "这是最后一首歌。", "g": 1, "cz": [["这是", 0], ["最后一首", 3], ["歌", 4]]},
+   {"t": "Our team reached the final game of the cup.", "zh": "我们队打进了杯赛的决赛。", "g": 2, "cz": [["我们队", 0], ["杯赛", 8], ["决赛", 4]]},
+   {"t": "Only the best players can join the final match of the school basketball game.", "zh": "只有最好的球员才能参加学校篮球赛的决赛。", "g": 3, "cz": [["最好的", 2], ["球员", 3], ["学校", 11], ["篮球赛", 12], ["决赛", 7]]}
+  ]
+ },
+ {
+  "word": "fisherman",
+  "zh": "渔民；渔夫",
+  "syllables": ["fish", "er", "man"],
+  "tones": [1, 3, 5],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "The fisherman has a boat.", "zh": "渔民有一条船。", "g": 1, "cz": [["渔民", 1], ["有一条", 2], ["船", 4]]},
+   {"t": "The old fisherman catches fish in the river.", "zh": "老渔民在河里捕鱼。", "g": 2, "cz": [["老渔民", 2], ["河里", 7], ["捕鱼", 3]]},
+   {"t": "Every morning, the fisherman rows his small boat out to the calm sea.", "zh": "每天早上，渔民划着小船驶向平静的大海。", "g": 3, "cz": [["每天", 0], ["渔民", 3], ["划", 4], ["小船", 6], ["大海", 12]]}
+  ]
+ }
+]

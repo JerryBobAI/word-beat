@@ -1,0 +1,1955 @@
+[
+ {
+  "word": "lamp",
+  "zh": "台灯；灯",
+  "syllables": [
+   "lamp"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The lamp is new.",
+    "zh": "这盏台灯是新的。",
+    "g": 1,
+    "cz": [
+     [
+      "这盏",
+      0
+     ],
+     [
+      "台灯",
+      1
+     ],
+     [
+      "新",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Every evening she turns on the lamp.",
+    "zh": "每天晚上她都打开台灯。",
+    "g": 2,
+    "cz": [
+     [
+      "每天",
+      0
+     ],
+     [
+      "晚上",
+      1
+     ],
+     [
+      "她",
+      2
+     ],
+     [
+      "台灯",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The small lamp on the desk makes the room feel warm at night.",
+    "zh": "桌上那盏小台灯让房间在夜里感觉温暖。",
+    "g": 3,
+    "cz": [
+     [
+      "桌上",
+      4
+     ],
+     [
+      "台灯",
+      2
+     ],
+     [
+      "房间",
+      8
+     ],
+     [
+      "夜里",
+      12
+     ],
+     [
+      "温暖",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "land",
+  "zh": "陆地；土地",
+  "syllables": [
+   "land"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The land is green.",
+    "zh": "这片土地是绿色的。",
+    "g": 1,
+    "cz": [
+     [
+      "这片",
+      0
+     ],
+     [
+      "土地",
+      1
+     ],
+     [
+      "绿",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The farmers work on the land every day.",
+    "zh": "农民们每天都在土地上劳作。",
+    "g": 2,
+    "cz": [
+     [
+      "农民",
+      1
+     ],
+     [
+      "每天",
+      6
+     ],
+     [
+      "土地",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After the rain stopped, the birds returned to the quiet green land.",
+    "zh": "雨停之后，鸟儿们回到了安静的绿色土地。",
+    "g": 3,
+    "cz": [
+     [
+      "雨",
+      2
+     ],
+     [
+      "鸟儿",
+      5
+     ],
+     [
+      "安静",
+      9
+     ],
+     [
+      "土地",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "large",
+  "zh": "大的；巨大的",
+  "syllables": [
+   "large"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "They have a large house.",
+    "zh": "他们有一座大房子。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "大",
+      3
+     ],
+     [
+      "房子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A large dog is sleeping under the tree.",
+    "zh": "一只大狗正在树下睡觉。",
+    "g": 2,
+    "cz": [
+     [
+      "一只",
+      0
+     ],
+     [
+      "大",
+      1
+     ],
+     [
+      "树下",
+      5
+     ],
+     [
+      "睡觉",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our school library is so large that it can hold five hundred students.",
+    "zh": "我们学校的图书馆很大，能容纳五百名学生。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "图书馆",
+      2
+     ],
+     [
+      "很大",
+      5
+     ],
+     [
+      "五百",
+      10
+     ],
+     [
+      "学生",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "leader",
+  "zh": "领袖；领导者",
+  "syllables": [
+   "lea",
+   "der"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He is our leader.",
+    "zh": "他是我们的领袖。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "我们",
+      2
+     ],
+     [
+      "领袖",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The team chose her as their leader.",
+    "zh": "队伍选她做他们的领袖。",
+    "g": 2,
+    "cz": [
+     [
+      "队伍",
+      1
+     ],
+     [
+      "她",
+      3
+     ],
+     [
+      "领袖",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "A good leader listens carefully before making important decisions for the group.",
+    "zh": "好的领袖在为团队做重要决定之前会认真倾听。",
+    "g": 3,
+    "cz": [
+     [
+      "领袖",
+      2
+     ],
+     [
+      "团队",
+      10
+     ],
+     [
+      "决定",
+      8
+     ],
+     [
+      "倾听",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "least",
+  "zh": "最少的；最小",
+  "syllables": [
+   "least"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "She eats the least.",
+    "zh": "她吃得最少。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "吃",
+      1
+     ],
+     [
+      "最少",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "At least you tried your best today.",
+    "zh": "至少你今天尽力了。",
+    "g": 2,
+    "cz": [
+     [
+      "至少",
+      1
+     ],
+     [
+      "你",
+      2
+     ],
+     [
+      "今天",
+      6
+     ],
+     [
+      "尽力",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Of all my subjects, I spend the least time on history.",
+    "zh": "在所有科目中，我在历史上花的时间最少。",
+    "g": 3,
+    "cz": [
+     [
+      "科目",
+      3
+     ],
+     [
+      "历史",
+      10
+     ],
+     [
+      "时间",
+      8
+     ],
+     [
+      "最少",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lemonade",
+  "zh": "柠檬水",
+  "syllables": [
+   "lemon",
+   "ade"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I love cold lemonade.",
+    "zh": "我爱冰柠檬水。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "冰",
+      2
+     ],
+     [
+      "柠檬水",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom makes fresh lemonade on hot summer days.",
+    "zh": "在炎热的夏天，妈妈会做新鲜柠檬水。",
+    "g": 2,
+    "cz": [
+     [
+      "炎热",
+      5
+     ],
+     [
+      "夏天",
+      6
+     ],
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "新鲜",
+      2
+     ],
+     [
+      "柠檬水",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The children sold homemade lemonade outside their house to raise money for school.",
+    "zh": "孩子们在屋子外面卖自制柠檬水，为学校筹钱。",
+    "g": 3,
+    "cz": [
+     [
+      "孩子",
+      1
+     ],
+     [
+      "外面",
+      5
+     ],
+     [
+      "柠檬水",
+      4
+     ],
+     [
+      "学校",
+      12
+     ],
+     [
+      "筹钱",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "license",
+  "zh": "执照；许可证",
+  "syllables": [
+   "li",
+   "cense"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He has a license.",
+    "zh": "他有一张执照。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "有",
+      1
+     ],
+     [
+      "执照",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "You need a license to drive a car.",
+    "zh": "你需要一张执照才可以开车。",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "执照",
+      3
+     ],
+     [
+      "开车",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My uncle finally got his driver's license after practicing for many months.",
+    "zh": "我叔叔练习了几个月，终于拿到了驾驶执照。",
+    "g": 3,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "练习",
+      8
+     ],
+     [
+      "拿到",
+      3
+     ],
+     [
+      "执照",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "life",
+  "zh": "生活；生命",
+  "syllables": [
+   "life"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Life here is good.",
+    "zh": "这里的生活很好。",
+    "g": 1,
+    "cz": [
+     [
+      "这里",
+      1
+     ],
+     [
+      "生活",
+      0
+     ],
+     [
+      "好",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "They enjoy a happy life in the countryside.",
+    "zh": "他们在乡下过着幸福的生活。",
+    "g": 2,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "乡下",
+      7
+     ],
+     [
+      "幸福",
+      3
+     ],
+     [
+      "生活",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa always says that a simple life full of love is the richest one.",
+    "zh": "爷爷总是说，充满爱的简单生活是最富有的。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "生活",
+      6
+     ],
+     [
+      "富有",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "litter",
+  "zh": "垃圾；乱扔",
+  "syllables": [
+   "lit",
+   "ter"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Do not drop litter.",
+    "zh": "不要乱扔垃圾。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "扔",
+      2
+     ],
+     [
+      "垃圾",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Please put the litter in the bin.",
+    "zh": "请把垃圾放进垃圾桶。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "垃圾",
+      3
+     ],
+     [
+      "垃圾桶",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The students cleaned up all the litter in the park on Saturday morning.",
+    "zh": "周六早上，学生们清理了公园里的所有垃圾。",
+    "g": 3,
+    "cz": [
+     [
+      "周六",
+      11
+     ],
+     [
+      "学生",
+      1
+     ],
+     [
+      "公园",
+      9
+     ],
+     [
+      "垃圾",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lively",
+  "zh": "活泼的；热闹",
+  "syllables": [
+   "live",
+   "ly"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She is a lively girl.",
+    "zh": "她是个活泼的女孩。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "活泼",
+      3
+     ],
+     [
+      "女孩",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The lively puppy runs around the garden all day.",
+    "zh": "这只活泼的小狗整天在花园里跑来跑去。",
+    "g": 2,
+    "cz": [
+     [
+      "活泼",
+      1
+     ],
+     [
+      "小狗",
+      2
+     ],
+     [
+      "花园",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our class party became lively as soon as the music started playing.",
+    "zh": "音乐一开始，我们的班级聚会就变得活泼起来。",
+    "g": 3,
+    "cz": [
+     [
+      "音乐",
+      9
+     ],
+     [
+      "班级",
+      1
+     ],
+     [
+      "活泼",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "london",
+  "zh": "伦敦",
+  "syllables": [
+   "lon",
+   "don"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "London is very big.",
+    "zh": "伦敦非常大。",
+    "g": 1,
+    "cz": [
+     [
+      "伦敦",
+      0
+     ],
+     [
+      "非常",
+      2
+     ],
+     [
+      "大",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My cousin studies in London near the river.",
+    "zh": "我表哥在伦敦的河边上学。",
+    "g": 2,
+    "cz": [
+     [
+      "表哥",
+      1
+     ],
+     [
+      "伦敦",
+      4
+     ],
+     [
+      "河",
+      7
+     ],
+     [
+      "上学",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "During the school trip, we saw many famous places in London with our teachers.",
+    "zh": "在学校旅行中，我们和老师一起参观了伦敦的许多著名景点。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      2
+     ],
+     [
+      "旅行",
+      3
+     ],
+     [
+      "老师",
+      13
+     ],
+     [
+      "伦敦",
+      10
+     ],
+     [
+      "景点",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "luck",
+  "zh": "运气；好运",
+  "syllables": [
+   "luck"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Good luck to you.",
+    "zh": "祝你好运。",
+    "g": 1,
+    "cz": [
+     [
+      "祝",
+      0
+     ],
+     [
+      "你",
+      3
+     ],
+     [
+      "好运",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "He wished us good luck before the game.",
+    "zh": "比赛前他祝我们好运。",
+    "g": 2,
+    "cz": [
+     [
+      "比赛",
+      7
+     ],
+     [
+      "他",
+      0
+     ],
+     [
+      "好运",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Finding four-leaf clover in the field brought the little girl good luck.",
+    "zh": "在田野里找到四叶草给小女孩带来了好运。",
+    "g": 3,
+    "cz": [
+     [
+      "田野",
+      5
+     ],
+     [
+      "四叶草",
+      2
+     ],
+     [
+      "女孩",
+      9
+     ],
+     [
+      "好运",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "machine",
+  "zh": "机器",
+  "syllables": [
+   "ma",
+   "chine"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The machine is old.",
+    "zh": "这台机器很旧。",
+    "g": 1,
+    "cz": [
+     [
+      "这台",
+      0
+     ],
+     [
+      "机器",
+      1
+     ],
+     [
+      "旧",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad uses a special machine to make bread.",
+    "zh": "爸爸用一台特别的机器做面包。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "机器",
+      4
+     ],
+     [
+      "面包",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "This modern washing machine helps mom save a lot of time every week.",
+    "zh": "这台现代洗衣机帮妈妈每周节省很多时间。",
+    "g": 3,
+    "cz": [
+     [
+      "洗衣机",
+      3
+     ],
+     [
+      "妈妈",
+      5
+     ],
+     [
+      "时间",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "madame",
+  "zh": "夫人；女士",
+  "syllables": [
+   "ma",
+   "dame"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Thank you, kind madame.",
+    "zh": "谢谢您，善良的夫人。",
+    "g": 1,
+    "cz": [
+     [
+      "谢谢",
+      0
+     ],
+     [
+      "善良",
+      2
+     ],
+     [
+      "夫人",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The shopkeeper greeted the madame with a warm smile.",
+    "zh": "店主微笑着热情地问候那位夫人。",
+    "g": 2,
+    "cz": [
+     [
+      "店主",
+      1
+     ],
+     [
+      "问候",
+      2
+     ],
+     [
+      "夫人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young waiter politely showed the madame to her seat by the window.",
+    "zh": "年轻的服务员礼貌地把夫人带到靠窗的座位。",
+    "g": 3,
+    "cz": [
+     [
+      "服务员",
+      2
+     ],
+     [
+      "夫人",
+      6
+     ],
+     [
+      "座位",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "magazine",
+  "zh": "杂志",
+  "syllables": [
+   "mag",
+   "a",
+   "zine"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I read a magazine.",
+    "zh": "我读一本杂志。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "读",
+      1
+     ],
+     [
+      "杂志",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She buys her favorite magazine every month.",
+    "zh": "她每个月都买她最喜欢的杂志。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "每个月",
+      5
+     ],
+     [
+      "买",
+      1
+     ],
+     [
+      "杂志",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "His interesting story about a brave dog was printed in a children's magazine.",
+    "zh": "他关于一只勇敢狗狗的有趣故事被登在了一本儿童杂志上。",
+    "g": 3,
+    "cz": [
+     [
+      "勇敢",
+      5
+     ],
+     [
+      "故事",
+      2
+     ],
+     [
+      "杂志",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mail",
+  "zh": "邮件；邮寄",
+  "syllables": [
+   "mail"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The mail came early.",
+    "zh": "邮件来得早。",
+    "g": 1,
+    "cz": [
+     [
+      "邮件",
+      1
+     ],
+     [
+      "来",
+      2
+     ],
+     [
+      "早",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma sends us a letter by mail.",
+    "zh": "奶奶给我们邮寄了一封信。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "邮寄",
+      6
+     ],
+     [
+      "信",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every afternoon, the postman brings mail to the houses on our quiet street.",
+    "zh": "每天下午，邮递员都会把邮件送到我们这条安静街道的住户家中。",
+    "g": 3,
+    "cz": [
+     [
+      "下午",
+      1
+     ],
+     [
+      "邮递员",
+      3
+     ],
+     [
+      "邮件",
+      5
+     ],
+     [
+      "街道",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "manager",
+  "zh": "经理",
+  "syllables": [
+   "man",
+   "a",
+   "ger"
+  ],
+  "tones": [
+   3,
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She is our manager.",
+    "zh": "她是我们的经理。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "我们",
+      2
+     ],
+     [
+      "经理",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The manager thanked everyone for their hard work.",
+    "zh": "经理感谢每个人的辛勤工作。",
+    "g": 2,
+    "cz": [
+     [
+      "经理",
+      1
+     ],
+     [
+      "感谢",
+      2
+     ],
+     [
+      "辛勤",
+      6
+     ],
+     [
+      "工作",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The kind manager gave the new workers a holiday before the busy season started.",
+    "zh": "善良的经理在忙季开始前给新员工放了一天假。",
+    "g": 3,
+    "cz": [
+     [
+      "经理",
+      2
+     ],
+     [
+      "员工",
+      6
+     ],
+     [
+      "一天假",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "marriage",
+  "zh": "婚姻；结婚",
+  "syllables": [
+   "mar",
+   "riage"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Their marriage is happy.",
+    "zh": "他们的婚姻很幸福。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "婚姻",
+      1
+     ],
+     [
+      "幸福",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Their marriage lasted for twenty happy years.",
+    "zh": "他们的婚姻幸福地持续了二十年。",
+    "g": 2,
+    "cz": [
+     [
+      "婚姻",
+      1
+     ],
+     [
+      "持续",
+      2
+     ],
+     [
+      "二十年",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandma often says that a long marriage needs patience, kindness and lots of love.",
+    "zh": "奶奶常说，长久的婚姻需要耐心、善意和许多爱。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "婚姻",
+      6
+     ],
+     [
+      "耐心",
+      8
+     ],
+     [
+      "爱",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "master",
+  "zh": "掌握；精通",
+  "syllables": [
+   "mas",
+   "ter"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "He wants to master swimming.",
+    "zh": "他想掌握游泳。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "掌握",
+      3
+     ],
+     [
+      "游泳",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "It takes time to master a new skill.",
+    "zh": "掌握一项新技能需要时间。",
+    "g": 2,
+    "cz": [
+     [
+      "掌握",
+      4
+     ],
+     [
+      "技能",
+      7
+     ],
+     [
+      "时间",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "After years of practice, the young pianist mastered some of the most difficult pieces.",
+    "zh": "经过多年的练习，这位年轻的钢琴家掌握了最难的几首曲子。",
+    "g": 3,
+    "cz": [
+     [
+      "练习",
+      3
+     ],
+     [
+      "钢琴家",
+      6
+     ],
+     [
+      "掌握",
+      7
+     ],
+     [
+      "曲子",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mathematics",
+  "zh": "数学",
+  "syllables": [
+   "math",
+   "e",
+   "mat",
+   "ics"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like mathematics class.",
+    "zh": "我喜欢数学课。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "数学",
+      2
+     ],
+     [
+      "课",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mathematics helps us understand numbers and shapes.",
+    "zh": "数学帮助我们理解数字和形状。",
+    "g": 2,
+    "cz": [
+     [
+      "数学",
+      0
+     ],
+     [
+      "数字",
+      4
+     ],
+     [
+      "形状",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "My sister studies mathematics at the university because she enjoys solving hard problems.",
+    "zh": "我姐姐在大学学习数学，因为她喜欢解决难题。",
+    "g": 3,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "大学",
+      6
+     ],
+     [
+      "数学",
+      3
+     ],
+     [
+      "难题",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "me",
+  "zh": "我",
+  "syllables": [
+   "me"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "Please come with me.",
+    "zh": "请跟我来。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "我",
+      3
+     ],
+     [
+      "来",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Can you sit next to me?",
+    "zh": "你能坐在我旁边吗？",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "坐",
+      2
+     ],
+     [
+      "我",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My little brother always wants me to read him a story before he sleeps.",
+    "zh": "我的弟弟总是要我在他睡觉前给他读一个故事。",
+    "g": 3,
+    "cz": [
+     [
+      "我",
+      5
+     ],
+     [
+      "弟弟",
+      2
+     ],
+     [
+      "睡觉",
+      13
+     ],
+     [
+      "故事",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "meaning",
+  "zh": "意思；含义",
+  "syllables": [
+   "mea",
+   "ning"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I know its meaning.",
+    "zh": "我知道它的意思。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "知道",
+      1
+     ],
+     [
+      "意思",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Can you explain the meaning of this word?",
+    "zh": "你能解释这个单词的意思吗？",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "解释",
+      2
+     ],
+     [
+      "意思",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to guess the meaning before checking the dictionary.",
+    "zh": "老师让我们在查字典之前先猜猜意思。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "字典",
+      11
+     ],
+     [
+      "猜猜",
+      5
+     ],
+     [
+      "意思",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "medical",
+  "zh": "医疗的；医学",
+  "syllables": [
+   "med",
+   "i",
+   "cal"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She needs medical help.",
+    "zh": "她需要医疗救助。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "需要",
+      1
+     ],
+     [
+      "医疗",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The injured player received medical care quickly.",
+    "zh": "受伤的球员很快得到了医疗护理。",
+    "g": 2,
+    "cz": [
+     [
+      "球员",
+      2
+     ],
+     [
+      "医疗",
+      4
+     ],
+     [
+      "护理",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Volunteer doctors provide free medical services for people in small mountain villages.",
+    "zh": "志愿医生为小山村的人们提供免费医疗服务。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "免费",
+      3
+     ],
+     [
+      "医疗",
+      4
+     ],
+     [
+      "服务",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "member",
+  "zh": "成员；会员",
+  "syllables": [
+   "mem",
+   "ber"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I am a member.",
+    "zh": "我是其中一名成员。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "其中",
+      2
+     ],
+     [
+      "成员",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Every member of our team works very hard.",
+    "zh": "我们队的每个成员都非常努力。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      3
+     ],
+     [
+      "队",
+      4
+     ],
+     [
+      "成员",
+      1
+     ],
+     [
+      "努力",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "As the newest member of the school band, she practices the flute every evening.",
+    "zh": "作为学校乐队的新成员，她每天晚上都练习吹长笛。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      6
+     ],
+     [
+      "乐队",
+      7
+     ],
+     [
+      "成员",
+      3
+     ],
+     [
+      "长笛",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mend",
+  "zh": "修理；修补",
+  "syllables": [
+   "mend"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Can you mend it?",
+    "zh": "你能修好它吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "修",
+      2
+     ],
+     [
+      "它",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom will mend my torn jacket tonight.",
+    "zh": "妈妈今晚会补好我破了的夹克。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "今晚",
+      6
+     ],
+     [
+      "补",
+      2
+     ],
+     [
+      "夹克",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old cobbler kindly offered to mend the boy's broken shoes for free.",
+    "zh": "老鞋匠好心提出免费给男孩修补破了的鞋子。",
+    "g": 3,
+    "cz": [
+     [
+      "鞋匠",
+      2
+     ],
+     [
+      "免费",
+      12
+     ],
+     [
+      "修补",
+      6
+     ],
+     [
+      "鞋子",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]
