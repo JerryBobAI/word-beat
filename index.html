@@ -1507,10 +1507,17 @@ function tap(x, y) {
     }
     tryLogoTap(x, y); return;
   }
-  if (state === 'pet') {                 // the feeding page: back pill walks out, feed pill feeds — anything else is ignored
+  if (state === 'pet') {                 // the feeding page: back pill walks out, feed pill feeds, the critter itself answers a poke
     var pp = petPills();
     if (x >= pp.back.x && x <= pp.back.x + pp.back.w && y >= pp.back.y && y <= pp.back.y + pp.back.h) { state = bookFrom === 'play' ? 'play' : 'start'; uiSnd('close'); return; }   // a pause-time visit walks back into the paused run (bookFrom is shared with the book page — pet and book never coexist)
     if (x >= pp.feed.x && x <= pp.feed.x + pp.feed.w && y >= pp.feed.y && y <= pp.feed.y + pp.feed.h) { if (pp.feed.can) feedOtter(); else startGame(); return; }   // the broke state says "打一局吧" — so tapping it starts one; a pill whose words promise an action must perform it (user catch 2026-12-07, result-page discipline redux)
+    var odx = x - pp.otter.x, ody = y - pp.otter.y;   // poking the critter itself: a hello hop + a random line — the page should answer being touched, not just take orders (user call 2026-12-07)
+    if (odx * odx + ody * ody <= pp.otter.r * pp.otter.r) {
+      var nl = TAP_LINES[(Math.random() * TAP_LINES.length) | 0];
+      petTapLine = nl === petTapLine ? TAP_LINES[(TAP_LINES.indexOf(nl) + 1) % TAP_LINES.length] : nl;   // never the same line twice in a row — a pet that repeats itself reads broken
+      petMood = 'cheer'; petMoodAt = now(); uiSnd('open');
+      return;
+    }
     return;
   }
   if (state === 'result') {              // the pill exports the share card; anywhere else restarts — the hint says so, and touch-only kids need it
@@ -3495,9 +3502,12 @@ function petPills() {                                    // feeding page geometr
   var can = PET.sc >= 5;
   return {
     back: { x: 24, y: 44, w: 40, h: 40 },   // centre (44,64) rides the page-title line — bookBack's 14,24 hugs the corner and rows to the book's own 44px title, not this page's 64px one (real-device catch 2026-12-07)
-    feed: { x: W / 2 - 110, y: H * 0.76, w: 220, h: 48, can: can }
+    feed: { x: W / 2 - 110, y: H * 0.76, w: 220, h: 48, can: can },
+    otter: { x: W / 2, y: H * 0.40, r: 96 }   // the critter itself answers a poke — same disc discipline as the hit-boxes: radius > drawn body
   };
 }
+var petTapLine = '';                                     // the random hello line this poke picked — otterLine shows it inside the cheer window
+var TAP_LINES = ['咯咯咯！好痒～', '你好呀！', '想我了吗？', '一起打节拍吧！', '嘿嘿，我最闪亮！', '獭獭獭獭獭！'];
 function feedOtter() {                                   // one tap = five scallops; the 0.9s eat window lives in drawOtter via petMood
   if (PET.sc < 5) return;
   PET.sc -= 5; PET.fed += 5; PET.last = Date.now();
@@ -3507,7 +3517,7 @@ function feedOtter() {                                   // one tap = five scall
 }
 function otterLine() {                                   // one sentence, kid-facing, no error framing — want > guilt
   if (petMood === 'eat' && now() - petMoodAt < 0.9) return '好吃！咔嚓咔嚓～';
-  if (petMood === 'cheer' && now() - petMoodAt < 0.9) return '耶！一起打节拍！';
+  if (petMood === 'cheer' && now() - petMoodAt < 0.9) return petTapLine || '耶！一起打节拍！';   // a poke picks its own hello (start-page taps get the default — no line there to carry it)
   if (Date.now() - PET.last < 86400e3) return '今天吃得饱饱的！';
   if (PET.sc >= 5) return '好想吃扇贝呀…';
   return '打一局就有扇贝啦！';
@@ -3533,10 +3543,10 @@ function drawPet() {                                     // the feeding page —
   cx.font = '600 19px ' + FONT; cx.fillStyle = '#b8c4e0';
   cx.fillText(otterLine(), W / 2, H * 0.735);
   var a = 0.5 + 0.5 * Math.sin(t * 3);
-  cx.strokeStyle = pp.feed.can ? 'rgba(78,205,196,' + (0.35 + 0.45 * a) + ')' : 'rgba(255,255,255,0.18)';
+  cx.strokeStyle = pp.feed.can ? 'rgba(78,205,196,' + (0.35 + 0.45 * a) + ')' : 'rgba(244,201,168,0.75)';   // broke state still reads tappable: scallop-coral, steady, near-full presence — it opens a run, so it must not look disabled; teal breathing = "feed now", coral steady = "go earn" (user call 2026-12-07)
   cx.lineWidth = 3;
   roundRect(pp.feed.x, pp.feed.y, pp.feed.w, pp.feed.h, 24); cx.stroke();
-  cx.fillStyle = pp.feed.can ? 'rgba(255,255,255,' + (0.55 + 0.45 * a) + ')' : 'rgba(255,255,255,0.3)';
+  cx.fillStyle = pp.feed.can ? 'rgba(255,255,255,' + (0.55 + 0.45 * a) + ')' : 'rgba(255,255,255,0.88)';
   cx.font = '600 20px ' + FONT;
   cx.fillText(pp.feed.can ? '喂 5 个扇贝' : '扇贝不够啦 · 打一局吧', W / 2, pp.feed.y + pp.feed.h / 2);
   cx.strokeStyle = 'rgba(255,255,255,0.3)'; cx.lineWidth = 2;   // the back pill, book-page kin
