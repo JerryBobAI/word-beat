@@ -1510,7 +1510,7 @@ function tap(x, y) {
   if (state === 'pet') {                 // the feeding page: back pill walks out, feed pill feeds — anything else is ignored
     var pp = petPills();
     if (x >= pp.back.x && x <= pp.back.x + pp.back.w && y >= pp.back.y && y <= pp.back.y + pp.back.h) { state = bookFrom === 'play' ? 'play' : 'start'; uiSnd('close'); return; }   // a pause-time visit walks back into the paused run (bookFrom is shared with the book page — pet and book never coexist)
-    if (x >= pp.feed.x && x <= pp.feed.x + pp.feed.w && y >= pp.feed.y && y <= pp.feed.y + pp.feed.h) { feedOtter(); return; }
+    if (x >= pp.feed.x && x <= pp.feed.x + pp.feed.w && y >= pp.feed.y && y <= pp.feed.y + pp.feed.h) { if (pp.feed.can) feedOtter(); else startGame(); return; }   // the broke state says "打一局吧" — so tapping it starts one; a pill whose words promise an action must perform it (user catch 2026-12-07, result-page discipline redux)
     return;
   }
   if (state === 'result') {              // the pill exports the share card; anywhere else restarts — the hint says so, and touch-only kids need it
