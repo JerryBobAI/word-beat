@@ -691,6 +691,8 @@ function buildChart(labels, mode, tones) {
   }
   if (mode === 'sentence' && curSent.cz && curSent.cz.length) {       // zh words, each mapped to its English word's index
     czUnits = curSent.cz.map(function (p) { return { txt: p[0], wi: p[1], x: 0, w: 0 }; });
+    var czEnd = (curSent.zh || '').slice(-1);   // the cz pairs drop the sentence-final punct — the hero line read as unfinished (user call, 2026-12-07)
+    if (czUnits.length && /[。！？…]/.test(czEnd) && czUnits[czUnits.length - 1].txt.slice(-1) !== czEnd) czUnits[czUnits.length - 1].txt += czEnd;
   }
   if (settings.bombs) try {             // bomb mode: mines sit 70-80% down one random lane, spaced a whole screen apart — two live at once was unreadable for a kid.
                                         // mines are decoration: any failure here degrades to a mineless chart, NEVER kills the teaching chain
@@ -2085,7 +2087,7 @@ function draw() {
   } else if (phase !== 'word') {    // same rule for the zh line under it — one sentence on screen, never two
       cx.font = '20px ' + FONT;
       if (czUnits.length) {              // zh drawn per word, each wearing its English word's lane colour live
-        var cg = 8, cw0 = [], ctot = -cg;
+        var cg = 2, cw0 = [], ctot = -cg;   // near-seamless: the old 8px gaps read as stray spaces in a continuous sentence (user call, 2026-12-07) — segments stay colour-linked, just not gapped
         for (var cu = 0; cu < czUnits.length; cu++) { var w0z = cx.measureText(czUnits[cu].txt).width; cw0.push(w0z); ctot += w0z + cg; }
         var cz0 = W / 2 - ctot / 2;
         for (cu = 0; cu < czUnits.length; cu++) {
