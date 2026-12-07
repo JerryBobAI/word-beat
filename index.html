@@ -629,6 +629,9 @@ var REVIEW = {};                                        // word -> { s: 1-5, due
 var REVIEW_GAPS = [1, 2, 4, 7, 15];                     // days until the next due date after a clean pass at stage s (GAPS[s]); the stage-5 pass graduates the word
 function saveReview() { try { localStorage.setItem('wb-review', JSON.stringify(REVIEW)); } catch (e) {} }
 try { var rvs = JSON.parse(localStorage.getItem('wb-review') || 'null'); if (rvs && typeof rvs === 'object') REVIEW = rvs; } catch (e) {}
+var KNOWN = {};                                         // word -> 1 — 已会退役名单: a word the kid skips at the title stops being dealt (undo lives in the card book)
+function saveKnown() { try { localStorage.setItem('wb-known', JSON.stringify(KNOWN)); } catch (e) {} }
+try { var kns = JSON.parse(localStorage.getItem('wb-known') || 'null'); if (kns && typeof kns === 'object') KNOWN = kns; } catch (e) {}
 var runSave = null;                                     // today's unfinished run — a reload lands back mid-run instead of redealing from word 1 (user call 2026-12-07)
 try { runSave = JSON.parse(localStorage.getItem('wb-run') || 'null'); } catch (e) {}
 function saveRun() {
@@ -763,6 +766,8 @@ function buildChart(labels, mode, tones) {
 function buildWord(i) {
   prefetchVoice();                       // the fresh word's pack plus the next, fetching while the intro plays
   wordMissed = false;
+  skipArmAt = -1e9;                      // a fresh word disarms a stale confirm — the pill starts at rest
+  skipLastBox = null; skipFade = null;   // and the previous word's exit fade never bleeds into the new title
   // heroOut relay retired (user call 2026-12-06): the sentence title lifting out while the word title landed read as two overlapping titles — the swap is a cut now
   var wd = WORDS[i];
   if (wd) {                                          // mark it met: this tier's deck will lead with fresh words next run
@@ -871,22 +876,74 @@ function nextWord() {
   }
   wordIx++;
   if (wordIx < WORDS.length) { saveRun(); buildWord(wordIx); }
-  else {
-    clearRun();                         // the run is done — the next entry deals a fresh one
-    state = 'result'; resultAt = now(); uiSnd('finish');
-    ACH.games++;
-    ACH.total += score;                                  // lifetime scoreboard — every run's points keep accruing (pov-ride-world borrow, user call 2026-12-07)
-    runRecFlag = score <= 0 ? null : score > ACH.best ? (ACH.best ? 'new' : 'first') : null;
-    runRecPrev = ACH.best || 0;                          // captured BEFORE the best moves — the result card shows what the record was
-    if (runRecFlag) ACH.best = score;                    // 'first' writes best too — gated on 'new' a zero best re-flagged every run 'first' and the record never moved (user catch 2026-12-07)
-    ACH.hist.unshift({ ts: Date.now(), sc: score, mc: maxCombo, pf: perfectN, gd: goodN, ms: missN, df: runDefuses, g: ACH.games, dl: settings.difficulty, rec: runRecFlag, pv: runRecPrev, ws: WORDS.slice(0, wordIx).map(function (w) { return w.word; }) });   // the run's full snapshot — the history tab replays it verbatim, word wall included (user call, 2026-12-07)
-    if (ACH.hist.length > 20) ACH.hist.length = 20;      // newest 20 stay; older runs age out like pov-ride-world's cap-30 log
-    saveAch();
-    PET.sc += 1 + perfectN + runDefuses;                 // 獭獭的工钱: 1 per run + perfects + defuses — a 20-word clean-ish run lands ~12-21 scallops, one feeding (5) costs about half a run (user call 2026-12-07)
-    savePet();
-    unlockBadge('tier');                // a full run always lands Tier Clear — the finisher badge
-    if (!missN) unlockBadge('clean');   // zero misses across the whole deck — the run of a life
+  else finishRun();
+}
+function finishRun() {                    // the run is done — the next entry deals a fresh one; nextWord and skipWord land here alike
+  clearRun();
+  state = 'result'; resultAt = now(); uiSnd('finish');
+  ACH.games++;
+  ACH.total += score;                                  // lifetime scoreboard — every run's points keep accruing (pov-ride-world borrow, user call 2026-12-07)
+  runRecFlag = score <= 0 ? null : score > ACH.best ? (ACH.best ? 'new' : 'first') : null;
+  runRecPrev = ACH.best || 0;                          // captured BEFORE the best moves — the result card shows what the record was
+  if (runRecFlag) ACH.best = score;                    // 'first' writes best too — gated on 'new' a zero best re-flagged every run 'first' and the record never moved (user catch 2026-12-07)
+  ACH.hist.unshift({ ts: Date.now(), sc: score, mc: maxCombo, pf: perfectN, gd: goodN, ms: missN, df: runDefuses, g: ACH.games, dl: settings.difficulty, rec: runRecFlag, pv: runRecPrev, ws: WORDS.slice(0, wordIx).map(function (w) { return w.word; }) });   // the run's full snapshot — the history tab replays it verbatim, word wall included (user call, 2026-12-07)
+  if (ACH.hist.length > 20) ACH.hist.length = 20;      // newest 20 stay; older runs age out like pov-ride-world's cap-30 log
+  saveAch();
+  PET.sc += 1 + perfectN + runDefuses;                 // 獭獭的工钱: 1 per run + perfects + defuses — a 20-word clean-ish run lands ~12-21 scallops, one feeding (5) costs about half a run (user call 2026-12-07)
+  savePet();
+  unlockBadge('tier');                // a full run always lands Tier Clear — the finisher badge
+  if (!missN) unlockBadge('clean');   // zero misses across the whole deck — the run of a life
+}
+
+var skipArmAt = -1e9;                    // first-tap arm time — the quick second tap commits, same two-depth idiom as the otter page
+var SKIP_ARM_WINDOW = 3;                 // seconds the confirm stays lit before it falls back to rest
+var skipLastBox = null;                  // the pill's last live geometry — its exit snapshots into skipFade
+var skipFade = null;                     // { box, t0 } — the gate closing fades the pill over 0.35s instead of a hard cut
+function skipChip() {                    // the 我会了 pill under the word title — draw paints it, tap() hits it, ONE box (bookPill pattern); null = hidden
+  var box = skipChipBox();
+  if (box) { skipLastBox = box; skipFade = null; }
+  else if (skipLastBox) { skipFade = { box: skipLastBox, t0: now() }; skipLastBox = null; }   // live → hidden: hold the last box for the fade, taps die with the gate itself
+  return box;
+}
+function skipChipBox() {                 // the gate + geometry, no fade bookkeeping
+  if (state !== 'play' || paused || settingsOpen) return null;
+  if (phase !== 'word' || awaitRepeat || typing || replayView || sentIntro) return null;
+  var wd = WORDS[wordIx];
+  if (!wd || KNOWN[wd.word]) return null;
+  if (!notes.length) return null;
+  var armed = now() - skipArmAt < SKIP_ARM_WINDOW;   // armed lock: the first tap is stated intent — the pill holds steady even as notes start missing (2s lead-in outran readers, real-device report 2026-12-07); timeout drops back to the judging gate
+  if (!armed) {
+    for (var i = 0; i < notes.length; i++) if (notes[i].judged) return null;   // first judged note = gameplay began — the chip bows out, mid-chart taps belong to the lanes
   }
+  var w = 170, h = 32;
+  return { x: W / 2 - w / 2, y: heroZhY + 22, w: w, h: h, arm: armed };
+}
+function drawSkipPill(b, dim) {          // the pill itself — dim multiplies every alpha (1 live, 0 gone); arm state frozen at the exit snapshot
+  var scA = b.arm ? 1 : 0.55 + 0.18 * Math.sin(now() * 2.6);   // armed: solid — resting: a slow breath hints it's touchable
+  cx.font = '600 13px ' + FONT;
+  cx.fillStyle = b.arm ? 'rgba(78,205,196,0.30)' : 'rgba(255,255,255,' + ((0.08 * scA + 0.04) * dim) + ')';
+  roundRect(b.x, b.y, b.w, b.h, b.h / 2); cx.fill();
+  cx.strokeStyle = b.arm ? 'rgba(78,205,196,0.85)' : 'rgba(255,255,255,' + (0.34 * scA * dim) + ')'; cx.lineWidth = 1.5;
+  roundRect(b.x, b.y, b.w, b.h, b.h / 2); cx.stroke();
+  cx.fillStyle = b.arm ? '#4ecdc4' : 'rgba(255,255,255,' + (0.72 * dim) + ')';
+  cx.fillText(b.arm ? '确定我会了？再点一下' : '我会了 · I KNOW IT', W / 2, b.y + b.h / 2);
+}
+function skipTap() {                     // two taps on the same pill: first arms, quick second commits — a random mash can't retire a word on its own
+  var t = now();
+  if (t - skipArmAt < SKIP_ARM_WINDOW) { skipArmAt = -1e9; skipWord(); }
+  else skipArmAt = t;
+}
+function skipWord() {                    // 我会了: retire this word — no score, no ACH credit; the reward is time, and that's the whole incentive design
+  var wd = WORDS[wordIx];
+  if (!wd) return;
+  KNOWN[wd.word] = 1;
+  delete REVIEW[wd.word];                // claimed mastery pulls the word out of the Ebbinghaus queue too
+  saveKnown(); saveReview();
+  floats.push({ txt: '我会啦！', x: W / 2, y: H * 0.45, t: now(), col: '#7dffb2', life: 1.6, fs: 22 });
+  uiSnd('close');
+  wordIx++;
+  if (wordIx < WORDS.length) { saveRun(); buildWord(wordIx); }
+  else finishRun();
 }
 function startGame() {
   if (!WORDS_ALL || !ICON_PATHS) return;   // word library still fetching (local files: sub-100ms, but a gate beats a TypeError on a cold tab)
@@ -902,6 +959,8 @@ function startGame() {
   awaitRepeat = null; sentIntro = null; replayView = null; heroOut = null;
   combo = 0; maxCombo = 0; perfectN = 0; goodN = 0; missN = 0; score = 0; runDefuses = 0; newBadges = [];
   var pool = WORDS_ALL.filter(function (w) { return (w.lv || 1) === settings.difficulty + 1; });
+  var fresh = pool.filter(function (w) { return !KNOWN[w.word]; });   // 已会词不再上桌 — the card book is where they come back
+  if (fresh.length) pool = fresh;        // every word retired: deal the full pool again — the kid re-skips at their own pace, never an empty run
   var deck = pool.length ? pool : WORDS_ALL;   // the picked tier becomes the deck; tiers without a library yet keep the full deck
   for (var si = deck.length - 1; si > 0; si--) {   // Fisher-Yates: every run walks the deck in a fresh order — shuffling WORDS before the tier swap landed on a discarded array, so every run after the first walked a frozen order (review 2026-12-06)
     var sj = (Math.random() * (si + 1)) | 0;
@@ -1512,6 +1571,10 @@ function tap(x, y) {
     return;
   }
   if (awaitRepeat) { confirmRepeat(); return; }
+  if (state === 'play') {                // the 我会了 pill owns its own tap before the lanes can eat it — skipChip is null outside the title window, so this is a no-op mid-chart
+    var scp = skipChip();
+    if (scp && hitBox(x, y, scp)) { skipTap(); return; }
+  }
   if (state === 'start') {               // the start pill answers a tap; letters off the pill still speak
     var sp = startPill();                // the same box drawStart paints — hit-testing can never drift from the drawing
     if (x >= sp.x && x <= sp.x + sp.w && y >= sp.y && y <= sp.y + sp.h) { startGame(); return; }
@@ -1583,6 +1646,17 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
         var card = cardAt(bx, by);
         if (card) {                                    // lit/met cards speak the word — the zh float was noise: the card already prints it (user call, 2026-12-07)
           say(card.word, 0.85);
+          if (KNOWN[card.word]) {
+            if (now() - knownTapAt < 2) {              // a quick second tap on an 已会 card un-retires it — the otter page's two-depth idiom, one critter two depths
+              delete KNOWN[card.word]; saveKnown();
+              floats.push({ txt: '已会已取消 · 回到发牌池', x: W / 2, y: H - 90, t: now(), col: '#7dffb2', life: 1.6, fs: 16 });
+              uiSnd('close');
+              knownTapAt = -1e9;
+            } else {
+              knownTapAt = now();                      // first tap arms the undo — the float tells the parent how
+              floats.push({ txt: '再点一下取消已会', x: W / 2, y: H - 90, t: now(), col: '#4ecdc4', life: 1.6, fs: 16 });
+            }
+          }
         }
       }
     }
@@ -1636,6 +1710,9 @@ window.addEventListener('keydown', function (e) {
       var ba = bn.bomb && !bn.defused ? bombCrashT(bn) : bn.t;   // same anchor the judge uses: live mines are pressed early, at the mine
       if (!bn.done && !bn.judged && bn.s[0].toLowerCase() === k && Math.abs(nowt - ba) <= GOOD) { judge(bn.lane); return; }
     }
+  }
+  if (k === 's' && !e.repeat && skipChip()) {      // S walks the same two-tap path as the pill — but a live s-chunk in the judge window was consumed above: the note is gameplay, the skip never steals it
+    skipTap(); return;
   }
   if (map[k] !== undefined) judge(map[k]);         // position keys always work — letters just open a second door
 });
@@ -2199,6 +2276,13 @@ function draw() {
     } else {                             // word stage: zh stays neutral grey — a whole word has no single lane to inherit
       drawZhWrapped(wd.zh, heroZhY, 'rgba(255,255,255,0.5)', 20);
     }
+  }
+  var scp = skipChip();                  // the 我会了 pill rides under the zh subtitle while the title window is open — skipChip is the one box, tap() hits the same truth
+  var sFade = scp ? 1 : skipFade ? 1 - (now() - skipFade.t0) / 0.35 : 0;   // live at full strength; the exit snapshot melts out over 0.35s
+  if (scp || sFade > 0) {
+    var scBase = cx.textBaseline; cx.textBaseline = 'middle';
+    drawSkipPill(scp || skipFade.box, sFade);
+    cx.textBaseline = scBase;
   }
   cx.font = '600 ' + heroFs + 'px ' + FONT;
   for (var fi = flyers.length - 1; fi >= 0; fi--) {      // flying letters spring home on a random-but-sane arc
@@ -3139,6 +3223,7 @@ function startPill() {                                    // the start button's 
 var bookScroll = 0, bookDrag = null, bookFrom = 'start', bookVel = 0;   // where to walk back to: 'start', or 'play' (paused) when entered from the settings panel mid-game    // scroll offset + pending pointer drag (moved=true means it was a scroll, not a tap) + flick momentum in px/s (positive = scroll down)
 var bookPress = null;                   // which book button the finger is down on ('back'/'all'/'lvl'/'save'/'share') — lights until release
 var bookHover = null;                   // desktop pointer rest — same ids, lights fainter than press
+var knownTapAt = -1e9;                  // arm time of the 已会 card's two-tap undo — a quick second tap walks the word back into the pool
 var bookView = -1;                      // -1 = every level · settings.difficulty = this level only — the two views the parent asked for (2026-12-06)
 function bookCount() {                                    // "owned / total" for the pill label — one truth for draw and width
   if (!WORDS_ALL) return '…';
@@ -3190,15 +3275,17 @@ function bookScrollMax() {
   return Math.max(0, Math.ceil(bookPool().length / g.cols) * (g.ch + g.cgy) - (H - g.y0 - 78));   // 78 = bottom bar keeps the last row clear
 }
 function bookSummary(pool) {             // the parent's one line — counts, not charts; the page and the album sheet share one string
-  var t0 = todayStr(), owned = 0, resc = 0, dueN = 0;
+  var t0 = todayStr(), owned = 0, resc = 0, dueN = 0, knownN = 0;
   for (var i = 0; i < pool.length; i++) {
+    if (KNOWN[pool[i].word]) { knownN++; continue; }   // 已会 words sit outside both counters — retired, not mastered-by-play
     var rv = REVIEW[pool[i].word];
     if (rv) { resc++; if (rv.due <= t0) dueN++; }
     else if (ACH.words[pool[i].word]) owned++;
   }
-  return (bookView >= 0 ? 'L' + (bookView + 1) + ' ' : '全档 ') + '掌握 ' + owned + ' · 救援中 ' + resc + ' · 今日到期 ' + dueN + ' · 共 ' + pool.length + ' 词';
+  return (bookView >= 0 ? 'L' + (bookView + 1) + ' ' : '全档 ') + (knownN ? '已会 ' + knownN + ' · ' : '') + '掌握 ' + owned + ' · 救援中 ' + resc + ' · 今日到期 ' + dueN + ' · 共 ' + pool.length + ' 词';
 }
-function bookCardState(w) {            // 0 mastered · 1 rescuing (in the Ebbinghaus queue) · 2 met-but-unfinished · 3 never seen
+function bookCardState(w) {            // -1 retired 已会 · 0 mastered · 1 rescuing (in the Ebbinghaus queue) · 2 met-but-unfinished · 3 never seen
+  if (KNOWN[w.word]) return -1;        // 已会 leads the sweep: the retired words sit at the front where the undo gesture lives
   if (REVIEW[w.word]) return 1;        // REVIEW first: a missed word also finished its chain, so it's in ACH.words too
   if (ACH.words[w.word]) return 0;
   if (bookView >= 0) {                 // level view: only the playing level's chain counts as "met"
@@ -3239,6 +3326,12 @@ function drawBookCard(w, x, y, st, i) {   // st 0/1 lit polaroid (1 wears the cl
     cx.fillStyle = '#7a7f92'; cx.font = Math.max(9, fs * 0.72) + 'px ' + FONT;
     cx.fillText(w.zh, 0, wordY + 7);
     if (st === 1) drawCloud(cw / 2 - 11, -ch / 2 + 11, 0.85);
+    if (st === -1) {                     // the 已会 badge: a teal pill pinned where the rescue cloud sits — retired words can't be rescuing (skipWord deletes the REVIEW row), the corner is free
+      cx.fillStyle = 'rgba(78,205,196,0.92)';
+      roundRect(cw / 2 - 31, -ch / 2 + 4, 27, 14, 7); cx.fill();
+      cx.fillStyle = '#062a27'; cx.font = '600 9px ' + FONT;
+      cx.fillText('已会', cw / 2 - 17.5, -ch / 2 + 11);
+    }
   } else if (st === 2) {
     cx.fillStyle = 'rgba(255,255,255,0.10)';
     roundRect(-cw / 2, -ch / 2, cw, ch, 10); cx.fill();
@@ -3314,7 +3407,7 @@ function drawBook() {
   cx.fillStyle = '#8a93ad'; cx.font = (W < 560 ? 11 : 13) + 'px ' + FONT;   // the counts line grew a total — phones step down to keep one line
   cx.fillText(bookSummary(pool), W / 2, 118);
   cx.fillStyle = 'rgba(138,147,173,0.75)'; cx.font = (W < 560 ? 10 : 11.5) + 'px ' + FONT;   // card-state legend — the cloud/grey/silhouette states had no on-page reading (user call, 2026-12-07)
-  cx.fillText('云朵 = 救援中 · 灰卡 = 见过没掌握 · ？ = 还没见过', W / 2, 134);
+  cx.fillText('已会角标 = 游戏里跳过的词 · 云朵 = 救援中 · 灰卡 = 见过没掌握 · ？ = 还没见过', W / 2, 134);
   var g = bookGrid();
   bookScroll = Math.min(bookScroll, bookScrollMax());
   var clipTop = g.y0, clipBot = H - 68;   // cards roll in at the grid top and under the bottom bar — never through the header (iPad scroll-through, 2026-12-06)
