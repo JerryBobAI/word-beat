@@ -1403,7 +1403,15 @@ function tap(x, y) {
   if (actx && actx.state === 'suspended') actx.resume(); // self-heal a suspended context
   if (settingsOpen) {                    // panel: tabs and outside-close act at once; rows stage for the press state
     var hit = panelHit(x, y);
-    if (hit === 'tab' || hit < 0) { settingsTap(x, y); return; }   // outside the card still closes on touch-down
+    if (hit === 'tab' || hit < 0) {
+      if (settingsTab === 4 && histOpen < 0 && hit === -2) {   // history rows stage too — down lights the row, release opens it (user call, 2026-12-07); 100+i keeps clear of the tabRows index domain
+        for (var hp = 0; hp < histRows.length; hp++) {
+          var hbx = histRows[hp];
+          if (x > hbx.x && x < hbx.x + hbx.w && y > hbx.y && y < hbx.y + hbx.h) { setPress = 100 + hp; return; }
+        }
+      }
+      settingsTap(x, y); return;         // outside the card still closes on touch-down
+    }
     setPress = hit;
     return;
   }
@@ -1458,7 +1466,7 @@ window.addEventListener('pointermove', function (e) {   // card book scroll: poi
   if (bookDrag.moved) bookScroll = Math.max(0, Math.min(bookScrollMax(), bookDrag.s - dy));
 });
 window.addEventListener('pointerup', function (e) {   // staged row changes land on release — a physical-switch feel with real press feedback
-  if (settingsOpen && setPress >= 0 && panelHit(e.clientX, e.clientY) === setPress) settingsTap(e.clientX, e.clientY);
+  if (settingsOpen && setPress >= 0 && (setPress >= 100 ? panelHit(e.clientX, e.clientY) < 0 : panelHit(e.clientX, e.clientY) === setPress)) settingsTap(e.clientX, e.clientY);   // staged history rows (100+i) hand any panel release to settingsTap — it re-finds the row under the finger, so sliding off cancels
   setPress = -9;
   if (state === 'book' && bookDrag) {
     if (!bookDrag.moved) {
@@ -2881,7 +2889,8 @@ function drawHistTab(b, m) {             // the run log: one row per finished ru
     var hr = ACH.hist[i], box = histRowBox(b, m, i);
     histRows.push(box);
     var hd = new Date(hr.ts);
-    if (i % 2 === 1) { cx.fillStyle = 'rgba(255,255,255,0.04)'; roundRect(box.x, box.y, box.w, box.h, 12); cx.fill(); }
+    if (setPress >= 100 && setPress - 100 === i) { cx.fillStyle = 'rgba(255,255,255,0.10)'; roundRect(box.x, box.y, box.w, box.h, 12); cx.fill(); }   // the finger's row lights until release — same deal as the play rows' 0.09
+    else if (i % 2 === 1) { cx.fillStyle = 'rgba(255,255,255,0.04)'; roundRect(box.x, box.y, box.w, box.h, 12); cx.fill(); }
     cx.textAlign = 'left';
     cx.fillStyle = 'rgba(255,255,255,0.75)'; cx.font = '600 14px ' + FONT;
     cx.fillText('第 ' + hr.g + ' 局 · L' + (hr.dl + 1) + ' · ' + (hd.getMonth() + 1) + '-' + pad2(hd.getDate()) + ' ' + pad2(hd.getHours()) + ':' + pad2(hd.getMinutes()), box.x + 16, box.y + box.h / 2);
@@ -3666,16 +3675,16 @@ function drawResult() {
   roundRect(replayPill.x, replayPill.y, pw, ph, 23); cx.fill();
   cx.strokeStyle = 'rgba(255,255,255,0.5)'; cx.lineWidth = 2; roundRect(replayPill.x, replayPill.y, pw, ph, 23); cx.stroke();
   cx.fillStyle = '#e8e8f0'; cx.font = '600 ' + pillFs + 'px ' + FONT;
-  cx.fillText('再玩一局', replayPill.x + pw / 2 + (pillIc ? 11 : 0), rCy);
-  if (pillIc) drawPauseIcon(replayPill.x + pw / 2 - 40, rCy - 1, 9, t, true);   // isPaused=true borrows the ▶ branch — replay reads as play-again; the running-state ⏸ bars were wrong here (user catch 2026-12-07)
+  cx.fillText('再玩一局', replayPill.x + pw / 2 + (pillIc ? 22 : 0), rCy);
+  if (pillIc) drawPauseIcon(replayPill.x + pw / 2 - 45, rCy - 1, 9, t, true);   // isPaused=true borrows the ▶ branch — replay reads as play-again; the running-state ⏸ bars were wrong here (user catch 2026-12-07); icon↔text gap 2px → 14px, pair re-centred (user call, 2026-12-07)
   cx.restore();
   cx.save();                                                    // save pill: teal like the defuse relief — the relief of a finished run
   cx.fillStyle = 'rgba(78,205,196,' + (0.16 + 0.1 * a) + ')';
   roundRect(savePill.x, savePill.y, pw, ph, 23); cx.fill();
   cx.strokeStyle = 'rgba(78,205,196,0.7)'; cx.lineWidth = 2; roundRect(savePill.x, savePill.y, pw, ph, 23); cx.stroke();
   cx.fillStyle = '#4ecdc4'; cx.font = '600 ' + pillFs + 'px ' + FONT;
-  cx.fillText('保存成绩卡', savePill.x + pw / 2 + (pillIc ? 12 : 0), rCy);
-  if (pillIc) drawCameraIcon(savePill.x + pw / 2 - 56, rCy - 1, 10, '#4ecdc4');
+  cx.fillText('保存成绩卡', savePill.x + pw / 2 + (pillIc ? 14.5 : 0), rCy);
+  if (pillIc) drawCameraIcon(savePill.x + pw / 2 - 54.5, rCy - 1, 10, '#4ecdc4');   // same 14px gap treatment as the replay pill (user call, 2026-12-07)
   cx.restore();
   drawMark();                                          // provenance stamp: survives screenshots and reuploads
 }
