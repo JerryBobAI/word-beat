@@ -1426,7 +1426,22 @@ function confettiRain() {               // full-screen candy rain on stage compl
 function tap(x, y) {
   if (actx && actx.state === 'suspended') actx.resume(); // self-heal a suspended context
   if (settingsOpen) {                    // panel: tabs and outside-close act at once; rows stage for the press state
-    if (settingsTab === 4 && histOpen >= 0) { histOpen = -1; uiSnd('close'); return; }   // the full-screen replay: ANY tap returns to the list, inside or outside the hidden panel (user call, 2026-12-07)
+    if (settingsTab === 4 && histOpen >= 0) {   // the full-screen replay: the pills really work, ANY other tap returns to the list (user call, 2026-12-07)
+      var hR = ACH.hist[histOpen];
+      if (replayPill && hitBox(x, y, replayPill) && hR) {   // 再玩一局 — for real: that round's difficulty, a fresh deal
+        settings.difficulty = hR.dl || 0;
+        histOpen = -1;
+        closeSettings();                       // hands the paused run back first; startGame resets everything anyway
+        if (paused) togglePause();             // the gear can be tapped on a frozen run (settingsFromPlay=false) — closeSettings wouldn't lift that pause, and a fresh deal never opens frozen
+        startGame();
+        return;
+      }
+      if (savePill && hitBox(x, y, savePill) && hR) {       // 保存成绩卡 — the snapshot's card, not the live run's
+        histSwap(hR); saveCard(); histUnswap();
+        return;
+      }
+      histOpen = -1; uiSnd('close'); return;
+    }
     var hit = panelHit(x, y);
     if (hit === 'tab' || hit < 0) {
       if (settingsTab === 4 && histOpen < 0 && hit === -2) {   // history rows stage too — down lights the row, release opens it (user call, 2026-12-07); 100+i keeps clear of the tabRows index domain
@@ -2884,11 +2899,10 @@ function drawScoreTab(b, m) {            // the run's trophies and the rules tha
 var histOpen = -1;                       // history tab: the ACH.hist index being replayed (-1 = the list)
 var histTs = 0;                          // the replay's metaLine date — drawResult reads it instead of today (0 = today)
 var histRows = [];                       // row hitboxes the list pass publishes for settingsTap
-function drawHistReplay() {              // the replay goes FULL-SCREEN: the run's globals swap in, the real result screen draws itself wholesale — wall, badges, pills — then swap back (user call, 2026-12-07)
-  var h = ACH.hist[histOpen];
-  if (!h) { histOpen = -1; return; }
-  var oScore = score, oMc = maxCombo, oPf = perfectN, oGd = goodN, oMs = missN, oIx = wordIx, oWords = WORDS,
-      oRec = runRecFlag, oPv = runRecPrev, oDf = runDefuses, oGames = ACH.games, oDl = settings.difficulty, oTs = histTs;
+var histSaved = null;                    // the run globals parked while a history snapshot owns them
+function histSwap(h) {                   // swap the run's globals for snapshot h — the result screen (draw + saveCard) renders the PAST through them (user call, 2026-12-07)
+  histSaved = { score: score, mc: maxCombo, pf: perfectN, gd: goodN, ms: missN, ix: wordIx, words: WORDS,
+                rec: runRecFlag, pv: runRecPrev, df: runDefuses, games: ACH.games, dl: settings.difficulty, ts: histTs };
   score = h.sc; maxCombo = h.mc; perfectN = h.pf; goodN = h.gd; missN = h.ms;
   runRecFlag = h.rec; runRecPrev = h.pv || 0; runDefuses = h.df || 0;
   ACH.games = h.g || 0; settings.difficulty = h.dl || 0; histTs = h.ts;
@@ -2899,10 +2913,20 @@ function drawHistReplay() {              // the replay goes FULL-SCREEN: the run
     }
     wordIx = WORDS.length;
   }
+}
+function histUnswap() {                  // hand the globals back — safe only right after histSwap
+  if (!histSaved) return;
+  score = histSaved.score; maxCombo = histSaved.mc; perfectN = histSaved.pf; goodN = histSaved.gd; missN = histSaved.ms;
+  wordIx = histSaved.ix; WORDS = histSaved.words; runRecFlag = histSaved.rec; runRecPrev = histSaved.pv; runDefuses = histSaved.df;
+  ACH.games = histSaved.games; settings.difficulty = histSaved.dl; histTs = histSaved.ts;
+  histSaved = null;
+}
+function drawHistReplay() {              // the replay goes FULL-SCREEN: the run's globals swap in, the real result screen draws itself wholesale — wall, badges, pills — then swap back (user call, 2026-12-07)
+  var h = ACH.hist[histOpen];
+  if (!h) { histOpen = -1; return; }
+  histSwap(h);
   drawResult();
-  score = oScore; maxCombo = oMc; perfectN = oPf; goodN = oGd; missN = oMs;
-  wordIx = oIx; WORDS = oWords; runRecFlag = oRec; runRecPrev = oPv; runDefuses = oDf;
-  ACH.games = oGames; settings.difficulty = oDl; histTs = oTs;
+  histUnswap();
 }
 function histRowBox(b, m, i) {           // list row i's rectangle — the draw and the tap share one truth
   var top = b.y + m.headH + m.tabH;
@@ -3565,7 +3589,7 @@ function drawBadgeRow(g, cx0, cy0, r, capFs) {   // the five-badge wall: halo-li
 function buildCard() {                  // 900×1200 share card — the artifact parents post; the screen tells the same story live
   var c = document.createElement('canvas'); c.width = 900; c.height = 1200;
   var g = c.getContext('2d');
-  var d = new Date();
+  var d = new Date(histTs || Date.now());
   var dateStr = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
   var total = perfectN + goodN + missN;
   var acc = total ? Math.round((perfectN * 1 + goodN * 0.5) / total * 100) : 0;
