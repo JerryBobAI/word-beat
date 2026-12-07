@@ -1,0 +1,329 @@
+[
+ {
+  "word": "frequent",
+  "zh": "频繁的",
+  "syllables": ["fre", "quent"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "He is a frequent visitor.", "zh": "他是一位常客。", "g": 1, "cz": [["他", 0], ["常客", 3]]},
+   {"t": "Buses make frequent stops near my school every morning.", "zh": "每天早晨，公交车在我学校附近频繁停靠。", "g": 2, "cz": [["每天早晨", 7], ["公交车", 0], ["频繁", 2], ["停靠", 3]]},
+   {"t": "Frequent practice helps her play the piano much better than before.", "zh": "频繁练习让她的钢琴弹得比以前好多了。", "g": 3, "cz": [["频繁练习", 0], ["钢琴", 5], ["弹得", 6], ["比以前", 8], ["好多了", 10]]}
+  ]
+ },
+ {
+  "word": "friction",
+  "zh": "摩擦",
+  "syllables": ["fric", "tion"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Rubbing makes friction and heat.", "zh": "搓动会产生摩擦和热。", "g": 1, "cz": [["搓动", 0], ["摩擦", 2], ["热", 4]]},
+   {"t": "Oil reduces friction between the metal parts.", "zh": "油减少了金属部件之间的摩擦。", "g": 2, "cz": [["油", 0], ["金属部件", 4], ["摩擦", 2]]},
+   {"t": "Rubbing your dry hands together creates friction that feels warm in winter.", "zh": "冬天里，搓搓干燥的双手会产生摩擦，让人觉得暖和。", "g": 3, "cz": [["冬天里", 10], ["搓", 0], ["双手", 3], ["摩擦", 6], ["暖和", 9]]}
+  ]
+ },
+ {
+  "word": "fried",
+  "zh": "油炸的",
+  "syllables": ["fried"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I like fried chicken.", "zh": "我喜欢炸鸡。", "g": 1, "cz": [["我", 0], ["喜欢", 1], ["炸鸡", 2]]},
+   {"t": "Mom makes fried rice with eggs.", "zh": "妈妈用鸡蛋做炒饭。", "g": 2, "cz": [["妈妈", 0], ["鸡蛋", 4], ["炒饭", 2]]},
+   {"t": "The fried fish from that small shop smells so good that people line up.", "zh": "那家小店炸的鱼特别香，人们都排队买。", "g": 3, "cz": [["那家小店", 5], ["炸", 1], ["鱼", 2], ["香", 9], ["人们", 11], ["排队", 12]]}
+  ]
+ },
+ {
+  "word": "fright",
+  "zh": "惊吓",
+  "syllables": ["fright"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The bang gave me a fright.", "zh": "砰的一声吓了我一跳。", "g": 1, "cz": [["砰的一声", 1], ["吓了我一跳", 5]]},
+   {"t": "The big dog gave the cat a fright.", "zh": "大狗吓了小猫一跳。", "g": 2, "cz": [["大狗", 2], ["吓", 7], ["小猫", 5]]},
+   {"t": "She opened the dark room and got a fright, dropping all her books.", "zh": "她打开黑黑的房间，吓了一跳，书都掉了一地。", "g": 3, "cz": [["她", 0], ["黑黑的房间", 2], ["吓了一跳", 8], ["书", 11], ["掉了", 12]]}
+  ]
+ },
+ {
+  "word": "frighten",
+  "zh": "使害怕",
+  "syllables": ["fright", "en"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Loud noises frighten the baby.", "zh": "大的声音会吓到宝宝。", "g": 1, "cz": [["大的声音", 0], ["吓到", 2], ["宝宝", 4]]},
+   {"t": "Thunder can frighten young children at night.", "zh": "雷声会在夜里吓到小孩子。", "g": 2, "cz": [["雷声", 0], ["夜里", 5], ["吓到", 2], ["小孩子", 4]]},
+   {"t": "The big storm frightened my little sister so much that she could not sleep.", "zh": "大暴雨吓坏了我的小妹妹，她睡不着觉。", "g": 3, "cz": [["大暴雨", 2], ["吓坏了", 3], ["小妹妹", 5], ["她", 10], ["睡不着", 12]]}
+  ]
+ },
+ {
+  "word": "frontier",
+  "zh": "边疆",
+  "syllables": ["fron", "tier"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Soldiers guard the cold frontier.", "zh": "士兵守卫寒冷的边疆。", "g": 1, "cz": [["士兵", 0], ["守卫", 1], ["寒冷的", 3], ["边疆", 4]]},
+   {"t": "Families moved west to live on the frontier.", "zh": "许多家庭搬去西部，在边疆生活。", "g": 2, "cz": [["家庭", 0], ["搬去西部", 1], ["边疆", 7], ["生活", 4]]},
+   {"t": "Old stories tell how brave people crossed mountains to farm the wild frontier.", "zh": "老故事讲述勇敢的人们如何翻过高山，开垦荒凉的边疆。", "g": 3, "cz": [["老故事", 0], ["勇敢的人们", 4], ["翻过高山", 7], ["开垦", 9], ["荒凉的", 11], ["边疆", 12]]}
+  ]
+ },
+ {
+  "word": "frost",
+  "zh": "霜",
+  "syllables": ["frost"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Frost covers the grass.", "zh": "霜覆盖着草地。", "g": 1, "cz": [["霜", 0], ["覆盖着", 1], ["草地", 3]]},
+   {"t": "Winter frost makes the windows white and pretty.", "zh": "冬天的霜让窗户变得又白又漂亮。", "g": 2, "cz": [["冬天", 0], ["霜", 1], ["窗户", 4], ["又白又漂亮", 5]]},
+   {"t": "The farmer worried that night frost would hurt his young plants in the field.", "zh": "农民担心夜里的霜会伤害田里的幼苗。", "g": 3, "cz": [["农民", 1], ["担心", 2], ["夜里", 4], ["霜", 5], ["伤害", 7], ["幼苗", 10]]}
+  ]
+ },
+ {
+  "word": "fuel",
+  "zh": "燃料",
+  "syllables": ["fu", "el"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This car needs less fuel.", "zh": "这辆车需要更少的燃料。", "g": 1, "cz": [["这辆车", 1], ["需要", 2], ["燃料", 4]]},
+   {"t": "We must save fuel by walking to school together.", "zh": "我们应该一起走路去学校，节省燃料。", "g": 2, "cz": [["我们", 0], ["一起走路", 5], ["节省", 2], ["燃料", 3]]},
+   {"t": "Rockets burn a huge amount of fuel in just a few minutes after launch.", "zh": "火箭在发射后的几分钟里燃烧大量燃料。", "g": 3, "cz": [["火箭", 0], ["发射后", 13], ["几分钟", 10], ["燃烧", 1], ["大量", 3], ["燃料", 6]]}
+  ]
+ },
+ {
+  "word": "function",
+  "zh": "功能",
+  "syllables": ["func", "tion"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This button has a new function.", "zh": "这个按钮有了新功能。", "g": 1, "cz": [["这个按钮", 1], ["新功能", 5]]},
+   {"t": "Each key on the keyboard has its own function.", "zh": "键盘上的每个按键都有自己的功能。", "g": 2, "cz": [["键盘", 4], ["按键", 1], ["自己的", 6], ["功能", 8]]},
+   {"t": "The main function of a school bag is to carry books and other things.", "zh": "书包的主要功能是装书和别的东西。", "g": 3, "cz": [["书包", 5], ["主要功能", 2], ["装书", 9], ["东西", 12]]}
+  ]
+ }
+ ,
+ {
+  "word": "fundamental",
+  "zh": "基本的",
+  "syllables": ["fun", "da", "men", "tal"],
+  "tones": [1, 3, 4, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Reading is a fundamental skill.", "zh": "阅读是一项基本技能。", "g": 1, "cz": [["阅读", 0], ["基本", 3], ["技能", 4]]},
+   {"t": "Good food and sleep are fundamental for growing kids.", "zh": "好好吃饭睡觉是孩子成长的基本条件。", "g": 2, "cz": [["好好吃饭", 0], ["睡觉", 2], ["孩子", 6], ["成长", 8], ["基本", 5]]},
+   {"t": "Learning to share with others is a fundamental part of being a good friend.", "zh": "学会与他人分享是成为好朋友的基本条件。", "g": 3, "cz": [["学会", 0], ["与他人", 2], ["分享", 4], ["好朋友", 9], ["基本", 7]]}
+  ]
+ },
+ {
+  "word": "furnished",
+  "zh": "带家具的",
+  "syllables": ["fur", "nished"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Their new flat is fully furnished.", "zh": "他们的新公寓带全套家具。", "g": 1, "cz": [["他们的", 0], ["新公寓", 1], ["全套家具", 5]]},
+   {"t": "We rented a furnished house near the big park.", "zh": "我们在大公园附近租了带家具的房子。", "g": 2, "cz": [["我们", 0], ["大公园", 6], ["租了", 1], ["带家具的", 3], ["房子", 4]]},
+   {"t": "The hotel room came furnished with a soft bed, a desk, and two chairs.", "zh": "酒店房间配有家具，有一张软床、一张书桌和两把椅子。", "g": 3, "cz": [["酒店房间", 1], ["配有家具", 4], ["软床", 8], ["书桌", 10], ["两把椅子", 12]]}
+  ]
+ },
+ {
+  "word": "gain",
+  "zh": "获得",
+  "syllables": ["gain"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "You will gain new skills.", "zh": "你会获得新技能。", "g": 1, "cz": [["你", 0], ["获得", 2], ["新技能", 3]]},
+   {"t": "He gains weight when he eats too many sweets.", "zh": "他吃太多糖果就会长胖。", "g": 2, "cz": [["他", 0], ["吃太多", 5], ["糖果", 8], ["长胖", 1]]},
+   {"t": "She practiced daily and gained the confidence to sing before her whole class.", "zh": "她每天练习，获得了在全班面前唱歌的信心。", "g": 3, "cz": [["她", 0], ["每天练习", 2], ["获得了", 4], ["全班", 10], ["唱歌", 8], ["信心", 12]]}
+  ]
+ },
+ {
+  "word": "gale",
+  "zh": "大风",
+  "syllables": ["gale"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The gale blew my hat away.", "zh": "大风刮走了我的帽子。", "g": 1, "cz": [["大风", 1], ["刮走", 2], ["帽子", 4]]},
+   {"t": "Last night a strong gale shook all the trees.", "zh": "昨夜的大风摇动了所有的树。", "g": 2, "cz": [["昨夜", 0], ["大风", 4], ["摇动", 5], ["树", 8]]},
+   {"t": "Fishermen stayed home because a cold gale blew over the sea all day.", "zh": "因为冷大风整天吹过海面，渔民们都待在家里。", "g": 3, "cz": [["因为", 3], ["冷大风", 6], ["吹过", 7], ["海面", 10], ["渔民", 0], ["待在家里", 2]]}
+  ]
+ },
+ {
+  "word": "gallery",
+  "zh": "画廊",
+  "syllables": ["gal", "lery"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our class visited the art gallery.", "zh": "我们班参观了美术馆。", "g": 1, "cz": [["我们班", 0], ["参观了", 2], ["美术馆", 5]]},
+   {"t": "The little gallery shows paintings by young artists.", "zh": "小画廊展出年轻画家的画作。", "g": 2, "cz": [["画廊", 2], ["展出", 3], ["年轻", 6], ["画作", 4]]},
+   {"t": "My favorite painting in the gallery shows a small boat on a quiet lake.", "zh": "画廊里我最喜欢的画，画的是宁静湖面上的一条小船。", "g": 3, "cz": [["画廊", 5], ["最喜欢", 1], ["画", 2], ["宁静", 12], ["湖面", 13], ["小船", 9]]}
+  ]
+ },
+ {
+  "word": "gallon",
+  "zh": "加仑",
+  "syllables": ["gal", "lon"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Buy a gallon of milk.", "zh": "买一加仑牛奶。", "g": 1, "cz": [["买", 0], ["一加仑", 2], ["牛奶", 4]]},
+   {"t": "This big bottle holds one gallon of water.", "zh": "这个大瓶子装一加仑水。", "g": 2, "cz": [["这个大瓶子", 1], ["装", 3], ["一加仑", 5], ["水", 7]]},
+   {"t": "The old truck uses two gallons of gas on every short trip to town.", "zh": "这辆旧卡车每次去镇上的短途都要用两加仑汽油。", "g": 3, "cz": [["旧卡车", 2], ["镇上", 12], ["短途", 10], ["两加仑", 5], ["汽油", 7]]}
+  ]
+ },
+ {
+  "word": "garage",
+  "zh": "车库",
+  "syllables": ["gar", "age"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The car sleeps in the garage.", "zh": "汽车睡在车库里。", "g": 1, "cz": [["汽车", 1], ["睡", 2], ["车库", 5]]},
+   {"t": "Grandpa fixed his old bike in the garage.", "zh": "爷爷在车库里修他的旧自行车。", "g": 2, "cz": [["爷爷", 0], ["车库", 7], ["修", 1], ["旧自行车", 3]]},
+   {"t": "On rainy days, our car stays in the dry garage, not on the street.", "zh": "下雨天，我们的车停在干燥的车库里，不停在街上。", "g": 3, "cz": [["下雨天", 1], ["我们的车", 3], ["停在", 5], ["干燥的", 8], ["车库", 9], ["街上", 12]]}
+  ]
+ },
+ {
+  "word": "garbage",
+  "zh": "垃圾",
+  "syllables": ["gar", "bage"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Please throw the garbage away.", "zh": "请把垃圾扔掉。", "g": 1, "cz": [["请", 0], ["垃圾", 3], ["扔掉", 1]]},
+   {"t": "The dog knocked over the garbage can outside.", "zh": "小狗在外面打翻了垃圾桶。", "g": 2, "cz": [["小狗", 1], ["外面", 7], ["打翻", 2], ["垃圾桶", 5]]},
+   {"t": "Every Sunday morning, grandpa carries the garbage bags out before the truck comes.", "zh": "每周日早上，爷爷都在垃圾车来之前把垃圾袋拿出去。", "g": 3, "cz": [["每周日早上", 0], ["爷爷", 3], ["垃圾车", 10], ["垃圾袋", 6], ["拿出去", 8]]}
+  ]
+ }
+ ,
+ {
+  "word": "gardening",
+  "zh": "园艺",
+  "syllables": ["gar", "den", "ing"],
+  "tones": [2, 4, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandma loves her gardening time.", "zh": "奶奶热爱她的园艺时光。", "g": 1, "cz": [["奶奶", 0], ["园艺", 3], ["时光", 4]]},
+   {"t": "Gardening teaches children how plants grow from tiny seeds.", "zh": "园艺教孩子们了解植物如何从小种子长大。", "g": 2, "cz": [["园艺", 0], ["孩子们", 2], ["植物", 4], ["小种子", 7], ["长大", 5]]},
+   {"t": "Every spring our family does gardening together and plants tomatoes in the yard.", "zh": "每年春天全家一起做园艺，在院子里种西红柿。", "g": 3, "cz": [["每年春天", 0], ["全家", 2], ["园艺", 5], ["院子里", 10], ["种", 8], ["西红柿", 9]]}
+  ]
+ },
+ {
+  "word": "garlic",
+  "zh": "大蒜",
+  "syllables": ["gar", "lic"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This soup has too much garlic.", "zh": "这个汤里大蒜放太多了。", "g": 1, "cz": [["这个汤", 1], ["大蒜", 5], ["放太多", 4]]},
+   {"t": "Mom adds chopped garlic to the hot noodles.", "zh": "妈妈把切碎的大蒜加进热面条里。", "g": 2, "cz": [["妈妈", 0], ["切碎", 2], ["大蒜", 3], ["热面条", 6]]},
+   {"t": "The kitchen smelled strongly of garlic after grandma cooked her famous noodle dish.", "zh": "奶奶做完她拿手的面条后，厨房里满是大蒜味。", "g": 3, "cz": [["奶奶", 7], ["拿手的", 9], ["面条", 11], ["厨房", 1], ["大蒜味", 5]]}
+  ]
+ },
+ {
+  "word": "garment",
+  "zh": "衣服",
+  "syllables": ["gar", "ment"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Each garment is made by hand.", "zh": "每件衣服都是手工做的。", "g": 1, "cz": [["每件", 1], ["衣服", 1], ["手工", 3], ["做的", 3]]},
+   {"t": "The shop sells one warm garment for winter.", "zh": "这家店出售一件过冬的保暖衣服。", "g": 2, "cz": [["这家店", 1], ["出售", 2], ["过冬", 6], ["保暖衣服", 5]]},
+   {"t": "The tailor sewed every garment slowly so each customer got clothes that fit well.", "zh": "裁缝慢慢地缝制每件衣服，让每位顾客都穿得合身。", "g": 3, "cz": [["裁缝", 1], ["慢慢地缝制", 5], ["衣服", 4], ["顾客", 8], ["合身", 12]]}
+  ]
+ },
+ {
+  "word": "gather",
+  "zh": "聚集",
+  "syllables": ["gath", "er"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Birds gather on the wire.", "zh": "鸟儿聚集在电线上。", "g": 1, "cz": [["鸟儿", 0], ["聚集", 1], ["电线", 4]]},
+   {"t": "Our family gathers at grandma's house every New Year.", "zh": "每逢新年，我们全家都在奶奶家团聚。", "g": 2, "cz": [["新年", 7], ["我们全家", 2], ["奶奶家", 4], ["团聚", 2]]},
+   {"t": "The children gathered fallen leaves in the park and made a picture with them.", "zh": "孩子们在公园里捡落叶，用它们拼成一幅画。", "g": 3, "cz": [["孩子们", 1], ["公园", 6], ["捡", 2], ["落叶", 4], ["拼成一幅画", 9]]}
+  ]
+ },
+ {
+  "word": "gay",
+  "zh": "快乐的",
+  "syllables": ["gay"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The children were gay and merry.", "zh": "孩子们快乐又欢喜。", "g": 1, "cz": [["孩子们", 0], ["快乐", 3], ["欢喜", 5]]},
+   {"t": "Bright flags made the street look gay and lively.", "zh": "鲜艳的旗子让街道显得欢乐又热闹。", "g": 2, "cz": [["鲜艳的", 0], ["旗子", 1], ["街道", 4], ["欢乐", 6], ["热闹", 7]]},
+   {"t": "At the spring festival, gay music and colorful dances filled the little village square.", "zh": "春节里，欢快的音乐和多彩的舞蹈充满了小村庄的广场。", "g": 3, "cz": [["春节", 2], ["欢快的", 4], ["音乐", 5], ["多彩的", 7], ["舞蹈", 8], ["广场", 12]]}
+  ]
+ },
+ {
+  "word": "gentle",
+  "zh": "温柔的",
+  "syllables": ["gen", "tle"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Speak in a gentle voice.", "zh": "用温柔的声音说话。", "g": 1, "cz": [["温柔", 3], ["声音", 4], ["说话", 0]]},
+   {"t": "The gentle wind moved the leaves on the tree.", "zh": "轻柔的风吹动着树上的叶子。", "g": 2, "cz": [["轻柔的", 1], ["风", 2], ["吹动", 3], ["叶子", 5]]},
+   {"t": "The nurse was gentle with the baby, so it stopped crying very soon.", "zh": "护士对宝宝很温柔，宝宝很快就停止了哭泣。", "g": 3, "cz": [["护士", 1], ["温柔", 3], ["宝宝", 5], ["停止", 9], ["哭泣", 10]]}
+  ]
+ },
+ {
+  "word": "geometry",
+  "zh": "几何",
+  "syllables": ["ge", "om", "e", "try"],
+  "tones": [3, 1, 4, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We learn geometry in school.", "zh": "我们在学校学几何。", "g": 1, "cz": [["我们", 0], ["学校", 3], ["学", 1], ["几何", 2]]},
+   {"t": "Triangles and circles are basic shapes in geometry.", "zh": "三角形和圆形是几何里的基本图形。", "g": 2, "cz": [["三角形", 0], ["圆形", 2], ["几何", 7], ["基本图形", 4]]},
+   {"t": "My brother uses geometry to draw perfect squares and angles for his robot project.", "zh": "哥哥用几何知识为他的机器人项目画出完美的正方形和角度。", "g": 3, "cz": [["哥哥", 1], ["几何", 3], ["机器人", 11], ["项目", 12], ["画", 5], ["正方形", 7], ["角度", 9]]}
+  ]
+ },
+ {
+  "word": "german",
+  "zh": "德国人；德语",
+  "syllables": ["ger", "man"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My new friend is German.", "zh": "我的新朋友是德国人。", "g": 1, "cz": [["我的", 0], ["新朋友", 2], ["德国人", 4]]},
+   {"t": "She is learning German from a book this term.", "zh": "这学期她照着书本自学德语。", "g": 2, "cz": [["这学期", 7], ["她", 0], ["书本", 5], ["德语", 3]]},
+   {"t": "At the market, an old German showed us how to choose the sweetest apples.", "zh": "在市场上，一位德国老人教我们怎么挑最甜的苹果。", "g": 3, "cz": [["市场上", 1], ["德国", 5], ["老人", 4], ["挑", 10], ["最甜的", 12], ["苹果", 13]]}
+  ]
+ }
+]

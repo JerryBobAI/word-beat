@@ -35,3 +35,15 @@
 - zsh heredoc 里 python 的 `w.sents` 属性写法会炸（dict 用 `w['sents']`）
 - git diff -U0 解析多行 JSON 词条不可行，用 `git show HEAD:words.json` 全量对比
 - Counter 对比词条用 (word, lv, sents签名) 三元组，lv 变化会误报「消失」——先看 lv 变化再看删除
+
+## L5 档开工（2026-12-07）
+- 词表 `wordlist-l5.json` 1804 词（gk tag 3677 − 已收 − 3 个带点缩写 mr./ms./no.），与 L4 词表零重叠；重算与规划期 diff-plan.json 差集一致（仅 3 缩写差异）
+- 批次 `batches-l5/` 37 批（slice-N.txt 为 word|lv 格式）；校验器 `validate-l5.cjs`（validate-l4.cjs 改目录）；汇总器 `merge-l5.cjs`（bench-l5/ + 37 批，lv=5）
+- 敏感词不踢（L4+ 口径），abortion 等照收
+- 标杆批 bench-l5/ 20 词先行（slice-0 前 20），validate 全绿后放量 37 批
+
+## cance 脏词形事故（2026-12-07）
+- ECDICT csv 里 `cance` 单独成条且带 gk tag（cancer 的错拼变体；cancer 本尊是 zk tag 已收 words.json lv2）→ 混进 wordlist-l5
+- 修正：wordlist-l5.json 1804→1803；slice-6.txt 删该行（49 行）；batch-6a.json 删词条（24 词）
+- 连锁影响：slice-6 行数变奇后 merge 的固定对半切（ceil(49/2)=25）与产物（a=24+b=25）错位——batch-6b 交付后按新切分把词条在 6a/6b 间重新分流（前 25 行词=6a，其余=6b），merge 校验自然通过
+- 教训：差集词表落盘前先过一遍「同 csv 内其他常见词的错拼变体」检查；diff-1 启发式（去尾字母成词）信噪比太低不可用，直接对 csv 原文抽查 tag 罕见词

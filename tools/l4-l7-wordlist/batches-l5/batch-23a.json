@@ -1,0 +1,327 @@
+[
+ {
+  "word": "pea",
+  "zh": "豌豆",
+  "syllables": ["pea"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Birds eat the green peas.", "zh": "鸟儿吃绿绿的豌豆。", "g": 1, "cz": [["鸟儿", 0], ["吃", 1], ["豌豆", 4]]},
+   {"t": "I picked some sweet peas in the garden.", "zh": "我在花园里摘了一些甜豌豆。", "g": 2, "cz": [["我", 0], ["花园", 7], ["摘", 1], ["豌豆", 4]]},
+   {"t": "My grandma grows peas in her small garden and cooks them for lunch.", "zh": "我奶奶在自家小花园里种豌豆，还把它们做成午饭。", "g": 3, "cz": [["我奶奶", 1], ["小花园", 7], ["种", 2], ["豌豆", 3], ["午饭", 12]]}
+  ]
+ },
+ {
+  "word": "peaceful",
+  "zh": "和平的",
+  "syllables": ["peace", "ful"],
+  "tones": [4, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The town is quiet and peaceful.", "zh": "这个小镇安静又和平。", "g": 1, "cz": [["小镇", 1], ["安静", 3], ["和平", 5]]},
+   {"t": "We had a peaceful day at the lake.", "zh": "我们在湖边过了平和的一天。", "g": 2, "cz": [["我们", 0], ["湖边", 7], ["平和", 3], ["一天", 4]]},
+   {"t": "The man sat by the river and enjoyed a peaceful morning with his dog.", "zh": "老人坐在河边，和狗一起享受平和的早晨。", "g": 3, "cz": [["老人", 1], ["河边", 5], ["平和", 9], ["早晨", 10]]}
+  ]
+ },
+ {
+  "word": "peach",
+  "zh": "桃子",
+  "syllables": ["peach"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This ripe peach tastes sweet.", "zh": "这个熟桃子尝起来很甜。", "g": 1, "cz": [["桃子", 2], ["甜", 4]]},
+   {"t": "Mom bought fresh peaches at the fruit shop today.", "zh": "妈妈今天在水果店买了新鲜桃子。", "g": 2, "cz": [["妈妈", 0], ["今天", 8], ["水果", 6], ["桃子", 3]]},
+   {"t": "After dinner Grandma washed a peach and cut it into small pieces for everyone.", "zh": "晚饭后，奶奶洗了一个桃子，切成小块分给大家。", "g": 3, "cz": [["晚饭后", 1], ["奶奶", 2], ["桃子", 5], ["切成小块", 7], ["大家", 13]]}
+  ]
+ },
+ {
+  "word": "peasant",
+  "zh": "农民",
+  "syllables": ["pea", "sant"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The old peasant works hard.", "zh": "老农民干活很辛苦。", "g": 1, "cz": [["农民", 2], ["干活", 3], ["辛苦", 4]]},
+   {"t": "Long ago, many peasants lived in small village houses.", "zh": "很久以前，许多农民住在小村庄的屋子里。", "g": 2, "cz": [["很久以前", 0], ["农民", 3], ["住在", 4], ["小村庄", 7], ["屋子", 8]]},
+   {"t": "In the story, a kind peasant helps a hungry traveler and gives him bread.", "zh": "故事里，一位善良的农民帮助饥饿的旅人，还给了他面包。", "g": 3, "cz": [["故事里", 2], ["善良", 4], ["农民", 5], ["旅人", 9], ["面包", 13]]}
+  ]
+ },
+ {
+  "word": "pedestrian",
+  "zh": "行人",
+  "syllables": ["pe", "de", "stri", "an"],
+  "tones": [2, 3, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The pedestrian waits at the light.", "zh": "那位行人在红绿灯前等待。", "g": 1, "cz": [["行人", 1], ["红绿灯", 5], ["等待", 2]]},
+   {"t": "Pedestrians must walk on the path, not the road.", "zh": "行人要走小路，不要走马路。", "g": 2, "cz": [["行人", 0], ["小路", 5], ["马路", 8]]},
+   {"t": "Drivers should slow down near the school because many pedestrians cross the street there.", "zh": "司机在学校附近要减速，因为很多行人会在那里过马路。", "g": 3, "cz": [["司机", 0], ["学校", 6], ["减速", 2], ["行人", 9], ["过马路", 10]]}
+  ]
+ },
+ {
+  "word": "pension",
+  "zh": "养老金",
+  "syllables": ["pen", "sion"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandpa gets his pension monthly.", "zh": "爷爷每月领养老金。", "g": 1, "cz": [["爷爷", 0], ["每月", 4], ["养老金", 3]]},
+   {"t": "My grandpa uses his pension to buy fresh food.", "zh": "我爷爷用养老金买新鲜食物。", "g": 2, "cz": [["爷爷", 1], ["养老金", 4], ["新鲜", 7], ["食物", 8]]},
+   {"t": "After he stopped working, Grandpa received a pension every month from the government.", "zh": "爷爷不工作以后，每个月都从政府那里领养老金。", "g": 3, "cz": [["爷爷", 4], ["工作", 3], ["每个月", 8], ["政府", 12], ["养老金", 7]]}
+  ]
+ },
+ {
+  "word": "pepper",
+  "zh": "胡椒粉",
+  "syllables": ["pep", "per"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Add some pepper to the soup.", "zh": "在汤里加些胡椒粉。", "g": 1, "cz": [["汤", 5], ["加", 0], ["胡椒粉", 2]]},
+   {"t": "The cook put pepper and salt on the eggs.", "zh": "厨师在鸡蛋上放了胡椒粉和盐。", "g": 2, "cz": [["厨师", 1], ["鸡蛋", 8], ["胡椒粉", 3], ["盐", 5]]},
+   {"t": "Dad says too much pepper makes food hot, so he only adds a little.", "zh": "爸爸说胡椒粉太多菜会辣，所以他只放一点点。", "g": 3, "cz": [["爸爸", 0], ["说", 1], ["胡椒粉", 4], ["辣", 7], ["一点", 12]]}
+  ]
+ },
+ {
+  "word": "perform",
+  "zh": "表演",
+  "syllables": ["per", "form"],
+  "tones": [3, 2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "We will perform a dance.", "zh": "我们将表演一支舞蹈。", "g": 1, "cz": [["我们", 0], ["表演", 2], ["舞蹈", 4]]},
+   {"t": "The magician will perform magic tricks at the party.", "zh": "魔术师将在派对上表演魔术。", "g": 2, "cz": [["魔术师", 1], ["派对", 8], ["表演", 3], ["魔术", 4]]},
+   {"t": "Our class will perform a short play about a famous scientist on Children's Day.", "zh": "六一儿童节那天，我们班将表演一部关于著名科学家的短剧。", "g": 3, "cz": [["儿童节", 12], ["我们班", 0], ["表演", 3], ["科学家", 10], ["短剧", 5]]}
+  ]
+ },
+ {
+  "word": "performer",
+  "zh": "表演者",
+  "syllables": ["per", "for", "mer"],
+  "tones": [3, 2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "She is a great performer.", "zh": "她是一位很棒的表演者。", "g": 1, "cz": [["表演者", 4]]},
+   {"t": "Every performer got a clap from the happy crowd.", "zh": "每位表演者都收获了观众热烈的掌声。", "g": 2, "cz": [["表演者", 1], ["观众", 8], ["掌声", 4]]},
+   {"t": "The young performer bowed to the audience after she finished her wonderful piano piece.", "zh": "这位年轻表演者弹完美妙的钢琴曲后，向观众鞠躬。", "g": 3, "cz": [["表演者", 2], ["钢琴曲", 12], ["观众", 6], ["鞠躬", 3]]}
+  ]
+ },
+ {
+  "word": "permanent",
+  "zh": "永久的",
+  "syllables": ["per", "ma", "nent"],
+  "tones": [3, 1, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Snow on this mountain is permanent.", "zh": "这座山上的积雪永不融化。", "g": 1, "cz": [["山", 3], ["积雪", 0], ["永不融化", 5]]},
+   {"t": "The ink made a permanent mark on my shirt.", "zh": "墨水在我的衬衫上留下了永久印记。", "g": 2, "cz": [["墨水", 1], ["衬衫", 8], ["永久", 4], ["印记", 5]]},
+   {"t": "Grandma moved to a house near the park because she wanted a permanent home.", "zh": "奶奶搬到了公园附近的房子，因为她想要一个永久的家。", "g": 3, "cz": [["奶奶", 0], ["公园", 7], ["房子", 4], ["永久", 12], ["家", 13]]}
+  ]
+ },
+ {
+  "word": "permit",
+  "zh": "允许",
+  "syllables": ["per", "mit"],
+  "tones": [3, 2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Mom will not permit it.", "zh": "妈妈不会允许这件事。", "g": 1, "cz": [["妈妈", 0], ["允许", 3]]},
+   {"t": "The park sign does not permit swimming here.", "zh": "公园的牌子不允许在这里游泳。", "g": 2, "cz": [["牌子", 2], ["不允许", 5], ["游泳", 6]]},
+   {"t": "The teacher will only permit phone use after students finish all their science homework.", "zh": "老师只允许学生在完成全部科学作业后使用手机。", "g": 3, "cz": [["老师", 1], ["允许", 4], ["学生", 8], ["作业", 13], ["手机", 5]]}
+  ]
+ },
+ {
+  "word": "personally",
+  "zh": "亲自",
+  "syllables": ["per", "son", "al", "ly"],
+  "tones": [3, 1, 4, 2],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "Dad personally cooks my lunch.", "zh": "爸爸亲自做我的午饭。", "g": 1, "cz": [["爸爸", 0], ["亲自", 1], ["午饭", 4]]},
+   {"t": "The manager personally welcomed every guest at the door.", "zh": "经理亲自在门口迎接每一位客人。", "g": 2, "cz": [["经理", 1], ["亲自", 2], ["客人", 5]]},
+   {"t": "The famous writer personally reads letters from children and answers as many as possible.", "zh": "这位著名作家亲自阅读孩子们的来信，并尽可能多地回信。", "g": 3, "cz": [["作家", 2], ["亲自", 3], ["孩子们", 7], ["回信", 9]]}
+  ]
+ },
+ {
+  "word": "personnel",
+  "zh": "人员",
+  "syllables": ["per", "son", "nel"],
+  "tones": [3, 1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The airline hired new personnel.", "zh": "这家航空公司招聘了新人员。", "g": 1, "cz": [["人员", 4]]},
+   {"t": "School office personnel helped us find the lost bag.", "zh": "学校办公室人员帮我们找回了丢失的书包。", "g": 2, "cz": [["办公室人员", 2], ["书包", 8]]},
+   {"t": "The company moved extra personnel to its office because the project needs more helpers.", "zh": "这家公司调来更多人员，因为这个项目需要更多帮手。", "g": 3, "cz": [["公司", 1], ["人员", 4], ["项目", 10], ["帮手", 13]]}
+  ]
+ },
+ {
+  "word": "persuade",
+  "zh": "说服",
+  "syllables": ["per", "suade"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Can you persuade your brother?", "zh": "你能说服你哥哥吗？", "g": 1, "cz": [["说服", 2], ["哥哥", 4]]},
+   {"t": "Tom persuaded his dad to buy a new football.", "zh": "汤姆说服爸爸买了一个新足球。", "g": 2, "cz": [["汤姆", 0], ["说服", 1], ["足球", 8]]},
+   {"t": "Lily tried to persuade her mom to keep the little cat she found outside.", "zh": "莉莉努力说服妈妈，让她留下那只在外面捡到的小猫。", "g": 3, "cz": [["莉莉", 0], ["说服", 3], ["小猫", 10]]}
+  ]
+ },
+ {
+  "word": "pest",
+  "zh": "害虫",
+  "syllables": ["pest"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This bug is a pest.", "zh": "这种虫子是害虫。", "g": 1, "cz": [["虫子", 1], ["害虫", 4]]},
+   {"t": "Farmers use nets to keep pests away from apples.", "zh": "农民用网让害虫远离苹果。", "g": 2, "cz": [["农民", 0], ["害虫", 5], ["苹果", 8]]},
+   {"t": "The gardeners checked every leaf carefully because tiny pests can eat the plants fast.", "zh": "园丁仔细检查每片叶子，因为小害虫吃植物吃得很快。", "g": 3, "cz": [["园丁", 1], ["叶子", 4], ["害虫", 8], ["植物", 12]]}
+  ]
+ },
+ {
+  "word": "petrol",
+  "zh": "汽油",
+  "syllables": ["pe", "trol"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The car needs more petrol.", "zh": "这辆车需要更多汽油。", "g": 1, "cz": [["车", 1], ["汽油", 4]]},
+   {"t": "Dad stopped at the station to buy some petrol.", "zh": "爸爸在加油站停车买汽油。", "g": 2, "cz": [["爸爸", 0], ["汽油", 8]]},
+   {"t": "Uncle checks how much petrol is left before he drives his truck to town.", "zh": "叔叔开卡车进城前，会先检查还剩多少汽油。", "g": 3, "cz": [["叔叔", 0], ["卡车", 11], ["进城", 13], ["检查", 1], ["汽油", 4]]}
+  ]
+ },
+ {
+  "word": "phenomenon",
+  "zh": "现象",
+  "syllables": ["phe", "no", "me", "non"],
+  "tones": [2, 4, 3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "A rainbow is a natural phenomenon.", "zh": "彩虹是一种自然现象。", "g": 1, "cz": [["彩虹", 1], ["自然现象", 5]]},
+   {"t": "Scientists study that strange phenomenon in the night sky.", "zh": "科学家研究夜空中那种奇怪的现象。", "g": 2, "cz": [["科学家", 0], ["夜空", 7], ["奇怪", 3], ["现象", 4]]},
+   {"t": "My teacher says a rainbow is a natural phenomenon after rain on sunny days.", "zh": "老师说彩虹是雨后晴天出现的一种自然现象。", "g": 3, "cz": [["老师", 1], ["彩虹", 4], ["雨后", 9], ["自然现象", 8]]}
+  ]
+ },
+ {
+  "word": "photographer",
+  "zh": "摄影师",
+  "syllables": ["pho", "to", "gra", "pher"],
+  "tones": [2, 4, 3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My aunt is a photographer.", "zh": "我姑姑是一名摄影师。", "g": 1, "cz": [["摄影师", 4]]},
+   {"t": "A photographer took pictures of our class sports day.", "zh": "一位摄影师拍了我们班运动会的照片。", "g": 2, "cz": [["摄影师", 1], ["照片", 3]]},
+   {"t": "The photographer waited quietly near the river until the birds flew to drink water.", "zh": "摄影师在河边静静等待，直到鸟儿飞来喝水。", "g": 3, "cz": [["摄影师", 1], ["河边", 6], ["鸟儿", 9], ["喝水", 12]]}
+  ]
+ },
+ {
+  "word": "phrase",
+  "zh": "短语",
+  "syllables": ["phrase"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This English phrase means hello.", "zh": "这个英语短语意思是你好。", "g": 1, "cz": [["英语", 1], ["短语", 2], ["你好", 4]]},
+   {"t": "Our teacher taught us a new phrase this morning.", "zh": "今天早上老师教了我们一个新短语。", "g": 2, "cz": [["老师", 1], ["短语", 6]]},
+   {"t": "Write this phrase in your notebook so you can remember it during the test.", "zh": "把这个短语写在笔记本上，考试时就能想起来。", "g": 3, "cz": [["短语", 2], ["笔记本", 5], ["考试", 13]]}
+  ]
+ },
+ {
+  "word": "physician",
+  "zh": "内科医生",
+  "syllables": ["phy", "si", "cian"],
+  "tones": [2, 3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The kind physician helped me.", "zh": "那位好心的内科医生帮了我。", "g": 1, "cz": [["内科医生", 2], ["帮", 3]]},
+   {"t": "The physician checked Mom's cough carefully today.", "zh": "内科医生今天仔细检查了妈妈的咳嗽。", "g": 2, "cz": [["内科医生", 1], ["咳嗽", 4]]},
+   {"t": "The physician told him to drink more water and rest for two days.", "zh": "内科医生让他多喝水，在家休息两天。", "g": 3, "cz": [["内科医生", 1], ["多喝水", 5], ["休息两天", 9]]}
+  ]
+ },
+ {
+  "word": "physicist",
+  "zh": "物理学家",
+  "syllables": ["phy", "si", "cist"],
+  "tones": [2, 3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The physicist studies light.", "zh": "这位物理学家研究光。", "g": 1, "cz": [["物理学家", 1], ["研究", 2], ["光", 3]]},
+   {"t": "A famous physicist visited our school science club yesterday.", "zh": "昨天一位著名物理学家参观了我们的科学社。", "g": 2, "cz": [["昨天", 8], ["物理学家", 2], ["科学社", 6]]},
+   {"t": "My cousin wants to become a physicist to study how stars and planets move.", "zh": "我表妹想成为物理学家，研究星星和行星如何运动。", "g": 3, "cz": [["表妹", 1], ["物理学家", 6], ["星星", 10], ["行星", 12]]}
+  ]
+ },
+ {
+  "word": "pianist",
+  "zh": "钢琴家",
+  "syllables": ["pi", "a", "nist"],
+  "tones": [2, 1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "That pianist plays very well.", "zh": "那位钢琴家弹得很好。", "g": 1, "cz": [["钢琴家", 1], ["很好", 3]]},
+   {"t": "The pianist will play at the school show tonight.", "zh": "钢琴家今晚将在学校演出中弹奏。", "g": 2, "cz": [["钢琴家", 1], ["今晚", 8], ["演出", 7], ["弹奏", 3]]},
+   {"t": "The pianist practiced for many years before she played her first big concert.", "zh": "这位钢琴家练习了很多年，才办了第一场大型音乐会。", "g": 3, "cz": [["钢琴家", 1], ["练习", 2], ["音乐会", 12]]}
+  ]
+ },
+ {
+  "word": "pile",
+  "zh": "堆",
+  "syllables": ["pile"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Leaves made a big pile.", "zh": "落叶堆成了一大堆。", "g": 1, "cz": [["落叶", 0], ["一大堆", 4]]},
+   {"t": "There is a pile of clothes on the bed.", "zh": "床上有一堆衣服。", "g": 2, "cz": [["床", 8], ["一堆", 3], ["衣服", 5]]},
+   {"t": "Children jumped into the pile of leaves and threw them into the autumn air.", "zh": "孩子们跳进树叶堆，把叶子抛向秋天的空中。", "g": 3, "cz": [["孩子们", 0], ["树叶堆", 4], ["抛向", 8], ["秋天", 12]]}
+  ]
+ },
+ {
+  "word": "pillow",
+  "zh": "枕头",
+  "syllables": ["pil", "low"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My pillow feels very soft.", "zh": "我的枕头摸起来很软。", "g": 1, "cz": [["枕头", 1], ["软", 4]]},
+   {"t": "Grandma sewed a new pillow cover for my bed.", "zh": "奶奶为我的床缝了新枕头套。", "g": 2, "cz": [["奶奶", 0], ["床", 8], ["缝", 1], ["枕头", 4]]},
+   {"t": "After the long trip, Kate hugged her soft pillow and fell asleep very quickly.", "zh": "长途旅行后，凯特抱着软软的枕头，很快就睡着了。", "g": 3, "cz": [["长途旅行后", 3], ["凯特", 4], ["枕头", 8], ["睡着", 10]]}
+  ]
+ },
+ {
+  "word": "pin",
+  "zh": "别针",
+  "syllables": ["pin"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Mom fixed it with a pin.", "zh": "妈妈用别针把它固定住。", "g": 1, "cz": [["妈妈", 0], ["别针", 5], ["固定", 1]]},
+   {"t": "The tailor put a gold pin on the jacket.", "zh": "裁缝在外套上别了一枚金色别针。", "g": 2, "cz": [["裁缝", 1], ["外套", 8], ["别针", 5]]},
+   {"t": "Careful! That sharp pin on the floor can hurt your brother.", "zh": "小心！地板上那枚尖尖的别针会扎到弟弟。", "g": 3, "cz": [["小心", 0], ["别针", 3], ["扎到", 8], ["弟弟", 10]]}
+  ]
+ }
+]

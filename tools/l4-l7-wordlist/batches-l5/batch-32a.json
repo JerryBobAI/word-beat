@@ -1,0 +1,327 @@
+[
+{
+ "word": "terrify",
+ "zh": "惊吓",
+ "syllables": ["ter", "ri", "fy"],
+ "tones": [3, 5, 3],
+ "lv": 5,
+ "pos": "v",
+ "sents": [
+  {"t": "Loud noises terrify the little cat.", "zh": "巨大的响声吓坏了这只小猫。", "g": 1, "cz": [["巨大", 0], ["响声", 1], ["吓坏了", 2], ["小猫", 5]]},
+  {"t": "Does the dark really terrify you at night?", "zh": "黑暗真的会在夜里吓到你吗？", "g": 2, "cz": [["黑暗", 2], ["真的", 3], ["夜里", 7], ["吓到", 4], ["你", 5]]},
+  {"t": "The ghost story terrified my little sister so much that she could not sleep.", "zh": "那个鬼故事吓坏了我妹妹，她睡不着觉。", "g": 3, "cz": [["鬼故事", 2], ["吓坏了", 3], ["我妹妹", 6], ["睡不着觉", 13]]}
+ ]
+},
+{
+ "word": "terror",
+ "zh": "恐怖",
+ "syllables": ["ter", "ror"],
+ "tones": [5, 3],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "That scream was full of terror.", "zh": "那声尖叫充满了恐怖。", "g": 1, "cz": [["尖叫", 1], ["充满", 3], ["恐怖", 5]]},
+  {"t": "News of the fire spread terror in school.", "zh": "火灾的消息在校园里散布恐怖。", "g": 2, "cz": [["火灾", 3], ["消息", 0], ["校园", 7], ["散布", 4], ["恐怖", 5]]},
+  {"t": "The loud thunder filled the small dog with terror during the storm.", "zh": "轰隆的雷声让小狗在暴风雨中充满恐怖。", "g": 3, "cz": [["雷声", 2], ["小狗", 6], ["暴风雨", 11], ["充满", 3], ["恐怖", 8]]}
+ ]
+},
+{
+ "word": "textbook",
+ "zh": "教科书",
+ "syllables": ["text", "book"],
+ "tones": [5, 3],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "My new textbook looks very interesting.", "zh": "我的新教科书看起来很有趣。", "g": 1, "cz": [["教科书", 2], ["有趣", 5]]},
+  {"t": "Please open your textbook to page ten now.", "zh": "请现在把教科书翻到第十页。", "g": 2, "cz": [["教科书", 3], ["第十页", 5]]},
+  {"t": "Our English teacher asked us to read the whole textbook during the summer holiday.", "zh": "英语老师让我们在暑假读完整本教科书。", "g": 3, "cz": [["老师", 2], ["暑假", 12], ["整本", 8], ["教科书", 9]]}
+ ]
+},
+{
+ "word": "thankful",
+ "zh": "感谢的",
+ "syllables": ["thank", "ful"],
+ "tones": [5, 3],
+ "lv": 5,
+ "pos": "adj",
+ "sents": [
+  {"t": "I am thankful for your help.", "zh": "我很感谢你的帮助。", "g": 1, "cz": [["感谢", 2], ["帮助", 5]]},
+  {"t": "She was thankful that everyone was safe and sound.", "zh": "她很感谢大家都平安无事。", "g": 2, "cz": [["感谢", 2], ["大家", 4], ["平安无事", 6]]},
+  {"t": "After the doctor helped grandma get better, the whole family felt very thankful.", "zh": "医生帮奶奶好起来后，全家人都非常感谢。", "g": 3, "cz": [["医生", 2], ["奶奶", 4], ["全家人", 9], ["非常感谢", 12]]}
+ ]
+},
+{
+ "word": "theft",
+ "zh": "偷窃",
+ "syllables": ["theft"],
+ "tones": [5],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "Police looked into the theft.", "zh": "警察调查了那起偷窃。", "g": 1, "cz": [["警察", 0], ["调查", 1], ["偷窃", 4]]},
+  {"t": "The theft happened at the busy market yesterday.", "zh": "偷窃事件昨天发生在热闹的市场。", "g": 2, "cz": [["偷窃", 1], ["昨天", 7], ["市场", 6]]},
+  {"t": "The guard caught the man and stopped the theft of the gold watch.", "zh": "保安抓住了那个男人，阻止了对金表的偷窃。", "g": 3, "cz": [["保安", 1], ["男人", 4], ["金表", 12], ["偷窃", 8]]}
+ ]
+},
+{
+ "word": "theme",
+ "zh": "主题",
+ "syllables": ["theme"],
+ "tones": [5],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "The song's theme is love.", "zh": "这首歌的主题是爱。", "g": 1, "cz": [["主题", 2], ["爱", 4]]},
+  {"t": "Our class chose a fun theme for the party.", "zh": "我们班为聚会选了一个有趣的主题。", "g": 2, "cz": [["班", 1], ["聚会", 4], ["有趣", 3], ["主题", 5]]},
+  {"t": "The painter used bright colors to match the theme of spring in her picture.", "zh": "画家用明亮的颜色来配合她画中春天的主题。", "g": 3, "cz": [["画家", 1], ["颜色", 4], ["春天", 10], ["主题", 8]]}
+ ]
+},
+{
+ "word": "theoretical",
+ "zh": "理论的",
+ "syllables": ["the", "o", "ret", "i", "cal"],
+ "tones": [3, 3, 5, 3, 3],
+ "lv": 5,
+ "pos": "adj",
+ "sents": [
+  {"t": "This is only a theoretical idea.", "zh": "这只是一个理论上的想法。", "g": 1, "cz": [["理论", 4], ["想法", 5]]},
+  {"t": "The theoretical part of the lesson was hard.", "zh": "这节课的理论部分很难。", "g": 2, "cz": [["理论", 1], ["部分", 2], ["难", 7]]},
+  {"t": "The teacher said the theoretical answer must match the results of the real test.", "zh": "老师说理论上的答案必须和真实测试的结果一致。", "g": 3, "cz": [["老师", 1], ["理论", 4], ["答案", 5], ["测试", 13], ["结果", 9]]}
+ ]
+},
+{
+ "word": "therefore",
+ "zh": "因此",
+ "syllables": ["there", "fore"],
+ "tones": [5, 3],
+ "lv": 5,
+ "pos": "adv",
+ "sents": [
+  {"t": "He was late, therefore he ran.", "zh": "他迟到了，因此他跑了起来。", "g": 1, "cz": [["迟到", 2], ["因此", 3], ["跑", 5]]},
+  {"t": "Mom was tired, therefore she went to bed early.", "zh": "妈妈累了，因此她早早就去睡觉了。", "g": 2, "cz": [["妈妈", 0], ["累", 2], ["因此", 3], ["睡觉", 7]]},
+  {"t": "The bus broke down, therefore all the students arrived late for class.", "zh": "公共汽车坏了，因此所有学生上课都迟到了。", "g": 3, "cz": [["汽车", 1], ["因此", 4], ["学生", 7], ["迟到", 9]]}
+ ]
+},
+{
+ "word": "thermos",
+ "zh": "保温瓶",
+ "syllables": ["ther", "mos"],
+ "tones": [5, 3],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "My thermos keeps the water hot.", "zh": "我的保温瓶能让水一直很热。", "g": 1, "cz": [["保温瓶", 1], ["水", 4], ["热", 5]]},
+  {"t": "Grandpa fills his thermos with hot tea every morning.", "zh": "爷爷每天早上往保温瓶里灌热茶。", "g": 2, "cz": [["爷爷", 0], ["每天早上", 8], ["保温瓶", 3], ["热茶", 6]]},
+  {"t": "On the cold trip, the hot soup in the thermos made everyone happy.", "zh": "寒冷的旅途中，保温瓶里的热汤让每个人都很开心。", "g": 3, "cz": [["寒冷", 2], ["旅途", 3], ["保温瓶", 9], ["热汤", 6], ["开心", 12]]}
+ ]
+},
+{
+ "word": "thief",
+ "zh": "小偷",
+ "syllables": ["thief"],
+ "tones": [5],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "The thief took my bag.", "zh": "小偷拿走了我的包。", "g": 1, "cz": [["小偷", 1], ["包", 4]]},
+  {"t": "A clever dog caught the thief in the garden.", "zh": "一只聪明的狗在花园里抓住了小偷。", "g": 2, "cz": [["狗", 2], ["花园", 8], ["抓住", 3], ["小偷", 5]]},
+  {"t": "The police officer ran fast and caught the thief before he climbed the wall.", "zh": "警察跑得很快，在小偷爬墙之前抓住了他。", "g": 3, "cz": [["警察", 1], ["小偷", 8], ["爬墙", 12], ["抓住", 6]]}
+ ]
+},
+{
+ "word": "thinking",
+ "zh": "思考",
+ "syllables": ["think", "ing"],
+ "tones": [5, 3],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "Quiet thinking helps me solve problems.", "zh": "安静的思考帮我解决问题。", "g": 1, "cz": [["安静", 0], ["思考", 1], ["解决", 4], ["问题", 5]]},
+  {"t": "Good thinking before a test makes answers better.", "zh": "考试前好好思考能让答案更好。", "g": 2, "cz": [["考试", 0], ["思考", 1], ["答案", 6], ["更好", 7]]},
+  {"t": "The teacher gave us five quiet minutes of thinking before we wrote our answers.", "zh": "老师让我们先安静思考五分钟，然后再写答案。", "g": 3, "cz": [["老师", 1], ["安静思考", 8], ["五分钟", 4], ["写答案", 13]]}
+ ]
+},
+{
+ "word": "thirst",
+ "zh": "口渴",
+ "syllables": ["thirst"],
+ "tones": [5],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "Cold water ends my thirst fast.", "zh": "凉水很快解除了我的口渴。", "g": 1, "cz": [["凉水", 0], ["解除", 2], ["口渴", 4]]},
+  {"t": "After the long race, a big thirst hit me.", "zh": "长跑之后，我感到一阵强烈的口渴。", "g": 2, "cz": [["长跑", 2], ["强烈", 5], ["口渴", 6]]},
+  {"t": "The hikers drank their water because the hot sun gave them a great thirst.", "zh": "徒步者们喝光了水，因为火热的太阳让他们非常口渴。", "g": 3, "cz": [["徒步者", 1], ["水", 4], ["太阳", 8], ["口渴", 13]]}
+ ]
+},
+{
+ "word": "thorough",
+ "zh": "彻底的",
+ "syllables": ["thor", "ough"],
+ "tones": [5, 3],
+ "lv": 5,
+ "pos": "adj",
+ "sents": [
+  {"t": "Give the room a thorough cleaning.", "zh": "给房间来一次彻底的大扫除。", "g": 1, "cz": [["房间", 2], ["彻底", 4], ["大扫除", 5]]},
+  {"t": "The doctor gave dad a thorough check this morning.", "zh": "医生今天早上给爸爸做了彻底检查。", "g": 2, "cz": [["医生", 1], ["爸爸", 3], ["彻底", 5], ["检查", 6]]},
+  {"t": "Mom did a thorough search of my schoolbag and found the missing library card.", "zh": "妈妈彻底翻了我的书包，找到了丢失的借书卡。", "g": 3, "cz": [["妈妈", 0], ["彻底", 3], ["书包", 7], ["借书卡", 13]]}
+ ]
+},
+{
+ "word": "thriller",
+ "zh": "惊悚片",
+ "syllables": ["thrill", "er"],
+ "tones": [5, 3],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "Dad loves an exciting thriller movie.", "zh": "爸爸喜欢刺激的惊悚片。", "g": 1, "cz": [["爸爸", 0], ["刺激", 3], ["惊悚片", 4]]},
+  {"t": "We watched a thriller about lost treasure last night.", "zh": "昨晚我们看了一部关于宝藏的惊悚片。", "g": 2, "cz": [["昨晚", 0], ["宝藏", 6], ["惊悚片", 3]]},
+  {"t": "The new thriller kept everyone quiet because nobody knew who the bad man was.", "zh": "这部新惊悚片让大家都屏住呼吸，因为没人猜到坏人是谁。", "g": 3, "cz": [["惊悚片", 2], ["大家", 4], ["坏人", 12]]}
+ ]
+},
+{
+ "word": "throughout",
+ "zh": "自始至终",
+ "syllables": ["through", "out"],
+ "tones": [3, 5],
+ "lv": 5,
+ "pos": "prep",
+ "sents": [
+  {"t": "Music played throughout the whole party.", "zh": "音乐贯穿了整个聚会。", "g": 1, "cz": [["音乐", 0], ["贯穿", 2], ["聚会", 4]]},
+  {"t": "The kids sang happily throughout the long bus ride.", "zh": "孩子们在漫长的汽车旅途上一路欢唱。", "g": 2, "cz": [["孩子们", 0], ["旅途", 8], ["一路", 4]]},
+  {"t": "The bear looked for honey throughout the forest but found only an empty jar.", "zh": "小熊找遍了整片森林的蜂蜜，却只找到一个空罐子。", "g": 3, "cz": [["熊", 1], ["找遍", 5], ["森林", 7], ["蜂蜜", 4], ["空罐子", 13]]}
+ ]
+},
+{
+ "word": "thunder",
+ "zh": "雷声",
+ "syllables": ["thun", "der"],
+ "tones": [5, 3],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "The loud thunder scared my puppy.", "zh": "巨大的雷声吓到了我的小狗。", "g": 1, "cz": [["巨大", 1], ["雷声", 2], ["小狗", 5]]},
+  {"t": "We saw lightning and heard thunder soon after.", "zh": "我们先看到闪电，不久就听到了雷声。", "g": 2, "cz": [["闪电", 2], ["不久", 6], ["雷声", 5]]},
+  {"t": "The farmers hurried home when loud thunder rolled across the dark sky before rain.", "zh": "雷声滚滚越过阴沉的天空，农夫们急忙往家赶。", "g": 3, "cz": [["雷声", 6], ["天空", 11], ["农夫", 1]]}
+ ]
+},
+{
+ "word": "thunderstorm",
+ "zh": "雷雨",
+ "syllables": ["thun", "der", "storm"],
+ "tones": [5, 3, 3],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "A big thunderstorm came at night.", "zh": "夜里来了一场大雷雨。", "g": 1, "cz": [["夜里", 5], ["大", 1], ["雷雨", 2]]},
+  {"t": "Teacher stopped our trip because a thunderstorm was coming.", "zh": "因为雷雨要来了，老师取消了我们的出行。", "g": 2, "cz": [["雷雨", 6], ["老师", 0], ["取消", 1]]},
+  {"t": "The picnic moved inside the house when dark clouds brought a thunderstorm after lunch.", "zh": "午饭后乌云带来雷雨，野餐就搬进了屋里。", "g": 3, "cz": [["午饭", 13], ["乌云", 8], ["雷雨", 11], ["野餐", 1], ["屋里", 5]]}
+ ]
+},
+{
+ "word": "thus",
+ "zh": "因此",
+ "syllables": ["thus"],
+ "tones": [5],
+ "lv": 5,
+ "pos": "adv",
+ "sents": [
+  {"t": "He studied hard, thus he passed.", "zh": "他努力学习，因此考试通过了。", "g": 1, "cz": [["努力学习", 1], ["因此", 3], ["通过", 5]]},
+  {"t": "The road was icy, thus we walked very slowly.", "zh": "路面结了冰，因此我们走得很慢。", "g": 2, "cz": [["路面", 1], ["结了冰", 3], ["因此", 4], ["慢", 8]]},
+  {"t": "The bridge was broken, thus all the children crossed the river by boat instead.", "zh": "桥断了，因此孩子们都改坐小船过河。", "g": 3, "cz": [["桥", 1], ["因此", 4], ["孩子们", 7], ["小船", 13], ["过河", 9]]}
+ ]
+},
+{
+ "word": "tibet",
+ "zh": "西藏",
+ "syllables": ["ti", "bet"],
+ "tones": [3, 5],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "Uncle Li works in Tibet now.", "zh": "李叔叔现在在西藏工作。", "g": 1, "cz": [["李叔叔", 0], ["现在", 5], ["西藏", 4], ["工作", 2]]},
+  {"t": "My cousin sent me a postcard from beautiful Tibet.", "zh": "表哥从美丽的西藏寄给我一张明信片。", "g": 2, "cz": [["表哥", 0], ["美丽", 7], ["西藏", 8], ["明信片", 5]]},
+  {"t": "The tall mountains in Tibet are covered with snow for most of the year.", "zh": "西藏的高山一年中大部分时间都被雪覆盖。", "g": 3, "cz": [["西藏", 4], ["高山", 2], ["一年", 13], ["雪", 8]]}
+ ]
+},
+{
+ "word": "tick",
+ "zh": "打勾",
+ "syllables": ["tick"],
+ "tones": [5],
+ "lv": 5,
+ "pos": "v",
+ "sents": [
+  {"t": "Put a tick beside your name.", "zh": "在你的名字旁边打勾。", "g": 1, "cz": [["名字", 5], ["打勾", 2]]},
+  {"t": "Please tick each answer you finish on the test.", "zh": "请在试卷上勾出你完成的每个答案。", "g": 2, "cz": [["试卷", 8], ["勾出", 1], ["完成", 5], ["答案", 3]]},
+  {"t": "The teacher put a red tick on my homework because every answer was right.", "zh": "因为每个答案都对，老师在我的作业上画了个红色勾号。", "g": 3, "cz": [["答案", 12], ["老师", 1], ["作业", 9], ["红色", 5], ["勾号", 6]]}
+ ]
+},
+{
+ "word": "timetable",
+ "zh": "时间表",
+ "syllables": ["time", "ta", "ble"],
+ "tones": [5, 3, 3],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "Check the timetable for the train.", "zh": "查一下火车的时间表。", "g": 1, "cz": [["查", 0], ["火车", 5], ["时间表", 2]]},
+  {"t": "Our new timetable gives us art on Friday.", "zh": "新的课程表让我们周五上美术课。", "g": 2, "cz": [["课程表", 2], ["周五", 7], ["美术课", 5]]},
+  {"t": "Mom wrote our weekend timetable on the fridge so nobody forgets the piano lesson.", "zh": "妈妈把周末时间表写在冰箱上，免得大家忘记钢琴课。", "g": 3, "cz": [["妈妈", 0], ["周末", 3], ["时间表", 4], ["冰箱", 7], ["钢琴课", 13]]}
+ ]
+},
+{
+ "word": "tin",
+ "zh": "罐头",
+ "syllables": ["tin"],
+ "tones": [5],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "Grandma opened a tin of fish.", "zh": "奶奶打开了一罐鱼罐头。", "g": 1, "cz": [["奶奶", 0], ["打开", 1], ["鱼罐头", 3]]},
+  {"t": "The hungry cat sat beside an empty tin.", "zh": "饥饿的猫坐在一个空罐头旁边。", "g": 2, "cz": [["饥饿", 1], ["猫", 2], ["空罐头", 7], ["旁边", 4]]},
+  {"t": "We cooked rice and beans from a big tin over the camp fire.", "zh": "我们用大火上的一个大罐头煮了米饭和豆子。", "g": 3, "cz": [["大火", 11], ["罐头", 8], ["米饭", 2], ["豆子", 4]]}
+ ]
+},
+{
+ "word": "tip",
+ "zh": "提示",
+ "syllables": ["tip"],
+ "tones": [5],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "She gave me a useful tip.", "zh": "她给了我一个有用的提示。", "g": 1, "cz": [["她", 0], ["有用", 4], ["提示", 5]]},
+  {"t": "The coach shared a tip before the big game.", "zh": "大赛前，教练分享了一个好提示。", "g": 2, "cz": [["大赛", 0], ["教练", 1], ["提示", 4]]},
+  {"t": "Uncle Wang left a small tip for the kind waiter after our wonderful dinner.", "zh": "我们美餐一顿后，王叔叔给友善的服务员留了点小费。", "g": 3, "cz": [["美餐一顿", 13], ["王叔叔", 1], ["服务员", 9], ["小费", 5]]}
+ ]
+},
+{
+ "word": "tissue",
+ "zh": "纸巾",
+ "syllables": ["tis", "sue"],
+ "tones": [5, 3],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "Please take a clean tissue.", "zh": "请拿一张干净的纸巾。", "g": 1, "cz": [["拿", 1], ["干净", 3], ["纸巾", 4]]},
+  {"t": "She wiped her tears with a soft tissue.", "zh": "她用柔软的纸巾擦掉了眼泪。", "g": 2, "cz": [["柔软", 2], ["纸巾", 7], ["眼泪", 3]]},
+  {"t": "My brother grabbed a fresh tissue after he sneezed three times in a row.", "zh": "我哥哥连续打了三个喷嚏后，抽了一张新纸巾。", "g": 3, "cz": [["哥哥", 1], ["喷嚏", 9], ["纸巾", 5]]}
+ ]
+},
+{
+ "word": "title",
+ "zh": "标题",
+ "syllables": ["ti", "tle"],
+ "tones": [5, 3],
+ "lv": 5,
+ "pos": "n",
+ "sents": [
+  {"t": "Write your title at the top.", "zh": "把你的标题写在最上面。", "g": 1, "cz": [["标题", 2], ["最上面", 5]]},
+  {"t": "The book's title made me curious about the story.", "zh": "这本书的标题让我对故事很好奇。", "g": 2, "cz": [["标题", 2], ["故事", 8], ["好奇", 5]]},
+  {"t": "Our group spent one whole lesson choosing a funny title for the school play.", "zh": "我们小组花了整整一节课，为学校话剧选了一个有趣的标题。", "g": 3, "cz": [["小组", 1], ["一节课", 5], ["话剧", 13], ["有趣", 8], ["标题", 9]]}
+ ]
+}
+]

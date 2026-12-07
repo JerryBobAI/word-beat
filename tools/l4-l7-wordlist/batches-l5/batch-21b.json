@@ -1,0 +1,327 @@
+[
+ {
+  "word": "nursing",
+  "zh": "护理",
+  "syllables": ["nurs", "ing"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Nursing is a caring job.", "zh": "护理是一份有爱心的工作。", "g": 1, "cz": [["护理", 0], ["工作", 4]]},
+   {"t": "My aunt studied nursing at a big hospital.", "zh": "我姑姑在一所大医院学护理。", "g": 2, "cz": [["我姑姑", 0], ["医院", 7], ["护理", 3]]},
+   {"t": "After college, my sister chose nursing because she loves helping sick people get better.", "zh": "大学毕业后，我姐姐选择了护理，因为她喜欢帮助病人康复。", "g": 3, "cz": [["大学毕业后", 0], ["我姐姐", 2], ["护理", 5], ["帮助", 9], ["康复", 12]]}
+  ]
+ },
+ {
+  "word": "nut",
+  "zh": "坚果",
+  "syllables": ["nut"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The squirrel hides a nut.", "zh": "松鼠藏了一颗坚果。", "g": 1, "cz": [["松鼠", 1], ["坚果", 4]]},
+   {"t": "This little squirrel found a big nut today.", "zh": "这只小松鼠今天找到了一颗大坚果。", "g": 2, "cz": [["这只小松鼠", 2], ["今天", 7], ["大坚果", 6]]},
+   {"t": "The busy squirrel collects every nut it can find before the cold winter comes.", "zh": "在寒冷的冬天到来之前，忙碌的松鼠会收集它能找到的每一颗坚果。", "g": 3, "cz": [["在寒冷的冬天到来之前", 9], ["忙碌的松鼠", 1], ["收集", 3], ["每一颗", 4], ["坚果", 5]]}
+  ]
+ },
+ {
+  "word": "nutrition",
+  "zh": "营养",
+  "syllables": ["nu", "tri", "tion"],
+  "tones": [2, 3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Milk gives you good nutrition.", "zh": "牛奶给你很好的营养。", "g": 1, "cz": [["牛奶", 0], ["营养", 4]]},
+   {"t": "Fruit and eggs are full of nutrition.", "zh": "水果和鸡蛋营养丰富。", "g": 2, "cz": [["水果", 0], ["鸡蛋", 2], ["营养丰富", 6]]},
+   {"t": "Our teacher says good nutrition helps children grow strong and stay healthy every day.", "zh": "我们老师说，良好的营养帮助孩子长得强壮，每天保持健康。", "g": 3, "cz": [["我们老师", 1], ["营养", 4], ["孩子长得强壮", 6], ["每天保持健康", 10]]}
+  ]
+ },
+ {
+  "word": "nylon",
+  "zh": "尼龙",
+  "syllables": ["ny", "lon"],
+  "tones": [4, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The bag is made of nylon.", "zh": "这个包是尼龙做的。", "g": 1, "cz": [["这个包", 1], ["尼龙", 5]]},
+   {"t": "My new umbrella is made of strong nylon.", "zh": "我的新雨伞是用结实的尼龙做的。", "g": 2, "cz": [["我的新雨伞", 2], ["结实的尼龙", 7]]},
+   {"t": "These strong ropes are made of nylon, so they last for many long years.", "zh": "这些结实的绳子是尼龙做的，所以能用上许多年。", "g": 3, "cz": [["这些结实的绳子", 2], ["尼龙", 6], ["能用上许多年", 9]]}
+  ]
+ },
+ {
+  "word": "obey",
+  "zh": "听从",
+  "syllables": ["o", "bey"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Good dogs obey their owners.", "zh": "听话的狗服从主人。", "g": 1, "cz": [["听话的狗", 1], ["服从", 2], ["主人", 4]]},
+   {"t": "All the students must obey the school rules.", "zh": "所有学生都必须遵守校规。", "g": 2, "cz": [["所有学生", 2], ["必须", 3], ["遵守", 4], ["校规", 6]]},
+   {"t": "The young soldiers quickly learn to obey every order from their captain during training.", "zh": "在训练中，年轻的士兵们很快学会服从长官的每一道命令。", "g": 3, "cz": [["在训练中", 12], ["年轻的士兵们", 1], ["学会", 4], ["服从", 6], ["每一道命令", 7]]}
+  ]
+ },
+ {
+  "word": "obtain",
+  "zh": "获得",
+  "syllables": ["ob", "tain"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "You can obtain a prize.", "zh": "你能获得一份奖品。", "g": 1, "cz": [["你", 0], ["获得", 2], ["奖品", 4]]},
+   {"t": "Read ten books and obtain a star sticker.", "zh": "读十本书，就能获得一张星星贴纸。", "g": 2, "cz": [["读十本书", 1], ["获得", 4], ["星星贴纸", 6]]},
+   {"t": "Finish the hard questions, and you will obtain a special gift from your teacher.", "zh": "做完这些难题，你就会从老师那里获得一份特别的礼物。", "g": 3, "cz": [["做完这些难题", 2], ["获得", 7], ["特别的礼物", 9]]}
+  ]
+ },
+ {
+  "word": "obvious",
+  "zh": "明显的",
+  "syllables": ["ob", "vi", "ous"],
+  "tones": [3, 2, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "His answer is very obvious.", "zh": "他的答案非常明显。", "g": 1, "cz": [["他的答案", 2], ["明显", 4]]},
+   {"t": "It is obvious that the little cat is happy.", "zh": "很明显，那只小猫很开心。", "g": 2, "cz": [["很明显", 2], ["小猫", 6], ["开心", 8]]},
+   {"t": "She had a big smile, so it was obvious that she won the game.", "zh": "她笑得很开心，所以很明显她赢得了比赛。", "g": 3, "cz": [["她", 0], ["笑得很开心", 1], ["很明显", 8], ["赢得了比赛", 11]]}
+  ]
+ },
+ {
+  "word": "occupation",
+  "zh": "职业",
+  "syllables": ["oc", "cu", "pa", "tion"],
+  "tones": [3, 1, 4, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Teaching is a great occupation.", "zh": "教书是一份很棒的职业。", "g": 1, "cz": [["教书", 0], ["职业", 4]]},
+   {"t": "Please write your name and occupation here.", "zh": "请在这里写下你的姓名和职业。", "g": 2, "cz": [["在这里", 6], ["姓名", 3], ["职业", 5]]},
+   {"t": "My uncle explained that driving trains is an exciting occupation with many interesting stories.", "zh": "我叔叔解释说，开火车是一份令人兴奋的职业，有许多有趣的故事。", "g": 3, "cz": [["我叔叔", 1], ["解释", 2], ["开火车", 4], ["令人兴奋的职业", 9], ["有趣的故事", 12]]}
+  ]
+ },
+ {
+  "word": "occur",
+  "zh": "发生",
+  "syllables": ["oc", "cur"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Accidents can occur anywhere.", "zh": "事故可能在任何地方发生。", "g": 1, "cz": [["事故", 0], ["任何地方", 3], ["发生", 2]]},
+   {"t": "Rainbows often occur after rain on sunny days.", "zh": "雨后常会出现彩虹。", "g": 2, "cz": [["雨后", 3], ["出现", 2], ["彩虹", 0]]},
+   {"t": "This map shows where floods usually occur during the long rainy season each year.", "zh": "这张地图显示了在每年漫长雨季里，洪水通常在哪里发生。", "g": 3, "cz": [["这张地图", 2], ["显示", 3], ["雨季", 10], ["洪水", 4], ["发生", 6]]}
+  ]
+ },
+ {
+  "word": "oceania",
+  "zh": "大洋洲",
+  "syllables": ["o", "ce", "a", "nia"],
+  "tones": [2, 3, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Oceania has many small islands.", "zh": "大洋洲有许多小岛。", "g": 1, "cz": [["大洋洲", 0], ["小岛", 3]]},
+   {"t": "Oceania is very far from us by plane.", "zh": "大洋洲离我们非常远，要坐飞机。", "g": 2, "cz": [["大洋洲", 0], ["远", 3], ["坐飞机", 6]]},
+   {"t": "Oceania includes Australia and many beautiful islands in the wide Pacific Ocean.", "zh": "大洋洲包括澳大利亚和广阔太平洋上的许多美丽岛屿。", "g": 3, "cz": [["大洋洲", 0], ["包括", 1], ["澳大利亚", 2], ["太平洋", 10], ["美丽岛屿", 6]]}
+  ]
+ },
+ {
+  "word": "offence",
+  "zh": "犯规",
+  "syllables": ["of", "fence"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "That push was an offence.", "zh": "那次推人是一次犯规。", "g": 1, "cz": [["那次推人", 1], ["犯规", 4]]},
+   {"t": "Kicking another player is an offence in football.", "zh": "在足球比赛中踢人是犯规行为。", "g": 2, "cz": [["足球比赛", 6], ["踢人", 0], ["犯规行为", 5]]},
+   {"t": "The referee blew his whistle because that strong push was an offence.", "zh": "裁判吹响了哨子，因为那次用力推人是犯规。", "g": 3, "cz": [["裁判", 1], ["吹响了哨子", 2], ["用力推人", 7], ["犯规", 11]]}
+  ]
+ },
+ {
+  "word": "official",
+  "zh": "官员",
+  "syllables": ["of", "fi", "cial"],
+  "tones": [2, 3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "A city official visited our school.", "zh": "一位市政官员参观了我们学校。", "g": 1, "cz": [["市政官员", 2], ["参观", 3]]},
+   {"t": "The official opened the new bridge on Monday.", "zh": "那位官员周一为新建的大桥揭幕。", "g": 2, "cz": [["那位官员", 1], ["周一", 6], ["大桥", 5], ["揭幕", 2]]},
+   {"t": "An official from the city came to watch our school sports day last Friday.", "zh": "上周五，一位市里来的官员来看我们学校的运动会。", "g": 3, "cz": [["上周五", 12], ["市里来的官员", 1], ["来看", 5], ["运动会", 10]]}
+  ]
+ },
+ {
+  "word": "offshore",
+  "zh": "近海的",
+  "syllables": ["off", "shore"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "We saw an offshore wind farm.", "zh": "我们看到了近海风电场。", "g": 1, "cz": [["我们", 0], ["近海", 3], ["风电场", 4]]},
+   {"t": "The boat sailed to an offshore island today.", "zh": "今天小船开往近海的小岛。", "g": 2, "cz": [["今天", 7], ["小船", 1], ["近海的小岛", 5]]},
+   {"t": "Windmills in the offshore wind farm make clean power for our whole city.", "zh": "近海风电场里的风车为我们整座城市生产清洁电力。", "g": 3, "cz": [["近海风电场里的", 3], ["风车", 0], ["为我们整座城市", 10], ["生产", 6], ["清洁电力", 7]]}
+  ]
+ },
+ {
+  "word": "oh",
+  "zh": "哦",
+  "syllables": ["oh"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "int",
+  "sents": [
+   {"t": "Oh, what a big dog!", "zh": "哦，好大的狗啊！", "g": 1, "cz": [["哦", 0], ["狗", 4]]},
+   {"t": "Oh no, I forgot my homework at home.", "zh": "哦不，我把作业忘在家里了。", "g": 2, "cz": [["哦不", 0], ["作业", 5], ["家里", 7]]},
+   {"t": "Oh, look at the sky, a beautiful rainbow appears after the heavy summer rain.", "zh": "哦，快看天空，夏天的大雨后出现了一道美丽的彩虹。", "g": 3, "cz": [["哦", 0], ["快看", 1], ["天空", 4], ["夏天的大雨", 11], ["彩虹", 7]]}
+  ]
+ },
+ {
+  "word": "oilfield",
+  "zh": "油田",
+  "syllables": ["oil", "field"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandpa works at an oilfield.", "zh": "爷爷在油田工作。", "g": 1, "cz": [["爷爷", 0], ["油田", 4], ["工作", 1]]},
+   {"t": "This big oilfield gives the city lots of energy.", "zh": "这个大油田为城市提供许多能源。", "g": 2, "cz": [["这个大油田", 2], ["城市", 5], ["能源", 8]]},
+   {"t": "The workers found an oilfield under the sea after many months of hard work.", "zh": "经过好几个月的辛苦工作，工人们在海底发现了一个油田。", "g": 3, "cz": [["经过好几个月的辛苦工作", 9], ["工人们", 1], ["海底", 7], ["油田", 4]]}
+  ]
+ },
+ {
+  "word": "olympic",
+  "zh": "奥林匹克的",
+  "syllables": ["o", "lym", "pic"],
+  "tones": [2, 4, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Olympic champions train very hard.", "zh": "奥运冠军训练非常刻苦。", "g": 1, "cz": [["奥运冠军", 0], ["训练", 2], ["刻苦", 4]]},
+   {"t": "Olympic swimmers practice in the pool every morning.", "zh": "奥运游泳选手每天早上在泳池训练。", "g": 2, "cz": [["奥运游泳选手", 0], ["每天早上", 6], ["泳池", 5]]},
+   {"t": "Olympic athletes from many countries meet every four years to win gold medals together.", "zh": "来自许多国家的奥运运动员每四年相聚，一起争夺金牌。", "g": 3, "cz": [["来自许多国家的", 2], ["奥运运动员", 0], ["每四年", 6], ["相聚", 5], ["争夺金牌", 10]]}
+  ]
+ },
+ {
+  "word": "omelette",
+  "zh": "煎蛋饼",
+  "syllables": ["om", "e", "lette"],
+  "tones": [3, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Mom makes a tasty omelette.", "zh": "妈妈做了一个好吃的煎蛋饼。", "g": 1, "cz": [["妈妈", 0], ["好吃的", 3], ["煎蛋饼", 4]]},
+   {"t": "I ate an egg omelette for breakfast today.", "zh": "今天早餐我吃了一份鸡蛋煎蛋饼。", "g": 2, "cz": [["今天早餐", 6], ["我", 0], ["鸡蛋煎蛋饼", 4]]},
+   {"t": "My father taught me how to cook a cheese omelette with three fresh eggs.", "zh": "我爸爸教我怎么用三个新鲜的鸡蛋做奶酪煎蛋饼。", "g": 3, "cz": [["我爸爸", 1], ["教", 2], ["三个新鲜的鸡蛋", 11], ["奶酪煎蛋饼", 9]]}
+  ]
+ },
+ {
+  "word": "onto",
+  "zh": "到……上面",
+  "syllables": ["on", "to"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "prep",
+  "sents": [
+   {"t": "The cat jumped onto the bed.", "zh": "小猫跳到了床上。", "g": 1, "cz": [["小猫", 1], ["跳到", 3], ["床上", 5]]},
+   {"t": "He climbed onto a chair to reach the jar.", "zh": "他爬到椅子上够罐子。", "g": 2, "cz": [["他", 0], ["爬到", 2], ["椅子上", 4], ["够罐子", 6]]},
+   {"t": "The naughty monkey quickly jumped onto the zookeeper's shoulder and stole his shiny keys.", "zh": "那只调皮的猴子飞快地跳到饲养员的肩膀上，偷走了他闪亮的钥匙。", "g": 3, "cz": [["那只调皮的猴子", 2], ["飞快地", 3], ["跳到", 5], ["饲养员的肩膀上", 8], ["偷走了", 10], ["闪亮的钥匙", 12]]}
+  ]
+ },
+ {
+  "word": "opener",
+  "zh": "开瓶器",
+  "syllables": ["o", "pen", "er"],
+  "tones": [3, 4, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Pass me the can opener.", "zh": "把开罐器递给我。", "g": 1, "cz": [["开罐器", 4], ["递", 0], ["我", 1]]},
+   {"t": "This small opener opens bottles of juice easily.", "zh": "这个小小的开瓶器能轻松打开果汁瓶。", "g": 2, "cz": [["这个小小的开瓶器", 2], ["轻松", 7], ["打开", 3], ["果汁瓶", 4]]},
+   {"t": "Grandpa showed me how to use the opener to open a bottle of juice.", "zh": "爷爷教我怎么用开瓶器打开一瓶果汁。", "g": 3, "cz": [["爷爷", 0], ["教", 2], ["开瓶器", 7], ["打开", 9], ["一瓶果汁", 11]]}
+  ]
+ },
+ {
+  "word": "opening",
+  "zh": "开幕式",
+  "syllables": ["o", "pen", "ing"],
+  "tones": [3, 4, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We sang at the opening.", "zh": "我们在开幕式上唱歌。", "g": 1, "cz": [["我们", 0], ["开幕式", 4], ["唱歌", 1]]},
+   {"t": "The new library had a big opening ceremony.", "zh": "新图书馆举行了盛大的开幕式。", "g": 2, "cz": [["新图书馆", 1], ["举行了", 3], ["盛大的开幕式", 6]]},
+   {"t": "People came to watch the exciting opening of the new science museum last Saturday.", "zh": "上周六，人们来观看新科学博物馆激动人心的开幕式。", "g": 3, "cz": [["上周六", 12], ["人们", 0], ["观看", 3], ["新科学博物馆", 9], ["激动人心的开幕式", 6]]}
+  ]
+ },
+ {
+  "word": "operate",
+  "zh": "操作",
+  "syllables": ["op", "er", "ate"],
+  "tones": [3, 2, 4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Can you operate this machine?", "zh": "你会操作这台机器吗？", "g": 1, "cz": [["你", 1], ["操作", 2], ["机器", 4]]},
+   {"t": "The robot can operate the small car alone.", "zh": "机器人能独自操作这辆小车。", "g": 2, "cz": [["机器人", 1], ["独自", 7], ["操作", 3], ["小车", 6]]},
+   {"t": "My cousin learned to operate the big machine after reading its manual twice.", "zh": "看了两遍说明书后，我表哥学会操作那台大机器了。", "g": 3, "cz": [["看了两遍说明书", 9], ["我表哥", 1], ["学会操作", 4], ["大机器", 7]]}
+  ]
+ },
+ {
+  "word": "operator",
+  "zh": "操作员",
+  "syllables": ["op", "er", "a", "tor"],
+  "tones": [3, 2, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The crane operator wears a helmet.", "zh": "吊车操作员戴着安全帽。", "g": 1, "cz": [["吊车", 1], ["操作员", 2], ["安全帽", 5]]},
+   {"t": "My mother is a train operator in our city.", "zh": "我妈妈是我们城市的一名列车操作员。", "g": 2, "cz": [["我妈妈", 1], ["城市", 7], ["列车操作员", 5]]},
+   {"t": "The elevator operator pressed the wrong button, so we stopped between two floors.", "zh": "电梯操作员按错了按钮，所以我们停在了两层楼之间。", "g": 3, "cz": [["电梯操作员", 2], ["按错了", 3], ["按钮", 6], ["停在了", 9], ["两层楼之间", 10]]}
+  ]
+ },
+ {
+  "word": "opinion",
+  "zh": "看法",
+  "syllables": ["o", "pin", "ion"],
+  "tones": [2, 4, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Please share your opinion.", "zh": "请说出你的看法。", "g": 1, "cz": [["请", 0], ["说出", 1], ["看法", 3]]},
+   {"t": "In my opinion, this blue backpack looks better.", "zh": "依我看，这个蓝色背包更好看。", "g": 2, "cz": [["依我看", 2], ["蓝色背包", 4], ["更好看", 6]]},
+   {"t": "The teacher asked each student for an opinion about the new school library design.", "zh": "老师征求每个学生对新学校图书馆设计的看法。", "g": 3, "cz": [["老师", 1], ["征求", 2], ["每个学生", 3], ["新学校图书馆设计", 10], ["看法", 7]]}
+  ]
+ },
+ {
+  "word": "oppose",
+  "zh": "反对",
+  "syllables": ["op", "pose"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Many parents oppose the plan.", "zh": "许多家长反对这个计划。", "g": 1, "cz": [["许多家长", 0], ["反对", 2], ["这个计划", 4]]},
+   {"t": "Some students oppose longer classes on hot days.", "zh": "一些学生反对炎热天气里加长课时。", "g": 2, "cz": [["一些学生", 1], ["反对", 2], ["炎热天气", 6], ["加长课时", 3]]},
+   {"t": "Green club members oppose building a car park on the field where children play.", "zh": "环保社团成员反对在孩子们玩耍的场地上建停车场。", "g": 3, "cz": [["环保社团成员", 2], ["反对", 3], ["孩子们玩耍", 12], ["场地", 10], ["停车场", 6]]}
+  ]
+ },
+ {
+  "word": "opposite",
+  "zh": "对面的",
+  "syllables": ["op", "po", "site"],
+  "tones": [3, 1, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "We live on opposite sides.", "zh": "我们住在相对的两边。", "g": 1, "cz": [["我们", 0], ["住在", 1], ["相对的两边", 3]]},
+   {"t": "The bank is opposite the small post office.", "zh": "银行在小邮局的对面。", "g": 2, "cz": [["银行", 0], ["小邮局", 5], ["对面", 3]]},
+   {"t": "My best friend sits on the opposite side of the classroom, so we wave.", "zh": "我最好的朋友坐在教室对面，所以我们互相挥手。", "g": 3, "cz": [["我最好的朋友", 2], ["坐在", 3], ["教室", 10], ["对面", 6], ["所以", 11], ["挥手", 13]]}
+  ]
+ }
+]

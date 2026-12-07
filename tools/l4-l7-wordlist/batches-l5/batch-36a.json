@@ -1,0 +1,58 @@
+[
+ {
+  "word": "yummy",
+  "zh": "好吃的",
+  "syllables": ["yum", "my"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The cake is yummy.",
+    "zh": "蛋糕很好吃。",
+    "g": 1,
+    "cz": [["蛋糕", 0], ["很好吃", 3]]
+   },
+   {
+    "t": "The dumplings at lunch were yummy and warm.",
+    "zh": "午饭的饺子好吃又暖和。",
+    "g": 2,
+    "cz": [["午饭", 3], ["饺子", 1], ["好吃", 5], ["暖和", 7]]
+   },
+   {
+    "t": "The cookies Grandma made were the yummiest treats at the party.",
+    "zh": "奶奶做的饼干是派对上最好吃的点心。",
+    "g": 3,
+    "cz": [["奶奶", 2], ["饼干", 1], ["派对上", 10], ["最好吃的", 6], ["点心", 7]]
+   }
+  ]
+ },
+ {
+  "word": "zipper",
+  "zh": "拉链",
+  "syllables": ["zip", "per"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My coat has a zipper.",
+    "zh": "我的外套有拉链。",
+    "g": 1,
+    "cz": [["我的外套", 1], ["拉链", 4]]
+   },
+   {
+    "t": "The zipper on my bag is broken.",
+    "zh": "我书包上的拉链坏了。",
+    "g": 2,
+    "cz": [["书包上的", 4], ["拉链", 1], ["坏了", 6]]
+   },
+   {
+    "t": "He pulled the zipper up quickly because it was very cold outside this morning.",
+    "zh": "因为今天早上外面很冷，他很快把拉链拉上去了。",
+    "g": 3,
+    "cz": [["因为", 6], ["今天早上", 12], ["外面", 11], ["很冷", 10], ["他", 0], ["很快", 5], ["拉链", 3], ["拉上去了", 1]]
+   }
+  ]
+ }
+]

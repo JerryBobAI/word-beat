@@ -1,0 +1,2055 @@
+[
+ {
+  "word": "quake",
+  "zh": "地震",
+  "syllables": [
+   "quake"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The quake shook the ground.",
+    "zh": "地震晃动了大地。",
+    "g": 1,
+    "cz": [
+     [
+      "地震",
+      1
+     ],
+     [
+      "晃动",
+      2
+     ],
+     [
+      "大地",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A small quake hit our town last night.",
+    "zh": "昨晚，一次小地震袭击了我们镇。",
+    "g": 2,
+    "cz": [
+     [
+      "昨晚",
+      7
+     ],
+     [
+      "小地震",
+      2
+     ],
+     [
+      "我们镇",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old bridge fell down after the big quake hit the mountain village.",
+    "zh": "大地震袭击山村后，那座老桥倒塌了。",
+    "g": 3,
+    "cz": [
+     [
+      "大地震",
+      8
+     ],
+     [
+      "山村",
+      12
+     ],
+     [
+      "老桥",
+      2
+     ],
+     [
+      "倒塌",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "qualification",
+  "zh": "资格证书",
+  "syllables": [
+   "qual",
+   "i",
+   "fi",
+   "ca",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He got a swimming qualification.",
+    "zh": "他获得了游泳资格证书。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "获得了",
+      1
+     ],
+     [
+      "游泳",
+      3
+     ],
+     [
+      "资格证书",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My aunt passed the test and got a qualification.",
+    "zh": "我姑姑通过了考试，拿到了资格证书。",
+    "g": 2,
+    "cz": [
+     [
+      "我姑姑",
+      1
+     ],
+     [
+      "考试",
+      4
+     ],
+     [
+      "资格证书",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "You need a driving qualification before you can drive the school bus alone.",
+    "zh": "你需要有驾驶资格，才能独自开校车。",
+    "g": 3,
+    "cz": [
+     [
+      "你需要",
+      0
+     ],
+     [
+      "驾驶资格",
+      4
+     ],
+     [
+      "独自",
+      12
+     ],
+     [
+      "开校车",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quantity",
+  "zh": "数量",
+  "syllables": [
+   "quan",
+   "ti",
+   "ty"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The recipe needs a large quantity.",
+    "zh": "这个菜谱需要大量的食材。",
+    "g": 1,
+    "cz": [
+     [
+      "菜谱",
+      1
+     ],
+     [
+      "需要",
+      2
+     ],
+     [
+      "大量",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The shop ordered a small quantity of apples.",
+    "zh": "商店订购了少量的苹果。",
+    "g": 2,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "订购",
+      2
+     ],
+     [
+      "少量",
+      5
+     ],
+     [
+      "苹果",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The farmer sells a large quantity of fresh eggs at the market every morning.",
+    "zh": "这位农民每天早上在市场卖大量新鲜鸡蛋。",
+    "g": 3,
+    "cz": [
+     [
+      "农民",
+      1
+     ],
+     [
+      "每天早上",
+      13
+     ],
+     [
+      "市场",
+      11
+     ],
+     [
+      "大量",
+      5
+     ],
+     [
+      "鸡蛋",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quarrel",
+  "zh": "争吵",
+  "syllables": [
+   "quar",
+   "rel"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Do not quarrel with friends.",
+    "zh": "不要和朋友争吵。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      1
+     ],
+     [
+      "朋友",
+      4
+     ],
+     [
+      "争吵",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The two brothers often quarrel over their toys.",
+    "zh": "这兄弟俩经常为玩具争吵。",
+    "g": 2,
+    "cz": [
+     [
+      "兄弟俩",
+      2
+     ],
+     [
+      "经常",
+      3
+     ],
+     [
+      "玩具",
+      7
+     ],
+     [
+      "争吵",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "It is not nice to quarrel with your classmates about small things at school.",
+    "zh": "在学校里为小事和同学争吵是不好的。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      13
+     ],
+     [
+      "小事",
+      11
+     ],
+     [
+      "同学",
+      8
+     ],
+     [
+      "争吵",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "questionnaire",
+  "zh": "问卷",
+  "syllables": [
+   "ques",
+   "tion",
+   "naire"
+  ],
+  "tones": [
+   1,
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Please fill in this questionnaire.",
+    "zh": "请填写这份问卷。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "填写",
+      1
+     ],
+     [
+      "问卷",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher gave us a questionnaire about our hobbies.",
+    "zh": "老师发给我们一份关于爱好的问卷。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "爱好",
+      8
+     ],
+     [
+      "问卷",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Every student answered the long questionnaire about healthy food in class this morning.",
+    "zh": "今天早上，每个学生在课堂上回答了关于健康食物的长问卷。",
+    "g": 3,
+    "cz": [
+     [
+      "今天早上",
+      12
+     ],
+     [
+      "学生",
+      1
+     ],
+     [
+      "回答",
+      2
+     ],
+     [
+      "健康食物",
+      8
+     ],
+     [
+      "长问卷",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "queue",
+  "zh": "排队",
+  "syllables": [
+   "queue"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We queue up for lunch.",
+    "zh": "我们排队吃午饭。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "排队",
+      1
+     ],
+     [
+      "午饭",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please queue up quietly in the hall.",
+    "zh": "请在走廊里安静地排队。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "走廊",
+      6
+     ],
+     [
+      "安静地",
+      3
+     ],
+     [
+      "排队",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The children queue up outside the shop before it opens its doors at nine.",
+    "zh": "九点开门前，孩子们在商店外排队。",
+    "g": 3,
+    "cz": [
+     [
+      "九点",
+      13
+     ],
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "商店",
+      6
+     ],
+     [
+      "排队",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quilt",
+  "zh": "被子",
+  "syllables": [
+   "quilt"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This warm quilt is soft.",
+    "zh": "这床暖和的被子很软。",
+    "g": 1,
+    "cz": [
+     [
+      "暖和",
+      1
+     ],
+     [
+      "被子",
+      2
+     ],
+     [
+      "软",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom made a beautiful quilt for my bed.",
+    "zh": "妈妈为我的床做了一床漂亮的被子。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "床",
+      7
+     ],
+     [
+      "漂亮",
+      3
+     ],
+     [
+      "被子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My grandma sews a new quilt every winter and gives it to poor families.",
+    "zh": "我奶奶每年冬天缝一床新被子，送给贫困家庭。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      1
+     ],
+     [
+      "冬天",
+      7
+     ],
+     [
+      "缝",
+      2
+     ],
+     [
+      "被子",
+      5
+     ],
+     [
+      "贫困家庭",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quiz",
+  "zh": "小测验",
+  "syllables": [
+   "quiz"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We have a math quiz.",
+    "zh": "我们有数学小测验。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "数学",
+      3
+     ],
+     [
+      "小测验",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher gave us a fun quiz today.",
+    "zh": "今天老师给我们出了一个有趣的小测验。",
+    "g": 2,
+    "cz": [
+     [
+      "今天",
+      7
+     ],
+     [
+      "老师",
+      1
+     ],
+     [
+      "有趣",
+      5
+     ],
+     [
+      "小测验",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our class won the science quiz because we read many books about stars.",
+    "zh": "因为我们读了很多关于星星的书，我们班赢了科学小测验。",
+    "g": 3,
+    "cz": [
+     [
+      "星星",
+      12
+     ],
+     [
+      "书",
+      10
+     ],
+     [
+      "我们班",
+      1
+     ],
+     [
+      "赢了",
+      2
+     ],
+     [
+      "科学小测验",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "racial",
+  "zh": "种族的",
+  "syllables": [
+   "ra",
+   "cial"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We respect all racial groups.",
+    "zh": "我们尊重所有种族群体。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "尊重",
+      1
+     ],
+     [
+      "种族",
+      3
+     ],
+     [
+      "群体",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The school teaches children about racial fairness and kindness.",
+    "zh": "学校教孩子们懂得种族公平与善良。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "孩子",
+      3
+     ],
+     [
+      "种族",
+      5
+     ],
+     [
+      "公平",
+      6
+     ],
+     [
+      "善良",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "People from different racial groups live together happily in our big friendly city.",
+    "zh": "不同种族的人们一起快乐地生活在我们这座友好的大城市里。",
+    "g": 3,
+    "cz": [
+     [
+      "不同种族",
+      3
+     ],
+     [
+      "人们",
+      0
+     ],
+     [
+      "快乐地",
+      7
+     ],
+     [
+      "城市",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "radiation",
+  "zh": "辐射",
+  "syllables": [
+   "ra",
+   "di",
+   "a",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The sun sends us radiation.",
+    "zh": "太阳把辐射送给我们。",
+    "g": 1,
+    "cz": [
+     [
+      "太阳",
+      1
+     ],
+     [
+      "辐射",
+      4
+     ],
+     [
+      "送给",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Too much sun radiation can hurt your skin.",
+    "zh": "太多的太阳辐射会伤害皮肤。",
+    "g": 2,
+    "cz": [
+     [
+      "太多",
+      0
+     ],
+     [
+      "太阳辐射",
+      3
+     ],
+     [
+      "伤害",
+      5
+     ],
+     [
+      "皮肤",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Scientists use machines to measure the radiation level near the old factory every week.",
+    "zh": "科学家每周用仪器测量旧工厂附近的辐射水平。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "每周",
+      13
+     ],
+     [
+      "测量",
+      4
+     ],
+     [
+      "旧工厂",
+      11
+     ],
+     [
+      "辐射水平",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "radioactive",
+  "zh": "放射性的",
+  "syllables": [
+   "ra",
+   "di",
+   "o",
+   "ac",
+   "tive"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That old rock is radioactive.",
+    "zh": "那块旧石头有放射性。",
+    "g": 1,
+    "cz": [
+     [
+      "石头",
+      2
+     ],
+     [
+      "放射性",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Workers wear special suits near radioactive materials.",
+    "zh": "工人们在放射性材料附近穿特殊防护服。",
+    "g": 2,
+    "cz": [
+     [
+      "工人",
+      0
+     ],
+     [
+      "放射性材料",
+      5
+     ],
+     [
+      "防护服",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Scientists keep radioactive rocks inside a thick metal box deep under the ground.",
+    "zh": "科学家把放射性岩石存放在地下深处的厚金属盒里。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "放射性岩石",
+      2
+     ],
+     [
+      "地下深处",
+      9
+     ],
+     [
+      "金属盒",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "radium",
+  "zh": "镭",
+  "syllables": [
+   "ra",
+   "di",
+   "um"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Marie Curie discovered radium.",
+    "zh": "居里夫人发现了镭。",
+    "g": 1,
+    "cz": [
+     [
+      "居里夫人",
+      1
+     ],
+     [
+      "发现了",
+      2
+     ],
+     [
+      "镭",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Radium can glow faintly in the dark.",
+    "zh": "镭在黑暗中能发出微光。",
+    "g": 2,
+    "cz": [
+     [
+      "镭",
+      0
+     ],
+     [
+      "黑暗",
+      6
+     ],
+     [
+      "微光",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Madame Curie worked for many years before she found radium in her small lab.",
+    "zh": "居里夫人在她的小实验室里找到镭之前，努力工作了很多年。",
+    "g": 3,
+    "cz": [
+     [
+      "居里夫人",
+      1
+     ],
+     [
+      "小实验室",
+      13
+     ],
+     [
+      "找到",
+      8
+     ],
+     [
+      "镭",
+      9
+     ],
+     [
+      "很多年",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rag",
+  "zh": "抹布",
+  "syllables": [
+   "rag"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Wipe the table with a rag.",
+    "zh": "用抹布擦桌子。",
+    "g": 1,
+    "cz": [
+     [
+      "抹布",
+      5
+     ],
+     [
+      "擦",
+      0
+     ],
+     [
+      "桌子",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Dad cleaned the car with an old rag.",
+    "zh": "爸爸用一块旧抹布擦了汽车。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "旧抹布",
+      7
+     ],
+     [
+      "汽车",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "After painting the picture, my sister wiped her hands clean with a soft rag.",
+    "zh": "画完画后，我妹妹用软抹布把手擦干净了。",
+    "g": 3,
+    "cz": [
+     [
+      "画完画",
+      3
+     ],
+     [
+      "妹妹",
+      5
+     ],
+     [
+      "软抹布",
+      13
+     ],
+     [
+      "手",
+      8
+     ],
+     [
+      "干净",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rail",
+  "zh": "铁轨",
+  "syllables": [
+   "rail"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The train runs on rails.",
+    "zh": "火车在铁轨上跑。",
+    "g": 1,
+    "cz": [
+     [
+      "火车",
+      1
+     ],
+     [
+      "铁轨",
+      4
+     ],
+     [
+      "跑",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Workers are fixing the old rails today.",
+    "zh": "工人们今天在修旧铁轨。",
+    "g": 2,
+    "cz": [
+     [
+      "工人",
+      0
+     ],
+     [
+      "今天",
+      6
+     ],
+     [
+      "修",
+      2
+     ],
+     [
+      "旧铁轨",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The high speed train glides smoothly along the new rails across the green fields.",
+    "zh": "高铁沿着田野间的新铁轨平稳滑行。",
+    "g": 3,
+    "cz": [
+     [
+      "高铁",
+      3
+     ],
+     [
+      "田野",
+      13
+     ],
+     [
+      "新铁轨",
+      9
+     ],
+     [
+      "平稳",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rainbow",
+  "zh": "彩虹",
+  "syllables": [
+   "rain",
+   "bow"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Look at the rainbow!",
+    "zh": "看那条彩虹！",
+    "g": 1,
+    "cz": [
+     [
+      "看",
+      0
+     ],
+     [
+      "彩虹",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A bright rainbow appeared after the rain.",
+    "zh": "雨后出现了一道亮丽的彩虹。",
+    "g": 2,
+    "cz": [
+     [
+      "雨后",
+      6
+     ],
+     [
+      "出现",
+      3
+     ],
+     [
+      "亮丽的彩虹",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "After the heavy rain stopped, a beautiful rainbow stretched across the whole clear sky.",
+    "zh": "大雨停后，一道美丽的彩虹横跨整个晴朗的天空。",
+    "g": 3,
+    "cz": [
+     [
+      "大雨",
+      2
+     ],
+     [
+      "停",
+      4
+     ],
+     [
+      "彩虹",
+      7
+     ],
+     [
+      "横跨",
+      8
+     ],
+     [
+      "天空",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rainfall",
+  "zh": "降雨量",
+  "syllables": [
+   "rain",
+   "fall"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This month has heavy rainfall.",
+    "zh": "这个月降雨量很大。",
+    "g": 1,
+    "cz": [
+     [
+      "这个月",
+      1
+     ],
+     [
+      "降雨量",
+      4
+     ],
+     [
+      "很大",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Farmers are happy about this summer's rainfall.",
+    "zh": "农民们对今年夏天的降雨量很满意。",
+    "g": 2,
+    "cz": [
+     [
+      "农民",
+      0
+     ],
+     [
+      "夏天",
+      5
+     ],
+     [
+      "降雨量",
+      6
+     ],
+     [
+      "满意",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The weather station records rainfall every day and shares the numbers with farmers nearby.",
+    "zh": "气象站每天记录降雨量，并把数据分享给附近的农民。",
+    "g": 3,
+    "cz": [
+     [
+      "气象站",
+      2
+     ],
+     [
+      "每天",
+      6
+     ],
+     [
+      "记录",
+      3
+     ],
+     [
+      "降雨量",
+      4
+     ],
+     [
+      "农民",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "random",
+  "zh": "随机的",
+  "syllables": [
+   "ran",
+   "dom"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "I picked a random card.",
+    "zh": "我随机挑了一张卡片。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "随机",
+      3
+     ],
+     [
+      "卡片",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher chose three random students to answer.",
+    "zh": "老师随机选了三名学生回答。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "随机",
+      4
+     ],
+     [
+      "学生",
+      5
+     ],
+     [
+      "回答",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In the game, you get random gifts when you open a treasure box.",
+    "zh": "在游戏里，每当你打开宝箱，就会得到随机的礼物。",
+    "g": 3,
+    "cz": [
+     [
+      "游戏",
+      2
+     ],
+     [
+      "打开",
+      9
+     ],
+     [
+      "宝箱",
+      12
+     ],
+     [
+      "随机的礼物",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "range",
+  "zh": "范围",
+  "syllables": [
+   "range"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The price range is small.",
+    "zh": "价格范围很小。",
+    "g": 1,
+    "cz": [
+     [
+      "价格",
+      1
+     ],
+     [
+      "范围",
+      2
+     ],
+     [
+      "很小",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This shop sells toys in a wide price range.",
+    "zh": "这家店卖的玩具价格范围很广。",
+    "g": 2,
+    "cz": [
+     [
+      "店",
+      1
+     ],
+     [
+      "玩具",
+      3
+     ],
+     [
+      "价格范围",
+      8
+     ],
+     [
+      "广",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The ages of children in this club range from six to twelve years old.",
+    "zh": "这个俱乐部里孩子的年龄范围从六岁到十二岁。",
+    "g": 3,
+    "cz": [
+     [
+      "俱乐部",
+      6
+     ],
+     [
+      "孩子",
+      3
+     ],
+     [
+      "年龄",
+      1
+     ],
+     [
+      "范围",
+      7
+     ],
+     [
+      "六岁",
+      9
+     ],
+     [
+      "十二岁",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rare",
+  "zh": "稀有的",
+  "syllables": [
+   "rare"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Pandas are rare animals.",
+    "zh": "熊猫是珍稀动物。",
+    "g": 1,
+    "cz": [
+     [
+      "熊猫",
+      0
+     ],
+     [
+      "珍稀",
+      2
+     ],
+     [
+      "动物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "That blue flower is very rare here.",
+    "zh": "那种蓝花在这里很罕见。",
+    "g": 2,
+    "cz": [
+     [
+      "蓝花",
+      2
+     ],
+     [
+      "这里",
+      6
+     ],
+     [
+      "罕见",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The museum keeps a rare coin that is almost two thousand years old.",
+    "zh": "博物馆收藏着一枚近两千年的罕见古币。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "两千年",
+      10
+     ],
+     [
+      "罕见",
+      4
+     ],
+     [
+      "古币",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ray",
+  "zh": "光线",
+  "syllables": [
+   "ray"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A ray of light came in.",
+    "zh": "一束光线照了进来。",
+    "g": 1,
+    "cz": [
+     [
+      "一束",
+      0
+     ],
+     [
+      "光线",
+      1
+     ],
+     [
+      "照了进来",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The morning sun sent golden rays through the window.",
+    "zh": "晨光把金色的光线送进窗户。",
+    "g": 2,
+    "cz": [
+     [
+      "晨光",
+      2
+     ],
+     [
+      "金色",
+      4
+     ],
+     [
+      "光线",
+      5
+     ],
+     [
+      "窗户",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "At sunset, red rays touched the tops of the tall green trees.",
+    "zh": "日落时，红色的光线照在高大绿树的树顶上。",
+    "g": 3,
+    "cz": [
+     [
+      "日落",
+      1
+     ],
+     [
+      "红色",
+      2
+     ],
+     [
+      "光线",
+      3
+     ],
+     [
+      "绿树",
+      11
+     ],
+     [
+      "树顶",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "razor",
+  "zh": "剃刀",
+  "syllables": [
+   "ra",
+   "zor"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad uses a sharp razor.",
+    "zh": "爸爸用锋利的剃刀。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "锋利",
+      3
+     ],
+     [
+      "剃刀",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa shaves his face with an old razor.",
+    "zh": "爷爷用一把旧剃刀刮脸。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "旧剃刀",
+      7
+     ],
+     [
+      "刮脸",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Dad bought a new razor because his old one became too dull to use.",
+    "zh": "爸爸买了一把新剃刀，因为旧的钝得不能用了。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "新剃刀",
+      4
+     ],
+     [
+      "旧的",
+      7
+     ],
+     [
+      "钝",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "react",
+  "zh": "反应",
+  "syllables": [
+   "re",
+   "act"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "How did she react?",
+    "zh": "她反应如何？",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      2
+     ],
+     [
+      "反应",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Babies react to loud sounds quickly.",
+    "zh": "婴儿对响亮的声音反应很快。",
+    "g": 2,
+    "cz": [
+     [
+      "婴儿",
+      0
+     ],
+     [
+      "响亮",
+      3
+     ],
+     [
+      "声音",
+      4
+     ],
+     [
+      "反应",
+      1
+     ],
+     [
+      "很快",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Plants react to sunlight by turning their leaves slowly toward the bright window.",
+    "zh": "植物对阳光的反应是把叶子慢慢转向明亮的窗户。",
+    "g": 3,
+    "cz": [
+     [
+      "植物",
+      0
+     ],
+     [
+      "阳光",
+      3
+     ],
+     [
+      "反应",
+      1
+     ],
+     [
+      "叶子",
+      7
+     ],
+     [
+      "慢慢",
+      8
+     ],
+     [
+      "窗户",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reading",
+  "zh": "阅读",
+  "syllables": [
+   "read",
+   "ing"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Reading makes me happy.",
+    "zh": "阅读让我快乐。",
+    "g": 1,
+    "cz": [
+     [
+      "阅读",
+      0
+     ],
+     [
+      "让我",
+      1
+     ],
+     [
+      "快乐",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My sister does her reading every night.",
+    "zh": "我妹妹每晚都进行阅读。",
+    "g": 2,
+    "cz": [
+     [
+      "妹妹",
+      1
+     ],
+     [
+      "每晚",
+      6
+     ],
+     [
+      "阅读",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The librarian says that reading books every day helps children learn new words faster.",
+    "zh": "图书管理员说每天阅读能帮助孩子更快学会新词。",
+    "g": 3,
+    "cz": [
+     [
+      "图书管理员",
+      1
+     ],
+     [
+      "每天阅读",
+      4
+     ],
+     [
+      "孩子",
+      9
+     ],
+     [
+      "更快",
+      13
+     ],
+     [
+      "新词",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reality",
+  "zh": "现实",
+  "syllables": [
+   "re",
+   "al",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dreams are not reality.",
+    "zh": "梦不是现实。",
+    "g": 1,
+    "cz": [
+     [
+      "梦",
+      0
+     ],
+     [
+      "现实",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In the game, virtual reality feels very real.",
+    "zh": "在游戏里，虚拟现实感觉很真实。",
+    "g": 2,
+    "cz": [
+     [
+      "游戏",
+      2
+     ],
+     [
+      "虚拟现实",
+      4
+     ],
+     [
+      "真实",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "He dreamed of becoming a pilot, and his dream became reality last year.",
+    "zh": "他梦想成为飞行员，去年他的梦想终于变成了现实。",
+    "g": 3,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "梦想",
+      1
+     ],
+     [
+      "飞行员",
+      5
+     ],
+     [
+      "去年",
+      12
+     ],
+     [
+      "变成了现实",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reasonable",
+  "zh": "合理的",
+  "syllables": [
+   "rea",
+   "son",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That price is reasonable.",
+    "zh": "那个价格是合理的。",
+    "g": 1,
+    "cz": [
+     [
+      "价格",
+      1
+     ],
+     [
+      "合理",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom gave me a reasonable answer to my question.",
+    "zh": "妈妈对我的问题给了合理的回答。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "问题",
+      8
+     ],
+     [
+      "合理的回答",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My plan was reasonable because I thought about the time and the cost.",
+    "zh": "我的计划是合理的，因为我考虑了时间和成本。",
+    "g": 3,
+    "cz": [
+     [
+      "计划",
+      1
+     ],
+     [
+      "合理",
+      3
+     ],
+     [
+      "考虑",
+      6
+     ],
+     [
+      "时间",
+      9
+     ],
+     [
+      "成本",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

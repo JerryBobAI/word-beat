@@ -1,0 +1,327 @@
+[
+ {
+  "word": "chapter",
+  "zh": "章节",
+  "syllables": ["chap", "ter"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This chapter is fun.", "zh": "这一章很有趣。", "g": 1, "cz": [["这一章", 1]]},
+   {"t": "We read a new chapter every week.", "zh": "我们每周读一个新章节。", "g": 2, "cz": [["我们", 0], ["新章节", 4]]},
+   {"t": "The first chapter of this book tells a funny story about a dog.", "zh": "这本书的第一章讲了一个关于小狗的有趣故事。", "g": 3, "cz": [["这本书", 4], ["第一章", 2], ["有趣故事", 8]]}
+  ]
+ },
+ {
+  "word": "characteristic",
+  "zh": "特征",
+  "syllables": ["char", "ac", "ter", "is", "tic"],
+  "tones": [5, 5, 5, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Kindness is her best characteristic.", "zh": "善良是她最好的特征。", "g": 1, "cz": [["善良", 0], ["特征", 4]]},
+   {"t": "A long tail is a characteristic of cats.", "zh": "长尾巴是猫的一个特征。", "g": 2, "cz": [["长尾巴", 1], ["特征", 5]]},
+   {"t": "The most important characteristic of a good friend is being honest.", "zh": "好朋友最重要的特征是诚实。", "g": 3, "cz": [["特征", 3], ["诚实", 10]]}
+  ]
+ },
+ {
+  "word": "chart",
+  "zh": "图表",
+  "syllables": ["chart"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Look at this chart.", "zh": "看这张图表。", "g": 1, "cz": [["图表", 3]]},
+   {"t": "The chart shows our class scores.", "zh": "图表显示了我们班的分数。", "g": 2, "cz": [["图表", 1], ["分数", 5]]},
+   {"t": "Grandpa drew a chart to show how the baby panda grew this year.", "zh": "爷爷画了一张图表，展示今年熊猫宝宝长得有多快。", "g": 3, "cz": [["爷爷", 0], ["图表", 3], ["今年", 11], ["熊猫宝宝", 8]]}
+  ]
+ },
+ {
+  "word": "chat",
+  "zh": "聊天",
+  "syllables": ["chat"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Let's chat after lunch.", "zh": "午饭后我们聊聊吧。", "g": 1, "cz": [["午饭", 0], ["聊聊", 1]]},
+   {"t": "I love to chat with my grandma on Sundays.", "zh": "我喜欢在周日和奶奶聊天。", "g": 2, "cz": [["周日", 7], ["奶奶", 6], ["聊天", 3]]},
+   {"t": "My two friends sat under the big tree to chat about their favorite books.", "zh": "我的两个朋友坐在大树下面，聊他们最喜欢的书。", "g": 3, "cz": [["朋友", 2], ["树", 7], ["聊", 9], ["最喜欢的书", 12]]}
+  ]
+ },
+ {
+  "word": "cheek",
+  "zh": "脸颊",
+  "syllables": ["cheek"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Her cheek is so soft.", "zh": "她的脸颊好软。", "g": 1, "cz": [["脸颊", 1]]},
+   {"t": "The baby has a red cheek.", "zh": "宝宝的脸颊红红的。", "g": 2, "cz": [["宝宝", 1], ["脸颊", 5]]},
+   {"t": "Grandma smiled and gave the little girl a gentle kiss on her warm cheek.", "zh": "奶奶笑了，在小女孩温暖的脸颊上轻轻亲了一下。", "g": 3, "cz": [["奶奶", 0], ["小女孩", 5], ["脸颊", 13]]}
+  ]
+ },
+ {
+  "word": "cheerful",
+  "zh": "快乐的",
+  "syllables": ["cheer", "ful"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "She is always cheerful.", "zh": "她总是很快乐。", "g": 1, "cz": [["快乐", 3]]},
+   {"t": "A cheerful song makes everyone happy.", "zh": "欢快的歌让每个人都很快乐。", "g": 2, "cz": [["欢快的歌", 1], ["快乐", 5]]},
+   {"t": "The cheerful children sang and danced together at the school party last Friday.", "zh": "上周五的学校派对上，快乐的孩子们一起唱歌跳舞。", "g": 3, "cz": [["上周五", 11], ["学校派对", 10], ["快乐的孩子们", 1], ["唱歌跳舞", 3]]}
+  ]
+ },
+ {
+  "word": "cheers",
+  "zh": "干杯",
+  "syllables": ["cheers"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "int",
+  "sents": [
+   {"t": "Cheers to our team!", "zh": "为我们的队干杯！", "g": 1, "cz": [["队", 3], ["干杯", 0]]},
+   {"t": "Everyone said cheers and drank the juice.", "zh": "大家喊着干杯，喝掉了果汁。", "g": 2, "cz": [["大家", 0], ["干杯", 2], ["果汁", 6]]},
+   {"t": "At the party, dad raised his glass and said cheers with a big smile.", "zh": "派对上，爸爸举起杯子，笑着说干杯，笑得很开心。", "g": 3, "cz": [["派对", 2], ["爸爸", 4], ["干杯", 9]]}
+  ]
+ },
+ {
+  "word": "chef",
+  "zh": "厨师",
+  "syllables": ["chef"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The chef makes pizza.", "zh": "厨师做披萨。", "g": 1, "cz": [["厨师", 1], ["披萨", 3]]},
+   {"t": "My uncle is a chef at a hotel.", "zh": "我叔叔是一家酒店的厨师。", "g": 2, "cz": [["叔叔", 1], ["酒店", 7], ["厨师", 4]]},
+   {"t": "The young chef cooked a tasty noodle soup for the hungry family last night.", "zh": "昨晚，年轻的厨师为饥饿的家人做了美味的面条汤。", "g": 3, "cz": [["昨晚", 12], ["厨师", 2], ["家人", 11], ["面条汤", 6]]}
+  ]
+ },
+ {
+  "word": "chemist",
+  "zh": "化学家",
+  "syllables": ["chem", "ist"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The chemist wears goggles.", "zh": "化学家戴着护目镜。", "g": 1, "cz": [["化学家", 1]]},
+   {"t": "A chemist works in a lab every day.", "zh": "化学家每天都在实验室工作。", "g": 2, "cz": [["化学家", 1], ["实验室", 5]]},
+   {"t": "The chemist mixed two safe liquids and showed us a surprising color change.", "zh": "化学家混合了两种安全的液体，给我们看了惊奇的颜色变化。", "g": 3, "cz": [["化学家", 1], ["液体", 5], ["颜色变化", 11]]}
+  ]
+ },
+ {
+  "word": "cheque",
+  "zh": "支票",
+  "syllables": ["cheque"],
+  "tones": [5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad wrote a cheque.", "zh": "爸爸写了张支票。", "g": 1, "cz": [["爸爸", 0], ["支票", 3]]},
+   {"t": "Grandma paid with a cheque at the bank.", "zh": "奶奶在银行用支票付款。", "g": 2, "cz": [["奶奶", 0], ["银行", 7], ["支票", 4]]},
+   {"t": "Uncle Ben gave mom a cheque to buy new books for the school library.", "zh": "本叔叔给了妈妈一张支票，用来给学校图书馆买新书。", "g": 3, "cz": [["叔叔", 0], ["支票", 5], ["新书", 8]]}
+  ]
+ },
+ {
+  "word": "chew",
+  "zh": "咀嚼",
+  "syllables": ["chew"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Chew your food well.", "zh": "好好咀嚼食物。", "g": 1, "cz": [["咀嚼", 0], ["食物", 2]]},
+   {"t": "Rabbits chew carrots with their strong teeth.", "zh": "兔子用有力的牙齿咀嚼胡萝卜。", "g": 2, "cz": [["兔子", 0], ["牙齿", 5], ["咀嚼", 1], ["胡萝卜", 2]]},
+   {"t": "The dentist says we should chew each bite twenty times before we swallow it.", "zh": "牙医说每口食物我们要咀嚼二十次再咽下去。", "g": 3, "cz": [["牙医", 1], ["咀嚼", 5], ["二十次", 8]]}
+  ]
+ },
+ {
+  "word": "chick",
+  "zh": "小鸡",
+  "syllables": ["chick"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The chick is yellow.", "zh": "小鸡是黄色的。", "g": 1, "cz": [["小鸡", 1]]},
+   {"t": "A little chick hatched from the egg.", "zh": "一只小鸡从蛋里孵出来了。", "g": 2, "cz": [["小鸡", 2], ["蛋", 6]]},
+   {"t": "The farm has ten fluffy chicks running after their mother in the yard.", "zh": "农场里有十只毛茸茸的小鸡在院子里跟着妈妈跑。", "g": 3, "cz": [["农场", 1], ["小鸡", 5], ["妈妈", 9], ["跑", 3]]}
+  ]
+ },
+ {
+  "word": "chief",
+  "zh": "首领",
+  "syllables": ["chief"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The chief speaks first.", "zh": "首领先发言。", "g": 1, "cz": [["首领", 1]]},
+   {"t": "The fire chief drives a big red truck.", "zh": "消防首领开一辆红色大卡车。", "g": 2, "cz": [["首领", 2], ["红色", 6], ["卡车", 7]]},
+   {"t": "The chief of the village thanked every helper after the big storm last week.", "zh": "上周大风暴过后，村庄首领感谢了每一位帮忙的人。", "g": 3, "cz": [["上周", 12], ["首领", 1], ["帮忙的人", 7]]}
+  ]
+ },
+ {
+  "word": "childhood",
+  "zh": "童年",
+  "syllables": ["child", "hood"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My childhood was happy.", "zh": "我的童年很快乐。", "g": 1, "cz": [["童年", 1], ["快乐", 3]]},
+   {"t": "Grandpa often talks about his childhood.", "zh": "爷爷经常谈起他的童年。", "g": 2, "cz": [["爷爷", 0], ["童年", 5]]},
+   {"t": "Mom says every child deserves a warm childhood full of love and fun.", "zh": "妈妈说每个孩子都应该有一个充满爱和乐趣的温暖童年。", "g": 3, "cz": [["妈妈", 0], ["孩子", 2], ["爱", 10], ["温暖童年", 7]]}
+  ]
+ },
+ {
+  "word": "chimney",
+  "zh": "烟囱",
+  "syllables": ["chim", "ney"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The chimney is tall.", "zh": "烟囱很高。", "g": 1, "cz": [["烟囱", 1]]},
+   {"t": "Santa comes down the chimney at night.", "zh": "圣诞老人夜里从烟囱下来。", "g": 2, "cz": [["圣诞老人", 0], ["夜里", 6], ["烟囱", 4]]},
+   {"t": "Black smoke rose from the old chimney while grandma cooked dinner inside the house.", "zh": "奶奶在屋里做晚饭时，黑烟从旧烟囱里升了起来。", "g": 3, "cz": [["奶奶", 8], ["黑烟", 1], ["烟囱", 6]]}
+  ]
+ },
+ {
+  "word": "chips",
+  "zh": "薯条",
+  "syllables": ["chips"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I love crispy chips.", "zh": "我爱吃脆脆的薯条。", "g": 1, "cz": [["薯条", 3]]},
+   {"t": "We shared hot chips at the park.", "zh": "我们在公园里分享热薯条。", "g": 2, "cz": [["我们", 0], ["公园", 6], ["薯条", 3]]},
+   {"t": "Mom bought fish and chips for dinner after we finished our homework quickly.", "zh": "我们很快写完作业后，妈妈买了炸鱼和薯条当晚餐。", "g": 3, "cz": [["我们", 8], ["作业", 11], ["妈妈", 0], ["薯条", 4], ["晚餐", 6]]}
+  ]
+ },
+ {
+  "word": "choir",
+  "zh": "合唱团",
+  "syllables": ["choir"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The choir sings beautifully.", "zh": "合唱团唱得很美。", "g": 1, "cz": [["合唱团", 1]]},
+   {"t": "Our school choir practices every Tuesday.", "zh": "我们学校合唱团每周二练习。", "g": 2, "cz": [["合唱团", 2], ["周二", 5]]},
+   {"t": "The children's choir sang a sweet song at the big concert last month.", "zh": "上个月的大型音乐会上，儿童合唱团唱了一首甜美的歌。", "g": 3, "cz": [["上个月", 11], ["音乐会", 10], ["合唱团", 2], ["歌", 6]]}
+  ]
+ },
+ {
+  "word": "choke",
+  "zh": "噎住",
+  "syllables": ["choke"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Fish bones can choke you.", "zh": "鱼刺可能会让你噎住。", "g": 1, "cz": [["鱼刺", 0], ["噎住", 3]]},
+   {"t": "Babies can choke on small round candies.", "zh": "婴儿可能会被小圆糖噎住。", "g": 2, "cz": [["婴儿", 0], ["小圆糖", 5], ["噎住", 2]]},
+   {"t": "Chew your food slowly, because people can choke when they eat too fast.", "zh": "吃东西要慢慢嚼，因为吃得太快人可能会噎住。", "g": 3, "cz": [["慢慢嚼", 2], ["吃得太快", 10], ["噎住", 7]]}
+  ]
+ },
+ {
+  "word": "chorus",
+  "zh": "合唱",
+  "syllables": ["cho", "rus"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We sing in chorus.", "zh": "我们一起合唱。", "g": 1, "cz": [["合唱", 3]]},
+   {"t": "The class sang the chorus together.", "zh": "全班一起唱了合唱部分。", "g": 2, "cz": [["全班", 1], ["合唱", 4]]},
+   {"t": "Everyone joined the chorus when the song reached its most famous part.", "zh": "当歌曲到达最著名的部分时，大家都加入了合唱。", "g": 3, "cz": [["最著名的部分", 9], ["大家", 0], ["合唱", 3]]}
+  ]
+ },
+ {
+  "word": "christian",
+  "zh": "基督徒",
+  "syllables": ["chris", "tian"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "She is a kind Christian.", "zh": "她是一位善良的基督徒。", "g": 1, "cz": [["善良", 3], ["基督徒", 4]]},
+   {"t": "Many Christian families go to church on Sundays.", "zh": "许多基督徒家庭周日去教堂。", "g": 2, "cz": [["基督徒", 1], ["周日", 7], ["教堂", 5]]},
+   {"t": "Our neighbor is a Christian who helps poor people in the town every winter.", "zh": "我们的邻居是一位基督徒，每年冬天都帮助镇上的穷人。", "g": 3, "cz": [["邻居", 1], ["基督徒", 4], ["冬天", 12], ["穷人", 7]]}
+  ]
+ },
+ {
+  "word": "cigar",
+  "zh": "雪茄",
+  "syllables": ["ci", "gar"],
+  "tones": [5, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandpa smokes a cigar.", "zh": "爷爷抽雪茄。", "g": 1, "cz": [["爷爷", 0], ["雪茄", 3]]},
+   {"t": "The cigar smell made the kids cough.", "zh": "雪茄的味道让孩子们咳嗽。", "g": 2, "cz": [["雪茄", 1], ["孩子们", 5], ["咳嗽", 6]]},
+   {"t": "Uncle Lee put his cigar away before playing games with us outside.", "zh": "李叔叔在出去和我们玩之前，把雪茄收了起来。", "g": 3, "cz": [["叔叔", 0], ["玩", 7], ["雪茄", 4]]}
+  ]
+ },
+ {
+  "word": "cigarette",
+  "zh": "香烟",
+  "syllables": ["cig", "a", "rette"],
+  "tones": [5, 5, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "He threw the cigarette away.", "zh": "他把香烟扔掉了。", "g": 1, "cz": [["香烟", 3], ["扔掉", 1]]},
+   {"t": "Dad quit smoking cigarettes last year.", "zh": "爸爸去年戒了香烟。", "g": 2, "cz": [["爸爸", 0], ["去年", 4], ["香烟", 3]]},
+   {"t": "The doctor told grandpa that cigarettes hurt his heart and his lungs very much.", "zh": "医生告诉爷爷，香烟对他的心脏和肺伤害很大。", "g": 3, "cz": [["医生", 1], ["爷爷", 2], ["香烟", 5], ["心脏", 8], ["肺", 10]]}
+  ]
+ },
+ {
+  "word": "circuit",
+  "zh": "电路",
+  "syllables": ["cir", "cuit"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The circuit lights the bulb.", "zh": "电路点亮了灯泡。", "g": 1, "cz": [["电路", 1], ["灯泡", 4]]},
+   {"t": "We built a simple circuit in class.", "zh": "我们在课上做了一个简单电路。", "g": 2, "cz": [["我们", 0], ["课", 6], ["简单", 3], ["电路", 4]]},
+   {"t": "If one part of the circuit breaks, all the small lights go out.", "zh": "如果电路的一部分断了，所有小灯都会熄灭。", "g": 3, "cz": [["电路", 5], ["小灯", 9], ["熄灭", 11]]}
+  ]
+ },
+ {
+  "word": "circulate",
+  "zh": "循环",
+  "syllables": ["cir", "cu", "late"],
+  "tones": [3, 5, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Blood circulates in our body.", "zh": "血液在我们身体里循环。", "g": 1, "cz": [["血液", 0], ["身体", 3], ["循环", 1]]},
+   {"t": "Please circulate these papers to the class.", "zh": "请把这些文件在全班传阅。", "g": 2, "cz": [["全班", 6], ["传阅", 1]]},
+   {"t": "The fan helps cool air circulate around the room on hot summer days.", "zh": "炎热的夏天，风扇帮助凉空气在房间里循环。", "g": 3, "cz": [["夏天", 10], ["风扇", 1], ["循环", 5]]}
+  ]
+ },
+ {
+  "word": "circumstance",
+  "zh": "情况",
+  "syllables": ["cir", "cum", "stance"],
+  "tones": [3, 5, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We help in any circumstance.", "zh": "任何情况下我们都会帮忙。", "g": 1, "cz": [["情况", 4], ["帮忙", 1]]},
+   {"t": "In this circumstance, we must stay calm.", "zh": "在这种情况下，我们必须保持冷静。", "g": 2, "cz": [["情况", 2], ["冷静", 6]]},
+   {"t": "Under the circumstance, the teacher changed our plans and stayed inside the warm classroom.", "zh": "在这种情况下，老师改变了计划，待在温暖的教室里。", "g": 3, "cz": [["情况", 2], ["老师", 4], ["计划", 6], ["教室", 12]]}
+  ]
+ }
+]

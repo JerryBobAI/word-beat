@@ -1,0 +1,327 @@
+[
+ {
+  "word": "wooden",
+  "zh": "木制的",
+  "syllables": ["wood", "en"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This is a wooden box.", "zh": "这是一个木盒子。", "g": 1, "cz": [["这是一个", 0], ["木盒子", 3]]},
+   {"t": "Grandpa made a wooden horse for me.", "zh": "爷爷给我做了一个木马。", "g": 2, "cz": [["爷爷", 0], ["给我做了", 1], ["木马", 3]]},
+   {"t": "The little girl sleeps in a wooden bed with a warm blanket every night.", "zh": "小女孩每天晚上睡在铺着暖和毯子的木床上。", "g": 3, "cz": [["小女孩", 0], ["每天晚上", 12], ["暖和毯子", 10], ["木床", 6]]}
+  ]
+ },
+ {
+  "word": "woollen",
+  "zh": "羊毛的",
+  "syllables": ["wool", "len"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I have a woollen hat.", "zh": "我有一顶羊毛帽子。", "g": 1, "cz": [["我", 0], ["羊毛帽子", 3]]},
+   {"t": "Mom bought me warm woollen gloves for winter.", "zh": "妈妈给我买了过冬的暖和羊毛手套。", "g": 2, "cz": [["妈妈", 0], ["给我买了", 1], ["暖和", 3], ["羊毛手套", 4]]},
+   {"t": "My grandmother knits a woollen scarf for me every cold winter.", "zh": "每个寒冷的冬天，奶奶都给我织一条羊毛围巾。", "g": 3, "cz": [["每个寒冷的冬天", 8], ["奶奶", 1], ["给我织", 6], ["羊毛围巾", 4]]}
+  ]
+ },
+ {
+  "word": "workday",
+  "zh": "工作日",
+  "syllables": ["work", "day"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Monday is a busy workday.", "zh": "星期一是忙碌的工作日。", "g": 1, "cz": [["星期一", 0], ["忙碌的", 2], ["工作日", 4]]},
+   {"t": "Dad wears nice clothes on every workday.", "zh": "爸爸每个工作日都穿得很好看。", "g": 2, "cz": [["爸爸", 0], ["每个工作日", 3], ["穿得很好看", 6]]},
+   {"t": "On a normal workday, Mom leaves home at seven and returns at six.", "zh": "在平常的工作日，妈妈七点出门，六点回家。", "g": 3, "cz": [["工作日", 3], ["妈妈", 4], ["七点出门", 8], ["六点回家", 12]]}
+  ]
+ },
+ {
+  "word": "workforce",
+  "zh": "劳动力",
+  "syllables": ["work", "force"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The factory needs a big workforce.", "zh": "这家工厂需要很多劳动力。", "g": 1, "cz": [["工厂", 1], ["需要", 2], ["很多劳动力", 5]]},
+   {"t": "Our town has a large workforce of skilled workers.", "zh": "我们镇上有大批熟练的劳动力。", "g": 2, "cz": [["我们镇上", 0], ["大批熟练的", 4], ["劳动力", 5]]},
+   {"t": "The new factory will give jobs to half the workforce in our small town.", "zh": "新工厂将给我们小镇一半的劳动力提供工作。", "g": 3, "cz": [["新工厂", 0], ["小镇", 12], ["劳动力", 9], ["提供工作", 7]]}
+  ]
+ },
+ {
+  "word": "workmate",
+  "zh": "工友",
+  "syllables": ["work", "mate"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My workmate helps me a lot.", "zh": "我的工友帮我很多。", "g": 1, "cz": [["工友", 1], ["帮我很多", 2]]},
+   {"t": "Tom eats lunch with a workmate every day.", "zh": "汤姆每天和一位工友一起吃午饭。", "g": 2, "cz": [["汤姆", 0], ["每天", 6], ["工友", 5], ["一起吃午饭", 2]]},
+   {"t": "Uncle Li and his workmates build houses together from morning to evening.", "zh": "李叔叔和他的工友们从早到晚一起盖房子。", "g": 3, "cz": [["李叔叔", 0], ["工友们", 4], ["从早到晚", 8], ["盖房子", 5]]}
+  ]
+ },
+ {
+  "word": "workplace",
+  "zh": "工作场所",
+  "syllables": ["work", "place"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Keep your workplace clean and tidy.", "zh": "保持你的工作场所干净整洁。", "g": 1, "cz": [["保持", 0], ["工作场所", 2], ["干净整洁", 4]]},
+   {"t": "Dad rides his bike to his workplace every morning.", "zh": "爸爸每天早上骑自行车去上班的地方。", "g": 2, "cz": [["爸爸", 0], ["每天早上", 7], ["上班的地方", 6]]},
+   {"t": "Safety rules help keep everyone safe in a busy workplace with big machines.", "zh": "安全规则能帮助大家在有大机器的忙碌工作场所保持安全。", "g": 3, "cz": [["安全规则", 0], ["大家", 4], ["大机器", 11], ["工作场所", 9]]}
+  ]
+ },
+ {
+  "word": "works",
+  "zh": "作品",
+  "syllables": ["works"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We saw famous works of art.", "zh": "我们看了著名的艺术作品。", "g": 1, "cz": [["我们", 0], ["著名的", 2], ["艺术作品", 3]]},
+   {"t": "This artist's works are shown in many cities.", "zh": "这位艺术家的作品在许多城市展出。", "g": 2, "cz": [["艺术家", 1], ["作品", 2], ["城市", 7]]},
+   {"t": "The old writer spent ten years writing his best works for young readers.", "zh": "这位老作家花了十年为年轻读者写他最好的作品。", "g": 3, "cz": [["老作家", 2], ["十年", 4], ["年轻读者", 11], ["作品", 9]]}
+  ]
+ },
+ {
+  "word": "worldwide",
+  "zh": "全世界的",
+  "syllables": ["world", "wide"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Air pollution is a worldwide problem.", "zh": "空气污染是一个全世界的问题。", "g": 1, "cz": [["空气污染", 0], ["全世界的问题", 4]]},
+   {"t": "The kids' game became popular worldwide in one year.", "zh": "这个儿童游戏在一年内风靡全世界。", "g": 2, "cz": [["儿童游戏", 2], ["一年内", 7], ["风靡全世界", 5]]},
+   {"t": "The little girl's drawing won a worldwide art contest for children last month.", "zh": "上个月，小女孩的画赢得了全世界范围的儿童绘画比赛。", "g": 3, "cz": [["上个月", 11], ["小女孩的画", 2], ["全世界范围的", 6], ["儿童绘画比赛", 9]]}
+  ]
+ },
+ {
+  "word": "worm",
+  "zh": "虫子",
+  "syllables": ["worm"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The bird eats a worm.", "zh": "鸟吃了一条虫子。", "g": 1, "cz": [["鸟", 1], ["虫子", 4]]},
+   {"t": "A little worm lives under the big stone.", "zh": "一条小虫子住在大石头下面。", "g": 2, "cz": [["一条小虫子", 0], ["住在", 2], ["大石头", 5]]},
+   {"t": "Worms make the soil healthy, so farmers like to see them in the field.", "zh": "虫子能让土壤变健康，所以农民喜欢在田里看到它们。", "g": 3, "cz": [["虫子", 0], ["土壤", 3], ["农民", 6], ["田里", 12]]}
+  ]
+ },
+ {
+  "word": "worn",
+  "zh": "破旧的",
+  "syllables": ["worn"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "These old shoes look worn.", "zh": "这些旧鞋看起来很破旧。", "g": 1, "cz": [["旧鞋", 1], ["破旧", 4]]},
+   {"t": "Dad threw away his worn gloves after winter.", "zh": "冬天过后，爸爸把破旧的手套扔了。", "g": 2, "cz": [["冬天过后", 7], ["爸爸", 0], ["破旧的", 4], ["手套", 5]]},
+   {"t": "The worn book with torn pages was Grandpa's favorite when he was young.", "zh": "这本破旧的书是爷爷小时候最喜欢的。", "g": 3, "cz": [["破旧的", 1], ["爷爷", 7], ["小时候", 10], ["最喜欢", 8]]}
+  ]
+ },
+ {
+  "word": "worried",
+  "zh": "担心的",
+  "syllables": ["wor", "ried"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Mom is worried about me.", "zh": "妈妈很担心我。", "g": 1, "cz": [["妈妈", 0], ["担心", 2]]},
+   {"t": "Tom was worried about his test this morning.", "zh": "汤姆今天早上很担心他的考试。", "g": 2, "cz": [["汤姆", 0], ["今天早上", 6], ["担心", 2], ["考试", 5]]},
+   {"t": "The worried mother called the doctor when her baby had a high fever.", "zh": "宝宝发高烧时，担心的妈妈给医生打了电话。", "g": 3, "cz": [["宝宝", 7], ["发高烧", 9], ["担心的妈妈", 1], ["打了电话", 3]]}
+  ]
+ },
+ {
+  "word": "worse",
+  "zh": "更糟的",
+  "syllables": ["worse"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The weather gets worse today.", "zh": "今天天气变得更糟了。", "g": 1, "cz": [["今天", 4], ["天气", 1], ["更糟", 3]]},
+   {"t": "His cold got worse, so he stayed in bed.", "zh": "他的感冒变得更严重，只好待在床上。", "g": 2, "cz": [["感冒", 1], ["更严重", 3], ["待在床上", 6]]},
+   {"t": "The team played much worse in the second half and lost the game.", "zh": "这支球队下半场踢得更差，最后输了比赛。", "g": 3, "cz": [["球队", 1], ["下半场", 7], ["更差", 4], ["输了比赛", 10]]}
+  ]
+ },
+ {
+  "word": "worst",
+  "zh": "最糟的",
+  "syllables": ["worst"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "That was my worst day.", "zh": "那是我最糟的一天。", "g": 1, "cz": [["最糟的一天", 3]]},
+   {"t": "Sunday was the worst day of my holiday.", "zh": "星期日是我假期里最糟的一天。", "g": 2, "cz": [["星期日", 0], ["假期", 6], ["最糟的一天", 3]]},
+   {"t": "The worst storm in ten years hit the small town last winter night.", "zh": "去年冬天夜里，十年里最糟的风暴袭击了小镇。", "g": 3, "cz": [["去年冬天夜里", 10], ["十年", 4], ["最糟的", 1], ["风暴", 2], ["袭击了小镇", 6]]}
+  ]
+ },
+ {
+  "word": "worthless",
+  "zh": "没用的",
+  "syllables": ["worth", "less"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This broken toy is worthless.", "zh": "这个坏玩具没用了。", "g": 1, "cz": [["坏玩具", 2], ["没用了", 4]]},
+   {"t": "The broken watch was worthless, but Dad kept it.", "zh": "这块坏表不值钱，但爸爸还是留着它。", "g": 2, "cz": [["坏表", 1], ["不值钱", 4], ["爸爸", 6], ["留着", 7]]},
+   {"t": "Grandpa said the old paper money became worthless after the war ended.", "zh": "爷爷说战后那些旧纸币变得一文不值。", "g": 3, "cz": [["爷爷", 0], ["战后", 9], ["旧纸币", 4], ["一文不值", 7]]}
+  ]
+ },
+ {
+  "word": "worthwhile",
+  "zh": "值得做的",
+  "syllables": ["worth", "while"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Reading is a worthwhile hobby.", "zh": "阅读是值得做的爱好。", "g": 1, "cz": [["阅读", 0], ["值得做的", 3], ["爱好", 4]]},
+   {"t": "Helping old people is worthwhile for young kids.", "zh": "对小孩子来说，帮助老人是值得做的。", "g": 2, "cz": [["小孩子", 6], ["帮助老人", 0], ["值得做的", 4]]},
+   {"t": "Planting a tree every spring is worthwhile because it makes our city greener.", "zh": "每年春天种一棵树是值得的，因为它让城市更绿。", "g": 3, "cz": [["每年春天", 3], ["种一棵树", 2], ["值得的", 6], ["城市更绿", 10]]}
+  ]
+ },
+ {
+  "word": "worthy",
+  "zh": "值得的",
+  "syllables": ["wor", "thy"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The hero is worthy of praise.", "zh": "这位英雄值得赞扬。", "g": 1, "cz": [["英雄", 1], ["值得赞扬", 3]]},
+   {"t": "The old library is worthy of our help.", "zh": "这座老图书馆值得我们帮助。", "g": 2, "cz": [["老图书馆", 2], ["值得", 4], ["我们", 6], ["帮助", 7]]},
+   {"t": "A winner worthy of the gold medal trains hard every single day for years.", "zh": "配得上金牌的优胜者要长年每天刻苦训练。", "g": 3, "cz": [["配得上金牌的", 2], ["优胜者", 1], ["每天刻苦训练", 8]]}
+  ]
+ },
+ {
+  "word": "wounded",
+  "zh": "受伤的",
+  "syllables": ["wound", "ed"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The man helped a wounded bird.", "zh": "那个男人救了一只受伤的鸟。", "g": 1, "cz": [["男人", 1], ["受伤的", 4], ["鸟", 5]]},
+   {"t": "The kind girl took a wounded puppy home yesterday.", "zh": "善良的女孩昨天把受伤的小狗带回了家。", "g": 2, "cz": [["善良的女孩", 0], ["昨天", 8], ["受伤的小狗", 5], ["带回了家", 3]]},
+   {"t": "The zoo doctor stayed all night with the wounded panda and saved it.", "zh": "动物园医生整夜守着受伤的熊猫，最后救活了它。", "g": 3, "cz": [["动物园医生", 0], ["整夜", 3], ["受伤的熊猫", 8], ["救活", 11]]}
+  ]
+ },
+ {
+  "word": "wrestle",
+  "zh": "摔跤",
+  "syllables": ["wres", "tle"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The boys wrestle on the grass.", "zh": "男孩们在草地上摔跤。", "g": 1, "cz": [["男孩们", 0], ["草地", 4], ["摔跤", 2]]},
+   {"t": "My cousin likes to wrestle with our big dog.", "zh": "我表哥喜欢和我们家的大狗摔跤玩。", "g": 2, "cz": [["表哥", 1], ["大狗", 7], ["摔跤", 4]]},
+   {"t": "At the sports festival, my uncle will wrestle with the strongest man in town.", "zh": "在运动会上，我叔叔将和镇上最强壮的人摔跤。", "g": 3, "cz": [["运动会", 2], ["叔叔", 5], ["最强壮", 10], ["摔跤", 7]]}
+  ]
+ },
+ {
+  "word": "wrinkle",
+  "zh": "皱纹",
+  "syllables": ["wrin", "kle"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandma has wrinkles on her face.", "zh": "奶奶脸上有皱纹。", "g": 1, "cz": [["奶奶", 0], ["脸上", 4], ["皱纹", 2]]},
+   {"t": "Dad has wrinkles around his eyes when he smiles.", "zh": "爸爸笑的时候眼睛周围有皱纹。", "g": 2, "cz": [["爸爸", 0], ["笑", 7], ["眼睛", 5], ["皱纹", 2]]},
+   {"t": "Wrinkles appear on people's faces as they grow older, just like lines on paper.", "zh": "人变老时脸上会出现皱纹，就像纸上的折痕。", "g": 3, "cz": [["人变老", 6], ["皱纹", 0], ["折痕", 11]]}
+  ]
+ },
+ {
+  "word": "wrist",
+  "zh": "手腕",
+  "syllables": ["wrist"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My left wrist hurts.", "zh": "我的左手腕疼。", "g": 1, "cz": [["左手腕", 2], ["疼", 3]]},
+   {"t": "She wears a red watch on her wrist.", "zh": "她手腕上戴着一块红色的手表。", "g": 2, "cz": [["手腕", 7], ["红色的", 3], ["手表", 4]]},
+   {"t": "Tom hurt his wrist when he fell off his bike near the park gate.", "zh": "汤姆在公园门口从自行车上摔下来，伤了手腕。", "g": 3, "cz": [["汤姆", 0], ["公园门口", 11], ["摔下来", 6], ["手腕", 3]]}
+  ]
+ },
+ {
+  "word": "writing",
+  "zh": "写作",
+  "syllables": ["wri", "ting"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My writing is getting better.", "zh": "我的写作进步了。", "g": 1, "cz": [["写作", 1], ["进步了", 4]]},
+   {"t": "Lucy won a prize for her writing this year.", "zh": "露西今年写作得奖了。", "g": 2, "cz": [["露西", 0], ["写作", 6], ["得奖", 2]]},
+   {"t": "Good writing takes time, so the young writer rewrites her stories again and again.", "zh": "好的写作需要时间，所以小作家一遍遍修改她的故事。", "g": 3, "cz": [["好的写作", 1], ["时间", 3], ["小作家", 7], ["一遍遍修改", 8]]}
+  ]
+ },
+ {
+  "word": "yawn",
+  "zh": "打哈欠",
+  "syllables": ["yawn"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "I yawn when I feel sleepy.", "zh": "我困的时候会打哈欠。", "g": 1, "cz": [["我", 0], ["困", 5], ["打哈欠", 1]]},
+   {"t": "Grandpa yawns and says it is bedtime.", "zh": "爷爷打着哈欠说该睡觉了。", "g": 2, "cz": [["爷爷", 0], ["打着哈欠", 1], ["该睡觉了", 5]]},
+   {"t": "The cat stretched, gave a big yawn, and went back to sleep.", "zh": "猫伸了伸懒腰，打了个大哈欠，又接着睡了。", "g": 3, "cz": [["猫", 1], ["伸了伸懒腰", 2], ["大哈欠", 6], ["接着睡了", 9]]}
+  ]
+ },
+ {
+  "word": "yell",
+  "zh": "大喊",
+  "syllables": ["yell"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Don't yell in the library.", "zh": "不要在图书馆大喊。", "g": 1, "cz": [["不要", 0], ["图书馆", 4], ["大喊", 1]]},
+   {"t": "Fans yell loudly when their team scores.", "zh": "他们的球队进球时，球迷们大喊。", "g": 2, "cz": [["球队", 5], ["球迷们", 0], ["大喊", 1]]},
+   {"t": "Mom asked him not to yell at his little sister even when angry.", "zh": "妈妈叫他即使生气也不要对妹妹大喊。", "g": 3, "cz": [["妈妈", 0], ["生气", 10], ["妹妹", 8], ["大喊", 5]]}
+  ]
+ },
+ {
+  "word": "yoghurt",
+  "zh": "酸奶",
+  "syllables": ["yogh", "urt"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I eat yoghurt for breakfast.", "zh": "我早餐吃酸奶。", "g": 1, "cz": [["早餐", 4], ["酸奶", 2]]},
+   {"t": "Mom mixes fresh fruit into my yoghurt every morning.", "zh": "妈妈每天早上把新鲜水果拌进我的酸奶里。", "g": 2, "cz": [["妈妈", 0], ["新鲜水果", 2], ["拌进", 4], ["酸奶", 6]]},
+   {"t": "The shop near our school sells cold yoghurt with honey in summer.", "zh": "夏天学校附近的小店卖加蜂蜜的冰酸奶。", "g": 3, "cz": [["夏天", 11], ["学校附近", 2], ["小店", 1], ["冰酸奶", 7]]}
+  ]
+ },
+ {
+  "word": "youth",
+  "zh": "青年",
+  "syllables": ["youth"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The club welcomes every youth.", "zh": "俱乐部欢迎每一位青年。", "g": 1, "cz": [["俱乐部", 1], ["欢迎", 2], ["青年", 4]]},
+   {"t": "The town's youth love playing basketball after school.", "zh": "镇上的青年喜欢放学后打篮球。", "g": 2, "cz": [["镇上的", 1], ["青年", 2], ["放学后", 6], ["篮球", 5]]},
+   {"t": "In his youth, Grandpa swam in the river every summer with his friends.", "zh": "爷爷年轻时每年夏天都和朋友们在河里游泳。", "g": 3, "cz": [["爷爷", 3], ["年轻时", 2], ["夏天", 9], ["游泳", 4]]}
+  ]
+ }
+]

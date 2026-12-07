@@ -1,0 +1,327 @@
+[
+ {
+  "word": "mexico",
+  "zh": "墨西哥",
+  "syllables": ["me", "xi", "co"],
+  "tones": [2, 3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Mexico is a big country.", "zh": "墨西哥是个大国。", "g": 1, "cz": [["墨西哥", 0], ["大国", 4]]},
+   {"t": "My uncle flew to Mexico City last spring.", "zh": "去年春天，我叔叔飞去了墨西哥城。", "g": 2, "cz": [["去年春天", 7], ["我叔叔", 1], ["飞去了", 2], ["墨西哥城", 4]]},
+   {"t": "Mexico is famous for its spicy food, bright colours and old pyramids.", "zh": "墨西哥以辣味食物、鲜艳的色彩和古老的金字塔闻名。", "g": 3, "cz": [["墨西哥", 0], ["以辣味食物", 6], ["鲜艳的色彩", 8], ["古老的金字塔", 11], ["闻名", 2]]}
+  ]
+ },
+ {
+  "word": "microcomputer",
+  "zh": "微型电脑",
+  "syllables": ["mi", "cro", "com", "pu", "ter"],
+  "tones": [1, 3, 5, 3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This old microcomputer still works.", "zh": "这台旧微型电脑还能用。", "g": 1, "cz": [["这台旧", 0], ["微型电脑", 2], ["还能用", 4]]},
+   {"t": "Grandpa kept his first microcomputer in the study.", "zh": "爷爷把他的第一台微型电脑保存在书房里。", "g": 2, "cz": [["爷爷", 0], ["把他的第一台", 2], ["微型电脑", 4], ["保存在书房里", 7]]},
+   {"t": "Thirty years ago, a microcomputer was very expensive, so few families had one.", "zh": "三十年前，微型电脑非常贵，所以很少有家庭拥有一台。", "g": 3, "cz": [["三十年前", 0], ["微型电脑", 4], ["非常贵", 7], ["很少有家庭", 10], ["拥有一台", 11]]}
+  ]
+ },
+ {
+  "word": "microscope",
+  "zh": "显微镜",
+  "syllables": ["mi", "cro", "scope"],
+  "tones": [1, 3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "See the leaf under the microscope.", "zh": "看看显微镜下的叶子。", "g": 1, "cz": [["看看", 0], ["显微镜下的", 5], ["叶子", 2]]},
+   {"t": "We use a microscope to see tiny things.", "zh": "我们用显微镜看微小的东西。", "g": 2, "cz": [["我们", 0], ["用显微镜", 3], ["看", 5], ["微小的东西", 6]]},
+   {"t": "In science class, we looked at onion skin through a microscope and drew it.", "zh": "科学课上，我们用显微镜观察洋葱表皮并把它画下来。", "g": 3, "cz": [["科学课上", 0], ["我们", 3], ["用显微镜", 10], ["观察洋葱表皮", 4], ["画下来", 12]]}
+  ]
+ },
+ {
+  "word": "microwave",
+  "zh": "微波炉",
+  "syllables": ["mi", "cro", "wave"],
+  "tones": [1, 3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Mum heats milk in the microwave.", "zh": "妈妈用微波炉热牛奶。", "g": 1, "cz": [["妈妈", 0], ["用微波炉", 5], ["热", 1], ["牛奶", 2]]},
+   {"t": "The microwave beeps when your food is ready.", "zh": "食物热好时，微波炉会响。", "g": 2, "cz": [["食物", 5], ["热好时", 7], ["微波炉", 1], ["会响", 2]]},
+   {"t": "Never put metal into a microwave, because it can make dangerous sparks.", "zh": "千万不要把金属放进微波炉，因为它会产生危险的火花。", "g": 3, "cz": [["千万不要把金属", 2], ["放进微波炉", 5], ["因为它会产生", 9], ["危险的火花", 11]]}
+  ]
+ },
+ {
+  "word": "midday",
+  "zh": "中午",
+  "syllables": ["mid", "day"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We eat lunch at midday.", "zh": "我们在中午吃午饭。", "g": 1, "cz": [["我们", 0], ["在中午", 4], ["吃午饭", 1]]},
+   {"t": "The sun is very hot at midday in summer.", "zh": "夏天中午的太阳非常热。", "g": 2, "cz": [["夏天", 8], ["中午的", 6], ["太阳", 1], ["非常热", 4]]},
+   {"t": "The farmers rest under a big tree at midday because it is too hot.", "zh": "因为天气太热，农民们中午在一棵大树下休息。", "g": 3, "cz": [["因为天气太热", 13], ["农民们", 1], ["中午", 8], ["在一棵大树下休息", 3]]}
+  ]
+ },
+ {
+  "word": "midnight",
+  "zh": "午夜",
+  "syllables": ["mid", "night"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The party ends at midnight.", "zh": "派对在午夜结束。", "g": 1, "cz": [["派对", 1], ["在午夜", 4], ["结束", 2]]},
+   {"t": "Cinderella must leave the palace before midnight.", "zh": "灰姑娘必须在午夜前离开宫殿。", "g": 2, "cz": [["灰姑娘", 0], ["必须在", 1], ["午夜前", 6], ["离开宫殿", 2]]},
+   {"t": "On New Year's Eve, we cheer loudly when the clock strikes midnight at home.", "zh": "新年前夜，我们在家大声欢呼，因为午夜到了。", "g": 3, "cz": [["新年前夜", 3], ["我们", 4], ["在家", 13], ["大声欢呼", 5], ["因为午夜到了", 11]]}
+  ]
+ },
+ {
+  "word": "mild",
+  "zh": "温和的",
+  "syllables": ["mild"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The winter here is mild.", "zh": "这里的冬天很温和。", "g": 1, "cz": [["这里的冬天", 1], ["很温和", 4]]},
+   {"t": "Grandma likes mild cheese, but I like spicy food.", "zh": "奶奶喜欢温和的奶酪，但我喜欢辣的食物。", "g": 2, "cz": [["奶奶", 0], ["喜欢", 1], ["温和的奶酪", 2], ["但我喜欢辣的食物", 8]]},
+   {"t": "The doctor said this mild cold will pass in a few days.", "zh": "医生说这次轻微的感冒几天后就会好。", "g": 3, "cz": [["医生说", 2], ["这次轻微的感冒", 4], ["几天后就会好", 11]]}
+  ]
+ },
+ {
+  "word": "millionaire",
+  "zh": "百万富翁",
+  "syllables": ["mil", "lion", "aire"],
+  "tones": [1, 3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The millionaire lives in a castle.", "zh": "那位百万富翁住在一座城堡里。", "g": 1, "cz": [["那位", 0], ["百万富翁", 1], ["住在一座城堡里", 5]]},
+   {"t": "The kind millionaire built a school for our town.", "zh": "那位善良的百万富翁为我们镇建了一所学校。", "g": 2, "cz": [["那位善良的", 1], ["百万富翁", 2], ["为我们镇建了一所学校", 8]]},
+   {"t": "In the story, the poor boy works hard and becomes a millionaire at last.", "zh": "故事里，穷孩子努力工作，最后成了百万富翁。", "g": 3, "cz": [["故事里", 0], ["穷孩子", 4], ["努力工作", 7], ["最后成了百万富翁", 11]]}
+  ]
+ },
+ {
+  "word": "minibus",
+  "zh": "小巴",
+  "syllables": ["mi", "ni", "bus"],
+  "tones": [1, 3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our minibus carries twelve people.", "zh": "我们的小巴能载十二个人。", "g": 1, "cz": [["我们的", 0], ["小巴", 1], ["能载十二个人", 4]]},
+   {"t": "The school minibus takes us to the pool.", "zh": "学校的小巴带我们去游泳馆。", "g": 2, "cz": [["学校的", 1], ["小巴", 2], ["带我们去", 3], ["游泳馆", 7]]},
+   {"t": "The little minibus stops at every village, so grandma can visit her friends.", "zh": "那辆小巴每个村都停，所以奶奶能去看望朋友。", "g": 3, "cz": [["那辆", 1], ["小巴", 2], ["每个村都停", 5], ["所以奶奶能去看望朋友", 8]]}
+  ]
+ },
+ {
+  "word": "minimum",
+  "zh": "最小的",
+  "syllables": ["mi", "ni", "mum"],
+  "tones": [1, 3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Two hours is the minimum.", "zh": "两小时是最低限度。", "g": 1, "cz": [["两小时", 0], ["是最低限度", 4]]},
+   {"t": "You must be twelve years old at the minimum.", "zh": "你必须至少满十二岁。", "g": 2, "cz": [["你必须", 0], ["至少满", 8], ["十二岁", 3]]},
+   {"t": "The sign says the minimum height for this ride is one metre and two.", "zh": "牌子上写着，这个游乐设施要求的最低身高是一米二。", "g": 3, "cz": [["牌子上写着", 2], ["这个游乐设施要求的", 8], ["最低身高", 4], ["是一米二", 10]]}
+  ]
+ },
+ {
+  "word": "miniskirt",
+  "zh": "迷你裙",
+  "syllables": ["mi", "ni", "skirt"],
+  "tones": [1, 3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "She wore a red miniskirt.", "zh": "她穿了一条红迷你裙。", "g": 1, "cz": [["她", 0], ["穿了", 1], ["一条红迷你裙", 4]]},
+   {"t": "The fashion show starts with a shiny miniskirt.", "zh": "时装秀以一条闪亮的迷你裙开场。", "g": 2, "cz": [["时装秀", 2], ["以一条闪亮的迷你裙开场", 7]]},
+   {"t": "In the sixties, many young girls loved the miniskirt because it looked fun.", "zh": "六十年代，许多年轻姑娘喜欢迷你裙，因为它看起来很有趣。", "g": 3, "cz": [["六十年代", 0], ["许多年轻姑娘", 4], ["喜欢迷你裙", 8], ["因为它看起来很有趣", 9]]}
+  ]
+ },
+ {
+  "word": "minister",
+  "zh": "部长",
+  "syllables": ["mi", "nis", "ter"],
+  "tones": [1, 3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The minister visits our school today.", "zh": "部长今天来参观我们学校。", "g": 1, "cz": [["部长", 1], ["今天来参观我们学校", 2]]},
+   {"t": "The education minister opened the new library on Monday.", "zh": "教育部长周一为新图书馆揭幕。", "g": 2, "cz": [["教育", 1], ["部长", 2], ["周一", 8], ["为新图书馆揭幕", 6]]},
+   {"t": "The prime minister thanked all the doctors and nurses in a speech last night.", "zh": "昨晚，总理在讲话中感谢了所有医生和护士。", "g": 3, "cz": [["昨晚", 13], ["总理", 2], ["在讲话中", 11], ["感谢了", 3], ["所有医生和护士", 6]]}
+  ]
+ },
+ {
+  "word": "ministry",
+  "zh": "（政府的）部",
+  "syllables": ["mi", "nis", "try"],
+  "tones": [1, 3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The Ministry of Education wrote back.", "zh": "教育部写了回信。", "g": 1, "cz": [["教育部", 1], ["写了回信", 4]]},
+   {"t": "My aunt works for the Ministry of Health.", "zh": "我姑姑在卫生部工作。", "g": 2, "cz": [["我姑姑", 0], ["在卫生部工作", 5]]},
+   {"t": "The Ministry of Transport plans new bike lanes so children can ride safely.", "zh": "交通部规划新的自行车道，让孩子们能安全骑行。", "g": 3, "cz": [["交通部", 1], ["规划", 4], ["新的自行车道", 6], ["让孩子们能安全骑行", 10]]}
+  ]
+ },
+ {
+  "word": "minority",
+  "zh": "少数",
+  "syllables": ["mi", "nor", "i", "ty"],
+  "tones": [1, 3, 3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Only a small minority chose red.", "zh": "只有少数人选了红色。", "g": 1, "cz": [["只有", 0], ["少数人", 3], ["选了红色", 5]]},
+   {"t": "A small minority of the class walks to school.", "zh": "班里只有少数同学走路上学。", "g": 2, "cz": [["班里", 5], ["只有少数同学", 2], ["走路上学", 8]]},
+   {"t": "In our town, most people eat rice, but a small minority prefers noodles.", "zh": "我们镇上大多数人吃米饭，只有少数人爱吃面条。", "g": 3, "cz": [["我们镇上", 0], ["大多数人吃米饭", 4], ["只有少数人爱吃面条", 10]]}
+  ]
+ },
+ {
+  "word": "minus",
+  "zh": "减去",
+  "syllables": ["mi", "nus"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "prep",
+  "sents": [
+   {"t": "Six minus two equals four.", "zh": "六减去二等于四。", "g": 1, "cz": [["六", 0], ["减去", 1], ["二", 2], ["等于四", 4]]},
+   {"t": "Ten minus three is seven on the board.", "zh": "黑板上的十减去三等于七。", "g": 2, "cz": [["黑板上", 7], ["十减去", 1], ["三等于七", 4]]},
+   {"t": "In the maths game, you win a point for each minus sum you finish.", "zh": "数学游戏里，每做完一道减法题就得一分。", "g": 3, "cz": [["数学游戏里", 0], ["每做完一道", 9], ["减法题", 10], ["就得一分", 5]]}
+  ]
+ },
+ {
+  "word": "missile",
+  "zh": "导弹",
+  "syllables": ["mis", "sile"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The museum shows an old missile.", "zh": "博物馆展出了一枚旧导弹。", "g": 1, "cz": [["博物馆", 1], ["展出了一枚旧导弹", 5]]},
+   {"t": "That rocket looks like a missile but carries satellites.", "zh": "那枚火箭看起来像导弹，但运载的是卫星。", "g": 2, "cz": [["那枚火箭", 1], ["看起来像", 3], ["导弹", 5], ["但运载的是卫星", 7]]},
+   {"t": "The science centre keeps a real missile outside for everyone to see.", "zh": "科学中心在室外展示了一枚真导弹，供大家参观。", "g": 3, "cz": [["科学中心", 1], ["在室外展示了", 7], ["一枚真导弹", 6], ["供大家参观", 9]]}
+  ]
+ },
+ {
+  "word": "mist",
+  "zh": "薄雾",
+  "syllables": ["mist"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Mist covers the green hills.", "zh": "薄雾覆盖着青山。", "g": 1, "cz": [["薄雾", 0], ["覆盖着青山", 4]]},
+   {"t": "Thin mist floats over the lake at dawn.", "zh": "清晨，薄薄的雾浮在湖面上。", "g": 2, "cz": [["清晨", 7], ["薄薄的雾", 1], ["浮在湖面上", 5]]},
+   {"t": "Thick mist hid the mountain path, so dad held my hand all the way.", "zh": "浓雾遮住了山路，爸爸一路牵着我的手。", "g": 3, "cz": [["浓雾", 1], ["遮住了山路", 4], ["爸爸一路牵着我的手", 10]]}
+  ]
+ },
+ {
+  "word": "mistaken",
+  "zh": "错误的",
+  "syllables": ["mis", "ta", "ken"],
+  "tones": [1, 3, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I was mistaken about the date.", "zh": "我把日期记错了。", "g": 1, "cz": [["我", 0], ["把日期记错了", 2]]},
+   {"t": "You are mistaken if you think cats hate water.", "zh": "如果你以为猫讨厌水，那就错了。", "g": 2, "cz": [["如果你以为猫讨厌水", 6], ["那就错了", 2]]},
+   {"t": "Ben was mistaken about penguins, so his teacher showed him a big picture book.", "zh": "本对企鹅理解错了，所以老师给他看了一本大图画书。", "g": 3, "cz": [["本", 0], ["对企鹅理解错了", 2], ["所以老师给他看了一本大图画书", 7]]}
+  ]
+ },
+ {
+  "word": "misunderstand",
+  "zh": "误解",
+  "syllables": ["mis", "un", "der", "stand"],
+  "tones": [1, 3, 5, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Please don't misunderstand my words.", "zh": "请不要误解我的话。", "g": 1, "cz": [["请不要误解", 2], ["我的话", 3]]},
+   {"t": "Grown-ups sometimes misunderstand the drawings of children.", "zh": "大人有时会误解孩子们的画。", "g": 2, "cz": [["大人", 0], ["有时会", 1], ["误解孩子们的画", 2]]},
+   {"t": "If you misunderstand a game rule, just ask the teacher and start again.", "zh": "如果你误解了游戏规则，问一下老师，重新开始就好。", "g": 3, "cz": [["如果你误解了游戏规则", 2], ["问一下老师", 7], ["重新开始就好", 11]]}
+  ]
+ },
+ {
+  "word": "mixture",
+  "zh": "混合物",
+  "syllables": ["mix", "ture"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This mixture smells like oranges.", "zh": "这混合物闻起来像橙子。", "g": 1, "cz": [["这混合物", 1], ["闻起来像橙子", 4]]},
+   {"t": "Stir the mixture with a big wooden spoon.", "zh": "用一把大木勺搅拌混合物。", "g": 2, "cz": [["用一把大木勺", 6], ["搅拌混合物", 2]]},
+   {"t": "In art class, we made a grey mixture from black paint and white paint.", "zh": "美术课上，我们用黑颜料和白颜料调出了灰色混合物。", "g": 3, "cz": [["美术课上", 1], ["我们", 3], ["用黑颜料和白颜料", 10], ["调出了灰色混合物", 7]]}
+  ]
+ },
+ {
+  "word": "mm",
+  "zh": "嗯",
+  "syllables": ["mm"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "int",
+  "sents": [
+   {"t": "Mm, this soup smells great.", "zh": "嗯，这汤闻起来真香。", "g": 1, "cz": [["嗯", 0], ["这汤", 2], ["闻起来真香", 3]]},
+   {"t": "Mm, your apple pie tastes sweet and warm.", "zh": "嗯，你的苹果派尝起来又甜又暖。", "g": 2, "cz": [["嗯", 0], ["你的苹果派", 2], ["尝起来", 4], ["又甜又暖", 5]]},
+   {"t": "Mm, the kitchen smells wonderful today, because grandma is cooking dinner for us.", "zh": "嗯，今天厨房里闻起来太香了，因为奶奶在给我们做晚饭。", "g": 3, "cz": [["嗯", 0], ["今天厨房里闻起来太香了", 2], ["因为奶奶在给我们做晚饭", 7]]}
+  ]
+ },
+ {
+  "word": "mobile",
+  "zh": "可移动的",
+  "syllables": ["mo", "bile"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Dad's mobile phone is new.", "zh": "爸爸的手机是新的。", "g": 1, "cz": [["爸爸的手机", 1], ["是新的", 4]]},
+   {"t": "Please put your mobile phone away before class.", "zh": "上课前请把手机收起来。", "g": 2, "cz": [["上课前请把手机收起来", 3]]},
+   {"t": "The town's mobile library is a big van full of books visiting every street.", "zh": "镇上的流动图书馆是一辆装满书的大车，开遍每条街。", "g": 3, "cz": [["镇上的流动图书馆", 2], ["是一辆装满书的大车", 7], ["开遍每条街", 12]]}
+  ]
+ },
+ {
+  "word": "modem",
+  "zh": "调制解调器",
+  "syllables": ["mo", "dem"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our modem light keeps blinking.", "zh": "调制解调器的灯一直闪。", "g": 1, "cz": [["调制解调器的灯", 1], ["一直闪", 4]]},
+   {"t": "Restart the modem when the internet stops working.", "zh": "断网时，重启调制解调器。", "g": 2, "cz": [["断网时", 5], ["重启调制解调器", 2]]},
+   {"t": "The little modem in the corner connects all our computers to the internet.", "zh": "角落里的小调制解调器把我们所有的电脑连到网上。", "g": 3, "cz": [["角落里的小调制解调器", 2], ["把我们所有的电脑", 9], ["连到网上", 12]]}
+  ]
+ },
+ {
+  "word": "modest",
+  "zh": "谦虚的",
+  "syllables": ["mod", "est"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The winner is very modest.", "zh": "获胜者非常谦虚。", "g": 1, "cz": [["获胜者", 1], ["非常谦虚", 4]]},
+   {"t": "Though she draws well, Amy stays modest about it.", "zh": "虽然艾米画得好，她却很谦虚。", "g": 2, "cz": [["虽然艾米画得好", 2], ["她却很谦虚", 6]]},
+   {"t": "Grandpa is a modest man who never talks about his gold medal.", "zh": "爷爷是个谦虚的人，从不谈起他的金牌。", "g": 3, "cz": [["爷爷是个谦虚的人", 3], ["从不谈起他的金牌", 9]]}
+  ]
+ },
+ {
+  "word": "monument",
+  "zh": "纪念碑",
+  "syllables": ["mon", "u", "ment"],
+  "tones": [1, 3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We took photos at the monument.", "zh": "我们在纪念碑前拍了照。", "g": 1, "cz": [["我们", 0], ["在纪念碑前拍了照", 5]]},
+   {"t": "An old stone monument stands in the town square.", "zh": "一座古老的石纪念碑矗立在镇广场上。", "g": 2, "cz": [["一座古老的石纪念碑", 3], ["矗立在镇广场上", 5]]},
+   {"t": "Every spring, people put fresh flowers around the monument to remember the brave soldiers.", "zh": "每年春天，人们在纪念碑周围放上鲜花，缅怀英勇的战士。", "g": 3, "cz": [["每年春天", 0], ["人们", 2], ["在纪念碑周围放上鲜花", 8], ["缅怀英勇的战士", 12]]}
+  ]
+ }
+]

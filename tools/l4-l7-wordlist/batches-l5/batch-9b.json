@@ -1,0 +1,2077 @@
+[
+ {
+  "word": "correction",
+  "zh": "改正",
+  "syllables": [
+   "cor",
+   "rec",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The correction is small.",
+    "zh": "这个改正很小。",
+    "g": 1,
+    "cz": [
+     [
+      "改正",
+      1
+     ],
+     [
+      "很小",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher made a correction on my homework.",
+    "zh": "老师在我的作业上做了一处改正。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "作业",
+      7
+     ],
+     [
+      "改正",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My teacher wrote a correction next to every wrong word in my test.",
+    "zh": "老师在我的试卷上每个写错的单词旁边都写了改正。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "试卷",
+      12
+     ],
+     [
+      "写错的单词",
+      8
+     ],
+     [
+      "改正",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "correspond",
+  "zh": "通信",
+  "syllables": [
+   "cor",
+   "re",
+   "spond"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We correspond by email.",
+    "zh": "我们用电子邮件通信。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "电子邮件",
+      3
+     ],
+     [
+      "通信",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "My pen friend and I correspond every month.",
+    "zh": "我和笔友每个月通信一次。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      4
+     ],
+     [
+      "笔友",
+      1
+     ],
+     [
+      "每个月",
+      6
+     ],
+     [
+      "通信",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My cousin in America and I correspond by email every single week.",
+    "zh": "我和在美国的表哥每周都通过电子邮件通信。",
+    "g": 3,
+    "cz": [
+     [
+      "我",
+      5
+     ],
+     [
+      "在美国的表哥",
+      1
+     ],
+     [
+      "每周",
+      9
+     ],
+     [
+      "电子邮件",
+      8
+     ],
+     [
+      "通信",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "corrupt",
+  "zh": "腐败的",
+  "syllables": [
+   "cor",
+   "rupt"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The corrupt man took money.",
+    "zh": "这个腐败的人收了钱。",
+    "g": 1,
+    "cz": [
+     [
+      "腐败的",
+      1
+     ],
+     [
+      "人",
+      2
+     ],
+     [
+      "收了钱",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The film shows a corrupt official in a town.",
+    "zh": "这部电影讲一个镇上的腐败官员。",
+    "g": 2,
+    "cz": [
+     [
+      "电影",
+      1
+     ],
+     [
+      "镇上",
+      8
+     ],
+     [
+      "腐败官员",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "People were angry because the corrupt leader used the town's money for himself.",
+    "zh": "人们很生气，因为这个腐败的领导把镇里的钱留给了自己。",
+    "g": 3,
+    "cz": [
+     [
+      "人们",
+      0
+     ],
+     [
+      "很生气",
+      1
+     ],
+     [
+      "腐败的",
+      5
+     ],
+     [
+      "领导",
+      6
+     ],
+     [
+      "镇里的钱",
+      9
+     ],
+     [
+      "自己",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cosy",
+  "zh": "舒适的",
+  "syllables": [
+   "co",
+   "sy"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My room is cosy.",
+    "zh": "我的房间很舒适。",
+    "g": 1,
+    "cz": [
+     [
+      "房间",
+      1
+     ],
+     [
+      "很舒适",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The small cabin was warm and cosy last night.",
+    "zh": "昨晚小木屋又暖和又舒适。",
+    "g": 2,
+    "cz": [
+     [
+      "昨晚",
+      7
+     ],
+     [
+      "小木屋",
+      1
+     ],
+     [
+      "舒适",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "We sat by the fire in the cosy little room and drank hot tea.",
+    "zh": "我们坐在舒适的小房间里，靠着火喝热茶。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "坐在",
+      1
+     ],
+     [
+      "舒适的",
+      7
+     ],
+     [
+      "小房间",
+      8
+     ],
+     [
+      "火",
+      4
+     ],
+     [
+      "热茶",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cottage",
+  "zh": "小屋",
+  "syllables": [
+   "cot",
+   "tage"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cottage is old.",
+    "zh": "这座小屋很旧。",
+    "g": 1,
+    "cz": [
+     [
+      "小屋",
+      1
+     ],
+     [
+      "很旧",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma lives in a cottage near the lake.",
+    "zh": "奶奶住在湖边的一座小屋里。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "湖边",
+      5
+     ],
+     [
+      "小屋",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Last summer we stayed in a small cottage by the sea for a week.",
+    "zh": "去年夏天我们在海边的一座小屋里住了一个星期。",
+    "g": 3,
+    "cz": [
+     [
+      "去年夏天",
+      0
+     ],
+     [
+      "我们",
+      2
+     ],
+     [
+      "海边",
+      10
+     ],
+     [
+      "小屋",
+      7
+     ],
+     [
+      "住了",
+      3
+     ],
+     [
+      "星期",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "counter",
+  "zh": "柜台",
+  "syllables": [
+   "coun",
+   "ter"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The counter is very long.",
+    "zh": "这个柜台很长。",
+    "g": 1,
+    "cz": [
+     [
+      "柜台",
+      1
+     ],
+     [
+      "很长",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please pay for the bread at the counter.",
+    "zh": "请到柜台付面包的钱。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "柜台",
+      7
+     ],
+     [
+      "付面包的钱",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The shop assistant put all my apples on the counter and counted them.",
+    "zh": "店员把我所有的苹果放在柜台上数了数。",
+    "g": 3,
+    "cz": [
+     [
+      "店员",
+      0
+     ],
+     [
+      "苹果",
+      6
+     ],
+     [
+      "柜台上",
+      9
+     ],
+     [
+      "数了数",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "courtyard",
+  "zh": "庭院",
+  "syllables": [
+   "court",
+   "yard"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We play in the courtyard.",
+    "zh": "我们在庭院里玩。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "庭院",
+      4
+     ],
+     [
+      "玩",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The old house has a big courtyard.",
+    "zh": "这座老房子有一个大庭院。",
+    "g": 2,
+    "cz": [
+     [
+      "老房子",
+      1
+     ],
+     [
+      "大庭院",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In the middle of the courtyard, Grandma grows vegetables every spring.",
+    "zh": "每年春天，奶奶都在庭院中间种蔬菜。",
+    "g": 3,
+    "cz": [
+     [
+      "每年春天",
+      9
+     ],
+     [
+      "奶奶",
+      6
+     ],
+     [
+      "庭院中间",
+      5
+     ],
+     [
+      "种蔬菜",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cowboy",
+  "zh": "牛仔",
+  "syllables": [
+   "cow",
+   "boy"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cowboy rides a horse.",
+    "zh": "这个牛仔骑一匹马。",
+    "g": 1,
+    "cz": [
+     [
+      "牛仔",
+      1
+     ],
+     [
+      "骑",
+      2
+     ],
+     [
+      "马",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The cowboy wears a big hat and boots.",
+    "zh": "牛仔戴着大帽子，穿着靴子。",
+    "g": 2,
+    "cz": [
+     [
+      "牛仔",
+      1
+     ],
+     [
+      "大帽子",
+      4
+     ],
+     [
+      "靴子",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In the film, a young cowboy rides across the wide green land.",
+    "zh": "电影里，一个年轻的牛仔骑马穿过宽阔的绿地。",
+    "g": 3,
+    "cz": [
+     [
+      "电影里",
+      2
+     ],
+     [
+      "年轻的",
+      4
+     ],
+     [
+      "牛仔",
+      5
+     ],
+     [
+      "骑马穿过",
+      6
+     ],
+     [
+      "宽阔的绿地",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "creature",
+  "zh": "生物",
+  "syllables": [
+   "crea",
+   "ture"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The panda is a lovely creature.",
+    "zh": "熊猫是一种可爱的生物。",
+    "g": 1,
+    "cz": [
+     [
+      "熊猫",
+      1
+     ],
+     [
+      "可爱的",
+      4
+     ],
+     [
+      "生物",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The sea has many strange creatures in it.",
+    "zh": "海里有许多奇怪的生物。",
+    "g": 2,
+    "cz": [
+     [
+      "海里",
+      1
+     ],
+     [
+      "许多",
+      3
+     ],
+     [
+      "奇怪的",
+      4
+     ],
+     [
+      "生物",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old book describes a strange creature that lives deep in the dark forest.",
+    "zh": "这本旧书描述了一种住在黑暗森林深处的奇怪生物。",
+    "g": 3,
+    "cz": [
+     [
+      "旧书",
+      1
+     ],
+     [
+      "描述",
+      3
+     ],
+     [
+      "住在",
+      8
+     ],
+     [
+      "黑暗森林深处",
+      9
+     ],
+     [
+      "奇怪生物",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crew",
+  "zh": "全体船员",
+  "syllables": [
+   "crew"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The ship has a crew.",
+    "zh": "这艘船有全体船员。",
+    "g": 1,
+    "cz": [
+     [
+      "船",
+      1
+     ],
+     [
+      "全体船员",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The ship's crew works hard every day.",
+    "zh": "船上的全体船员每天都努力工作。",
+    "g": 2,
+    "cz": [
+     [
+      "船上",
+      1
+     ],
+     [
+      "全体船员",
+      2
+     ],
+     [
+      "每天",
+      5
+     ],
+     [
+      "努力工作",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The captain thanked the crew for saving the little boat in the storm.",
+    "zh": "船长感谢全体船员在风暴中救了那条小船。",
+    "g": 3,
+    "cz": [
+     [
+      "船长",
+      1
+     ],
+     [
+      "感谢",
+      2
+     ],
+     [
+      "全体船员",
+      4
+     ],
+     [
+      "风暴",
+      12
+     ],
+     [
+      "救了",
+      6
+     ],
+     [
+      "小船",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "criminal",
+  "zh": "罪犯",
+  "syllables": [
+   "crim",
+   "i",
+   "nal"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The police caught the criminal.",
+    "zh": "警察抓住了罪犯。",
+    "g": 1,
+    "cz": [
+     [
+      "警察",
+      1
+     ],
+     [
+      "抓住了",
+      2
+     ],
+     [
+      "罪犯",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The criminal ran away from the old house.",
+    "zh": "罪犯从那座旧房子里逃走了。",
+    "g": 2,
+    "cz": [
+     [
+      "罪犯",
+      1
+     ],
+     [
+      "旧房子",
+      6
+     ],
+     [
+      "逃走了",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the clever criminal hides in an empty building near the river.",
+    "zh": "故事里，那个聪明的罪犯藏在河边的一座空楼里。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "聪明的",
+      4
+     ],
+     [
+      "罪犯",
+      5
+     ],
+     [
+      "藏在",
+      6
+     ],
+     [
+      "河边",
+      11
+     ],
+     [
+      "空楼",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "criterion",
+  "zh": "标准",
+  "syllables": [
+   "cri",
+   "te",
+   "ri",
+   "on"
+  ],
+  "tones": [
+   2,
+   2,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This criterion is very important.",
+    "zh": "这条标准很重要。",
+    "g": 1,
+    "cz": [
+     [
+      "标准",
+      1
+     ],
+     [
+      "很重要",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Honest work is our main criterion.",
+    "zh": "诚实做事是我们的主要标准。",
+    "g": 2,
+    "cz": [
+     [
+      "诚实做事",
+      0
+     ],
+     [
+      "主要标准",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The teacher explained the criterion for the best poster in our class contest.",
+    "zh": "老师解释了我们班级比赛中最优秀海报的评选标准。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "解释了",
+      2
+     ],
+     [
+      "班级比赛",
+      11
+     ],
+     [
+      "最优秀海报",
+      7
+     ],
+     [
+      "评选标准",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crossroads",
+  "zh": "十字路口",
+  "syllables": [
+   "cross",
+   "roads"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We stopped at the crossroads.",
+    "zh": "我们在十字路口停下了。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "十字路口",
+      4
+     ],
+     [
+      "停下了",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Turn left when you reach the busy crossroads.",
+    "zh": "到达繁忙的十字路口时向左转。",
+    "g": 2,
+    "cz": [
+     [
+      "繁忙的",
+      6
+     ],
+     [
+      "十字路口",
+      7
+     ],
+     [
+      "左转",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "There is an old tree in the middle of the crossroads near my school.",
+    "zh": "我们学校附近的十字路口中间有一棵老树。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      13
+     ],
+     [
+      "十字路口",
+      10
+     ],
+     [
+      "中间",
+      7
+     ],
+     [
+      "老树",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crowd",
+  "zh": "人群",
+  "syllables": [
+   "crowd"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A big crowd watched the game.",
+    "zh": "一大群人观看了比赛。",
+    "g": 1,
+    "cz": [
+     [
+      "一大群人",
+      2
+     ],
+     [
+      "观看了",
+      3
+     ],
+     [
+      "比赛",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A large crowd stood outside the famous singer's door.",
+    "zh": "一大群人站在著名歌手的门外。",
+    "g": 2,
+    "cz": [
+     [
+      "一大群人",
+      2
+     ],
+     [
+      "站在",
+      3
+     ],
+     [
+      "著名歌手",
+      6
+     ],
+     [
+      "门外",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "When the train arrived, a noisy crowd of people hurried onto the platform.",
+    "zh": "火车到站时，一群吵闹的人匆匆走上站台。",
+    "g": 3,
+    "cz": [
+     [
+      "火车",
+      2
+     ],
+     [
+      "到站时",
+      3
+     ],
+     [
+      "吵闹的人",
+      6
+     ],
+     [
+      "匆匆走上",
+      9
+     ],
+     [
+      "站台",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "crowded",
+  "zh": "拥挤的",
+  "syllables": [
+   "crowd",
+   "ed"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The bus is crowded.",
+    "zh": "这辆公交车很拥挤。",
+    "g": 1,
+    "cz": [
+     [
+      "公交车",
+      1
+     ],
+     [
+      "很拥挤",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The market was crowded with shoppers this morning.",
+    "zh": "今天早上市场里人很多，很拥挤。",
+    "g": 2,
+    "cz": [
+     [
+      "今天早上",
+      6
+     ],
+     [
+      "市场",
+      1
+     ],
+     [
+      "人很多",
+      3
+     ],
+     [
+      "很拥挤",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The small train station gets very crowded when all the students go home.",
+    "zh": "当所有学生回家时，小火车站就变得非常拥挤。",
+    "g": 3,
+    "cz": [
+     [
+      "当",
+      7
+     ],
+     [
+      "所有学生",
+      8
+     ],
+     [
+      "回家时",
+      11
+     ],
+     [
+      "小火车站",
+      1
+     ],
+     [
+      "变得",
+      4
+     ],
+     [
+      "非常拥挤",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cube",
+  "zh": "立方体",
+  "syllables": [
+   "cube"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This cube is blue.",
+    "zh": "这个立方体是蓝色的。",
+    "g": 1,
+    "cz": [
+     [
+      "立方体",
+      1
+     ],
+     [
+      "蓝色的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher gave each student a wooden cube.",
+    "zh": "老师给每个学生一块木制立方体。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "每个学生",
+      3
+     ],
+     [
+      "木制立方体",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Please draw a cube and then colour every side of it.",
+    "zh": "请画一个立方体，然后给它每一面涂上颜色。",
+    "g": 3,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "画",
+      1
+     ],
+     [
+      "立方体",
+      3
+     ],
+     [
+      "然后",
+      5
+     ],
+     [
+      "每一面",
+      7
+     ],
+     [
+      "涂上颜色",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cubic",
+  "zh": "立方的",
+  "syllables": [
+   "cu",
+   "bic"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "One cubic metre is big.",
+    "zh": "一立方米很大。",
+    "g": 1,
+    "cz": [
+     [
+      "一立方米",
+      1
+     ],
+     [
+      "很大",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our classroom is about two hundred cubic metres.",
+    "zh": "我们的教室大约有二百立方米。",
+    "g": 2,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "教室",
+      1
+     ],
+     [
+      "大约",
+      3
+     ],
+     [
+      "二百立方米",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The water tank can hold fifty cubic metres of rain water from the roof.",
+    "zh": "这个水箱能装五十立方米从屋顶收集的雨水。",
+    "g": 3,
+    "cz": [
+     [
+      "水箱",
+      1
+     ],
+     [
+      "能装",
+      3
+     ],
+     [
+      "五十立方米",
+      6
+     ],
+     [
+      "屋顶",
+      13
+     ],
+     [
+      "雨水",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cuisine",
+  "zh": "菜肴",
+  "syllables": [
+   "cui",
+   "sine"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like Sichuan cuisine.",
+    "zh": "我喜欢四川菜肴。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "四川",
+      2
+     ],
+     [
+      "菜肴",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This restaurant serves delicious Cantonese cuisine every day.",
+    "zh": "这家餐厅每天供应美味的广东菜肴。",
+    "g": 2,
+    "cz": [
+     [
+      "餐厅",
+      1
+     ],
+     [
+      "每天",
+      6
+     ],
+     [
+      "美味的",
+      3
+     ],
+     [
+      "广东",
+      4
+     ],
+     [
+      "菜肴",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My mother learned to cook Italian cuisine from a book last month.",
+    "zh": "上个月，我妈妈跟着一本书学做意大利菜肴。",
+    "g": 3,
+    "cz": [
+     [
+      "上个月",
+      10
+     ],
+     [
+      "我妈妈",
+      0
+     ],
+     [
+      "一本书",
+      8
+     ],
+     [
+      "学做",
+      2
+     ],
+     [
+      "意大利",
+      5
+     ],
+     [
+      "菜肴",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cupboard",
+  "zh": "橱柜",
+  "syllables": [
+   "cup",
+   "board"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cups are in the cupboard.",
+    "zh": "杯子在橱柜里。",
+    "g": 1,
+    "cz": [
+     [
+      "杯子",
+      1
+     ],
+     [
+      "橱柜",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mum put the clean plates into the cupboard.",
+    "zh": "妈妈把干净的盘子放进橱柜。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "干净的盘子",
+      3
+     ],
+     [
+      "放进",
+      5
+     ],
+     [
+      "橱柜",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Please take a bag of sugar from the top cupboard in the kitchen.",
+    "zh": "请从厨房最上层的橱柜里拿一袋糖。",
+    "g": 3,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "从厨房",
+      10
+     ],
+     [
+      "最上层的",
+      8
+     ],
+     [
+      "橱柜",
+      9
+     ],
+     [
+      "拿",
+      1
+     ],
+     [
+      "一袋糖",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "currency",
+  "zh": "货币",
+  "syllables": [
+   "cur",
+   "ren",
+   "cy"
+  ],
+  "tones": [
+   2,
+   1,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The yuan is our currency.",
+    "zh": "人民币是我们的货币。",
+    "g": 1,
+    "cz": [
+     [
+      "人民币",
+      1
+     ],
+     [
+      "货币",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "You need local currency when you travel abroad.",
+    "zh": "出国旅行时你需要当地货币。",
+    "g": 2,
+    "cz": [
+     [
+      "出国旅行时",
+      4
+     ],
+     [
+      "你需要",
+      0
+     ],
+     [
+      "当地货币",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Before our trip to Japan, Dad changed some currency at the bank.",
+    "zh": "去日本旅行之前，爸爸在银行换了一些货币。",
+    "g": 3,
+    "cz": [
+     [
+      "去日本旅行之前",
+      0
+     ],
+     [
+      "爸爸",
+      5
+     ],
+     [
+      "银行",
+      11
+     ],
+     [
+      "换了",
+      6
+     ],
+     [
+      "一些",
+      7
+     ],
+     [
+      "货币",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "curriculum",
+  "zh": "课程",
+  "syllables": [
+   "cur",
+   "ric",
+   "u",
+   "lum"
+  ],
+  "tones": [
+   2,
+   1,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our curriculum includes music and art.",
+    "zh": "我们的课程包括音乐和美术。",
+    "g": 1,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "课程",
+      1
+     ],
+     [
+      "包括",
+      2
+     ],
+     [
+      "音乐",
+      3
+     ],
+     [
+      "美术",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The school changed its curriculum this new term.",
+    "zh": "这学期学校改变了课程。",
+    "g": 2,
+    "cz": [
+     [
+      "这学期",
+      5
+     ],
+     [
+      "学校",
+      1
+     ],
+     [
+      "改变了",
+      2
+     ],
+     [
+      "课程",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The new curriculum gives students more time for science and sports every week.",
+    "zh": "新课程每周给学生更多时间学习科学和体育。",
+    "g": 3,
+    "cz": [
+     [
+      "新课程",
+      2
+     ],
+     [
+      "每周",
+      11
+     ],
+     [
+      "给",
+      3
+     ],
+     [
+      "学生",
+      4
+     ],
+     [
+      "更多时间",
+      5
+     ],
+     [
+      "科学",
+      8
+     ],
+     [
+      "体育",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "curtain",
+  "zh": "窗帘",
+  "syllables": [
+   "cur",
+   "tain"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Please close the curtain.",
+    "zh": "请拉上窗帘。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "拉上",
+      1
+     ],
+     [
+      "窗帘",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Sunlight comes through the yellow curtain every morning.",
+    "zh": "每天早晨阳光透过黄色窗帘照进来。",
+    "g": 2,
+    "cz": [
+     [
+      "每天早晨",
+      6
+     ],
+     [
+      "阳光",
+      0
+     ],
+     [
+      "黄色窗帘",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She drew the blue curtain back and watched the birds outside her window.",
+    "zh": "她拉开蓝色窗帘，看窗外的鸟。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "拉开",
+      1
+     ],
+     [
+      "蓝色窗帘",
+      4
+     ],
+     [
+      "看",
+      7
+     ],
+     [
+      "窗外的鸟",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cushion",
+  "zh": "靠垫",
+  "syllables": [
+   "cu",
+   "shion"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This soft cushion is mine.",
+    "zh": "这个软靠垫是我的。",
+    "g": 1,
+    "cz": [
+     [
+      "软靠垫",
+      2
+     ],
+     [
+      "我的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma puts a warm cushion behind her back.",
+    "zh": "奶奶在背后放了一个暖和的靠垫。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "背后",
+      5
+     ],
+     [
+      "放了",
+      1
+     ],
+     [
+      "暖和的靠垫",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little cat loves sleeping on the red cushion near the warm window.",
+    "zh": "小猫喜欢在温暖的窗户旁边那个红色靠垫上睡觉。",
+    "g": 3,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "喜欢",
+      3
+     ],
+     [
+      "温暖的",
+      11
+     ],
+     [
+      "窗户",
+      12
+     ],
+     [
+      "红色靠垫",
+      8
+     ],
+     [
+      "睡觉",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "custom",
+  "zh": "习俗",
+  "syllables": [
+   "cus",
+   "tom"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This old custom is fun.",
+    "zh": "这个古老的习俗很有趣。",
+    "g": 1,
+    "cz": [
+     [
+      "古老的习俗",
+      2
+     ],
+     [
+      "很有趣",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Eating dumplings is a Chinese custom at Spring Festival.",
+    "zh": "春节吃饺子是一个中国习俗。",
+    "g": 2,
+    "cz": [
+     [
+      "春节",
+      7
+     ],
+     [
+      "吃饺子",
+      0
+     ],
+     [
+      "一个",
+      3
+     ],
+     [
+      "中国习俗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My family keeps the custom of making mooncakes together every Mid-Autumn Festival.",
+    "zh": "每年中秋节，我家都保留一起做月饼的习俗。",
+    "g": 3,
+    "cz": [
+     [
+      "每年中秋节",
+      9
+     ],
+     [
+      "我家",
+      0
+     ],
+     [
+      "保留",
+      2
+     ],
+     [
+      "一起",
+      8
+     ],
+     [
+      "做月饼",
+      6
+     ],
+     [
+      "习俗",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "customs",
+  "zh": "海关",
+  "syllables": [
+   "cus",
+   "toms"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We passed the customs quickly.",
+    "zh": "我们很快通过了海关。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "很快通过了",
+      1
+     ],
+     [
+      "海关",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "At the customs, an officer checked our big bags.",
+    "zh": "在海关，一名官员检查了我们的大行李。",
+    "g": 2,
+    "cz": [
+     [
+      "在海关",
+      2
+     ],
+     [
+      "一名官员",
+      3
+     ],
+     [
+      "检查了",
+      5
+     ],
+     [
+      "大行李",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "At the airport customs, visitors from many countries wait in one long line.",
+    "zh": "在机场海关，来自许多国家的游客排一条长队等候。",
+    "g": 3,
+    "cz": [
+     [
+      "在机场海关",
+      3
+     ],
+     [
+      "来自许多国家的",
+      5
+     ],
+     [
+      "游客",
+      4
+     ],
+     [
+      "排一条长队等候",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

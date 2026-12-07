@@ -1,0 +1,332 @@
+[
+ {
+  "word": "following",
+  "zh": "接着的",
+  "syllables": ["fol", "low", "ing"],
+  "tones": [2, 2, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The following day was sunny.", "zh": "第二天是晴天。", "g": 1, "cz": [["第二天", 1], ["晴天", 4]]},
+   {"t": "Please answer the following questions in your book.", "zh": "请回答书中的下列问题。", "g": 2, "cz": [["请回答", 1], ["书中", 7], ["下列", 3], ["问题", 4]]},
+   {"t": "The students read the following story after they finished their homework yesterday.", "zh": "学生们昨天做完作业后，读了下面这个故事。", "g": 3, "cz": [["学生们", 1], ["昨天", 11], ["做完作业", 8], ["读了", 2], ["故事", 4]]}
+  ]
+ },
+ {
+  "word": "fond",
+  "zh": "喜爱的",
+  "syllables": ["fond"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I am fond of cats.", "zh": "我喜欢猫。", "g": 1, "cz": [["我", 0], ["喜欢", 2], ["猫", 4]]},
+   {"t": "My grandma is fond of telling us old stories.", "zh": "我奶奶喜欢给我们讲老故事。", "g": 2, "cz": [["我奶奶", 1], ["喜欢", 3], ["讲", 5], ["老故事", 8]]},
+   {"t": "The little boy is fond of drawing animals on the wall every day.", "zh": "小男孩喜欢每天在墙上画动物。", "g": 3, "cz": [["小男孩", 2], ["喜欢", 4], ["每天", 11], ["画", 6], ["动物", 7]]}
+  ]
+ },
+ {
+  "word": "foolish",
+  "zh": "愚蠢的",
+  "syllables": ["fool", "ish"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "It was a foolish mistake.", "zh": "那是个愚蠢的错误。", "g": 1, "cz": [["那", 0], ["愚蠢的", 3], ["错误", 4]]},
+   {"t": "Don't be foolish enough to swim in this river.", "zh": "别傻到在这条河里游泳。", "g": 2, "cz": [["别", 0], ["傻", 2], ["河", 7], ["游泳", 5]]},
+   {"t": "He felt foolish when he forgot his best friend's name at the party.", "zh": "在聚会上他忘了好朋友的名字，感到很傻。", "g": 3, "cz": [["聚会", 12], ["他", 4], ["忘了", 5], ["好朋友的", 8], ["名字", 9], ["感到", 1], ["傻", 2]]}
+  ]
+ }
+,
+ {
+  "word": "forbid",
+  "zh": "禁止",
+  "syllables": ["for", "bid"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "My parents forbid smoking.", "zh": "我父母禁止吸烟。", "g": 1, "cz": [["我父母", 1], ["禁止", 2], ["吸烟", 3]]},
+   {"t": "The teacher forbids us to run in the hall.", "zh": "老师禁止我们在走廊里跑。", "g": 2, "cz": [["老师", 1], ["禁止", 2], ["我们", 3], ["走廊", 7], ["跑", 5]]},
+   {"t": "The rules forbid students to take phones into the classroom during exams.", "zh": "校规禁止学生考试期间把手机带进教室。", "g": 3, "cz": [["校规", 1], ["禁止", 2], ["学生", 3], ["考试期间", 10], ["把手机", 6], ["带进", 5], ["教室", 9]]}
+  ]
+ },
+ {
+  "word": "forecast",
+  "zh": "预报",
+  "syllables": ["fore", "cast"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The weather forecast says rain.", "zh": "天气预报说有雨。", "g": 1, "cz": [["天气", 1], ["预报", 2], ["雨", 4]]},
+   {"t": "Check the forecast before you go out to play.", "zh": "出去玩耍前先看看天气预报。", "g": 2, "cz": [["出去", 5], ["玩耍", 8], ["前", 3], ["天气预报", 2]]},
+   {"t": "The weatherman forecast heavy snow for the mountains this weekend.", "zh": "天气预报员预报本周末山区有大雪。", "g": 3, "cz": [["天气预报员", 1], ["预报", 2], ["本周末", 9], ["山区", 7], ["大雪", 4]]}
+  ]
+ },
+ {
+  "word": "forehead",
+  "zh": "额头",
+  "syllables": ["fore", "head"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Her forehead felt very hot.", "zh": "她的额头很烫。", "g": 1, "cz": [["她的", 0], ["额头", 1], ["烫", 4]]},
+   {"t": "The ball hit him right on the forehead.", "zh": "球正好打在他的额头上。", "g": 2, "cz": [["球", 0], ["打在", 2], ["他的", 3], ["额头", 7]]},
+   {"t": "Grandpa has deep lines on his forehead because he laughs a lot.", "zh": "爷爷的额头上有很多皱纹，因为他爱笑。", "g": 3, "cz": [["爷爷的", 0], ["额头", 6], ["皱纹", 3], ["因为他", 8], ["笑", 9]]}
+  ]
+ }
+,
+ {
+  "word": "foresee",
+  "zh": "预见",
+  "syllables": ["fore", "see"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Nobody can foresee the future.", "zh": "没人能预见未来。", "g": 1, "cz": [["没人", 0], ["预见", 2], ["未来", 4]]},
+   {"t": "Can you foresee any problems with this plan?", "zh": "你能预见这个计划的问题吗？", "g": 2, "cz": [["你", 1], ["预见", 2], ["计划", 6], ["问题", 4]]},
+   {"t": "The old captain could foresee the storm long before it arrived.", "zh": "老船长在暴风雨到来很久之前就能预见它。", "g": 3, "cz": [["老船长", 0], ["暴风雨", 6], ["很久之前", 8], ["预见", 4]]}
+  ]
+ },
+ {
+  "word": "forgetful",
+  "zh": "健忘的",
+  "syllables": ["for", "get", "ful"],
+  "tones": [2, 2, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Grandma is getting forgetful.", "zh": "奶奶变得健忘了。", "g": 1, "cz": [["奶奶", 0], ["健忘", 3]]},
+   {"t": "My forgetful uncle lost his keys again today.", "zh": "我健忘的叔叔今天又丢了钥匙。", "g": 2, "cz": [["我", 0], ["健忘的", 1], ["叔叔", 2], ["今天", 7], ["钥匙", 5]]},
+   {"t": "The forgetful old man wrote his doctor's phone number on the wall.", "zh": "健忘的老人把医生的电话号码写在墙上。", "g": 3, "cz": [["健忘的", 1], ["老人", 3], ["医生的", 6], ["电话号码", 8], ["墙上", 11]]}
+  ]
+ },
+ {
+  "word": "forgive",
+  "zh": "原谅",
+  "syllables": ["for", "give"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "I will forgive you.", "zh": "我会原谅你。", "g": 1, "cz": [["我", 0], ["原谅", 2], ["你", 3]]},
+   {"t": "Please forgive me for breaking your cup.", "zh": "请原谅我打碎了你的杯子。", "g": 2, "cz": [["请", 0], ["原谅", 1], ["打碎了", 4], ["杯子", 6]]},
+   {"t": "A good friend will forgive your small mistakes and stay with you.", "zh": "好朋友会原谅你的小错误，并留在你身边。", "g": 3, "cz": [["好朋友", 0], ["原谅", 4], ["小错误", 6], ["留在", 9], ["身边", 11]]}
+  ]
+ },
+ {
+  "word": "format",
+  "zh": "格式",
+  "syllables": ["for", "mat"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Change the file format.", "zh": "换个文件格式。", "g": 1, "cz": [["文件", 2], ["格式", 3]]},
+   {"t": "Please write your name in this format.", "zh": "请按这个格式写你的名字。", "g": 2, "cz": [["请", 0], ["格式", 6], ["写", 1], ["名字", 3]]},
+   {"t": "The teacher asked us to use a new format for our book reports.", "zh": "老师要求我们用新的格式写读书报告。", "g": 3, "cz": [["老师", 1], ["要求", 2], ["我们", 3], ["新的", 7], ["格式", 8], ["读书报告", 12]]}
+  ]
+ }
+,
+ {
+  "word": "former",
+  "zh": "以前的",
+  "syllables": ["for", "mer"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "My former school was small.", "zh": "我以前的学校很小。", "g": 1, "cz": [["我", 0], ["以前的", 1], ["学校", 2], ["小", 4]]},
+   {"t": "She visited her former teacher last Sunday morning.", "zh": "上周日早上她看望了以前的老师。", "g": 2, "cz": [["上周日早上", 5], ["她", 0], ["看望", 1], ["以前的", 3], ["老师", 4]]},
+   {"t": "In his former home, there was a big garden full of roses.", "zh": "在他以前的家，有一个开满玫瑰的大花园。", "g": 3, "cz": [["在他", 1], ["以前的", 2], ["家", 3], ["玫瑰", 11], ["大花园", 8]]}
+  ]
+ },
+ {
+  "word": "fortnight",
+  "zh": "两星期",
+  "syllables": ["fort", "night"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We stay there a fortnight.", "zh": "我们在那儿待两星期。", "g": 1, "cz": [["我们", 0], ["那儿", 2], ["待", 1], ["两星期", 4]]},
+   {"t": "The school holiday lasts a fortnight in summer.", "zh": "学校假期在夏天持续两星期。", "g": 2, "cz": [["学校", 1], ["假期", 2], ["夏天", 7], ["持续", 3], ["两星期", 5]]},
+   {"t": "Dad said he would come home from his trip in a fortnight.", "zh": "爸爸说他出差两星期后回家。", "g": 3, "cz": [["爸爸", 0], ["说", 1], ["出差", 8], ["两星期", 11], ["回家", 5]]}
+  ]
+ },
+ {
+  "word": "fortunate",
+  "zh": "幸运的",
+  "syllables": ["for", "tu", "nate"],
+  "tones": [1, 3, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "You are so fortunate!", "zh": "你真幸运！", "g": 1, "cz": [["你", 0], ["幸运", 3]]},
+   {"t": "He was fortunate to get the last ticket.", "zh": "他很幸运，买到了最后一张票。", "g": 2, "cz": [["他", 0], ["幸运", 2], ["买到了", 4], ["最后", 6], ["票", 7]]},
+   {"t": "We felt fortunate because the rain stopped just before our picnic started.", "zh": "我们感到很幸运，因为野餐开始前雨刚好停了。", "g": 3, "cz": [["我们", 0], ["感到", 1], ["幸运", 2], ["因为", 3], ["野餐", 10], ["开始", 11], ["雨", 5], ["停", 6]]}
+  ]
+ },
+ {
+  "word": "fortune",
+  "zh": "财富；运气",
+  "syllables": ["for", "tune"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "He made a big fortune.", "zh": "他发了大财。", "g": 1, "cz": [["他", 0], ["发了", 1], ["大财", 4]]},
+   {"t": "Good fortune came to the hard-working family.", "zh": "好运降临到这个勤劳的家庭。", "g": 2, "cz": [["好运", 1], ["降临", 2], ["勤劳的", 5], ["家庭", 6]]},
+   {"t": "The old man spent his fortune building schools for village children.", "zh": "老人把他的财富用来给村里的孩子建学校。", "g": 3, "cz": [["老人", 2], ["财富", 5], ["村里的", 9], ["孩子", 10], ["建学校", 7]]}
+  ]
+ },
+ {
+  "word": "found",
+  "zh": "创立",
+  "syllables": ["found"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "They founded a new club.", "zh": "他们创立了新社团。", "g": 1, "cz": [["他们", 0], ["创立了", 1], ["新社团", 4]]},
+   {"t": "Who founded this club two years ago?", "zh": "谁在两年前创立了这个社团？", "g": 2, "cz": [["谁", 0], ["两年前", 4], ["创立了", 1], ["社团", 3]]},
+   {"t": "His grandfather founded a small factory in this town forty years ago.", "zh": "他爷爷四十年前在这个镇上创办了一家小工厂。", "g": 3, "cz": [["他爷爷", 1], ["四十年前", 9], ["创办了", 2], ["小工厂", 5]]}
+  ]
+ }
+,
+ {
+  "word": "founding",
+  "zh": "创始",
+  "syllables": ["found", "ing"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This is the founding team.", "zh": "这是创始团队。", "g": 1, "cz": [["这", 0], ["创始", 3], ["团队", 4]]},
+   {"t": "The founding of the school changed this small town.", "zh": "这所学校的创建改变了这个小镇。", "g": 2, "cz": [["学校的", 3], ["创建", 1], ["改变了", 5], ["小镇", 8]]},
+   {"t": "The founding of the company gave many young people new jobs.", "zh": "公司的创建给了许多年轻人新的工作。", "g": 3, "cz": [["公司的", 3], ["创建", 1], ["给了", 5], ["年轻人", 7], ["工作", 10]]}
+  ]
+ },
+ {
+  "word": "fountain",
+  "zh": "喷泉",
+  "syllables": ["foun", "tain"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The fountain is beautiful.", "zh": "喷泉很美。", "g": 1, "cz": [["喷泉", 1], ["美", 3]]},
+   {"t": "Kids played around the fountain in the park.", "zh": "孩子们在公园的喷泉边玩耍。", "g": 2, "cz": [["孩子们", 0], ["公园", 6], ["喷泉", 4], ["玩耍", 1]]},
+   {"t": "A tall fountain stands in the middle of the square near my home.", "zh": "我家附近的广场中央立着一座高高的喷泉。", "g": 3, "cz": [["我家", 11], ["广场", 9], ["中央", 6], ["高高", 1], ["喷泉", 2]]}
+  ]
+ },
+ {
+  "word": "fragile",
+  "zh": "易碎的",
+  "syllables": ["fra", "gile"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This vase is fragile.", "zh": "这个花瓶易碎。", "g": 1, "cz": [["花瓶", 1], ["易碎", 3]]},
+   {"t": "Be careful with the fragile plates in the box.", "zh": "小心盒子里的易碎盘子。", "g": 2, "cz": [["小心", 0], ["盒子", 3], ["易碎", 4], ["盘子", 5]]},
+   {"t": "Grandma wrapped the fragile cups in soft paper before moving house.", "zh": "搬家前，奶奶用软纸把易碎的杯子包起来。", "g": 3, "cz": [["搬家前", 9], ["奶奶", 0], ["易碎的", 3], ["杯子", 4], ["包起来", 1]]}
+  ]
+ },
+ {
+  "word": "fragrant",
+  "zh": "芳香的",
+  "syllables": ["fra", "grant"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The flowers smell fragrant.", "zh": "这些花很香。", "g": 1, "cz": [["花", 1], ["香", 3]]},
+   {"t": "Mom cooked a fragrant chicken soup for dinner.", "zh": "妈妈晚饭煮了香喷喷的鸡汤。", "g": 2, "cz": [["妈妈", 0], ["晚饭", 6], ["香喷喷的", 3], ["鸡汤", 5]]},
+   {"t": "The fragrant smell of freshly baked bread filled the whole street.", "zh": "新烤面包的香味飘满了整条街。", "g": 3, "cz": [["面包的", 6], ["香味", 1], ["飘满", 7], ["整条街", 10]]}
+  ]
+ },
+ {
+  "word": "framework",
+  "zh": "框架",
+  "syllables": ["frame", "work"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The bridge has a steel framework.", "zh": "这座桥有个钢框架。", "g": 1, "cz": [["桥", 1], ["钢框架", 5]]},
+   {"t": "This building's framework is made of strong wood.", "zh": "这座建筑的框架由结实的木头构成。", "g": 2, "cz": [["建筑的", 1], ["框架", 2], ["结实的", 6], ["木头", 7]]},
+   {"t": "Engineers designed a metal framework to hold the new stadium roof up.", "zh": "工程师设计了金属框架来撑住新体育场屋顶。", "g": 3, "cz": [["工程师", 0], ["设计了", 1], ["金属框架", 4], ["撑住", 6], ["体育场", 9], ["屋顶", 10]]}
+  ]
+ }
+,
+ {
+  "word": "franc",
+  "zh": "法郎",
+  "syllables": ["franc"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This toy costs ten francs.", "zh": "这个玩具十法郎。", "g": 1, "cz": [["玩具", 1], ["十法郎", 4]]},
+   {"t": "Grandpa kept some old francs from his trip.", "zh": "爷爷留着几枚旧法郎。", "g": 2, "cz": [["爷爷", 0], ["留着", 1], ["旧法郎", 4]]},
+   {"t": "A bottle of water here costs three francs at this small shop.", "zh": "在这家小店，一瓶水要三法郎。", "g": 3, "cz": [["小店", 10], ["一瓶水", 3], ["三法郎", 7]]}
+  ]
+ },
+ {
+  "word": "freeway",
+  "zh": "高速公路",
+  "syllables": ["free", "way"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The freeway is very wide.", "zh": "高速公路很宽。", "g": 1, "cz": [["高速公路", 1], ["宽", 4]]},
+   {"t": "Our car joined the busy freeway near the airport.", "zh": "我们的车在机场附近驶上了繁忙的高速公路。", "g": 2, "cz": [["我们的", 0], ["车", 1], ["机场", 7], ["驶上了", 2], ["繁忙的", 4], ["高速公路", 5]]},
+   {"t": "Traffic on the freeway moved slowly because of an accident this morning.", "zh": "今天早上因为一起事故，高速公路上车流很慢。", "g": 3, "cz": [["今天早上", 10], ["事故", 9], ["高速公路", 3], ["车流", 4], ["慢", 5]]}
+  ]
+ },
+ {
+  "word": "freezing",
+  "zh": "极冷的",
+  "syllables": ["freez", "ing"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "My hands are freezing!", "zh": "我的手快冻僵了！", "g": 1, "cz": [["我的", 0], ["冻僵", 3]]},
+   {"t": "The freezing wind blew hard all night long.", "zh": "寒冷的风整夜刮得很猛。", "g": 2, "cz": [["寒冷的", 1], ["风", 2], ["整夜", 5], ["刮得很猛", 3]]},
+   {"t": "The lake was freezing cold, but the brave boy still jumped in.", "zh": "湖水冰冷，但勇敢的男孩还是跳了进去。", "g": 3, "cz": [["湖水", 1], ["冰冷", 3], ["勇敢的", 7], ["男孩", 8], ["跳了", 10]]}
+  ]
+ },
+ {
+  "word": "french",
+  "zh": "法国的；法语",
+  "syllables": ["french"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "We learn French at school.", "zh": "我们在学校学法语。", "g": 1, "cz": [["我们", 0], ["学校", 4], ["学", 1], ["法语", 2]]},
+   {"t": "She bought fresh French bread from the corner shop.", "zh": "她在街角小店买了新鲜的法国面包。", "g": 2, "cz": [["她", 0], ["小店", 7], ["买了", 1], ["新鲜的", 2], ["法国面包", 3]]},
+   {"t": "My cousin is learning French because she wants to work in Paris.", "zh": "我表姐在学法语，因为她想去巴黎工作。", "g": 3, "cz": [["我表姐", 1], ["学法语", 4], ["因为她", 6], ["想去", 7], ["巴黎", 11], ["工作", 9]]}
+  ]
+ },
+ {
+  "word": "frenchman",
+  "zh": "法国人",
+  "syllables": ["french", "man"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "He is a Frenchman.", "zh": "他是法国人。", "g": 1, "cz": [["他", 0], ["法国人", 3]]},
+   {"t": "A kind Frenchman helped us find the train station.", "zh": "一位好心的法国人帮我们找到了火车站。", "g": 2, "cz": [["一位", 0], ["好心的", 1], ["法国人", 2], ["帮", 3], ["火车站", 8]]},
+   {"t": "The Frenchman we met on the beach spoke a little Chinese.", "zh": "我们在海滩上遇到的那位法国人会说一点中文。", "g": 3, "cz": [["我们", 2], ["海滩", 6], ["遇到", 3], ["法国人", 1], ["会说", 7], ["一点", 9], ["中文", 10]]}
+  ]
+ }
+]

@@ -1,0 +1,1825 @@
+[
+ {
+  "word": "collision",
+  "zh": "碰撞",
+  "syllables": [
+   "col",
+   "li",
+   "sion"
+  ],
+  "tones": [
+   5,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The collision broke my toy car.",
+    "zh": "这次碰撞撞坏了我的玩具车。",
+    "g": 1,
+    "cz": [
+     [
+      "碰撞",
+      1
+     ],
+     [
+      "撞坏了",
+      2
+     ],
+     [
+      "玩具车",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A collision stopped the two bikes yesterday.",
+    "zh": "昨天，一场碰撞让两辆自行车停了下来。",
+    "g": 2,
+    "cz": [
+     [
+      "昨天",
+      6
+     ],
+     [
+      "碰撞",
+      1
+     ],
+     [
+      "两辆自行车",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The two cars had a small collision, but no one was hurt in it.",
+    "zh": "两辆车发生了一次小碰撞，但没有人在事故中受伤。",
+    "g": 3,
+    "cz": [
+     [
+      "两辆车",
+      2
+     ],
+     [
+      "小碰撞",
+      6
+     ],
+     [
+      "没有人",
+      9
+     ],
+     [
+      "受伤",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comb",
+  "zh": "梳子",
+  "syllables": [
+   "comb"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I need a new comb.",
+    "zh": "我需要一把新梳子。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "需要",
+      1
+     ],
+     [
+      "新梳子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma uses her old comb every morning.",
+    "zh": "奶奶每天早上都用她的旧梳子。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "每天早上",
+      5
+     ],
+     [
+      "旧梳子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She bought a wooden comb from the shop near her school last week.",
+    "zh": "上周她从学校附近的商店买了一把木梳子。",
+    "g": 3,
+    "cz": [
+     [
+      "上周",
+      12
+     ],
+     [
+      "商店",
+      7
+     ],
+     [
+      "木梳子",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "combine",
+  "zh": "结合",
+  "syllables": [
+   "com",
+   "bine"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We can combine the two ideas.",
+    "zh": "我们可以把这两个想法结合起来。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "两个想法",
+      4
+     ],
+     [
+      "结合",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mix the flour and eggs, then combine them well.",
+    "zh": "把面粉和鸡蛋混在一起，然后把它们结合起来。",
+    "g": 2,
+    "cz": [
+     [
+      "面粉",
+      1
+     ],
+     [
+      "鸡蛋",
+      4
+     ],
+     [
+      "结合起来",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to combine science and art in one project.",
+    "zh": "老师让我们在这个项目里把科学和艺术结合起来。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "项目",
+      11
+     ],
+     [
+      "科学",
+      6
+     ],
+     [
+      "艺术",
+      8
+     ],
+     [
+      "结合起来",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comedy",
+  "zh": "喜剧",
+  "syllables": [
+   "com",
+   "e",
+   "dy"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This comedy makes me laugh.",
+    "zh": "这部喜剧逗得我哈哈大笑。",
+    "g": 1,
+    "cz": [
+     [
+      "喜剧",
+      1
+     ],
+     [
+      "大笑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My dad laughs at every comedy show on TV.",
+    "zh": "爸爸看电视上的每个喜剧节目都会大笑。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      1
+     ],
+     [
+      "喜剧节目",
+      5
+     ],
+     [
+      "大笑",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Last Friday our class watched a comedy at school and laughed a lot.",
+    "zh": "上周五我们班在学校看了一部喜剧，大家都笑个不停。",
+    "g": 3,
+    "cz": [
+     [
+      "上周五",
+      1
+     ],
+     [
+      "我们班",
+      3
+     ],
+     [
+      "喜剧",
+      6
+     ],
+     [
+      "笑个不停",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comfort",
+  "zh": "安慰",
+  "syllables": [
+   "com",
+   "fort"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Mom will comfort the crying baby.",
+    "zh": "妈妈会安慰正在哭的宝宝。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "安慰",
+      2
+     ],
+     [
+      "宝宝",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She gave her friend a hug to comfort him.",
+    "zh": "她拥抱了朋友，好安慰他。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "拥抱",
+      1
+     ],
+     [
+      "朋友",
+      3
+     ],
+     [
+      "安慰",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "When I failed the test, Mom comforted me with warm words.",
+    "zh": "我考试没考好时，妈妈用温暖的话语安慰了我。",
+    "g": 3,
+    "cz": [
+     [
+      "考试",
+      3
+     ],
+     [
+      "妈妈",
+      5
+     ],
+     [
+      "安慰",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comma",
+  "zh": "逗号",
+  "syllables": [
+   "com",
+   "ma"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Put a comma here.",
+    "zh": "在这里放一个逗号。",
+    "g": 1,
+    "cz": [
+     [
+      "这里",
+      3
+     ],
+     [
+      "逗号",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A comma makes this long sentence easier to read.",
+    "zh": "逗号让这个长句子更容易读。",
+    "g": 2,
+    "cz": [
+     [
+      "逗号",
+      1
+     ],
+     [
+      "长句子",
+      4
+     ],
+     [
+      "更容易读",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher showed us where to put a comma in each sentence.",
+    "zh": "老师给我们讲了每个句子里逗号该放的位置。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "每个句子",
+      10
+     ],
+     [
+      "逗号",
+      8
+     ],
+     [
+      "位置",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "command",
+  "zh": "命令",
+  "syllables": [
+   "com",
+   "mand"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The dog obeyed his command.",
+    "zh": "狗听从了他的命令。",
+    "g": 1,
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "听从",
+      2
+     ],
+     [
+      "命令",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The captain gave a loud command to his soldiers.",
+    "zh": "上尉向士兵们大声下达了命令。",
+    "g": 2,
+    "cz": [
+     [
+      "上尉",
+      1
+     ],
+     [
+      "大声",
+      4
+     ],
+     [
+      "命令",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In computer class, we typed a command to make the little robot move forward.",
+    "zh": "在计算机课上，我们输入一条命令让小机器人向前走。",
+    "g": 3,
+    "cz": [
+     [
+      "计算机课",
+      1
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "命令",
+      6
+     ],
+     [
+      "小机器人",
+      11
+     ],
+     [
+      "向前走",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comment",
+  "zh": "评论",
+  "syllables": [
+   "com",
+   "ment"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I left a nice comment.",
+    "zh": "我写了一条友好的评论。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "友好的评论",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please write a comment under my new picture.",
+    "zh": "请在我的新图片下面写一条评论。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "图片",
+      7
+     ],
+     [
+      "评论",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Many people wrote a kind comment on her video about helping others.",
+    "zh": "很多人在她帮助他人的视频下写了暖心的评论。",
+    "g": 3,
+    "cz": [
+     [
+      "很多人",
+      1
+     ],
+     [
+      "视频",
+      8
+     ],
+     [
+      "评论",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "commit",
+  "zh": "承诺",
+  "syllables": [
+   "com",
+   "mit"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We commit to our plan.",
+    "zh": "我们承诺执行我们的计划。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "承诺",
+      1
+     ],
+     [
+      "计划",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Once you commit to the team, practice every day.",
+    "zh": "一旦承诺加入球队，就要每天练习。",
+    "g": 2,
+    "cz": [
+     [
+      "承诺",
+      2
+     ],
+     [
+      "球队",
+      5
+     ],
+     [
+      "练习",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "My sister committed herself to learning the piano and never misses a lesson.",
+    "zh": "姐姐专心投入学钢琴，一节课都不落。",
+    "g": 3,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "投入",
+      2
+     ],
+     [
+      "钢琴",
+      7
+     ],
+     [
+      "一节课",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "commitment",
+  "zh": "承诺；投入",
+  "syllables": [
+   "com",
+   "mit",
+   "ment"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Practice needs true commitment.",
+    "zh": "练习需要真正的投入。",
+    "g": 1,
+    "cz": [
+     [
+      "练习",
+      0
+     ],
+     [
+      "投入",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Learning an instrument takes time and commitment.",
+    "zh": "学乐器需要时间和投入。",
+    "g": 2,
+    "cz": [
+     [
+      "学乐器",
+      2
+     ],
+     [
+      "时间",
+      4
+     ],
+     [
+      "投入",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Winning the game showed everyone her strong commitment to years of hard training.",
+    "zh": "赢下比赛让大家看到她多年刻苦训练的投入。",
+    "g": 3,
+    "cz": [
+     [
+      "赢下比赛",
+      2
+     ],
+     [
+      "大家",
+      4
+     ],
+     [
+      "训练",
+      12
+     ],
+     [
+      "投入",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "committee",
+  "zh": "委员会",
+  "syllables": [
+   "com",
+   "mit",
+   "tee"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The class committee plans the party.",
+    "zh": "班委会计划这次聚会。",
+    "g": 1,
+    "cz": [
+     [
+      "班委会",
+      2
+     ],
+     [
+      "计划",
+      3
+     ],
+     [
+      "聚会",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The committee meets every Monday after class.",
+    "zh": "委员会每周一放学后开会。",
+    "g": 2,
+    "cz": [
+     [
+      "委员会",
+      1
+     ],
+     [
+      "开会",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The sports committee worked all week to prepare a fun running day.",
+    "zh": "体育委员会花了一周时间筹备有趣的跑步日。",
+    "g": 3,
+    "cz": [
+     [
+      "体育委员会",
+      2
+     ],
+     [
+      "一周",
+      4
+     ],
+     [
+      "筹备",
+      7
+     ],
+     [
+      "跑步日",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "communism",
+  "zh": "共产主义",
+  "syllables": [
+   "com",
+   "mu",
+   "nism"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We learned about communism today.",
+    "zh": "我们今天学了共产主义。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "今天",
+      4
+     ],
+     [
+      "共产主义",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our history teacher explained communism in class.",
+    "zh": "历史老师在课上讲了共产主义。",
+    "g": 2,
+    "cz": [
+     [
+      "历史老师",
+      2
+     ],
+     [
+      "共产主义",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The book on the desk explains how communism wants everyone to share things fairly.",
+    "zh": "桌上的书讲共产主义希望每个人公平地分享东西。",
+    "g": 3,
+    "cz": [
+     [
+      "书",
+      1
+     ],
+     [
+      "共产主义",
+      7
+     ],
+     [
+      "分享",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "communist",
+  "zh": "共产主义者",
+  "syllables": [
+   "com",
+   "mu",
+   "nist"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old communist told stories.",
+    "zh": "老共产党员讲了故事。",
+    "g": 1,
+    "cz": [
+     [
+      "老共产党员",
+      2
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My grandpa became a communist when he was young.",
+    "zh": "爷爷年轻时成为了一名共产党员。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      1
+     ],
+     [
+      "年轻时",
+      8
+     ],
+     [
+      "共产党员",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In history class we read a story about a brave communist helping poor farmers.",
+    "zh": "历史课上我们读了一位勇敢的共产党员帮助穷苦农民的故事。",
+    "g": 3,
+    "cz": [
+     [
+      "历史课",
+      1
+     ],
+     [
+      "共产党员",
+      10
+     ],
+     [
+      "穷苦农民",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "companion",
+  "zh": "同伴",
+  "syllables": [
+   "com",
+   "pan",
+   "ion"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My dog is my companion.",
+    "zh": "我的狗是我的同伴。",
+    "g": 1,
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "同伴",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A true companion stays with you in hard times.",
+    "zh": "真正的同伴在困难时也陪着你。",
+    "g": 2,
+    "cz": [
+     [
+      "同伴",
+      2
+     ],
+     [
+      "困难",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "On the long train ride, my sister was a happy companion the whole way.",
+    "zh": "在漫长的火车旅程中，妹妹全程都是个开心的同伴。",
+    "g": 3,
+    "cz": [
+     [
+      "火车",
+      3
+     ],
+     [
+      "妹妹",
+      6
+     ],
+     [
+      "全程",
+      12
+     ],
+     [
+      "同伴",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "compass",
+  "zh": "指南针",
+  "syllables": [
+   "com",
+   "pass"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A compass shows the way.",
+    "zh": "指南针指示方向。",
+    "g": 1,
+    "cz": [
+     [
+      "指南针",
+      1
+     ],
+     [
+      "方向",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad used a compass to find the path home.",
+    "zh": "爸爸用指南针找到了回家的路。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      1
+     ],
+     [
+      "指南针",
+      3
+     ],
+     [
+      "路",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "We took a compass and a map, so we did not get lost.",
+    "zh": "我们带了指南针和地图，所以没有迷路。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "指南针",
+      3
+     ],
+     [
+      "地图",
+      6
+     ],
+     [
+      "迷路",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "compensate",
+  "zh": "补偿",
+  "syllables": [
+   "com",
+   "pen",
+   "sate"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "He paid to compensate me.",
+    "zh": "他付钱补偿了我。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "付钱",
+      1
+     ],
+     [
+      "补偿",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The shop gave free toys to compensate us.",
+    "zh": "商店送了免费玩具来补偿我们。",
+    "g": 2,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "玩具",
+      4
+     ],
+     [
+      "补偿",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "My favorite comic book was lost, and nothing can compensate for it.",
+    "zh": "我心爱的漫画书丢了，什么也补偿不了这个损失。",
+    "g": 3,
+    "cz": [
+     [
+      "漫画书",
+      3
+     ],
+     [
+      "补偿",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "competence",
+  "zh": "能力",
+  "syllables": [
+   "com",
+   "pe",
+   "tence"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Swimming shows his competence.",
+    "zh": "游泳显示出他的能力。",
+    "g": 1,
+    "cz": [
+     [
+      "游泳",
+      0
+     ],
+     [
+      "能力",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Practice every day to build real competence.",
+    "zh": "每天练习来培养真正的能力。",
+    "g": 2,
+    "cz": [
+     [
+      "练习",
+      0
+     ],
+     [
+      "能力",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Reading many books gave her great competence in writing stories for her little brother.",
+    "zh": "大量阅读让她在为弟弟写故事方面能力很强。",
+    "g": 3,
+    "cz": [
+     [
+      "阅读",
+      0
+     ],
+     [
+      "弟弟",
+      13
+     ],
+     [
+      "写故事",
+      8
+     ],
+     [
+      "能力",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "competitor",
+  "zh": "对手；竞争者",
+  "syllables": [
+   "com",
+   "pet",
+   "i",
+   "tor"
+  ],
+  "tones": [
+   3,
+   5,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My competitor runs very fast.",
+    "zh": "我的对手跑得非常快。",
+    "g": 1,
+    "cz": [
+     [
+      "对手",
+      1
+     ],
+     [
+      "快",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every competitor must wear a number on their shirt.",
+    "zh": "每位参赛者都要在衣服上戴号码。",
+    "g": 2,
+    "cz": [
+     [
+      "参赛者",
+      1
+     ],
+     [
+      "号码",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The young competitor shook hands with the winner and promised to train harder.",
+    "zh": "这位小对手和获胜者握手，承诺今后更努力训练。",
+    "g": 3,
+    "cz": [
+     [
+      "小对手",
+      2
+     ],
+     [
+      "获胜者",
+      7
+     ],
+     [
+      "训练",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "complex",
+  "zh": "复杂的",
+  "syllables": [
+   "com",
+   "plex"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This puzzle is too complex.",
+    "zh": "这个拼图太复杂了。",
+    "g": 1,
+    "cz": [
+     [
+      "拼图",
+      1
+     ],
+     [
+      "复杂",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old machine has many complex parts inside.",
+    "zh": "这台旧机器内部有许多复杂的零件。",
+    "g": 2,
+    "cz": [
+     [
+      "旧机器",
+      2
+     ],
+     [
+      "复杂的零件",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Building a model plane is complex, so Dad helped me read the instructions.",
+    "zh": "拼装模型飞机很复杂，所以爸爸帮我读说明书。",
+    "g": 3,
+    "cz": [
+     [
+      "模型飞机",
+      2
+     ],
+     [
+      "复杂",
+      5
+     ],
+     [
+      "说明书",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "component",
+  "zh": "零件；组成部分",
+  "syllables": [
+   "com",
+   "po",
+   "nent"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Each component has its job.",
+    "zh": "每个零件都有自己的工作。",
+    "g": 1,
+    "cz": [
+     [
+      "零件",
+      1
+     ],
+     [
+      "工作",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This small component makes the whole machine work.",
+    "zh": "这个小零件让整台机器运转。",
+    "g": 2,
+    "cz": [
+     [
+      "零件",
+      2
+     ],
+     [
+      "机器",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our science kit came with every component needed to build a small radio.",
+    "zh": "我们的科学套件里配有组装小收音机所需的每个部件。",
+    "g": 3,
+    "cz": [
+     [
+      "科学套件",
+      2
+     ],
+     [
+      "收音机",
+      12
+     ],
+     [
+      "部件",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comprehension",
+  "zh": "理解力",
+  "syllables": [
+   "com",
+   "pre",
+   "hen",
+   "sion"
+  ],
+  "tones": [
+   3,
+   5,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Reading builds your comprehension.",
+    "zh": "阅读培养你的理解力。",
+    "g": 1,
+    "cz": [
+     [
+      "阅读",
+      0
+     ],
+     [
+      "理解力",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher tested our comprehension of the story.",
+    "zh": "老师测试了我们对故事的理解。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "故事",
+      7
+     ],
+     [
+      "理解",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Good listeners show comprehension by answering questions about what they just heard.",
+    "zh": "善于倾听的人通过回答刚听到的问题来展示理解力。",
+    "g": 3,
+    "cz": [
+     [
+      "倾听",
+      1
+     ],
+     [
+      "回答",
+      5
+     ],
+     [
+      "理解力",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "compromise",
+  "zh": "妥协；折中",
+  "syllables": [
+   "com",
+   "pro",
+   "mise"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We found a fair compromise.",
+    "zh": "我们找到了一个公平的折中办法。",
+    "g": 1,
+    "cz": [
+     [
+      "公平",
+      3
+     ],
+     [
+      "折中办法",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Both friends made a compromise about the game rules.",
+    "zh": "两个朋友就游戏规则达成了妥协。",
+    "g": 2,
+    "cz": [
+     [
+      "朋友",
+      1
+     ],
+     [
+      "游戏规则",
+      7
+     ],
+     [
+      "妥协",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After a long talk, my sister and I reached a compromise about the toy.",
+    "zh": "长谈之后，我和妹妹就那个玩具达成了折中方案。",
+    "g": 3,
+    "cz": [
+     [
+      "长谈",
+      3
+     ],
+     [
+      "妹妹",
+      5
+     ],
+     [
+      "玩具",
+      13
+     ],
+     [
+      "折中",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "compulsory",
+  "zh": "必修的；强制的",
+  "syllables": [
+   "com",
+   "pul",
+   "so",
+   "ry"
+  ],
+  "tones": [
+   3,
+   5,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Math is a compulsory subject.",
+    "zh": "数学是必修科目。",
+    "g": 1,
+    "cz": [
+     [
+      "数学",
+      0
+     ],
+     [
+      "必修科目",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Wearing a helmet is compulsory when you ride.",
+    "zh": "骑车时戴头盔是强制的。",
+    "g": 2,
+    "cz": [
+     [
+      "骑车时",
+      7
+     ],
+     [
+      "头盔",
+      2
+     ],
+     [
+      "强制",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In our school, sports lessons are compulsory, so everyone must join them.",
+    "zh": "在我们学校，体育课是必修的，所以每个人都必须上。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      2
+     ],
+     [
+      "体育课",
+      4
+     ],
+     [
+      "必修",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "comrade",
+  "zh": "同志",
+  "syllables": [
+   "com",
+   "rade"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The comrade shared his bread.",
+    "zh": "这位同志分享了他的面包。",
+    "g": 1,
+    "cz": [
+     [
+      "同志",
+      1
+     ],
+     [
+      "面包",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Soldiers call each other comrades when they work together.",
+    "zh": "士兵们一起工作时互称同志。",
+    "g": 2,
+    "cz": [
+     [
+      "士兵们",
+      0
+     ],
+     [
+      "同志",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My grandpa writes to his old army comrade every spring festival.",
+    "zh": "每年春节爷爷都给老战友同志写信。",
+    "g": 3,
+    "cz": [
+     [
+      "春节",
+      10
+     ],
+     [
+      "爷爷",
+      1
+     ],
+     [
+      "同志",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "concentrate",
+  "zh": "集中",
+  "syllables": [
+   "con",
+   "cen",
+   "trate"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I cannot concentrate in noise.",
+    "zh": "吵闹时我无法集中注意力。",
+    "g": 1,
+    "cz": [
+     [
+      "吵闹",
+      4
+     ],
+     [
+      "集中注意力",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Turn off the TV so I can concentrate.",
+    "zh": "把电视关掉，这样我才能专心。",
+    "g": 2,
+    "cz": [
+     [
+      "电视",
+      3
+     ],
+     [
+      "专心",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Before the test, our teacher told us to concentrate and read every question twice.",
+    "zh": "考试前，老师叮嘱我们集中精神，每道题都读两遍。",
+    "g": 3,
+    "cz": [
+     [
+      "考试前",
+      2
+     ],
+     [
+      "老师",
+      4
+     ],
+     [
+      "集中",
+      8
+     ],
+     [
+      "每道题",
+      11
+     ]
+    ]
+   }
+  ]
+ }
+]

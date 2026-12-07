@@ -1,0 +1,1785 @@
+[
+ {
+  "word": "scenery",
+  "zh": "风景",
+  "syllables": [
+   "scen",
+   "er",
+   "y"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The mountain scenery is beautiful.",
+    "zh": "山里的风景很美。",
+    "g": 1,
+    "cz": [
+     [
+      "山里",
+      1
+     ],
+     [
+      "风景",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We stopped the car to enjoy the scenery.",
+    "zh": "我们停下车来欣赏风景。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "欣赏",
+      5
+     ],
+     [
+      "风景",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandma painted the beautiful scenery of the lake every summer morning before breakfast.",
+    "zh": "每年夏天早上早餐前，奶奶都会画湖边美丽的风景。",
+    "g": 3,
+    "cz": [
+     [
+      "早餐前",
+      12
+     ],
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "风景",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sceptical",
+  "zh": "怀疑的",
+  "syllables": [
+   "scep",
+   "ti",
+   "cal"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "I am sceptical about his story.",
+    "zh": "我很怀疑他的故事。",
+    "g": 1,
+    "cz": [
+     [
+      "怀疑",
+      2
+     ],
+     [
+      "故事",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Tom was sceptical when he heard the strange noise.",
+    "zh": "汤姆听到奇怪的声音时很怀疑。",
+    "g": 2,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "奇怪的声音",
+      7
+     ],
+     [
+      "怀疑",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My dad is sceptical about ads that promise quick and easy results.",
+    "zh": "爸爸对那些承诺又快又容易见效的广告很怀疑。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      1
+     ],
+     [
+      "广告",
+      5
+     ],
+     [
+      "怀疑",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scholar",
+  "zh": "学者",
+  "syllables": [
+   "schol",
+   "ar"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old scholar knows many poems.",
+    "zh": "那位老学者会背很多诗。",
+    "g": 1,
+    "cz": [
+     [
+      "学者",
+      2
+     ],
+     [
+      "诗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A famous scholar will visit our school next Monday.",
+    "zh": "一位著名学者下周一要来我们学校。",
+    "g": 2,
+    "cz": [
+     [
+      "学者",
+      2
+     ],
+     [
+      "下周一",
+      8
+     ],
+     [
+      "我们学校",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The young scholar spent ten years in the library reading books about Chinese history.",
+    "zh": "这位年轻学者花了十年在图书馆读关于中国历史的书。",
+    "g": 3,
+    "cz": [
+     [
+      "学者",
+      2
+     ],
+     [
+      "图书馆",
+      8
+     ],
+     [
+      "中国历史",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scholarship",
+  "zh": "奖学金",
+  "syllables": [
+   "schol",
+   "ar",
+   "ship"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She won a scholarship this year.",
+    "zh": "她今年赢得了奖学金。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "今年",
+      5
+     ],
+     [
+      "奖学金",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "His hard work earned him a scholarship to college.",
+    "zh": "他的努力为他赢得了大学奖学金。",
+    "g": 2,
+    "cz": [
+     [
+      "他的努力",
+      2
+     ],
+     [
+      "大学",
+      8
+     ],
+     [
+      "奖学金",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "My sister studied hard and finally won a scholarship to a top school.",
+    "zh": "姐姐努力学习，最终赢得了一所顶尖学校的奖学金。",
+    "g": 3,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "努力",
+      3
+     ],
+     [
+      "奖学金",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "schoolmate",
+  "zh": "同学",
+  "syllables": [
+   "school",
+   "mate"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My old schoolmate lives near me.",
+    "zh": "我的老同学住在我附近。",
+    "g": 1,
+    "cz": [
+     [
+      "老同学",
+      2
+     ],
+     [
+      "附近",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "I met an old schoolmate on the bus today.",
+    "zh": "今天我在公交车上遇到了一位老同学。",
+    "g": 2,
+    "cz": [
+     [
+      "今天",
+      8
+     ],
+     [
+      "公交车",
+      7
+     ],
+     [
+      "老同学",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Last weekend I visited my schoolmate and we played chess in his garden.",
+    "zh": "上周末我去看了我的同学，我们在他的花园里下棋。",
+    "g": 3,
+    "cz": [
+     [
+      "上周末",
+      1
+     ],
+     [
+      "同学",
+      5
+     ],
+     [
+      "下棋",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scientific",
+  "zh": "科学的",
+  "syllables": [
+   "sci",
+   "en",
+   "ti",
+   "fic"
+  ],
+  "tones": [
+   2,
+   1,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is a scientific question.",
+    "zh": "这是一个科学问题。",
+    "g": 1,
+    "cz": [
+     [
+      "科学",
+      3
+     ],
+     [
+      "问题",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The answer needs a scientific test, not a guess.",
+    "zh": "答案需要科学测试，而不是猜测。",
+    "g": 2,
+    "cz": [
+     [
+      "答案",
+      1
+     ],
+     [
+      "科学",
+      4
+     ],
+     [
+      "猜测",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Our class did a scientific experiment to learn how plants grow in dark places.",
+    "zh": "我们班做了一个科学实验，来了解植物在黑暗处怎么生长。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班",
+      1
+     ],
+     [
+      "科学",
+      4
+     ],
+     [
+      "植物",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scissors",
+  "zh": "剪刀",
+  "syllables": [
+   "scis",
+   "sors"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Please pass me the scissors.",
+    "zh": "请把剪刀递给我。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "剪刀",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Be careful when you use the sharp scissors.",
+    "zh": "用锋利的剪刀时要小心。",
+    "g": 2,
+    "cz": [
+     [
+      "锋利的剪刀",
+      7
+     ],
+     [
+      "小心",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "My grandfather uses his big scissors to cut paper into lovely birds and flowers.",
+    "zh": "爷爷用他的大剪刀把纸剪成可爱的小鸟和花朵。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      1
+     ],
+     [
+      "剪刀",
+      5
+     ],
+     [
+      "纸",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scold",
+  "zh": "责骂",
+  "syllables": [
+   "scold"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Mum will scold me again.",
+    "zh": "妈妈又会责骂我。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "责骂",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Dad never scolds me when I make small mistakes.",
+    "zh": "我犯小错误时，爸爸从不责骂我。",
+    "g": 2,
+    "cz": [
+     [
+      "小错误",
+      8
+     ],
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "责骂",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The teacher did not scold the boy because he told her the truth.",
+    "zh": "老师没有责骂那个男孩，因为他跟她说的是实话。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "责骂",
+      4
+     ],
+     [
+      "男孩",
+      6
+     ],
+     [
+      "实话",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scores",
+  "zh": "得分；许多",
+  "syllables": [
+   "scores"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our scores are the best.",
+    "zh": "我们的得分是最好的。",
+    "g": 1,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "得分",
+      1
+     ],
+     [
+      "最好",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The two teams had very close scores at halftime.",
+    "zh": "两队的得分在中场时很接近。",
+    "g": 2,
+    "cz": [
+     [
+      "两队",
+      2
+     ],
+     [
+      "得分",
+      6
+     ],
+     [
+      "中场",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After three rounds of the game my scores were much higher than my brother's.",
+    "zh": "三轮游戏过后，我的得分比我哥哥高多了。",
+    "g": 3,
+    "cz": [
+     [
+      "三轮",
+      2
+     ],
+     [
+      "游戏",
+      5
+     ],
+     [
+      "得分",
+      7
+     ],
+     [
+      "哥哥",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scotland",
+  "zh": "苏格兰",
+  "syllables": [
+   "scot",
+   "land"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Scotland is a cold country.",
+    "zh": "苏格兰是个寒冷的国家。",
+    "g": 1,
+    "cz": [
+     [
+      "苏格兰",
+      0
+     ],
+     [
+      "寒冷",
+      3
+     ],
+     [
+      "国家",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My uncle lives on a farm in Scotland.",
+    "zh": "我叔叔住在苏格兰的一个农场里。",
+    "g": 2,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "苏格兰",
+      7
+     ],
+     [
+      "农场",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Last summer our family traveled to Scotland and saw green hills and many castles.",
+    "zh": "去年夏天我们全家去苏格兰旅行，看到了绿色的山丘和许多城堡。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天",
+      1
+     ],
+     [
+      "全家",
+      3
+     ],
+     [
+      "苏格兰",
+      6
+     ],
+     [
+      "山丘",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scottish",
+  "zh": "苏格兰的",
+  "syllables": [
+   "scot",
+   "tish"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He speaks with a Scottish accent.",
+    "zh": "他说话有苏格兰口音。",
+    "g": 1,
+    "cz": [
+     [
+      "苏格兰",
+      4
+     ],
+     [
+      "口音",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We danced to some Scottish songs at the party.",
+    "zh": "派对上我们跟着苏格兰歌曲跳舞。",
+    "g": 2,
+    "cz": [
+     [
+      "派对",
+      8
+     ],
+     [
+      "苏格兰",
+      4
+     ],
+     [
+      "歌曲",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My pen friend is Scottish and her family keeps sheep on a green farm.",
+    "zh": "我的笔友是苏格兰人，她家在绿色农场上养羊。",
+    "g": 3,
+    "cz": [
+     [
+      "笔友",
+      2
+     ],
+     [
+      "苏格兰",
+      4
+     ],
+     [
+      "农场",
+      13
+     ],
+     [
+      "羊",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scratch",
+  "zh": "抓；划伤",
+  "syllables": [
+   "scratch"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The cat will scratch my arm.",
+    "zh": "猫会抓我的胳膊。",
+    "g": 1,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "抓",
+      3
+     ],
+     [
+      "胳膊",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Don't scratch the table with your new toy.",
+    "zh": "别用新玩具划伤桌子。",
+    "g": 2,
+    "cz": [
+     [
+      "玩具",
+      7
+     ],
+     [
+      "划伤",
+      1
+     ],
+     [
+      "桌子",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My sister scratched her leg on the sharp edge of the bench yesterday afternoon.",
+    "zh": "昨天下午，妹妹的腿被长椅锋利的边划伤了。",
+    "g": 3,
+    "cz": [
+     [
+      "昨天下午",
+      12
+     ],
+     [
+      "妹妹",
+      1
+     ],
+     [
+      "划伤",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scream",
+  "zh": "尖叫",
+  "syllables": [
+   "scream"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't scream in the library.",
+    "zh": "在图书馆不要尖叫。",
+    "g": 1,
+    "cz": [
+     [
+      "图书馆",
+      4
+     ],
+     [
+      "尖叫",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The boy screamed when he saw the big spider.",
+    "zh": "男孩看到大蜘蛛时尖叫起来。",
+    "g": 2,
+    "cz": [
+     [
+      "男孩",
+      1
+     ],
+     [
+      "蜘蛛",
+      8
+     ],
+     [
+      "尖叫",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We screamed with joy when our team scored the winning goal at last.",
+    "zh": "我们队终于打进制胜一球时，我们都高兴得尖叫起来。",
+    "g": 3,
+    "cz": [
+     [
+      "我们队",
+      6
+     ],
+     [
+      "一球",
+      10
+     ],
+     [
+      "尖叫",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sculpture",
+  "zh": "雕塑",
+  "syllables": [
+   "sculp",
+   "ture"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I made a clay sculpture.",
+    "zh": "我做了个黏土雕塑。",
+    "g": 1,
+    "cz": [
+     [
+      "黏土",
+      3
+     ],
+     [
+      "雕塑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A huge bronze sculpture stands in the city park.",
+    "zh": "城市公园里立着一座巨大的青铜雕塑。",
+    "g": 2,
+    "cz": [
+     [
+      "城市公园",
+      8
+     ],
+     [
+      "青铜",
+      2
+     ],
+     [
+      "雕塑",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The artist spent three months making a beautiful ice sculpture for the winter festival.",
+    "zh": "艺术家花了三个月，为冰雪节制作了一座漂亮的冰雕。",
+    "g": 3,
+    "cz": [
+     [
+      "艺术家",
+      1
+     ],
+     [
+      "三个月",
+      4
+     ],
+     [
+      "冰雪节",
+      13
+     ],
+     [
+      "冰雕",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "seagull",
+  "zh": "海鸥",
+  "syllables": [
+   "sea",
+   "gull"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A seagull stole my chips.",
+    "zh": "一只海鸥抢了我的薯条。",
+    "g": 1,
+    "cz": [
+     [
+      "海鸥",
+      1
+     ],
+     [
+      "薯条",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We watched the seagulls flying over the quiet sea.",
+    "zh": "我们看着海鸥在平静的海面上飞翔。",
+    "g": 2,
+    "cz": [
+     [
+      "海鸥",
+      3
+     ],
+     [
+      "海面",
+      8
+     ],
+     [
+      "飞翔",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "At the beach Dad threw bread into the air and hungry seagulls caught it.",
+    "zh": "在海滩上，爸爸把面包抛向空中，饥饿的海鸥接住了。",
+    "g": 3,
+    "cz": [
+     [
+      "海滩",
+      2
+     ],
+     [
+      "爸爸",
+      3
+     ],
+     [
+      "面包",
+      5
+     ],
+     [
+      "海鸥",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "seal",
+  "zh": "海豹；印章",
+  "syllables": [
+   "seal"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A seal can swim very well.",
+    "zh": "海豹很会游泳。",
+    "g": 1,
+    "cz": [
+     [
+      "海豹",
+      1
+     ],
+     [
+      "游泳",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We saw some funny seals on the rocks.",
+    "zh": "我们在岩石上看到几只有趣的海豹。",
+    "g": 2,
+    "cz": [
+     [
+      "岩石",
+      7
+     ],
+     [
+      "海豹",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The grey seal clapped its feet and every child at the aquarium laughed happily.",
+    "zh": "那只灰海豹拍着脚，水族馆里每个孩子都开心地笑了。",
+    "g": 3,
+    "cz": [
+     [
+      "海豹",
+      2
+     ],
+     [
+      "水族馆",
+      11
+     ],
+     [
+      "孩子",
+      8
+     ],
+     [
+      "笑",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "seaman",
+  "zh": "水手",
+  "syllables": [
+   "sea",
+   "man"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My grandpa was a seaman.",
+    "zh": "我爷爷当过水手。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      1
+     ],
+     [
+      "水手",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young seaman keeps the ship clean every day.",
+    "zh": "这位年轻水手每天把船打扫干净。",
+    "g": 2,
+    "cz": [
+     [
+      "水手",
+      2
+     ],
+     [
+      "每天",
+      8
+     ],
+     [
+      "船",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After ten years as a seaman my father built a house for our family.",
+    "zh": "当了十年水手后，爸爸为我们家盖了一座房子。",
+    "g": 3,
+    "cz": [
+     [
+      "十年",
+      2
+     ],
+     [
+      "水手",
+      5
+     ],
+     [
+      "爸爸",
+      7
+     ],
+     [
+      "房子",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "seashell",
+  "zh": "贝壳",
+  "syllables": [
+   "sea",
+   "shell"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I found a pink seashell.",
+    "zh": "我找到一个粉色贝壳。",
+    "g": 1,
+    "cz": [
+     [
+      "找到",
+      1
+     ],
+     [
+      "贝壳",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She keeps her pretty seashells in a glass box.",
+    "zh": "她把漂亮的贝壳收在一个玻璃盒里。",
+    "g": 2,
+    "cz": [
+     [
+      "贝壳",
+      4
+     ],
+     [
+      "玻璃",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "We walked along the beach and picked up many seashells near the sea water.",
+    "zh": "我们沿着海滩走，在水边捡到了许多贝壳。",
+    "g": 3,
+    "cz": [
+     [
+      "海滩",
+      4
+     ],
+     [
+      "水",
+      13
+     ],
+     [
+      "贝壳",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "seaside",
+  "zh": "海边",
+  "syllables": [
+   "sea",
+   "side"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We love the seaside in summer.",
+    "zh": "夏天我们爱去海边。",
+    "g": 1,
+    "cz": [
+     [
+      "夏天",
+      5
+     ],
+     [
+      "海边",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our hotel room has a wonderful seaside view.",
+    "zh": "我们的房间有很棒的海边景色。",
+    "g": 2,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "海边",
+      6
+     ],
+     [
+      "景色",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Every August our family spends a week at the seaside swimming and building castles.",
+    "zh": "每年八月我们全家都会去海边待一周，游泳和堆城堡。",
+    "g": 3,
+    "cz": [
+     [
+      "八月",
+      1
+     ],
+     [
+      "全家",
+      3
+     ],
+     [
+      "海边",
+      9
+     ],
+     [
+      "游泳",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "seaweed",
+  "zh": "海藻",
+  "syllables": [
+   "sea",
+   "weed"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The fish hides in the seaweed.",
+    "zh": "鱼藏在海藻里。",
+    "g": 1,
+    "cz": [
+     [
+      "鱼",
+      1
+     ],
+     [
+      "藏在",
+      2
+     ],
+     [
+      "海藻",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Green seaweed covered the wet stones on the beach.",
+    "zh": "绿色的海藻盖住了海滩上湿湿的石头。",
+    "g": 2,
+    "cz": [
+     [
+      "海藻",
+      1
+     ],
+     [
+      "海滩",
+      8
+     ],
+     [
+      "石头",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In science class we learned that some people in Japan eat seaweed with rice.",
+    "zh": "科学课上我们学到，有些日本人吃饭时配海藻。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      1
+     ],
+     [
+      "日本人",
+      9
+     ],
+     [
+      "海藻",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "secondhand",
+  "zh": "二手的",
+  "syllables": [
+   "sec",
+   "ond",
+   "hand"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is a secondhand bike.",
+    "zh": "这是一辆二手自行车。",
+    "g": 1,
+    "cz": [
+     [
+      "二手",
+      3
+     ],
+     [
+      "自行车",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa bought a secondhand car and fixed it himself.",
+    "zh": "爷爷买了一辆二手车，自己修好了。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "二手",
+      3
+     ],
+     [
+      "修好",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "My mum sells secondhand books at the market and gives the money to kids.",
+    "zh": "妈妈在市场卖二手书，把钱捐给孩子们。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      1
+     ],
+     [
+      "市场",
+      7
+     ],
+     [
+      "二手书",
+      3
+     ],
+     [
+      "钱",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "section",
+  "zh": "部分；章节",
+  "syllables": [
+   "sec",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Read the first section again.",
+    "zh": "再读一遍第一部分。",
+    "g": 1,
+    "cz": [
+     [
+      "读",
+      0
+     ],
+     [
+      "第一部分",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The green section on the map shows the parks.",
+    "zh": "地图上绿色的部分标出了公园。",
+    "g": 2,
+    "cz": [
+     [
+      "地图",
+      5
+     ],
+     [
+      "部分",
+      2
+     ],
+     [
+      "公园",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to read the last section before class on Friday.",
+    "zh": "老师让我们周五上课前读最后一部分。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "周五",
+      12
+     ],
+     [
+      "最后一部分",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "secure",
+  "zh": "安全的",
+  "syllables": [
+   "se",
+   "cure"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The door keeps us secure.",
+    "zh": "门让我们很安全。",
+    "g": 1,
+    "cz": [
+     [
+      "门",
+      1
+     ],
+     [
+      "安全",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The children feel secure with their teacher nearby.",
+    "zh": "老师在旁边，孩子们觉得很安全。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      6
+     ],
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "安全",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The baby monkey feels secure hanging on its mother in the tall tree.",
+    "zh": "小猴子挂在妈妈身上时觉得很安全。",
+    "g": 3,
+    "cz": [
+     [
+      "小猴子",
+      2
+     ],
+     [
+      "挂",
+      5
+     ],
+     [
+      "妈妈",
+      8
+     ],
+     [
+      "安全",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "seed",
+  "zh": "种子",
+  "syllables": [
+   "seed"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This little seed will grow.",
+    "zh": "这颗小种子会长大的。",
+    "g": 1,
+    "cz": [
+     [
+      "种子",
+      2
+     ],
+     [
+      "长",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Plant the seed in soft warm soil.",
+    "zh": "把种子种在松软温暖的土里。",
+    "g": 2,
+    "cz": [
+     [
+      "种子",
+      2
+     ],
+     [
+      "种",
+      0
+     ],
+     [
+      "土",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa gave me a sunflower seed and we planted it in a big pot.",
+    "zh": "爷爷给了我一颗葵花籽，我们一起把它种进大花盆。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "葵花籽",
+      5
+     ],
+     [
+      "种进",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "seek",
+  "zh": "寻找",
+  "syllables": [
+   "seek"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Cats seek warm places.",
+    "zh": "猫会寻找暖和的地方。",
+    "g": 1,
+    "cz": [
+     [
+      "猫",
+      0
+     ],
+     [
+      "寻找",
+      1
+     ],
+     [
+      "暖和",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The lost dog is seeking food near our school.",
+    "zh": "那只迷路的狗在学校附近寻找食物。",
+    "g": 2,
+    "cz": [
+     [
+      "迷路的狗",
+      2
+     ],
+     [
+      "学校",
+      8
+     ],
+     [
+      "寻找",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Many birds fly south in winter because they seek warm places with much food.",
+    "zh": "冬天许多鸟飞往南方，因为它们寻找温暖又多食物的地方。",
+    "g": 3,
+    "cz": [
+     [
+      "冬天",
+      5
+     ],
+     [
+      "鸟",
+      1
+     ],
+     [
+      "南方",
+      3
+     ],
+     [
+      "寻找",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

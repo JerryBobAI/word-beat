@@ -1,0 +1,327 @@
+[
+ {
+  "word": "optimistic",
+  "zh": "乐观的",
+  "syllables": ["op", "ti", "mis", "tic"],
+  "tones": [2, 5, 3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I am optimistic about it.", "zh": "我对此很乐观。", "g": 1, "cz": [["我", 0], ["乐观", 2]]},
+   {"t": "She always stays optimistic when tests are hard.", "zh": "考试很难时，她总是保持乐观。", "g": 2, "cz": [["考试很难时", 7], ["她", 0], ["总是", 1], ["乐观", 3]]},
+   {"t": "My grandpa stays optimistic about the future even when things go wrong.", "zh": "即使事情出了问题，爷爷对未来仍然保持乐观。", "g": 3, "cz": [["即使事情出了问题", 11], ["爷爷", 1], ["未来", 6], ["乐观", 3]]}
+  ]
+ },
+ {
+  "word": "optional",
+  "zh": "可选的",
+  "syllables": ["op", "tion", "al"],
+  "tones": [3, 5, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The hat is optional.", "zh": "这顶帽子是可选的。", "g": 1, "cz": [["帽子", 1], ["可选", 3]]},
+   {"t": "Wearing a tie here is optional now.", "zh": "现在这里戴领带是可选的。", "g": 2, "cz": [["现在", 6], ["戴领带", 2], ["可选", 5]]},
+   {"t": "The writing task is optional, but most students in our class still try it.", "zh": "写作任务是可选的，但我们班大多数学生仍然会尝试。", "g": 3, "cz": [["写作任务", 2], ["可选", 4], ["我们班", 10], ["学生", 7], ["尝试", 12]]}
+  ]
+ },
+ {
+  "word": "oral",
+  "zh": "口头的",
+  "syllables": ["o", "ral"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "We had an oral test.", "zh": "我们进行了一次口头测试。", "g": 1, "cz": [["我们", 0], ["口头", 3], ["测试", 4]]},
+   {"t": "The teacher gave us an oral quiz today.", "zh": "老师今天给我们做了一次口头小测。", "g": 2, "cz": [["老师", 1], ["今天", 7], ["口头", 5], ["小测", 6]]},
+   {"t": "Next week we will have an oral English exam in the big classroom upstairs.", "zh": "下周我们要在楼上的大教室里进行英语口试。", "g": 3, "cz": [["下周", 1], ["楼上", 13], ["大教室", 12], ["英语口试", 6]]}
+  ]
+ },
+ {
+  "word": "orbit",
+  "zh": "轨道",
+  "syllables": ["or", "bit"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The moon moves in its orbit.", "zh": "月亮在自己的轨道上运行。", "g": 1, "cz": [["月亮", 1], ["轨道", 5]]},
+   {"t": "The satellite flies around Earth in a fixed orbit.", "zh": "卫星沿着固定轨道绕地球飞行。", "g": 2, "cz": [["卫星", 1], ["固定", 7], ["轨道", 8], ["地球", 4]]},
+   {"t": "Scientists watch the new space station as it travels in orbit above the clouds.", "zh": "科学家们观察新空间站在云层上方的轨道中运行。", "g": 3, "cz": [["科学家们", 0], ["空间站", 5], ["云层", 13], ["轨道", 10]]}
+  ]
+ },
+ {
+  "word": "ordinary",
+  "zh": "普通的",
+  "syllables": ["or", "di", "na", "ry"],
+  "tones": [2, 5, 3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "It was an ordinary day.", "zh": "那是普通的一天。", "g": 1, "cz": [["普通", 3], ["一天", 4]]},
+   {"t": "He wears ordinary shoes to school every day.", "zh": "他每天穿普通的鞋上学。", "g": 2, "cz": [["他", 0], ["每天", 7], ["普通", 2], ["上学", 5]]},
+   {"t": "The film star grew up in an ordinary town near the sea.", "zh": "这位电影明星在海边一座普通的城镇长大。", "g": 3, "cz": [["电影明星", 2], ["海边", 11], ["普通", 7], ["城镇", 8]]}
+  ]
+ },
+ {
+  "word": "organ",
+  "zh": "器官",
+  "syllables": ["or", "gan"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The heart is an organ.", "zh": "心脏是一个器官。", "g": 1, "cz": [["心脏", 1], ["器官", 4]]},
+   {"t": "Each organ in our body does its job.", "zh": "我们身体的每个器官都有自己的工作。", "g": 2, "cz": [["身体", 4], ["器官", 1], ["工作", 7]]},
+   {"t": "In science class we learned that the eye is a very special organ.", "zh": "在科学课上，我们学到眼睛是一个非常特殊的器官。", "g": 3, "cz": [["科学课", 1], ["我们", 3], ["眼睛", 7], ["器官", 12]]}
+  ]
+ },
+ {
+  "word": "organise",
+  "zh": "组织",
+  "syllables": ["or", "gan", "ise"],
+  "tones": [2, 5, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Let's organise a small party.", "zh": "我们来组织一个小派对吧。", "g": 1, "cz": [["我们", 0], ["组织", 1], ["派对", 4]]},
+   {"t": "The students organise a book sale every spring.", "zh": "学生们每年春天都会组织图书义卖。", "g": 2, "cz": [["学生们", 1], ["每年春天", 7], ["组织", 2], ["图书义卖", 4]]},
+   {"t": "Our class will organise a picnic if the weather stays nice on Saturday.", "zh": "如果周六天气好，我们班就会组织一次野餐。", "g": 3, "cz": [["如果", 6], ["周六天气好", 12], ["我们班", 1], ["组织", 3], ["野餐", 5]]}
+  ]
+ },
+ {
+  "word": "organiser",
+  "zh": "组织者",
+  "syllables": ["or", "gan", "i", "ser"],
+  "tones": [2, 5, 3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Tom is the organiser.", "zh": "汤姆是组织者。", "g": 1, "cz": [["汤姆", 0], ["组织者", 3]]},
+   {"t": "The organiser asked everyone to come early.", "zh": "组织者要求大家早点来。", "g": 2, "cz": [["组织者", 1], ["要求", 2], ["大家", 3], ["早点", 6]]},
+   {"t": "The school sports day organiser checked the field before the first race started.", "zh": "学校运动会组织者在第一场比赛开始前检查了场地。", "g": 3, "cz": [["学校运动会", 3], ["组织者", 4], ["第一场", 10], ["比赛", 11], ["场地", 7]]}
+  ]
+ },
+ {
+  "word": "origin",
+  "zh": "起源",
+  "syllables": ["or", "i", "gin"],
+  "tones": [2, 5, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This word has a funny origin.", "zh": "这个词的起源很有趣。", "g": 1, "cz": [["词", 1], ["起源", 5], ["有趣", 4]]},
+   {"t": "The origin of pizza is in Italy.", "zh": "披萨的起源在意大利。", "g": 2, "cz": [["披萨", 3], ["起源", 1], ["意大利", 6]]},
+   {"t": "Our teacher told us the origin of the school song this morning.", "zh": "今天早上，老师给我们讲了校歌的起源。", "g": 3, "cz": [["今天早上", 11], ["老师", 1], ["校歌", 9], ["起源", 5]]}
+  ]
+ },
+ {
+  "word": "ottawa",
+  "zh": "渥太华",
+  "syllables": ["ot", "ta", "wa"],
+  "tones": [2, 5, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Ottawa is in Canada.", "zh": "渥太华在加拿大。", "g": 1, "cz": [["渥太华", 0], ["加拿大", 3]]},
+   {"t": "My pen friend lives in Ottawa, Canada.", "zh": "我的笔友住在加拿大渥太华。", "g": 2, "cz": [["笔友", 2], ["住在", 3], ["加拿大", 6], ["渥太华", 5]]},
+   {"t": "In winter, people in Ottawa skate on a long icy path near the river.", "zh": "冬天，渥太华的人们在河边一条长长的冰道上滑冰。", "g": 3, "cz": [["冬天", 1], ["渥太华", 4], ["人们", 2], ["河边", 13], ["冰道", 10], ["滑冰", 5]]}
+  ]
+ },
+ {
+  "word": "ouch",
+  "zh": "哎哟",
+  "syllables": ["ouch"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "int",
+  "sents": [
+   {"t": "Ouch! My foot hurts.", "zh": "哎哟！我的脚好疼。", "g": 1, "cz": [["哎哟", 0], ["脚", 2], ["疼", 3]]},
+   {"t": "Ouch, that hot pan burned my finger!", "zh": "哎哟，那个热锅烫到了我的手指！", "g": 2, "cz": [["哎哟", 0], ["热锅", 3], ["烫", 4], ["手指", 6]]},
+   {"t": "Ouch, I bumped my head on the low door and it really hurts now.", "zh": "哎哟，我的头撞到了矮门上，现在真的很疼。", "g": 3, "cz": [["哎哟", 0], ["头", 4], ["矮门", 8], ["疼", 12]]}
+  ]
+ },
+ {
+  "word": "ought",
+  "zh": "应该",
+  "syllables": ["ought"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "You ought to rest now.", "zh": "你现在应该休息了。", "g": 1, "cz": [["现在", 4], ["应该", 1], ["休息", 3]]},
+   {"t": "We ought to say sorry to her.", "zh": "我们应该向她道歉。", "g": 2, "cz": [["我们", 0], ["应该", 1], ["道歉", 4]]},
+   {"t": "You ought to take an umbrella because the sky looks dark and heavy.", "zh": "天空看起来又暗又沉，你应该带把伞。", "g": 3, "cz": [["天空", 8], ["看起来", 9], ["应该", 1], ["带把伞", 5]]}
+  ]
+ },
+ {
+  "word": "outcome",
+  "zh": "结果",
+  "syllables": ["out", "come"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The outcome made us happy.", "zh": "结果让我们很开心。", "g": 1, "cz": [["结果", 1], ["开心", 4]]},
+   {"t": "We waited for the outcome of the game.", "zh": "我们等待比赛的结果。", "g": 2, "cz": [["等待", 1], ["比赛", 7], ["结果", 4]]},
+   {"t": "Nobody could guess the outcome of the close race until the last moment.", "zh": "直到最后一刻，还没有人能猜到这场激烈比赛的结果。", "g": 3, "cz": [["直到最后一刻", 12], ["猜到", 2], ["比赛", 8], ["结果", 4]]}
+  ]
+ },
+ {
+  "word": "outdoors",
+  "zh": "在户外",
+  "syllables": ["out", "doors"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "We love playing outdoors.", "zh": "我们喜欢在户外玩。", "g": 1, "cz": [["喜欢", 1], ["在户外", 3], ["玩", 2]]},
+   {"t": "The children spent the whole afternoon outdoors.", "zh": "孩子们整个下午都在户外。", "g": 2, "cz": [["孩子们", 1], ["整个下午", 5], ["户外", 6]]},
+   {"t": "On sunny days my family eats dinner outdoors in the garden behind our house.", "zh": "晴天的时候，我们一家人在屋子后面的花园里户外用餐。", "g": 3, "cz": [["晴天", 1], ["一家人", 4], ["花园", 10], ["户外用餐", 7]]}
+  ]
+ },
+ {
+  "word": "outer",
+  "zh": "向外的",
+  "syllables": ["out", "er"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "My outer coat is wet.", "zh": "我的外层外套湿了。", "g": 1, "cz": [["外层", 1], ["外套", 2], ["湿", 4]]},
+   {"t": "Please close the outer door quietly.", "zh": "请轻轻地关上外面的门。", "g": 2, "cz": [["轻轻地", 5], ["关上", 1], ["外面", 3], ["门", 4]]},
+   {"t": "The turtle's hard outer shell keeps it safe from other animals in the pond.", "zh": "乌龟坚硬的外壳使它在池塘里不受其他动物的伤害。", "g": 3, "cz": [["乌龟", 1], ["外壳", 3], ["池塘", 13], ["动物", 10]]}
+  ]
+ },
+ {
+  "word": "outgoing",
+  "zh": "外向的",
+  "syllables": ["out", "go", "ing"],
+  "tones": [1, 3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "My sister is very outgoing.", "zh": "我的妹妹很外向。", "g": 1, "cz": [["妹妹", 1], ["外向", 4]]},
+   {"t": "Our new classmate is friendly and outgoing.", "zh": "我们的新同学友好又外向。", "g": 2, "cz": [["新同学", 2], ["友好", 4], ["外向", 6]]},
+   {"t": "My outgoing cousin makes new friends quickly wherever our family travels together.", "zh": "我外向的表哥让我们全家一起旅行时总能很快交到新朋友。", "g": 3, "cz": [["外向", 1], ["表哥", 2], ["全家", 9], ["旅行", 10], ["新朋友", 5]]}
+  ]
+ },
+ {
+  "word": "outing",
+  "zh": "郊游",
+  "syllables": ["out", "ing"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our class outing was fun.", "zh": "我们班的郊游很有趣。", "g": 1, "cz": [["郊游", 2], ["有趣", 4]]},
+   {"t": "The family outing to the lake was great.", "zh": "全家去湖边的郊游棒极了。", "g": 2, "cz": [["全家", 1], ["湖边", 5], ["郊游", 2], ["棒极了", 7]]},
+   {"t": "During the school outing, we saw birds and drew pictures near the river.", "zh": "在学校郊游时，我们在河边看到了小鸟，还画了画。", "g": 3, "cz": [["学校", 2], ["郊游", 3], ["河边", 12], ["小鸟", 6], ["画了画", 9]]}
+  ]
+ },
+ {
+  "word": "outline",
+  "zh": "轮廓；提纲",
+  "syllables": ["out", "line"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Draw the outline of a cat.", "zh": "画出一只猫的轮廓。", "g": 1, "cz": [["画", 0], ["猫", 5], ["轮廓", 2]]},
+   {"t": "She wrote an outline for her story first.", "zh": "她先为故事写了提纲。", "g": 2, "cz": [["她", 0], ["先", 7], ["故事", 6], ["提纲", 3]]},
+   {"t": "Before writing the report, the young scientist made a clear outline of her ideas.", "zh": "在写报告之前，这位年轻科学家先把自己的想法列成了清晰的提纲。", "g": 3, "cz": [["写报告", 3], ["科学家", 6], ["想法", 13], ["提纲", 10]]}
+  ]
+ },
+ {
+  "word": "output",
+  "zh": "产量；输出",
+  "syllables": ["out", "put"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The factory's output grew fast.", "zh": "这家工厂的产量增长很快。", "g": 1, "cz": [["工厂", 1], ["产量", 2], ["快", 4]]},
+   {"t": "The little printer's output was ten pages.", "zh": "这台小打印机的输出是十页。", "g": 2, "cz": [["打印机", 2], ["输出", 3], ["十页", 6]]},
+   {"t": "The farm's milk output this year is twice as much as last year.", "zh": "这家农场今年的牛奶产量是去年的两倍。", "g": 3, "cz": [["农场", 1], ["牛奶", 2], ["产量", 3], ["去年", 12], ["两倍", 7]]}
+  ]
+ },
+ {
+  "word": "outspoken",
+  "zh": "直率的",
+  "syllables": ["out", "spo", "ken"],
+  "tones": [1, 3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Grandma is an outspoken lady.", "zh": "奶奶是一位直率的女士。", "g": 1, "cz": [["奶奶", 0], ["直率", 3], ["女士", 4]]},
+   {"t": "Our outspoken teacher tells us the truth.", "zh": "我们直率的老师告诉我们真相。", "g": 2, "cz": [["直率", 1], ["老师", 2], ["真相", 6]]},
+   {"t": "My outspoken friend always says what she really thinks about the class play.", "zh": "我直率的朋友总是说出她对班级话剧的真实想法。", "g": 3, "cz": [["直率", 1], ["朋友", 2], ["班级话剧", 12], ["想法", 8]]}
+  ]
+ },
+ {
+  "word": "outstanding",
+  "zh": "杰出的",
+  "syllables": ["out", "stan", "ding"],
+  "tones": [1, 3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "She is an outstanding singer.", "zh": "她是一位出色的歌手。", "g": 1, "cz": [["出色", 3], ["歌手", 4]]},
+   {"t": "He got a prize for his outstanding work.", "zh": "他因出色的工作获得了一个奖。", "g": 2, "cz": [["出色", 6], ["工作", 7], ["奖", 3]]},
+   {"t": "The young pianist gave an outstanding show, so everyone stood up and clapped loudly.", "zh": "这位年轻钢琴家的演出非常出色，所以大家都站起来大声鼓掌。", "g": 3, "cz": [["钢琴家", 2], ["演出", 6], ["出色", 5], ["大声", 13], ["鼓掌", 12]]}
+  ]
+ },
+ {
+  "word": "outward",
+  "zh": "向外的；去程",
+  "syllables": ["out", "ward"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The outward trip was long.", "zh": "去程的路很长。", "g": 1, "cz": [["去程", 1], ["长", 4]]},
+   {"t": "The outward flight to Hainan took three hours.", "zh": "去海南的去程航班花了三个小时。", "g": 2, "cz": [["海南", 4], ["去程", 1], ["航班", 2], ["三个小时", 7]]},
+   {"t": "On the outward bus ride, we sang songs and watched the fields outside.", "zh": "在去程的公交车上，我们唱歌，看着窗外的田野。", "g": 3, "cz": [["去程", 2], ["公交车", 3], ["唱歌", 6], ["窗外", 12], ["田野", 11]]}
+  ]
+ },
+ {
+  "word": "oval",
+  "zh": "椭圆形的",
+  "syllables": ["o", "val"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The mirror is oval.", "zh": "这面镜子是椭圆形的。", "g": 1, "cz": [["镜子", 1], ["椭圆形", 3]]},
+   {"t": "She drew a big oval face on paper.", "zh": "她在纸上画了一个大大的椭圆脸。", "g": 2, "cz": [["纸", 7], ["画", 1], ["椭圆", 4], ["脸", 5]]},
+   {"t": "The swimming pool in the park is a huge oval with clean blue water.", "zh": "公园里的游泳池是一个巨大的椭圆形，池水干净湛蓝。", "g": 3, "cz": [["公园", 5], ["游泳池", 2], ["椭圆形", 9], ["干净", 11], ["湛蓝", 12]]}
+  ]
+ },
+ {
+  "word": "overcome",
+  "zh": "克服",
+  "syllables": ["o", "ver", "come"],
+  "tones": [5, 3, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "You can overcome this fear.", "zh": "你能克服这种恐惧。", "g": 1, "cz": [["克服", 2], ["恐惧", 4]]},
+   {"t": "She will overcome her shyness on stage.", "zh": "她会在舞台上克服自己的害羞。", "g": 2, "cz": [["舞台", 6], ["克服", 2], ["害羞", 4]]},
+   {"t": "With his coach's help, the boy can overcome his fear of deep water.", "zh": "在教练的帮助下，这个男孩能够克服对深水的恐惧。", "g": 3, "cz": [["教练", 2], ["帮助", 3], ["男孩", 5], ["克服", 7], ["深水", 11], ["恐惧", 9]]}
+  ]
+ },
+ {
+  "word": "overhead",
+  "zh": "在头顶上",
+  "syllables": ["o", "ver", "head"],
+  "tones": [5, 3, 1],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "A plane flew overhead.", "zh": "一架飞机从头顶飞过。", "g": 1, "cz": [["飞机", 1], ["头顶", 3], ["飞过", 2]]},
+   {"t": "The sun is high overhead at noon.", "zh": "中午太阳高挂在头顶上方。", "g": 2, "cz": [["中午", 6], ["太阳", 1], ["头顶", 4]]},
+   {"t": "We lay on the grass and watched white clouds move slowly overhead.", "zh": "我们躺在草地上，看着白云在头顶慢慢飘动。", "g": 3, "cz": [["草地", 4], ["白云", 8], ["头顶", 11], ["飘动", 9]]}
+  ]
+ }
+]

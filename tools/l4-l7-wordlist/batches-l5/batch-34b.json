@@ -1,0 +1,1811 @@
+[
+ {
+  "word": "violinist",
+  "zh": "小提琴手",
+  "syllables": [
+   "vi",
+   "o",
+   "lin",
+   "ist"
+  ],
+  "tones": [
+   2,
+   5,
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The violinist plays very well.",
+    "zh": "那位小提琴手拉得很好。",
+    "g": 1,
+    "cz": [
+     [
+      "小提琴手",
+      1
+     ],
+     [
+      "拉得",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The young violinist practiced for two hours.",
+    "zh": "年轻的小提琴手练习了两个小时。",
+    "g": 2,
+    "cz": [
+     [
+      "小提琴手",
+      2
+     ],
+     [
+      "练习了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The violinist in our band played a sweet song at the school show.",
+    "zh": "我们乐队的小提琴手在学校演出会上拉了一首动听的曲子。",
+    "g": 3,
+    "cz": [
+     [
+      "小提琴手",
+      1
+     ],
+     [
+      "拉了",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "virtue",
+  "zh": "美德",
+  "syllables": [
+   "vir",
+   "tue"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Patience is a great virtue.",
+    "zh": "耐心是一种伟大的美德。",
+    "g": 1,
+    "cz": [
+     [
+      "耐心",
+      0
+     ],
+     [
+      "美德",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Sharing with others shows a kind virtue.",
+    "zh": "与他人分享表现出一种善良的美德。",
+    "g": 2,
+    "cz": [
+     [
+      "分享",
+      0
+     ],
+     [
+      "美德",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandma says honesty is the best virtue and it helps us make true friends.",
+    "zh": "奶奶说诚实是最好的美德，它帮助我们交到真正的朋友。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶说",
+      0
+     ],
+     [
+      "诚实",
+      2
+     ],
+     [
+      "美德",
+      6
+     ],
+     [
+      "交到",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "virus",
+  "zh": "病毒",
+  "syllables": [
+   "vi",
+   "rus"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This medicine can fight the virus.",
+    "zh": "这种药能对抗病毒。",
+    "g": 1,
+    "cz": [
+     [
+      "药",
+      1
+     ],
+     [
+      "对抗",
+      3
+     ],
+     [
+      "病毒",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The doctor told us how the virus spreads.",
+    "zh": "医生告诉我们病毒是如何传播的。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "病毒",
+      6
+     ],
+     [
+      "传播",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Last winter many people stayed home because a bad virus was going around.",
+    "zh": "去年冬天很多人待在家里，因为一种严重的病毒正在流行。",
+    "g": 3,
+    "cz": [
+     [
+      "待在家里",
+      5
+     ],
+     [
+      "病毒",
+      9
+     ],
+     [
+      "流行",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "visa",
+  "zh": "签证",
+  "syllables": [
+   "vi",
+   "sa"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "You need a visa for America.",
+    "zh": "你去美国需要签证。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "美国",
+      5
+     ],
+     [
+      "需要",
+      1
+     ],
+     [
+      "签证",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad applied for a visa to Canada.",
+    "zh": "爸爸申请了去加拿大的签证。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "申请了",
+      1
+     ],
+     [
+      "加拿大",
+      6
+     ],
+     [
+      "签证",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The officer checked our passports and visas before we got on the plane.",
+    "zh": "在我们上飞机之前，工作人员检查了我们的护照和签证。",
+    "g": 3,
+    "cz": [
+     [
+      "上飞机",
+      12
+     ],
+     [
+      "检查了",
+      2
+     ],
+     [
+      "护照",
+      4
+     ],
+     [
+      "签证",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "visual",
+  "zh": "视觉的",
+  "syllables": [
+   "vi",
+   "sual"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The film has amazing visual effects.",
+    "zh": "这部电影有惊人的视觉效果。",
+    "g": 1,
+    "cz": [
+     [
+      "电影",
+      1
+     ],
+     [
+      "惊人的",
+      3
+     ],
+     [
+      "视觉效果",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The game uses bright visual effects to teach letters.",
+    "zh": "这个游戏用明亮的视觉效果来教字母。",
+    "g": 2,
+    "cz": [
+     [
+      "游戏",
+      1
+     ],
+     [
+      "视觉效果",
+      4
+     ],
+     [
+      "教",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our art teacher asked us to make a visual picture of our favorite animal.",
+    "zh": "美术老师让我们把自己最喜欢的动物做成视觉图画。",
+    "g": 3,
+    "cz": [
+     [
+      "美术老师",
+      2
+     ],
+     [
+      "让我们",
+      4
+     ],
+     [
+      "视觉图画",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vital",
+  "zh": "至关重要的",
+  "syllables": [
+   "vi",
+   "tal"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Water is vital for life.",
+    "zh": "水对生命至关重要。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "生命",
+      4
+     ],
+     [
+      "至关重要",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Good sleep is vital for growing kids.",
+    "zh": "良好的睡眠对成长中的孩子至关重要。",
+    "g": 2,
+    "cz": [
+     [
+      "睡眠",
+      1
+     ],
+     [
+      "孩子",
+      6
+     ],
+     [
+      "至关重要",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The coach said warm-up exercises are vital before a big running race.",
+    "zh": "教练说热身运动在大型跑步比赛前至关重要。",
+    "g": 3,
+    "cz": [
+     [
+      "教练说",
+      1
+     ],
+     [
+      "热身运动",
+      3
+     ],
+     [
+      "比赛",
+      11
+     ],
+     [
+      "至关重要",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vivid",
+  "zh": "生动的",
+  "syllables": [
+   "viv",
+   "id"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The dream was very vivid.",
+    "zh": "这个梦非常生动。",
+    "g": 1,
+    "cz": [
+     [
+      "梦",
+      1
+     ],
+     [
+      "生动",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My little sister drew a vivid picture of spring.",
+    "zh": "我妹妹画了一幅生动的春天的图画。",
+    "g": 2,
+    "cz": [
+     [
+      "妹妹",
+      2
+     ],
+     [
+      "画了",
+      3
+     ],
+     [
+      "生动的",
+      5
+     ],
+     [
+      "图画",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The writer gave a vivid description of the sea and its big waves.",
+    "zh": "作家对大海和它的巨浪作了生动的描写。",
+    "g": 3,
+    "cz": [
+     [
+      "作家",
+      1
+     ],
+     [
+      "大海",
+      8
+     ],
+     [
+      "生动的",
+      4
+     ],
+     [
+      "描写",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vocabulary",
+  "zh": "词汇",
+  "syllables": [
+   "vo",
+   "cab",
+   "u",
+   "lary"
+  ],
+  "tones": [
+   5,
+   1,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Reading helps my vocabulary grow.",
+    "zh": "阅读帮助我的词汇增长。",
+    "g": 1,
+    "cz": [
+     [
+      "阅读",
+      0
+     ],
+     [
+      "词汇",
+      3
+     ],
+     [
+      "增长",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "I learn new English words to build my vocabulary.",
+    "zh": "我学习新的英语单词来增加词汇量。",
+    "g": 2,
+    "cz": [
+     [
+      "学习",
+      1
+     ],
+     [
+      "英语单词",
+      3
+     ],
+     [
+      "词汇量",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Keep a notebook and write every new word in it to grow your vocabulary.",
+    "zh": "准备一个笔记本，把每个新单词写进去，让词汇快速增长。",
+    "g": 3,
+    "cz": [
+     [
+      "笔记本",
+      2
+     ],
+     [
+      "新单词",
+      7
+     ],
+     [
+      "词汇",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "volcano",
+  "zh": "火山",
+  "syllables": [
+   "vol",
+   "ca",
+   "no"
+  ],
+  "tones": [
+   5,
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The volcano is very quiet now.",
+    "zh": "火山现在很安静。",
+    "g": 1,
+    "cz": [
+     [
+      "火山",
+      1
+     ],
+     [
+      "安静",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Smoke rose from the top of the volcano.",
+    "zh": "烟从火山顶上冒了出来。",
+    "g": 2,
+    "cz": [
+     [
+      "烟",
+      0
+     ],
+     [
+      "火山",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In science class we watched a video of a volcano with red hot lava.",
+    "zh": "在科学课上我们看了一段火山喷出红色炽热岩浆的视频。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      1
+     ],
+     [
+      "看了",
+      4
+     ],
+     [
+      "火山",
+      9
+     ],
+     [
+      "岩浆",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "voluntary",
+  "zh": "自愿的",
+  "syllables": [
+   "vol",
+   "un",
+   "tar",
+   "y"
+  ],
+  "tones": [
+   1,
+   5,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "His help was completely voluntary.",
+    "zh": "他的帮助完全是自愿的。",
+    "g": 1,
+    "cz": [
+     [
+      "帮助",
+      1
+     ],
+     [
+      "自愿的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She does voluntary work at the animal home.",
+    "zh": "她在动物收容所做自愿的工作。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "动物",
+      6
+     ],
+     [
+      "自愿的",
+      2
+     ],
+     [
+      "工作",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Every Saturday Tom does voluntary cleaning in the park near his house.",
+    "zh": "每个星期六汤姆都在他家附近的公园里做自愿的清洁工作。",
+    "g": 3,
+    "cz": [
+     [
+      "星期六",
+      1
+     ],
+     [
+      "汤姆",
+      2
+     ],
+     [
+      "公园",
+      8
+     ],
+     [
+      "自愿的",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "voyage",
+  "zh": "航行",
+  "syllables": [
+   "voy",
+   "age"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The ship began a long voyage.",
+    "zh": "轮船开始了漫长的航行。",
+    "g": 1,
+    "cz": [
+     [
+      "轮船",
+      1
+     ],
+     [
+      "航行",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Their voyage across the sea took three months.",
+    "zh": "他们的越洋航行花了三个月。",
+    "g": 2,
+    "cz": [
+     [
+      "航行",
+      1
+     ],
+     [
+      "三个月",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Sailors on the first voyage wrote about strange fish and big waves.",
+    "zh": "首次航行中的水手写下了奇怪的鱼和大浪。",
+    "g": 3,
+    "cz": [
+     [
+      "首次航行",
+      4
+     ],
+     [
+      "水手",
+      0
+     ],
+     [
+      "大浪",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wag",
+  "zh": "摇动",
+  "syllables": [
+   "wag"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Dogs wag their happy tails.",
+    "zh": "狗摇动它们快乐的尾巴。",
+    "g": 1,
+    "cz": [
+     [
+      "狗",
+      0
+     ],
+     [
+      "摇动",
+      1
+     ],
+     [
+      "尾巴",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little dog wagged its tail at me.",
+    "zh": "那只小狗朝我摇动尾巴。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      2
+     ],
+     [
+      "摇动尾巴",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "When the boy came home his dog ran out and wagged its tail fast.",
+    "zh": "男孩回家时，他的狗跑出来飞快地摇动尾巴。",
+    "g": 3,
+    "cz": [
+     [
+      "男孩",
+      2
+     ],
+     [
+      "狗",
+      6
+     ],
+     [
+      "摇动尾巴",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wage",
+  "zh": "工资",
+  "syllables": [
+   "wage"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad gets his wage today.",
+    "zh": "爸爸今天领工资。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "今天",
+      4
+     ],
+     [
+      "工资",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The workers asked the boss for a higher wage.",
+    "zh": "工人们请求老板提高工资。",
+    "g": 2,
+    "cz": [
+     [
+      "工人们",
+      1
+     ],
+     [
+      "老板",
+      4
+     ],
+     [
+      "提高",
+      7
+     ],
+     [
+      "工资",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "My cousin saves part of his weekly wage to buy books about stars.",
+    "zh": "我表哥把每周工资的一部分存下来买关于星星的书。",
+    "g": 3,
+    "cz": [
+     [
+      "表哥",
+      1
+     ],
+     [
+      "每周工资",
+      7
+     ],
+     [
+      "存下来",
+      2
+     ],
+     [
+      "书",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "waist",
+  "zh": "腰",
+  "syllables": [
+   "waist"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The belt goes round your waist.",
+    "zh": "腰带绕着你的腰。",
+    "g": 1,
+    "cz": [
+     [
+      "腰带",
+      1
+     ],
+     [
+      "腰",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "This jacket is too wide at the waist.",
+    "zh": "这件夹克腰部太宽了。",
+    "g": 2,
+    "cz": [
+     [
+      "夹克",
+      1
+     ],
+     [
+      "腰部",
+      7
+     ],
+     [
+      "太宽",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The tailor measured her waist and made a beautiful red dress for the party.",
+    "zh": "裁缝量了她的腰，为她做了一条漂亮的红色连衣裙。",
+    "g": 3,
+    "cz": [
+     [
+      "裁缝",
+      1
+     ],
+     [
+      "腰",
+      4
+     ],
+     [
+      "连衣裙",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "waiter",
+  "zh": "服务员",
+  "syllables": [
+   "wait",
+   "er"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The waiter brings us menus.",
+    "zh": "服务员给我们拿来菜单。",
+    "g": 1,
+    "cz": [
+     [
+      "服务员",
+      1
+     ],
+     [
+      "菜单",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A friendly waiter took our order at lunch.",
+    "zh": "午餐时一位友好的服务员记下我们点的菜。",
+    "g": 2,
+    "cz": [
+     [
+      "午餐时",
+      7
+     ],
+     [
+      "友好的",
+      1
+     ],
+     [
+      "服务员",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The waiter carried three plates of hot soup to our table very carefully.",
+    "zh": "服务员非常小心地把三盘热汤端到我们桌上。",
+    "g": 3,
+    "cz": [
+     [
+      "服务员",
+      1
+     ],
+     [
+      "三盘热汤",
+      4
+     ],
+     [
+      "端到",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "waitress",
+  "zh": "女服务员",
+  "syllables": [
+   "wait",
+   "ress"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The waitress smiles at everyone.",
+    "zh": "女服务员对每个人微笑。",
+    "g": 1,
+    "cz": [
+     [
+      "女服务员",
+      1
+     ],
+     [
+      "微笑",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The waitress brought my orange juice quickly.",
+    "zh": "女服务员很快端来了我的橙汁。",
+    "g": 2,
+    "cz": [
+     [
+      "女服务员",
+      1
+     ],
+     [
+      "很快",
+      6
+     ],
+     [
+      "橙汁",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A kind waitress helped the old man choose a small cake and some milk.",
+    "zh": "一位善良的女服务员帮老人选了一块小蛋糕和一些牛奶。",
+    "g": 3,
+    "cz": [
+     [
+      "善良的",
+      1
+     ],
+     [
+      "女服务员",
+      2
+     ],
+     [
+      "老人",
+      5
+     ],
+     [
+      "牛奶",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "walkman",
+  "zh": "随身听",
+  "syllables": [
+   "walk",
+   "man"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My old walkman still works.",
+    "zh": "我的旧随身听还能用。",
+    "g": 1,
+    "cz": [
+     [
+      "随身听",
+      2
+     ],
+     [
+      "还能用",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She carries her walkman when she jogs.",
+    "zh": "她慢跑时带着随身听。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "慢跑时",
+      6
+     ],
+     [
+      "随身听",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa found his old walkman in a box and played tapes from years ago.",
+    "zh": "爷爷在一个盒子里找到他的旧随身听，播放了多年前的磁带。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "随身听",
+      4
+     ],
+     [
+      "磁带",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wallet",
+  "zh": "钱包",
+  "syllables": [
+   "wal",
+   "let"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My wallet is in my bag.",
+    "zh": "我的钱包在书包里。",
+    "g": 1,
+    "cz": [
+     [
+      "钱包",
+      1
+     ],
+     [
+      "书包",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Uncle Li keeps his cards in a brown wallet.",
+    "zh": "李叔叔把他的卡放在一个棕色钱包里。",
+    "g": 2,
+    "cz": [
+     [
+      "李叔叔",
+      0
+     ],
+     [
+      "卡",
+      4
+     ],
+     [
+      "棕色钱包",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Tom lost his wallet on the bus, but the kind driver found it.",
+    "zh": "汤姆在公交车上丢了钱包，但好心的司机找到了它。",
+    "g": 3,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "丢了",
+      1
+     ],
+     [
+      "钱包",
+      3
+     ],
+     [
+      "司机",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "walnut",
+  "zh": "核桃",
+  "syllables": [
+   "wal",
+   "nut"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like walnut ice cream.",
+    "zh": "我喜欢核桃冰淇淋。",
+    "g": 1,
+    "cz": [
+     [
+      "核桃",
+      2
+     ],
+     [
+      "冰淇淋",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The cake has nuts and walnut pieces on top.",
+    "zh": "蛋糕上面有坚果和核桃块。",
+    "g": 2,
+    "cz": [
+     [
+      "蛋糕",
+      1
+     ],
+     [
+      "坚果",
+      3
+     ],
+     [
+      "核桃块",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma cracked a walnut with a small hammer and gave it to me.",
+    "zh": "奶奶用小锤子敲开一个核桃，把它给我吃。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "核桃",
+      3
+     ],
+     [
+      "给我吃",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wander",
+  "zh": "漫步",
+  "syllables": [
+   "wan",
+   "der"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Cats wander around at night.",
+    "zh": "猫在夜里四处漫步。",
+    "g": 1,
+    "cz": [
+     [
+      "猫",
+      0
+     ],
+     [
+      "夜里",
+      4
+     ],
+     [
+      "漫步",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The lost puppy wandered along the quiet street.",
+    "zh": "迷路的小狗沿着安静的街道漫步。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      2
+     ],
+     [
+      "街道",
+      7
+     ],
+     [
+      "漫步",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "On holiday we loved to wander through little streets and look at old shops.",
+    "zh": "度假时我们喜欢漫步在小街道上，看看古老的商店。",
+    "g": 3,
+    "cz": [
+     [
+      "度假时",
+      1
+     ],
+     [
+      "漫步",
+      5
+     ],
+     [
+      "街道",
+      8
+     ],
+     [
+      "商店",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ward",
+  "zh": "病房",
+  "syllables": [
+   "ward"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The hospital ward is quiet.",
+    "zh": "医院的病房很安静。",
+    "g": 1,
+    "cz": [
+     [
+      "病房",
+      2
+     ],
+     [
+      "安静",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The nurse works in the children's ward.",
+    "zh": "护士在儿科病房工作。",
+    "g": 2,
+    "cz": [
+     [
+      "护士",
+      1
+     ],
+     [
+      "病房",
+      6
+     ],
+     [
+      "工作",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Each morning the doctor walks through the ward and talks kindly to every patient.",
+    "zh": "每天早晨医生走过病房，亲切地和每位病人交谈。",
+    "g": 3,
+    "cz": [
+     [
+      "每天早晨",
+      1
+     ],
+     [
+      "医生",
+      3
+     ],
+     [
+      "病房",
+      7
+     ],
+     [
+      "病人",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "warehouse",
+  "zh": "仓库",
+  "syllables": [
+   "ware",
+   "house"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The warehouse stores many boxes.",
+    "zh": "仓库存放许多箱子。",
+    "g": 1,
+    "cz": [
+     [
+      "仓库",
+      1
+     ],
+     [
+      "箱子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Workers move big boxes inside the warehouse.",
+    "zh": "工人们把大箱子搬进仓库。",
+    "g": 2,
+    "cz": [
+     [
+      "工人们",
+      0
+     ],
+     [
+      "箱子",
+      3
+     ],
+     [
+      "搬进",
+      1
+     ],
+     [
+      "仓库",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The tall warehouse near the river keeps food and clothes for our town.",
+    "zh": "河边高大的仓库为镇上保管食物和衣服。",
+    "g": 3,
+    "cz": [
+     [
+      "河边",
+      5
+     ],
+     [
+      "仓库",
+      2
+     ],
+     [
+      "食物",
+      7
+     ],
+     [
+      "衣服",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "warmth",
+  "zh": "温暖",
+  "syllables": [
+   "warmth"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The blanket gives us warmth.",
+    "zh": "毛毯给我们温暖。",
+    "g": 1,
+    "cz": [
+     [
+      "毛毯",
+      1
+     ],
+     [
+      "温暖",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her smile filled the room with warmth.",
+    "zh": "她的微笑让房间充满温暖。",
+    "g": 2,
+    "cz": [
+     [
+      "微笑",
+      1
+     ],
+     [
+      "房间",
+      4
+     ],
+     [
+      "温暖",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "On cold days, soup and kind words bring warmth to everyone in the family.",
+    "zh": "在寒冷的日子里，热汤和亲切的话语给全家人带来温暖。",
+    "g": 3,
+    "cz": [
+     [
+      "寒冷",
+      1
+     ],
+     [
+      "热汤",
+      3
+     ],
+     [
+      "温暖",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "warning",
+  "zh": "警告",
+  "syllables": [
+   "warn",
+   "ing"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The sign gives a warning.",
+    "zh": "这个标志给出警告。",
+    "g": 1,
+    "cz": [
+     [
+      "标志",
+      1
+     ],
+     [
+      "警告",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom gave me a warning about the hot stove.",
+    "zh": "妈妈就滚烫的炉子给了我一个警告。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "炉子",
+      8
+     ],
+     [
+      "警告",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The weather report gave a strong warning about the big storm coming tonight.",
+    "zh": "天气预报对今晚来临的大风暴发出了强烈的警告。",
+    "g": 3,
+    "cz": [
+     [
+      "天气预报",
+      2
+     ],
+     [
+      "大风暴",
+      10
+     ],
+     [
+      "警告",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "washroom",
+  "zh": "洗手间",
+  "syllables": [
+   "wash",
+   "room"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Where is the washroom, please?",
+    "zh": "请问洗手间在哪里？",
+    "g": 1,
+    "cz": [
+     [
+      "请问",
+      0
+     ],
+     [
+      "洗手间",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Please wash your hands in the washroom.",
+    "zh": "请在洗手间里洗手。",
+    "g": 2,
+    "cz": [
+     [
+      "洗手间",
+      6
+     ],
+     [
+      "洗手",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The washroom on the second floor is new, clean and very bright.",
+    "zh": "二楼的洗手间又新又干净又明亮。",
+    "g": 3,
+    "cz": [
+     [
+      "二楼",
+      4
+     ],
+     [
+      "洗手间",
+      1
+     ],
+     [
+      "干净",
+      8
+     ],
+     [
+      "明亮",
+      11
+     ]
+    ]
+   }
+  ]
+ }
+]
