@@ -540,7 +540,7 @@ var shake = 0, bgShake = 0, pulse = 0, punch = 0, overlayA = 0;   // bgShake: bo
 var hitFlashLane = -1, hitFlashAt = -9;
 
 var phase = 'word';                     // 'word' | 'sentence'
-var settings = { difficulty: 0, runLen: 2, echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0 };   // difficulty 0 = starter 500; runLen 2 = 20 words a run (the deck's length); bombs are opt-in; keycaps 0 = D F J K for keyboard beginners
+var settings = { difficulty: 0, runLen: 0, echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0 };   // difficulty 0 = starter 500; runLen 0 = 10 words a run — the default shrank from 20, the small sitters finish a run (user call, 2026-12-07); bombs are opt-in; keycaps 0 = D F J K for keyboard beginners
 var IS_TOUCH = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);   // coarse pointer ONLY — 'ontouchstart' in window is always true on desktop Chrome and mis-fired every touch downgrade on Macs (fonts, copy, pads all shrank)
 if (/[?&]touch/.test(location.search)) IS_TOUCH = true;   // staging: audit the touch-only path on a desktop
 function saveSet() { try { localStorage.setItem('wb-settings', JSON.stringify(settings)); } catch (e) {} }
@@ -1731,6 +1731,7 @@ function draw() {
   if (state === 'icons') { drawIconSheet(); cx.restore(); return; }
   if (state === 'book') { drawBook(); cx.restore(); return; }
 
+  if (!WORDS || !WORDS[wordIx]) { cx.restore(); drawChrome(t); return; }   // deck not dealt yet (shot staging waits on the async words.json) — chrome only, no ERR frame
   var wd = WORDS[wordIx];               // no countdown — blocks start falling straight away
   // lanes
   var lw = W / LANES;
@@ -1885,36 +1886,36 @@ function draw() {
   }
   cx.globalAlpha = 1;
   cx.restore(); cx.save();             // UI layer: HUD/pads/banner stay screen-pinned — punch/shake only shake the playfield
-  // HUD: combo capsule (kid, left) / score pill with coin / progress pill (parent, right)
+  // HUD: score pill with coin (leftmost, snug — the score only ever grows, so it shifts once and settles, never blinks back) / combo capsule after it / progress pill (parent, right)
   cx.textBaseline = 'middle'; cx.textAlign = 'left';
+  var scFs = W < 560 ? 13 : 15, cbFs = W < 560 ? 14 : 18;
+  cx.font = '600 ' + scFs + 'px ' + FONT;
+  var scTxt = '' + score;
+  var scW = 27 + cx.measureText(scTxt).width + 12;      // coin + digits, snug to the content
+  cx.fillStyle = 'rgba(255,255,255,0.07)';
+  roundRect(14, 14, scW, 36, 18); cx.fill();
+  cx.strokeStyle = 'rgba(255,255,255,0.16)';
+  cx.lineWidth = 2; roundRect(14, 14, scW, 36, 18); cx.stroke();
+  cx.fillStyle = '#ffe14d';                             // coin mark: same gold as the payoff float
+  cx.beginPath(); cx.arc(27, 32, 8.5, 0, 7); cx.fill();
+  cx.strokeStyle = 'rgba(10,12,26,0.4)';
+  cx.beginPath(); cx.arc(27, 32, 8.5, 0, 7); cx.stroke();
+  cx.fillStyle = 'rgba(255,255,255,0.6)';
+  cx.beginPath(); cx.arc(24, 29.5, 2.2, 0, 7); cx.fill();   // glint, same trick as the payoff coin
+  cx.fillStyle = '#e8e8f0';
+  cx.fillText(scTxt, 41, 33);
   var cbTxt = combo > 1 ? 'COMBO x' + combo : 'COMBO';
   var hot = combo >= 5;
-  cx.font = '600 18px ' + FONT;
-  var cbW = 140;                                        // fixed — combo counting up must not nudge the score pill beside it (user call 2026-12-07)
+  cx.font = '600 ' + cbFs + 'px ' + FONT;
+  var cbX = 14 + scW + 10;
+  var cbW = cx.measureText(cbTxt).width + 30;           // snug again — combo breathes on its own; the score anchoring the left edge never moves
   cx.fillStyle = hot ? 'rgba(255,94,156,0.20)' : 'rgba(255,255,255,0.07)';
-  roundRect(14, 14, cbW, 36, 18); cx.fill();
+  roundRect(cbX, 14, cbW, 36, 18); cx.fill();
   cx.strokeStyle = hot ? 'rgba(255,94,156,0.75)' : 'rgba(255,255,255,0.16)';
-  cx.lineWidth = 2; roundRect(14, 14, cbW, 36, 18); cx.stroke();
+  cx.lineWidth = 2; roundRect(cbX, 14, cbW, 36, 18); cx.stroke();
   cx.fillStyle = hot ? '#ff8fc0' : combo > 1 ? '#e8e8f0' : 'rgba(232,232,240,0.4)';
-  cx.fillText(cbTxt, 29, 33);
-  if (W >= 560) {                                       // score rides beside combo on wide screens; phones keep the three-item HUD — the result page still shows the big score
-    var scX = 14 + cbW + 10, scW = 86;                  // fixed width too — 4-digit scores fit, nothing reflows as it counts up
-    cx.fillStyle = 'rgba(255,255,255,0.07)';
-    roundRect(scX, 14, scW, 36, 18); cx.fill();
-    cx.strokeStyle = 'rgba(255,255,255,0.16)';
-    cx.lineWidth = 2; roundRect(scX, 14, scW, 36, 18); cx.stroke();
-    cx.fillStyle = '#ffe14d';                           // coin mark: same gold as the payoff float
-    cx.beginPath(); cx.arc(scX + 17, 32, 8.5, 0, 7); cx.fill();
-    cx.strokeStyle = 'rgba(10,12,26,0.4)';
-    cx.beginPath(); cx.arc(scX + 17, 32, 8.5, 0, 7); cx.stroke();
-    cx.fillStyle = 'rgba(255,255,255,0.6)';
-    cx.beginPath(); cx.arc(scX + 14, 29.5, 2.2, 0, 7); cx.fill();   // glint, same trick as the payoff coin
-    cx.font = '600 15px ' + FONT;
-    cx.fillStyle = '#e8e8f0'; cx.textAlign = 'right';
-    cx.fillText('' + score, scX + scW - 12, 33);
-    cx.textAlign = 'left';
-  }
-  var prTxt = 'word ' + (wordIx + 1) + ' / ' + WORDS.length;   // score moved beside combo — this pill is word progress only
+  cx.fillText(cbTxt, cbX + 15, 33);
+  var prTxt = 'word ' + (wordIx + 1) + ' / ' + WORDS.length;   // score moved to the left corner — this pill is word progress only
   cx.font = (W < 560 ? 12 : 14) + 'px ' + FONT;
   var prW = cx.measureText(prTxt).width + 26;
   cx.fillStyle = 'rgba(255,255,255,0.07)';
@@ -2404,7 +2405,7 @@ function draw() {
   }
   if (paused) {
     cx.globalAlpha = overlayA;           // the pause veil keeps its fade — set inside this block only
-    cx.fillStyle = 'rgba(10,10,20,0.72)'; cx.fillRect(0, 0, W, H);
+    cx.fillStyle = 'rgba(10,10,20,0.85)'; cx.fillRect(0, 0, W, H);   // 0.72 let the sentence bleed through the PAUSED type — deepened so the veil reads (user call, 2026-12-07)
     cx.fillStyle = '#fff'; cx.textAlign = 'center'; cx.textBaseline = 'middle';
     cx.font = '600 54px ' + FONT;
     cx.fillText('PAUSED', W / 2, H * 0.45);
@@ -3626,9 +3627,12 @@ if (/[?&]autoplay/.test(location.search)) {   // diagnostic: dispatch real keydo
 if (SHOT) {
   // frozen clock at 2.3s: one block at the line, two in flight, fresh hit on lane 3
   t0 = performance.now();
+  (function stage() {   // words.json went async (2026-12-06) and staging that pokes WORDS[n] started crashing every tick — wait for the spine, deal a real deck, then stage
+    if (!WORDS_ALL || !ICON_PATHS) { setTimeout(stage, 60); return; }
+    startGame();        // deals real WORDS; every branch below overwrites the pieces it stages (bombflow's move, line ~3595)
   if (/[?&]shot=3/.test(location.search)) { state = 'icons'; }   // icon preview sheet
   else if (/[?&]shot=7/.test(location.search)) {   // settings panel staging: row icons, selectors, toggles
-    settingsOpen = true;
+    settingsOpen = true; state = 'start';   // startGame dealt the deck for the other shots; the settings shot still poses on the title screen
     if (/[?&]ach=1/.test(location.search)) {   // demo unlocks: three earned, one fresh-pulsing, two silhouettes
       ACH.unlocked = { clean: 1, combo: 1, tier: 1 }; ACH.games = 12; ACH.defuseTotal = 7;
       ACH.words = {}; for (var wi7 = 0; wi7 < 34; wi7++) ACH.words['w' + wi7] = 1;
@@ -3729,6 +3733,8 @@ if (SHOT) {
     confettiBurst(laneX(3), judgeY());
   })();
   }
+  wordIx = Math.min(wordIx, WORDS.length);   // AFTER the branches set their staged indexes — drawResult walks WORDS[ci] up to wordIx, an outrunning index throws and smears the canvas
+  })();
 }
 
 // ?pausetest : headless repro harness — scripted pause/resume, state dumped into <title>
@@ -3776,6 +3782,7 @@ function frame() {
   else if (++frames % 240 === 0) resize();                 // steady-state fallback on a 4s cadence
   try { update(); draw(); } catch (e) {                    // a thrown error kills the rest of this frame and every frame after it — pin it on-screen so any screenshot IS the diagnosis
     lastErr = e;
+    cx.setTransform(DPR, 0, 0, DPR, 0, 0);                 // draw died between its save and its restore — drop the orphaned transform, or every later frame compounds it into a giant smear (shot=9 real-world catch, 2026-12-07)
     if (document.title.indexOf('ERR') < 0) document.title = 'ERR ' + (e.message || e);
   }
   lastFrame = nw;
