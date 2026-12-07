@@ -1,0 +1,2073 @@
+[
+ {
+  "word": "ash",
+  "zh": "灰烬",
+  "syllables": [
+   "ash"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The ash is still warm.",
+    "zh": "灰烬还是温的。",
+    "g": 1,
+    "cz": [
+     [
+      "灰烬",
+      1
+     ],
+     [
+      "还是温的",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Smoke left a lot of ash on the table.",
+    "zh": "烟在桌上留下很多灰烬。",
+    "g": 2,
+    "cz": [
+     [
+      "烟",
+      0
+     ],
+     [
+      "在桌上",
+      6
+     ],
+     [
+      "留下",
+      1
+     ],
+     [
+      "很多",
+      2
+     ],
+     [
+      "灰烬",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After the fire went out, dad cleaned the cold ash out of the grill.",
+    "zh": "火熄灭后，爸爸把炉子里冷冷的灰烬清理了出去。",
+    "g": 3,
+    "cz": [
+     [
+      "火熄灭后",
+      0
+     ],
+     [
+      "爸爸",
+      5
+     ],
+     [
+      "把炉子里",
+      10
+     ],
+     [
+      "冷冷的灰烬",
+      9
+     ],
+     [
+      "清理了出去",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ashamed",
+  "zh": "惭愧的",
+  "syllables": [
+   "a",
+   "shamed"
+  ],
+  "tones": [
+   5,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He felt ashamed of the mess.",
+    "zh": "他为这团乱糟糟感到惭愧。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "为这团乱糟糟",
+      3
+     ],
+     [
+      "感到惭愧",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "I felt ashamed when I forgot her name.",
+    "zh": "我忘了她的名字，感到很惭愧。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "忘了她的名字",
+      5
+     ],
+     [
+      "感到很惭愧",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Tom was so ashamed of his low score that he hid the paper quickly.",
+    "zh": "汤姆为自己的低分感到非常惭愧，赶紧把试卷藏了起来。",
+    "g": 3,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "为自己的低分",
+      4
+     ],
+     [
+      "感到非常惭愧",
+      3
+     ],
+     [
+      "赶紧",
+      13
+     ],
+     [
+      "把试卷",
+      11
+     ],
+     [
+      "藏了起来",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "aspect",
+  "zh": "方面",
+  "syllables": [
+   "as",
+   "pect"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like every aspect of school.",
+    "zh": "我喜欢学校的每个方面。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "学校的",
+      4
+     ],
+     [
+      "每个方面",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The best aspect of the trip was the food.",
+    "zh": "这次旅行最好的方面是美食。",
+    "g": 2,
+    "cz": [
+     [
+      "这次旅行",
+      3
+     ],
+     [
+      "最好的方面",
+      2
+     ],
+     [
+      "是美食",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Learning to cook taught me a new aspect of life and made me confident.",
+    "zh": "学做饭让我看到了生活的新方面，也让我更自信。",
+    "g": 3,
+    "cz": [
+     [
+      "学做饭",
+      0
+     ],
+     [
+      "让我看到了",
+      3
+     ],
+     [
+      "生活的新方面",
+      7
+     ],
+     [
+      "也让我",
+      10
+     ],
+     [
+      "更自信",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assess",
+  "zh": "评估",
+  "syllables": [
+   "as",
+   "sess"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Teachers assess our work every week.",
+    "zh": "老师每周评估我们的作业。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "每周",
+      4
+     ],
+     [
+      "评估",
+      1
+     ],
+     [
+      "我们的作业",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The coach will assess how fast each runner is.",
+    "zh": "教练会评估每个跑步者跑得有多快。",
+    "g": 2,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "会评估",
+      3
+     ],
+     [
+      "每个跑步者",
+      6
+     ],
+     [
+      "跑得有多快",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "At the end of term, teachers assess our projects and give us useful advice.",
+    "zh": "学期末，老师评估我们的项目并给出有用的建议。",
+    "g": 3,
+    "cz": [
+     [
+      "学期末",
+      0
+     ],
+     [
+      "老师",
+      5
+     ],
+     [
+      "评估",
+      6
+     ],
+     [
+      "我们的项目",
+      7
+     ],
+     [
+      "并给出",
+      10
+     ],
+     [
+      "有用的建议",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assessment",
+  "zh": "评估",
+  "syllables": [
+   "as",
+   "sess",
+   "ment"
+  ],
+  "tones": [
+   5,
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My first assessment is next Monday.",
+    "zh": "我的首次评估在下周一。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "首次",
+      1
+     ],
+     [
+      "评估",
+      2
+     ],
+     [
+      "在下周一",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The doctor gave grandma a health assessment this morning.",
+    "zh": "医生今天上午给奶奶做了健康评估。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "今天上午",
+      7
+     ],
+     [
+      "给奶奶做了",
+      2
+     ],
+     [
+      "健康评估",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher uses a fun game as an assessment to see what we learned.",
+    "zh": "老师用一个有趣的游戏作为评估，看看我们学到了什么。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "用",
+      2
+     ],
+     [
+      "一个有趣的游戏",
+      3
+     ],
+     [
+      "作为评估",
+      8
+     ],
+     [
+      "看看",
+      10
+     ],
+     [
+      "我们学到了什么",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assist",
+  "zh": "协助",
+  "syllables": [
+   "as",
+   "sist"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Nurses assist doctors in the hospital.",
+    "zh": "护士在医院协助医生。",
+    "g": 1,
+    "cz": [
+     [
+      "护士",
+      0
+     ],
+     [
+      "在医院",
+      3
+     ],
+     [
+      "协助",
+      1
+     ],
+     [
+      "医生",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My older sister often assists me with my homework.",
+    "zh": "我姐姐经常在作业上协助我。",
+    "g": 2,
+    "cz": [
+     [
+      "我姐姐",
+      0
+     ],
+     [
+      "经常",
+      3
+     ],
+     [
+      "在作业上",
+      6
+     ],
+     [
+      "协助我",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Robots assist farm workers by carrying heavy boxes from field to field.",
+    "zh": "机器人协助农场工人把沉重的箱子从一块田搬到另一块田。",
+    "g": 3,
+    "cz": [
+     [
+      "机器人",
+      0
+     ],
+     [
+      "协助",
+      1
+     ],
+     [
+      "农场工人",
+      2
+     ],
+     [
+      "把沉重的箱子",
+      5
+     ],
+     [
+      "从一块田",
+      8
+     ],
+     [
+      "搬到另一块田",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assistance",
+  "zh": "帮助",
+  "syllables": [
+   "as",
+   "sis",
+   "tance"
+  ],
+  "tones": [
+   5,
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandma needs your assistance.",
+    "zh": "奶奶需要你的帮助。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "需要",
+      1
+     ],
+     [
+      "你的帮助",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "With a little assistance, I finished the model plane.",
+    "zh": "在一点帮助下，我完成了飞机模型。",
+    "g": 2,
+    "cz": [
+     [
+      "在一点帮助下",
+      3
+     ],
+     [
+      "我完成了",
+      4
+     ],
+     [
+      "飞机模型",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The lifeguard swam over quickly and gave assistance to the boy in deep water.",
+    "zh": "救生员迅速游过去，向深水区的男孩提供了帮助。",
+    "g": 3,
+    "cz": [
+     [
+      "救生员",
+      1
+     ],
+     [
+      "迅速游过去",
+      2
+     ],
+     [
+      "向深水区的男孩",
+      8
+     ],
+     [
+      "提供了帮助",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assistant",
+  "zh": "助手",
+  "syllables": [
+   "as",
+   "sis",
+   "tant"
+  ],
+  "tones": [
+   5,
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The shop assistant is very kind.",
+    "zh": "店员非常友善。",
+    "g": 1,
+    "cz": [
+     [
+      "店员",
+      2
+     ],
+     [
+      "非常友善",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The new assistant helps the librarian shelve the books.",
+    "zh": "新来的助手帮助图书管理员把书放好。",
+    "g": 2,
+    "cz": [
+     [
+      "新来的助手",
+      2
+     ],
+     [
+      "帮助",
+      3
+     ],
+     [
+      "图书管理员",
+      4
+     ],
+     [
+      "把书放好",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Last summer my cousin worked as a lab assistant and washed the test tubes.",
+    "zh": "去年夏天我表哥当实验室助手，还负责洗试管。",
+    "g": 3,
+    "cz": [
+     [
+      "去年夏天",
+      0
+     ],
+     [
+      "我表哥",
+      2
+     ],
+     [
+      "当实验室助手",
+      8
+     ],
+     [
+      "还",
+      9
+     ],
+     [
+      "负责洗试管",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "associate",
+  "zh": "联想",
+  "syllables": [
+   "as",
+   "so",
+   "ci",
+   "ate"
+  ],
+  "tones": [
+   5,
+   1,
+   5,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Children associate rain with puddles.",
+    "zh": "孩子们把雨和水坑联系起来。",
+    "g": 1,
+    "cz": [
+     [
+      "孩子们",
+      0
+     ],
+     [
+      "把雨和水坑",
+      2
+     ],
+     [
+      "联系起来",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "I associate this old song with my summer holiday.",
+    "zh": "我把这首老歌和暑假联想在一起。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "把这首老歌",
+      2
+     ],
+     [
+      "和暑假",
+      6
+     ],
+     [
+      "联想在一起",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Many people associate the smell of fresh bread with warm memories of grandma's kitchen.",
+    "zh": "许多人把新鲜面包的香味和奶奶厨房的温暖记忆联想在一起。",
+    "g": 3,
+    "cz": [
+     [
+      "许多人",
+      0
+     ],
+     [
+      "把新鲜面包的香味",
+      4
+     ],
+     [
+      "和奶奶厨房的温暖记忆",
+      8
+     ],
+     [
+      "联想在一起",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "association",
+  "zh": "协会",
+  "syllables": [
+   "as",
+   "so",
+   "ci",
+   "a",
+   "tion"
+  ],
+  "tones": [
+   5,
+   1,
+   5,
+   5,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She joined the school association.",
+    "zh": "她加入了学校协会。",
+    "g": 1,
+    "cz": [
+     [
+      "她加入了",
+      0
+     ],
+     [
+      "学校协会",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our football association built a new field for kids.",
+    "zh": "我们的足球协会为孩子们建了新球场。",
+    "g": 2,
+    "cz": [
+     [
+      "我们的足球协会",
+      2
+     ],
+     [
+      "为孩子们",
+      7
+     ],
+     [
+      "建了新球场",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Every member of the students' association helped to clean the park last Saturday morning.",
+    "zh": "上周六上午，学生协会的每个成员都帮忙打扫了公园。",
+    "g": 3,
+    "cz": [
+     [
+      "上周六上午",
+      11
+     ],
+     [
+      "学生协会的",
+      5
+     ],
+     [
+      "每个成员",
+      0
+     ],
+     [
+      "都帮忙打扫了公园",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assume",
+  "zh": "假定",
+  "syllables": [
+   "as",
+   "sume"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't assume you know the answer.",
+    "zh": "不要想当然认为你知道答案。",
+    "g": 1,
+    "cz": [
+     [
+      "不要想当然认为",
+      1
+     ],
+     [
+      "你知道答案",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Many people assume cats dislike water.",
+    "zh": "很多人假定猫都讨厌水。",
+    "g": 2,
+    "cz": [
+     [
+      "很多人",
+      0
+     ],
+     [
+      "假定",
+      2
+     ],
+     [
+      "猫都讨厌水",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My brother always assumes the worst before tests, but he does well.",
+    "zh": "我哥哥考试前总是把结果想得很坏，但他考得不错。",
+    "g": 3,
+    "cz": [
+     [
+      "我哥哥",
+      0
+     ],
+     [
+      "考试前",
+      6
+     ],
+     [
+      "总是把结果想得很坏",
+      3
+     ],
+     [
+      "但他",
+      8
+     ],
+     [
+      "考得不错",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assumption",
+  "zh": "假定",
+  "syllables": [
+   "as",
+   "sump",
+   "tion"
+  ],
+  "tones": [
+   5,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "That assumption is completely wrong.",
+    "zh": "那个假定完全错了。",
+    "g": 1,
+    "cz": [
+     [
+      "那个假定",
+      1
+     ],
+     [
+      "完全错了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Your assumption about the weather was wrong again today.",
+    "zh": "你对天气的假定今天又错了。",
+    "g": 2,
+    "cz": [
+     [
+      "你对天气的假定",
+      1
+     ],
+     [
+      "今天又错了",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The scientist tested each assumption carefully before writing her report about the little plants.",
+    "zh": "科学家在写报告前仔细检验了关于小植物的每个假定。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "在写报告前",
+      6
+     ],
+     [
+      "仔细检验了",
+      2
+     ],
+     [
+      "关于小植物的",
+      10
+     ],
+     [
+      "每个假定",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "astonish",
+  "zh": "使惊讶",
+  "syllables": [
+   "as",
+   "ton",
+   "ish"
+  ],
+  "tones": [
+   5,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Magic tricks can astonish little kids.",
+    "zh": "魔术能让小孩子惊讶。",
+    "g": 1,
+    "cz": [
+     [
+      "魔术",
+      0
+     ],
+     [
+      "能让",
+      2
+     ],
+     [
+      "小孩子",
+      4
+     ],
+     [
+      "惊讶",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The giant cake will astonish everyone at the party.",
+    "zh": "巨大的蛋糕会让派对上的每个人惊讶。",
+    "g": 2,
+    "cz": [
+     [
+      "巨大的蛋糕",
+      0
+     ],
+     [
+      "会让",
+      3
+     ],
+     [
+      "派对上的",
+      6
+     ],
+     [
+      "每个人",
+      5
+     ],
+     [
+      "惊讶",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The clever scientist's new invention will astonish the whole school at the science fair.",
+    "zh": "这位聪明科学家的发明将在科技节上让全校惊讶。",
+    "g": 3,
+    "cz": [
+     [
+      "这位聪明科学家的发明",
+      2
+     ],
+     [
+      "将",
+      5
+     ],
+     [
+      "在科技节上",
+      11
+     ],
+     [
+      "让全校",
+      9
+     ],
+     [
+      "惊讶",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "astronaut",
+  "zh": "宇航员",
+  "syllables": [
+   "as",
+   "tro",
+   "naut"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The astronaut floats in space.",
+    "zh": "宇航员漂浮在太空里。",
+    "g": 1,
+    "cz": [
+     [
+      "宇航员",
+      1
+     ],
+     [
+      "漂浮在太空里",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My cousin wants to become an astronaut one day.",
+    "zh": "我表哥想有一天成为宇航员。",
+    "g": 2,
+    "cz": [
+     [
+      "我表哥",
+      0
+     ],
+     [
+      "想有一天",
+      7
+     ],
+     [
+      "成为宇航员",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The young astronaut trained for five years before her first trip around the earth.",
+    "zh": "这位年轻宇航员在首次绕地飞行前训练了五年。",
+    "g": 3,
+    "cz": [
+     [
+      "这位年轻宇航员",
+      2
+     ],
+     [
+      "在首次绕地飞行前",
+      7
+     ],
+     [
+      "训练了五年",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "astronomer",
+  "zh": "天文学家",
+  "syllables": [
+   "as",
+   "tron",
+   "o",
+   "mer"
+  ],
+  "tones": [
+   5,
+   1,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The astronomer watches the stars nightly.",
+    "zh": "天文学家每晚观测星星。",
+    "g": 1,
+    "cz": [
+     [
+      "天文学家",
+      1
+     ],
+     [
+      "每晚",
+      5
+     ],
+     [
+      "观测星星",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A famous astronomer discovered a new planet last month.",
+    "zh": "一位著名天文学家上月发现了一颗新行星。",
+    "g": 2,
+    "cz": [
+     [
+      "一位著名天文学家",
+      2
+     ],
+     [
+      "上月",
+      7
+     ],
+     [
+      "发现了一颗新行星",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "When I grow up, I want to be an astronomer and study stars.",
+    "zh": "我长大后想当天文学家去研究星星。",
+    "g": 3,
+    "cz": [
+     [
+      "我长大后",
+      0
+     ],
+     [
+      "想当天文学家",
+      9
+     ],
+     [
+      "去研究星星",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "astronomy",
+  "zh": "天文学",
+  "syllables": [
+   "as",
+   "tron",
+   "o",
+   "my"
+  ],
+  "tones": [
+   5,
+   1,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We learn astronomy in science club.",
+    "zh": "我们在科学社学天文学。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "在科学社",
+      3
+     ],
+     [
+      "学天文学",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Astronomy helps us understand the sun, moon and stars.",
+    "zh": "天文学帮助我们理解太阳、月亮和星星。",
+    "g": 2,
+    "cz": [
+     [
+      "天文学",
+      0
+     ],
+     [
+      "帮助我们",
+      1
+     ],
+     [
+      "理解",
+      3
+     ],
+     [
+      "太阳、月亮和星星",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa's old telescope started my love of astronomy when we watched the moon together.",
+    "zh": "和爷爷一起看月亮时，旧望远镜让我爱上了天文学。",
+    "g": 3,
+    "cz": [
+     [
+      "和爷爷一起看月亮时",
+      8
+     ],
+     [
+      "旧望远镜",
+      0
+     ],
+     [
+      "让我",
+      9
+     ],
+     [
+      "爱上了天文学",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "athlete",
+  "zh": "运动员",
+  "syllables": [
+   "ath",
+   "lete"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The athlete runs very fast.",
+    "zh": "这位运动员跑得非常快。",
+    "g": 1,
+    "cz": [
+     [
+      "这位",
+      0
+     ],
+     [
+      "运动员",
+      1
+     ],
+     [
+      "跑得非常快",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Each athlete at the games trained hard for years.",
+    "zh": "运动会上的每个运动员都苦练了多年。",
+    "g": 2,
+    "cz": [
+     [
+      "运动会上的",
+      2
+     ],
+     [
+      "每个运动员",
+      1
+     ],
+     [
+      "都苦练了多年",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The young athlete practiced every morning before school and finally won a gold medal.",
+    "zh": "这位年轻运动员每天上学前练习，终于赢得金牌。",
+    "g": 3,
+    "cz": [
+     [
+      "这位年轻运动员",
+      2
+     ],
+     [
+      "每天上学前练习",
+      3
+     ],
+     [
+      "终于赢得金牌",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "athletic",
+  "zh": "健壮的",
+  "syllables": [
+   "ath",
+   "let",
+   "ic"
+  ],
+  "tones": [
+   5,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My brother has an athletic body.",
+    "zh": "我哥哥有健壮的身体。",
+    "g": 1,
+    "cz": [
+     [
+      "我哥哥",
+      0
+     ],
+     [
+      "有",
+      2
+     ],
+     [
+      "健壮的身体",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The athletic girl jumped over the high fence easily.",
+    "zh": "这个健壮的女孩轻松跳过了高栅栏。",
+    "g": 2,
+    "cz": [
+     [
+      "这个健壮的女孩",
+      1
+     ],
+     [
+      "轻松",
+      8
+     ],
+     [
+      "跳过了",
+      3
+     ],
+     [
+      "高栅栏",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Because he is strong and athletic, my cousin gets picked first for the team.",
+    "zh": "因为长得健壮，我表哥总被第一个选进队里。",
+    "g": 3,
+    "cz": [
+     [
+      "因为长得健壮",
+      5
+     ],
+     [
+      "我表哥",
+      6
+     ],
+     [
+      "总被第一个选进队里",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "athletics",
+  "zh": "田径运动",
+  "syllables": [
+   "ath",
+   "let",
+   "ics"
+  ],
+  "tones": [
+   5,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I love athletics and running races.",
+    "zh": "我热爱田径和跑步比赛。",
+    "g": 1,
+    "cz": [
+     [
+      "我热爱",
+      0
+     ],
+     [
+      "田径",
+      2
+     ],
+     [
+      "和跑步比赛",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "School athletics day is the best day all year.",
+    "zh": "学校田径日是一年里最好的一天。",
+    "g": 2,
+    "cz": [
+     [
+      "学校田径日",
+      1
+     ],
+     [
+      "是",
+      3
+     ],
+     [
+      "一年里最好的一天",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In summer our class does athletics on the field and enjoys every event.",
+    "zh": "夏天我们班在操场上上田径课，人人喜欢每个项目。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天",
+      1
+     ],
+     [
+      "我们班",
+      2
+     ],
+     [
+      "在操场上",
+      6
+     ],
+     [
+      "上田径课",
+      5
+     ],
+     [
+      "人人喜欢每个项目",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "atmosphere",
+  "zh": "大气；气氛",
+  "syllables": [
+   "at",
+   "mo",
+   "sphere"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The party had a happy atmosphere.",
+    "zh": "派对气氛很快乐。",
+    "g": 1,
+    "cz": [
+     [
+      "派对",
+      1
+     ],
+     [
+      "气氛",
+      5
+     ],
+     [
+      "很快乐",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Rockets must pass through the atmosphere to reach space.",
+    "zh": "火箭必须穿过大气才能到达太空。",
+    "g": 2,
+    "cz": [
+     [
+      "火箭",
+      0
+     ],
+     [
+      "必须穿过",
+      2
+     ],
+     [
+      "大气",
+      5
+     ],
+     [
+      "才能到达太空",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Scientists say the earth's atmosphere protects every living thing from the sun's harmful light.",
+    "zh": "科学家说地球大气保护所有生物免受阳光伤害。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家说",
+      0
+     ],
+     [
+      "地球大气",
+      4
+     ],
+     [
+      "保护",
+      5
+     ],
+     [
+      "所有生物",
+      6
+     ],
+     [
+      "免受阳光伤害",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "atom",
+  "zh": "原子",
+  "syllables": [
+   "at",
+   "om"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Everything is made of tiny atoms.",
+    "zh": "万物都由微小的原子构成。",
+    "g": 1,
+    "cz": [
+     [
+      "万物",
+      0
+     ],
+     [
+      "都由",
+      1
+     ],
+     [
+      "微小的原子",
+      5
+     ],
+     [
+      "构成",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The teacher drew a small atom on the board.",
+    "zh": "老师在黑板上画了一个小原子。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "在黑板上",
+      6
+     ],
+     [
+      "画了",
+      2
+     ],
+     [
+      "一个小原子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We learned that one drop of water holds millions of tiny atoms inside.",
+    "zh": "我们学到一滴水里含有数百万个微小的原子。",
+    "g": 3,
+    "cz": [
+     [
+      "我们学到",
+      0
+     ],
+     [
+      "一滴水",
+      3
+     ],
+     [
+      "里",
+      6
+     ],
+     [
+      "含有",
+      7
+     ],
+     [
+      "数百万个",
+      8
+     ],
+     [
+      "微小的原子",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "attach",
+  "zh": "系上；附上",
+  "syllables": [
+   "at",
+   "tach"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please attach your photo here.",
+    "zh": "请在这里附上你的照片。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "在这里",
+      4
+     ],
+     [
+      "附上",
+      1
+     ],
+     [
+      "你的照片",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Attach a stamp before you mail the letter.",
+    "zh": "先贴上邮票，再寄信。",
+    "g": 2,
+    "cz": [
+     [
+      "先贴上邮票",
+      0
+     ],
+     [
+      "再寄信",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad taught me to attach the trailer to the car and check every hook.",
+    "zh": "爸爸教我把拖车挂到汽车上，并检查每个挂钩。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "教我",
+      1
+     ],
+     [
+      "把拖车挂到汽车上",
+      4
+     ],
+     [
+      "并",
+      10
+     ],
+     [
+      "检查每个挂钩",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "attain",
+  "zh": "达到",
+  "syllables": [
+   "at",
+   "tain"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Work hard to attain your goal.",
+    "zh": "努力达到你的目标。",
+    "g": 1,
+    "cz": [
+     [
+      "努力",
+      0
+     ],
+     [
+      "达到",
+      3
+     ],
+     [
+      "你的目标",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She finally attained first place in the reading contest.",
+    "zh": "她终于在阅读比赛中获得了第一名。",
+    "g": 2,
+    "cz": [
+     [
+      "她终于",
+      0
+     ],
+     [
+      "在阅读比赛中",
+      5
+     ],
+     [
+      "获得了第一名",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "After years of practice, the pianist attained a level that amazed everyone.",
+    "zh": "多年练习后，这位钢琴家达到了令所有人惊叹的水平。",
+    "g": 3,
+    "cz": [
+     [
+      "多年练习后",
+      0
+     ],
+     [
+      "这位钢琴家",
+      4
+     ],
+     [
+      "达到了",
+      6
+     ],
+     [
+      "令所有人惊叹的水平",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "attempt",
+  "zh": "尝试",
+  "syllables": [
+   "at",
+   "tempt"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I will attempt the puzzle again.",
+    "zh": "我会再次尝试这个拼图。",
+    "g": 1,
+    "cz": [
+     [
+      "我会再次尝试",
+      2
+     ],
+     [
+      "这个拼图",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Her first attempt at skating ended in a fall.",
+    "zh": "她第一次尝试滑冰以摔倒告终。",
+    "g": 2,
+    "cz": [
+     [
+      "她第一次尝试",
+      2
+     ],
+     [
+      "滑冰",
+      4
+     ],
+     [
+      "以摔倒告终",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The team made one last attempt to climb to the top before the storm.",
+    "zh": "暴风雨来临前，队伍做了最后一次登顶尝试。",
+    "g": 3,
+    "cz": [
+     [
+      "暴风雨来临前",
+      11
+     ],
+     [
+      "队伍",
+      1
+     ],
+     [
+      "做了最后一次登顶尝试",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "attend",
+  "zh": "出席",
+  "syllables": [
+   "at",
+   "tend"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "All students must attend the meeting.",
+    "zh": "所有学生必须出席会议。",
+    "g": 1,
+    "cz": [
+     [
+      "所有学生",
+      0
+     ],
+     [
+      "必须",
+      2
+     ],
+     [
+      "出席",
+      3
+     ],
+     [
+      "会议",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My family will attend my sister's graduation next Friday.",
+    "zh": "我们全家下周五出席我姐姐的毕业典礼。",
+    "g": 2,
+    "cz": [
+     [
+      "我们全家",
+      0
+     ],
+     [
+      "下周五",
+      7
+     ],
+     [
+      "出席",
+      3
+     ],
+     [
+      "我姐姐的毕业典礼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma felt better this week, so she could attend my school concert last night.",
+    "zh": "奶奶这周好多了，昨晚来参加了我的学校音乐会。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "这周好多了",
+      3
+     ],
+     [
+      "昨晚",
+      12
+     ],
+     [
+      "来参加了",
+      8
+     ],
+     [
+      "我的学校音乐会",
+      9
+     ]
+    ]
+   }
+  ]
+ }
+]

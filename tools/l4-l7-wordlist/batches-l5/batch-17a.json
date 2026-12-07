@@ -1,0 +1,327 @@
+[
+ {
+  "word": "honey",
+  "zh": "蜂蜜",
+  "syllables": ["hon", "ey"],
+  "tones": [3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The honey tastes very sweet.", "zh": "蜂蜜尝起来很甜。", "g": 1, "cz": [["蜂蜜", 1], ["尝起来", 2], ["很甜", 4]]},
+   {"t": "The bear loves sweet honey in the forest.", "zh": "熊喜欢森林里的甜蜂蜜。", "g": 2, "cz": [["熊", 1], ["喜欢", 2], ["森林里", 7], ["甜", 3], ["蜂蜜", 4]]},
+   {"t": "My grandmother buys fresh honey from the farm near her village every autumn.", "zh": "我奶奶每年秋天都从她村子附近的农场买新鲜蜂蜜。", "g": 3, "cz": [["我奶奶", 1], ["每年秋天", 11], ["农场", 7], ["新鲜", 3], ["蜂蜜", 4]]}
+  ]
+ },
+ {
+  "word": "hook",
+  "zh": "钩子",
+  "syllables": ["hook"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The coat hangs on a hook.", "zh": "外套挂在钩子上。", "g": 1, "cz": [["外套", 1], ["挂", 2], ["钩子", 5]]},
+   {"t": "Hang your school bag on the hook, please.", "zh": "请把你的书包挂在钩子上。", "g": 2, "cz": [["请", 7], ["你的书包", 3], ["挂", 0], ["钩子", 6]]},
+   {"t": "Dad fixed a steel hook on the wall for our wet towels.", "zh": "爸爸在墙上装了一个钢钩子，用来挂我们的湿毛巾。", "g": 3, "cz": [["爸爸", 0], ["墙上", 7], ["钢", 3], ["钩子", 4], ["湿毛巾", 11]]}
+  ]
+ },
+ {
+  "word": "hooray",
+  "zh": "好哇",
+  "syllables": ["hoo", "ray"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "int",
+  "sents": [
+   {"t": "Hooray! We won the game.", "zh": "好哇！我们赢了比赛。", "g": 1, "cz": [["好哇", 0], ["我们", 1], ["赢", 2], ["比赛", 4]]},
+   {"t": "Hooray! The holiday starts tomorrow morning.", "zh": "好哇！假期明天早上就开始了。", "g": 2, "cz": [["好哇", 0], ["假期", 2], ["明天早上", 4], ["开始", 3]]},
+   {"t": "Hooray! Our class won first place in the school singing competition this afternoon.", "zh": "好哇！我们班今天下午在学校的唱歌比赛中得了第一名。", "g": 3, "cz": [["好哇", 0], ["我们班", 2], ["今天下午", 11], ["唱歌比赛", 10], ["得了第一名", 3]]}
+  ]
+ },
+ {
+  "word": "hopeful",
+  "zh": "充满希望的",
+  "syllables": ["hope", "ful"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I am hopeful about the test.", "zh": "我对考试充满希望。", "g": 1, "cz": [["我", 0], ["考试", 4], ["充满希望", 2]]},
+   {"t": "She is hopeful that her leg will heal soon.", "zh": "她满怀希望，觉得腿很快会好。", "g": 2, "cz": [["她", 0], ["满怀希望", 2], ["腿", 5], ["很快", 7], ["好", 8]]},
+   {"t": "The doctors are hopeful that the little girl will walk again after the operation.", "zh": "医生们满怀希望，认为小女孩手术后能重新走路。", "g": 3, "cz": [["医生们", 1], ["满怀希望", 3], ["小女孩", 7], ["手术后", 12], ["走路", 9]]}
+  ]
+ },
+ {
+  "word": "hopeless",
+  "zh": "没有希望的",
+  "syllables": ["hope", "less"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The team looks hopeless today.", "zh": "球队今天看起来没希望了。", "g": 1, "cz": [["球队", 1], ["今天", 4], ["看起来", 2], ["没希望", 3]]},
+   {"t": "He felt hopeless when he lost his wallet.", "zh": "丢了钱包时，他感到很没希望。", "g": 2, "cz": [["丢了钱包", 5], ["他", 0], ["感到", 1], ["很没希望", 2]]},
+   {"t": "Without rain for many weeks, the farmers felt hopeless about their dying crops.", "zh": "好多星期没下雨，农民们对快枯死的庄稼感到没希望。", "g": 3, "cz": [["好多星期", 3], ["没下雨", 1], ["农民们", 6], ["快枯死的庄稼", 11], ["没希望", 8]]}
+  ]
+ },
+ {
+  "word": "host",
+  "zh": "主人",
+  "syllables": ["host"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our host is very kind.", "zh": "我们的主人很友善。", "g": 1, "cz": [["我们", 0], ["主人", 1], ["友善", 4]]},
+   {"t": "The host gave each guest a warm welcome.", "zh": "主人热情地欢迎每位客人。", "g": 2, "cz": [["主人", 1], ["热情", 6], ["欢迎", 7], ["客人", 4]]},
+   {"t": "My uncle acted as the host at the big family dinner last Sunday evening.", "zh": "上周日晚上，我叔叔在大家庭聚会上当主人。", "g": 3, "cz": [["上周日晚上", 11], ["我叔叔", 1], ["大家庭", 9], ["聚会", 10], ["当主人", 5]]}
+  ]
+ },
+ {
+  "word": "hostess",
+  "zh": "女主人",
+  "syllables": ["hos", "tess"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The hostess smiles at us.", "zh": "女主人朝我们微笑。", "g": 1, "cz": [["女主人", 1], ["我们", 3], ["微笑", 2]]},
+   {"t": "A kind hostess showed us to our seats.", "zh": "一位友善的女主人带我们入座。", "g": 2, "cz": [["一位", 0], ["友善的", 1], ["女主人", 2], ["我们", 4], ["入座", 7]]},
+   {"t": "The hostess welcomed every guest with a warm smile at her birthday party.", "zh": "在生日聚会上，女主人用温暖的微笑迎接每一位客人。", "g": 3, "cz": [["生日聚会", 12], ["女主人", 1], ["温暖的微笑", 7], ["迎接", 2], ["客人", 4]]}
+  ]
+ },
+ {
+  "word": "housewife",
+  "zh": "家庭主妇",
+  "syllables": ["house", "wife"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My mother is a housewife.", "zh": "我妈妈是家庭主妇。", "g": 1, "cz": [["我妈妈", 1], ["家庭主妇", 4]]},
+   {"t": "The housewife cooks delicious meals for us every day.", "zh": "家庭主妇每天为我们做美味的饭菜。", "g": 2, "cz": [["家庭主妇", 1], ["每天", 7], ["我们", 6], ["美味的饭菜", 4]]},
+   {"t": "The busy housewife goes to the market every morning to buy fresh vegetables.", "zh": "忙碌的家庭主妇每天早上去市场买新鲜蔬菜。", "g": 3, "cz": [["忙碌的", 1], ["家庭主妇", 2], ["每天早上", 10], ["市场", 6], ["新鲜蔬菜", 12]]}
+  ]
+ },
+ {
+  "word": "howl",
+  "zh": "嚎叫",
+  "syllables": ["howl"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The wolf begins to howl.", "zh": "狼开始嚎叫。", "g": 1, "cz": [["狼", 1], ["开始", 2], ["嚎叫", 4]]},
+   {"t": "We heard a wolf howl in the dark forest.", "zh": "我们听到黑暗森林里狼的嚎叫。", "g": 2, "cz": [["我们", 0], ["听到", 1], ["黑暗森林", 7], ["狼的", 3], ["嚎叫", 4]]},
+   {"t": "The wind blows so hard that it seems to howl outside all night.", "zh": "风刮得那么大，整夜都在外面呼呼嚎叫。", "g": 3, "cz": [["风", 1], ["刮得那么大", 4], ["整夜", 11], ["在外面", 10], ["嚎叫", 9]]}
+  ]
+ },
+ {
+  "word": "humour",
+  "zh": "幽默",
+  "syllables": ["hu", "mour"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My teacher is full of humour.", "zh": "我的老师充满幽默。", "g": 1, "cz": [["我的老师", 1], ["充满", 3], ["幽默", 5]]},
+   {"t": "His jokes are full of gentle humour.", "zh": "他的笑话充满温和的幽默。", "g": 2, "cz": [["他的", 1], ["笑话", 2], ["温和的", 5], ["幽默", 6]]},
+   {"t": "A good sense of humour helps people stay happy when life gets difficult.", "zh": "良好的幽默感帮助人们在生活困难时保持快乐。", "g": 3, "cz": [["良好的", 1], ["幽默感", 4], ["帮助", 5], ["人们", 6], ["生活困难", 9], ["保持快乐", 7]]}
+  ]
+ },
+ {
+  "word": "hunger",
+  "zh": "饥饿",
+  "syllables": ["hun", "ger"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Hunger makes him feel weak.", "zh": "饥饿让他感到虚弱。", "g": 1, "cz": [["饥饿", 0], ["他", 2], ["虚弱", 4]]},
+   {"t": "Many people in the world still suffer from hunger.", "zh": "世界上许多人仍然在挨饿。", "g": 2, "cz": [["世界上", 3], ["许多人", 1], ["仍然", 5], ["挨饿", 8]]},
+   {"t": "After walking all day, the boys felt strong hunger and wanted a big dinner.", "zh": "走了一整天后，男孩们感到很饿，想要一顿大餐。", "g": 3, "cz": [["走了一整天", 2], ["男孩们", 5], ["很饿", 8], ["想要", 10], ["大餐", 13]]}
+  ]
+ },
+ {
+  "word": "hunt",
+  "zh": "打猎",
+  "syllables": ["hunt"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Lions hunt at night.", "zh": "狮子在夜里捕猎。", "g": 1, "cz": [["狮子", 0], ["夜里", 3], ["捕猎", 1]]},
+   {"t": "Early men hunted animals for food long ago.", "zh": "很久以前，早期人类捕猎动物为食。", "g": 2, "cz": [["很久以前", 6], ["早期人类", 1], ["捕猎", 2], ["动物", 3], ["为食", 5]]},
+   {"t": "The old tiger hunts alone in the deep jungle when the moon comes out.", "zh": "月亮出来时，那只年迈的老虎独自在茂密的丛林里捕猎。", "g": 3, "cz": [["月亮出来时", 11], ["年迈的老虎", 2], ["独自", 4], ["茂密的丛林", 7], ["捕猎", 3]]}
+  ]
+ },
+ {
+  "word": "hunter",
+  "zh": "猎人",
+  "syllables": ["hunt", "er"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The hunter walks in the forest.", "zh": "猎人在森林里走。", "g": 1, "cz": [["猎人", 1], ["森林", 5], ["走", 2]]},
+   {"t": "A young hunter followed the deer quietly all morning.", "zh": "一位年轻猎人整个上午悄悄跟着鹿。", "g": 2, "cz": [["一位", 0], ["年轻", 1], ["猎人", 2], ["整个上午", 8], ["悄悄", 6], ["鹿", 5]]},
+   {"t": "The skilled hunter waited quietly behind a big tree before the rabbit appeared.", "zh": "熟练的猎人在大树后静静等待，直到兔子出现。", "g": 3, "cz": [["熟练的", 1], ["猎人", 2], ["大树后", 7], ["静静等待", 4], ["直到", 9], ["兔子", 11], ["出现", 12]]}
+  ]
+ },
+ {
+  "word": "hurricane",
+  "zh": "飓风",
+  "syllables": ["hur", "ri", "cane"],
+  "tones": [2, 1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The hurricane broke many trees.", "zh": "飓风刮断了许多树。", "g": 1, "cz": [["飓风", 1], ["刮断了", 2], ["许多", 3], ["树", 4]]},
+   {"t": "The strong hurricane hit the small town last night.", "zh": "昨晚强飓风袭击了小镇。", "g": 2, "cz": [["昨晚", 7], ["强", 1], ["飓风", 2], ["袭击", 3], ["小镇", 6]]},
+   {"t": "People in the coastal city left home before the terrible hurricane arrived.", "zh": "在可怕的飓风到来之前，海边城市的人们离开了家。", "g": 3, "cz": [["可怕的", 10], ["飓风", 11], ["到来", 11], ["海边城市", 4], ["人们", 1], ["离开了家", 5]]}
+  ]
+ },
+ {
+  "word": "hydrogen",
+  "zh": "氢气",
+  "syllables": ["hy", "dro", "gen"],
+  "tones": [2, 3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Water has hydrogen in it.", "zh": "水里有氢气。", "g": 1, "cz": [["水", 0], ["氢气", 2]]},
+   {"t": "Scientists use hydrogen to make clean energy for cars.", "zh": "科学家用氢气为汽车制造清洁能源。", "g": 2, "cz": [["科学家", 1], ["氢气", 2], ["汽车", 8], ["清洁能源", 6]]},
+   {"t": "When hydrogen burns in air, it makes water and lots of heat.", "zh": "氢气在空气中燃烧时，会产生水和大量的热。", "g": 3, "cz": [["氢气", 1], ["空气中", 4], ["燃烧", 2], ["产生", 6], ["水", 7], ["热", 11]]}
+  ]
+ },
+ {
+  "word": "iceland",
+  "zh": "冰岛",
+  "syllables": ["i", "ce", "land"],
+  "tones": [1, 2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Iceland is famous for hot springs.", "zh": "冰岛以温泉闻名。", "g": 1, "cz": [["冰岛", 0], ["温泉", 4], ["闻名", 2]]},
+   {"t": "My pen friend lives in Iceland with her family.", "zh": "我的笔友和家人住在冰岛。", "g": 2, "cz": [["我的笔友", 2], ["家人", 7], ["住在", 3], ["冰岛", 5]]},
+   {"t": "Last summer my family flew to Iceland to see the waterfalls and black beaches.", "zh": "去年夏天，我们全家飞去冰岛看瀑布和黑沙滩。", "g": 3, "cz": [["去年夏天", 1], ["我们全家", 3], ["飞去", 4], ["冰岛", 6], ["瀑布", 10], ["黑沙滩", 13]]}
+  ]
+ },
+ {
+  "word": "identification",
+  "zh": "身份证明",
+  "syllables": ["i", "den", "ti", "fi", "ca", "tion"],
+  "tones": [1, 2, 3, 4, 2, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Show your identification at the gate.", "zh": "在门口出示你的身份证件。", "g": 1, "cz": [["门口", 5], ["出示", 0], ["身份证件", 2]]},
+   {"t": "Each player needs identification before joining the football club.", "zh": "每个球员加入足球俱乐部前需要身份证明。", "g": 2, "cz": [["每个球员", 1], ["加入", 5], ["足球俱乐部", 7], ["身份证明", 3]]},
+   {"t": "The bank asked my father for identification when he opened a new account there.", "zh": "我爸爸在那里开新账户时，银行要求他出示身份证件。", "g": 3, "cz": [["我爸爸", 4], ["开新账户", 9], ["银行", 1], ["要求", 2], ["身份证件", 6]]}
+  ]
+ },
+ {
+  "word": "identity",
+  "zh": "身份",
+  "syllables": ["i", "den", "ti", "ty"],
+  "tones": [1, 2, 3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The police checked his identity.", "zh": "警察查看了他的身份。", "g": 1, "cz": [["警察", 1], ["查看", 2], ["他的", 3], ["身份", 4]]},
+   {"t": "The card shows the identity of its owner.", "zh": "这张卡片显示主人的身份。", "g": 2, "cz": [["这张卡片", 1], ["显示", 2], ["主人的", 7], ["身份", 4]]},
+   {"t": "The writer of the mystery story kept her true identity secret for years.", "zh": "那位悬疑故事作家多年来一直隐藏自己的真实身份。", "g": 3, "cz": [["悬疑故事", 4], ["作家", 1], ["多年来", 11], ["隐藏", 6], ["真实身份", 9]]}
+  ]
+ },
+ {
+  "word": "idiom",
+  "zh": "习语",
+  "syllables": ["id", "i", "om"],
+  "tones": [1, 2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "English has many funny idioms.", "zh": "英语有许多有趣的习语。", "g": 1, "cz": [["英语", 0], ["许多", 2], ["有趣的", 3], ["习语", 4]]},
+   {"t": "Our teacher told us a funny English idiom today.", "zh": "今天老师给我们讲了一个有趣的英语习语。", "g": 2, "cz": [["今天", 8], ["老师", 1], ["给我们", 3], ["有趣的", 5], ["英语", 6], ["习语", 7]]},
+   {"t": "The idiom about raining cats and dogs means it is raining very hard outside.", "zh": "那个关于猫狗从天而降的习语，意思是外面雨下得很大。", "g": 3, "cz": [["关于", 2], ["猫狗", 4], ["从天而降", 3], ["习语", 1], ["意思是", 7], ["外面", 13], ["雨下得很大", 10]]}
+  ]
+ },
+ {
+  "word": "illegal",
+  "zh": "违法的",
+  "syllables": ["il", "le", "gal"],
+  "tones": [1, 2, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "It is illegal to park here.", "zh": "在这里停车是违法的。", "g": 1, "cz": [["在这里", 5], ["停车", 4], ["违法的", 2]]},
+   {"t": "Throwing rubbish into the river is illegal.", "zh": "往河里扔垃圾是非法的。", "g": 2, "cz": [["往河里", 4], ["扔垃圾", 1], ["非法的", 6]]},
+   {"t": "The police stopped the man because driving without a licence is illegal.", "zh": "警察拦下了那个男人，因为无证驾驶是违法的。", "g": 3, "cz": [["警察", 1], ["拦下了", 2], ["那个男人", 4], ["因为", 5], ["无证驾驶", 6], ["违法的", 11]]}
+  ]
+ },
+ {
+  "word": "immediate",
+  "zh": "立即的",
+  "syllables": ["im", "me", "di", "ate"],
+  "tones": [1, 2, 3, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The patient needs immediate help.", "zh": "病人需要立即救助。", "g": 1, "cz": [["病人", 1], ["需要", 2], ["立即", 3], ["救助", 4]]},
+   {"t": "The leak in the pipe needs an immediate repair.", "zh": "水管的裂缝需要立即修理。", "g": 2, "cz": [["水管的裂缝", 4], ["需要", 5], ["立即", 7], ["修理", 8]]},
+   {"t": "The doctor gave the injured player an immediate check at the football game yesterday.", "zh": "昨天的足球赛上，医生立即给受伤的球员做了检查。", "g": 3, "cz": [["昨天", 13], ["足球赛", 11], ["医生", 1], ["立即", 7], ["受伤的球员", 5], ["做了检查", 8]]}
+  ]
+ },
+ {
+  "word": "immigration",
+  "zh": "移民",
+  "syllables": ["im", "mi", "gra", "tion"],
+  "tones": [1, 2, 3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Uncle works at the immigration office.", "zh": "叔叔在移民局工作。", "g": 1, "cz": [["叔叔", 0], ["移民局", 4], ["工作", 1]]},
+   {"t": "Grandpa listened to stories about immigration at dinner.", "zh": "爷爷在晚餐时听了移民的故事。", "g": 2, "cz": [["爷爷", 0], ["晚餐", 6], ["听", 1], ["移民的故事", 5]]},
+   {"t": "The immigration officer asked our family several simple questions at the airport last month.", "zh": "上个月在机场，移民官问了我们全家几个简单的问题。", "g": 3, "cz": [["上个月", 12], ["机场", 11], ["移民官", 1], ["问了", 3], ["我们全家", 5], ["简单的问题", 8]]}
+  ]
+ },
+ {
+  "word": "import",
+  "zh": "进口",
+  "syllables": ["im", "port"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Some shops import fruit from abroad.", "zh": "有些商店从国外进口水果。", "g": 1, "cz": [["有些商店", 1], ["国外", 5], ["进口", 2], ["水果", 3]]},
+   {"t": "This shop imports sweet fruit from warm countries.", "zh": "这家商店从温暖的国家进口甜水果。", "g": 2, "cz": [["这家商店", 1], ["温暖的国家", 6], ["进口", 2], ["甜水果", 4]]},
+   {"t": "Winter was so cold that the town had to import vegetables from the south.", "zh": "冬天太冷了，镇上不得不从南方进口蔬菜。", "g": 3, "cz": [["冬天", 1], ["太冷", 3], ["镇上", 6], ["南方", 13], ["进口", 9], ["蔬菜", 10]]}
+  ]
+ },
+ {
+  "word": "importance",
+  "zh": "重要性",
+  "syllables": ["im", "por", "tance"],
+  "tones": [1, 2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I know the importance of sleep.", "zh": "我知道睡眠的重要性。", "g": 1, "cz": [["我", 0], ["知道", 1], ["睡眠", 5], ["重要性", 3]]},
+   {"t": "The teacher explained the importance of saving water.", "zh": "老师讲解了节约用水的重要性。", "g": 2, "cz": [["老师", 1], ["讲解了", 2], ["节约用水", 6], ["重要性", 4]]},
+   {"t": "Grandma often tells us about the importance of eating slowly and chewing well.", "zh": "奶奶经常告诉我们慢慢吃饭和细细咀嚼的重要性。", "g": 3, "cz": [["奶奶", 1], ["经常", 2], ["告诉我们", 3], ["慢慢吃饭", 8], ["细细咀嚼", 11], ["重要性", 6]]}
+  ]
+ },
+ {
+  "word": "impression",
+  "zh": "印象",
+  "syllables": ["im", "pres", "sion"],
+  "tones": [1, 2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The book left a deep impression.", "zh": "这本书留下了深刻的印象。", "g": 1, "cz": [["这本书", 1], ["留下了", 2], ["深刻的印象", 5]]},
+   {"t": "His first impression of the city was very good.", "zh": "他对这座城市的第一印象非常好。", "g": 2, "cz": [["他", 0], ["城市", 5], ["第一印象", 2], ["非常好", 8]]},
+   {"t": "The kind waiter made a strong impression on every visitor at the hotel.", "zh": "那位友善的服务员给酒店的每位客人留下了深刻的印象。", "g": 3, "cz": [["友善的服务员", 2], ["酒店", 11], ["客人", 9], ["留下", 3], ["深刻的印象", 6]]}
+  ]
+ }
+]

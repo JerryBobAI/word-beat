@@ -1,0 +1,2113 @@
+[
+ {
+  "word": "cycle",
+  "zh": "骑自行车",
+  "syllables": [
+   "cy",
+   "cle"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I cycle to school.",
+    "zh": "我骑自行车上学。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "骑自行车",
+      1
+     ],
+     [
+      "上学",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My dad cycles to work every day.",
+    "zh": "我爸爸每天骑自行车上班。",
+    "g": 2,
+    "cz": [
+     [
+      "我爸爸",
+      1
+     ],
+     [
+      "每天",
+      5
+     ],
+     [
+      "骑自行车",
+      2
+     ],
+     [
+      "上班",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Last summer, Tom cycled around the park with his friends every morning.",
+    "zh": "去年夏天，汤姆每天早上都和朋友们绕着公园骑自行车。",
+    "g": 3,
+    "cz": [
+     [
+      "去年夏天",
+      1
+     ],
+     [
+      "汤姆",
+      2
+     ],
+     [
+      "每天早上",
+      11
+     ],
+     [
+      "和朋友们",
+      9
+     ],
+     [
+      "绕着公园",
+      6
+     ],
+     [
+      "骑自行车",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cyclist",
+  "zh": "自行车手",
+  "syllables": [
+   "cy",
+   "clist"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cyclist is fast.",
+    "zh": "那位自行车手很快。",
+    "g": 1,
+    "cz": [
+     [
+      "那位",
+      0
+     ],
+     [
+      "自行车手",
+      1
+     ],
+     [
+      "很快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A young cyclist won the race yesterday afternoon.",
+    "zh": "昨天下午，一位年轻的自行车手赢了比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "昨天下午",
+      7
+     ],
+     [
+      "一位年轻的",
+      1
+     ],
+     [
+      "自行车手",
+      2
+     ],
+     [
+      "赢了比赛",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My uncle is a cyclist, and he rides thirty kilometres every weekend morning.",
+    "zh": "我叔叔是一名自行车手，每个周末早上都要骑三十公里。",
+    "g": 3,
+    "cz": [
+     [
+      "我叔叔",
+      1
+     ],
+     [
+      "是一名自行车手",
+      4
+     ],
+     [
+      "每个周末早上",
+      12
+     ],
+     [
+      "骑三十公里",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dam",
+  "zh": "水坝",
+  "syllables": [
+   "dam"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The dam is big.",
+    "zh": "这座水坝很大。",
+    "g": 1,
+    "cz": [
+     [
+      "这座",
+      0
+     ],
+     [
+      "水坝",
+      1
+     ],
+     [
+      "很大",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The workers built a new dam last year.",
+    "zh": "工人们去年建成了一座新水坝。",
+    "g": 2,
+    "cz": [
+     [
+      "工人们",
+      1
+     ],
+     [
+      "去年",
+      7
+     ],
+     [
+      "建成了",
+      2
+     ],
+     [
+      "新水坝",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The tall dam in the mountains stops the river and makes a beautiful lake.",
+    "zh": "山里的高大水坝拦住河水，形成了一个美丽的湖。",
+    "g": 3,
+    "cz": [
+     [
+      "山里的",
+      5
+     ],
+     [
+      "高大水坝",
+      2
+     ],
+     [
+      "拦住河水",
+      8
+     ],
+     [
+      "形成",
+      10
+     ],
+     [
+      "美丽的湖",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "damp",
+  "zh": "潮湿的",
+  "syllables": [
+   "damp"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The towel is damp.",
+    "zh": "这条毛巾很潮湿。",
+    "g": 1,
+    "cz": [
+     [
+      "这条",
+      0
+     ],
+     [
+      "毛巾",
+      1
+     ],
+     [
+      "很潮湿",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Don't touch the damp clothes on the line.",
+    "zh": "别碰晾衣绳上那些潮湿的衣服。",
+    "g": 2,
+    "cz": [
+     [
+      "别碰",
+      1
+     ],
+     [
+      "晾衣绳上",
+      7
+     ],
+     [
+      "潮湿的",
+      3
+     ],
+     [
+      "衣服",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After the heavy rain, the walls in the old house felt cold and damp.",
+    "zh": "大雨过后，老房子里的墙壁摸起来又冷又潮。",
+    "g": 3,
+    "cz": [
+     [
+      "大雨过后",
+      3
+     ],
+     [
+      "老房子里的",
+      9
+     ],
+     [
+      "墙壁",
+      5
+     ],
+     [
+      "又冷又潮",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "darkness",
+  "zh": "黑暗",
+  "syllables": [
+   "dark",
+   "ness"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The room was in darkness.",
+    "zh": "房间里一片黑暗。",
+    "g": 1,
+    "cz": [
+     [
+      "房间",
+      1
+     ],
+     [
+      "一片黑暗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The lights went out and darkness filled the room.",
+    "zh": "灯灭了，黑暗充满了房间。",
+    "g": 2,
+    "cz": [
+     [
+      "灯灭了",
+      1
+     ],
+     [
+      "黑暗",
+      5
+     ],
+     [
+      "充满了",
+      6
+     ],
+     [
+      "房间",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The mouse waits until darkness comes, and then it runs out to find food.",
+    "zh": "小老鼠等到黑暗降临，才跑出去找吃的。",
+    "g": 3,
+    "cz": [
+     [
+      "小老鼠",
+      1
+     ],
+     [
+      "等到",
+      2
+     ],
+     [
+      "黑暗",
+      4
+     ],
+     [
+      "降临",
+      5
+     ],
+     [
+      "跑出去",
+      9
+     ],
+     [
+      "找吃的",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dash",
+  "zh": "猛冲",
+  "syllables": [
+   "dash"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The dog dashed out.",
+    "zh": "狗猛冲了出去。",
+    "g": 1,
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "猛冲了",
+      2
+     ],
+     [
+      "出去",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "When the bell rang, we dashed to class.",
+    "zh": "铃一响，我们就冲向教室。",
+    "g": 2,
+    "cz": [
+     [
+      "铃一响",
+      2
+     ],
+     [
+      "我们",
+      4
+     ],
+     [
+      "冲向",
+      5
+     ],
+     [
+      "教室",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The rabbit saw the fox and dashed into the tall grass very quickly.",
+    "zh": "兔子看见狐狸，飞快地冲进了高高的草丛里。",
+    "g": 3,
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "看见",
+      2
+     ],
+     [
+      "狐狸",
+      4
+     ],
+     [
+      "飞快地",
+      12
+     ],
+     [
+      "冲进了",
+      6
+     ],
+     [
+      "草丛里",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "database",
+  "zh": "数据库",
+  "syllables": [
+   "da",
+   "ta",
+   "base"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The school has a database.",
+    "zh": "学校有一个数据库。",
+    "g": 1,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "数据库",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher keeps our test scores in a database.",
+    "zh": "老师把我们的考试分数存进数据库。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "考试分数",
+      5
+     ],
+     [
+      "存进",
+      2
+     ],
+     [
+      "数据库",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The library uses a big database, so students can find any book very quickly.",
+    "zh": "图书馆用一个大数据库，所以学生们找书非常快。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "大数据库",
+      5
+     ],
+     [
+      "学生们",
+      7
+     ],
+     [
+      "找书",
+      11
+     ],
+     [
+      "非常快",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dawn",
+  "zh": "黎明",
+  "syllables": [
+   "dawn"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We left at dawn.",
+    "zh": "我们在黎明出发。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "黎明",
+      3
+     ],
+     [
+      "出发",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The birds start singing at dawn every morning.",
+    "zh": "每天早上鸟儿都在黎明开始唱歌。",
+    "g": 2,
+    "cz": [
+     [
+      "每天早上",
+      7
+     ],
+     [
+      "鸟儿",
+      1
+     ],
+     [
+      "黎明",
+      5
+     ],
+     [
+      "开始唱歌",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The fishermen leave the harbour at dawn and come back with fish before noon.",
+    "zh": "渔民们黎明离港，中午前带着鱼回来。",
+    "g": 3,
+    "cz": [
+     [
+      "渔民们",
+      1
+     ],
+     [
+      "黎明",
+      6
+     ],
+     [
+      "离港",
+      4
+     ],
+     [
+      "中午前",
+      13
+     ],
+     [
+      "带着鱼",
+      11
+     ],
+     [
+      "回来",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "daylight",
+  "zh": "日光",
+  "syllables": [
+   "day",
+   "light"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Daylight comes early now.",
+    "zh": "现在天亮得早了。",
+    "g": 1,
+    "cz": [
+     [
+      "现在",
+      3
+     ],
+     [
+      "天亮",
+      0
+     ],
+     [
+      "早",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The park closes when daylight fades in the evening.",
+    "zh": "傍晚日光暗下来时，公园就关门了。",
+    "g": 2,
+    "cz": [
+     [
+      "傍晚",
+      8
+     ],
+     [
+      "日光",
+      4
+     ],
+     [
+      "暗下来",
+      5
+     ],
+     [
+      "公园",
+      1
+     ],
+     [
+      "关门",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "In summer, we have more daylight, so we can play outside much longer.",
+    "zh": "夏天白天更长，所以我们能在外面玩更久。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天",
+      1
+     ],
+     [
+      "白天",
+      5
+     ],
+     [
+      "更长",
+      12
+     ],
+     [
+      "所以",
+      6
+     ],
+     [
+      "在外面玩",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "deadline",
+  "zh": "截止日期",
+  "syllables": [
+   "dead",
+   "line"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The deadline is Friday.",
+    "zh": "截止日期是星期五。",
+    "g": 1,
+    "cz": [
+     [
+      "截止日期",
+      1
+     ],
+     [
+      "星期五",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We must finish the poster before the deadline.",
+    "zh": "我们必须在截止日期前完成海报。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "必须",
+      1
+     ],
+     [
+      "在截止日期前",
+      7
+     ],
+     [
+      "完成",
+      2
+     ],
+     [
+      "海报",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Amy worked all weekend because the deadline for her science project was Monday morning.",
+    "zh": "因为科学项目的截止日期是周一早上，艾米整个周末都在赶工。",
+    "g": 3,
+    "cz": [
+     [
+      "因为",
+      4
+     ],
+     [
+      "科学项目",
+      10
+     ],
+     [
+      "截止日期",
+      6
+     ],
+     [
+      "周一早上",
+      13
+     ],
+     [
+      "艾米",
+      0
+     ],
+     [
+      "整个周末",
+      3
+     ],
+     [
+      "赶工",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "debate",
+  "zh": "辩论",
+  "syllables": [
+   "de",
+   "bate"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We had a debate.",
+    "zh": "我们进行了一场辩论。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "进行了",
+      1
+     ],
+     [
+      "一场辩论",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our class had a big debate about school uniforms.",
+    "zh": "我们班就校服问题进行了一场大辩论。",
+    "g": 2,
+    "cz": [
+     [
+      "我们班",
+      1
+     ],
+     [
+      "校服",
+      8
+     ],
+     [
+      "大辩论",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The teams joined a lively debate about whether kids should have phones at school.",
+    "zh": "两个队就孩子是否应该在学校用手机展开了一场热烈的辩论。",
+    "g": 3,
+    "cz": [
+     [
+      "两个队",
+      1
+     ],
+     [
+      "孩子",
+      8
+     ],
+     [
+      "在学校",
+      13
+     ],
+     [
+      "手机",
+      11
+     ],
+     [
+      "热烈的辩论",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "debt",
+  "zh": "债务",
+  "syllables": [
+   "debt"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He paid his debt.",
+    "zh": "他还清了债务。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "还清了",
+      1
+     ],
+     [
+      "债务",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The shop owner paid off his debt last month.",
+    "zh": "店主上个月还清了债务。",
+    "g": 2,
+    "cz": [
+     [
+      "店主",
+      2
+     ],
+     [
+      "上个月",
+      8
+     ],
+     [
+      "还清了债务",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Dad says we should avoid debt, so our family saves money before big buys.",
+    "zh": "爸爸说我们应该避免负债，所以家里在大笔花销前会先攒钱。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "避免负债",
+      5
+     ],
+     [
+      "家里",
+      8
+     ],
+     [
+      "大笔花销",
+      13
+     ],
+     [
+      "攒钱",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "decade",
+  "zh": "十年",
+  "syllables": [
+   "dec",
+   "ade"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A decade is ten years.",
+    "zh": "十年就是十个年头。",
+    "g": 1,
+    "cz": [
+     [
+      "十年",
+      1
+     ],
+     [
+      "十",
+      3
+     ],
+     [
+      "年头",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa has lived in this town for a decade.",
+    "zh": "爷爷在这个镇上已经住了十年。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "镇上",
+      5
+     ],
+     [
+      "住了",
+      2
+     ],
+     [
+      "十年",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The old bridge was built a decade ago, but it is still very strong.",
+    "zh": "这座老桥是十年前建的，但至今仍然非常坚固。",
+    "g": 3,
+    "cz": [
+     [
+      "老桥",
+      2
+     ],
+     [
+      "十年前",
+      6
+     ],
+     [
+      "建的",
+      4
+     ],
+     [
+      "坚固",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "declare",
+  "zh": "宣布",
+  "syllables": [
+   "de",
+   "clare"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They declared the results.",
+    "zh": "他们宣布了结果。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "宣布了",
+      1
+     ],
+     [
+      "结果",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher will declare the winners after lunch.",
+    "zh": "老师将在午饭后宣布获胜者。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "午饭后",
+      7
+     ],
+     [
+      "宣布",
+      3
+     ],
+     [
+      "获胜者",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The headmaster declared our school the winner of the city reading contest.",
+    "zh": "校长宣布我们学校获得了全市阅读比赛的冠军。",
+    "g": 3,
+    "cz": [
+     [
+      "校长",
+      1
+     ],
+     [
+      "宣布",
+      2
+     ],
+     [
+      "我们学校",
+      4
+     ],
+     [
+      "全市阅读比赛",
+      11
+     ],
+     [
+      "冠军",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "decline",
+  "zh": "下降",
+  "syllables": [
+   "de",
+   "cline"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Sales declined last month.",
+    "zh": "上个月销量下降了。",
+    "g": 1,
+    "cz": [
+     [
+      "上个月",
+      3
+     ],
+     [
+      "销量",
+      0
+     ],
+     [
+      "下降了",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The number of visitors began to decline in autumn.",
+    "zh": "秋天游客数量开始下降。",
+    "g": 2,
+    "cz": [
+     [
+      "秋天",
+      8
+     ],
+     [
+      "游客数量",
+      3
+     ],
+     [
+      "开始",
+      4
+     ],
+     [
+      "下降",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Doctors say eyesight can decline if we watch screens for many hours every day.",
+    "zh": "医生说，如果每天长时间看屏幕，视力就会下降。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "每天",
+      13
+     ],
+     [
+      "长时间看屏幕",
+      8
+     ],
+     [
+      "视力",
+      2
+     ],
+     [
+      "下降",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "decorate",
+  "zh": "装饰",
+  "syllables": [
+   "dec",
+   "o",
+   "rate"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Let's decorate the tree.",
+    "zh": "我们来装饰这棵树吧。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "装饰",
+      1
+     ],
+     [
+      "这棵树",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We decorate the classroom with paper flowers every term.",
+    "zh": "每学期我们都用纸花装饰教室。",
+    "g": 2,
+    "cz": [
+     [
+      "每学期",
+      8
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "纸花",
+      6
+     ],
+     [
+      "装饰",
+      1
+     ],
+     [
+      "教室",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Before Spring Festival, we decorate the living room with red lanterns and paper cuts.",
+    "zh": "春节前，我们用红灯笼和剪纸装饰客厅。",
+    "g": 3,
+    "cz": [
+     [
+      "春节前",
+      2
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "红灯笼",
+      10
+     ],
+     [
+      "剪纸",
+      13
+     ],
+     [
+      "装饰",
+      4
+     ],
+     [
+      "客厅",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "decoration",
+  "zh": "装饰品",
+  "syllables": [
+   "de",
+   "co",
+   "ra",
+   "tion"
+  ],
+  "tones": [
+   3,
+   5,
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "What a pretty decoration!",
+    "zh": "多么漂亮的装饰品啊！",
+    "g": 1,
+    "cz": [
+     [
+      "多么漂亮",
+      2
+     ],
+     [
+      "装饰品",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The red star is the best decoration.",
+    "zh": "这颗红星是最漂亮的装饰品。",
+    "g": 2,
+    "cz": [
+     [
+      "这颗红星",
+      2
+     ],
+     [
+      "装饰品",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandma made a paper flower decoration for my birthday cake, and everyone loved it.",
+    "zh": "奶奶为我的生日蛋糕做了一朵纸花装饰，大家都非常喜欢。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "生日蛋糕",
+      9
+     ],
+     [
+      "做了",
+      1
+     ],
+     [
+      "纸花装饰",
+      5
+     ],
+     [
+      "大家都",
+      11
+     ],
+     [
+      "喜欢",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "decrease",
+  "zh": "减少",
+  "syllables": [
+   "de",
+   "crease"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Prices decreased a little.",
+    "zh": "价格减少了一点。",
+    "g": 1,
+    "cz": [
+     [
+      "价格",
+      0
+     ],
+     [
+      "减少了",
+      1
+     ],
+     [
+      "一点",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The noise level will decrease after ten o'clock.",
+    "zh": "十点以后噪音会减少。",
+    "g": 2,
+    "cz": [
+     [
+      "十点",
+      6
+     ],
+     [
+      "以后",
+      5
+     ],
+     [
+      "噪音",
+      1
+     ],
+     [
+      "减少",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "When winter came, the number of tourists to the small island decreased by half.",
+    "zh": "冬天来临时，去这座小岛的游客数量减少了一半。",
+    "g": 3,
+    "cz": [
+     [
+      "冬天",
+      1
+     ],
+     [
+      "来临时",
+      2
+     ],
+     [
+      "小岛",
+      10
+     ],
+     [
+      "游客数量",
+      6
+     ],
+     [
+      "减少了一半",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "deed",
+  "zh": "行为",
+  "syllables": [
+   "deed"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "That was a kind deed.",
+    "zh": "那是一个善良的行为。",
+    "g": 1,
+    "cz": [
+     [
+      "那",
+      0
+     ],
+     [
+      "善良的",
+      3
+     ],
+     [
+      "行为",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Helping old people is a good deed.",
+    "zh": "帮助老人是一种善行。",
+    "g": 2,
+    "cz": [
+     [
+      "帮助",
+      0
+     ],
+     [
+      "老人",
+      2
+     ],
+     [
+      "善行",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The boy was praised for his brave deed when he saved a cat.",
+    "zh": "这个男孩救了一只猫，他勇敢的行为受到了表扬。",
+    "g": 3,
+    "cz": [
+     [
+      "男孩",
+      1
+     ],
+     [
+      "救了",
+      10
+     ],
+     [
+      "猫",
+      12
+     ],
+     [
+      "勇敢的行为",
+      7
+     ],
+     [
+      "受到了表扬",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "deeply",
+  "zh": "深深地",
+  "syllables": [
+   "deep",
+   "ly"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "He breathed in deeply.",
+    "zh": "他深深地吸了一口气。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "深深地",
+      3
+     ],
+     [
+      "吸了一口气",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa sighed deeply and looked at the old photo.",
+    "zh": "爷爷深深地叹了口气，看着那张旧照片。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "深深地",
+      2
+     ],
+     [
+      "叹了口气",
+      1
+     ],
+     [
+      "旧照片",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The whole class was deeply moved by the story of the brave firefighter.",
+    "zh": "全班同学都被那个勇敢消防员的故事深深感动了。",
+    "g": 3,
+    "cz": [
+     [
+      "全班同学",
+      2
+     ],
+     [
+      "勇敢消防员",
+      12
+     ],
+     [
+      "故事",
+      8
+     ],
+     [
+      "深深",
+      4
+     ],
+     [
+      "感动",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "deer",
+  "zh": "鹿",
+  "syllables": [
+   "deer"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A deer ran past.",
+    "zh": "一只鹿跑了过去。",
+    "g": 1,
+    "cz": [
+     [
+      "一只鹿",
+      1
+     ],
+     [
+      "跑了过去",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We saw two deer in the forest park.",
+    "zh": "我们在森林公园看到了两只鹿。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "森林公园",
+      7
+     ],
+     [
+      "两只鹿",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The gentle deer eats grass by the lake every evening after the visitors leave.",
+    "zh": "游客们离开后，温顺的鹿每天傍晚都在湖边吃草。",
+    "g": 3,
+    "cz": [
+     [
+      "游客们",
+      12
+     ],
+     [
+      "离开后",
+      13
+     ],
+     [
+      "温顺的",
+      1
+     ],
+     [
+      "鹿",
+      2
+     ],
+     [
+      "傍晚",
+      9
+     ],
+     [
+      "湖边",
+      7
+     ],
+     [
+      "吃草",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "defeat",
+  "zh": "击败",
+  "syllables": [
+   "de",
+   "feat"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They defeated the strong team.",
+    "zh": "他们击败了强队。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "击败了",
+      1
+     ],
+     [
+      "强队",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our team defeated the best players in the final.",
+    "zh": "我们队在决赛中击败了最强的选手。",
+    "g": 2,
+    "cz": [
+     [
+      "我们队",
+      1
+     ],
+     [
+      "决赛中",
+      8
+     ],
+     [
+      "击败了",
+      2
+     ],
+     [
+      "最强的选手",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our school football team defeated a much older team and won the city cup.",
+    "zh": "我们校足球队击败了一支年纪大得多的队伍，赢得了全市杯赛。",
+    "g": 3,
+    "cz": [
+     [
+      "我们校足球队",
+      3
+     ],
+     [
+      "击败了",
+      4
+     ],
+     [
+      "队伍",
+      8
+     ],
+     [
+      "赢得了",
+      10
+     ],
+     [
+      "全市杯赛",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "defence",
+  "zh": "防守",
+  "syllables": [
+   "de",
+   "fence"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our defence was strong.",
+    "zh": "我们的防守很强。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "防守",
+      1
+     ],
+     [
+      "很强",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The team's defence won them the game.",
+    "zh": "这个队的防守为他们赢得了比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "这个队",
+      1
+     ],
+     [
+      "防守",
+      2
+     ],
+     [
+      "赢得了比赛",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Good defence is just as important as scoring goals in a basketball match.",
+    "zh": "在篮球比赛中，好的防守和得分同样重要。",
+    "g": 3,
+    "cz": [
+     [
+      "篮球比赛",
+      11
+     ],
+     [
+      "好的防守",
+      1
+     ],
+     [
+      "得分",
+      8
+     ],
+     [
+      "同样重要",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "defend",
+  "zh": "保卫",
+  "syllables": [
+   "de",
+   "fend"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The dog defended its food.",
+    "zh": "小狗守卫着它的食物。",
+    "g": 1,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "守卫着",
+      2
+     ],
+     [
+      "食物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Players work together to defend their goal.",
+    "zh": "球员们齐心协力防守球门。",
+    "g": 2,
+    "cz": [
+     [
+      "球员们",
+      0
+     ],
+     [
+      "齐心协力",
+      2
+     ],
+     [
+      "防守",
+      4
+     ],
+     [
+      "球门",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Mother birds bravely defend their nests when other birds try to take them.",
+    "zh": "当别的鸟想抢鸟巢时，鸟妈妈会勇敢地保卫自己的巢。",
+    "g": 3,
+    "cz": [
+     [
+      "别的鸟",
+      8
+     ],
+     [
+      "想抢",
+      11
+     ],
+     [
+      "鸟巢",
+      5
+     ],
+     [
+      "鸟妈妈",
+      0
+     ],
+     [
+      "勇敢地",
+      2
+     ],
+     [
+      "保卫",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "delay",
+  "zh": "延误",
+  "syllables": [
+   "de",
+   "lay"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The train was delayed.",
+    "zh": "火车晚点了。",
+    "g": 1,
+    "cz": [
+     [
+      "火车",
+      1
+     ],
+     [
+      "晚点了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Heavy snow delayed our flight by two hours.",
+    "zh": "大雪使我们的航班延误了两个小时。",
+    "g": 2,
+    "cz": [
+     [
+      "大雪",
+      1
+     ],
+     [
+      "航班",
+      4
+     ],
+     [
+      "延误了",
+      2
+     ],
+     [
+      "两个小时",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our bus was delayed for twenty minutes, so we arrived late at the museum.",
+    "zh": "我们的公交车延误了二十分钟，所以我们到博物馆时迟到了。",
+    "g": 3,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "公交车",
+      1
+     ],
+     [
+      "延误了",
+      3
+     ],
+     [
+      "二十分钟",
+      6
+     ],
+     [
+      "博物馆",
+      13
+     ],
+     [
+      "迟到",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]

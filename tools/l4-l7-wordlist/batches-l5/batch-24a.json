@@ -1,0 +1,2225 @@
+[
+ {
+  "word": "possess",
+  "zh": "拥有",
+  "syllables": [
+   "po",
+   "ssess"
+  ],
+  "tones": [
+   5,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Some insects possess wings.",
+    "zh": "有些昆虫有翅膀。",
+    "g": 1,
+    "cz": [
+     [
+      "有些昆虫",
+      0
+     ],
+     [
+      "有",
+      2
+     ],
+     [
+      "翅膀",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Octopuses possess eight arms for catching food.",
+    "zh": "章鱼有八条手臂用来抓食物。",
+    "g": 2,
+    "cz": [
+     [
+      "章鱼",
+      0
+     ],
+     [
+      "有",
+      1
+     ],
+     [
+      "八条手臂",
+      2
+     ],
+     [
+      "抓食物",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old castle possessed a hundred rooms and a tall round tower.",
+    "zh": "那座古城堡拥有一百个房间和一座又高又圆的塔楼。",
+    "g": 3,
+    "cz": [
+     [
+      "古城堡",
+      2
+     ],
+     [
+      "拥有",
+      3
+     ],
+     [
+      "一百个房间",
+      5
+     ],
+     [
+      "又高又圆的塔楼",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "possession",
+  "zh": "所有物",
+  "syllables": [
+   "po",
+   "sses",
+   "sion"
+  ],
+  "tones": [
+   5,
+   4,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her only possession is a bike.",
+    "zh": "她唯一的所有物是一辆自行车。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "唯一的",
+      1
+     ],
+     [
+      "所有物",
+      2
+     ],
+     [
+      "一辆自行车",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The ring was his favourite possession for many years.",
+    "zh": "这枚戒指多年来是他心爱的所有物。",
+    "g": 2,
+    "cz": [
+     [
+      "戒指",
+      1
+     ],
+     [
+      "多年来",
+      7
+     ],
+     [
+      "心爱的",
+      4
+     ],
+     [
+      "所有物",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After the fire, the family lost every possession they had owned for years.",
+    "zh": "火灾之后，这家人失去了他们多年来的每一件所有物。",
+    "g": 3,
+    "cz": [
+     [
+      "火灾之后",
+      0
+     ],
+     [
+      "这家人",
+      4
+     ],
+     [
+      "失去",
+      5
+     ],
+     [
+      "每一件",
+      6
+     ],
+     [
+      "所有物",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "postage",
+  "zh": "邮费",
+  "syllables": [
+   "post",
+   "age"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The postage is two yuan.",
+    "zh": "邮费是两元。",
+    "g": 1,
+    "cz": [
+     [
+      "邮费",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "两元",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "How much is the postage for this card?",
+    "zh": "这张卡片的邮费是多少？",
+    "g": 2,
+    "cz": [
+     [
+      "这张卡片",
+      6
+     ],
+     [
+      "邮费",
+      4
+     ],
+     [
+      "多少",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa stuck a stamp on the letter and paid the postage this morning.",
+    "zh": "爷爷在信上贴了邮票，今天早上付了邮费。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "信",
+      6
+     ],
+     [
+      "邮票",
+      3
+     ],
+     [
+      "今天早上",
+      11
+     ],
+     [
+      "付了",
+      8
+     ],
+     [
+      "邮费",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "postbox",
+  "zh": "邮筒",
+  "syllables": [
+   "post",
+   "box"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A red postbox stands nearby.",
+    "zh": "附近立着一个红色邮筒。",
+    "g": 1,
+    "cz": [
+     [
+      "附近",
+      4
+     ],
+     [
+      "红色",
+      1
+     ],
+     [
+      "邮筒",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "He put the letters into the postbox after school.",
+    "zh": "放学后他把信投进了邮筒。",
+    "g": 2,
+    "cz": [
+     [
+      "放学后",
+      7
+     ],
+     [
+      "他",
+      0
+     ],
+     [
+      "信",
+      3
+     ],
+     [
+      "邮筒",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The postman opens the blue postbox on the corner every morning at eight.",
+    "zh": "邮递员每天早上八点打开街角的蓝色邮筒。",
+    "g": 3,
+    "cz": [
+     [
+      "邮递员",
+      1
+     ],
+     [
+      "每天早上",
+      9
+     ],
+     [
+      "八点",
+      12
+     ],
+     [
+      "打开",
+      2
+     ],
+     [
+      "街角",
+      8
+     ],
+     [
+      "蓝色",
+      4
+     ],
+     [
+      "邮筒",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "postcode",
+  "zh": "邮政编码",
+  "syllables": [
+   "post",
+   "code"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Write your postcode here.",
+    "zh": "在这里写上你的邮政编码。",
+    "g": 1,
+    "cz": [
+     [
+      "这里",
+      3
+     ],
+     [
+      "写",
+      0
+     ],
+     [
+      "邮政编码",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Please tell me the postcode for this street.",
+    "zh": "请告诉我这条街的邮政编码。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "告诉",
+      1
+     ],
+     [
+      "这条街",
+      7
+     ],
+     [
+      "邮政编码",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She wrote her name, address and postcode on the first page of the book.",
+    "zh": "她在书的第一页写下了自己的名字、地址和邮政编码。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "写下",
+      1
+     ],
+     [
+      "名字",
+      3
+     ],
+     [
+      "地址",
+      4
+     ],
+     [
+      "邮政编码",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "poster",
+  "zh": "海报",
+  "syllables": [
+   "post",
+   "er"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This dinosaur poster is cool.",
+    "zh": "这张恐龙海报很酷。",
+    "g": 1,
+    "cz": [
+     [
+      "恐龙",
+      1
+     ],
+     [
+      "海报",
+      2
+     ],
+     [
+      "酷",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We made a colourful poster for the school show.",
+    "zh": "我们为学校演出做了一张彩色海报。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "学校演出",
+      7
+     ],
+     [
+      "彩色",
+      3
+     ],
+     [
+      "海报",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My cousin drew a big space poster and hung it above his bed.",
+    "zh": "我表哥画了一张大大的太空海报，挂在了床头上方。",
+    "g": 3,
+    "cz": [
+     [
+      "表哥",
+      1
+     ],
+     [
+      "画",
+      2
+     ],
+     [
+      "太空",
+      5
+     ],
+     [
+      "海报",
+      6
+     ],
+     [
+      "床头上方",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "postpone",
+  "zh": "推迟",
+  "syllables": [
+   "post",
+   "pone"
+  ],
+  "tones": [
+   5,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They postponed the football match.",
+    "zh": "他们推迟了足球比赛。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "推迟",
+      1
+     ],
+     [
+      "足球比赛",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher postponed our test because she was busy.",
+    "zh": "老师把我们的考试推迟了，因为她很忙。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "考试",
+      4
+     ],
+     [
+      "推迟",
+      2
+     ],
+     [
+      "因为",
+      5
+     ],
+     [
+      "忙",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The school postponed the sports day until next Friday because of the heavy rain.",
+    "zh": "因为下大雨，学校把运动会推迟到了下周五。",
+    "g": 3,
+    "cz": [
+     [
+      "因为",
+      9
+     ],
+     [
+      "下大雨",
+      13
+     ],
+     [
+      "学校",
+      1
+     ],
+     [
+      "运动会",
+      4
+     ],
+     [
+      "推迟",
+      2
+     ],
+     [
+      "下周五",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pour",
+  "zh": "倒；灌",
+  "syllables": [
+   "pour"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Mom poured tea for us.",
+    "zh": "妈妈给我们倒茶。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "我们",
+      4
+     ],
+     [
+      "倒",
+      1
+     ],
+     [
+      "茶",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandma poured some hot water into the teapot.",
+    "zh": "奶奶往茶壶里倒了一些热水。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "茶壶",
+      7
+     ],
+     [
+      "倒",
+      1
+     ],
+     [
+      "热水",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad poured the fresh milk into three cups so that everyone could have some.",
+    "zh": "爸爸把鲜牛奶倒进三个杯子，让每个人都能喝到。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "鲜牛奶",
+      4
+     ],
+     [
+      "倒",
+      1
+     ],
+     [
+      "三个杯子",
+      6
+     ],
+     [
+      "每个人",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "powerful",
+  "zh": "强大的",
+  "syllables": [
+   "pow",
+   "er",
+   "ful"
+  ],
+  "tones": [
+   4,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The tiger is very powerful.",
+    "zh": "老虎非常强大。",
+    "g": 1,
+    "cz": [
+     [
+      "老虎",
+      1
+     ],
+     [
+      "非常",
+      3
+     ],
+     [
+      "强大",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A powerful wind blew the leaves off the tree.",
+    "zh": "一阵大风把树上的叶子都吹掉了。",
+    "g": 2,
+    "cz": [
+     [
+      "大风",
+      1
+     ],
+     [
+      "树",
+      8
+     ],
+     [
+      "叶子",
+      5
+     ],
+     [
+      "吹掉",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The little mouse looked weak, but its sharp teeth were surprisingly powerful.",
+    "zh": "小老鼠看起来很弱，但它的利齿出奇地强大。",
+    "g": 3,
+    "cz": [
+     [
+      "小老鼠",
+      2
+     ],
+     [
+      "弱",
+      4
+     ],
+     [
+      "利齿",
+      8
+     ],
+     [
+      "强大",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "practical",
+  "zh": "实用的",
+  "syllables": [
+   "prac",
+   "ti",
+   "cal"
+  ],
+  "tones": [
+   2,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This little tool is practical.",
+    "zh": "这个小工具很实用。",
+    "g": 1,
+    "cz": [
+     [
+      "这个",
+      0
+     ],
+     [
+      "小工具",
+      2
+     ],
+     [
+      "实用",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma gave me a practical schoolbag for my birthday.",
+    "zh": "奶奶送了我一个实用的书包作为生日礼物。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "送",
+      1
+     ],
+     [
+      "实用的",
+      4
+     ],
+     [
+      "书包",
+      5
+     ],
+     [
+      "生日礼物",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "A Swiss army knife is practical because it has many useful tools inside it.",
+    "zh": "瑞士军刀很实用，因为里面有许多有用的工具。",
+    "g": 3,
+    "cz": [
+     [
+      "瑞士军刀",
+      3
+     ],
+     [
+      "实用",
+      5
+     ],
+     [
+      "因为",
+      6
+     ],
+     [
+      "有用的",
+      10
+     ],
+     [
+      "工具",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prairie",
+  "zh": "大草原",
+  "syllables": [
+   "prai",
+   "rie"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Wind runs across the prairie.",
+    "zh": "风跑过这片大草原。",
+    "g": 1,
+    "cz": [
+     [
+      "风",
+      0
+     ],
+     [
+      "跑过",
+      1
+     ],
+     [
+      "大草原",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Thousands of bison once lived on the wide prairie.",
+    "zh": "曾经有成千上万头野牛生活在这片辽阔的大草原上。",
+    "g": 2,
+    "cz": [
+     [
+      "成千上万头",
+      0
+     ],
+     [
+      "野牛",
+      2
+     ],
+     [
+      "生活",
+      4
+     ],
+     [
+      "辽阔的",
+      7
+     ],
+     [
+      "大草原",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In summer the huge prairie turns green and thousands of wild flowers open everywhere.",
+    "zh": "夏天，辽阔的大草原变绿了，到处都开满了野花。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天",
+      1
+     ],
+     [
+      "辽阔的",
+      3
+     ],
+     [
+      "大草原",
+      4
+     ],
+     [
+      "变绿",
+      6
+     ],
+     [
+      "到处",
+      13
+     ],
+     [
+      "开满",
+      12
+     ],
+     [
+      "野花",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pray",
+  "zh": "祈祷",
+  "syllables": [
+   "pray"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The family prays before dinner.",
+    "zh": "这家人饭前祈祷。",
+    "g": 1,
+    "cz": [
+     [
+      "这家人",
+      1
+     ],
+     [
+      "饭前",
+      3
+     ],
+     [
+      "祈祷",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "They went to the temple to pray for luck.",
+    "zh": "他们去庙里祈求好运。",
+    "g": 2,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "庙",
+      4
+     ],
+     [
+      "祈求",
+      6
+     ],
+     [
+      "好运",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Before the big game, the whole team sat down together to pray for victory.",
+    "zh": "大赛之前，全队一起坐下来祈祷胜利。",
+    "g": 3,
+    "cz": [
+     [
+      "大赛之前",
+      3
+     ],
+     [
+      "全队",
+      6
+     ],
+     [
+      "一起",
+      9
+     ],
+     [
+      "坐下来",
+      7
+     ],
+     [
+      "祈祷",
+      11
+     ],
+     [
+      "胜利",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prayer",
+  "zh": "祷告",
+  "syllables": [
+   "pray",
+   "er"
+  ],
+  "tones": [
+   4,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandma says a prayer every night.",
+    "zh": "奶奶每晚都做祷告。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "每晚",
+      4
+     ],
+     [
+      "做祷告",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "His quiet prayer made the baby feel safe.",
+    "zh": "他安静的祷告让宝宝感到安心。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "安静的",
+      1
+     ],
+     [
+      "祷告",
+      2
+     ],
+     [
+      "宝宝",
+      5
+     ],
+     [
+      "安心",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The farmers offered a short prayer for rain before they planted the rice seeds.",
+    "zh": "农民们播种前做了个简短的祷告，祈求下雨。",
+    "g": 3,
+    "cz": [
+     [
+      "农民们",
+      1
+     ],
+     [
+      "播种",
+      10
+     ],
+     [
+      "简短的",
+      4
+     ],
+     [
+      "祷告",
+      5
+     ],
+     [
+      "祈求下雨",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "precious",
+  "zh": "珍贵的",
+  "syllables": [
+   "pre",
+   "cious"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Time is very precious.",
+    "zh": "时间非常珍贵。",
+    "g": 1,
+    "cz": [
+     [
+      "时间",
+      0
+     ],
+     [
+      "非常",
+      2
+     ],
+     [
+      "珍贵",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She keeps her precious photos in a small box.",
+    "zh": "她把珍贵的照片放在一个小盒子里。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "珍贵的",
+      3
+     ],
+     [
+      "照片",
+      4
+     ],
+     [
+      "小盒子",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The old watch was a precious gift from grandpa, so I clean it weekly.",
+    "zh": "这块旧手表是爷爷送的珍贵礼物，所以我每周都擦。",
+    "g": 3,
+    "cz": [
+     [
+      "旧手表",
+      2
+     ],
+     [
+      "爷爷",
+      8
+     ],
+     [
+      "珍贵礼物",
+      5
+     ],
+     [
+      "所以",
+      9
+     ],
+     [
+      "我",
+      10
+     ],
+     [
+      "每周",
+      13
+     ],
+     [
+      "擦",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "precise",
+  "zh": "精确的",
+  "syllables": [
+   "pre",
+   "cise"
+  ],
+  "tones": [
+   5,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The machine gives precise results.",
+    "zh": "这台机器给出精确的结果。",
+    "g": 1,
+    "cz": [
+     [
+      "机器",
+      1
+     ],
+     [
+      "给出",
+      2
+     ],
+     [
+      "精确的",
+      3
+     ],
+     [
+      "结果",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A good clock tells you the precise time.",
+    "zh": "好的钟表能告诉你精确的时间。",
+    "g": 2,
+    "cz": [
+     [
+      "钟表",
+      2
+     ],
+     [
+      "告诉",
+      3
+     ],
+     [
+      "精确的",
+      6
+     ],
+     [
+      "时间",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The little plane landed on the precise spot the captain had chosen before takeoff.",
+    "zh": "小飞机降落在机长起飞前选定的精确位置上。",
+    "g": 3,
+    "cz": [
+     [
+      "小飞机",
+      2
+     ],
+     [
+      "降落",
+      3
+     ],
+     [
+      "机长",
+      9
+     ],
+     [
+      "起飞前",
+      13
+     ],
+     [
+      "选定",
+      11
+     ],
+     [
+      "精确位置",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "predict",
+  "zh": "预测",
+  "syllables": [
+   "pre",
+   "dict"
+  ],
+  "tones": [
+   5,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Can you predict the weather?",
+    "zh": "你能预测天气吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "预测",
+      2
+     ],
+     [
+      "天气",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old farmer can predict rain by the clouds.",
+    "zh": "老农能看云预测下雨。",
+    "g": 2,
+    "cz": [
+     [
+      "老农",
+      2
+     ],
+     [
+      "看云",
+      8
+     ],
+     [
+      "预测",
+      4
+     ],
+     [
+      "下雨",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Scientists use big computers to predict where storms will go several days ahead.",
+    "zh": "科学家用大型计算机预测几天后风暴的走向。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "大型计算机",
+      3
+     ],
+     [
+      "预测",
+      5
+     ],
+     [
+      "几天",
+      11
+     ],
+     [
+      "风暴",
+      7
+     ],
+     [
+      "走向",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prefer",
+  "zh": "更喜欢",
+  "syllables": [
+   "pre",
+   "fer"
+  ],
+  "tones": [
+   5,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Cats prefer sleeping all day.",
+    "zh": "猫更喜欢睡一整天。",
+    "g": 1,
+    "cz": [
+     [
+      "猫",
+      0
+     ],
+     [
+      "更喜欢",
+      1
+     ],
+     [
+      "睡",
+      2
+     ],
+     [
+      "一整天",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Which fruit do you prefer, apples or bananas?",
+    "zh": "苹果和香蕉，你更喜欢哪种水果？",
+    "g": 2,
+    "cz": [
+     [
+      "苹果",
+      5
+     ],
+     [
+      "香蕉",
+      7
+     ],
+     [
+      "更喜欢",
+      4
+     ],
+     [
+      "水果",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Most children prefer watching cartoons at home to walking in the hot sun outside.",
+    "zh": "大多数孩子宁愿在家看动画片，也不愿在烈日下走路。",
+    "g": 3,
+    "cz": [
+     [
+      "大多数孩子",
+      0
+     ],
+     [
+      "宁愿",
+      2
+     ],
+     [
+      "在家",
+      6
+     ],
+     [
+      "看动画片",
+      4
+     ],
+     [
+      "烈日",
+      12
+     ],
+     [
+      "走路",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "preference",
+  "zh": "偏爱",
+  "syllables": [
+   "pref",
+   "er",
+   "ence"
+  ],
+  "tones": [
+   1,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Tea is her preference.",
+    "zh": "茶是她的偏爱。",
+    "g": 1,
+    "cz": [
+     [
+      "茶",
+      0
+     ],
+     [
+      "偏爱",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My food preference is rice over bread.",
+    "zh": "在食物上，比起面包我更偏爱米饭。",
+    "g": 2,
+    "cz": [
+     [
+      "食物",
+      1
+     ],
+     [
+      "面包",
+      6
+     ],
+     [
+      "偏爱",
+      2
+     ],
+     [
+      "米饭",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The hotel asked about our room preference before we arrived at the seaside town.",
+    "zh": "在我们到达海边小镇之前，旅馆询问了我们的房间偏好。",
+    "g": 3,
+    "cz": [
+     [
+      "到达",
+      9
+     ],
+     [
+      "海边小镇",
+      12
+     ],
+     [
+      "旅馆",
+      1
+     ],
+     [
+      "询问",
+      2
+     ],
+     [
+      "房间偏好",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prejudice",
+  "zh": "偏见",
+  "syllables": [
+   "pre",
+   "ju",
+   "dice"
+  ],
+  "tones": [
+   1,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Don't judge with prejudice.",
+    "zh": "别带着偏见评判。",
+    "g": 1,
+    "cz": [
+     [
+      "别",
+      0
+     ],
+     [
+      "带着",
+      2
+     ],
+     [
+      "偏见",
+      3
+     ],
+     [
+      "评判",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We should not have prejudice against new classmates.",
+    "zh": "我们不该对新同学抱有偏见。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "新同学",
+      7
+     ],
+     [
+      "抱有偏见",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The story teaches kids that prejudice can hide the good side of a person.",
+    "zh": "这个故事教孩子们明白，偏见会掩盖一个人的好的一面。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "教",
+      2
+     ],
+     [
+      "孩子们",
+      3
+     ],
+     [
+      "偏见",
+      5
+     ],
+     [
+      "掩盖",
+      7
+     ],
+     [
+      "好的一面",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "premier",
+  "zh": "总理",
+  "syllables": [
+   "pre",
+   "mi",
+   "er"
+  ],
+  "tones": [
+   1,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The premier visited our city.",
+    "zh": "总理访问了我们的城市。",
+    "g": 1,
+    "cz": [
+     [
+      "总理",
+      1
+     ],
+     [
+      "访问",
+      2
+     ],
+     [
+      "城市",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "People waved flags when the premier arrived.",
+    "zh": "总理到达时，人们挥舞着旗帜。",
+    "g": 2,
+    "cz": [
+     [
+      "总理",
+      5
+     ],
+     [
+      "到达",
+      6
+     ],
+     [
+      "人们",
+      0
+     ],
+     [
+      "挥舞",
+      1
+     ],
+     [
+      "旗帜",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The premier promised to build more schools for children in the poor mountain villages.",
+    "zh": "总理承诺为贫困山村的孩子建造更多学校。",
+    "g": 3,
+    "cz": [
+     [
+      "总理",
+      1
+     ],
+     [
+      "承诺",
+      2
+     ],
+     [
+      "贫困山村",
+      13
+     ],
+     [
+      "孩子",
+      8
+     ],
+     [
+      "建造",
+      4
+     ],
+     [
+      "更多学校",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "preparation",
+  "zh": "准备",
+  "syllables": [
+   "prep",
+   "a",
+   "ra",
+   "tion"
+  ],
+  "tones": [
+   5,
+   5,
+   4,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Careful preparation makes tests easy.",
+    "zh": "细心准备让考试变容易。",
+    "g": 1,
+    "cz": [
+     [
+      "细心",
+      0
+     ],
+     [
+      "准备",
+      1
+     ],
+     [
+      "考试",
+      3
+     ],
+     [
+      "容易",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom did some preparation for our picnic trip.",
+    "zh": "妈妈为我们的野餐之行做了一些准备。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "野餐",
+      6
+     ],
+     [
+      "之行",
+      7
+     ],
+     [
+      "做了一些准备",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Good preparation before the race helped the young runner win his first gold medal.",
+    "zh": "赛前的充分准备帮助这位年轻选手赢得了他的第一枚金牌。",
+    "g": 3,
+    "cz": [
+     [
+      "赛前",
+      2
+     ],
+     [
+      "充分准备",
+      1
+     ],
+     [
+      "帮助",
+      5
+     ],
+     [
+      "年轻选手",
+      8
+     ],
+     [
+      "赢得",
+      9
+     ],
+     [
+      "金牌",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prescription",
+  "zh": "处方",
+  "syllables": [
+   "pre",
+   "scrip",
+   "tion"
+  ],
+  "tones": [
+   5,
+   4,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The doctor wrote a prescription.",
+    "zh": "医生开了一张处方。",
+    "g": 1,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "开了",
+      2
+     ],
+     [
+      "处方",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Take this prescription to the chemist near the park.",
+    "zh": "拿这张处方去公园附近的药房。",
+    "g": 2,
+    "cz": [
+     [
+      "拿",
+      0
+     ],
+     [
+      "处方",
+      2
+     ],
+     [
+      "公园附近的",
+      8
+     ],
+     [
+      "药房",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The pharmacist checked the prescription carefully before giving the right medicine to grandma.",
+    "zh": "药剂师仔细核对处方后，才把对的药交给奶奶。",
+    "g": 3,
+    "cz": [
+     [
+      "药剂师",
+      1
+     ],
+     [
+      "核对处方",
+      4
+     ],
+     [
+      "药",
+      10
+     ],
+     [
+      "奶奶",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "presentation",
+  "zh": "展示",
+  "syllables": [
+   "pre",
+   "sen",
+   "ta",
+   "tion"
+  ],
+  "tones": [
+   5,
+   5,
+   4,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My presentation is about pandas.",
+    "zh": "我的展示是关于熊猫的。",
+    "g": 1,
+    "cz": [
+     [
+      "展示",
+      1
+     ],
+     [
+      "熊猫",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Each student gives a short presentation every term.",
+    "zh": "每个学生每学期做一次简短的展示。",
+    "g": 2,
+    "cz": [
+     [
+      "每个学生",
+      1
+     ],
+     [
+      "每学期",
+      7
+     ],
+     [
+      "简短的",
+      4
+     ],
+     [
+      "展示",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Her presentation about space travel was so clear that everyone asked her questions.",
+    "zh": "她的太空旅行展示非常清楚，大家都向她提问。",
+    "g": 3,
+    "cz": [
+     [
+      "太空旅行",
+      4
+     ],
+     [
+      "展示",
+      1
+     ],
+     [
+      "清楚",
+      7
+     ],
+     [
+      "大家",
+      9
+     ],
+     [
+      "提问",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "preserve",
+  "zh": "保护",
+  "syllables": [
+   "pre",
+   "serve"
+  ],
+  "tones": [
+   5,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We must preserve old houses.",
+    "zh": "我们必须保护老房子。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "保护",
+      2
+     ],
+     [
+      "老房子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Salt can preserve food for a long time.",
+    "zh": "盐能长时间保存食物。",
+    "g": 2,
+    "cz": [
+     [
+      "盐",
+      0
+     ],
+     [
+      "长时间",
+      7
+     ],
+     [
+      "保存",
+      2
+     ],
+     [
+      "食物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The museum works hard to preserve these old paintings for future children.",
+    "zh": "博物馆努力保护这些古画，留给未来的孩子们。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "保护",
+      5
+     ],
+     [
+      "古画",
+      8
+     ],
+     [
+      "留给",
+      9
+     ],
+     [
+      "未来的孩子们",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pressure",
+  "zh": "压力",
+  "syllables": [
+   "pres",
+   "sure"
+  ],
+  "tones": [
+   4,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Don't put pressure on kids.",
+    "zh": "别给孩子施加压力。",
+    "g": 1,
+    "cz": [
+     [
+      "别",
+      0
+     ],
+     [
+      "孩子",
+      4
+     ],
+     [
+      "施加压力",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Too much pressure is bad for your health.",
+    "zh": "太大的压力对身体不好。",
+    "g": 2,
+    "cz": [
+     [
+      "太大",
+      0
+     ],
+     [
+      "压力",
+      2
+     ],
+     [
+      "身体",
+      7
+     ],
+     [
+      "不好",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Before the final match, the coach told the team to play without any pressure.",
+    "zh": "决赛之前，教练告诉队员们要放下一切压力去比赛。",
+    "g": 3,
+    "cz": [
+     [
+      "决赛之前",
+      3
+     ],
+     [
+      "教练",
+      5
+     ],
+     [
+      "告诉",
+      6
+     ],
+     [
+      "队员",
+      8
+     ],
+     [
+      "压力",
+      13
+     ],
+     [
+      "比赛",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]

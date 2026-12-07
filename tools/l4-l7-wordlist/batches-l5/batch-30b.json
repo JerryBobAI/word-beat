@@ -1,0 +1,327 @@
+[
+ {
+  "word": "stout",
+  "zh": "矮胖的",
+  "syllables": ["stout"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The stout man is my uncle.", "zh": "那个矮胖的男人是我叔叔。", "g": 1, "cz": [["矮胖的", 1], ["男人", 2], ["叔叔", 5]]},
+   {"t": "A stout little cat sits by the door.", "zh": "一只矮胖的小猫坐在门边。", "g": 2, "cz": [["矮胖的", 1], ["小猫", 3], ["坐", 4], ["门", 7]]},
+   {"t": "The stout old man walks slowly to the park every morning.", "zh": "那位矮胖的老人每天早上慢慢走去公园。", "g": 3, "cz": [["矮胖的", 1], ["老人", 3], ["每天早上", 9], ["慢慢", 5], ["公园", 8]]}
+  ]
+ },
+ {
+  "word": "stove",
+  "zh": "炉子",
+  "syllables": ["stove"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The soup is on the stove.", "zh": "汤在炉子上。", "g": 1, "cz": [["汤", 1], ["炉子", 5], ["上", 3]]},
+   {"t": "Mom cooks rice on the old stove.", "zh": "妈妈在旧炉子上煮米饭。", "g": 2, "cz": [["妈妈", 0], ["炉子", 6], ["煮", 1], ["米饭", 2]]},
+   {"t": "Grandpa lights the stove and warms the kitchen on cold days.", "zh": "冷天里爷爷点着炉子，让厨房暖暖的。", "g": 3, "cz": [["冷天", 9], ["爷爷", 0], ["炉子", 3], ["厨房", 7]]}
+  ]
+ },
+ {
+  "word": "straightforward",
+  "zh": "简单直接的",
+  "syllables": ["straight", "for", "ward"],
+  "tones": [1, 5, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The math test was straightforward.", "zh": "这次数学测验很简单直接。", "g": 1, "cz": [["数学", 1], ["测验", 2], ["简单直接", 4]]},
+   {"t": "Grandma gave me a straightforward answer.", "zh": "奶奶给了我一个简单直接的回答。", "g": 2, "cz": [["奶奶", 0], ["简单直接", 4], ["回答", 5]]},
+   {"t": "The teacher gave us a straightforward way to learn new words.", "zh": "老师给了我们一个学新单词的简单直接的方法。", "g": 3, "cz": [["老师", 0], ["学", 8], ["新单词", 10], ["简单直接", 5], ["方法", 6]]}
+  ]
+ },
+ {
+  "word": "strait",
+  "zh": "海峡",
+  "syllables": ["strait"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The ship sails through the strait.", "zh": "轮船驶过海峡。", "g": 1, "cz": [["轮船", 1], ["驶过", 2], ["海峡", 5]]},
+   {"t": "A long bridge crosses the wide strait.", "zh": "一座长桥横跨宽阔的海峡。", "g": 2, "cz": [["长桥", 2], ["横跨", 3], ["宽阔", 5], ["海峡", 6]]},
+   {"t": "The ferry crosses the strait between the two islands every day.", "zh": "渡轮每天往返于两座岛屿之间的海峡。", "g": 3, "cz": [["渡轮", 1], ["每天", 9], ["岛屿", 8], ["海峡", 4]]}
+  ]
+ },
+ {
+  "word": "straw",
+  "zh": "稻草；吸管",
+  "syllables": ["straw"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I drink juice with a straw.", "zh": "我用吸管喝果汁。", "g": 1, "cz": [["吸管", 5], ["喝", 1], ["果汁", 2]]},
+   {"t": "The farmer feeds straw to the cows.", "zh": "农民用稻草喂奶牛。", "g": 2, "cz": [["农民", 1], ["稻草", 3], ["喂", 2], ["奶牛", 6]]},
+   {"t": "The horse eats dry straw in the barn every evening.", "zh": "这匹马每天傍晚在谷仓里吃干稻草。", "g": 3, "cz": [["马", 1], ["傍晚", 9], ["谷仓", 7], ["稻草", 4]]}
+  ]
+ },
+ {
+  "word": "strengthen",
+  "zh": "加强；增强",
+  "syllables": ["strength", "en"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Exercise can strengthen your body.", "zh": "锻炼能增强你的身体。", "g": 1, "cz": [["锻炼", 0], ["增强", 2], ["身体", 4]]},
+   {"t": "Eating well will strengthen your muscles.", "zh": "好好吃饭会增强你的肌肉。", "g": 2, "cz": [["好好吃饭", 0], ["增强", 3], ["肌肉", 5]]},
+   {"t": "This simple exercise can strengthen the muscles in your legs and arms.", "zh": "这个简单的运动能增强你腿部和手臂的肌肉。", "g": 3, "cz": [["运动", 2], ["增强", 4], ["腿", 9], ["手臂", 11], ["肌肉", 6]]}
+  ]
+ },
+ {
+  "word": "strike",
+  "zh": "打；击打",
+  "syllables": ["strike"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The clock will strike twelve.", "zh": "钟将敲响十二点。", "g": 1, "cz": [["钟", 1], ["敲响", 3], ["十二点", 4]]},
+   {"t": "Big Ben strikes the hour in London.", "zh": "大本钟在伦敦整点报时。", "g": 2, "cz": [["大本钟", 1], ["伦敦", 6], ["报时", 2]]},
+   {"t": "The big clock on the tower strikes ten and we go home.", "zh": "塔上的大钟敲响十点，我们就回家。", "g": 3, "cz": [["塔", 5], ["大钟", 2], ["敲响", 6], ["回家", 11]]}
+  ]
+ },
+ {
+  "word": "string",
+  "zh": "线；绳子",
+  "syllables": ["string"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The kite needs a long string.", "zh": "风筝需要一根长线。", "g": 1, "cz": [["风筝", 1], ["需要", 2], ["长线", 5]]},
+   {"t": "She ties the box with a red string.", "zh": "她用红绳子把盒子系好。", "g": 2, "cz": [["她", 0], ["红绳子", 7], ["盒子", 3], ["系好", 1]]},
+   {"t": "My kite string broke, so Dad helped me make a new one.", "zh": "我的风筝线断了，爸爸帮我做了一根新的。", "g": 3, "cz": [["风筝线", 2], ["断", 3], ["爸爸", 5], ["新的", 10]]}
+  ]
+ },
+ {
+  "word": "struggle",
+  "zh": "奋斗；挣扎",
+  "syllables": ["strug", "gle"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The bird struggles in the net.", "zh": "小鸟在网上挣扎。", "g": 1, "cz": [["小鸟", 1], ["网", 5], ["挣扎", 2]]},
+   {"t": "The turtle struggles to reach the sea.", "zh": "海龟挣扎着爬向大海。", "g": 2, "cz": [["海龟", 1], ["挣扎", 2], ["大海", 6]]},
+   {"t": "The young swimmer struggles in the water, but she reaches the boat safely.", "zh": "年轻的游泳者在水里挣扎，但她安全地游到了船上。", "g": 3, "cz": [["游泳者", 2], ["水", 6], ["挣扎", 3], ["安全", 12], ["船", 11]]}
+  ]
+ },
+ {
+  "word": "stubborn",
+  "zh": "固执的",
+  "syllables": ["stub", "born"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The stubborn mule will not move.", "zh": "固执的骡子不肯走。", "g": 1, "cz": [["固执的", 1], ["骡子", 2], ["走", 5]]},
+   {"t": "My stubborn brother never changes his mind.", "zh": "我固执的哥哥从不改变主意。", "g": 2, "cz": [["固执的", 1], ["哥哥", 2], ["改变", 4], ["主意", 6]]},
+   {"t": "The stubborn little goat refuses to leave the bridge in the rain.", "zh": "固执的小山羊在雨里不肯离开那座桥。", "g": 3, "cz": [["固执的", 1], ["小山羊", 3], ["雨", 11], ["离开", 6], ["桥", 8]]}
+  ]
+ },
+ {
+  "word": "studio",
+  "zh": "工作室",
+  "syllables": ["stu", "di", "o"],
+  "tones": [1, 5, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad paints pictures in his studio.", "zh": "爸爸在工作室里画画。", "g": 1, "cz": [["爸爸", 0], ["工作室", 5], ["画画", 1]]},
+   {"t": "The singer records songs in a studio.", "zh": "歌手在录音室里录歌。", "g": 2, "cz": [["歌手", 1], ["录音室", 6], ["录歌", 2]]},
+   {"t": "The dance studio is quiet in the morning, but busy after school.", "zh": "舞蹈练功房早上很安静，放学后就很忙。", "g": 3, "cz": [["舞蹈", 1], ["练功房", 2], ["安静", 4], ["放学后", 10], ["忙", 9]]}
+  ]
+ },
+ {
+  "word": "subjective",
+  "zh": "主观的",
+  "syllables": ["sub", "jec", "tive"],
+  "tones": [5, 1, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Taste in music is subjective.", "zh": "音乐品味是主观的。", "g": 1, "cz": [["音乐", 2], ["品味", 0], ["主观的", 4]]},
+   {"t": "Her answer to the question is subjective.", "zh": "她对问题的回答是主观的。", "g": 2, "cz": [["问题", 4], ["回答", 1], ["主观的", 6]]},
+   {"t": "Choosing the best picture is subjective, so we all vote for our favourite.", "zh": "选出最好的画是主观的，所以我们都投自己喜欢的票。", "g": 3, "cz": [["最好的画", 3], ["主观的", 5], ["喜欢", 12]]}
+  ]
+ },
+ {
+  "word": "submit",
+  "zh": "提交",
+  "syllables": ["sub", "mit"],
+  "tones": [5, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Please submit your homework today.", "zh": "请今天提交你的作业。", "g": 1, "cz": [["提交", 1], ["作业", 3]]},
+   {"t": "You must submit the form before Friday.", "zh": "你必须在周五前提交表格。", "g": 2, "cz": [["周五", 6], ["提交", 2], ["表格", 4]]},
+   {"t": "Students submit their science projects to the teacher every term.", "zh": "学生每学期向老师提交科学项目。", "g": 3, "cz": [["学生", 0], ["老师", 7], ["提交", 1], ["科学项目", 4]]}
+  ]
+ },
+ {
+  "word": "subscribe",
+  "zh": "订阅",
+  "syllables": ["sub", "scribe"],
+  "tones": [5, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "I subscribe to a fun magazine.", "zh": "我订阅一本有趣的杂志。", "g": 1, "cz": [["订阅", 1], ["有趣的", 4], ["杂志", 5]]},
+   {"t": "My family will subscribe to a children's channel.", "zh": "我家要订阅一个儿童频道。", "g": 2, "cz": [["我家", 1], ["订阅", 3], ["儿童", 6], ["频道", 7]]},
+   {"t": "Many students subscribe to the school's English podcast every new term.", "zh": "许多学生每个新学期都订阅学校的英语播客。", "g": 3, "cz": [["学生", 1], ["订阅", 2], ["学校", 5], ["英语", 6], ["播客", 7]]}
+  ]
+ },
+ {
+  "word": "substitute",
+  "zh": "代替；替补",
+  "syllables": ["sub", "sti", "tute"],
+  "tones": [1, 5, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Our team has a substitute player.", "zh": "我们队有一名替补队员。", "g": 1, "cz": [["我们队", 1], ["替补", 4], ["队员", 5]]},
+   {"t": "You can substitute juice for soda at lunch.", "zh": "午餐时你可以用果汁代替汽水。", "g": 2, "cz": [["午餐", 7], ["果汁", 3], ["代替", 2], ["汽水", 5]]},
+   {"t": "When the star player is tired, the substitute runs onto the field.", "zh": "当明星队员累了，替补就跑上球场。", "g": 3, "cz": [["明星队员", 3], ["累", 5], ["替补", 7], ["球场", 11]]}
+  ]
+ },
+ {
+  "word": "subtraction",
+  "zh": "减法",
+  "syllables": ["sub", "trac", "tion"],
+  "tones": [5, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Subtraction is easy for me.", "zh": "减法对我来说很容易。", "g": 1, "cz": [["减法", 0], ["容易", 2]]},
+   {"t": "We learn subtraction in math class.", "zh": "我们在数学课上学习减法。", "g": 2, "cz": [["数学", 4], ["学习", 1], ["减法", 2]]},
+   {"t": "The teacher uses small apples to teach us subtraction today.", "zh": "今天老师用小苹果教我们减法。", "g": 3, "cz": [["今天", 9], ["老师", 1], ["苹果", 4], ["教", 6], ["减法", 8]]}
+  ]
+ },
+ {
+  "word": "suffering",
+  "zh": "痛苦",
+  "syllables": ["suf", "fer", "ing"],
+  "tones": [1, 5, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Food helps end their suffering.", "zh": "食物帮助他们结束痛苦。", "g": 1, "cz": [["食物", 0], ["结束", 2], ["痛苦", 4]]},
+   {"t": "Warm clothes can end much suffering in winter.", "zh": "暖和的衣服能结束冬天许多痛苦。", "g": 2, "cz": [["暖和", 0], ["衣服", 1], ["冬天", 7], ["痛苦", 5]]},
+   {"t": "The kind doctor works hard to end the suffering of sick children.", "zh": "善良的医生努力结束生病孩子们的痛苦。", "g": 3, "cz": [["医生", 2], ["结束", 6], ["生病", 10], ["孩子", 11], ["痛苦", 8]]}
+  ]
+ },
+ {
+  "word": "suit",
+  "zh": "西装；适合",
+  "syllables": ["suit"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad wears a blue suit.", "zh": "爸爸穿着蓝色西装。", "g": 1, "cz": [["爸爸", 0], ["蓝色", 3], ["西装", 4]]},
+   {"t": "This big hat does not suit you.", "zh": "这顶大帽子不适合你。", "g": 2, "cz": [["帽子", 2], ["适合", 5], ["你", 6]]},
+   {"t": "He bought a new suit for the school concert next week.", "zh": "他为下周的学校音乐会买了一套新西装。", "g": 3, "cz": [["下周", 9], ["学校音乐会", 8], ["新西装", 4]]}
+  ]
+ },
+ {
+  "word": "suitable",
+  "zh": "合适的",
+  "syllables": ["suit", "a", "ble"],
+  "tones": [2, 5, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This book is suitable for kids.", "zh": "这本书适合孩子。", "g": 1, "cz": [["书", 1], ["适合", 3], ["孩子", 5]]},
+   {"t": "Is this film suitable for young children?", "zh": "这部电影适合小孩子看吗？", "g": 2, "cz": [["电影", 2], ["适合", 3], ["小孩子", 6]]},
+   {"t": "Pick a quiet place that is suitable for reading and doing homework.", "zh": "选一个适合阅读和写作业的安静地方。", "g": 3, "cz": [["适合", 6], ["阅读", 8], ["作业", 11], ["安静", 2], ["地方", 3]]}
+  ]
+ },
+ {
+  "word": "suitcase",
+  "zh": "行李箱",
+  "syllables": ["suit", "case"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My suitcase is very heavy.", "zh": "我的行李箱很重。", "g": 1, "cz": [["行李箱", 1], ["重", 4]]},
+   {"t": "She packs her toys in the small suitcase.", "zh": "她把玩具装进小行李箱。", "g": 2, "cz": [["玩具", 3], ["装", 1], ["行李箱", 7]]},
+   {"t": "Grandpa carries a heavy suitcase when he visits us every spring.", "zh": "爷爷每年春天来看我们时都拎着沉重的行李箱。", "g": 3, "cz": [["爷爷", 0], ["春天", 10], ["沉重的", 3], ["行李箱", 4]]}
+  ]
+ },
+ {
+  "word": "suite",
+  "zh": "套房",
+  "syllables": ["suite"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our hotel suite is big.", "zh": "我们的酒店套房很大。", "g": 1, "cz": [["套房", 2], ["大", 4]]},
+   {"t": "The family stays in a suite with two bedrooms.", "zh": "一家人住在有两间卧室的套房里。", "g": 2, "cz": [["一家人", 1], ["卧室", 8], ["套房", 5]]},
+   {"t": "The hotel gives our family a quiet suite near the sea every summer.", "zh": "每年夏天酒店都给我们家一间靠海的安静套房。", "g": 3, "cz": [["夏天", 12], ["酒店", 1], ["安静", 6], ["套房", 7]]}
+  ]
+ },
+ {
+  "word": "summary",
+  "zh": "总结",
+  "syllables": ["sum", "ma", "ry"],
+  "tones": [1, 5, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Please write a short summary.", "zh": "请写一个简短的总结。", "g": 1, "cz": [["简短的", 3], ["总结", 4]]},
+   {"t": "She reads the summary before the full story.", "zh": "她在读完整故事前先看总结。", "g": 2, "cz": [["故事", 7], ["先看", 1], ["总结", 3]]},
+   {"t": "Each student writes a summary of the science book after reading it.", "zh": "每个学生读完这本科学书后写一篇总结。", "g": 3, "cz": [["学生", 1], ["科学书", 7], ["写", 2], ["总结", 4]]}
+  ]
+ },
+ {
+  "word": "sunburnt",
+  "zh": "晒黑的",
+  "syllables": ["sun", "burnt"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "His face is sunburnt today.", "zh": "他今天脸晒黑了。", "g": 1, "cz": [["他", 0], ["脸", 1], ["晒黑", 3]]},
+   {"t": "The sunburnt farmer works under the hot sun.", "zh": "晒黑的农夫在烈日下干活。", "g": 2, "cz": [["晒黑的", 1], ["农夫", 2], ["烈日", 7], ["干活", 3]]},
+   {"t": "After a whole day on the beach, the children look sunburnt and tired.", "zh": "在沙滩上玩了一整天后，孩子们看起来晒黑了，也很累。", "g": 3, "cz": [["沙滩", 6], ["一整天", 3], ["孩子们", 8], ["晒黑", 10], ["累", 12]]}
+  ]
+ },
+ {
+  "word": "sunlight",
+  "zh": "阳光",
+  "syllables": ["sun", "light"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Warm sunlight fills the room.", "zh": "温暖的阳光洒满房间。", "g": 1, "cz": [["温暖的", 0], ["阳光", 1], ["房间", 4]]},
+   {"t": "Plants grow well in the bright sunlight.", "zh": "植物在明亮的阳光下长得很好。", "g": 2, "cz": [["植物", 0], ["明亮", 5], ["阳光", 6], ["长得很好", 1]]},
+   {"t": "The cat sleeps in the warm sunlight by the window all afternoon.", "zh": "猫咪整个下午都在窗边温暖的阳光里睡觉。", "g": 3, "cz": [["猫", 1], ["整个下午", 11], ["窗", 9], ["阳光", 6], ["睡觉", 2]]}
+  ]
+ },
+ {
+  "word": "sunrise",
+  "zh": "日出",
+  "syllables": ["sun", "rise"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We watch the sunrise together.", "zh": "我们一起看日出。", "g": 1, "cz": [["一起", 4], ["看", 1], ["日出", 3]]},
+   {"t": "The sunrise over the sea is beautiful.", "zh": "海上的日出很美。", "g": 2, "cz": [["海上", 4], ["日出", 1], ["美", 6]]},
+   {"t": "They climb the hill before sunrise to see the birds wake up.", "zh": "他们在日出前爬上小山，去看鸟儿醒来。", "g": 3, "cz": [["日出", 5], ["爬上", 1], ["小山", 3], ["鸟儿", 9], ["醒来", 10]]}
+  ]
+ }
+]

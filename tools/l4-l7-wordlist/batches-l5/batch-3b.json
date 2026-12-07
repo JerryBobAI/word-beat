@@ -1,0 +1,327 @@
+[
+ {
+  "word": "attentively",
+  "zh": "专心地",
+  "syllables": ["at", "ten", "tive", "ly"],
+  "tones": [3, 1, 2, 5],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "The students listened attentively.", "zh": "学生们听得很专心。", "g": 1, "cz": [["学生们", 1], ["听得很专心", 3]]},
+   {"t": "Tom read the story attentively in class.", "zh": "汤姆在课上专心地读故事。", "g": 2, "cz": [["汤姆", 0], ["在课上", 6], ["专心地", 4], ["读故事", 1]]},
+   {"t": "The little girl watched the birds attentively and drew them in her notebook.", "zh": "小女孩专心地观察那些鸟，把它们画在笔记本里。", "g": 3, "cz": [["小女孩", 2], ["专心地", 6], ["观察那些鸟", 3], ["把它们画", 8], ["在笔记本里", 10]]}
+  ]
+ },
+ {
+  "word": "attitude",
+  "zh": "态度",
+  "syllables": ["at", "ti", "tude"],
+  "tones": [2, 3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "She has a good attitude.", "zh": "她的态度很好。", "g": 1, "cz": [["她", 0], ["态度", 4], ["很好", 3]]},
+   {"t": "A positive attitude helps you learn better.", "zh": "积极的态度帮你学得更好。", "g": 2, "cz": [["积极的态度", 2], ["帮你", 3], ["学得更好", 6]]},
+   {"t": "Even when the game was hard, Mike kept a positive attitude.", "zh": "即使比赛很难，迈克也保持着积极的态度。", "g": 3, "cz": [["即使比赛很难", 1], ["迈克", 6], ["保持着", 7], ["积极的态度", 10]]}
+  ]
+ },
+ {
+  "word": "attraction",
+  "zh": "名胜，吸引力",
+  "syllables": ["at", "trac", "tion"],
+  "tones": [2, 3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The zoo is a big attraction.", "zh": "动物园是一处大名胜。", "g": 1, "cz": [["动物园", 1], ["是一处大名胜", 5]]},
+   {"t": "That old tower is a famous attraction in Beijing.", "zh": "那座古塔是北京的一处著名名胜。", "g": 2, "cz": [["那座古塔", 2], ["是", 3], ["北京的一处", 8], ["著名名胜", 6]]},
+   {"t": "Last summer, we visited a famous attraction and took many photos there.", "zh": "去年夏天，我们参观了一处著名名胜，在那里拍了许多照片。", "g": 3, "cz": [["去年夏天", 1], ["我们", 2], ["参观了", 3], ["一处著名名胜", 6], ["在那里", 11], ["拍了许多照片", 8]]}
+  ]
+ },
+ {
+  "word": "attractive",
+  "zh": "迷人的",
+  "syllables": ["at", "trac", "tive"],
+  "tones": [1, 3, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The park looks very attractive.", "zh": "这个公园看起来很迷人。", "g": 1, "cz": [["这个公园", 1], ["看起来", 2], ["很迷人", 4]]},
+   {"t": "She wore an attractive red dress to the party.", "zh": "她穿着一条迷人的红裙子去参加聚会。", "g": 2, "cz": [["她", 0], ["穿着", 1], ["一条", 2], ["迷人的红裙子", 3], ["去参加聚会", 8]]},
+   {"t": "Our city has many attractive parks where families can play and rest on weekends.", "zh": "我们城市有许多迷人的公园，周末全家可以在那里玩耍和休息。", "g": 3, "cz": [["我们城市", 1], ["有许多", 2], ["迷人的公园", 4], ["周末", 13], ["全家可以在那里", 7], ["玩耍和休息", 9]]}
+  ]
+ },
+ {
+  "word": "audience",
+  "zh": "观众",
+  "syllables": ["au", "di", "ence"],
+  "tones": [1, 3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The audience clapped loudly.", "zh": "观众大声鼓掌。", "g": 1, "cz": [["观众", 1], ["大声鼓掌", 2]]},
+   {"t": "The magic show amazed the young audience.", "zh": "魔术表演让小观众们惊叹。", "g": 2, "cz": [["魔术表演", 2], ["让", 3], ["小观众们", 6]]},
+   {"t": "When the singer came on stage, the big audience stood up and cheered.", "zh": "当歌手登上舞台时，大批观众站起来欢呼。", "g": 3, "cz": [["当歌手", 2], ["登上舞台时", 5], ["大批观众", 8], ["站起来欢呼", 9]]}
+  ]
+ },
+ {
+  "word": "authentic",
+  "zh": "正宗的，真正的",
+  "syllables": ["au", "then", "tic"],
+  "tones": [1, 2, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This is authentic Italian pizza.", "zh": "这是正宗的意大利披萨。", "g": 1, "cz": [["这是", 1], ["正宗的意大利披萨", 2]]},
+   {"t": "The museum shows authentic dinosaur bones.", "zh": "博物馆展出真正的恐龙骨头。", "g": 2, "cz": [["博物馆", 1], ["展出", 2], ["真正的", 3], ["恐龙骨头", 4]]},
+   {"t": "Grandma taught me how to cook authentic noodles from her hometown.", "zh": "奶奶教我做她家乡正宗的面条。", "g": 3, "cz": [["奶奶", 0], ["教我", 1], ["做", 5], ["她家乡", 10], ["正宗的", 6], ["面条", 7]]}
+  ]
+ },
+ {
+  "word": "author",
+  "zh": "作者",
+  "syllables": ["au", "thor"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My favorite author writes funny books.", "zh": "我最喜欢的作者写有趣的书。", "g": 1, "cz": [["我最喜欢的作者", 2], ["写", 3], ["有趣的书", 5]]},
+   {"t": "The author signed her new book for me.", "zh": "那位作者为我在她的新书上签名。", "g": 2, "cz": [["那位作者", 1], ["为", 6], ["我", 7], ["在她的新书上", 5], ["签名", 2]]},
+   {"t": "The famous author spent two years writing this story about a brave panda.", "zh": "这位著名作者花了两年时间写这个关于一只勇敢熊猫的故事。", "g": 3, "cz": [["这位著名作者", 2], ["花了两年时间", 3], ["写", 6], ["这个关于一只勇敢熊猫的故事", 8]]}
+  ]
+ },
+ {
+  "word": "automatic",
+  "zh": "自动的",
+  "syllables": ["au", "to", "mat", "ic"],
+  "tones": [1, 3, 2, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The door is automatic.", "zh": "这扇门是自动的。", "g": 1, "cz": [["这扇门", 2], ["是自动的", 3]]},
+   {"t": "Our new car has automatic doors.", "zh": "我们的新车有自动车门。", "g": 2, "cz": [["我们的新车", 2], ["有", 3], ["自动车门", 4]]},
+   {"t": "The school library has an automatic door that opens when you walk near it.", "zh": "学校图书馆有一扇自动门，你走近时它会自动打开。", "g": 3, "cz": [["学校图书馆", 2], ["有一扇", 3], ["自动门", 5], ["你走近时", 10], ["它会自动打开", 8]]}
+  ]
+ },
+ {
+  "word": "autonomous",
+  "zh": "自主的",
+  "syllables": ["au", "ton", "o", "mous"],
+  "tones": [1, 3, 2, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This little robot is autonomous.", "zh": "这个小机器人是自主的。", "g": 1, "cz": [["这个小机器人", 2], ["是自主的", 4]]},
+   {"t": "The autonomous car can drive by itself.", "zh": "自动驾驶的车能自己开。", "g": 2, "cz": [["自动驾驶的", 1], ["车", 2], ["能自己开", 4]]},
+   {"t": "In the future, autonomous buses may take children to school safely every day.", "zh": "将来，自主行驶的公交车也许每天都能安全地接送孩子上学。", "g": 3, "cz": [["将来", 2], ["自主行驶的公交车", 3], ["也许", 5], ["每天", 11], ["都能安全地接送孩子上学", 6]]}
+  ]
+ },
+ {
+  "word": "avenue",
+  "zh": "大街",
+  "syllables": ["av", "e", "nue"],
+  "tones": [2, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We walk down the avenue.", "zh": "我们沿着大街走。", "g": 1, "cz": [["我们", 0], ["沿着大街", 4], ["走", 1]]},
+   {"t": "There are many tall trees along the avenue.", "zh": "大街两旁有许多高大的树。", "g": 2, "cz": [["大街", 7], ["两旁有许多", 1], ["高大的树", 4]]},
+   {"t": "Leaves from the old trees fall onto the quiet avenue every autumn morning.", "zh": "每年秋天的早晨，老树上的叶子都落在安静的大街上。", "g": 3, "cz": [["每年秋天的早晨", 10], ["老树上的叶子", 4], ["都落在", 5], ["安静的大街上", 9]]}
+  ]
+ },
+ {
+  "word": "aware",
+  "zh": "意识到的",
+  "syllables": ["a", "ware"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I am aware of the time.", "zh": "我注意到了时间。", "g": 1, "cz": [["我", 0], ["注意到了", 2], ["时间", 5]]},
+   {"t": "Please be aware of the hot water.", "zh": "请留意热水。", "g": 2, "cz": [["请", 1], ["留意", 2], ["热水", 5]]},
+   {"t": "The teacher wants everyone to be aware of the fire exit in the hall.", "zh": "老师要每个人都知道大厅里的消防出口在哪里。", "g": 3, "cz": [["老师", 1], ["要每个人", 3], ["知道", 6], ["大厅里的", 12], ["消防出口", 10], ["在哪里", 9]]}
+  ]
+ },
+ {
+  "word": "awesome",
+  "zh": "极棒的",
+  "syllables": ["awe", "some"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Your drawing is awesome!", "zh": "你的画太棒了！", "g": 1, "cz": [["你的画", 2], ["太棒了", 3]]},
+   {"t": "We saw an awesome firework show last night.", "zh": "昨晚我们看了一场很棒的烟花表演。", "g": 2, "cz": [["昨晚", 6], ["我们看了", 1], ["一场很棒的烟花表演", 3]]},
+   {"t": "From the mountain top, we got an awesome view of the whole city.", "zh": "从山顶上，我们看到了整座城市的壮丽景色。", "g": 3, "cz": [["从山顶上", 2], ["我们看到了", 4], ["整座城市的", 11], ["壮丽景色", 7]]}
+  ]
+ },
+ {
+  "word": "awkward",
+  "zh": "尴尬的",
+  "syllables": ["awk", "ward"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I felt so awkward.", "zh": "我感到很尴尬。", "g": 1, "cz": [["我", 0], ["感到很尴尬", 3]]},
+   {"t": "He made an awkward joke and nobody laughed.", "zh": "他讲了个尴尬的笑话，没有人笑。", "g": 2, "cz": [["他讲了", 1], ["尴尬的笑话", 3], ["没有人笑", 6]]},
+   {"t": "When I forgot his name, the moment became really awkward.", "zh": "当我忘记了他的名字时，那一刻真是很尴尬。", "g": 3, "cz": [["当我忘记了他的名字时", 2], ["那一刻", 6], ["真是很尴尬", 9]]}
+  ]
+ },
+ {
+  "word": "bachelor",
+  "zh": "学士",
+  "syllables": ["bach", "e", "lor"],
+  "tones": [3, 1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Uncle Li has a bachelor's degree.", "zh": "李叔叔有学士学位。", "g": 1, "cz": [["李叔叔", 0], ["有", 2], ["学士学位", 4]]},
+   {"t": "She will get her bachelor's degree next year.", "zh": "她明年将拿到学士学位。", "g": 2, "cz": [["她", 0], ["明年", 6], ["将拿到", 2], ["学士学位", 4]]},
+   {"t": "After four years of hard study, my cousin finally finished her bachelor's degree.", "zh": "经过四年的刻苦学习，我的表姐终于读完了学士学位。", "g": 3, "cz": [["经过四年的刻苦学习", 1], ["我的表姐", 6], ["终于读完了", 9], ["学士学位", 11]]}
+  ]
+ },
+ {
+  "word": "backache",
+  "zh": "背痛",
+  "syllables": ["back", "ache"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad has a backache today.", "zh": "爸爸今天背痛。", "g": 1, "cz": [["爸爸", 0], ["今天", 4], ["背痛", 3]]},
+   {"t": "Too much computer work gives me backache.", "zh": "用电脑太多让我背痛。", "g": 2, "cz": [["用电脑太多", 2], ["让我", 4], ["背痛", 6]]},
+   {"t": "After carrying the heavy boxes upstairs, Grandpa got a bad backache.", "zh": "把重箱子搬上楼后，爷爷背痛得厉害。", "g": 3, "cz": [["把重箱子搬上楼后", 1], ["爷爷", 6], ["背痛得厉害", 10]]}
+  ]
+ },
+ {
+  "word": "backward",
+  "zh": "向后",
+  "syllables": ["back", "ward"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "The crab walks backward.", "zh": "螃蟹向后走。", "g": 1, "cz": [["螃蟹", 1], ["向后走", 3]]},
+   {"t": "She took a step backward in surprise.", "zh": "她吃惊地后退了一步。", "g": 2, "cz": [["她", 0], ["吃惊地", 5], ["后退了一步", 4]]},
+   {"t": "Because the wind was strong, we had to lean backward while walking home.", "zh": "因为风很大，我们走路回家时不得不向后倾着身子。", "g": 3, "cz": [["因为风很大", 3], ["我们走路回家时", 5], ["不得不向后倾着身子", 9]]}
+  ]
+ },
+ {
+  "word": "bacon",
+  "zh": "培根",
+  "syllables": ["ba", "con"],
+  "tones": [4, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I love crispy bacon.", "zh": "我爱吃脆培根。", "g": 1, "cz": [["我", 0], ["爱吃", 1], ["脆培根", 3]]},
+   {"t": "Mom fries bacon and eggs for breakfast.", "zh": "妈妈早餐煎培根和鸡蛋。", "g": 2, "cz": [["妈妈", 0], ["早餐", 5], ["煎", 1], ["培根和鸡蛋", 2]]},
+   {"t": "The smell of fresh bacon in the pan woke everyone up this morning.", "zh": "今天早上，平底锅里新鲜培根的香味把大家都叫醒了。", "g": 3, "cz": [["今天早上", 11], ["平底锅里", 6], ["新鲜培根的香味", 4], ["把大家都叫醒了", 8]]}
+  ]
+ },
+ {
+  "word": "bacterium",
+  "zh": "细菌",
+  "syllables": ["bac", "te", "ri", "um"],
+  "tones": [3, 2, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "A bacterium is very tiny.", "zh": "一个细菌非常小。", "g": 1, "cz": [["一个", 0], ["细菌", 1], ["非常小", 3]]},
+   {"t": "This bacterium can make people sick.", "zh": "这种细菌会让人生病。", "g": 2, "cz": [["这种", 0], ["细菌", 1], ["会让人生病", 2]]},
+   {"t": "Under the microscope, we saw one bacterium move across the glass slide slowly.", "zh": "在显微镜下，我们看到一个细菌慢慢地在玻璃片上移动。", "g": 3, "cz": [["在显微镜下", 2], ["我们看到", 3], ["一个细菌", 6], ["慢慢地在玻璃片上", 11], ["移动", 7]]}
+  ]
+ },
+ {
+  "word": "badly",
+  "zh": "严重地，糟糕地",
+  "syllables": ["bad", "ly"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "The kitten was badly hurt.", "zh": "小猫伤得很重。", "g": 1, "cz": [["小猫", 1], ["伤得很重", 3]]},
+   {"t": "He painted the door badly and tried again.", "zh": "他把门漆得很糟，于是又试了一次。", "g": 2, "cz": [["他把门漆得很糟", 4], ["于是", 5], ["又试了一次", 6]]},
+   {"t": "The storm badly damaged the old bridge, so cars could not cross.", "zh": "暴风雨严重损坏了旧桥，汽车无法通行。", "g": 3, "cz": [["暴风雨", 1], ["严重损坏了", 2], ["旧桥", 6], ["汽车无法通行", 8]]}
+  ]
+ },
+ {
+  "word": "badminton",
+  "zh": "羽毛球",
+  "syllables": ["bad", "min", "ton"],
+  "tones": [3, 2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We play badminton after school.", "zh": "我们放学后打羽毛球。", "g": 1, "cz": [["我们", 0], ["放学后", 3], ["打羽毛球", 2]]},
+   {"t": "My sister won the badminton match yesterday.", "zh": "我姐姐昨天赢了羽毛球比赛。", "g": 2, "cz": [["我姐姐", 1], ["昨天", 6], ["赢了", 2], ["羽毛球比赛", 4]]},
+   {"t": "On sunny weekends, our family often plays badminton together in the park nearby.", "zh": "晴朗的周末，我们一家人常在附近的公园一起打羽毛球。", "g": 3, "cz": [["晴朗的周末", 1], ["我们一家人", 3], ["常", 5], ["在附近的公园", 10], ["一起打羽毛球", 7]]}
+  ]
+ },
+ {
+  "word": "baggage",
+  "zh": "行李",
+  "syllables": ["bag", "gage"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Please carry my baggage.", "zh": "请帮我拿行李。", "g": 1, "cz": [["请", 0], ["帮我拿行李", 3]]},
+   {"t": "He waited a long time for his baggage.", "zh": "他等他的行李等了很久。", "g": 2, "cz": [["他", 0], ["等他的行李", 7], ["等了很久", 1]]},
+   {"t": "At the train station, an old man helped me carry my heavy baggage upstairs.", "zh": "在火车站，一位老人帮我把我沉重的行李搬上了楼。", "g": 3, "cz": [["在火车站", 2], ["一位老人", 4], ["帮我", 8], ["把我沉重的行李", 12], ["搬上了楼", 13]]}
+  ]
+ },
+ {
+  "word": "bakery",
+  "zh": "面包店",
+  "syllables": ["bak", "er", "y"],
+  "tones": [4, 1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The bakery smells wonderful.", "zh": "面包店闻起来真香。", "g": 1, "cz": [["面包店", 1], ["闻起来真香", 2]]},
+   {"t": "We buy fresh bread at the bakery.", "zh": "我们在面包店买新鲜面包。", "g": 2, "cz": [["我们", 0], ["在面包店", 6], ["买新鲜面包", 1]]},
+   {"t": "Every morning, the little bakery on our street makes sweet cakes and cookies.", "zh": "每天早上，我们街上那家小面包店都做香甜的蛋糕和饼干。", "g": 3, "cz": [["每天早上", 1], ["我们街上那家小面包店", 4], ["都做", 8], ["香甜的蛋糕和饼干", 9]]}
+  ]
+ },
+ {
+  "word": "balcony",
+  "zh": "阳台",
+  "syllables": ["bal", "co", "ny"],
+  "tones": [3, 2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The cat sits on the balcony.", "zh": "猫坐在阳台上。", "g": 1, "cz": [["猫", 1], ["坐在", 2], ["阳台上", 5]]},
+   {"t": "Dad grows red flowers on our balcony.", "zh": "爸爸在我们的阳台上种红花。", "g": 2, "cz": [["爸爸", 0], ["在我们的阳台上", 6], ["种红花", 1]]},
+   {"t": "From our balcony, we can watch the sunset behind the tall buildings every evening.", "zh": "每天傍晚，我们都能从阳台上看到高楼后面的日落。", "g": 3, "cz": [["每天傍晚", 12], ["我们都能", 3], ["从阳台上", 2], ["看到", 5], ["高楼后面的日落", 11]]}
+  ]
+ },
+ {
+  "word": "ballet",
+  "zh": "芭蕾舞",
+  "syllables": ["bal", "let"],
+  "tones": [3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My cousin dances ballet.", "zh": "我表姐跳芭蕾舞。", "g": 1, "cz": [["我表姐", 1], ["跳芭蕾舞", 3]]},
+   {"t": "The girls practice ballet every Saturday morning.", "zh": "女孩们每周六早上练习芭蕾舞。", "g": 2, "cz": [["女孩们", 1], ["每周六早上", 4], ["练习芭蕾舞", 3]]},
+   {"t": "Grandma took me to see a beautiful ballet at the big theater last month.", "zh": "上个月，奶奶带我去大剧院看了一场优美的芭蕾舞。", "g": 3, "cz": [["上个月", 12], ["奶奶", 0], ["带我", 2], ["去大剧院看了", 11], ["一场优美的芭蕾舞", 7]]}
+  ]
+ },
+ {
+  "word": "ballpoint",
+  "zh": "圆珠笔",
+  "syllables": ["ball", "point"],
+  "tones": [3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This ballpoint writes smoothly.", "zh": "这支圆珠笔写起来很顺滑。", "g": 1, "cz": [["这支圆珠笔", 1], ["写起来很顺滑", 2]]},
+   {"t": "My blue ballpoint ran out of ink.", "zh": "我的蓝圆珠笔没墨水了。", "g": 2, "cz": [["我的蓝圆珠笔", 2], ["没墨水了", 6]]},
+   {"t": "The teacher gave each student a new ballpoint pen for the writing test.", "zh": "老师给每个学生发了一支新圆珠笔用于写作考试。", "g": 3, "cz": [["老师", 0], ["给每个学生", 4], ["发了", 2], ["一支新圆珠笔", 7], ["用于写作考试", 11]]}
+  ]
+ }
+]

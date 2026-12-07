@@ -1,0 +1,1931 @@
+[
+ {
+  "word": "softball",
+  "zh": "垒球",
+  "syllables": [
+   "soft",
+   "ball"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Let's play softball after school.",
+    "zh": "放学后我们打垒球吧。",
+    "g": 1,
+    "cz": [
+     [
+      "放学后",
+      3
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "打垒球",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The girls play softball every Saturday morning.",
+    "zh": "女孩们每周六早上打垒球。",
+    "g": 2,
+    "cz": [
+     [
+      "女孩们",
+      1
+     ],
+     [
+      "每周六早上",
+      4
+     ],
+     [
+      "打垒球",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My cousin plays softball with her friends in the park near our school.",
+    "zh": "我表姐和朋友们在学校附近的公园里打垒球。",
+    "g": 3,
+    "cz": [
+     [
+      "我表姐",
+      1
+     ],
+     [
+      "朋友们",
+      6
+     ],
+     [
+      "公园",
+      9
+     ],
+     [
+      "打垒球",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "software",
+  "zh": "软件",
+  "syllables": [
+   "soft",
+   "ware"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My uncle writes software for phones.",
+    "zh": "我叔叔为手机编写软件。",
+    "g": 1,
+    "cz": [
+     [
+      "我叔叔",
+      1
+     ],
+     [
+      "手机",
+      5
+     ],
+     [
+      "软件",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The new game software helps kids learn English words.",
+    "zh": "新的游戏软件帮助孩子们学习英语单词。",
+    "g": 2,
+    "cz": [
+     [
+      "新的",
+      1
+     ],
+     [
+      "游戏软件",
+      3
+     ],
+     [
+      "帮助",
+      4
+     ],
+     [
+      "孩子们",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The engineer spent three months writing software that can turn our drawings into cartoons.",
+    "zh": "那位工程师花了三个月编写能把我们的画变成动画的软件。",
+    "g": 3,
+    "cz": [
+     [
+      "工程师",
+      1
+     ],
+     [
+      "三个月",
+      3
+     ],
+     [
+      "动画",
+      13
+     ],
+     [
+      "软件",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "soil",
+  "zh": "土壤",
+  "syllables": [
+   "soil"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Plants grow well in this soil.",
+    "zh": "植物在这种土壤里长得很好。",
+    "g": 1,
+    "cz": [
+     [
+      "植物",
+      0
+     ],
+     [
+      "土壤",
+      5
+     ],
+     [
+      "长得很好",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The farmer puts dead leaves into the soil.",
+    "zh": "农夫把枯叶埋进土壤里。",
+    "g": 2,
+    "cz": [
+     [
+      "农夫",
+      1
+     ],
+     [
+      "枯叶",
+      4
+     ],
+     [
+      "土壤",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa says the dark soil in our garden is full of helpful worms.",
+    "zh": "爷爷说我们花园里黑色的土壤有很多有益的虫子。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "花园",
+      7
+     ],
+     [
+      "黑色的土壤",
+      4
+     ],
+     [
+      "虫子",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "solar",
+  "zh": "太阳的",
+  "syllables": [
+   "so",
+   "lar"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This house uses solar power.",
+    "zh": "这座房子使用太阳能。",
+    "g": 1,
+    "cz": [
+     [
+      "房子",
+      1
+     ],
+     [
+      "使用",
+      2
+     ],
+     [
+      "太阳能",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The solar panels on the roof make electricity.",
+    "zh": "屋顶上的太阳能板能发电。",
+    "g": 2,
+    "cz": [
+     [
+      "屋顶",
+      5
+     ],
+     [
+      "太阳能板",
+      1
+     ],
+     [
+      "发电",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Scientists built a solar car that can drive far on sunny days.",
+    "zh": "科学家们造出了一辆晴天能跑很远的太阳能汽车。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家们",
+      0
+     ],
+     [
+      "晴天",
+      10
+     ],
+     [
+      "太阳能汽车",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sorrow",
+  "zh": "悲伤",
+  "syllables": [
+   "sor",
+   "row"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her eyes were full of sorrow.",
+    "zh": "她眼里充满悲伤。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "眼里",
+      2
+     ],
+     [
+      "充满",
+      3
+     ],
+     [
+      "悲伤",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The sad song filled the room with sorrow.",
+    "zh": "伤心的歌让房间里充满悲伤。",
+    "g": 2,
+    "cz": [
+     [
+      "伤心的歌",
+      2
+     ],
+     [
+      "房间",
+      5
+     ],
+     [
+      "悲伤",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Tom hid his sorrow and smiled at his teammates after the big game.",
+    "zh": "大赛结束后，汤姆藏起悲伤，对着队友们微笑。",
+    "g": 3,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "悲伤",
+      3
+     ],
+     [
+      "队友们",
+      8
+     ],
+     [
+      "微笑",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "southeast",
+  "zh": "东南",
+  "syllables": [
+   "south",
+   "east"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The rain comes from the southeast.",
+    "zh": "雨从东南方向来。",
+    "g": 1,
+    "cz": [
+     [
+      "雨",
+      1
+     ],
+     [
+      "东南",
+      5
+     ],
+     [
+      "来",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Our town lies in the southeast of the country.",
+    "zh": "我们镇在这个国家的东南部。",
+    "g": 2,
+    "cz": [
+     [
+      "我们镇",
+      1
+     ],
+     [
+      "这个国家",
+      8
+     ],
+     [
+      "东南部",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The birds fly to the warm southeast every winter and come back in spring.",
+    "zh": "鸟儿们每年冬天飞往温暖的东南方，春天再飞回来。",
+    "g": 3,
+    "cz": [
+     [
+      "鸟儿们",
+      1
+     ],
+     [
+      "冬天",
+      8
+     ],
+     [
+      "东南方",
+      6
+     ],
+     [
+      "春天",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "southwest",
+  "zh": "西南",
+  "syllables": [
+   "south",
+   "west"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The wind blows from the southwest.",
+    "zh": "风从西南方吹来。",
+    "g": 1,
+    "cz": [
+     [
+      "风",
+      1
+     ],
+     [
+      "西南",
+      5
+     ],
+     [
+      "吹来",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A heavy storm hit the southwest last night.",
+    "zh": "昨晚暴风雨袭击了西南部。",
+    "g": 2,
+    "cz": [
+     [
+      "昨晚",
+      6
+     ],
+     [
+      "暴风雨",
+      2
+     ],
+     [
+      "西南部",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "These delicious oranges grow in the warm southwest where the sun shines every day.",
+    "zh": "这些美味的橙子生长在温暖的西南部，那里几乎天天出太阳。",
+    "g": 3,
+    "cz": [
+     [
+      "橙子",
+      2
+     ],
+     [
+      "西南部",
+      7
+     ],
+     [
+      "太阳",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "souvenirs",
+  "zh": "纪念品",
+  "syllables": [
+   "sou",
+   "ve",
+   "nirs"
+  ],
+  "tones": [
+   3,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We bought souvenirs at the museum.",
+    "zh": "我们在博物馆买了纪念品。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "博物馆",
+      5
+     ],
+     [
+      "纪念品",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My aunt brought back souvenirs from her trip.",
+    "zh": "我姑姑从旅行中带回了纪念品。",
+    "g": 2,
+    "cz": [
+     [
+      "我姑姑",
+      1
+     ],
+     [
+      "旅行",
+      7
+     ],
+     [
+      "纪念品",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The shop near the airport sells souvenirs that tourists take home to their families.",
+    "zh": "机场附近的那家商店卖游客们带回家送给家人的纪念品。",
+    "g": 3,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "游客们",
+      8
+     ],
+     [
+      "家人",
+      13
+     ],
+     [
+      "纪念品",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sow",
+  "zh": "播种",
+  "syllables": [
+   "sow"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Farmers sow seeds in spring.",
+    "zh": "农民春天播种种子。",
+    "g": 1,
+    "cz": [
+     [
+      "农民",
+      0
+     ],
+     [
+      "春天",
+      4
+     ],
+     [
+      "播种",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Grandma will sow flower seeds along the fence.",
+    "zh": "奶奶要在篱笆边播下花种。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "篱笆",
+      7
+     ],
+     [
+      "播下",
+      2
+     ],
+     [
+      "花种",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old farmer walks across his field to sow rice seeds in the mud.",
+    "zh": "老农走过田地，去把水稻种子播进泥里。",
+    "g": 3,
+    "cz": [
+     [
+      "老农",
+      2
+     ],
+     [
+      "田地",
+      6
+     ],
+     [
+      "水稻种子",
+      10
+     ],
+     [
+      "播进",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spaceship",
+  "zh": "宇宙飞船",
+  "syllables": [
+   "space",
+   "ship"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The spaceship flies to the moon.",
+    "zh": "宇宙飞船飞向月球。",
+    "g": 1,
+    "cz": [
+     [
+      "宇宙飞船",
+      1
+     ],
+     [
+      "飞向",
+      2
+     ],
+     [
+      "月球",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The little spaceship landed on a red planet.",
+    "zh": "小小的宇宙飞船降落在红色行星上。",
+    "g": 2,
+    "cz": [
+     [
+      "宇宙飞船",
+      2
+     ],
+     [
+      "降落",
+      3
+     ],
+     [
+      "红色",
+      6
+     ],
+     [
+      "行星",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "A brave girl travels in a silver spaceship to visit the stars far away.",
+    "zh": "勇敢的女孩乘银色宇宙飞船去拜访遥远的星星。",
+    "g": 3,
+    "cz": [
+     [
+      "女孩",
+      2
+     ],
+     [
+      "银色",
+      6
+     ],
+     [
+      "宇宙飞船",
+      7
+     ],
+     [
+      "星星",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spade",
+  "zh": "铁锹",
+  "syllables": [
+   "spade"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dig the sand with this spade.",
+    "zh": "用这把铁锹挖沙子。",
+    "g": 1,
+    "cz": [
+     [
+      "铁锹",
+      5
+     ],
+     [
+      "挖",
+      0
+     ],
+     [
+      "沙子",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "He uses a spade to dig holes.",
+    "zh": "他用铁锹挖坑。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "铁锹",
+      3
+     ],
+     [
+      "挖",
+      5
+     ],
+     [
+      "坑",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Amy used her red spade to build a sand castle by the sea.",
+    "zh": "艾米用她的红色铁锹在海边堆了一座沙堡。",
+    "g": 3,
+    "cz": [
+     [
+      "艾米",
+      0
+     ],
+     [
+      "红色",
+      3
+     ],
+     [
+      "铁锹",
+      4
+     ],
+     [
+      "海边",
+      12
+     ],
+     [
+      "沙堡",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spanish",
+  "zh": "西班牙语",
+  "syllables": [
+   "span",
+   "ish"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Does she speak Spanish at home?",
+    "zh": "她在家说西班牙语吗？",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      1
+     ],
+     [
+      "家",
+      2
+     ],
+     [
+      "西班牙语",
+      3
+     ],
+     [
+      "吗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My new friend comes from Spain and speaks Spanish.",
+    "zh": "我的新朋友来自西班牙，会说西班牙语。",
+    "g": 2,
+    "cz": [
+     [
+      "新朋友",
+      2
+     ],
+     [
+      "西班牙",
+      5
+     ],
+     [
+      "西班牙语",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Lucy practices speaking Spanish with her grandmother every Sunday afternoon after lunch.",
+    "zh": "露西每周日午饭后都和奶奶练习说西班牙语。",
+    "g": 3,
+    "cz": [
+     [
+      "露西",
+      0
+     ],
+     [
+      "每周日",
+      7
+     ],
+     [
+      "奶奶",
+      6
+     ],
+     [
+      "西班牙语",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sparrow",
+  "zh": "麻雀",
+  "syllables": [
+   "spar",
+   "row"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A little sparrow sings outside.",
+    "zh": "一只小麻雀在外面唱歌。",
+    "g": 1,
+    "cz": [
+     [
+      "小",
+      1
+     ],
+     [
+      "麻雀",
+      2
+     ],
+     [
+      "唱歌",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The hungry sparrow looked for bread on the ground.",
+    "zh": "饥饿的麻雀在地上找面包。",
+    "g": 2,
+    "cz": [
+     [
+      "饥饿的",
+      1
+     ],
+     [
+      "麻雀",
+      2
+     ],
+     [
+      "地上",
+      8
+     ],
+     [
+      "面包",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A fat sparrow hops onto our windowsill and waits for grandma to scatter rice.",
+    "zh": "一只胖麻雀跳上我们的窗台，等奶奶撒米粒。",
+    "g": 3,
+    "cz": [
+     [
+      "麻雀",
+      2
+     ],
+     [
+      "窗台",
+      6
+     ],
+     [
+      "奶奶",
+      10
+     ],
+     [
+      "米粒",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spear",
+  "zh": "矛",
+  "syllables": [
+   "spear"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old man holds a spear.",
+    "zh": "老人握着一支矛。",
+    "g": 1,
+    "cz": [
+     [
+      "老人",
+      2
+     ],
+     [
+      "矛",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The hero threw his spear at the dragon.",
+    "zh": "英雄把矛掷向那条龙。",
+    "g": 2,
+    "cz": [
+     [
+      "英雄",
+      1
+     ],
+     [
+      "矛",
+      4
+     ],
+     [
+      "龙",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, fishermen made sharp spears to catch big fish in the river.",
+    "zh": "很久以前，渔民们做锋利的矛来在河里捕大鱼。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "渔民们",
+      2
+     ],
+     [
+      "锋利的矛",
+      5
+     ],
+     [
+      "河里",
+      12
+     ],
+     [
+      "大鱼",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "specialist",
+  "zh": "专家",
+  "syllables": [
+   "spe",
+   "cial",
+   "ist"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The eye specialist checks my eyes.",
+    "zh": "眼科专家检查我的眼睛。",
+    "g": 1,
+    "cz": [
+     [
+      "眼科专家",
+      2
+     ],
+     [
+      "检查",
+      3
+     ],
+     [
+      "眼睛",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mom took the baby to a heart specialist.",
+    "zh": "妈妈带宝宝去看心脏专家。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "宝宝",
+      3
+     ],
+     [
+      "心脏专家",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The specialist traveled to our school to teach us how to protect our eyes.",
+    "zh": "这位专家来我们学校教我们如何保护眼睛。",
+    "g": 3,
+    "cz": [
+     [
+      "专家",
+      1
+     ],
+     [
+      "学校",
+      5
+     ],
+     [
+      "保护",
+      11
+     ],
+     [
+      "眼睛",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spelling",
+  "zh": "拼写",
+  "syllables": [
+   "spell",
+   "ing"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her spelling is very good.",
+    "zh": "她的拼写非常好。",
+    "g": 1,
+    "cz": [
+     [
+      "她的",
+      0
+     ],
+     [
+      "拼写",
+      1
+     ],
+     [
+      "非常好",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher wrote the spelling on the whiteboard.",
+    "zh": "老师把拼写写在白板上。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "拼写",
+      4
+     ],
+     [
+      "白板",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Ben won the spelling game because he practiced every evening after finishing his homework.",
+    "zh": "本赢了拼写比赛，因为他每天晚上做完作业后都认真练习。",
+    "g": 3,
+    "cz": [
+     [
+      "本",
+      0
+     ],
+     [
+      "拼写比赛",
+      3
+     ],
+     [
+      "每天晚上",
+      10
+     ],
+     [
+      "认真练习",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spin",
+  "zh": "旋转",
+  "syllables": [
+   "spin"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Watch the top spin around.",
+    "zh": "看陀螺旋转。",
+    "g": 1,
+    "cz": [
+     [
+      "陀螺",
+      2
+     ],
+     [
+      "旋转",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The colorful wheel spins faster and faster.",
+    "zh": "彩色的轮子越转越快。",
+    "g": 2,
+    "cz": [
+     [
+      "彩色的",
+      1
+     ],
+     [
+      "轮子",
+      2
+     ],
+     [
+      "越转越快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The dancers spin so quickly that their long skirts look like beautiful open flowers.",
+    "zh": "舞者们旋转得那么快，长裙看起来像美丽的花朵。",
+    "g": 3,
+    "cz": [
+     [
+      "舞者们",
+      1
+     ],
+     [
+      "旋转",
+      2
+     ],
+     [
+      "长裙",
+      8
+     ],
+     [
+      "花朵",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spiritual",
+  "zh": "精神的",
+  "syllables": [
+   "spir",
+   "i",
+   "tu",
+   "al"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Music feeds her spiritual life.",
+    "zh": "音乐滋养她的精神生活。",
+    "g": 1,
+    "cz": [
+     [
+      "音乐",
+      0
+     ],
+     [
+      "精神生活",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa finds spiritual comfort in quiet old songs.",
+    "zh": "爷爷在安静的老歌里找到精神安慰。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "老歌",
+      7
+     ],
+     [
+      "精神安慰",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The monk says good books bring people spiritual peace and true happiness.",
+    "zh": "和尚说好书能给人们带来精神安宁和真正的快乐。",
+    "g": 3,
+    "cz": [
+     [
+      "和尚",
+      1
+     ],
+     [
+      "好书",
+      4
+     ],
+     [
+      "人们",
+      6
+     ],
+     [
+      "精神",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spit",
+  "zh": "吐痰",
+  "syllables": [
+   "spit"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't spit on the ground.",
+    "zh": "不要随地吐痰。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "随地",
+      4
+     ],
+     [
+      "吐痰",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The camel spit water at the boys.",
+    "zh": "骆驼把水吐到男孩们身上。",
+    "g": 2,
+    "cz": [
+     [
+      "骆驼",
+      1
+     ],
+     [
+      "水",
+      3
+     ],
+     [
+      "吐",
+      2
+     ],
+     [
+      "男孩们",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The doctor says spitting on the bus can spread germs and make people sick.",
+    "zh": "医生说在公交车上吐痰会传播细菌，让人生病。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "公交车",
+      6
+     ],
+     [
+      "吐痰",
+      3
+     ],
+     [
+      "细菌",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "splendid",
+  "zh": "极好的",
+  "syllables": [
+   "splen",
+   "did"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "What a splendid birthday cake!",
+    "zh": "多么棒的生日蛋糕！",
+    "g": 1,
+    "cz": [
+     [
+      "棒",
+      2
+     ],
+     [
+      "生日蛋糕",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The children saw a splendid show at the theater.",
+    "zh": "孩子们在剧院看了一场精彩的演出。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "剧院",
+      8
+     ],
+     [
+      "精彩的演出",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After practice, the class put on a splendid play and the parents clapped.",
+    "zh": "排练之后，全班上演了一出精彩的戏剧，家长们都鼓掌。",
+    "g": 3,
+    "cz": [
+     [
+      "全班",
+      3
+     ],
+     [
+      "精彩的戏剧",
+      7
+     ],
+     [
+      "家长们",
+      11
+     ],
+     [
+      "鼓掌",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spoken",
+  "zh": "口头的",
+  "syllables": [
+   "spo",
+   "ken"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Her spoken English is very good.",
+    "zh": "她的英语口语非常好。",
+    "g": 1,
+    "cz": [
+     [
+      "她的",
+      0
+     ],
+     [
+      "英语",
+      2
+     ],
+     [
+      "口语",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Practice makes your spoken English better every day.",
+    "zh": "练习让你的英语口语一天天变好。",
+    "g": 2,
+    "cz": [
+     [
+      "练习",
+      0
+     ],
+     [
+      "口语",
+      3
+     ],
+     [
+      "变好",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Every language has a spoken form, and little children learn it first.",
+    "zh": "每种语言都有口头形式，小孩子最先学会它。",
+    "g": 3,
+    "cz": [
+     [
+      "语言",
+      1
+     ],
+     [
+      "口头",
+      4
+     ],
+     [
+      "孩子",
+      8
+     ],
+     [
+      "最先",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sponsor",
+  "zh": "赞助商",
+  "syllables": [
+   "spon",
+   "sor"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our team needs a kind sponsor.",
+    "zh": "我们队需要一位好心的赞助商。",
+    "g": 1,
+    "cz": [
+     [
+      "我们队",
+      0
+     ],
+     [
+      "需要",
+      2
+     ],
+     [
+      "好心的赞助商",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The local shop is the sponsor of our team.",
+    "zh": "那家本地商店是我们队的赞助商。",
+    "g": 2,
+    "cz": [
+     [
+      "本地商店",
+      1
+     ],
+     [
+      "我们队",
+      8
+     ],
+     [
+      "赞助商",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The company that sponsors our reading club gives each child a free book.",
+    "zh": "赞助我们读书俱乐部的公司每个月给每个孩子一本免费的书。",
+    "g": 3,
+    "cz": [
+     [
+      "赞助",
+      3
+     ],
+     [
+      "公司",
+      1
+     ],
+     [
+      "孩子",
+      9
+     ],
+     [
+      "免费的书",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spoonful",
+  "zh": "一勺",
+  "syllables": [
+   "spoon",
+   "ful"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Add a spoonful of sugar.",
+    "zh": "加一勺糖。",
+    "g": 1,
+    "cz": [
+     [
+      "加",
+      0
+     ],
+     [
+      "一勺",
+      2
+     ],
+     [
+      "糖",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma puts a spoonful of honey in my milk.",
+    "zh": "奶奶在我的牛奶里放一勺蜂蜜。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "牛奶",
+      8
+     ],
+     [
+      "一勺蜂蜜",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The recipe says to add two spoonfuls of flour and one spoonful of oil.",
+    "zh": "食谱说要加两勺面粉和一勺油。",
+    "g": 3,
+    "cz": [
+     [
+      "食谱",
+      1
+     ],
+     [
+      "两勺面粉",
+      6
+     ],
+     [
+      "一勺油",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spot",
+  "zh": "发现；地点",
+  "syllables": [
+   "spot"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "This spot is good for photos.",
+    "zh": "这个地点拍照很好。",
+    "g": 1,
+    "cz": [
+     [
+      "地点",
+      1
+     ],
+     [
+      "拍照",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Quick eyes can spot tiny ladybugs on leaves.",
+    "zh": "敏锐的眼睛能在叶子上发现小瓢虫。",
+    "g": 2,
+    "cz": [
+     [
+      "眼睛",
+      1
+     ],
+     [
+      "叶子",
+      7
+     ],
+     [
+      "发现",
+      3
+     ],
+     [
+      "瓢虫",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad spotted a rainbow over the hills and called us to look at it.",
+    "zh": "爸爸发现山上有彩虹，就叫我们去看。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "发现",
+      1
+     ],
+     [
+      "山",
+      6
+     ],
+     [
+      "彩虹",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "spy",
+  "zh": "间谍",
+  "syllables": [
+   "spy"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The spy wears a black hat.",
+    "zh": "间谍戴着一顶黑帽子。",
+    "g": 1,
+    "cz": [
+     [
+      "间谍",
+      1
+     ],
+     [
+      "黑帽子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the movie, spies send secret messages at night.",
+    "zh": "电影里间谍们晚上发送秘密消息。",
+    "g": 2,
+    "cz": [
+     [
+      "电影",
+      2
+     ],
+     [
+      "间谍们",
+      3
+     ],
+     [
+      "晚上",
+      8
+     ],
+     [
+      "秘密消息",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The clever boy spied on his cat to learn where she hides her toys.",
+    "zh": "聪明的男孩悄悄观察他的猫，想知道她把玩具藏在哪里。",
+    "g": 3,
+    "cz": [
+     [
+      "男孩",
+      2
+     ],
+     [
+      "悄悄观察",
+      3
+     ],
+     [
+      "猫",
+      6
+     ],
+     [
+      "玩具",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

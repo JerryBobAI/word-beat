@@ -1,0 +1,327 @@
+[
+ {
+  "word": "squeeze",
+  "zh": "挤；榨取",
+  "syllables": ["squeeze"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Please squeeze the lemon.", "zh": "请挤这个柠檬。", "g": 1, "cz": [["请", 0], ["挤", 1], ["柠檬", 3]]},
+   {"t": "I squeeze some juice from an orange.", "zh": "我从橙子里挤出一些果汁。", "g": 2, "cz": [["我", 0], ["橙子", 6], ["挤", 1], ["果汁", 3]]},
+   {"t": "Mom will squeeze the lemon and add the juice to my tea.", "zh": "妈妈会挤柠檬，把果汁加到我的茶里。", "g": 3, "cz": [["妈妈", 0], ["挤", 2], ["柠檬", 4], ["果汁", 8], ["茶", 11]]}
+  ]
+ },
+ {
+  "word": "squid",
+  "zh": "乌贼，鱿鱼",
+  "syllables": ["squid"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The squid has eight arms.", "zh": "乌贼有八条腕足。", "g": 1, "cz": [["乌贼", 1], ["八", 3], ["腕足", 4]]},
+   {"t": "A squid can swim very fast in the sea.", "zh": "乌贼在海里能游得很快。", "g": 2, "cz": [["乌贼", 1], ["海", 8], ["游", 3], ["快", 5]]},
+   {"t": "The little squid swims away when a big fish comes near.", "zh": "大鱼游近时，小乌贼就游走了。", "g": 3, "cz": [["大鱼", 8], ["小乌贼", 2], ["游走", 3]]}
+  ]
+ },
+ {
+  "word": "squirrel",
+  "zh": "松鼠",
+  "syllables": ["squir", "rel"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The squirrel likes nuts.", "zh": "松鼠喜欢坚果。", "g": 1, "cz": [["松鼠", 1], ["坚果", 3]]},
+   {"t": "A little squirrel sits on the green grass.", "zh": "一只小松鼠坐在绿草地上。", "g": 2, "cz": [["小松鼠", 2], ["坐", 3], ["草地", 7]]},
+   {"t": "The squirrel runs up the tree and hides its nuts for winter.", "zh": "松鼠跑上树，把坚果藏起来过冬。", "g": 3, "cz": [["松鼠", 1], ["树", 5], ["坚果", 9], ["过冬", 11]]}
+  ]
+ },
+ {
+  "word": "stable",
+  "zh": "稳定的；马厩",
+  "syllables": ["sta", "ble"],
+  "tones": [4, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The table is stable.", "zh": "这张桌子很稳。", "g": 1, "cz": [["桌子", 1], ["稳", 3]]},
+   {"t": "The little horse lives in a warm stable.", "zh": "小马住在温暖的马厩里。", "g": 2, "cz": [["小马", 2], ["温暖", 6], ["马厩", 7]]},
+   {"t": "The chair is not stable, so Dad will fix it today.", "zh": "这把椅子不稳，爸爸今天会把它修好。", "g": 3, "cz": [["椅子", 1], ["不稳", 4], ["爸爸", 6], ["修好", 8]]}
+  ]
+ },
+ {
+  "word": "stadium",
+  "zh": "体育场",
+  "syllables": ["sta", "di", "um"],
+  "tones": [4, 5, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The stadium is very big.", "zh": "体育场非常大。", "g": 1, "cz": [["体育场", 1], ["大", 4]]},
+   {"t": "We watch football games in the new stadium.", "zh": "我们在新体育场看足球比赛。", "g": 2, "cz": [["我们", 0], ["体育场", 7], ["看", 1], ["足球", 2]]},
+   {"t": "Thousands of fans cheer loudly in the big stadium every weekend.", "zh": "每个周末，成千上万的球迷在大体育场里大声欢呼。", "g": 3, "cz": [["周末", 10], ["球迷", 2], ["体育场", 8], ["欢呼", 3]]}
+  ]
+ },
+ {
+  "word": "stage",
+  "zh": "舞台；阶段",
+  "syllables": ["stage"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "She sings on the stage.", "zh": "她在舞台上唱歌。", "g": 1, "cz": [["她", 0], ["舞台", 4], ["唱歌", 1]]},
+   {"t": "The dancers stand in the middle of the stage.", "zh": "舞者们站在舞台中央。", "g": 2, "cz": [["舞者", 1], ["站", 2], ["舞台", 8], ["中央", 5]]},
+   {"t": "My sister felt nervous before she walked onto the big stage.", "zh": "走上大舞台之前，我妹妹感到很紧张。", "g": 3, "cz": [["舞台", 10], ["妹妹", 1], ["紧张", 3]]}
+  ]
+ },
+ {
+  "word": "stain",
+  "zh": "污渍",
+  "syllables": ["stain"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I see a stain.", "zh": "我看到一块污渍。", "g": 1, "cz": [["我", 0], ["看到", 1], ["污渍", 3]]},
+   {"t": "Mom washed the stain off my white shirt.", "zh": "妈妈把我白衬衫上的污渍洗掉了。", "g": 2, "cz": [["妈妈", 0], ["衬衫", 7], ["污渍", 3], ["洗掉", 1]]},
+   {"t": "Be careful with the juice, or it will leave a stain on the carpet.", "zh": "小心果汁，不然它会在地毯上留下污渍。", "g": 3, "cz": [["小心", 0], ["果汁", 4], ["地毯", 13], ["污渍", 10]]}
+  ]
+ },
+ {
+  "word": "stainless",
+  "zh": "不锈的",
+  "syllables": ["stain", "less"],
+  "tones": [4, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This is a stainless knife.", "zh": "这是一把不锈钢刀。", "g": 1, "cz": [["不锈钢", 3], ["刀", 4]]},
+   {"t": "The stainless cup stays bright after many washes.", "zh": "不锈钢杯子洗了很多次依然光亮。", "g": 2, "cz": [["不锈钢", 1], ["杯子", 2], ["光亮", 4]]},
+   {"t": "Dad bought a stainless water bottle for my hiking trip next week.", "zh": "爸爸为我下周的远足买了一个不锈钢水壶。", "g": 3, "cz": [["爸爸", 0], ["远足", 9], ["不锈钢", 3], ["水壶", 5]]}
+  ]
+ },
+ {
+  "word": "stair",
+  "zh": "楼梯",
+  "syllables": ["stair"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandpa climbs the stairs slowly.", "zh": "爷爷慢慢爬楼梯。", "g": 1, "cz": [["爷爷", 0], ["爬", 1], ["楼梯", 3]]},
+   {"t": "Please do not run on the wet stairs.", "zh": "请不要在湿楼梯上跑。", "g": 2, "cz": [["楼梯", 7], ["跑", 3]]},
+   {"t": "She counted every stair while walking up to the top floor.", "zh": "她一边走上顶楼，一边数着每一级楼梯。", "g": 3, "cz": [["她", 0], ["顶楼", 10], ["楼梯", 3]]}
+  ]
+ },
+ {
+  "word": "stare",
+  "zh": "盯着看",
+  "syllables": ["stare"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Do not stare at me.", "zh": "不要盯着我看。", "g": 1, "cz": [["盯着", 2]]},
+   {"t": "The cat stares at the fish bowl all day.", "zh": "猫咪整天盯着鱼缸看。", "g": 2, "cz": [["猫咪", 1], ["整天", 8], ["盯着", 2]]},
+   {"t": "It is not polite to stare at people for a long time.", "zh": "长时间盯着别人看是不礼貌的。", "g": 3, "cz": [["长时间", 8], ["盯着", 5], ["别人", 7], ["不礼貌", 3]]}
+  ]
+ },
+ {
+  "word": "starvation",
+  "zh": "饥饿",
+  "syllables": ["star", "va", "tion"],
+  "tones": [5, 4, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The hungry cat faces starvation.", "zh": "这只饿猫面临饥饿。", "g": 1, "cz": [["饿", 1], ["猫", 2], ["饥饿", 4]]},
+   {"t": "The dry land brought hunger and starvation to animals.", "zh": "干旱给动物们带来了饥饿。", "g": 2, "cz": [["干旱", 1], ["动物", 8], ["带来", 3], ["饥饿", 6]]},
+   {"t": "Long ago, many sailors died of starvation when their ship got lost at sea.", "zh": "很久以前，船在海里迷路时，许多水手死于饥饿。", "g": 3, "cz": [["海", 13], ["水手", 3], ["死于", 4], ["饥饿", 6]]}
+  ]
+ },
+ {
+  "word": "starve",
+  "zh": "挨饿",
+  "syllables": ["starve"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The poor dog almost starved.", "zh": "这只可怜的狗差点挨饿。", "g": 1, "cz": [["可怜", 1], ["狗", 2], ["挨饿", 4]]},
+   {"t": "Without food, the small birds will starve in winter.", "zh": "没有食物，小鸟们冬天会挨饿。", "g": 2, "cz": [["食物", 1], ["小鸟", 4], ["冬天", 8], ["挨饿", 6]]},
+   {"t": "The farmer gives hay to his cows so they never starve in the cold.", "zh": "农夫给奶牛干草吃，好让它们在寒冬里从不挨饿。", "g": 3, "cz": [["农夫", 1], ["奶牛", 6], ["干草", 3], ["挨饿", 10]]}
+  ]
+ },
+ {
+  "word": "statement",
+  "zh": "声明；陈述",
+  "syllables": ["state", "ment"],
+  "tones": [4, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Read the statement again, please.", "zh": "请再读一遍这个陈述。", "g": 1, "cz": [["请", 4], ["读", 0], ["陈述", 2]]},
+   {"t": "The teacher wrote an important statement on the board.", "zh": "老师在黑板上写了一个重要声明。", "g": 2, "cz": [["老师", 1], ["黑板", 8], ["声明", 5]]},
+   {"t": "In his statement, the headmaster thanked all the students for their hard work.", "zh": "在声明里，校长感谢了所有刻苦的学生。", "g": 3, "cz": [["声明", 2], ["校长", 4], ["刻苦", 11], ["学生", 8]]}
+  ]
+ },
+ {
+  "word": "statistics",
+  "zh": "统计；统计学",
+  "syllables": ["sta", "tis", "tics"],
+  "tones": [5, 4, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I like our statistics class.", "zh": "我喜欢统计课。", "g": 1, "cz": [["喜欢", 1], ["统计", 3], ["课", 4]]},
+   {"t": "The statistics show that most kids love sports.", "zh": "统计显示大多数孩子热爱运动。", "g": 2, "cz": [["统计", 1], ["显示", 2], ["孩子", 5], ["运动", 7]]},
+   {"t": "Our math teacher uses fun statistics about animals to make the lesson interesting.", "zh": "数学老师用有趣的动物统计，让课堂更有意思。", "g": 3, "cz": [["老师", 2], ["动物", 7], ["统计", 5], ["课堂", 11]]}
+  ]
+ },
+ {
+  "word": "statue",
+  "zh": "雕像",
+  "syllables": ["stat", "ue"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The stone statue looks real.", "zh": "石雕像看起来像真的。", "g": 1, "cz": [["石", 1], ["雕像", 2], ["像真的", 4]]},
+   {"t": "There is a bronze statue in the city park.", "zh": "城市公园里立着一座青铜雕像。", "g": 2, "cz": [["城市", 7], ["公园", 8], ["青铜", 3], ["雕像", 4]]},
+   {"t": "People often take photos in front of the famous statue near the river.", "zh": "人们常在河边那座著名雕像前拍照。", "g": 3, "cz": [["人们", 0], ["河", 12], ["雕像", 9], ["拍照", 3]]}
+  ]
+ },
+ {
+  "word": "status",
+  "zh": "状态",
+  "syllables": ["sta", "tus"],
+  "tones": [4, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Look at its status.", "zh": "看看它的状态。", "g": 1, "cz": [["看看", 0], ["状态", 3]]},
+   {"t": "The doctor checked the old man's health status.", "zh": "医生检查了老人的健康状况。", "g": 2, "cz": [["医生", 1], ["检查", 2], ["老人", 4], ["健康状况", 7]]},
+   {"t": "The app shows the flight status, so we know if the plane is late.", "zh": "这个应用显示航班状态，所以我们知道飞机会不会晚点。", "g": 3, "cz": [["应用", 1], ["显示", 2], ["航班状态", 5], ["飞机", 11], ["晚点", 13]]}
+  ]
+ },
+ {
+  "word": "steady",
+  "zh": "平稳的",
+  "syllables": ["stea", "dy"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Hold the ladder steady, please.", "zh": "请扶稳梯子。", "g": 1, "cz": [["请", 4], ["稳", 3], ["梯子", 2]]},
+   {"t": "The little boy walks at a steady pace.", "zh": "小男孩步子走得很平稳。", "g": 2, "cz": [["小男孩", 2], ["步子", 7], ["平稳", 6]]},
+   {"t": "Keep your hand steady while you draw the straight line on the paper.", "zh": "在纸上画直线时，手要保持平稳。", "g": 3, "cz": [["纸", 12], ["直线", 8], ["平稳", 3]]}
+  ]
+ },
+ {
+  "word": "steam",
+  "zh": "蒸汽",
+  "syllables": ["steam"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The hot steam rises up.", "zh": "热蒸汽向上升。", "g": 1, "cz": [["热", 1], ["蒸汽", 2], ["升", 3]]},
+   {"t": "Mom uses steam to cook the fresh fish.", "zh": "妈妈用蒸汽蒸新鲜的鱼。", "g": 2, "cz": [["妈妈", 0], ["蒸汽", 2], ["蒸", 4], ["鱼", 7]]},
+   {"t": "When water boils in the pot, you can see the white steam coming out.", "zh": "水在锅里烧开时，你能看到白色的蒸汽冒出来。", "g": 3, "cz": [["水", 1], ["锅", 5], ["白色", 10], ["蒸汽", 11], ["冒出来", 12]]}
+  ]
+ },
+ {
+  "word": "steep",
+  "zh": "陡的",
+  "syllables": ["steep"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This hill is too steep.", "zh": "这座山太陡了。", "g": 1, "cz": [["山", 1], ["陡", 4]]},
+   {"t": "The old man walks down the steep path slowly.", "zh": "老人慢慢地走下陡峭的小路。", "g": 2, "cz": [["老人", 1], ["走下", 4], ["陡峭", 6], ["小路", 7]]},
+   {"t": "Climbing the steep stairs makes my legs hurt, but the view is great.", "zh": "爬陡的楼梯让我腿疼，但风景很美。", "g": 3, "cz": [["爬", 0], ["陡", 2], ["楼梯", 3], ["腿", 6], ["风景", 10]]}
+  ]
+ },
+ {
+  "word": "steward",
+  "zh": "乘务员",
+  "syllables": ["stew", "ard"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The steward helps passengers.", "zh": "乘务员帮助乘客。", "g": 1, "cz": [["乘务员", 1], ["帮助", 2], ["乘客", 3]]},
+   {"t": "A kind steward brings water to every guest.", "zh": "一位友善的乘务员给每位客人送水。", "g": 2, "cz": [["乘务员", 2], ["客人", 7], ["水", 4]]},
+   {"t": "The steward on the plane gave my little brother a sweet before takeoff.", "zh": "飞机上的乘务员在起飞前给了我弟弟一块糖。", "g": 3, "cz": [["飞机", 4], ["乘务员", 1], ["起飞", 12], ["弟弟", 8], ["糖", 10]]}
+  ]
+ },
+ {
+  "word": "stewardess",
+  "zh": "空姐",
+  "syllables": ["stew", "ard", "ess"],
+  "tones": [2, 5, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The stewardess smiles warmly.", "zh": "空姐笑得很亲切。", "g": 1, "cz": [["空姐", 1], ["笑", 2], ["亲切", 3]]},
+   {"t": "The stewardess shows us where our seats are.", "zh": "空姐告诉我们座位在哪里。", "g": 2, "cz": [["空姐", 1], ["告诉", 2], ["座位", 6]]},
+   {"t": "My aunt worked as a stewardess for five years and flew around the world.", "zh": "我姑姑当了五年空姐，飞遍了世界各地。", "g": 3, "cz": [["姑姑", 1], ["五年", 7], ["空姐", 5], ["世界", 13]]}
+  ]
+ },
+ {
+  "word": "stocking",
+  "zh": "长袜",
+  "syllables": ["stock", "ing"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandma knits warm stockings.", "zh": "奶奶织暖和的长袜。", "g": 1, "cz": [["奶奶", 0], ["织", 1], ["长袜", 3]]},
+   {"t": "Santa puts small gifts into the red stocking.", "zh": "圣诞老人把礼物放进红长袜里。", "g": 2, "cz": [["圣诞老人", 0], ["礼物", 3], ["放", 4], ["红长袜", 7]]},
+   {"t": "We hang a big stocking by the fireplace on Christmas Eve every year.", "zh": "每年平安夜，我们都在壁炉边挂一只大长袜。", "g": 3, "cz": [["平安夜", 9], ["壁炉", 7], ["挂", 1], ["长袜", 4]]}
+  ]
+ },
+ {
+  "word": "stomachache",
+  "zh": "肚子疼",
+  "syllables": ["sto", "mach", "ache"],
+  "tones": [1, 5, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I have a stomachache today.", "zh": "我今天肚子疼。", "g": 1, "cz": [["我", 0], ["今天", 4], ["肚子疼", 3]]},
+   {"t": "He ate too much candy and got a stomachache.", "zh": "他吃了太多糖，结果肚子疼了。", "g": 2, "cz": [["他", 0], ["糖", 4], ["肚子疼", 8]]},
+   {"t": "Grandma says warm water will help my stomachache get better soon.", "zh": "奶奶说喝温水能让肚子疼快点好起来。", "g": 3, "cz": [["奶奶", 0], ["温水", 3], ["肚子疼", 7], ["好起来", 9]]}
+  ]
+ },
+ {
+  "word": "stopwatch",
+  "zh": "秒表",
+  "syllables": ["stop", "watch"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Tim uses his stopwatch.", "zh": "蒂姆用他的秒表。", "g": 1, "cz": [["蒂姆", 0], ["秒表", 3]]},
+   {"t": "The coach times each race with a stopwatch.", "zh": "教练用秒表给每场比赛计时。", "g": 2, "cz": [["教练", 1], ["秒表", 7], ["比赛", 4], ["计时", 2]]},
+   {"t": "My brother checks the stopwatch every minute to see how fast I run.", "zh": "我哥哥每分钟看一下秒表，看我跑得多快。", "g": 3, "cz": [["哥哥", 1], ["分钟", 6], ["秒表", 4], ["跑", 12]]}
+  ]
+ },
+ {
+  "word": "storage",
+  "zh": "储存",
+  "syllables": ["stor", "age"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The box is for storage.", "zh": "这个箱子用来储存。", "g": 1, "cz": [["箱子", 1], ["储存", 4]]},
+   {"t": "We keep winter clothes in storage until December.", "zh": "我们把冬衣储藏到十二月。", "g": 2, "cz": [["冬衣", 3], ["储藏", 5], ["十二月", 7]]},
+   {"t": "The smart fridge has extra storage for all my favorite drinks and fruit.", "zh": "这台智能冰箱有额外的储存空间，放我最爱的饮料和水果。", "g": 3, "cz": [["冰箱", 2], ["储存", 5], ["饮料", 10], ["水果", 12]]}
+  ]
+ }
+]

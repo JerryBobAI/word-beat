@@ -1,0 +1,132 @@
+[
+ {
+  "word": "absurd",
+  "zh": "荒谬的",
+  "syllables": ["ab", "surd"],
+  "tones": [4, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "That idea is so absurd.", "zh": "那个想法太荒谬了。", "g": 1, "cz": [["那个想法", 0], ["太荒谬了", 4]]},
+   {"t": "It is absurd to swim in winter clothes.", "zh": "穿着冬衣去游泳太荒谬了。", "g": 2, "cz": [["穿着冬衣去游泳", 4], ["太荒谬了", 2]]},
+   {"t": "The teacher said my excuse was so absurd that everyone started laughing.", "zh": "老师说我的借口太荒谬了，大家都笑了起来。", "g": 3, "cz": [["老师说我的借口", 4], ["太荒谬了", 7], ["大家都笑了起来", 9]]}
+  ]
+ },
+ {
+  "word": "abundant",
+  "zh": "丰富的",
+  "syllables": ["a", "bun", "dant"],
+  "tones": [1, 3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Rain is abundant here.", "zh": "这里雨水很丰富。", "g": 1, "cz": [["这里", 3], ["雨水", 0], ["很丰富", 2]]},
+   {"t": "The forest has abundant food for animals.", "zh": "森林里有丰富的食物供动物吃。", "g": 2, "cz": [["森林里", 1], ["丰富的食物", 3], ["供动物吃", 5]]},
+   {"t": "In summer, the garden is full of abundant fruit and vegetables.", "zh": "夏天，花园里长满了丰富的水果和蔬菜。", "g": 3, "cz": [["夏天", 0], ["花园里", 3], ["丰富的水果", 7], ["和蔬菜", 9]]}
+  ]
+ },
+ {
+  "word": "abuse",
+  "zh": "滥用",
+  "syllables": ["a", "buse"],
+  "tones": [5, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Don't abuse your phone.", "zh": "别滥用你的手机。", "g": 1, "cz": [["别滥用", 1], ["你的手机", 2]]},
+   {"t": "Some people abuse their phones late every night.", "zh": "有些人每晚都滥用手机。", "g": 2, "cz": [["有些人", 0], ["每晚都", 6], ["滥用手机", 2]]},
+   {"t": "The teacher told us not to abuse the computers in class.", "zh": "老师告诉我们不要在课堂上滥用电脑。", "g": 3, "cz": [["老师告诉我们", 2], ["不要", 4], ["在课堂上", 9], ["滥用电脑", 6]]}
+  ]
+ },
+ {
+  "word": "academic",
+  "zh": "学术的",
+  "syllables": ["ac", "a", "dem", "ic"],
+  "tones": [1, 3, 2, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "She has good academic grades.", "zh": "她的学习成绩很好。", "g": 1, "cz": [["她", 0], ["学习成绩", 3], ["很好", 2]]},
+   {"t": "My sister reads many academic books every month.", "zh": "我姐姐每个月都读很多学术书。", "g": 2, "cz": [["我姐姐", 1], ["每个月", 6], ["读很多", 2], ["学术书", 4]]},
+   {"t": "The library is a quiet place for academic work after school.", "zh": "放学后，图书馆是写学术作业的安静地方。", "g": 3, "cz": [["放学后", 9], ["图书馆", 1], ["学术作业", 7], ["安静地方", 4]]}
+  ]
+ },
+ {
+  "word": "academy",
+  "zh": "学院",
+  "syllables": ["a", "cad", "e", "my"],
+  "tones": [2, 3, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My school is an academy.", "zh": "我的学校是一所学院。", "g": 1, "cz": [["我的学校", 1], ["一所学院", 4]]},
+   {"t": "She learns piano at a music academy nearby.", "zh": "她在附近的音乐学院学钢琴。", "g": 2, "cz": [["她", 0], ["附近", 7], ["音乐学院", 6], ["学钢琴", 1]]},
+   {"t": "His dream is to study at the famous sports academy in Beijing.", "zh": "他的梦想是去北京那所著名的体育学院学习。", "g": 3, "cz": [["他的梦想", 1], ["去北京", 10], ["体育学院", 9], ["学习", 4]]}
+  ]
+ },
+ {
+  "word": "accelerate",
+  "zh": "加速",
+  "syllables": ["ac", "cel", "er", "ate"],
+  "tones": [1, 2, 3, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The car can accelerate fast.", "zh": "这辆车加速很快。", "g": 1, "cz": [["这辆车", 1], ["加速", 3], ["很快", 4]]},
+   {"t": "Please press this button to accelerate the fan.", "zh": "请按这个按钮来加速风扇。", "g": 2, "cz": [["请", 0], ["按这个按钮", 1], ["加速", 5], ["风扇", 6]]},
+   {"t": "The train began to accelerate when it left the quiet station.", "zh": "火车离开安静的车站后开始加速。", "g": 3, "cz": [["火车", 1], ["安静的车站", 8], ["开始", 2], ["加速", 4]]}
+  ]
+ },
+ {
+  "word": "access",
+  "zh": "访问",
+  "syllables": ["ac", "cess"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Students can access the website.", "zh": "学生们可以访问这个网站。", "g": 1, "cz": [["学生们", 0], ["访问", 2], ["这个网站", 3]]},
+   {"t": "You need a password to access the computer.", "zh": "你需要密码才能访问电脑。", "g": 2, "cz": [["你", 0], ["需要密码", 1], ["访问", 5], ["电脑", 6]]},
+   {"t": "With this new app, we can access many free books online.", "zh": "用这个新应用，我们可以在网上访问很多免费的书。", "g": 3, "cz": [["用这个新应用", 3], ["我们", 4], ["在网上", 9], ["访问", 6], ["很多免费的书", 7]]}
+  ]
+ },
+ {
+  "word": "accessible",
+  "zh": "易接近的",
+  "syllables": ["ac", "ces", "si", "ble"],
+  "tones": [1, 3, 2, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The park is accessible now.", "zh": "这座公园现在很容易进入。", "g": 1, "cz": [["这座公园", 1], ["现在", 4], ["很容易进入", 3]]},
+   {"t": "The new library is accessible to every student.", "zh": "这座新图书馆每个学生都容易进入。", "g": 2, "cz": [["这座新图书馆", 2], ["每个学生", 6], ["容易进入", 4]]},
+   {"t": "The teacher made the hard science ideas accessible to young kids.", "zh": "老师让很难的科学知识变得容易理解。", "g": 3, "cz": [["老师", 1], ["很难的科学知识", 4], ["变得容易理解", 7]]}
+  ]
+ },
+ {
+  "word": "accommodation",
+  "zh": "住处",
+  "syllables": ["ac", "com", "mo", "da", "tion"],
+  "tones": [1, 2, 3, 4, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our accommodation is near the sea.", "zh": "我们的住处离海边很近。", "g": 1, "cz": [["我们的住处", 1], ["离海边很近", 3]]},
+   {"t": "The hotel gives us nice accommodation for three days.", "zh": "旅馆给了我们三天的舒适住处。", "g": 2, "cz": [["旅馆", 1], ["给了我们", 2], ["三天", 6], ["舒适住处", 5]]},
+   {"t": "During the school trip, our accommodation was a small wooden house near the lake.", "zh": "学校旅行期间，我们的住处是湖边一座小木屋。", "g": 3, "cz": [["学校旅行期间", 2], ["我们的住处", 5], ["湖边一座小木屋", 11]]}
+  ]
+ },
+ {
+  "word": "accompany",
+  "zh": "陪伴",
+  "syllables": ["ac", "com", "pa", "ny"],
+  "tones": [2, 3, 1, 4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Mom will accompany me tomorrow.", "zh": "妈妈明天会陪着我。", "g": 1, "cz": [["妈妈", 0], ["明天", 4], ["陪着我", 2]]},
+   {"t": "Dad will accompany me to the dentist today.", "zh": "爸爸今天会陪我去牙医那里。", "g": 2, "cz": [["爸爸", 0], ["今天", 7], ["陪我去", 2], ["牙医那里", 6]]},
+   {"t": "My best friend will accompany me to the big concert next Saturday evening.", "zh": "下周六晚上，我最好的朋友会陪我去听大型音乐会。", "g": 3, "cz": [["下周六晚上", 10], ["我最好的朋友", 2], ["陪我", 4], ["听大型音乐会", 8]]}
+  ]
+ }
+]

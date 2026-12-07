@@ -1,0 +1,327 @@
+[
+ {
+  "word": "bravery",
+  "zh": "勇敢",
+  "syllables": ["bra", "ve", "ry"],
+  "tones": [3, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "His bravery surprised everyone.", "zh": "他的勇敢让大家吃惊。", "g": 1, "cz": [["他", 1], ["勇敢", 1], ["让大家吃惊", 2]]},
+   {"t": "The firefighter showed great bravery in the fire.", "zh": "消防员在火灾中表现出极大的勇敢。", "g": 2, "cz": [["消防员", 1], ["在火灾中", 5], ["表现出极大的", 2], ["勇敢", 4]]},
+   {"t": "The soldier's bravery during the storm helped save many people in the village.", "zh": "风暴期间士兵的勇敢帮助拯救了村里的许多人。", "g": 3, "cz": [["风暴期间", 3], ["士兵的", 1], ["勇敢", 2], ["帮助拯救了", 6], ["村里的许多人", 8]]}
+  ]
+ },
+ {
+  "word": "breakthrough",
+  "zh": "突破",
+  "syllables": ["break", "through"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Scientists made a big breakthrough.", "zh": "科学家们取得了重大突破。", "g": 1, "cz": [["科学家们", 0], ["取得了重大", 2], ["突破", 4]]},
+   {"t": "The team had a breakthrough in science last year.", "zh": "这个团队去年在科学上有了新突破。", "g": 2, "cz": [["这个团队", 1], ["去年", 7], ["在科学上", 5], ["有了新", 2], ["突破", 4]]},
+   {"t": "After many failed tries, the young inventor finally made an amazing breakthrough last month.", "zh": "经过多次失败的尝试，这位年轻发明家上个月终于取得了惊人的突破。", "g": 3, "cz": [["经过多次失败的尝试", 3], ["这位年轻发明家", 4], ["上个月", 12], ["终于", 7], ["取得了", 8], ["惊人的", 10], ["突破", 11]]}
+  ]
+ },
+ {
+  "word": "breathless",
+  "zh": "气喘吁吁的",
+  "syllables": ["breath", "less"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The runner was breathless.", "zh": "跑步的人气喘吁吁。", "g": 1, "cz": [["跑步的人", 1], ["气喘吁吁", 3]]},
+   {"t": "After the race, Tom felt breathless but happy.", "zh": "比赛结束后，汤姆觉得气喘吁吁但很开心。", "g": 2, "cz": [["比赛结束后", 0], ["汤姆", 3], ["觉得", 4], ["气喘吁吁", 5], ["但很开心", 6]]},
+   {"t": "The boys ran up the long hill and arrived breathless at the top.", "zh": "男孩们跑上长长的山坡，到达山顶时气喘吁吁。", "g": 3, "cz": [["男孩们", 1], ["跑上", 2], ["长长的山坡", 5], ["到达", 8], ["山顶时", 10], ["气喘吁吁", 9]]}
+  ]
+ },
+ {
+  "word": "brewery",
+  "zh": "啤酒厂",
+  "syllables": ["brew", "er", "y"],
+  "tones": [1, 3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We passed an old brewery.", "zh": "我们路过一家旧啤酒厂。", "g": 1, "cz": [["我们", 0], ["路过", 1], ["一家旧", 2], ["啤酒厂", 4]]},
+   {"t": "Dad's friend works at a brewery near the river.", "zh": "爸爸的朋友在河边的一家啤酒厂工作。", "g": 2, "cz": [["爸爸的朋友", 1], ["在河边的", 6], ["一家", 4], ["啤酒厂", 5], ["工作", 2]]},
+   {"t": "Last week my uncle showed us the big copper tanks inside his friend's brewery.", "zh": "上周，叔叔带我们参观了他朋友啤酒厂里的大铜罐。", "g": 3, "cz": [["上周", 0], ["叔叔", 2], ["带我们参观了", 4], ["他朋友", 11], ["啤酒厂里的", 13], ["大铜罐", 9]]}
+  ]
+ },
+ {
+  "word": "brick",
+  "zh": "砖",
+  "syllables": ["brick"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The wall is made of bricks.", "zh": "这堵墙是用砖砌的。", "g": 1, "cz": [["这堵墙", 1], ["是用", 2], ["砖砌的", 5]]},
+   {"t": "Grandpa built a small wall with red bricks.", "zh": "爷爷用红色的砖砌了一堵小墙。", "g": 2, "cz": [["爷爷", 0], ["用", 5], ["红色的", 6], ["砖", 7], ["砌了", 1], ["一堵小墙", 2]]},
+   {"t": "The three little pigs learned that a house made of bricks is very strong.", "zh": "三只小猪明白了砖造的房子非常结实。", "g": 3, "cz": [["三只小猪", 1], ["明白了", 4], ["砖造的", 10], ["房子", 7], ["非常结实", 11]]}
+  ]
+ },
+ {
+  "word": "bride",
+  "zh": "新娘",
+  "syllables": ["bride"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The bride looks beautiful today.", "zh": "今天新娘看起来真美。", "g": 1, "cz": [["今天", 4], ["新娘", 1], ["看起来真美", 2]]},
+   {"t": "The bride wore a white dress at the wedding.", "zh": "新娘在婚礼上穿了一条白裙子。", "g": 2, "cz": [["新娘", 1], ["在婚礼上", 6], ["穿了", 2], ["一条白裙子", 3]]},
+   {"t": "Everyone smiled when the happy bride walked slowly into the big bright room.", "zh": "当快乐的新娘慢慢走进明亮的大房间时，大家都笑了。", "g": 3, "cz": [["当", 2], ["快乐的", 4], ["新娘", 5], ["慢慢走进", 6], ["明亮的大房间时", 9], ["大家都笑了", 0]]}
+  ]
+ },
+ {
+  "word": "bridegroom",
+  "zh": "新郎",
+  "syllables": ["bride", "groom"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The bridegroom smiled at us.", "zh": "新郎朝我们微笑。", "g": 1, "cz": [["新郎", 1], ["朝我们微笑", 2]]},
+   {"t": "The tall bridegroom thanked all the guests warmly.", "zh": "高个子新郎热情地感谢了所有客人。", "g": 2, "cz": [["高个子", 1], ["新郎", 2], ["热情地", 7], ["感谢了", 3], ["所有客人", 4]]},
+   {"t": "At the wedding, the nervous bridegroom forgot his speech, but everyone still cheered loudly.", "zh": "在婚礼上，紧张的新郎忘了致辞，但大家仍然大声欢呼。", "g": 3, "cz": [["在婚礼上", 0], ["紧张的", 4], ["新郎", 5], ["忘了致辞", 6], ["但大家仍然", 9], ["大声欢呼", 12]]}
+  ]
+ },
+ {
+  "word": "brief",
+  "zh": "简短的",
+  "syllables": ["brief"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The teacher gave a brief talk.", "zh": "老师做了简短的讲话。", "g": 1, "cz": [["老师", 1], ["做了", 2], ["简短的", 4], ["讲话", 5]]},
+   {"t": "Please write a brief note about your day.", "zh": "请对你的这一天做简短的记录。", "g": 2, "cz": [["请", 0], ["对你的这一天", 5], ["做", 1], ["简短的", 3], ["记录", 4]]},
+   {"t": "The headmaster kept his speech brief so the children could play sooner.", "zh": "校长把致辞讲得很简短，好让孩子们早点去玩。", "g": 3, "cz": [["校长", 1], ["把致辞讲得", 3], ["很简短", 5], ["好让孩子们", 7], ["早点去玩", 9]]}
+  ]
+ },
+ {
+  "word": "brilliant",
+  "zh": "聪颖的，绝妙的",
+  "syllables": ["bril", "liant"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "What a brilliant idea!", "zh": "多棒的主意！", "g": 1, "cz": [["多棒的主意", 2]]},
+   {"t": "My sister is a brilliant young scientist.", "zh": "我姐姐是一位出色的年轻科学家。", "g": 2, "cz": [["我姐姐", 1], ["是一位", 2], ["出色的", 4], ["年轻科学家", 5]]},
+   {"t": "Lily had a brilliant plan that helped our whole class win the reading prize.", "zh": "莉莉想出了一个绝妙的计划，帮我们全班赢得了阅读奖。", "g": 3, "cz": [["莉莉", 0], ["想出了", 1], ["一个", 2], ["绝妙的", 3], ["计划", 4], ["帮我们全班", 7], ["赢得了阅读奖", 10]]}
+  ]
+ },
+ {
+  "word": "britain",
+  "zh": "英国",
+  "syllables": ["brit", "ain"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My pen friend lives in britain.", "zh": "我的笔友住在英国。", "g": 1, "cz": [["我的笔友", 1], ["住在", 3], ["英国", 5]]},
+   {"t": "Big Ben is a famous clock tower in britain.", "zh": "大本钟是英国一座著名的钟楼。", "g": 2, "cz": [["大本钟", 0], ["是", 2], ["英国", 8], ["一座著名的", 3], ["钟楼", 5]]},
+   {"t": "Last summer, my family traveled around britain and saw many beautiful green hills.", "zh": "去年夏天，我们全家游遍了英国，看到了许多美丽的绿色山丘。", "g": 3, "cz": [["去年夏天", 0], ["我们全家", 2], ["游遍了", 4], ["英国", 6], ["看到了", 8], ["许多美丽的绿色山丘", 9]]}
+  ]
+ },
+ {
+  "word": "british",
+  "zh": "英国的",
+  "syllables": ["brit", "ish"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "We watched a british cartoon.", "zh": "我们看了一部英国动画片。", "g": 1, "cz": [["我们", 0], ["看了", 1], ["一部", 2], ["英国", 3], ["动画片", 4]]},
+   {"t": "This british song is popular in our school.", "zh": "这首英国歌在我们学校很流行。", "g": 2, "cz": [["这首", 0], ["英国", 1], ["歌", 2], ["在我们学校", 5], ["很流行", 4]]},
+   {"t": "The museum has an old british train that children can climb inside on weekends.", "zh": "博物馆有一列旧英国火车，周末孩子们可以爬进去。", "g": 3, "cz": [["博物馆", 1], ["有一列", 2], ["旧", 4], ["英国", 5], ["火车", 6], ["周末", 12], ["孩子们", 8], ["可以爬进去", 9]]}
+  ]
+ },
+ {
+  "word": "broad",
+  "zh": "宽阔的",
+  "syllables": ["broad"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The river is very broad.", "zh": "这条河非常宽阔。", "g": 1, "cz": [["这条河", 1], ["非常", 3], ["宽阔", 4]]},
+   {"t": "A broad road leads to our new school.", "zh": "一条宽阔的马路通向我们的新学校。", "g": 2, "cz": [["一条", 0], ["宽阔的", 1], ["马路", 2], ["通向", 3], ["我们的新学校", 5]]},
+   {"t": "From the tall mountain, we could see the broad green fields far below us.", "zh": "从高山上，我们能看见山下远处宽阔的绿色田野。", "g": 3, "cz": [["从高山上", 2], ["我们能看见", 4], ["山下远处", 11], ["宽阔的", 8], ["绿色田野", 9]]}
+  ]
+ },
+ {
+  "word": "broadcast",
+  "zh": "广播",
+  "syllables": ["broad", "cast"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We heard a funny broadcast.", "zh": "我们听了一个有趣的广播。", "g": 1, "cz": [["我们", 0], ["听了", 1], ["一个有趣的", 2], ["广播", 4]]},
+   {"t": "The school radio broadcast starts at eight.", "zh": "校园广播八点开始。", "g": 2, "cz": [["校园", 1], ["广播", 3], ["八点开始", 5]]},
+   {"t": "Yesterday evening, the radio broadcast told an exciting story about a brave little mouse.", "zh": "昨天晚上，广播讲了一个关于一只勇敢小老鼠的精彩故事。", "g": 3, "cz": [["昨天晚上", 0], ["广播", 4], ["讲了一个", 5], ["关于一只勇敢小老鼠的", 9], ["精彩故事", 7]]}
+  ]
+ },
+ {
+  "word": "brochure",
+  "zh": "小册子",
+  "syllables": ["bro", "chure"],
+  "tones": [4, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This travel brochure looks nice.", "zh": "这本旅行小册子很好看。", "g": 1, "cz": [["这本", 0], ["旅行", 1], ["小册子", 2], ["很好看", 3]]},
+   {"t": "Grandma picked up a brochure at the station.", "zh": "奶奶在车站拿了一份小册子。", "g": 2, "cz": [["奶奶", 0], ["在车站", 5], ["拿了", 1], ["一份", 3], ["小册子", 4]]},
+   {"t": "The zoo gave each visitor a brochure with a map of the animals.", "zh": "动物园给每位游客一份小册子，上面有动物地图。", "g": 3, "cz": [["动物园", 1], ["给每位游客", 2], ["一份", 5], ["小册子", 6], ["上面有", 7], ["动物地图", 9]]}
+  ]
+ },
+ {
+  "word": "broken",
+  "zh": "破了的",
+  "syllables": ["bro", "ken"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "My kite is broken.", "zh": "我的风筝坏了。", "g": 1, "cz": [["我的", 0], ["风筝", 1], ["坏了", 3]]},
+   {"t": "Ben fixed his broken kite with new string.", "zh": "本用新绳子修好了坏风筝。", "g": 2, "cz": [["本", 0], ["用新绳子", 5], ["修好了", 1], ["坏", 3], ["风筝", 4]]},
+   {"t": "The old bridge was broken, so we had to walk the long way around.", "zh": "那座旧桥坏了，所以我们不得不绕很远的路走。", "g": 3, "cz": [["那座旧桥", 1], ["坏了", 4], ["所以", 5], ["我们", 6], ["不得不", 7], ["绕很远的路走", 10]]}
+  ]
+ },
+ {
+  "word": "broom",
+  "zh": "扫帚",
+  "syllables": ["broom"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Sweep the floor with a broom.", "zh": "用扫帚扫地板。", "g": 1, "cz": [["用", 3], ["扫帚", 5], ["扫", 0], ["地板", 2]]},
+   {"t": "Grandma keeps a broom behind the kitchen door.", "zh": "奶奶把一把扫帚放在厨房门后。", "g": 2, "cz": [["奶奶", 0], ["把一把", 2], ["扫帚", 3], ["放在", 1], ["厨房门后", 4]]},
+   {"t": "After art class, we used a broom to sweep the paper from the floor.", "zh": "美术课后，我们用扫帚把地上的纸扫走了。", "g": 3, "cz": [["美术课后", 1], ["我们", 3], ["用", 4], ["扫帚", 6], ["把地上的纸", 9], ["扫走了", 8]]}
+  ]
+ },
+ {
+  "word": "brotherhood",
+  "zh": "兄弟情谊",
+  "syllables": ["brother", "hood"],
+  "tones": [4, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Team brotherhood makes us strong.", "zh": "团队的兄弟情谊使我们强大。", "g": 1, "cz": [["团队的", 0], ["兄弟情谊", 1], ["使我们强大", 2]]},
+   {"t": "The players showed real brotherhood on the field.", "zh": "球员们在场上展现了真正的兄弟情谊。", "g": 2, "cz": [["球员们", 1], ["在场上", 5], ["展现了", 2], ["真正的", 3], ["兄弟情谊", 4]]},
+   {"t": "Helping each other every day, the young scouts built a warm brotherhood at camp.", "zh": "小童子军们每天互相帮助，在营地里建立了温暖的兄弟情谊。", "g": 3, "cz": [["小童子军们", 6], ["每天互相帮助", 0], ["在营地里", 12], ["建立了", 8], ["温暖的", 10], ["兄弟情谊", 11]]}
+  ]
+ },
+ {
+  "word": "brunch",
+  "zh": "早午餐",
+  "syllables": ["brunch"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We had brunch at ten.", "zh": "我们十点吃了早午餐。", "g": 1, "cz": [["我们", 0], ["十点", 4], ["吃了", 1], ["早午餐", 2]]},
+   {"t": "On Sunday, our family enjoys a big brunch together.", "zh": "星期天，我们全家一起享用丰盛的早午餐。", "g": 2, "cz": [["星期天", 1], ["我们全家", 2], ["一起", 8], ["享用", 4], ["丰盛的", 5], ["早午餐", 7]]},
+   {"t": "Mom made pancakes and fruit for brunch, and everyone asked for more sweet pancakes.", "zh": "妈妈做了煎饼和水果当早午餐，每个人都还要更多的甜煎饼。", "g": 3, "cz": [["妈妈", 0], ["做了", 1], ["煎饼", 2], ["和", 3], ["水果", 4], ["当", 5], ["早午餐", 6], ["每个人都还要更多", 8], ["甜煎饼", 12]]}
+  ]
+ },
+ {
+  "word": "bucket",
+  "zh": "桶",
+  "syllables": ["buck", "et"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Fill the bucket with water.", "zh": "把桶装满水。", "g": 1, "cz": [["把", 1], ["桶", 2], ["装满水", 0]]},
+   {"t": "Sam carried a heavy bucket of sand outside.", "zh": "萨姆提着重重的桶装沙子到外面。", "g": 2, "cz": [["萨姆", 0], ["提着重重的", 1], ["桶", 4], ["装沙子", 6], ["到外面", 7]]},
+   {"t": "The firefighters used a big bucket of water to put out the small fire.", "zh": "消防员用一大桶水扑灭了小火。", "g": 3, "cz": [["消防员", 1], ["用", 2], ["一大", 3], ["桶", 5], ["水", 7], ["扑灭了", 9], ["小火", 11]]}
+  ]
+ },
+ {
+  "word": "buddhism",
+  "zh": "佛教",
+  "syllables": ["bud", "dh", "ism"],
+  "tones": [2, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "buddhism began in India long ago.", "zh": "佛教很久以前起源于印度。", "g": 1, "cz": [["佛教", 0], ["很久以前起源于", 1], ["印度", 3]]},
+   {"t": "buddhism teaches people to be kind to animals.", "zh": "佛教教人们对动物友善。", "g": 2, "cz": [["佛教", 0], ["教人们", 1], ["对动物友善", 5]]},
+   {"t": "In history class, we learned that buddhism spread from India to many other countries.", "zh": "在历史课上，我们了解到佛教从印度传到了许多其他国家。", "g": 3, "cz": [["在历史课上", 1], ["我们了解到", 3], ["佛教", 6], ["从印度", 9], ["传到了", 7], ["许多其他国家", 11]]}
+  ]
+ },
+ {
+  "word": "buddhist",
+  "zh": "佛教徒",
+  "syllables": ["bud", "dhist"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The old buddhist prays quietly.", "zh": "老佛教徒安静地祈祷。", "g": 1, "cz": [["老", 1], ["佛教徒", 2], ["安静地祈祷", 3]]},
+   {"t": "A kind buddhist monk lives in the temple.", "zh": "一位和善的佛教僧人住在寺庙里。", "g": 2, "cz": [["一位和善的", 0], ["佛教僧人", 2], ["住在", 4], ["寺庙里", 7]]},
+   {"t": "Every morning, the young buddhist walks to the temple to clean the quiet garden.", "zh": "每天早晨，年轻的佛教徒走到寺庙去打扫安静的园子。", "g": 3, "cz": [["每天早晨", 0], ["年轻的", 3], ["佛教徒", 4], ["走到寺庙", 5], ["去打扫", 9], ["安静的园子", 11]]}
+  ]
+ },
+ {
+  "word": "buffet",
+  "zh": "自助餐",
+  "syllables": ["buf", "fet"],
+  "tones": [3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The hotel has a big buffet.", "zh": "这家酒店有丰盛的自助餐。", "g": 1, "cz": [["这家酒店", 1], ["有丰盛的", 2], ["自助餐", 5]]},
+   {"t": "At the buffet, I chose noodles, rice and fruit.", "zh": "在自助餐上，我选了面条、米饭和水果。", "g": 2, "cz": [["在", 1], ["自助餐", 2], ["上", 2], ["我", 3], ["选了", 4], ["面条", 5], ["米饭", 6], ["和水果", 7]]},
+   {"t": "The family enjoyed a big seafood buffet at a restaurant near the quiet lake.", "zh": "全家在宁静湖边的一家餐厅享用了丰盛的海鲜自助餐。", "g": 3, "cz": [["全家", 1], ["在宁静湖边的", 10], ["一家餐厅", 8], ["享用了", 2], ["丰盛的海鲜", 4], ["自助餐", 6]]}
+  ]
+ },
+ {
+  "word": "bun",
+  "zh": "小圆面包",
+  "syllables": ["bun"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I ate a sweet bun.", "zh": "我吃了一个甜甜的小圆面包。", "g": 1, "cz": [["我", 0], ["吃了", 1], ["一个", 2], ["甜甜的", 3], ["小圆面包", 4]]},
+   {"t": "The bakery sells fresh buns every morning.", "zh": "面包店每天早晨卖新鲜的小圆面包。", "g": 2, "cz": [["面包店", 1], ["每天早晨", 5], ["卖新鲜的", 2], ["小圆面包", 4]]},
+   {"t": "At the school fair, Grandma sold steamed buns with meat inside and sweet tea.", "zh": "在学校游园会上，奶奶卖夹肉馅的小圆面包和甜茶。", "g": 3, "cz": [["在学校游园会上", 1], ["奶奶", 4], ["卖", 5], ["夹肉馅的", 8], ["小圆面包", 7], ["和甜茶", 11]]}
+  ]
+ },
+ {
+  "word": "bunch",
+  "zh": "束，串",
+  "syllables": ["bunch"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "She held a bunch of flowers.", "zh": "她拿着一束花。", "g": 1, "cz": [["她", 0], ["拿着", 1], ["一束", 3], ["花", 5]]},
+   {"t": "The boy bought a bunch of sweet bananas.", "zh": "男孩买了一把甜甜的香蕉。", "g": 2, "cz": [["男孩", 1], ["买了", 2], ["一把", 4], ["甜甜的", 6], ["香蕉", 7]]},
+   {"t": "The farmer gave each child a bunch of sweet grapes from his sunny field.", "zh": "农夫从阳光明媚的田里给每个孩子一串甜甜的葡萄。", "g": 3, "cz": [["农夫", 1], ["从阳光明媚的田里", 10], ["给每个孩子", 3], ["一串", 6], ["甜甜的葡萄", 8]]}
+  ]
+ },
+ {
+  "word": "bungalow",
+  "zh": "平房",
+  "syllables": ["bun", "ga", "low"],
+  "tones": [1, 3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandpa lives in a bungalow.", "zh": "爷爷住在一所平房里。", "g": 1, "cz": [["爷爷", 0], ["住在", 1], ["一所", 3], ["平房里", 4]]},
+   {"t": "Their little bungalow has a lovely garden in front.", "zh": "他们的小平房前面有一个可爱的花园。", "g": 2, "cz": [["他们的", 0], ["小", 1], ["平房", 2], ["前面", 7], ["有一个可爱的花园", 4]]},
+   {"t": "Many old people in the countryside prefer a warm bungalow without any stairs.", "zh": "乡下许多老人更喜欢没有楼梯的温暖平房。", "g": 3, "cz": [["乡下", 3], ["许多老人", 1], ["更喜欢", 6], ["没有楼梯的", 10], ["温暖", 8], ["平房", 9]]}
+  ]
+ }
+]

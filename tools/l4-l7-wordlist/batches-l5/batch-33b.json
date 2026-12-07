@@ -1,0 +1,327 @@
+[
+ {
+  "word": "unfold",
+  "zh": "展开；显露",
+  "syllables": ["un", "fold"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Please unfold the map.", "zh": "请展开这张地图。", "g": 1, "cz": [["请", 0], ["展开", 1], ["地图", 3]]},
+   {"t": "He unfolded the letter and began to read.", "zh": "他展开信，开始读了起来。", "g": 2, "cz": [["他", 0], ["展开", 1], ["信", 3]]},
+   {"t": "The bird folded its wings and then unfolded them again in the warm sun.", "zh": "那只鸟先收拢翅膀，然后又在温暖的阳光下把翅膀展开。", "g": 3, "cz": [["那只鸟", 1], ["翅膀", 4], ["然后又", 6], ["展开", 7]]}
+  ]
+ },
+ {
+  "word": "unfortunate",
+  "zh": "不幸的",
+  "syllables": ["un", "for", "tu", "nate"],
+  "tones": [2, 4, 3, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "He is an unfortunate man.", "zh": "他是个不幸的人。", "g": 1, "cz": [["他", 0], ["不幸的", 3], ["人", 4]]},
+   {"t": "It was unfortunate that we missed the early bus.", "zh": "真不幸，我们错过了早班车。", "g": 2, "cz": [["真不幸", 2], ["我们", 4], ["早班车", 8]]},
+   {"t": "The unfortunate player hurt his leg before the big game last month.", "zh": "上个月大赛前，那位不幸的球员腿部受了伤。", "g": 3, "cz": [["上个月", 10], ["大赛前", 6], ["不幸的", 1], ["球员", 2], ["腿", 5]]}
+  ]
+ },
+ {
+  "word": "unfortunately",
+  "zh": "遗憾的是",
+  "syllables": ["un", "for", "tu", "nate", "ly"],
+  "tones": [2, 4, 3, 1, 5],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "Unfortunately, it rained hard.", "zh": "遗憾的是，雨下得很大。", "g": 1, "cz": [["遗憾的是", 0], ["雨", 1], ["下得很大", 3]]},
+   {"t": "Unfortunately, I left my homework at home this morning.", "zh": "遗憾的是，今天早上我把作业忘在家里了。", "g": 2, "cz": [["遗憾的是", 0], ["今天早上", 7], ["作业", 4], ["家里", 6]]},
+   {"t": "Unfortunately, the famous singer could not come to our school party yesterday afternoon.", "zh": "遗憾的是，那位著名歌手昨天下午没能来参加我们学校的聚会。", "g": 3, "cz": [["遗憾的是", 0], ["歌手", 3], ["昨天下午", 11], ["学校", 9]]}
+  ]
+ },
+ {
+  "word": "unhappy",
+  "zh": "不高兴的",
+  "syllables": ["un", "hap", "py"],
+  "tones": [2, 4, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The sad boy looks unhappy.", "zh": "那个伤心的男孩看起来不高兴。", "g": 1, "cz": [["男孩", 2], ["不高兴", 4]]},
+   {"t": "Why do you look so unhappy today, my dear?", "zh": "亲爱的，你今天为什么看起来这么不高兴？", "g": 2, "cz": [["亲爱的", 8], ["你", 2], ["今天", 6], ["不高兴", 5]]},
+   {"t": "Tom felt unhappy because he lost his new watch on the way home.", "zh": "汤姆很不高兴，因为在回家的路上他把新手表弄丢了。", "g": 3, "cz": [["汤姆", 0], ["不高兴", 2], ["回家", 12], ["新手表", 8]]}
+  ]
+ },
+ {
+  "word": "unhealthy",
+  "zh": "不健康的",
+  "syllables": ["un", "health", "y"],
+  "tones": [2, 3, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Too many sweets are unhealthy.", "zh": "吃太多甜食不健康。", "g": 1, "cz": [["甜食", 2], ["不健康", 4]]},
+   {"t": "Eating too much junk food is unhealthy for you.", "zh": "吃太多垃圾食品是不健康的。", "g": 2, "cz": [["垃圾食品", 3], ["不健康的", 6]]},
+   {"t": "The doctor said that staying up late is an unhealthy habit for children.", "zh": "医生说，熬夜对孩子们来说是一个不健康的习惯。", "g": 3, "cz": [["医生", 1], ["熬夜", 6], ["孩子", 12], ["不健康的习惯", 9]]}
+  ]
+ },
+ {
+  "word": "unimportant",
+  "zh": "不重要的",
+  "syllables": ["un", "im", "por", "tant"],
+  "tones": [2, 3, 4, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This small detail is unimportant.", "zh": "这个小细节不重要。", "g": 1, "cz": [["细节", 2], ["不重要", 4]]},
+   {"t": "Don't worry about such unimportant things, little kid.", "zh": "小孩子，别担心这些不重要的事。", "g": 2, "cz": [["小孩子", 7], ["别担心", 1], ["不重要", 4]]},
+   {"t": "My teacher says that spelling mistakes are unimportant when you first learn a language.", "zh": "我的老师说，刚学一门语言时，拼写错误并不重要。", "g": 3, "cz": [["老师", 1], ["拼写错误", 5], ["不重要", 7]]}
+  ]
+ },
+ {
+  "word": "union",
+  "zh": "联盟；工会",
+  "syllables": ["un", "ion"],
+  "tones": [3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "They started a students' union.", "zh": "他们成立了一个学生会。", "g": 1, "cz": [["他们", 0], ["学生会", 4]]},
+   {"t": "My father joined the workers' union at his factory.", "zh": "我爸爸加入了他们工厂的工会。", "g": 2, "cz": [["爸爸", 1], ["加入", 2], ["工会", 5]]},
+   {"t": "The teachers' union asked the school to make the classes smaller this year.", "zh": "教师工会要求学校今年把班级规模变小一些。", "g": 3, "cz": [["教师工会", 2], ["要求", 3], ["学校", 5], ["今年", 11]]}
+  ]
+ },
+ {
+  "word": "unique",
+  "zh": "独特的",
+  "syllables": ["u", "nique"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Everyone has a unique smile.", "zh": "每个人都有独特的微笑。", "g": 1, "cz": [["每个人", 0], ["独特的", 3], ["微笑", 4]]},
+   {"t": "This snowflake has a very unique and beautiful shape.", "zh": "这片雪花有着非常独特而美丽的形状。", "g": 2, "cz": [["雪花", 1], ["独特", 5], ["形状", 8]]},
+   {"t": "Each student drew a unique picture of their own family for the art show.", "zh": "为了美术展，每个学生都画了一幅自己家庭的独特画作。", "g": 3, "cz": [["美术展", 12], ["学生", 1], ["独特", 4], ["画作", 5]]}
+  ]
+ },
+ {
+  "word": "unite",
+  "zh": "联合；团结",
+  "syllables": ["u", "nite"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Let us unite as one team!", "zh": "让我们团结成一个团队！", "g": 1, "cz": [["让", 0], ["团结", 2], ["团队", 5]]},
+   {"t": "The small villages united to build a new school.", "zh": "这些小村庄联合起来建了一所新学校。", "g": 2, "cz": [["小村庄", 2], ["联合", 3], ["新学校", 8]]},
+   {"t": "The players united as one team and won the final game at last.", "zh": "队员们团结得像一支队伍，最终赢得了决赛的胜利。", "g": 3, "cz": [["队员", 1], ["团结", 2], ["决赛", 10]]}
+  ]
+ },
+ {
+  "word": "universal",
+  "zh": "普遍的；通用的",
+  "syllables": ["u", "ni", "ver", "sal"],
+  "tones": [3, 2, 4, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Music is a universal language.", "zh": "音乐是一种通用的语言。", "g": 1, "cz": [["音乐", 0], ["通用的", 3], ["语言", 4]]},
+   {"t": "Smiling is a universal sign of being friendly.", "zh": "微笑是表示友好的通用方式。", "g": 2, "cz": [["微笑", 0], ["友好", 7], ["通用", 3]]},
+   {"t": "Scientists hope to find a universal cure for this kind of disease one day.", "zh": "科学家们希望有一天能找到治疗这种疾病的通用方法。", "g": 3, "cz": [["科学家", 0], ["疾病", 11], ["通用", 5]]}
+  ]
+ },
+ {
+  "word": "unknown",
+  "zh": "未知的",
+  "syllables": ["un", "known"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The city was unknown to me.", "zh": "这座城市对我来说是未知的。", "g": 1, "cz": [["城市", 1], ["未知", 3]]},
+   {"t": "The letter came from an unknown place far away.", "zh": "这封信来自一个遥远的未知地方。", "g": 2, "cz": [["信", 1], ["未知", 5], ["地方", 6]]},
+   {"t": "Scientists are still studying the unknown world deep under the sea.", "zh": "科学家们仍在研究深海下未知的世界。", "g": 3, "cz": [["科学家", 0], ["深海", 10], ["未知", 5], ["世界", 6]]}
+  ]
+ },
+ {
+  "word": "unlike",
+  "zh": "不像",
+  "syllables": ["un", "like"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "prep",
+  "sents": [
+   {"t": "Unlike his brother, Tom is quiet.", "zh": "和他哥哥不同，汤姆很安静。", "g": 1, "cz": [["哥哥", 2], ["不同", 0], ["汤姆", 3], ["安静", 5]]},
+   {"t": "This photo looks quite unlike the house I remember.", "zh": "这张照片和我记忆中的房子很不一样。", "g": 2, "cz": [["照片", 1], ["房子", 6], ["不一样", 4]]},
+   {"t": "Unlike most of his classmates, Little Wang walks to school every single day.", "zh": "和大多数同学不同，小王每天都是走路上学的。", "g": 3, "cz": [["同学", 4], ["不同", 0], ["小王", 6], ["每天", 10]]}
+  ]
+ },
+ {
+  "word": "unmarried",
+  "zh": "未婚的",
+  "syllables": ["un", "mar", "ried"],
+  "tones": [2, 3, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "My aunt is still unmarried.", "zh": "我姑姑至今未婚。", "g": 1, "cz": [["姑姑", 1], ["未婚", 4]]},
+   {"t": "Her unmarried uncle lives in a small town.", "zh": "她未婚的叔叔住在一座小镇上。", "g": 2, "cz": [["未婚的", 1], ["叔叔", 2], ["小镇", 7]]},
+   {"t": "In the past, people thought an unmarried woman should not live alone.", "zh": "在过去，人们认为未婚女性不应该独自生活。", "g": 3, "cz": [["过去", 2], ["未婚", 6], ["独自", 11]]}
+  ]
+ },
+ {
+  "word": "unpleasant",
+  "zh": "不愉快的",
+  "syllables": ["un", "pleas", "ant"],
+  "tones": [2, 3, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The bad smell is unpleasant.", "zh": "这股气味让人不愉快。", "g": 1, "cz": [["气味", 2], ["不愉快", 4]]},
+   {"t": "The long meeting was really unpleasant for us.", "zh": "这场漫长的会议让我们很不愉快。", "g": 2, "cz": [["会议", 2], ["不愉快", 5]]},
+   {"t": "The unpleasant noise from the street kept me awake for most of the night.", "zh": "街上那令人不愉快的噪音让我大半夜都没睡着。", "g": 3, "cz": [["街", 5], ["不愉快的", 1], ["噪音", 2], ["睡着", 8]]}
+  ]
+ },
+ {
+  "word": "unrest",
+  "zh": "动乱；骚乱",
+  "syllables": ["un", "rest"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The unrest in the city grew.", "zh": "这座城市的动乱变严重了。", "g": 1, "cz": [["城市", 4], ["动乱", 1]]},
+   {"t": "The country faced political unrest after the long war.", "zh": "漫长的战争过后，这个国家经历了政治动乱。", "g": 2, "cz": [["战争", 8], ["国家", 1], ["动乱", 4]]},
+   {"t": "The government worked hard to end the unrest and bring peace to the people.", "zh": "政府努力平息动乱，把和平还给人民。", "g": 3, "cz": [["政府", 1], ["平息", 5], ["动乱", 7], ["和平", 10], ["人民", 13]]}
+  ]
+ },
+ {
+  "word": "unsafe",
+  "zh": "不安全的",
+  "syllables": ["un", "safe"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This old bridge is unsafe.", "zh": "这座旧桥不安全。", "g": 1, "cz": [["旧桥", 2], ["不安全", 4]]},
+   {"t": "The pool is unsafe when no adults are around.", "zh": "周围没有大人时，游泳池不安全。", "g": 2, "cz": [["大人", 6], ["游泳池", 1], ["不安全", 3]]},
+   {"t": "The sign on the door tells people that the water is unsafe to drink.", "zh": "门上的标志告诉人们这里的水喝起来不安全。", "g": 3, "cz": [["门", 4], ["标志", 1], ["水", 9], ["不安全", 11]]}
+  ]
+ },
+ {
+  "word": "unsuccessful",
+  "zh": "不成功的",
+  "syllables": ["un", "suc", "cess", "ful"],
+  "tones": [2, 3, 1, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "His first try was unsuccessful.", "zh": "他的第一次尝试不成功。", "g": 1, "cz": [["尝试", 2], ["不成功", 4]]},
+   {"t": "Her unsuccessful tries did not stop her.", "zh": "多次失败没有让她停下。", "g": 2, "cz": [["失败", 1]]},
+   {"t": "After many unsuccessful attempts, the little scientist finally made the robot walk.", "zh": "经过许多次不成功的尝试后，小科学家终于让机器人走起来了。", "g": 3, "cz": [["不成功的", 2], ["尝试", 3], ["科学家", 6], ["机器人", 10]]}
+  ]
+ },
+ {
+  "word": "untrue",
+  "zh": "不真实的",
+  "syllables": ["un", "true"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "That story is untrue.", "zh": "那个故事不真实。", "g": 1, "cz": [["故事", 1], ["不真实", 3]]},
+   {"t": "The rumor about our school was untrue.", "zh": "关于我们学校的传言是不真实的。", "g": 2, "cz": [["学校", 4], ["传言", 1], ["不真实的", 6]]},
+   {"t": "The boy said untrue words about his friend and soon felt very sorry.", "zh": "那个男孩说了关于朋友的不真实的话，很快就很后悔。", "g": 3, "cz": [["男孩", 1], ["朋友", 7], ["不真实的", 3], ["后悔", 12]]}
+  ]
+ },
+ {
+  "word": "unusual",
+  "zh": "不寻常的",
+  "syllables": ["un", "u", "su", "al"],
+  "tones": [2, 3, 4, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The purple cat is unusual.", "zh": "这只紫色的猫不寻常。", "g": 1, "cz": [["猫", 2], ["不寻常", 4]]},
+   {"t": "We saw an unusual bird near the quiet lake.", "zh": "我们在安静的湖边看到一只不寻常的鸟。", "g": 2, "cz": [["湖", 8], ["不寻常的", 3], ["鸟", 4]]},
+   {"t": "It is unusual to snow here in May, so the children ran out.", "zh": "这里五月下雪很不寻常，所以孩子们都跑了出去。", "g": 3, "cz": [["五月", 7], ["雪", 4], ["不寻常", 2], ["孩子们", 10]]}
+  ]
+ },
+ {
+  "word": "unwilling",
+  "zh": "不愿意的",
+  "syllables": ["un", "will", "ing"],
+  "tones": [2, 3, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The cat was unwilling to move.", "zh": "那只猫不愿意动。", "g": 1, "cz": [["猫", 1], ["不愿意", 3], ["动", 5]]},
+   {"t": "He was unwilling to share his toys with others.", "zh": "他不愿意和别人分享自己的玩具。", "g": 2, "cz": [["他", 0], ["不愿意", 2], ["玩具", 6]]},
+   {"t": "First the team was unwilling to try the new plan, but it worked well.", "zh": "起初队员们不愿尝试新计划，但效果很好。", "g": 3, "cz": [["起初", 0], ["队员", 2], ["不愿", 4], ["新计划", 9]]}
+  ]
+ },
+ {
+  "word": "upper",
+  "zh": "上面的",
+  "syllables": ["up", "per"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "My upper tooth hurts.", "zh": "我上面的牙疼。", "g": 1, "cz": [["上面的", 1], ["牙", 2], ["疼", 3]]},
+   {"t": "Please write your name on the upper part.", "zh": "请把你的名字写在上面的部分。", "g": 2, "cz": [["名字", 3], ["上面的", 6], ["部分", 7]]},
+   {"t": "The view from the upper floor of the new library is really wonderful.", "zh": "从新图书馆上面的楼层看出去，风景真的很美。", "g": 3, "cz": [["图书馆", 9], ["上面的", 4], ["风景", 1], ["美", 12]]}
+  ]
+ },
+ {
+  "word": "upward",
+  "zh": "向上",
+  "syllables": ["up", "ward"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "The balloon flew upward.", "zh": "气球向上飞去。", "g": 1, "cz": [["气球", 1], ["向上", 3], ["飞", 2]]},
+   {"t": "The smoke rose slowly upward into the sky.", "zh": "烟慢慢地向上飘进空中。", "g": 2, "cz": [["烟", 1], ["向上", 4], ["空中", 7]]},
+   {"t": "The price of eggs kept moving upward all through the cold winter months.", "zh": "整个寒冷的冬季，鸡蛋的价格一直在向上走。", "g": 3, "cz": [["冬季", 11], ["鸡蛋", 3], ["价格", 1], ["向上", 6]]}
+  ]
+ },
+ {
+  "word": "urban",
+  "zh": "城市的",
+  "syllables": ["ur", "ban"],
+  "tones": [4, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "They live in an urban area.", "zh": "他们住在一个城市地区。", "g": 1, "cz": [["住", 1], ["城市", 4]]},
+   {"t": "Many families are moving to urban areas now.", "zh": "现在许多家庭正搬往城市地区。", "g": 2, "cz": [["家庭", 1], ["城市", 5]]},
+   {"t": "The urban park near our home is a great place to ride bikes.", "zh": "我家附近的这个城市公园是骑自行车的好地方。", "g": 3, "cz": [["家", 5], ["附近", 3], ["城市", 1], ["公园", 2], ["骑自行车", 11]]}
+  ]
+ },
+ {
+  "word": "urge",
+  "zh": "催促；力劝",
+  "syllables": ["urge"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Mom urges me to hurry.", "zh": "妈妈催促我快点。", "g": 1, "cz": [["妈妈", 0], ["催促", 1], ["快点", 4]]},
+   {"t": "The coach urged the players to run faster.", "zh": "教练催促队员们跑得更快。", "g": 2, "cz": [["教练", 1], ["催促", 2], ["更快", 7]]},
+   {"t": "The doctor urged grandpa to give up smoking for his health many times.", "zh": "医生多次力劝爷爷为了健康把烟戒掉。", "g": 3, "cz": [["医生", 1], ["力劝", 2], ["爷爷", 3], ["健康", 10]]}
+  ]
+ },
+ {
+  "word": "useless",
+  "zh": "无用的",
+  "syllables": ["use", "less"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This broken pen is useless.", "zh": "这支坏钢笔没用了。", "g": 1, "cz": [["钢笔", 2], ["没用", 4]]},
+   {"t": "The old map was useless because the roads changed.", "zh": "因为道路变了，这张旧地图没用了。", "g": 2, "cz": [["道路", 7], ["旧地图", 2], ["没用", 4]]},
+   {"t": "Grandpa said that this useless box could hold his letters from fifty years ago.", "zh": "爷爷说，这个没用的盒子还能装下他五十年前的信。", "g": 3, "cz": [["爷爷", 0], ["没用", 4], ["盒子", 5], ["五十年前", 11], ["信", 9]]}
+  ]
+ }
+]

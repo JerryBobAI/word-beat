@@ -1,0 +1,327 @@
+[
+ {
+  "word": "ancestor",
+  "zh": "祖先",
+  "syllables": ["an", "ces", "tor"],
+  "tones": [3, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My ancestors lived long ago.", "zh": "我的祖先生活在很久以前。", "g": 1, "cz": [["我的祖先", 1], ["生活在", 2], ["很久以前", 4]]},
+   {"t": "Many families honor their ancestors during this old festival.", "zh": "许多家庭在这个古老节日里纪念他们的祖先。", "g": 2, "cz": [["许多家庭", 0], ["在这个古老节日里", 5], ["纪念", 2], ["他们的祖先", 4]]},
+   {"t": "My grandfather told me stories about our ancestors who came here long ago.", "zh": "我的爷爷给我讲过我们祖先很久以前来到这里的故事。", "g": 3, "cz": [["我的爷爷", 0], ["给我讲过", 2], ["我们祖先", 7], ["很久以前", 11], ["来到这里的故事", 9]]}
+  ]
+ },
+ {
+  "word": "anecdote",
+  "zh": "趣闻",
+  "syllables": ["an", "ec", "dote"],
+  "tones": [3, 5, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandpa told a funny anecdote.", "zh": "爷爷讲了一个有趣的趣闻。", "g": 1, "cz": [["爷爷", 0], ["讲了", 1], ["一个有趣的趣闻", 4]]},
+   {"t": "She told a funny anecdote about her dog.", "zh": "她讲了一个关于她狗的有趣趣闻。", "g": 2, "cz": [["她", 0], ["讲了", 1], ["关于她狗的", 6], ["有趣趣闻", 4]]},
+   {"t": "At dinner, Uncle Li told a long anecdote about meeting a famous star.", "zh": "晚饭时，李叔叔讲了一段遇见明星的长趣闻。", "g": 3, "cz": [["晚饭时", 1], ["李叔叔", 2], ["讲了", 4], ["遇见明星", 9], ["长趣闻", 7]]}
+  ]
+ },
+ {
+  "word": "anger",
+  "zh": "愤怒",
+  "syllables": ["an", "ger"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "He could not hide his anger.", "zh": "他无法隐藏他的愤怒。", "g": 1, "cz": [["他", 0], ["无法隐藏", 1], ["他的愤怒", 5]]},
+   {"t": "She shouted at him in great anger.", "zh": "她愤怒地对他大喊。", "g": 2, "cz": [["她", 0], ["愤怒地", 6], ["对他大喊", 1]]},
+   {"t": "Tom tried to stay calm, but his anger grew bigger every day.", "zh": "汤姆想保持冷静，但他的愤怒一天天变大。", "g": 3, "cz": [["汤姆", 0], ["想保持冷静", 1], ["但他的愤怒", 7], ["一天天变大", 8]]}
+  ]
+ },
+ {
+  "word": "ankle",
+  "zh": "脚踝",
+  "syllables": ["an", "kle"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My ankle hurts after the run.", "zh": "跑步后我的脚踝很疼。", "g": 1, "cz": [["跑步后", 4], ["我的脚踝", 1], ["很疼", 2]]},
+   {"t": "She hurt her ankle when jumping off the wall.", "zh": "她跳下墙时伤了脚踝。", "g": 2, "cz": [["她", 0], ["跳下墙时", 4], ["伤了脚踝", 3]]},
+   {"t": "Doctor said my ankle needs rest, so I cannot play football for two weeks.", "zh": "医生说我的脚踝需要休息，所以我两周不能踢足球。", "g": 3, "cz": [["医生", 0], ["我的脚踝", 3], ["需要休息", 4], ["两周不能踢足球", 8]]}
+  ]
+ },
+ {
+  "word": "anniversary",
+  "zh": "周年纪念日",
+  "syllables": ["an", "ni", "ver", "sa", "ry"],
+  "tones": [2, 5, 3, 5, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Today is their wedding anniversary.", "zh": "今天是他们的结婚周年纪念日。", "g": 1, "cz": [["今天", 0], ["是", 1], ["他们的结婚", 2], ["周年纪念日", 4]]},
+   {"t": "Our school celebrated its hundredth anniversary last Friday.", "zh": "我们学校上周五庆祝了建校一百周年纪念日。", "g": 2, "cz": [["我们学校", 0], ["上周五", 6], ["庆祝了", 2], ["一百周年纪念日", 5]]},
+   {"t": "My parents invited the whole family to celebrate their twentieth wedding anniversary at home.", "zh": "我父母请全家人在家里庆祝他们的结婚二十周年纪念日。", "g": 3, "cz": [["我父母", 0], ["请全家人", 2], ["在家里", 12], ["庆祝", 7], ["结婚二十周年纪念日", 11]]}
+  ]
+ },
+ {
+  "word": "announce",
+  "zh": "宣布",
+  "syllables": ["an", "nounce"],
+  "tones": [5, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The teacher will announce the winner.", "zh": "老师将宣布获胜者。", "g": 1, "cz": [["老师", 1], ["将", 2], ["宣布", 3], ["获胜者", 5]]},
+   {"t": "The school will announce the results tomorrow morning.", "zh": "学校明天早上将宣布结果。", "g": 2, "cz": [["学校", 1], ["明天早上", 6], ["将宣布", 3], ["结果", 5]]},
+   {"t": "The headmaster called us together to announce the best student of the year.", "zh": "校长把我们召集起来，宣布今年的最佳学生。", "g": 3, "cz": [["校长", 1], ["把我们召集起来", 2], ["宣布", 6], ["今年的最佳学生", 8]]}
+  ]
+ },
+ {
+  "word": "announcement",
+  "zh": "通知；公告",
+  "syllables": ["an", "nounce", "ment"],
+  "tones": [5, 3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Listen to this important announcement.", "zh": "听这个重要通知。", "g": 1, "cz": [["听", 0], ["这个重要通知", 4]]},
+   {"t": "The principal made an announcement about the school trip.", "zh": "校长发布了一条关于学校旅行的通知。", "g": 2, "cz": [["校长", 1], ["发布了", 2], ["一条", 3], ["关于学校旅行", 6], ["通知", 4]]},
+   {"t": "We heard an announcement that our train would leave ten minutes later than planned.", "zh": "我们听到广播通知，我们的火车将比计划晚十分钟开。", "g": 3, "cz": [["我们", 0], ["听到", 1], ["广播通知", 3], ["我们的火车", 6], ["晚十分钟开", 8]]}
+  ]
+ },
+ {
+  "word": "annual",
+  "zh": "每年的",
+  "syllables": ["an", "nu", "al"],
+  "tones": [3, 2, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The annual sports day is fun.", "zh": "一年一度的运动日很有趣。", "g": 1, "cz": [["一年一度的运动日", 1], ["很有趣", 4]]},
+   {"t": "Our town holds an annual festival in autumn.", "zh": "我们镇在秋天举办一年一度的节庆。", "g": 2, "cz": [["我们镇", 0], ["在秋天举办", 2], ["一年一度的节庆", 4]]},
+   {"t": "The library asks everyone to return books before its annual cleaning day next month.", "zh": "图书馆请大家在下个月的年度清洁日之前把书还回来。", "g": 3, "cz": [["图书馆", 1], ["请大家", 2], ["在下个月的年度清洁日之前", 9], ["把书还回来", 5]]}
+  ]
+ },
+ {
+  "word": "antarctic",
+  "zh": "南极的",
+  "syllables": ["ant", "arc", "tic"],
+  "tones": [5, 3, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Penguins live in the Antarctic.", "zh": "企鹅生活在南极。", "g": 1, "cz": [["企鹅", 0], ["生活在", 1], ["南极", 4]]},
+   {"t": "The Antarctic is the coldest place on Earth.", "zh": "南极是地球上最冷的地方。", "g": 2, "cz": [["南极", 1], ["是", 2], ["地球上", 6], ["最冷的地方", 3]]},
+   {"t": "Scientists travel to the Antarctic in summer to study the weather and the animals.", "zh": "科学家们夏天去南极研究那里的天气和动物。", "g": 3, "cz": [["科学家们", 0], ["夏天", 6], ["去南极", 4], ["研究", 8], ["天气和动物", 10]]}
+  ]
+ },
+ {
+  "word": "antarctica",
+  "zh": "南极洲",
+  "syllables": ["ant", "arc", "ti", "ca"],
+  "tones": [5, 3, 5, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Antarctica is a cold continent.", "zh": "南极洲是一个寒冷的大陆。", "g": 1, "cz": [["南极洲", 0], ["是", 1], ["一个寒冷的大陆", 2]]},
+   {"t": "Very few people can live in Antarctica.", "zh": "很少有人能在南极洲生活。", "g": 2, "cz": [["很少有人", 0], ["能在", 3], ["南极洲", 6], ["生活", 4]]},
+   {"t": "My uncle worked in Antarctica for a year and sent us photos of penguins.", "zh": "我叔叔在南极洲工作了一年，给我们寄来了企鹅的照片。", "g": 3, "cz": [["我叔叔", 0], ["在南极洲工作", 4], ["了一年", 7], ["给我们寄来了", 9], ["企鹅的照片", 11]]}
+  ]
+ },
+ {
+  "word": "antique",
+  "zh": "古董",
+  "syllables": ["an", "tique"],
+  "tones": [5, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandma keeps an old antique clock.", "zh": "奶奶保存着一座古董钟。", "g": 1, "cz": [["奶奶", 0], ["保存着", 1], ["一座古董钟", 4]]},
+   {"t": "That antique chair is worth a lot of money.", "zh": "那把古董椅值很多钱。", "g": 2, "cz": [["那把", 0], ["古董椅", 1], ["值很多钱", 3]]},
+   {"t": "We visited a small shop full of antique tables and lamps from long ago.", "zh": "我们参观了一家小店，满是久远的古董桌和古董灯。", "g": 3, "cz": [["我们", 0], ["参观了", 1], ["一家小店", 3], ["久远", 12], ["古董桌和古董灯", 7]]}
+  ]
+ },
+ {
+  "word": "anxiety",
+  "zh": "焦虑",
+  "syllables": ["anx", "i", "e", "ty"],
+  "tones": [3, 5, 5, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Exams give me great anxiety.", "zh": "考试让我非常焦虑。", "g": 1, "cz": [["考试", 0], ["让我", 1], ["非常焦虑", 4]]},
+   {"t": "Deep breathing can help you calm your anxiety quickly.", "zh": "深呼吸能帮你快速平复焦虑。", "g": 2, "cz": [["深呼吸", 0], ["能帮你", 2], ["快速平复", 5], ["焦虑", 7]]},
+   {"t": "Before the big game, Lily felt anxiety, but her coach told her to relax.", "zh": "大赛之前，莉莉感到焦虑，但教练让她放松。", "g": 3, "cz": [["大赛之前", 0], ["莉莉", 4], ["感到", 5], ["焦虑", 6], ["但教练让她放松", 7]]}
+  ]
+ },
+ {
+  "word": "anxious",
+  "zh": "焦虑的；担心的",
+  "syllables": ["anx", "ious"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I feel anxious before tests.", "zh": "考试前我感到焦虑。", "g": 1, "cz": [["考试前", 3], ["我", 0], ["感到焦虑", 2]]},
+   {"t": "Mom was anxious when I came home late yesterday.", "zh": "我昨天晚回家时妈妈很担心。", "g": 2, "cz": [["我昨天晚回家时", 4], ["妈妈", 0], ["很担心", 2]]},
+   {"t": "My little dog gets anxious during thunderstorms, so I hold him until it stops.", "zh": "打雷时我的小狗会焦虑，所以我一直抱着它直到雷声停。", "g": 3, "cz": [["打雷时", 5], ["我的小狗", 0], ["会焦虑", 4], ["所以我一直抱着它", 8], ["直到雷声停", 11]]}
+  ]
+ },
+ {
+  "word": "anyhow",
+  "zh": "无论如何",
+  "syllables": ["an", "y", "how"],
+  "tones": [2, 5, 3],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "Anyhow, we finished the hard work.", "zh": "无论如何，我们完成了艰苦的工作。", "g": 1, "cz": [["无论如何", 0], ["我们", 1], ["完成了", 2], ["艰苦的工作", 4]]},
+   {"t": "It rained, but anyhow we enjoyed the picnic.", "zh": "下雨了，但我们还是痛快地野餐了。", "g": 2, "cz": [["下雨了", 1], ["但", 2], ["我们", 4], ["还是", 3], ["痛快地野餐了", 5]]},
+   {"t": "We forgot the map, but anyhow we found the park by asking the way.", "zh": "我们忘了带地图，但还是靠着问路找到了公园。", "g": 3, "cz": [["我们", 0], ["忘了带地图", 1], ["但还是", 5], ["靠着问路", 10], ["找到了公园", 7]]}
+  ]
+ },
+ {
+  "word": "apartment",
+  "zh": "公寓",
+  "syllables": ["a", "part", "ment"],
+  "tones": [5, 3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our new apartment has three rooms.", "zh": "我们的新公寓有三个房间。", "g": 1, "cz": [["我们的新公寓", 2], ["有", 3], ["三个房间", 4]]},
+   {"t": "They moved into a small apartment near the school.", "zh": "他们搬进了学校附近的一套小公寓。", "g": 2, "cz": [["他们", 0], ["搬进了", 1], ["学校附近的", 6], ["一套小公寓", 5]]},
+   {"t": "My aunt lives in a tenth-floor apartment and can see the whole city.", "zh": "我姑姑住在十楼的公寓里，能看到整座城市。", "g": 3, "cz": [["我姑姑", 0], ["住在", 1], ["十楼的公寓里", 6], ["能看到", 9], ["整座城市", 11]]}
+  ]
+ },
+ {
+  "word": "apologize",
+  "zh": "道歉",
+  "syllables": ["a", "po", "lo", "gize"],
+  "tones": [5, 2, 5, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "You should apologize to her now.", "zh": "你现在应该向她道歉。", "g": 1, "cz": [["你", 0], ["现在应该", 5], ["向她道歉", 2]]},
+   {"t": "He apologized to his friend for breaking the toy.", "zh": "他弄坏了玩具，向朋友道歉。", "g": 2, "cz": [["他", 0], ["弄坏了玩具", 5], ["向朋友道歉", 1]]},
+   {"t": "Ken broke his sister's model plane and promised to apologize to her after dinner.", "zh": "肯弄坏了妹妹的飞机模型，答应晚饭后向她道歉。", "g": 3, "cz": [["肯", 0], ["弄坏了妹妹的飞机模型", 1], ["答应", 7], ["晚饭后", 12], ["向她道歉", 9]]}
+  ]
+ },
+ {
+  "word": "apology",
+  "zh": "道歉；歉意",
+  "syllables": ["a", "po", "lo", "gy"],
+  "tones": [5, 2, 5, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Please accept my apology, Ben.", "zh": "请接受我的道歉，本。", "g": 1, "cz": [["请", 0], ["接受", 1], ["我的道歉", 3], ["本", 4]]},
+   {"t": "He wrote a letter of apology to his teacher.", "zh": "他给老师写了一封道歉信。", "g": 2, "cz": [["他", 0], ["给老师写了", 6], ["一封道歉信", 5]]},
+   {"t": "Mei sent her friend a card with a warm apology after their argument yesterday.", "zh": "昨天大吵之后，梅给朋友寄了一张带着真诚歉意的卡片。", "g": 3, "cz": [["昨天", 13], ["大吵之后", 12], ["梅", 0], ["给朋友寄了", 1], ["带着真诚歉意的卡片", 9]]}
+  ]
+ },
+ {
+  "word": "apparent",
+  "zh": "明显的",
+  "syllables": ["ap", "par", "ent"],
+  "tones": [5, 3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Her happiness was apparent to everyone.", "zh": "她的快乐大家都看得很明显。", "g": 1, "cz": [["她", 0], ["的快乐", 1], ["大家都看得", 5], ["很明显", 3]]},
+   {"t": "It soon became apparent that the puppy was hungry.", "zh": "很快就明显看出小狗饿了。", "g": 2, "cz": [["很快就明显", 3], ["看出", 2], ["小狗饿了", 5]]},
+   {"t": "The sky was dark, and it was apparent the heavy rain would come soon.", "zh": "天色很暗，很明显大雨很快就要来了。", "g": 3, "cz": [["天色很暗", 1], ["很明显", 7], ["大雨", 9], ["很快就要来了", 12]]}
+  ]
+ },
+ {
+  "word": "appeal",
+  "zh": "吸引力；呼吁",
+  "syllables": ["ap", "peal"],
+  "tones": [5, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Colorful kites have great appeal.", "zh": "五颜六色的风筝很有吸引力。", "g": 1, "cz": [["五颜六色的风筝", 0], ["很有", 2], ["吸引力", 4]]},
+   {"t": "The magic show had special appeal for young children.", "zh": "魔术表演对小孩子特别有吸引力。", "g": 2, "cz": [["魔术表演", 1], ["对小孩子", 6], ["特别有吸引力", 5]]},
+   {"t": "The charity made a TV appeal for warm clothes for mountain children.", "zh": "慈善机构在电视上呼吁为山区孩子捐冬衣。", "g": 3, "cz": [["慈善机构", 1], ["在电视上", 4], ["呼吁", 5], ["为山区孩子捐冬衣", 8]]}
+  ]
+ },
+ {
+  "word": "appendix",
+  "zh": "附录",
+  "syllables": ["ap", "pen", "dix"],
+  "tones": [5, 3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The map is in the appendix.", "zh": "地图在附录里。", "g": 1, "cz": [["地图", 1], ["在", 2], ["附录里", 5]]},
+   {"t": "Our textbook has an appendix with useful word lists.", "zh": "我们的课本里有一个带常用词表的附录。", "g": 2, "cz": [["我们的课本里", 1], ["有一个", 2], ["带常用词表的", 7], ["附录", 4]]},
+   {"t": "For more practice questions, look at the appendix at the back of the book.", "zh": "想要更多练习题，就看书末尾的附录。", "g": 3, "cz": [["想要更多练习题", 2], ["就看", 4], ["书末尾的", 10], ["附录", 7]]}
+  ]
+ },
+ {
+  "word": "appetite",
+  "zh": "食欲",
+  "syllables": ["ap", "pe", "tite"],
+  "tones": [3, 5, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Running gives me a big appetite.", "zh": "跑步让我胃口大开。", "g": 1, "cz": [["跑步", 1], ["让我", 0], ["胃口大开", 5]]},
+   {"t": "The delicious smell of bread gave everyone an appetite.", "zh": "面包的香味让每个人都有了食欲。", "g": 2, "cz": [["面包的香味", 2], ["让", 5], ["每个人都有了", 6], ["食欲", 8]]},
+   {"t": "Jack lost his appetite when sick, but warm soup soon made him hungry again.", "zh": "杰克生病时没了食欲，但热汤很快让他又饿了。", "g": 3, "cz": [["杰克", 0], ["生病时", 5], ["没了食欲", 3], ["但热汤", 7], ["很快让他又饿了", 9]]}
+  ]
+ },
+ {
+  "word": "applaud",
+  "zh": "鼓掌",
+  "syllables": ["ap", "plaud"],
+  "tones": [5, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Please applaud the young singers.", "zh": "请为年轻的歌手们鼓掌。", "g": 1, "cz": [["请", 0], ["为年轻的歌手们", 2], ["鼓掌", 1]]},
+   {"t": "The whole class applauded loudly after the play.", "zh": "演出结束后全班热烈鼓掌。", "g": 2, "cz": [["演出结束后", 5], ["全班", 2], ["热烈鼓掌", 3]]},
+   {"t": "Everyone stood up to applaud the man who cleaned the park for twenty years.", "zh": "大家起立为打扫了公园二十年的人鼓掌。", "g": 3, "cz": [["大家", 0], ["起立", 1], ["为打扫了公园二十年的人", 8], ["鼓掌", 4]]}
+  ]
+ },
+ {
+  "word": "applicant",
+  "zh": "申请人",
+  "syllables": ["ap", "pli", "cant"],
+  "tones": [3, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Each applicant filled out a form.", "zh": "每位申请人填了一张表。", "g": 1, "cz": [["每位申请人", 0], ["填了", 1], ["一张表", 4]]},
+   {"t": "The company chose one applicant from fifty young people.", "zh": "公司从五十个年轻人中选出了一名申请人。", "g": 2, "cz": [["公司", 1], ["从五十个年轻人中", 5], ["选出了一名申请人", 4]]},
+   {"t": "My sister was the only applicant who spoke both Chinese and English well.", "zh": "我姐姐是唯一中英文都说得好的申请人。", "g": 3, "cz": [["我姐姐", 1], ["是唯一", 3], ["中英文都说得好的", 7], ["申请人", 5]]}
+  ]
+ },
+ {
+  "word": "application",
+  "zh": "申请",
+  "syllables": ["ap", "pli", "ca", "tion"],
+  "tones": [2, 5, 3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My brother sent a job application.", "zh": "我哥哥寄了一份工作申请。", "g": 1, "cz": [["我哥哥", 1], ["寄了", 2], ["一份工作申请", 5]]},
+   {"t": "Lily sent an application to join the school choir.", "zh": "莉莉交了加入学校合唱团的申请。", "g": 2, "cz": [["莉莉", 0], ["交了", 1], ["加入学校合唱团的", 5], ["申请", 3]]},
+   {"t": "Summer camp applications must reach the office before the end of May.", "zh": "夏令营申请必须在五月底前交到办公室。", "g": 3, "cz": [["夏令营申请", 2], ["必须", 3], ["在五月底前", 9], ["交到办公室", 6]]}
+  ]
+ },
+ {
+  "word": "appoint",
+  "zh": "任命",
+  "syllables": ["ap", "point"],
+  "tones": [5, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "They will appoint a new captain.", "zh": "他们将任命一名新队长。", "g": 1, "cz": [["他们", 0], ["将", 1], ["任命", 2], ["一名新队长", 4]]},
+   {"t": "The club will appoint Amy as leader next Monday.", "zh": "俱乐部下周一将任命艾米当队长。", "g": 2, "cz": [["俱乐部", 1], ["下周一", 8], ["将任命", 3], ["艾米当队长", 4]]},
+   {"t": "The school board met to appoint a new art teacher for the coming year.", "zh": "学校董事会开会为新学年任命一名新的美术老师。", "g": 3, "cz": [["学校董事会", 1], ["开会", 3], ["为新学年", 12], ["任命", 5], ["一名新的美术老师", 9]]}
+  ]
+ }
+]

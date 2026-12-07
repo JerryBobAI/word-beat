@@ -1,0 +1,327 @@
+[
+ {
+  "word": "bite",
+  "zh": "咬",
+  "syllables": ["bite"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Don't bite your nails, Tom.", "zh": "汤姆，别咬指甲。", "g": 1, "cz": [["汤姆", 4], ["别咬", 1], ["指甲", 3]]},
+   {"t": "The dog may bite if you pull its tail.", "zh": "如果你拉它的尾巴，狗可能会咬人。", "g": 2, "cz": [["如果你", 4], ["拉", 6], ["尾巴", 8], ["狗", 1], ["咬", 3]]},
+   {"t": "My little brother likes to bite his nails when he watches TV.", "zh": "我弟弟看电视的时候喜欢咬指甲。", "g": 3, "cz": [["我弟弟", 2], ["看电视", 11], ["喜欢", 3], ["咬", 5], ["指甲", 7]]}
+  ]
+ },
+ {
+  "word": "blanket",
+  "zh": "毛毯",
+  "syllables": ["blan", "ket"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The blanket is very soft.", "zh": "这条毛毯非常柔软。", "g": 1, "cz": [["毛毯", 1], ["非常柔软", 3]]},
+   {"t": "Mum put a warm blanket over the sleeping baby.", "zh": "妈妈给睡觉的宝宝盖了一条暖和的毛毯。", "g": 2, "cz": [["妈妈", 0], ["宝宝", 8], ["盖了", 1], ["暖和的毛毯", 4]]},
+   {"t": "On cold nights Grandma covers me with a thick blanket and tells funny stories.", "zh": "寒冷的夜里，奶奶用厚厚的毛毯盖着我，讲有趣的故事。", "g": 3, "cz": [["寒冷的夜里", 1], ["奶奶", 3], ["毛毯", 9], ["盖着", 4], ["讲有趣的故事", 11]]}
+  ]
+ },
+ {
+  "word": "block",
+  "zh": "街区",
+  "syllables": ["block"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The baby plays with blocks.", "zh": "宝宝玩积木。", "g": 1, "cz": [["宝宝", 1], ["玩", 2], ["积木", 4]]},
+   {"t": "We live on the same block as my friend.", "zh": "我和我的朋友住在同一个街区。", "g": 2, "cz": [["我和我的朋友", 0], ["住在", 2], ["街区", 5]]},
+   {"t": "The old tower block near our school will be pulled down next month.", "zh": "我们学校附近那栋旧高楼下个月将被拆掉。", "g": 3, "cz": [["我们学校", 5], ["附近", 4], ["旧高楼", 3], ["下个月", 11], ["拆掉", 9]]}
+  ]
+ },
+ {
+  "word": "blouse",
+  "zh": "衬衫",
+  "syllables": ["blouse"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My sister has a red blouse.", "zh": "我姐姐有一件红衬衫。", "g": 1, "cz": [["我姐姐", 1], ["红衬衫", 5]]},
+   {"t": "She wore a white blouse to the school party.", "zh": "她穿着白衬衫去参加学校聚会。", "g": 2, "cz": [["她", 0], ["白衬衫", 4], ["学校聚会", 7]]},
+   {"t": "Aunt Lee bought a new silk blouse at the big shopping mall last Sunday.", "zh": "上周日李阿姨在大商场买了一件新丝绸衬衫。", "g": 3, "cz": [["上周日", 12], ["李阿姨", 0], ["大商场", 10], ["衬衫", 6]]}
+  ]
+ },
+ {
+  "word": "boating",
+  "zh": "划船",
+  "syllables": ["boat", "ing"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We go boating on the lake.", "zh": "我们去湖上划船。", "g": 1, "cz": [["我们", 0], ["湖上", 5], ["划船", 2]]},
+   {"t": "Boating on the river is my favourite summer activity.", "zh": "河上划船是我最喜欢的夏日活动。", "g": 2, "cz": [["河上", 3], ["划船", 0], ["夏日活动", 7]]},
+   {"t": "Last weekend my family went boating on the quiet lake near Grandpa's farm.", "zh": "上周末我们全家去爷爷农场附近的安静湖上划船了。", "g": 3, "cz": [["上周末", 0], ["全家", 3], ["湖", 9], ["划船", 5]]}
+  ]
+ },
+ {
+  "word": "bomb",
+  "zh": "炸弹",
+  "syllables": ["bomb"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The movie showed a fake bomb.", "zh": "电影里显示了一枚假炸弹。", "g": 1, "cz": [["电影", 1], ["假炸弹", 5]]},
+   {"t": "Robots found the bomb and kept everyone safe.", "zh": "机器人发现了炸弹，保证了大家的安全。", "g": 2, "cz": [["机器人", 0], ["发现了", 1], ["炸弹", 3], ["安全", 7]]},
+   {"t": "The clever mouse found the toy bomb under the table in time.", "zh": "聪明的老鼠及时找到了桌子底下的玩具炸弹。", "g": 3, "cz": [["聪明的老鼠", 2], ["及时找到", 3], ["玩具炸弹", 6]]}
+  ]
+ },
+ {
+  "word": "bond",
+  "zh": "联系",
+  "syllables": ["bond"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Trust makes our bond strong.", "zh": "信任让我们的联系牢固。", "g": 1, "cz": [["信任", 0], ["联系", 3], ["牢固", 4]]},
+   {"t": "Playing games together builds a close family bond.", "zh": "一起玩游戏能建立紧密的家庭联系。", "g": 2, "cz": [["一起玩游戏", 0], ["建立", 3], ["家庭联系", 7]]},
+   {"t": "The long walk every evening with my dog creates a special bond between us.", "zh": "每天晚上和我的狗散步，在我们之间建立了一种特殊的联系。", "g": 3, "cz": [["每天晚上", 3], ["狗", 7], ["散步", 2], ["建立", 8], ["特殊的联系", 11]]}
+  ]
+ },
+ {
+  "word": "bonus",
+  "zh": "奖金",
+  "syllables": ["bo", "nus"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Hard work brings a bonus.", "zh": "努力工作会有奖金。", "g": 1, "cz": [["努力工作", 0], ["奖金", 4]]},
+   {"t": "Dad got a bonus for his good work.", "zh": "爸爸因为工作出色得到了奖金。", "g": 2, "cz": [["爸爸", 0], ["工作出色", 6], ["奖金", 3]]},
+   {"t": "The teacher gave us extra stars as a bonus for finishing all hard questions.", "zh": "老师给了我们额外的星星，作为完成所有难题的奖励。", "g": 3, "cz": [["老师", 1], ["额外的星星", 4], ["难题", 13], ["奖励", 8]]}
+  ]
+ },
+ {
+  "word": "bookcase",
+  "zh": "书柜",
+  "syllables": ["book", "case"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My bookcase is full of books.", "zh": "我的书柜装满了书。", "g": 1, "cz": [["书柜", 1], ["装满了", 3], ["书", 5]]},
+   {"t": "Please put the dictionary back on the bookcase.", "zh": "请把词典放回书柜上。", "g": 2, "cz": [["请", 0], ["词典", 3], ["书柜", 7]]},
+   {"t": "Grandpa made a tall wooden bookcase for all my picture books last summer.", "zh": "去年夏天爷爷做了一个高高的木头书柜，装我所有的图画书。", "g": 3, "cz": [["去年夏天", 11], ["爷爷", 0], ["木头书柜", 5], ["图画书", 9]]}
+  ]
+ },
+ {
+  "word": "bookmark",
+  "zh": "书签",
+  "syllables": ["book", "mark"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I use a leaf bookmark.", "zh": "我用树叶书签。", "g": 1, "cz": [["书签", 4]]},
+   {"t": "This bookmark shows me the page of my story.", "zh": "这个书签告诉我故事的那一页。", "g": 2, "cz": [["书签", 1], ["故事", 8]]},
+   {"t": "My aunt sent me a beautiful bookmark with a little panda painted on it.", "zh": "姑姑寄给我一个漂亮的书签，上面画着一只小熊猫。", "g": 3, "cz": [["姑姑", 1], ["寄给我", 2], ["书签", 6], ["小熊猫", 10]]}
+  ]
+ },
+ {
+  "word": "bookshelf",
+  "zh": "书架",
+  "syllables": ["book", "shelf"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The bookshelf is near the window.", "zh": "书架在窗户旁边。", "g": 1, "cz": [["书架", 1], ["窗户旁边", 5]]},
+   {"t": "She cleans the bookshelf every Saturday morning.", "zh": "她每个周六早上都擦书架。", "g": 2, "cz": [["她", 0], ["周六早上", 5], ["擦", 1], ["书架", 3]]},
+   {"t": "We need one more bookshelf because our books are lying all over the floor.", "zh": "我们的书到处堆在地板上，所以还需要一个书架。", "g": 3, "cz": [["我们的书", 7], ["到处堆在地板上", 9], ["书架", 4]]}
+  ]
+ },
+ {
+  "word": "bookshop",
+  "zh": "书店",
+  "syllables": ["book", "shop"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The bookshop opens at nine.", "zh": "书店九点开门。", "g": 1, "cz": [["书店", 1], ["开门", 2]]},
+   {"t": "There is a small bookshop beside our school gate.", "zh": "我们学校门口旁边有一家小书店。", "g": 2, "cz": [["学校", 7], ["门口旁边", 8], ["小书店", 4]]},
+   {"t": "We visited the new bookshop and bought two funny comic books for Ben.", "zh": "我们去了那家新书店，给本买了两本有趣的漫画书。", "g": 3, "cz": [["我们", 0], ["新书店", 4], ["本", 12], ["漫画书", 9]]}
+  ]
+ },
+ {
+  "word": "boom",
+  "zh": "轰隆声",
+  "syllables": ["boom"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We heard a loud boom.", "zh": "我们听到巨大的轰隆声。", "g": 1, "cz": [["我们", 0], ["轰隆声", 4]]},
+   {"t": "The boom of thunder woke me up at night.", "zh": "夜里的雷声轰隆把我吵醒了。", "g": 2, "cz": [["夜里", 8], ["雷声轰隆", 1], ["吵醒", 4]]},
+   {"t": "Fireworks went off with a huge boom above the park on New Year's Eve.", "zh": "新年前夜，烟花在公园上空轰隆一声炸开了。", "g": 3, "cz": [["新年前夜", 12], ["烟花", 1], ["公园上空", 8], ["轰隆", 6]]}
+  ]
+ },
+ {
+  "word": "boot",
+  "zh": "靴子",
+  "syllables": ["boot"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My rain boots are blue.", "zh": "我的雨靴是蓝色的。", "g": 1, "cz": [["雨靴", 2], ["蓝色的", 4]]},
+   {"t": "Wear warm boots when you play in the snow.", "zh": "在雪地里玩的时候要穿暖和的靴子。", "g": 2, "cz": [["雪地里", 8], ["要穿", 0], ["靴子", 2]]},
+   {"t": "The cowboy in the picture wears tall brown boots and a big round hat.", "zh": "画里的牛仔穿着高高的棕色靴子，戴着一顶大圆帽。", "g": 3, "cz": [["画里的牛仔", 1], ["穿着", 5], ["棕色靴子", 8], ["大圆帽", 11]]}
+  ]
+ },
+ {
+  "word": "booth",
+  "zh": "摊位",
+  "syllables": ["booth"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We bought snacks at a booth.", "zh": "我们在摊位买了零食。", "g": 1, "cz": [["我们", 0], ["摊位", 5], ["零食", 3]]},
+   {"t": "Grandpa showed me an old phone booth.", "zh": "爷爷给我看了一个旧电话亭。", "g": 2, "cz": [["爷爷", 0], ["旧电话亭", 6]]},
+   {"t": "At the school fair our class set up a booth to sell handmade cards.", "zh": "在学校义卖会上，我们班摆了一个摊位卖手工贺卡。", "g": 3, "cz": [["学校义卖会", 3], ["我们班", 5], ["摆", 6], ["摊位", 9], ["手工贺卡", 12]]}
+  ]
+ },
+ {
+  "word": "border",
+  "zh": "边界",
+  "syllables": ["bor", "der"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The river is the border.", "zh": "这条河就是边界。", "g": 1, "cz": [["河", 1], ["边界", 4]]},
+   {"t": "They crossed the border into another country by train.", "zh": "他们坐火车越过边界进入另一个国家。", "g": 2, "cz": [["他们", 0], ["坐火车", 7], ["越过边界", 3], ["另一个国家", 5]]},
+   {"t": "The map shows a long blue line along the border of the two provinces.", "zh": "地图上沿着两个省的边界画了一条长长的蓝线。", "g": 3, "cz": [["地图", 0], ["两个省", 10], ["边界", 5], ["蓝线", 9]]}
+  ]
+ },
+ {
+  "word": "botanical",
+  "zh": "植物的",
+  "syllables": ["bo", "tan", "i", "cal"],
+  "tones": [2, 1, 5, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "We visited a botanical garden.", "zh": "我们参观了植物园。", "g": 1, "cz": [["参观", 1], ["植物园", 3]]},
+   {"t": "The botanical garden has hundreds of different plants.", "zh": "植物园里有几百种不同的植物。", "g": 2, "cz": [["植物园", 1], ["不同的植物", 6]]},
+   {"t": "Our science trip to the botanical garden taught us how desert plants save water.", "zh": "我们去植物园的科学之旅教了我们沙漠植物如何储水。", "g": 3, "cz": [["植物园", 5], ["科学之旅", 2], ["沙漠植物", 7], ["储水", 9]]}
+  ]
+ },
+ {
+  "word": "botany",
+  "zh": "植物学",
+  "syllables": ["bot", "a", "ny"],
+  "tones": [1, 5, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Botany is the study of plants.", "zh": "植物学是研究植物的学问。", "g": 1, "cz": [["植物学", 0], ["植物", 5]]},
+   {"t": "In botany class we drew a big flower.", "zh": "在植物学课上我们画了一朵大花。", "g": 2, "cz": [["植物学", 1], ["画", 4], ["大花", 7]]},
+   {"t": "My cousin studies botany because she loves walking in forests and naming trees.", "zh": "我表姐学植物学，因为她喜欢在森林里散步并给树木命名。", "g": 3, "cz": [["表姐", 1], ["植物学", 3], ["森林", 7], ["树木", 11]]}
+  ]
+ },
+ {
+  "word": "bound",
+  "zh": "跳",
+  "syllables": ["bound"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The dog bounded away happily.", "zh": "小狗欢快地跳走了。", "g": 1, "cz": [["小狗", 1], ["跳走了", 2]]},
+   {"t": "The rabbit bounded across the grass to its babies.", "zh": "兔子跳过草地去找它的宝宝。", "g": 2, "cz": [["兔子", 1], ["跳过", 2], ["宝宝", 8]]},
+   {"t": "The kangaroo mother bounded away while her baby stayed safe in her pouch.", "zh": "袋鼠妈妈跳走了，而她的宝宝安全地待在育儿袋里。", "g": 3, "cz": [["袋鼠妈妈", 1], ["跳走了", 3], ["宝宝", 9], ["育儿袋", 12]]}
+  ]
+ },
+ {
+  "word": "boundary",
+  "zh": "边界",
+  "syllables": ["boun", "da", "ry"],
+  "tones": [2, 5, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This wall is our boundary.", "zh": "这堵墙就是我们的边界。", "g": 1, "cz": [["墙", 1], ["边界", 4]]},
+   {"t": "The fence marks the boundary between the two farms.", "zh": "篱笆标出了两个农场之间的边界。", "g": 2, "cz": [["篱笆", 1], ["两个农场", 7], ["边界", 4]]},
+   {"t": "The teacher drew a boundary line on the map to show the old kingdom.", "zh": "老师在地图上画了一条边界线来标出古王国的范围。", "g": 3, "cz": [["老师", 1], ["地图", 8], ["边界线", 4], ["古王国", 12]]}
+  ]
+ },
+ {
+  "word": "bow",
+  "zh": "鞠躬",
+  "syllables": ["bow"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The actors took a bow.", "zh": "演员们鞠躬谢幕。", "g": 1, "cz": [["演员们", 1], ["鞠躬", 4]]},
+   {"t": "Robin Hood pulled his bow and hit the target.", "zh": "罗宾汉拉开他的弓，射中了靶子。", "g": 2, "cz": [["罗宾汉", 0], ["拉开", 2], ["弓", 4], ["靶子", 8]]},
+   {"t": "After the show, every dancer made a deep bow to thank the crowd.", "zh": "演出结束后，每位舞蹈演员都深深鞠躬感谢观众。", "g": 3, "cz": [["演出结束后", 5], ["舞蹈演员", 3], ["深深鞠躬", 8], ["观众", 9]]}
+  ]
+ },
+ {
+  "word": "bowling",
+  "zh": "保龄球",
+  "syllables": ["bowl", "ing"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We play bowling on rainy days.", "zh": "雨天我们玩保龄球。", "g": 1, "cz": [["雨天", 4], ["我们", 0], ["保龄球", 2]]},
+   {"t": "Bowling is easy because the ball just rolls.", "zh": "保龄球很简单，因为球只是往前滚。", "g": 2, "cz": [["保龄球", 0], ["简单", 2], ["球", 5], ["往前滚", 6]]},
+   {"t": "For Ben's birthday we went bowling and he scored two strikes at the end.", "zh": "本的生日我们去了保龄球馆，最后他打出了两个全中。", "g": 3, "cz": [["本的生日", 6], ["保龄球", 5], ["最后", 11], ["全中", 9]]}
+  ]
+ },
+ {
+  "word": "boxing",
+  "zh": "拳击",
+  "syllables": ["box", "ing"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My uncle watches boxing on TV.", "zh": "我叔叔在电视上看拳击。", "g": 1, "cz": [["叔叔", 1], ["电视上看", 4], ["拳击", 3]]},
+   {"t": "Boxers wear big soft gloves during a boxing match.", "zh": "拳击比赛中拳击手戴着大而软的手套。", "g": 2, "cz": [["拳击比赛", 7], ["拳击手", 0], ["手套", 4]]},
+   {"t": "In ancient times, people in Greece watched boxing at the first Olympic games.", "zh": "在古代，希腊人就在第一届奥运会上观看拳击比赛。", "g": 3, "cz": [["古代", 1], ["希腊人", 3], ["第一届奥运会", 6], ["拳击", 7]]}
+  ]
+ },
+ {
+  "word": "boycott",
+  "zh": "抵制",
+  "syllables": ["boy", "cott"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The students boycott the bad canteen.", "zh": "学生们抵制糟糕的食堂。", "g": 1, "cz": [["学生们", 1], ["抵制", 2], ["食堂", 5]]},
+   {"t": "Our class joined the boycott of the unfair rules.", "zh": "我们班加入了抵制不公平规则的活动。", "g": 2, "cz": [["我们班", 1], ["抵制", 4], ["不公平规则", 7]]},
+   {"t": "The whole town began a boycott of the factory that polluted the clean river.", "zh": "全镇开始抵制那家污染清澈河流的工厂。", "g": 3, "cz": [["全镇", 2], ["抵制", 5], ["清澈河流", 13], ["工厂", 8]]}
+  ]
+ },
+ {
+  "word": "brand",
+  "zh": "品牌",
+  "syllables": ["brand"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This brand of milk is fresh.", "zh": "这个牌子的牛奶很新鲜。", "g": 1, "cz": [["牌子", 1], ["牛奶", 3], ["新鲜", 5]]},
+   {"t": "Which brand of shoes do you like best?", "zh": "你最喜欢哪个牌子的鞋？", "g": 2, "cz": [["最喜欢", 6], ["牌子的鞋", 1]]},
+   {"t": "Grandma says this old brand of tea tastes better than the new fancy ones.", "zh": "奶奶说这个老牌子的茶比那些新潮的牌子好喝。", "g": 3, "cz": [["奶奶", 0], ["老牌子", 4], ["茶", 5], ["好喝", 9]]}
+  ]
+ }
+]

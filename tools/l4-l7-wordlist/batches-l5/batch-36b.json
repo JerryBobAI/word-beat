@@ -1,0 +1,58 @@
+[
+ {
+  "word": "zone",
+  "zh": "地区；区域",
+  "syllables": ["zone"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This is a quiet zone.",
+    "zh": "这是一个安静的区域。",
+    "g": 1,
+    "cz": [["这", 0], ["是", 1], ["安静的区域", 4]]
+   },
+   {
+    "t": "The forest zone has many tall green trees.",
+    "zh": "森林区域有许多高大的绿树。",
+    "g": 2,
+    "cz": [["森林", 1], ["区域", 2], ["有", 3], ["许多", 4], ["高大的绿树", 5]]
+   },
+   {
+    "t": "Grandma lives in a different time zone, so she calls us at noon.",
+    "zh": "奶奶住在不同的时区，所以她中午给我们打电话。",
+    "g": 3,
+    "cz": [["奶奶", 0], ["住在", 1], ["不同的", 4], ["时区", 6], ["所以", 7], ["中午", 11], ["打电话", 9]]
+   }
+  ]
+ },
+ {
+  "word": "zoom",
+  "zh": "快速移动；放大",
+  "syllables": ["zoom"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Birds zoom across the sky.",
+    "zh": "鸟儿飞快地掠过天空。",
+    "g": 1,
+    "cz": [["鸟儿", 0], ["飞快地掠过", 1], ["天空", 4]]
+   },
+   {
+    "t": "The little bee can zoom from flower to flower.",
+    "zh": "小蜜蜂能从一朵花快速飞到另一朵花。",
+    "g": 2,
+    "cz": [["小蜜蜂", 0], ["能", 3], ["从一朵花", 5], ["快速飞", 4], ["另一朵花", 7]]
+   },
+   {
+    "t": "The fast little train can zoom through the long tunnel in one minute.",
+    "zh": "这列小火车能在一分钟内快速穿过长长的隧道。",
+    "g": 3,
+    "cz": [["这列小火车", 3], ["能在", 4], ["一分钟", 11], ["快速穿过", 5], ["长长的隧道", 9]]
+   }
+  ]
+ }
+]

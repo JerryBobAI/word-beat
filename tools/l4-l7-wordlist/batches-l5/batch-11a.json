@@ -1,0 +1,2209 @@
+[
+ {
+  "word": "digital",
+  "zh": "数字的",
+  "syllables": [
+   "dig",
+   "i",
+   "tal"
+  ],
+  "tones": [
+   3,
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "I like digital clocks.",
+    "zh": "我喜欢数字时钟。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "数字",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Dad reads digital books on his tablet.",
+    "zh": "爸爸在平板电脑上看电子书。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "平板电脑",
+      6
+     ],
+     [
+      "电子书",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Most children today can use digital cameras better than their parents can.",
+    "zh": "今天大多数孩子用数码相机比他们的父母用得好。",
+    "g": 3,
+    "cz": [
+     [
+      "今天",
+      2
+     ],
+     [
+      "大多数孩子",
+      1
+     ],
+     [
+      "数码相机",
+      5
+     ],
+     [
+      "父母",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dignity",
+  "zh": "尊严",
+  "syllables": [
+   "dig",
+   "ni",
+   "ty"
+  ],
+  "tones": [
+   3,
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "All people have dignity.",
+    "zh": "所有人都有尊严。",
+    "g": 1,
+    "cz": [
+     [
+      "所有人",
+      0
+     ],
+     [
+      "都有",
+      1
+     ],
+     [
+      "尊严",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old man kept his dignity in the storm.",
+    "zh": "老人在暴风雨中保持了他的尊严。",
+    "g": 2,
+    "cz": [
+     [
+      "老人",
+      0
+     ],
+     [
+      "暴风雨中",
+      8
+     ],
+     [
+      "保持了",
+      3
+     ],
+     [
+      "尊严",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Even when the team lost the game, the players kept their dignity and smiled.",
+    "zh": "即使球队输掉了比赛，队员们也保持了他们的尊严并且微笑着。",
+    "g": 3,
+    "cz": [
+     [
+      "即使",
+      0
+     ],
+     [
+      "球队",
+      3
+     ],
+     [
+      "输掉了",
+      4
+     ],
+     [
+      "队员们",
+      8
+     ],
+     [
+      "保持了",
+      9
+     ],
+     [
+      "尊严",
+      11
+     ],
+     [
+      "微笑",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dilemma",
+  "zh": "困境",
+  "syllables": [
+   "di",
+   "lem",
+   "ma"
+  ],
+  "tones": [
+   2,
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This is a dilemma.",
+    "zh": "这是一个困境。",
+    "g": 1,
+    "cz": [
+     [
+      "这",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "一个",
+      2
+     ],
+     [
+      "困境",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Tom faced a dilemma about the two puppies.",
+    "zh": "汤姆面临一个关于两只小狗的困境。",
+    "g": 2,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "面临",
+      1
+     ],
+     [
+      "关于",
+      4
+     ],
+     [
+      "两只小狗",
+      7
+     ],
+     [
+      "困境",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "May faced a dilemma when she found a wallet on the ground.",
+    "zh": "梅面临一个困境，当地上有一个钱包时。",
+    "g": 3,
+    "cz": [
+     [
+      "梅",
+      0
+     ],
+     [
+      "面临",
+      1
+     ],
+     [
+      "困境",
+      3
+     ],
+     [
+      "当地上",
+      4
+     ],
+     [
+      "钱包",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dimension",
+  "zh": "维度",
+  "syllables": [
+   "di",
+   "men",
+   "sion"
+  ],
+  "tones": [
+   2,
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Time is a dimension.",
+    "zh": "时间是一个维度。",
+    "g": 1,
+    "cz": [
+     [
+      "时间",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "一个",
+      2
+     ],
+     [
+      "维度",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The box has three dimensions: length, width and height.",
+    "zh": "这个盒子有三个维度：长度、宽度还有高度。",
+    "g": 2,
+    "cz": [
+     [
+      "这个盒子",
+      0
+     ],
+     [
+      "三个",
+      3
+     ],
+     [
+      "维度",
+      4
+     ],
+     [
+      "长度",
+      5
+     ],
+     [
+      "宽度",
+      6
+     ],
+     [
+      "高度",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Scientists say our universe may have many more dimensions than the three we see.",
+    "zh": "科学家说我们的宇宙可能有比我们看到的三个更多的维度。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "说",
+      1
+     ],
+     [
+      "宇宙",
+      3
+     ],
+     [
+      "三个",
+      11
+     ],
+     [
+      "维度",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dine",
+  "zh": "用餐",
+  "syllables": [
+   "dine"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We dine at seven.",
+    "zh": "我们七点用餐。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "七点",
+      3
+     ],
+     [
+      "用餐",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The family dines together every Sunday evening.",
+    "zh": "这家人每周日晚上一起用餐。",
+    "g": 2,
+    "cz": [
+     [
+      "这家人",
+      1
+     ],
+     [
+      "每周日晚上",
+      4
+     ],
+     [
+      "一起",
+      3
+     ],
+     [
+      "用餐",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My grandparents usually dine at a small restaurant near the park on Fridays.",
+    "zh": "我祖父母通常每周五在公园附近的一家小餐馆用餐。",
+    "g": 3,
+    "cz": [
+     [
+      "我祖父母",
+      1
+     ],
+     [
+      "通常",
+      2
+     ],
+     [
+      "每周五",
+      11
+     ],
+     [
+      "公园附近",
+      8
+     ],
+     [
+      "小餐馆",
+      7
+     ],
+     [
+      "用餐",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dioxide",
+  "zh": "二氧化碳",
+  "syllables": [
+   "di",
+   "ox",
+   "ide"
+  ],
+  "tones": [
+   2,
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Plants need carbon dioxide.",
+    "zh": "植物需要二氧化碳。",
+    "g": 1,
+    "cz": [
+     [
+      "植物",
+      0
+     ],
+     [
+      "需要",
+      1
+     ],
+     [
+      "二氧化碳",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Cars send out carbon dioxide into the air.",
+    "zh": "汽车把二氧化碳排到空气中。",
+    "g": 2,
+    "cz": [
+     [
+      "汽车",
+      0
+     ],
+     [
+      "二氧化碳",
+      4
+     ],
+     [
+      "排到",
+      1
+     ],
+     [
+      "空气",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Too much carbon dioxide in the air makes the earth warmer.",
+    "zh": "空气中太多的二氧化碳使地球变暖。",
+    "g": 3,
+    "cz": [
+     [
+      "空气中",
+      6
+     ],
+     [
+      "太多",
+      0
+     ],
+     [
+      "二氧化碳",
+      3
+     ],
+     [
+      "地球",
+      9
+     ],
+     [
+      "变暖",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dip",
+  "zh": "蘸",
+  "syllables": [
+   "dip"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Dip the apple in honey.",
+    "zh": "把苹果在蜂蜜里蘸一下。",
+    "g": 1,
+    "cz": [
+     [
+      "把苹果",
+      2
+     ],
+     [
+      "蜂蜜",
+      4
+     ],
+     [
+      "蘸",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "The little boy dips his bread into the soup.",
+    "zh": "小男孩把面包蘸进汤里。",
+    "g": 2,
+    "cz": [
+     [
+      "小男孩",
+      2
+     ],
+     [
+      "面包",
+      5
+     ],
+     [
+      "蘸",
+      3
+     ],
+     [
+      "汤",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "At the festival, we dip strawberries into melted chocolate and eat them right away.",
+    "zh": "在节日里，我们把草莓蘸上融化的巧克力，马上吃掉。",
+    "g": 3,
+    "cz": [
+     [
+      "在节日里",
+      2
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "草莓",
+      5
+     ],
+     [
+      "蘸",
+      4
+     ],
+     [
+      "巧克力",
+      8
+     ],
+     [
+      "吃掉",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "diploma",
+  "zh": "毕业证书",
+  "syllables": [
+   "di",
+   "plo",
+   "ma"
+  ],
+  "tones": [
+   2,
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He got his diploma.",
+    "zh": "他拿到了毕业证书。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "拿到了",
+      1
+     ],
+     [
+      "毕业证书",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She will get her diploma next summer.",
+    "zh": "她明年夏天将拿到毕业证书。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "明年夏天",
+      5
+     ],
+     [
+      "拿到",
+      2
+     ],
+     [
+      "毕业证书",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After four years of hard study in college, my cousin finally received his diploma.",
+    "zh": "在大学努力学习四年后，我表哥终于收到了他的毕业证书。",
+    "g": 3,
+    "cz": [
+     [
+      "在大学",
+      7
+     ],
+     [
+      "努力学习",
+      5
+     ],
+     [
+      "四年后",
+      2
+     ],
+     [
+      "我表哥",
+      9
+     ],
+     [
+      "终于",
+      10
+     ],
+     [
+      "毕业证书",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "directory",
+  "zh": "名录",
+  "syllables": [
+   "di",
+   "rec",
+   "to",
+   "ry"
+  ],
+  "tones": [
+   2,
+   3,
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The school directory lists teachers.",
+    "zh": "学校名录里有老师们。",
+    "g": 1,
+    "cz": [
+     [
+      "学校名录",
+      2
+     ],
+     [
+      "老师",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom found the number in the phone directory.",
+    "zh": "妈妈在电话簿里找到了号码。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "电话簿",
+      7
+     ],
+     [
+      "找到",
+      1
+     ],
+     [
+      "号码",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old directory lists every family address in our small town.",
+    "zh": "这本旧名录列出我们小镇上每家的地址。",
+    "g": 3,
+    "cz": [
+     [
+      "这本旧名录",
+      2
+     ],
+     [
+      "列出",
+      3
+     ],
+     [
+      "小镇",
+      9
+     ],
+     [
+      "每家的地址",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dirt",
+  "zh": "泥土",
+  "syllables": [
+   "dirt"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The dog dug in the dirt.",
+    "zh": "狗在泥土里刨。",
+    "g": 1,
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "泥土",
+      5
+     ],
+     [
+      "刨",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My shoes were covered with dirt after the rain.",
+    "zh": "雨后我的鞋上沾满了泥土。",
+    "g": 2,
+    "cz": [
+     [
+      "雨后",
+      7
+     ],
+     [
+      "我的鞋",
+      1
+     ],
+     [
+      "沾满了",
+      3
+     ],
+     [
+      "泥土",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The kids played outside and got dirt all over their hands.",
+    "zh": "孩子们在外面玩，手上沾满了泥土。",
+    "g": 3,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "外面",
+      3
+     ],
+     [
+      "手上",
+      9
+     ],
+     [
+      "沾满了",
+      5
+     ],
+     [
+      "泥土",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disability",
+  "zh": "残疾",
+  "syllables": [
+   "dis",
+   "a",
+   "bil",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   3,
+   2,
+   3,
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He lives with a disability.",
+    "zh": "他带着残疾生活。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "残疾",
+      4
+     ],
+     [
+      "生活",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The ramp helps people with a disability enter.",
+    "zh": "坡道帮助有残疾的人进入。",
+    "g": 2,
+    "cz": [
+     [
+      "坡道",
+      1
+     ],
+     [
+      "帮助",
+      2
+     ],
+     [
+      "有残疾",
+      6
+     ],
+     [
+      "进入",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our school gives students with a disability extra time to finish all their tests.",
+    "zh": "我们学校给有残疾的学生额外的时间完成所有考试。",
+    "g": 3,
+    "cz": [
+     [
+      "我们学校",
+      0
+     ],
+     [
+      "有残疾",
+      6
+     ],
+     [
+      "学生",
+      3
+     ],
+     [
+      "额外的",
+      7
+     ],
+     [
+      "时间",
+      8
+     ],
+     [
+      "完成",
+      9
+     ],
+     [
+      "考试",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disabled",
+  "zh": "残疾的",
+  "syllables": [
+   "dis",
+   "a",
+   "bled"
+  ],
+  "tones": [
+   3,
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The disabled man swims well.",
+    "zh": "那位残疾人游泳很好。",
+    "g": 1,
+    "cz": [
+     [
+      "那位残疾",
+      1
+     ],
+     [
+      "游泳",
+      3
+     ],
+     [
+      "很好",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This parking space is only for disabled people.",
+    "zh": "这个停车位只给残疾人。",
+    "g": 2,
+    "cz": [
+     [
+      "这个停车位",
+      2
+     ],
+     [
+      "只",
+      4
+     ],
+     [
+      "残疾人",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The library built special lifts so disabled visitors can reach every floor.",
+    "zh": "图书馆修了专用电梯，残疾访客能到达每一层。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "电梯",
+      4
+     ],
+     [
+      "残疾访客",
+      6
+     ],
+     [
+      "每一层",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disadvantage",
+  "zh": "劣势",
+  "syllables": [
+   "dis",
+   "ad",
+   "van",
+   "tage"
+  ],
+  "tones": [
+   3,
+   2,
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Being short is a disadvantage.",
+    "zh": "个子矮是一个劣势。",
+    "g": 1,
+    "cz": [
+     [
+      "个子矮",
+      1
+     ],
+     [
+      "劣势",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Rainy days are a disadvantage for our picnic plan.",
+    "zh": "下雨天对我们的野餐计划是个劣势。",
+    "g": 2,
+    "cz": [
+     [
+      "下雨天",
+      1
+     ],
+     [
+      "野餐计划",
+      7
+     ],
+     [
+      "劣势",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Not having a computer put the students at a big disadvantage during online classes.",
+    "zh": "没有电脑使学生们在线上课期间处于很大的劣势。",
+    "g": 3,
+    "cz": [
+     [
+      "没有电脑",
+      3
+     ],
+     [
+      "学生们",
+      6
+     ],
+     [
+      "在线上课",
+      12
+     ],
+     [
+      "劣势",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disagree",
+  "zh": "不同意",
+  "syllables": [
+   "dis",
+   "a",
+   "gree"
+  ],
+  "tones": [
+   3,
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I disagree with you.",
+    "zh": "我不同意你的看法。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "不同意",
+      1
+     ],
+     [
+      "看法",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My parents often disagree about small things.",
+    "zh": "我父母经常不同意一些小事情。",
+    "g": 2,
+    "cz": [
+     [
+      "我父母",
+      1
+     ],
+     [
+      "经常",
+      2
+     ],
+     [
+      "不同意",
+      3
+     ],
+     [
+      "小事情",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The two scientists disagree about where the old bones came from long ago.",
+    "zh": "两位科学家不同意关于古老骨头很久以前来自哪里的说法。",
+    "g": 3,
+    "cz": [
+     [
+      "两位科学家",
+      2
+     ],
+     [
+      "不同意",
+      3
+     ],
+     [
+      "古老骨头",
+      7
+     ],
+     [
+      "很久以前",
+      11
+     ],
+     [
+      "来自",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disagreement",
+  "zh": "分歧",
+  "syllables": [
+   "dis",
+   "a",
+   "gree",
+   "ment"
+  ],
+  "tones": [
+   3,
+   2,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We had a disagreement.",
+    "zh": "我们有一个分歧。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "有一个",
+      1
+     ],
+     [
+      "分歧",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The small disagreement did not break their friendship.",
+    "zh": "小小的分歧没有破坏他们的友谊。",
+    "g": 2,
+    "cz": [
+     [
+      "小小的",
+      1
+     ],
+     [
+      "分歧",
+      2
+     ],
+     [
+      "没有",
+      3
+     ],
+     [
+      "破坏",
+      5
+     ],
+     [
+      "友谊",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "After a long disagreement about the rules, the teams agreed to play together.",
+    "zh": "关于规则长期分歧之后，两队同意一起比赛。",
+    "g": 3,
+    "cz": [
+     [
+      "规则",
+      6
+     ],
+     [
+      "长期",
+      2
+     ],
+     [
+      "分歧",
+      3
+     ],
+     [
+      "两队",
+      8
+     ],
+     [
+      "同意",
+      9
+     ],
+     [
+      "一起比赛",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disappear",
+  "zh": "消失",
+  "syllables": [
+   "dis",
+   "ap",
+   "pear"
+  ],
+  "tones": [
+   3,
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The star will disappear.",
+    "zh": "这颗星将会消失。",
+    "g": 1,
+    "cz": [
+     [
+      "这颗星",
+      1
+     ],
+     [
+      "将会",
+      2
+     ],
+     [
+      "消失",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The sun slowly disappears behind the tall mountain.",
+    "zh": "太阳慢慢消失在高高的山后面。",
+    "g": 2,
+    "cz": [
+     [
+      "太阳",
+      1
+     ],
+     [
+      "慢慢",
+      2
+     ],
+     [
+      "消失",
+      3
+     ],
+     [
+      "山",
+      6
+     ],
+     [
+      "后面",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "When the rain stopped, the big grey clouds slowly disappeared from the sky.",
+    "zh": "雨停后，大大的灰色云朵慢慢从空中消失了。",
+    "g": 3,
+    "cz": [
+     [
+      "雨停后",
+      3
+     ],
+     [
+      "灰色云朵",
+      7
+     ],
+     [
+      "慢慢",
+      8
+     ],
+     [
+      "从空中",
+      11
+     ],
+     [
+      "消失",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disappoint",
+  "zh": "使失望",
+  "syllables": [
+   "dis",
+   "ap",
+   "point"
+  ],
+  "tones": [
+   3,
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please do not disappoint Mom.",
+    "zh": "请别让妈妈失望。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "别",
+      1
+     ],
+     [
+      "妈妈",
+      4
+     ],
+     [
+      "失望",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "I promise the gift will not disappoint Grandma.",
+    "zh": "我保证礼物不会让奶奶失望。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "保证",
+      1
+     ],
+     [
+      "礼物",
+      2
+     ],
+     [
+      "奶奶",
+      7
+     ],
+     [
+      "失望",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The players practiced hard every day so they would not disappoint their coach.",
+    "zh": "队员们每天刻苦训练，所以他们不会让教练失望。",
+    "g": 3,
+    "cz": [
+     [
+      "队员们",
+      1
+     ],
+     [
+      "每天",
+      4
+     ],
+     [
+      "刻苦训练",
+      2
+     ],
+     [
+      "他们",
+      7
+     ],
+     [
+      "教练",
+      12
+     ],
+     [
+      "失望",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disappointment",
+  "zh": "失望",
+  "syllables": [
+   "dis",
+   "ap",
+   "point",
+   "ment"
+  ],
+  "tones": [
+   3,
+   2,
+   4,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The toy was a disappointment.",
+    "zh": "这个玩具令人失望。",
+    "g": 1,
+    "cz": [
+     [
+      "这个玩具",
+      1
+     ],
+     [
+      "令人失望",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Losing the final game was a big disappointment.",
+    "zh": "输掉决赛是一次很大的失望。",
+    "g": 2,
+    "cz": [
+     [
+      "输掉决赛",
+      3
+     ],
+     [
+      "很大的",
+      6
+     ],
+     [
+      "失望",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "To her disappointment, the famous writer could not come to school that day.",
+    "zh": "令她失望的是，那位著名作家那天没能来学校。",
+    "g": 3,
+    "cz": [
+     [
+      "令她",
+      1
+     ],
+     [
+      "失望",
+      2
+     ],
+     [
+      "著名作家",
+      5
+     ],
+     [
+      "那天",
+      12
+     ],
+     [
+      "学校",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disaster",
+  "zh": "灾难",
+  "syllables": [
+   "di",
+   "sas",
+   "ter"
+  ],
+  "tones": [
+   2,
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The flood was a disaster.",
+    "zh": "洪水是一场灾难。",
+    "g": 1,
+    "cz": [
+     [
+      "洪水",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "一场",
+      3
+     ],
+     [
+      "灾难",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The storm caused a disaster in the small village.",
+    "zh": "暴风雨给小村庄带来一场灾难。",
+    "g": 2,
+    "cz": [
+     [
+      "暴风雨",
+      1
+     ],
+     [
+      "小村庄",
+      7
+     ],
+     [
+      "带来",
+      2
+     ],
+     [
+      "灾难",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Quick help from the government saved many people after the terrible earthquake disaster.",
+    "zh": "可怕的地震灾难过后，政府的快速救援救了许多人。",
+    "g": 3,
+    "cz": [
+     [
+      "可怕的",
+      10
+     ],
+     [
+      "地震",
+      11
+     ],
+     [
+      "灾难",
+      12
+     ],
+     [
+      "政府",
+      4
+     ],
+     [
+      "救援",
+      1
+     ],
+     [
+      "许多人",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "discount",
+  "zh": "折扣",
+  "syllables": [
+   "dis",
+   "count"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The shop gives a discount.",
+    "zh": "商店给了一个折扣。",
+    "g": 1,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "给了",
+      2
+     ],
+     [
+      "一个",
+      3
+     ],
+     [
+      "折扣",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa loves buying eggs at a discount.",
+    "zh": "爷爷喜欢按折扣买鸡蛋。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "折扣",
+      6
+     ],
+     [
+      "鸡蛋",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The store gives a big discount on every pair of shoes this week.",
+    "zh": "这家店本周每双鞋都有大折扣。",
+    "g": 3,
+    "cz": [
+     [
+      "这家店",
+      1
+     ],
+     [
+      "本周",
+      11
+     ],
+     [
+      "每双鞋",
+      8
+     ],
+     [
+      "折扣",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "discourage",
+  "zh": "使泄气",
+  "syllables": [
+   "dis",
+   "cour",
+   "age"
+  ],
+  "tones": [
+   3,
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Do not discourage your friends.",
+    "zh": "不要让你的朋友泄气。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "朋友",
+      3
+     ],
+     [
+      "泄气",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Losing one game should not discourage the young team.",
+    "zh": "输一场比赛不应该让年轻的队伍泄气。",
+    "g": 2,
+    "cz": [
+     [
+      "输一场比赛",
+      2
+     ],
+     [
+      "队伍",
+      8
+     ],
+     [
+      "泄气",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Even when the science experiment failed five times, nothing could discourage the curious boy.",
+    "zh": "即使科学实验失败了五次，什么也不能使这个好奇的男孩泄气。",
+    "g": 3,
+    "cz": [
+     [
+      "即使",
+      0
+     ],
+     [
+      "科学实验",
+      3
+     ],
+     [
+      "五次",
+      6
+     ],
+     [
+      "什么",
+      8
+     ],
+     [
+      "男孩",
+      13
+     ],
+     [
+      "泄气",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "discrimination",
+  "zh": "歧视",
+  "syllables": [
+   "dis",
+   "crim",
+   "i",
+   "na",
+   "tion"
+  ],
+  "tones": [
+   3,
+   3,
+   2,
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Discrimination is not fair.",
+    "zh": "歧视是不公平的。",
+    "g": 1,
+    "cz": [
+     [
+      "歧视",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "不公平的",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher taught us about discrimination in history class.",
+    "zh": "老师在历史课上教我们关于歧视的知识。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "历史课",
+      7
+     ],
+     [
+      "教",
+      2
+     ],
+     [
+      "歧视",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The new law protects workers from discrimination because of their age.",
+    "zh": "新法律保护工人不因年龄受到歧视。",
+    "g": 3,
+    "cz": [
+     [
+      "新法律",
+      2
+     ],
+     [
+      "保护",
+      3
+     ],
+     [
+      "工人",
+      4
+     ],
+     [
+      "年龄",
+      10
+     ],
+     [
+      "歧视",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disgusting",
+  "zh": "令人恶心的",
+  "syllables": [
+   "dis",
+   "gust",
+   "ing"
+  ],
+  "tones": [
+   3,
+   4,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The smelly socks are disgusting.",
+    "zh": "臭袜子令人恶心。",
+    "g": 1,
+    "cz": [
+     [
+      "臭袜子",
+      2
+     ],
+     [
+      "令人恶心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The dirty water in the pond smells disgusting.",
+    "zh": "池塘里的脏水闻起来令人恶心。",
+    "g": 2,
+    "cz": [
+     [
+      "池塘",
+      5
+     ],
+     [
+      "脏水",
+      1
+     ],
+     [
+      "闻起来",
+      6
+     ],
+     [
+      "令人恶心",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My little brother thought the mixture of milk and orange juice tasted really disgusting.",
+    "zh": "我弟弟觉得牛奶和橙汁的混合味道真令人恶心。",
+    "g": 3,
+    "cz": [
+     [
+      "我弟弟",
+      2
+     ],
+     [
+      "牛奶",
+      7
+     ],
+     [
+      "橙汁",
+      9
+     ],
+     [
+      "味道",
+      11
+     ],
+     [
+      "令人恶心",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dislike",
+  "zh": "不喜欢",
+  "syllables": [
+   "dis",
+   "like"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Cats dislike cold water.",
+    "zh": "猫不喜欢冷水。",
+    "g": 1,
+    "cz": [
+     [
+      "猫",
+      0
+     ],
+     [
+      "不喜欢",
+      1
+     ],
+     [
+      "冷水",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Most children dislike taking medicine when they are sick.",
+    "zh": "大多数孩子生病时不喜欢吃药。",
+    "g": 2,
+    "cz": [
+     [
+      "大多数孩子",
+      1
+     ],
+     [
+      "生病时",
+      7
+     ],
+     [
+      "不喜欢",
+      2
+     ],
+     [
+      "吃药",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Although he dislikes rainy days, Grandpa still walks in the park every morning.",
+    "zh": "虽然他不喜欢下雨天，爷爷还是每天早上去公园散步。",
+    "g": 3,
+    "cz": [
+     [
+      "虽然",
+      0
+     ],
+     [
+      "他",
+      1
+     ],
+     [
+      "不喜欢",
+      2
+     ],
+     [
+      "爷爷",
+      5
+     ],
+     [
+      "每天早上",
+      11
+     ],
+     [
+      "公园",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "disobey",
+  "zh": "违抗",
+  "syllables": [
+   "dis",
+   "o",
+   "bey"
+  ],
+  "tones": [
+   3,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Do not disobey the rules.",
+    "zh": "不要违抗规则。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "违抗",
+      2
+     ],
+     [
+      "规则",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Soldiers must not disobey their leader in battle.",
+    "zh": "士兵在战斗中不能违抗长官。",
+    "g": 2,
+    "cz": [
+     [
+      "士兵",
+      0
+     ],
+     [
+      "战斗",
+      7
+     ],
+     [
+      "违抗",
+      3
+     ],
+     [
+      "长官",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The young dog disobeyed the trainer and ran straight to the big red ball.",
+    "zh": "小狗违抗了训练员，径直跑向大红球。",
+    "g": 3,
+    "cz": [
+     [
+      "小狗",
+      2
+     ],
+     [
+      "违抗了",
+      3
+     ],
+     [
+      "训练员",
+      5
+     ],
+     [
+      "大红球",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

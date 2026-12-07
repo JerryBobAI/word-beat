@@ -1,0 +1,327 @@
+[
+ {
+  "word": "overlook",
+  "zh": "俯瞰",
+  "syllables": ["o", "ver", "look"],
+  "tones": [2, 4, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "We can overlook the sea.", "zh": "我们能俯瞰大海。", "g": 1, "cz": [["我们", 0], ["俯瞰", 2], ["大海", 4]]},
+   {"t": "Our hotel room can overlook the beautiful lake.", "zh": "我们的酒店房间能俯瞰美丽的湖。", "g": 2, "cz": [["我们的酒店房间", 0], ["能", 3], ["俯瞰", 4], ["美丽的湖", 6]]},
+   {"t": "From the tall tower, we can overlook the whole city on sunny days.", "zh": "从高塔上，晴天时我们能俯瞰整座城市。", "g": 3, "cz": [["从高塔上", 3], ["晴天时", 11], ["我们能", 4], ["俯瞰", 6], ["整座城市", 7]]}
+  ]
+ },
+ {
+  "word": "overweight",
+  "zh": "超重的",
+  "syllables": ["o", "ver", "weight"],
+  "tones": [2, 4, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The fat cat is overweight.", "zh": "这只胖猫超重了。", "g": 1, "cz": [["这只胖猫", 0], ["超重了", 4]]},
+   {"t": "Doctor says my dog is a little overweight.", "zh": "医生说我的狗有点超重。", "g": 2, "cz": [["医生说", 0], ["我的狗", 2], ["有点", 6], ["超重", 7]]},
+   {"t": "Our PE teacher says kids who eat too many snacks may become overweight easily.", "zh": "我们体育老师说，吃太多零食的孩子可能变得超重。", "g": 3, "cz": [["我们体育老师", 0], ["说", 3], ["吃太多零食的", 6], ["孩子", 4], ["可能", 10], ["变得", 11], ["超重", 12]]}
+  ]
+ },
+ {
+  "word": "ownership",
+  "zh": "所有权",
+  "syllables": ["own", "er", "ship"],
+  "tones": [1, 3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Ownership of the bike is mine.", "zh": "这辆自行车的所有权是我的。", "g": 1, "cz": [["这辆自行车", 2], ["所有权", 0], ["是我的", 5]]},
+   {"t": "Mr. Li took ownership of the shop.", "zh": "李先生取得了这家店的所有权。", "g": 2, "cz": [["李先生", 0], ["取得了", 2], ["这家店", 5], ["所有权", 3]]},
+   {"t": "Grandpa gave the ownership of his old farm to my uncle last month.", "zh": "上个月，爷爷把他老农场的所有权给了叔叔。", "g": 3, "cz": [["上个月", 11], ["爷爷", 0], ["他老农场", 5], ["所有权", 3], ["给了", 1]]}
+  ]
+ },
+ {
+  "word": "ox",
+  "zh": "公牛",
+  "syllables": ["ox"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The big ox is strong.", "zh": "这头大公牛很强壮。", "g": 1, "cz": [["这头大", 0], ["公牛", 2], ["很强壮", 4]]},
+   {"t": "An old ox helps the farmer pull the cart.", "zh": "一头老公牛帮农夫拉车。", "g": 2, "cz": [["一头老", 0], ["公牛", 2], ["帮农夫", 3], ["拉车", 6]]},
+   {"t": "Long ago, many farms had an ox to help with heavy work.", "zh": "很久以前，许多农场都有一头公牛帮着干重活。", "g": 3, "cz": [["很久以前", 0], ["许多农场", 2], ["一头", 5], ["公牛", 6], ["帮着干重活", 8]]}
+  ]
+ },
+ {
+  "word": "oxygen",
+  "zh": "氧气",
+  "syllables": ["ox", "y", "gen"],
+  "tones": [2, 4, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Fish need oxygen to live.", "zh": "鱼需要氧气才能活。", "g": 1, "cz": [["鱼", 0], ["需要", 1], ["氧气", 2], ["才能活", 3]]},
+   {"t": "Trees give us fresh oxygen every day.", "zh": "树木每天给我们新鲜氧气。", "g": 2, "cz": [["树木", 0], ["每天", 5], ["给我们", 2], ["新鲜", 3], ["氧气", 4]]},
+   {"t": "Doctors gave the sick man extra oxygen so he could breathe easily.", "zh": "医生给病人吸了额外的氧气，让他呼吸更轻松。", "g": 3, "cz": [["医生", 0], ["病人", 3], ["额外", 5], ["氧气", 6], ["让他", 7], ["呼吸", 10], ["更轻松", 11]]}
+  ]
+ },
+ {
+  "word": "pace",
+  "zh": "步速",
+  "syllables": ["pace"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "He walks at a slow pace.", "zh": "他步速很慢。", "g": 1, "cz": [["他", 0], ["步速", 5], ["很慢", 4]]},
+   {"t": "Please run at a pace you can keep.", "zh": "请用你能保持的速度跑。", "g": 2, "cz": [["请", 0], ["用你能保持的", 5], ["速度", 4], ["跑", 1]]},
+   {"t": "Good runners change their pace during a long race to save energy.", "zh": "优秀的跑步者会在长跑中改变步速来节省体力。", "g": 3, "cz": [["优秀的跑步者", 0], ["长跑", 7], ["改变", 2], ["步速", 4], ["节省体力", 10]]}
+  ]
+ },
+ {
+  "word": "packet",
+  "zh": "小包",
+  "syllables": ["pack", "et"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "She opened a packet of sweets.", "zh": "她打开了一包糖。", "g": 1, "cz": [["她", 0], ["打开了", 1], ["一", 2], ["包", 3], ["糖", 5]]},
+   {"t": "Mum gave me a small packet of raisins.", "zh": "妈妈给了我一小包葡萄干。", "g": 2, "cz": [["妈妈", 0], ["给了我", 1], ["一小", 3], ["包", 5], ["葡萄干", 7]]},
+   {"t": "Each packet of seeds can grow into many beautiful flowers this spring.", "zh": "今年春天，每包种子都能长出许多美丽的花。", "g": 3, "cz": [["今年春天", 10], ["每", 0], ["包", 1], ["种子", 2], ["长出", 5], ["美丽的花", 8]]}
+  ]
+ },
+ {
+  "word": "paddle",
+  "zh": "划桨",
+  "syllables": ["pad", "dle"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "We paddle our boat slowly.", "zh": "我们慢慢地划船。", "g": 1, "cz": [["我们", 0], ["慢慢", 4], ["划船", 1]]},
+   {"t": "The ducks paddle across the quiet pond.", "zh": "鸭子们划水穿过安静的池塘。", "g": 2, "cz": [["鸭子们", 1], ["划水", 2], ["穿过", 3], ["安静的池塘", 4]]},
+   {"t": "My father taught me how to paddle a boat safely on the calm lake.", "zh": "爸爸教我如何在平静的湖上安全地划船。", "g": 3, "cz": [["爸爸", 1], ["教我", 2], ["在平静的湖", 10], ["安全地", 9], ["划船", 6]]}
+  ]
+ },
+ {
+  "word": "painful",
+  "zh": "疼痛的",
+  "syllables": ["pain", "ful"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "My tooth is very painful.", "zh": "我的牙很疼。", "g": 1, "cz": [["我的牙", 1], ["很", 3], ["疼", 4]]},
+   {"t": "The cut on my knee was painful yesterday.", "zh": "昨天我膝盖上的伤口很疼。", "g": 2, "cz": [["昨天", 7], ["我膝盖上的", 3], ["伤口", 1], ["很疼", 6]]},
+   {"t": "Walking was painful after I fell, but the doctor helped me quickly.", "zh": "我摔倒后走路很疼，但医生很快帮了我。", "g": 3, "cz": [["我摔倒后", 5], ["走路", 0], ["很疼", 2], ["但", 6], ["医生", 8], ["很快帮了我", 9]]}
+  ]
+ },
+ {
+  "word": "painter",
+  "zh": "画家",
+  "syllables": ["paint", "er"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My uncle is a painter.", "zh": "我叔叔是一名画家。", "g": 1, "cz": [["我叔叔", 1], ["一名", 3], ["画家", 4]]},
+   {"t": "The painter mixed blue and yellow paint.", "zh": "画家把蓝色和黄色颜料混合了。", "g": 2, "cz": [["画家", 1], ["把蓝色", 3], ["和黄色", 5], ["颜料", 6], ["混合了", 2]]},
+   {"t": "A famous painter came to our school to teach us how to paint well.", "zh": "一位著名画家来我们学校教我们怎样画得好。", "g": 3, "cz": [["一位著名", 1], ["画家", 2], ["来我们学校", 3], ["教", 8], ["我们", 9], ["怎样画得好", 12]]}
+  ]
+ },
+ {
+  "word": "painting",
+  "zh": "画作",
+  "syllables": ["paint", "ing"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This painting is very pretty.", "zh": "这幅画很漂亮。", "g": 1, "cz": [["这幅", 0], ["画", 1], ["很漂亮", 3]]},
+   {"t": "Grandma hung her favourite painting on the wall.", "zh": "奶奶把她最喜欢的画挂在了墙上。", "g": 2, "cz": [["奶奶", 0], ["把她最喜欢的", 2], ["画", 4], ["挂在了", 1], ["墙上", 6]]},
+   {"t": "The girl showed us a painting of her family at the art show.", "zh": "在艺术展上，女孩给我们看了一幅她家人的画。", "g": 3, "cz": [["在艺术展上", 10], ["女孩", 1], ["给我们看了", 2], ["她家人的", 7], ["画", 5]]}
+  ]
+ },
+ {
+  "word": "panic",
+  "zh": "惊慌",
+  "syllables": ["pan", "ic"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Please do not panic.", "zh": "请不要惊慌。", "g": 1, "cz": [["请", 0], ["不要", 1], ["惊慌", 3]]},
+   {"t": "Stay calm and never panic in a drill.", "zh": "演习时保持冷静，绝不惊慌。", "g": 2, "cz": [["演习时", 5], ["保持冷静", 0], ["绝不", 3], ["惊慌", 4]]},
+   {"t": "When the fire bell rang, nobody started to panic because we had practised before.", "zh": "火警铃响时，没有人惊慌，因为我们之前演练过。", "g": 3, "cz": [["火警铃响时", 2], ["没有人", 5], ["惊慌", 8], ["因为我们", 9], ["演练过", 12]]}
+  ]
+ },
+ {
+  "word": "paperwork",
+  "zh": "文书工作",
+  "syllables": ["pa", "per", "work"],
+  "tones": [3, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad does paperwork at his office.", "zh": "爸爸在办公室做文书工作。", "g": 1, "cz": [["爸爸", 0], ["在办公室", 3], ["做", 1], ["文书工作", 2]]},
+   {"t": "Buying our new house needed lots of paperwork.", "zh": "买我们的新房子需要很多文书工作。", "g": 2, "cz": [["买我们的新房子", 0], ["需要", 4], ["很多", 5], ["文书工作", 7]]},
+   {"t": "The officer helped Grandpa finish all the paperwork for his new passport quickly.", "zh": "工作人员很快帮爷爷办完了新护照的所有文书工作。", "g": 3, "cz": [["工作人员", 1], ["很快", 12], ["帮爷爷", 2], ["办完了", 4], ["新护照的", 10], ["所有", 5], ["文书工作", 7]]}
+  ]
+ },
+ {
+  "word": "paragraph",
+  "zh": "段落",
+  "syllables": ["par", "a", "graph"],
+  "tones": [3, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Please read the first paragraph.", "zh": "请读第一段。", "g": 1, "cz": [["请读", 0], ["第一", 3], ["段", 4]]},
+   {"t": "Each paragraph tells about one main idea.", "zh": "每个段落讲一个主要意思。", "g": 2, "cz": [["每个", 0], ["段落", 1], ["讲", 2], ["一个主要意思", 4]]},
+   {"t": "Our teacher asked us to write a short paragraph about a favourite animal.", "zh": "老师让我们写一段关于喜欢的动物。", "g": 3, "cz": [["老师", 1], ["让我们", 2], ["写", 5], ["一", 6], ["段", 8], ["关于喜欢的动物", 9]]}
+  ]
+ },
+ {
+  "word": "parallel",
+  "zh": "平行的",
+  "syllables": ["par", "al", "lel"],
+  "tones": [3, 1, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The two lines are parallel.", "zh": "这两条线是平行的。", "g": 1, "cz": [["这两条线", 0], ["是", 3], ["平行的", 4]]},
+   {"t": "Draw two parallel lines in your book.", "zh": "在你的本子上画两条平行线。", "g": 2, "cz": [["在你的本子上", 4], ["画", 0], ["两条", 1], ["平行线", 2]]},
+   {"t": "Train tracks stay parallel all the way so the train can run safely.", "zh": "铁轨始终保持平行，这样火车才能安全行驶。", "g": 3, "cz": [["铁轨", 0], ["始终保持", 2], ["平行", 3], ["这样", 7], ["火车", 8], ["才能安全行驶", 10]]}
+  ]
+ },
+ {
+  "word": "parcel",
+  "zh": "包裹",
+  "syllables": ["par", "cel"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandma sent us a parcel.", "zh": "奶奶给我们寄了个包裹。", "g": 1, "cz": [["奶奶", 0], ["给我们寄了", 1], ["个", 3], ["包裹", 4]]},
+   {"t": "The postman brought a heavy parcel today.", "zh": "邮递员今天送来一个很重的包裹。", "g": 2, "cz": [["邮递员", 1], ["今天送来", 2], ["很重的", 4], ["包裹", 5]]},
+   {"t": "We opened the big parcel and found warm clothes that Grandpa bought us.", "zh": "我们打开大包裹，找到了爷爷给我们买的暖和衣服。", "g": 3, "cz": [["我们", 0], ["打开", 1], ["大", 3], ["包裹", 4], ["找到了", 6], ["爷爷", 10], ["给我们买的", 9], ["暖和衣服", 7]]}
+  ]
+ },
+ {
+  "word": "paris",
+  "zh": "巴黎",
+  "syllables": ["par", "is"],
+  "tones": [3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Paris is in France.", "zh": "巴黎在法国。", "g": 1, "cz": [["巴黎", 0], ["法国", 3]]},
+   {"t": "We saw the tall tower in Paris.", "zh": "我们在巴黎看到了那座高塔。", "g": 2, "cz": [["我们", 0], ["在", 5], ["巴黎", 6], ["看到了", 1], ["那座高塔", 3]]},
+   {"t": "My dream is to visit Paris and see the famous art museum there.", "zh": "我的梦想是去巴黎参观那里著名的艺术博物馆。", "g": 3, "cz": [["我的梦想", 1], ["是去", 3], ["巴黎", 5], ["参观", 4], ["那里著名的艺术博物馆", 8]]}
+  ]
+ },
+ {
+  "word": "parking",
+  "zh": "停车场",
+  "syllables": ["park", "ing"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The parking lot is full.", "zh": "停车场满了。", "g": 1, "cz": [["停车场", 1], ["满了", 4]]},
+   {"t": "We could not find a parking space.", "zh": "我们找不到停车位。", "g": 2, "cz": [["我们", 0], ["找不到", 3], ["停车", 5], ["位", 6]]},
+   {"t": "Dad drove around for ten minutes to find cheap parking near the station.", "zh": "爸爸开车转了十分钟，想找车站附近便宜的停车位。", "g": 3, "cz": [["爸爸", 0], ["开车转了十分钟", 1], ["想找", 7], ["车站附近", 10], ["便宜", 8], ["停车位", 9]]}
+  ]
+ },
+ {
+  "word": "parrot",
+  "zh": "鹦鹉",
+  "syllables": ["par", "rot"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The green parrot can talk.", "zh": "绿色鹦鹉会说话。", "g": 1, "cz": [["绿色", 1], ["鹦鹉", 2], ["会说话", 4]]},
+   {"t": "Our parrot copies everything my brother says.", "zh": "我们的鹦鹉学我哥哥说的一切。", "g": 2, "cz": [["我们的", 0], ["鹦鹉", 1], ["学", 2], ["我哥哥", 4], ["说的一切", 6]]},
+   {"t": "The clever parrot at the zoo greeted every visitor with a loud hello.", "zh": "动物园里聪明的鹦鹉大声问每位游客好。", "g": 3, "cz": [["动物园里", 4], ["聪明的", 1], ["鹦鹉", 2], ["大声问", 6], ["每位游客", 7], ["好", 12]]}
+  ]
+ },
+ {
+  "word": "participate",
+  "zh": "参加",
+  "syllables": ["par", "tic", "i", "pate"],
+  "tones": [3, 1, 4, 2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "We all participate in sports.", "zh": "我们都参加体育运动。", "g": 1, "cz": [["我们", 0], ["都", 1], ["参加", 2], ["体育运动", 4]]},
+   {"t": "Many students participate in the school concert.", "zh": "许多学生参加学校音乐会。", "g": 2, "cz": [["许多学生", 0], ["参加", 2], ["学校音乐会", 5]]},
+   {"t": "Everyone in our class wants to participate in the reading contest next Friday afternoon.", "zh": "下周五下午，我们班每个人都想参加阅读比赛。", "g": 3, "cz": [["下周五下午", 12], ["我们班每个人", 2], ["想", 4], ["参加", 6], ["阅读比赛", 9]]}
+  ]
+ },
+ {
+  "word": "partly",
+  "zh": "部分地",
+  "syllables": ["part", "ly"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "The glass is partly full.", "zh": "杯子是部分满的。", "g": 1, "cz": [["杯子", 1], ["是", 2], ["部分满的", 3]]},
+   {"t": "The road was partly covered with wet leaves.", "zh": "路上部分覆盖着湿叶子。", "g": 2, "cz": [["路上", 1], ["部分", 3], ["覆盖着", 4], ["湿叶子", 6]]},
+   {"t": "The picnic was partly my idea, so I carried the food and drinks.", "zh": "野餐的点子有我一部分，所以我搬了食物和饮料。", "g": 3, "cz": [["野餐", 1], ["点子", 5], ["有我一部分", 3], ["所以", 6], ["搬了", 8], ["食物和饮料", 9]]}
+  ]
+ },
+ {
+  "word": "partner",
+  "zh": "搭档",
+  "syllables": ["part", "ner"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Ben is my dance partner.", "zh": "小明是我的舞伴。", "g": 1, "cz": [["小明", 0], ["是我的", 1], ["舞伴", 4]]},
+   {"t": "Please discuss the answer with your partner.", "zh": "请和你的搭档讨论答案。", "g": 2, "cz": [["请", 0], ["和你的", 4], ["搭档", 6], ["讨论", 1], ["答案", 3]]},
+   {"t": "My desk partner helped me pick up my books when they fell.", "zh": "书掉在地上时，同桌帮我捡起了我的书。", "g": 3, "cz": [["书掉在地上", 11], ["同", 1], ["桌", 2], ["帮我", 3], ["捡起了", 5], ["我的书", 8]]}
+  ]
+ },
+ {
+  "word": "passive",
+  "zh": "被动的",
+  "syllables": ["pas", "sive"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Don't be passive in class.", "zh": "上课别太被动。", "g": 1, "cz": [["上课", 4], ["别太", 1], ["被动", 2]]},
+   {"t": "A passive reader only reads the words quickly.", "zh": "被动的读者只是快速地读字。", "g": 2, "cz": [["被动的", 1], ["读者", 2], ["只是", 3], ["快速地读字", 4]]},
+   {"t": "If you stay passive in group work, your teammates will do everything for you.", "zh": "如果你在小组活动里很被动，队友就得替你做所有事。", "g": 3, "cz": [["如果你", 1], ["小组活动", 5], ["很被动", 3], ["队友", 8], ["替你做所有事", 10]]}
+  ]
+ },
+ {
+  "word": "patent",
+  "zh": "专利",
+  "syllables": ["pa", "tent"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The inventor got a patent.", "zh": "发明家获得了专利。", "g": 1, "cz": [["发明家", 1], ["获得了", 2], ["专利", 4]]},
+   {"t": "His new invention received a patent last month.", "zh": "他的新发明上个月获得了专利。", "g": 2, "cz": [["他的新发明", 0], ["上个月", 6], ["获得了", 3], ["专利", 5]]},
+   {"t": "An inventor applies for a patent so nobody can copy the new machine.", "zh": "发明家申请专利，这样没人能抄袭新机器。", "g": 3, "cz": [["发明家", 1], ["申请", 2], ["专利", 5], ["这样", 6], ["没人", 7], ["能抄袭", 9], ["新机器", 11]]}
+  ]
+ },
+ {
+  "word": "pause",
+  "zh": "暂停",
+  "syllables": ["pause"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Let us pause the video.", "zh": "我们暂停视频吧。", "g": 1, "cz": [["我们", 1], ["暂停", 2], ["视频", 4]]},
+   {"t": "Press this button to pause the game.", "zh": "按这个按钮暂停游戏。", "g": 2, "cz": [["按这个按钮", 0], ["暂停", 4], ["游戏", 6]]},
+   {"t": "The music paused for a short moment before the singer began her sweet song.", "zh": "音乐短暂停顿了一会儿，然后歌手开始唱她动听的歌。", "g": 3, "cz": [["音乐", 1], ["短暂停顿", 2], ["然后", 7], ["歌手", 9], ["开始唱", 10], ["她动听的歌", 11]]}
+  ]
+ }
+]

@@ -1,0 +1,2367 @@
+[
+ {
+  "word": "liberty",
+  "zh": "自由",
+  "syllables": [
+   "lib",
+   "er",
+   "ty"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "They fought for liberty.",
+    "zh": "他们为自由而战。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "为",
+      2
+     ],
+     [
+      "自由",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The people won their liberty after many years.",
+    "zh": "许多年后，人民赢得了自由。",
+    "g": 2,
+    "cz": [
+     [
+      "许多年后",
+      5
+     ],
+     [
+      "人民",
+      0
+     ],
+     [
+      "赢得",
+      2
+     ],
+     [
+      "自由",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, the people of this land fought hard to win their liberty.",
+    "zh": "很久以前，这片土地上的人民为赢得自由而奋力斗争。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "这片土地上",
+      2
+     ],
+     [
+      "人民",
+      3
+     ],
+     [
+      "赢得",
+      10
+     ],
+     [
+      "自由",
+      11
+     ],
+     [
+      "奋力斗争",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "librarian",
+  "zh": "图书管理员",
+  "syllables": [
+   "li",
+   "brar",
+   "i",
+   "an"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The librarian helps us.",
+    "zh": "图书管理员帮助我们。",
+    "g": 1,
+    "cz": [
+     [
+      "图书管理员",
+      0
+     ],
+     [
+      "帮助",
+      1
+     ],
+     [
+      "我们",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My aunt is a librarian at our school.",
+    "zh": "我姑姑是我们学校的图书管理员。",
+    "g": 2,
+    "cz": [
+     [
+      "我姑姑",
+      0
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "我们学校的",
+      6
+     ],
+     [
+      "图书管理员",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The kind librarian showed me where to find books about space travel.",
+    "zh": "和蔼的图书管理员告诉我在哪里能找到关于太空旅行的书。",
+    "g": 3,
+    "cz": [
+     [
+      "和蔼的",
+      1
+     ],
+     [
+      "图书管理员",
+      2
+     ],
+     [
+      "告诉我",
+      3
+     ],
+     [
+      "在哪里",
+      5
+     ],
+     [
+      "找到",
+      7
+     ],
+     [
+      "关于",
+      9
+     ],
+     [
+      "太空旅行",
+      10
+     ],
+     [
+      "书",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lid",
+  "zh": "盖子",
+  "syllables": [
+   "lid"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Please close the lid.",
+    "zh": "请盖上盖子。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "盖上",
+      1
+     ],
+     [
+      "盖子",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The lid of the jar is very tight.",
+    "zh": "罐子的盖子很紧。",
+    "g": 2,
+    "cz": [
+     [
+      "罐子的",
+      4
+     ],
+     [
+      "盖子",
+      1
+     ],
+     [
+      "很紧",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Open the lid carefully because the soup inside is still very hot.",
+    "zh": "小心地打开盖子，因为里面的汤还很烫。",
+    "g": 3,
+    "cz": [
+     [
+      "小心地",
+      3
+     ],
+     [
+      "打开",
+      0
+     ],
+     [
+      "盖子",
+      2
+     ],
+     [
+      "因为",
+      4
+     ],
+     [
+      "里面的",
+      7
+     ],
+     [
+      "汤",
+      6
+     ],
+     [
+      "还很烫",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lifetime",
+  "zh": "一生",
+  "syllables": [
+   "life",
+   "time"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A lifetime is long.",
+    "zh": "一生很漫长。",
+    "g": 1,
+    "cz": [
+     [
+      "一生",
+      1
+     ],
+     [
+      "很漫长",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa spent his lifetime in this small town.",
+    "zh": "爷爷一生都住在这个小镇上。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "一生",
+      3
+     ],
+     [
+      "住在",
+      1
+     ],
+     [
+      "这个小镇上",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My grandma spent her whole lifetime teaching children in a small mountain village.",
+    "zh": "我奶奶把她的一生都奉献给了山村里的孩子们。",
+    "g": 3,
+    "cz": [
+     [
+      "我奶奶",
+      1
+     ],
+     [
+      "把她的",
+      4
+     ],
+     [
+      "一生",
+      5
+     ],
+     [
+      "都奉献给了",
+      2
+     ],
+     [
+      "山村里的",
+      11
+     ],
+     [
+      "孩子们",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lightning",
+  "zh": "闪电",
+  "syllables": [
+   "light",
+   "ning"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Lightning lit the sky.",
+    "zh": "闪电照亮了天空。",
+    "g": 1,
+    "cz": [
+     [
+      "闪电",
+      0
+     ],
+     [
+      "照亮",
+      1
+     ],
+     [
+      "天空",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We saw lightning during the storm last night.",
+    "zh": "昨晚暴风雨时我们看到了闪电。",
+    "g": 2,
+    "cz": [
+     [
+      "昨晚",
+      7
+     ],
+     [
+      "暴风雨",
+      5
+     ],
+     [
+      "时",
+      3
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "看到",
+      1
+     ],
+     [
+      "闪电",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The bright lightning flashed across the dark sky just before the loud thunder came.",
+    "zh": "响亮的雷声传来之前，明亮的闪电划过了黑暗的天空。",
+    "g": 3,
+    "cz": [
+     [
+      "响亮的",
+      11
+     ],
+     [
+      "雷声",
+      12
+     ],
+     [
+      "传来之前",
+      13
+     ],
+     [
+      "明亮的",
+      1
+     ],
+     [
+      "闪电",
+      2
+     ],
+     [
+      "划过",
+      3
+     ],
+     [
+      "黑暗的",
+      6
+     ],
+     [
+      "天空",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "likely",
+  "zh": "可能的",
+  "syllables": [
+   "like",
+   "ly"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Rain is likely today.",
+    "zh": "今天可能下雨。",
+    "g": 1,
+    "cz": [
+     [
+      "今天",
+      3
+     ],
+     [
+      "可能",
+      2
+     ],
+     [
+      "下雨",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "It is likely that he will come soon.",
+    "zh": "他很可能很快就来。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      4
+     ],
+     [
+      "很可能",
+      2
+     ],
+     [
+      "很快就来",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Take an umbrella with you because it is likely to rain this afternoon.",
+    "zh": "带上伞吧，因为今天下午很可能下雨。",
+    "g": 3,
+    "cz": [
+     [
+      "带上",
+      0
+     ],
+     [
+      "伞",
+      1
+     ],
+     [
+      "因为",
+      5
+     ],
+     [
+      "今天下午",
+      11
+     ],
+     [
+      "很可能",
+      8
+     ],
+     [
+      "下雨",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lip",
+  "zh": "嘴唇",
+  "syllables": [
+   "lip"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My lip is dry.",
+    "zh": "我的嘴唇很干。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "嘴唇",
+      1
+     ],
+     [
+      "很干",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The baby has milk on her lip.",
+    "zh": "婴儿的嘴唇上有牛奶。",
+    "g": 2,
+    "cz": [
+     [
+      "婴儿的",
+      1
+     ],
+     [
+      "嘴唇",
+      6
+     ],
+     [
+      "上有",
+      4
+     ],
+     [
+      "牛奶",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She smiled happily, but the small cut on her lip still hurt a lot.",
+    "zh": "她笑得很开心，但嘴唇上的小伤口还是有点疼。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "笑得很开心",
+      1
+     ],
+     [
+      "但",
+      3
+     ],
+     [
+      "嘴唇上的",
+      9
+     ],
+     [
+      "小伤口",
+      6
+     ],
+     [
+      "还是",
+      10
+     ],
+     [
+      "有点疼",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "literary",
+  "zh": "文学的",
+  "syllables": [
+   "lit",
+   "er",
+   "ar",
+   "y"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He reads literary books.",
+    "zh": "他读文学书籍。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "读",
+      1
+     ],
+     [
+      "文学",
+      2
+     ],
+     [
+      "书籍",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She won a prize for her literary work.",
+    "zh": "她因文学作品获奖。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "因",
+      4
+     ],
+     [
+      "文学作品",
+      6
+     ],
+     [
+      "获奖",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "My uncle studies literary works from many different countries at the big university.",
+    "zh": "我叔叔在大学里研究来自许多不同国家的文学作品。",
+    "g": 3,
+    "cz": [
+     [
+      "我叔叔",
+      1
+     ],
+     [
+      "在大学里",
+      10
+     ],
+     [
+      "研究",
+      2
+     ],
+     [
+      "来自",
+      5
+     ],
+     [
+      "许多不同国家",
+      7
+     ],
+     [
+      "文学作品",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "literature",
+  "zh": "文学",
+  "syllables": [
+   "lit",
+   "er",
+   "a",
+   "ture"
+  ],
+  "tones": [
+   2,
+   1,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I love reading literature.",
+    "zh": "我喜欢读文学作品。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "读",
+      2
+     ],
+     [
+      "文学作品",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher uses stories to teach literature.",
+    "zh": "我们的老师用故事来教文学。",
+    "g": 2,
+    "cz": [
+     [
+      "我们的老师",
+      1
+     ],
+     [
+      "用",
+      2
+     ],
+     [
+      "故事",
+      3
+     ],
+     [
+      "教",
+      5
+     ],
+     [
+      "文学",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Chinese literature has thousands of wonderful stories about heroes and clever children.",
+    "zh": "中国文学里有成千上万关于英雄和聪明孩子的精彩故事。",
+    "g": 3,
+    "cz": [
+     [
+      "中国",
+      0
+     ],
+     [
+      "文学",
+      1
+     ],
+     [
+      "成千上万",
+      3
+     ],
+     [
+      "关于",
+      7
+     ],
+     [
+      "英雄",
+      8
+     ],
+     [
+      "聪明",
+      10
+     ],
+     [
+      "孩子",
+      11
+     ],
+     [
+      "精彩故事",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "litre",
+  "zh": "升",
+  "syllables": [
+   "litre"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Add one litre of water.",
+    "zh": "加一升水。",
+    "g": 1,
+    "cz": [
+     [
+      "加",
+      0
+     ],
+     [
+      "一升",
+      2
+     ],
+     [
+      "水",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This bottle holds exactly one litre of juice.",
+    "zh": "这个瓶子正好装一升果汁。",
+    "g": 2,
+    "cz": [
+     [
+      "这个瓶子",
+      1
+     ],
+     [
+      "正好装",
+      2
+     ],
+     [
+      "一升",
+      5
+     ],
+     [
+      "果汁",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The recipe needs half a litre of milk mixed with two eggs.",
+    "zh": "菜谱需要半升牛奶，再混合两个鸡蛋。",
+    "g": 3,
+    "cz": [
+     [
+      "菜谱",
+      1
+     ],
+     [
+      "需要",
+      2
+     ],
+     [
+      "半升",
+      5
+     ],
+     [
+      "牛奶",
+      7
+     ],
+     [
+      "混合",
+      9
+     ],
+     [
+      "两个鸡蛋",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "living",
+  "zh": "活着的",
+  "syllables": [
+   "liv",
+   "ing"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Living things need water.",
+    "zh": "生物需要水。",
+    "g": 1,
+    "cz": [
+     [
+      "生物",
+      0
+     ],
+     [
+      "需要",
+      2
+     ],
+     [
+      "水",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Plants are living things that need sunlight.",
+    "zh": "植物是需要阳光的生物。",
+    "g": 2,
+    "cz": [
+     [
+      "植物",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "需要",
+      5
+     ],
+     [
+      "阳光",
+      6
+     ],
+     [
+      "生物",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Scientists study living creatures in the deep sea where no sunlight can reach.",
+    "zh": "科学家研究阳光无法到达的深海中活着的生物。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "研究",
+      1
+     ],
+     [
+      "阳光",
+      10
+     ],
+     [
+      "无法",
+      9
+     ],
+     [
+      "到达",
+      12
+     ],
+     [
+      "深海中",
+      7
+     ],
+     [
+      "活着的",
+      2
+     ],
+     [
+      "生物",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "loaf",
+  "zh": "一条面包",
+  "syllables": [
+   "loaf"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad bought a loaf.",
+    "zh": "爸爸买了一条面包。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "买了",
+      1
+     ],
+     [
+      "一条面包",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom sliced the fresh loaf for breakfast.",
+    "zh": "妈妈把新鲜的一条面包切成片当早餐。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "把新鲜的",
+      3
+     ],
+     [
+      "一条面包",
+      4
+     ],
+     [
+      "切成片",
+      1
+     ],
+     [
+      "当早餐",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The baker put the big loaf of bread into the hot oven to bake.",
+    "zh": "面包师把那条大面包放进热烤箱里烤。",
+    "g": 3,
+    "cz": [
+     [
+      "面包师",
+      1
+     ],
+     [
+      "把那条大面包",
+      5
+     ],
+     [
+      "放进",
+      8
+     ],
+     [
+      "热烤箱里",
+      10
+     ],
+     [
+      "烤",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "locust",
+  "zh": "蝗虫",
+  "syllables": [
+   "lo",
+   "cust"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A locust eats leaves.",
+    "zh": "蝗虫吃叶子。",
+    "g": 1,
+    "cz": [
+     [
+      "蝗虫",
+      1
+     ],
+     [
+      "吃",
+      2
+     ],
+     [
+      "叶子",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The green locust jumped onto the big leaf.",
+    "zh": "绿色的蝗虫跳到了大叶子上。",
+    "g": 2,
+    "cz": [
+     [
+      "绿色的",
+      1
+     ],
+     [
+      "蝗虫",
+      2
+     ],
+     [
+      "跳到了",
+      3
+     ],
+     [
+      "大叶子上",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "A hungry locust flew over the golden field and landed on a rice plant.",
+    "zh": "一只饥饿的蝗虫飞过金色的田野，落在稻子上。",
+    "g": 3,
+    "cz": [
+     [
+      "一只饥饿的",
+      1
+     ],
+     [
+      "蝗虫",
+      2
+     ],
+     [
+      "飞过",
+      3
+     ],
+     [
+      "金色的田野",
+      7
+     ],
+     [
+      "落在稻子上",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lorry",
+  "zh": "卡车",
+  "syllables": [
+   "lor",
+   "ry"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The big lorry stopped.",
+    "zh": "大卡车停下来了。",
+    "g": 1,
+    "cz": [
+     [
+      "大",
+      1
+     ],
+     [
+      "卡车",
+      2
+     ],
+     [
+      "停下来了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A heavy lorry carried sand to our school.",
+    "zh": "一辆重型卡车把沙子运到我们学校。",
+    "g": 2,
+    "cz": [
+     [
+      "一辆",
+      0
+     ],
+     [
+      "重型卡车",
+      2
+     ],
+     [
+      "把沙子",
+      4
+     ],
+     [
+      "运到",
+      3
+     ],
+     [
+      "我们学校",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The driver drove the noisy lorry slowly up the long hill behind our village.",
+    "zh": "司机开着吵闹的卡车慢慢爬上我们村后那座长长的山坡。",
+    "g": 3,
+    "cz": [
+     [
+      "司机",
+      1
+     ],
+     [
+      "开着",
+      2
+     ],
+     [
+      "吵闹的",
+      4
+     ],
+     [
+      "卡车",
+      5
+     ],
+     [
+      "慢慢",
+      6
+     ],
+     [
+      "爬上",
+      7
+     ],
+     [
+      "我们村后",
+      12
+     ],
+     [
+      "长长的山坡",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "loss",
+  "zh": "损失",
+  "syllables": [
+   "loss"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The loss made her sad.",
+    "zh": "损失让她很难过。",
+    "g": 1,
+    "cz": [
+     [
+      "损失",
+      1
+     ],
+     [
+      "让她",
+      3
+     ],
+     [
+      "很难过",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "They felt sad about the loss of the game.",
+    "zh": "他们为比赛的失利感到难过。",
+    "g": 2,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "为",
+      3
+     ],
+     [
+      "比赛的",
+      8
+     ],
+     [
+      "失利",
+      5
+     ],
+     [
+      "感到难过",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The farmers counted their great loss after the storm knocked down the apple trees.",
+    "zh": "暴风雨刮倒了苹果树后，农民们计算着巨大的损失。",
+    "g": 3,
+    "cz": [
+     [
+      "暴风雨",
+      8
+     ],
+     [
+      "刮倒了",
+      9
+     ],
+     [
+      "苹果树",
+      13
+     ],
+     [
+      "后",
+      6
+     ],
+     [
+      "农民们",
+      1
+     ],
+     [
+      "计算着",
+      2
+     ],
+     [
+      "巨大的",
+      4
+     ],
+     [
+      "损失",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "loudly",
+  "zh": "大声地",
+  "syllables": [
+   "loud",
+   "ly"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The dog barks loudly.",
+    "zh": "狗大声地叫。",
+    "g": 1,
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "大声地",
+      3
+     ],
+     [
+      "叫",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The children laughed loudly at the funny clown.",
+    "zh": "孩子们对着滑稽的小丑大声地笑。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "对着",
+      4
+     ],
+     [
+      "滑稽的",
+      6
+     ],
+     [
+      "小丑",
+      7
+     ],
+     [
+      "大声地",
+      3
+     ],
+     [
+      "笑",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa snores so loudly that the whole family can hear him in every room.",
+    "zh": "爷爷的呼噜声太大，全家每个房间都能听到。",
+    "g": 3,
+    "cz": [
+     [
+      "呼噜声太大",
+      3
+     ],
+     [
+      "全家",
+      7
+     ],
+     [
+      "每个房间",
+      12
+     ],
+     [
+      "都能听到",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "loudspeaker",
+  "zh": "扬声器",
+  "syllables": [
+   "loud",
+   "speak",
+   "er"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The loudspeaker is loud.",
+    "zh": "扬声器很响。",
+    "g": 1,
+    "cz": [
+     [
+      "扬声器",
+      1
+     ],
+     [
+      "很响",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our voices came out of the loudspeaker.",
+    "zh": "我们的声音从扬声器里传出来。",
+    "g": 2,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "声音",
+      1
+     ],
+     [
+      "从",
+      5
+     ],
+     [
+      "扬声器里",
+      6
+     ],
+     [
+      "传出来",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The teacher told jokes into the loudspeaker, and every child on the playground laughed.",
+    "zh": "老师对着扬声器讲笑话，操场上每个孩子都笑了。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "对着",
+      4
+     ],
+     [
+      "扬声器",
+      6
+     ],
+     [
+      "讲笑话",
+      3
+     ],
+     [
+      "操场上",
+      12
+     ],
+     [
+      "每个孩子",
+      9
+     ],
+     [
+      "都笑了",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lounge",
+  "zh": "休息室",
+  "syllables": [
+   "lounge"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We waited in the lounge.",
+    "zh": "我们在休息室等候。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "在",
+      2
+     ],
+     [
+      "休息室",
+      4
+     ],
+     [
+      "等候",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Dad reads his newspaper on the soft lounge sofa.",
+    "zh": "爸爸在休息室的软沙发上读报。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "在",
+      4
+     ],
+     [
+      "休息室的",
+      7
+     ],
+     [
+      "软沙发",
+      8
+     ],
+     [
+      "读报",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The hotel lounge has soft chairs where tired guests can sit and drink tea.",
+    "zh": "酒店休息室里有柔软的椅子，疲惫的客人可以坐着喝茶。",
+    "g": 3,
+    "cz": [
+     [
+      "酒店",
+      1
+     ],
+     [
+      "休息室",
+      2
+     ],
+     [
+      "有",
+      3
+     ],
+     [
+      "柔软的椅子",
+      5
+     ],
+     [
+      "疲惫的客人",
+      9
+     ],
+     [
+      "可以",
+      10
+     ],
+     [
+      "坐着喝茶",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "luggage",
+  "zh": "行李",
+  "syllables": [
+   "lug",
+   "gage"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Please carry my luggage.",
+    "zh": "请拿一下我的行李。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "拿一下",
+      1
+     ],
+     [
+      "我的",
+      2
+     ],
+     [
+      "行李",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "They put all the luggage in the taxi.",
+    "zh": "他们把所有行李放进出租车里。",
+    "g": 2,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "把所有行李",
+      4
+     ],
+     [
+      "放进",
+      5
+     ],
+     [
+      "出租车里",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "At the airport, Dad pulled our heavy luggage slowly to the check-in desk.",
+    "zh": "在机场，爸爸拉着我们沉重的行李慢慢走向值机柜台。",
+    "g": 3,
+    "cz": [
+     [
+      "在机场",
+      2
+     ],
+     [
+      "爸爸",
+      3
+     ],
+     [
+      "拉着",
+      4
+     ],
+     [
+      "我们",
+      5
+     ],
+     [
+      "沉重的",
+      6
+     ],
+     [
+      "行李",
+      7
+     ],
+     [
+      "慢慢走向值机柜台",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "maid",
+  "zh": "女仆",
+  "syllables": [
+   "maid"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The kind maid smiled.",
+    "zh": "和善的女仆笑了。",
+    "g": 1,
+    "cz": [
+     [
+      "和善的",
+      1
+     ],
+     [
+      "女仆",
+      2
+     ],
+     [
+      "笑了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The maid cleaned every room in the big house.",
+    "zh": "女仆打扫了大房子里的每个房间。",
+    "g": 2,
+    "cz": [
+     [
+      "女仆",
+      1
+     ],
+     [
+      "打扫了",
+      2
+     ],
+     [
+      "大房子里",
+      7
+     ],
+     [
+      "每个房间",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the story, a brave maid helped the little prince find his way home.",
+    "zh": "在故事里，一位勇敢的女仆帮助小王子找到了回家的路。",
+    "g": 3,
+    "cz": [
+     [
+      "在故事里",
+      2
+     ],
+     [
+      "一位勇敢的",
+      5
+     ],
+     [
+      "女仆",
+      6
+     ],
+     [
+      "帮助",
+      7
+     ],
+     [
+      "小王子",
+      10
+     ],
+     [
+      "找到了回家的路",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mailbox",
+  "zh": "信箱",
+  "syllables": [
+   "mail",
+   "box"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The mailbox is full.",
+    "zh": "信箱满了。",
+    "g": 1,
+    "cz": [
+     [
+      "信箱",
+      1
+     ],
+     [
+      "满了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma checks her mailbox every morning for letters.",
+    "zh": "奶奶每天早上查看信箱里有没有信。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "每天早上",
+      5
+     ],
+     [
+      "查看",
+      1
+     ],
+     [
+      "信箱",
+      3
+     ],
+     [
+      "里有没有信",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Ben painted his little mailbox bright red so his friends could find it easily.",
+    "zh": "本把他的小信箱漆成鲜红色，好让朋友们容易找到。",
+    "g": 3,
+    "cz": [
+     [
+      "本",
+      0
+     ],
+     [
+      "把他的",
+      2
+     ],
+     [
+      "小信箱",
+      4
+     ],
+     [
+      "漆成",
+      1
+     ],
+     [
+      "鲜红色",
+      6
+     ],
+     [
+      "好让",
+      7
+     ],
+     [
+      "朋友们",
+      9
+     ],
+     [
+      "容易找到",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mainland",
+  "zh": "大陆",
+  "syllables": [
+   "main",
+   "land"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We flew to the mainland.",
+    "zh": "我们飞去了大陆。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "飞去了",
+      1
+     ],
+     [
+      "大陆",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The ferry goes from the island to the mainland.",
+    "zh": "渡船从海岛开往大陆。",
+    "g": 2,
+    "cz": [
+     [
+      "渡船",
+      1
+     ],
+     [
+      "从",
+      3
+     ],
+     [
+      "海岛",
+      5
+     ],
+     [
+      "开往",
+      6
+     ],
+     [
+      "大陆",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The family moved to the mainland last year but still misses their island home.",
+    "zh": "这家人去年搬去了大陆，但仍想念他们的海岛家园。",
+    "g": 3,
+    "cz": [
+     [
+      "这家人",
+      1
+     ],
+     [
+      "去年",
+      6
+     ],
+     [
+      "搬去了",
+      2
+     ],
+     [
+      "大陆",
+      5
+     ],
+     [
+      "但仍想念",
+      10
+     ],
+     [
+      "他们的",
+      12
+     ],
+     [
+      "海岛家园",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "major",
+  "zh": "主要的",
+  "syllables": [
+   "ma",
+   "jor"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is a major road.",
+    "zh": "这是一条主要道路。",
+    "g": 1,
+    "cz": [
+     [
+      "这是一条",
+      0
+     ],
+     [
+      "主要",
+      3
+     ],
+     [
+      "道路",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Playing safely is a major rule at our school.",
+    "zh": "安全玩耍是我们学校的主要规则。",
+    "g": 2,
+    "cz": [
+     [
+      "安全玩耍",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "我们学校的",
+      7
+     ],
+     [
+      "主要规则",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Air pollution is a major problem in big cities, so more people ride bikes.",
+    "zh": "空气污染是大城市的一个主要问题，所以更多人骑自行车。",
+    "g": 3,
+    "cz": [
+     [
+      "空气污染",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "大城市",
+      8
+     ],
+     [
+      "的",
+      6
+     ],
+     [
+      "一个",
+      3
+     ],
+     [
+      "主要问题",
+      4
+     ],
+     [
+      "所以",
+      9
+     ],
+     [
+      "更多人",
+      10
+     ],
+     [
+      "骑自行车",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "majority",
+  "zh": "大多数",
+  "syllables": [
+   "ma",
+   "jor",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The majority chose red.",
+    "zh": "大多数人选了红色。",
+    "g": 1,
+    "cz": [
+     [
+      "大多数",
+      1
+     ],
+     [
+      "人",
+      2
+     ],
+     [
+      "选了",
+      2
+     ],
+     [
+      "红色",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The majority of our class likes playing football.",
+    "zh": "我们班大多数人喜欢踢足球。",
+    "g": 2,
+    "cz": [
+     [
+      "我们班",
+      4
+     ],
+     [
+      "大多数人",
+      1
+     ],
+     [
+      "喜欢",
+      6
+     ],
+     [
+      "踢足球",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In the class vote, the majority picked the girl with the best ideas.",
+    "zh": "在班级投票中，大多数人选了那个主意最好的女孩。",
+    "g": 3,
+    "cz": [
+     [
+      "在班级投票中",
+      3
+     ],
+     [
+      "大多数人",
+      5
+     ],
+     [
+      "选了",
+      6
+     ],
+     [
+      "那个",
+      8
+     ],
+     [
+      "主意",
+      10
+     ],
+     [
+      "最好的",
+      12
+     ],
+     [
+      "女孩",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "male",
+  "zh": "雄的；男性的",
+  "syllables": [
+   "male"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "A male peacock has pretty feathers.",
+    "zh": "雄性孔雀羽毛漂亮。",
+    "g": 1,
+    "cz": [
+     [
+      "雄性",
+      1
+     ],
+     [
+      "孔雀",
+      2
+     ],
+     [
+      "羽毛",
+      4
+     ],
+     [
+      "漂亮",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The farm keeps two male horses for heavy work.",
+    "zh": "农场养了两匹雄马干重活。",
+    "g": 2,
+    "cz": [
+     [
+      "农场",
+      1
+     ],
+     [
+      "养了",
+      2
+     ],
+     [
+      "两匹",
+      3
+     ],
+     [
+      "雄马",
+      4
+     ],
+     [
+      "干重活",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The male bird sings loudly in the morning to wake the other birds.",
+    "zh": "雄鸟早上大声鸣叫，唤醒其他鸟儿。",
+    "g": 3,
+    "cz": [
+     [
+      "雄鸟",
+      1
+     ],
+     [
+      "早上",
+      7
+     ],
+     [
+      "大声鸣叫",
+      4
+     ],
+     [
+      "唤醒",
+      9
+     ],
+     [
+      "其他鸟儿",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,1857 @@
+[
+ {
+  "word": "seize",
+  "zh": "抓住",
+  "syllables": [
+   "seize"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Seize the ball quickly!",
+    "zh": "快点抓住球！",
+    "g": 1,
+    "cz": [
+     [
+      "快点",
+      3
+     ],
+     [
+      "抓住",
+      0
+     ],
+     [
+      "球",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The cat tried to seize the little mouse.",
+    "zh": "猫试图抓住那只小老鼠。",
+    "g": 2,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "试图",
+      2
+     ],
+     [
+      "抓住",
+      4
+     ],
+     [
+      "小老鼠",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The police will seize the thief before he runs out of the shop.",
+    "zh": "警察会在小偷跑出商店之前抓住他。",
+    "g": 3,
+    "cz": [
+     [
+      "警察",
+      0
+     ],
+     [
+      "小偷",
+      5
+     ],
+     [
+      "抓住",
+      3
+     ],
+     [
+      "他",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "select",
+  "zh": "选择",
+  "syllables": [
+   "se",
+   "lect"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Select your favorite book, please.",
+    "zh": "请挑选你最喜欢的书。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      4
+     ],
+     [
+      "挑选",
+      0
+     ],
+     [
+      "书",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom asked me to select a gift for Grandma.",
+    "zh": "妈妈让我给奶奶挑选一份礼物。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "挑选",
+      4
+     ],
+     [
+      "礼物",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "You can select two stickers from the box and share one with your friend.",
+    "zh": "你可以从盒子里选两张贴纸，和你朋友分享一张。",
+    "g": 3,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "从盒子里",
+      5
+     ],
+     [
+      "选",
+      2
+     ],
+     [
+      "贴纸",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "self",
+  "zh": "自我；自己",
+  "syllables": [
+   "self"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her true self is kind.",
+    "zh": "她真实的自我很善良。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "自我",
+      2
+     ],
+     [
+      "善良",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He showed his best self at the school show.",
+    "zh": "他在学校表演中展现了最好的自我。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "在学校表演中",
+      5
+     ],
+     [
+      "展现了",
+      1
+     ],
+     [
+      "最好的自我",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Being honest helps you show your true self to your friends.",
+    "zh": "诚实能帮你向朋友展现真实的自我。",
+    "g": 3,
+    "cz": [
+     [
+      "诚实",
+      0
+     ],
+     [
+      "帮你",
+      2
+     ],
+     [
+      "展现",
+      4
+     ],
+     [
+      "真实的自我",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "selfish",
+  "zh": "自私的",
+  "syllables": [
+   "self",
+   "ish"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Don't be selfish, share the cake.",
+    "zh": "别自私，把蛋糕分给大家。",
+    "g": 1,
+    "cz": [
+     [
+      "别自私",
+      2
+     ],
+     [
+      "蛋糕",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A selfish person never shares toys with his friends.",
+    "zh": "自私的人从不和朋友分享玩具。",
+    "g": 2,
+    "cz": [
+     [
+      "自私",
+      1
+     ],
+     [
+      "人",
+      2
+     ],
+     [
+      "分享",
+      4
+     ],
+     [
+      "玩具",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "It is selfish to keep all the candy and give your sister none.",
+    "zh": "把糖果全留给自己，一点也不给妹妹，是自私的。",
+    "g": 3,
+    "cz": [
+     [
+      "糖果",
+      7
+     ],
+     [
+      "妹妹",
+      10
+     ],
+     [
+      "自私",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "semicircle",
+  "zh": "半圆",
+  "syllables": [
+   "sem",
+   "i",
+   "cir",
+   "cle"
+  ],
+  "tones": [
+   4,
+   2,
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Draw a big semicircle.",
+    "zh": "画一个大半圆。",
+    "g": 1,
+    "cz": [
+     [
+      "画",
+      0
+     ],
+     [
+      "大",
+      2
+     ],
+     [
+      "半圆",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The top window looks like a semicircle.",
+    "zh": "顶上的窗户看起来像个半圆。",
+    "g": 2,
+    "cz": [
+     [
+      "顶上的窗户",
+      2
+     ],
+     [
+      "看起来像",
+      3
+     ],
+     [
+      "半圆",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to fold the paper and cut out a perfect semicircle.",
+    "zh": "老师让我们把纸对折，剪出一个完美的半圆。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "让我们",
+      2
+     ],
+     [
+      "剪出",
+      9
+     ],
+     [
+      "半圆",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "senior",
+  "zh": "年长的",
+  "syllables": [
+   "sen",
+   "ior"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She is a senior student.",
+    "zh": "她是一名高年级学生。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "高年级学生",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Senior students help young kids cross the road.",
+    "zh": "高年级学生帮助小孩子过马路。",
+    "g": 2,
+    "cz": [
+     [
+      "高年级学生",
+      0
+     ],
+     [
+      "帮助",
+      2
+     ],
+     [
+      "过马路",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The senior team will play against our team in the final game this Saturday.",
+    "zh": "本周六的决赛中，年长组球队将和我们队比赛。",
+    "g": 3,
+    "cz": [
+     [
+      "本周六",
+      12
+     ],
+     [
+      "决赛",
+      10
+     ],
+     [
+      "年长组球队",
+      1
+     ],
+     [
+      "我们队",
+      6
+     ],
+     [
+      "比赛",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sensitive",
+  "zh": "敏感的",
+  "syllables": [
+   "sen",
+   "si",
+   "tive"
+  ],
+  "tones": [
+   4,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My skin is very sensitive.",
+    "zh": "我的皮肤很敏感。",
+    "g": 1,
+    "cz": [
+     [
+      "皮肤",
+      1
+     ],
+     [
+      "敏感",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The dog's sensitive nose finds food very fast.",
+    "zh": "狗的鼻子很敏感，能很快找到食物。",
+    "g": 2,
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "鼻子",
+      3
+     ],
+     [
+      "敏感",
+      2
+     ],
+     [
+      "找到食物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma's eyes are sensitive to bright light, so we close the curtains at noon.",
+    "zh": "奶奶的眼睛对强光敏感，所以中午我们拉上窗帘。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "眼睛",
+      1
+     ],
+     [
+      "敏感",
+      3
+     ],
+     [
+      "窗帘",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "separately",
+  "zh": "分别地",
+  "syllables": [
+   "sep",
+   "a",
+   "rate",
+   "ly"
+  ],
+  "tones": [
+   3,
+   1,
+   4,
+   2
+  ],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Pack the toys separately, please.",
+    "zh": "请把这些玩具分开装。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      4
+     ],
+     [
+      "玩具",
+      2
+     ],
+     [
+      "分开装",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We put the red beads and blue beads separately.",
+    "zh": "我们把红珠子和蓝珠子分开放。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "红珠子",
+      4
+     ],
+     [
+      "蓝珠子",
+      7
+     ],
+     [
+      "分开放",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The teacher checked each student's homework separately so nobody could copy the answers.",
+    "zh": "老师分别检查每个学生的作业，这样没人能抄答案。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "分别检查",
+      6
+     ],
+     [
+      "作业",
+      5
+     ],
+     [
+      "抄答案",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "separation",
+  "zh": "分开；分离",
+  "syllables": [
+   "sep",
+   "a",
+   "ra",
+   "tion"
+  ],
+  "tones": [
+   3,
+   1,
+   4,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Separation from Mom made him cry.",
+    "zh": "和妈妈分开让他哭了。",
+    "g": 1,
+    "cz": [
+     [
+      "和妈妈分开",
+      0
+     ],
+     [
+      "他",
+      4
+     ],
+     [
+      "哭",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The fence shows the separation of the two yards.",
+    "zh": "栅栏分开了这两个院子。",
+    "g": 2,
+    "cz": [
+     [
+      "栅栏",
+      1
+     ],
+     [
+      "分开",
+      4
+     ],
+     [
+      "两个院子",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After a long separation, the little panda was happy to see its mother again.",
+    "zh": "分开很久之后，小熊猫见到妈妈又开心起来了。",
+    "g": 3,
+    "cz": [
+     [
+      "分开",
+      3
+     ],
+     [
+      "小熊猫",
+      6
+     ],
+     [
+      "妈妈",
+      12
+     ],
+     [
+      "开心",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "session",
+  "zh": "一场活动",
+  "syllables": [
+   "ses",
+   "sion"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The dance session is fun.",
+    "zh": "这场舞蹈课很有趣。",
+    "g": 1,
+    "cz": [
+     [
+      "舞蹈课",
+      2
+     ],
+     [
+      "有趣",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Each swimming session lasts forty minutes at our pool.",
+    "zh": "在游泳馆，每场游泳课四十分钟。",
+    "g": 2,
+    "cz": [
+     [
+      "游泳馆",
+      8
+     ],
+     [
+      "游泳课",
+      2
+     ],
+     [
+      "四十分钟",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The photo session took a long time because the baby laughed at the camera.",
+    "zh": "拍照花了很长时间，因为宝宝一直冲着相机笑。",
+    "g": 3,
+    "cz": [
+     [
+      "拍照",
+      2
+     ],
+     [
+      "很长时间",
+      6
+     ],
+     [
+      "宝宝",
+      9
+     ],
+     [
+      "笑",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "settlement",
+  "zh": "定居点",
+  "syllables": [
+   "set",
+   "tle",
+   "ment"
+  ],
+  "tones": [
+   4,
+   5,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This is an old settlement.",
+    "zh": "这是一个古老的定居点。",
+    "g": 1,
+    "cz": [
+     [
+      "古老的",
+      3
+     ],
+     [
+      "定居点",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Early settlers built a small settlement by the river.",
+    "zh": "早期定居者在河边建了个小定居点。",
+    "g": 2,
+    "cz": [
+     [
+      "定居者",
+      1
+     ],
+     [
+      "河边",
+      8
+     ],
+     [
+      "定居点",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old settlement grew into a big city with tall buildings and busy streets.",
+    "zh": "那个古老的定居点长成了高楼林立、街道繁华的大城市。",
+    "g": 3,
+    "cz": [
+     [
+      "古老的定居点",
+      2
+     ],
+     [
+      "大城市",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "settler",
+  "zh": "定居者",
+  "syllables": [
+   "set",
+   "tler"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The settler built a wooden house.",
+    "zh": "定居者建了一座木屋。",
+    "g": 1,
+    "cz": [
+     [
+      "定居者",
+      1
+     ],
+     [
+      "木屋",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every early settler worked hard on the new farm.",
+    "zh": "每位早期定居者都在新农场上努力劳作。",
+    "g": 2,
+    "cz": [
+     [
+      "早期定居者",
+      2
+     ],
+     [
+      "农场",
+      8
+     ],
+     [
+      "劳作",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, a young settler walked across the mountains to find a new home.",
+    "zh": "很久以前，一位年轻的定居者翻过高山去寻找新家。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      0
+     ],
+     [
+      "定居者",
+      4
+     ],
+     [
+      "新家",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "severe",
+  "zh": "严重的",
+  "syllables": [
+   "se",
+   "vere"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The storm was severe.",
+    "zh": "那场暴风雨很严重。",
+    "g": 1,
+    "cz": [
+     [
+      "暴风雨",
+      1
+     ],
+     [
+      "严重",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He has a severe cold and stays in bed.",
+    "zh": "他得了重感冒，一直卧床休息。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "重感冒",
+      3
+     ],
+     [
+      "卧床",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The severe flood washed away the small bridge near our school last summer.",
+    "zh": "去年夏天，严重的洪水冲走了我们学校附近的小桥。",
+    "g": 3,
+    "cz": [
+     [
+      "去年夏天",
+      12
+     ],
+     [
+      "严重的洪水",
+      1
+     ],
+     [
+      "冲走了",
+      3
+     ],
+     [
+      "小桥",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sew",
+  "zh": "缝纫",
+  "syllables": [
+   "sew"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Grandma can sew well.",
+    "zh": "奶奶很会缝纫。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "缝纫",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom will sew a button on my coat tonight.",
+    "zh": "妈妈今晚要在我外套上缝一颗扣子。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "缝",
+      2
+     ],
+     [
+      "扣子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My aunt taught me how to sew a small bag for my pencils.",
+    "zh": "阿姨教我缝一个装铅笔的小袋子。",
+    "g": 3,
+    "cz": [
+     [
+      "阿姨",
+      1
+     ],
+     [
+      "教我",
+      2
+     ],
+     [
+      "缝",
+      6
+     ],
+     [
+      "铅笔",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sex",
+  "zh": "性别",
+  "syllables": [
+   "sex"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Fill in your name and sex.",
+    "zh": "填上你的姓名和性别。",
+    "g": 1,
+    "cz": [
+     [
+      "填上",
+      0
+     ],
+     [
+      "姓名",
+      3
+     ],
+     [
+      "性别",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The form asks for your name, age, and sex.",
+    "zh": "表格要求填写姓名、年龄和性别。",
+    "g": 2,
+    "cz": [
+     [
+      "表格",
+      1
+     ],
+     [
+      "姓名",
+      5
+     ],
+     [
+      "年龄",
+      6
+     ],
+     [
+      "性别",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "On the school health form, we write our name, sex, age, and class.",
+    "zh": "在学校健康表上，我们要写姓名、性别、年龄和班级。",
+    "g": 3,
+    "cz": [
+     [
+      "健康表",
+      3
+     ],
+     [
+      "姓名",
+      8
+     ],
+     [
+      "性别",
+      9
+     ],
+     [
+      "年龄",
+      10
+     ],
+     [
+      "班级",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "shabby",
+  "zh": "破旧的",
+  "syllables": [
+   "shab",
+   "by"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The old bag looks shabby.",
+    "zh": "这个旧书包看起来很破旧。",
+    "g": 1,
+    "cz": [
+     [
+      "旧书包",
+      2
+     ],
+     [
+      "破旧",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old man wore a shabby coat.",
+    "zh": "老人穿着一件破旧的外套。",
+    "g": 2,
+    "cz": [
+     [
+      "老人",
+      2
+     ],
+     [
+      "破旧",
+      5
+     ],
+     [
+      "外套",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "They painted the shabby old fence white and the small garden looked new again.",
+    "zh": "他们把破旧的栅栏刷成白色，小花园看起来焕然一新。",
+    "g": 3,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "破旧",
+      3
+     ],
+     [
+      "栅栏",
+      5
+     ],
+     [
+      "小花园",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "shade",
+  "zh": "阴凉处",
+  "syllables": [
+   "shade"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Rest in the shade.",
+    "zh": "在阴凉处休息吧。",
+    "g": 1,
+    "cz": [
+     [
+      "阴凉处",
+      3
+     ],
+     [
+      "休息",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "The big tree gives us cool shade in summer.",
+    "zh": "夏天，大树给我们送来阴凉。",
+    "g": 2,
+    "cz": [
+     [
+      "夏天",
+      8
+     ],
+     [
+      "大树",
+      2
+     ],
+     [
+      "阴凉",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "We sat in the shade of the tall tree and ate our sandwiches slowly.",
+    "zh": "我们坐在高大的树荫下，慢慢地吃三明治。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "树荫",
+      4
+     ],
+     [
+      "三明治",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "shadow",
+  "zh": "影子",
+  "syllables": [
+   "shad",
+   "ow"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My shadow follows me.",
+    "zh": "我的影子跟着我。",
+    "g": 1,
+    "cz": [
+     [
+      "影子",
+      1
+     ],
+     [
+      "跟着",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The puppy chased its own shadow in the yard.",
+    "zh": "小狗在院子里追自己的影子。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "院子",
+      8
+     ],
+     [
+      "追",
+      2
+     ],
+     [
+      "影子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the evening, our shadows grow long like tall giants on the wall.",
+    "zh": "傍晚，我们的影子在墙上拉得老长，像高高的大巨人。",
+    "g": 3,
+    "cz": [
+     [
+      "傍晚",
+      0
+     ],
+     [
+      "影子",
+      4
+     ],
+     [
+      "墙上",
+      12
+     ],
+     [
+      "大巨人",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "shanghai",
+  "zh": "上海",
+  "syllables": [
+   "shang",
+   "hai"
+  ],
+  "tones": [
+   4,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Shanghai is a big city.",
+    "zh": "上海是座大城市。",
+    "g": 1,
+    "cz": [
+     [
+      "上海",
+      0
+     ],
+     [
+      "大城市",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Uncle lives and works in Shanghai now.",
+    "zh": "叔叔现在住在上海，在那边工作。",
+    "g": 2,
+    "cz": [
+     [
+      "叔叔",
+      0
+     ],
+     [
+      "住在",
+      1
+     ],
+     [
+      "上海",
+      5
+     ],
+     [
+      "工作",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We took the fast train to Shanghai and visited the tall tower there.",
+    "zh": "我们坐高铁去上海，在那里参观了高高的塔。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "高铁",
+      4
+     ],
+     [
+      "上海",
+      6
+     ],
+     [
+      "塔",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "shark",
+  "zh": "鲨鱼",
+  "syllables": [
+   "shark"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A big shark swims fast.",
+    "zh": "大鲨鱼游得很快。",
+    "g": 1,
+    "cz": [
+     [
+      "鲨鱼",
+      2
+     ],
+     [
+      "游得很快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The shark has many sharp teeth for catching fish.",
+    "zh": "鲨鱼有很多尖牙，用来捕鱼。",
+    "g": 2,
+    "cz": [
+     [
+      "鲨鱼",
+      1
+     ],
+     [
+      "尖牙",
+      5
+     ],
+     [
+      "捕鱼",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "We watched sharks swim over our heads in the glass tunnel at the aquarium.",
+    "zh": "在水族馆的玻璃隧道里，我们看鲨鱼从头顶游过。",
+    "g": 3,
+    "cz": [
+     [
+      "水族馆",
+      13
+     ],
+     [
+      "玻璃隧道",
+      10
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "鲨鱼",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sharpen",
+  "zh": "削尖",
+  "syllables": [
+   "shar",
+   "pen"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please sharpen my pencil.",
+    "zh": "请把我的铅笔削尖。",
+    "g": 1,
+    "cz": [
+     [
+      "铅笔",
+      3
+     ],
+     [
+      "削尖",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Dad uses a knife to sharpen the big stick.",
+    "zh": "爸爸用刀把大木棍削尖。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "刀",
+      3
+     ],
+     [
+      "木棍",
+      8
+     ],
+     [
+      "削尖",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The cook sharpened his long knife before cutting the big watermelon into pieces.",
+    "zh": "切西瓜前，厨师先把长刀磨快了。",
+    "g": 3,
+    "cz": [
+     [
+      "切西瓜前",
+      7
+     ],
+     [
+      "厨师",
+      1
+     ],
+     [
+      "磨快",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sharpener",
+  "zh": "卷笔刀",
+  "syllables": [
+   "shar",
+   "pen",
+   "er"
+  ],
+  "tones": [
+   2,
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This is my new sharpener.",
+    "zh": "这是我的新卷笔刀。",
+    "g": 1,
+    "cz": [
+     [
+      "新",
+      3
+     ],
+     [
+      "卷笔刀",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "I keep a small sharpener in my pencil box.",
+    "zh": "我的铅笔盒里放着一个小卷笔刀。",
+    "g": 2,
+    "cz": [
+     [
+      "铅笔盒",
+      8
+     ],
+     [
+      "小卷笔刀",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The classroom has a big sharpener so every student can sharpen pencils there.",
+    "zh": "教室里有个大卷笔刀，每个学生都能在那里削铅笔。",
+    "g": 3,
+    "cz": [
+     [
+      "教室",
+      1
+     ],
+     [
+      "大卷笔刀",
+      5
+     ],
+     [
+      "学生",
+      8
+     ],
+     [
+      "削铅笔",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "shave",
+  "zh": "剃须；刮脸",
+  "syllables": [
+   "shave"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Dad shaves every morning.",
+    "zh": "爸爸每天早上刮脸。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "刮脸",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "My father shaves in front of the mirror.",
+    "zh": "我爸爸对着镜子刮胡子。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      1
+     ],
+     [
+      "镜子",
+      7
+     ],
+     [
+      "刮胡子",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa says he has shaved his face every morning for forty years.",
+    "zh": "爷爷说他四十年来每天早上都刮脸。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "四十年",
+      10
+     ],
+     [
+      "刮脸",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "shaver",
+  "zh": "剃须刀",
+  "syllables": [
+   "sha",
+   "ver"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This is Dad's shaver.",
+    "zh": "这是爸爸的剃须刀。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      2
+     ],
+     [
+      "剃须刀",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa buys a new electric shaver at the store.",
+    "zh": "爷爷在商店买了一把新电动剃须刀。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "买",
+      1
+     ],
+     [
+      "电动剃须刀",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My uncle cleans his electric shaver carefully after he uses it each time.",
+    "zh": "叔叔每次用完电动剃须刀都仔细清理。",
+    "g": 3,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "电动剃须刀",
+      5
+     ],
+     [
+      "清理",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sheet",
+  "zh": "床单",
+  "syllables": [
+   "sheet"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The sheet is soft.",
+    "zh": "床单很柔软。",
+    "g": 1,
+    "cz": [
+     [
+      "床单",
+      1
+     ],
+     [
+      "柔软",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom puts a clean sheet on my bed.",
+    "zh": "妈妈给我的床铺上干净的床单。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "床单",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Write your name on this sheet of paper and give it back.",
+    "zh": "把名字写在这张纸上，然后交回来。",
+    "g": 3,
+    "cz": [
+     [
+      "名字",
+      2
+     ],
+     [
+      "这张纸",
+      5
+     ],
+     [
+      "交回来",
+      9
+     ]
+    ]
+   }
+  ]
+ }
+]

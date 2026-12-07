@@ -1,0 +1,1947 @@
+[
+ {
+  "word": "eyewitness",
+  "zh": "目击证人",
+  "syllables": [
+   "eye",
+   "wit",
+   "ness"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The eyewitness saw the accident.",
+    "zh": "目击证人看到了事故。",
+    "g": 1,
+    "cz": [
+     [
+      "目击证人",
+      1
+     ],
+     [
+      "事故",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "An eyewitness told the police what happened yesterday.",
+    "zh": "一位目击证人告诉警察昨天发生的事。",
+    "g": 2,
+    "cz": [
+     [
+      "目击证人",
+      1
+     ],
+     [
+      "警察",
+      4
+     ],
+     [
+      "昨天",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The eyewitness described the big fire to the reporters after school.",
+    "zh": "那位目击证人放学后向记者们描述了那场大火。",
+    "g": 3,
+    "cz": [
+     [
+      "目击证人",
+      1
+     ],
+     [
+      "放学后",
+      9
+     ],
+     [
+      "记者",
+      8
+     ],
+     [
+      "大火",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "f",
+  "zh": "字母F",
+  "syllables": [
+   "f"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "F is my favorite letter.",
+    "zh": "F 是我最喜欢的字母。",
+    "g": 1,
+    "cz": [
+     [
+      "F",
+      0
+     ],
+     [
+      "字母",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The word fish begins with the letter F.",
+    "zh": "单词 fish 以字母 F 开头。",
+    "g": 2,
+    "cz": [
+     [
+      "单词",
+      1
+     ],
+     [
+      "字母",
+      6
+     ],
+     [
+      "F",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Please draw a big letter F next to the little fox on the card.",
+    "zh": "请在卡片上小狐狸旁边画一个大大的字母 F。",
+    "g": 3,
+    "cz": [
+     [
+      "卡片",
+      13
+     ],
+     [
+      "小狐狸",
+      10
+     ],
+     [
+      "画",
+      1
+     ],
+     [
+      "字母",
+      4
+     ],
+     [
+      "F",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "facial",
+  "zh": "面部的",
+  "syllables": [
+   "fa",
+   "cial"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He made a funny facial expression.",
+    "zh": "他做了个滑稽的面部表情。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "面部",
+      4
+     ],
+     [
+      "表情",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The doctor checked the boy's facial injury carefully.",
+    "zh": "医生仔细检查了男孩的面部伤口。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "仔细",
+      7
+     ],
+     [
+      "面部",
+      5
+     ],
+     [
+      "伤口",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The little girl made a sad facial expression when her balloon flew away.",
+    "zh": "气球飞走时，小女孩做出了伤心的面部表情。",
+    "g": 3,
+    "cz": [
+     [
+      "气球",
+      10
+     ],
+     [
+      "小女孩",
+      2
+     ],
+     [
+      "面部",
+      6
+     ],
+     [
+      "表情",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fade",
+  "zh": "褪色；变淡",
+  "syllables": [
+   "fade"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The color will fade.",
+    "zh": "颜色会变淡。",
+    "g": 1,
+    "cz": [
+     [
+      "颜色",
+      1
+     ],
+     [
+      "变淡",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old photo's colors faded in the sun.",
+    "zh": "旧照片的颜色在阳光下变淡了。",
+    "g": 2,
+    "cz": [
+     [
+      "旧照片",
+      2
+     ],
+     [
+      "颜色",
+      3
+     ],
+     [
+      "阳光",
+      7
+     ],
+     [
+      "变淡",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The sound of the music slowly faded away after the concert ended.",
+    "zh": "音乐会结束后，音乐声慢慢地变弱了。",
+    "g": 3,
+    "cz": [
+     [
+      "音乐会",
+      10
+     ],
+     [
+      "结束后",
+      11
+     ],
+     [
+      "音乐声",
+      4
+     ],
+     [
+      "变弱",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "failure",
+  "zh": "失败",
+  "syllables": [
+   "fail",
+   "ure"
+  ],
+  "tones": [
+   4,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Failure is the mother of success.",
+    "zh": "失败是成功之母。",
+    "g": 1,
+    "cz": [
+     [
+      "失败",
+      0
+     ],
+     [
+      "成功",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "His failure in the exam made him sad.",
+    "zh": "他考试失败，感到很伤心。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "考试",
+      4
+     ],
+     [
+      "失败",
+      1
+     ],
+     [
+      "伤心",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After many failures, Tom finally learned to ride his new bike well.",
+    "zh": "失败了很多次以后，汤姆终于学会骑好他的新自行车。",
+    "g": 3,
+    "cz": [
+     [
+      "失败",
+      2
+     ],
+     [
+      "很多次",
+      1
+     ],
+     [
+      "汤姆",
+      3
+     ],
+     [
+      "新自行车",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fairly",
+  "zh": "相当；还算",
+  "syllables": [
+   "fair",
+   "ly"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The test was fairly easy.",
+    "zh": "这个考试相当容易。",
+    "g": 1,
+    "cz": [
+     [
+      "考试",
+      1
+     ],
+     [
+      "相当",
+      3
+     ],
+     [
+      "容易",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher split the cake fairly between them.",
+    "zh": "老师很公平地在他们之间分蛋糕。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "公平",
+      5
+     ],
+     [
+      "他们",
+      7
+     ],
+     [
+      "蛋糕",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our team played fairly, so nobody argued about the final score of the game.",
+    "zh": "我们队打得很公平，所以没有人争论比赛的最后得分。",
+    "g": 3,
+    "cz": [
+     [
+      "我们队",
+      1
+     ],
+     [
+      "公平",
+      3
+     ],
+     [
+      "没有人",
+      5
+     ],
+     [
+      "得分",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fairness",
+  "zh": "公平",
+  "syllables": [
+   "fair",
+   "ness"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I believe in fairness.",
+    "zh": "我相信公平。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "相信",
+      1
+     ],
+     [
+      "公平",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The referee's fairness made both teams happy.",
+    "zh": "裁判的公平让两队都很开心。",
+    "g": 2,
+    "cz": [
+     [
+      "裁判",
+      1
+     ],
+     [
+      "公平",
+      2
+     ],
+     [
+      "两队",
+      5
+     ],
+     [
+      "开心",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Everyone praised the judge for his fairness during the whole singing competition last week.",
+    "zh": "上周大家称赞评委在整个歌唱比赛中很公平。",
+    "g": 3,
+    "cz": [
+     [
+      "上周",
+      13
+     ],
+     [
+      "大家",
+      0
+     ],
+     [
+      "评委",
+      3
+     ],
+     [
+      "歌唱比赛",
+      11
+     ],
+     [
+      "公平",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "faith",
+  "zh": "信心；信念",
+  "syllables": [
+   "faith"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She never lost faith.",
+    "zh": "她从未失去信心。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "从未",
+      1
+     ],
+     [
+      "失去",
+      2
+     ],
+     [
+      "信心",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Keep faith in yourself and you will succeed.",
+    "zh": "对自己有信心，你就会成功。",
+    "g": 2,
+    "cz": [
+     [
+      "自己",
+      3
+     ],
+     [
+      "信心",
+      1
+     ],
+     [
+      "成功",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The team kept faith in their plan and won the hard game at last.",
+    "zh": "这支队伍对自己的计划保持信心，终于赢了这场艰难的比赛。",
+    "g": 3,
+    "cz": [
+     [
+      "队伍",
+      1
+     ],
+     [
+      "计划",
+      6
+     ],
+     [
+      "信心",
+      3
+     ],
+     [
+      "赢了",
+      8
+     ],
+     [
+      "艰难",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fancy",
+  "zh": "华丽的，花哨的",
+  "syllables": [
+   "fan",
+   "cy"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The hotel has a fancy lobby.",
+    "zh": "这家酒店有个华丽的大厅。",
+    "g": 1,
+    "cz": [
+     [
+      "酒店",
+      1
+     ],
+     [
+      "华丽",
+      4
+     ],
+     [
+      "大厅",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She wore a fancy hat to the party.",
+    "zh": "她戴了顶华丽的帽子去参加聚会。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "华丽",
+      3
+     ],
+     [
+      "帽子",
+      4
+     ],
+     [
+      "聚会",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My aunt's restaurant looks fancy with its gold doors and bright lights at night.",
+    "zh": "我姑姑的餐厅晚上有金门和明亮的灯，看起来很华丽。",
+    "g": 3,
+    "cz": [
+     [
+      "姑姑",
+      1
+     ],
+     [
+      "餐厅",
+      2
+     ],
+     [
+      "金门",
+      8
+     ],
+     [
+      "明亮",
+      10
+     ],
+     [
+      "华丽",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fantasy",
+  "zh": "幻想",
+  "syllables": [
+   "fan",
+   "ta",
+   "sy"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I love reading fantasy stories.",
+    "zh": "我喜欢读幻想故事。",
+    "g": 1,
+    "cz": [
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "幻想",
+      3
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The movie is a fantasy about a magic world.",
+    "zh": "这部电影是关于魔法世界的幻想作品。",
+    "g": 2,
+    "cz": [
+     [
+      "电影",
+      1
+     ],
+     [
+      "魔法",
+      7
+     ],
+     [
+      "幻想",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In her fantasy, the shy girl became a brave queen with magic powers.",
+    "zh": "在她的幻想里，害羞的女孩变成了有魔法的勇敢女王。",
+    "g": 3,
+    "cz": [
+     [
+      "幻想",
+      2
+     ],
+     [
+      "害羞",
+      4
+     ],
+     [
+      "女孩",
+      5
+     ],
+     [
+      "勇敢",
+      8
+     ],
+     [
+      "女王",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fare",
+  "zh": "车费，票价",
+  "syllables": [
+   "fare"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The bus fare is two yuan.",
+    "zh": "公交车费是两元。",
+    "g": 1,
+    "cz": [
+     [
+      "公交",
+      1
+     ],
+     [
+      "车费",
+      2
+     ],
+     [
+      "两元",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Train fares went up again this month.",
+    "zh": "这个月火车票价又涨了。",
+    "g": 2,
+    "cz": [
+     [
+      "这个月",
+      6
+     ],
+     [
+      "火车",
+      0
+     ],
+     [
+      "票价",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa paid the taxi fare with small change after we reached the museum.",
+    "zh": "到达博物馆后，爷爷用零钱付了打车费。",
+    "g": 3,
+    "cz": [
+     [
+      "到达",
+      10
+     ],
+     [
+      "博物馆",
+      12
+     ],
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "零钱",
+      7
+     ],
+     [
+      "打车费",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fasten",
+  "zh": "系紧；扣好",
+  "syllables": [
+   "fas",
+   "ten"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please fasten your seat belt.",
+    "zh": "请系好你的安全带。",
+    "g": 1,
+    "cz": [
+     [
+      "系好",
+      1
+     ],
+     [
+      "安全带",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He fastened all the buttons before going out.",
+    "zh": "出门前他扣好了所有的扣子。",
+    "g": 2,
+    "cz": [
+     [
+      "出门前",
+      5
+     ],
+     [
+      "扣好",
+      1
+     ],
+     [
+      "扣子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Remember to fasten your helmet tightly before you ride your bike down the hill.",
+    "zh": "骑车下山前，记得把头盔系紧。",
+    "g": 3,
+    "cz": [
+     [
+      "骑车",
+      8
+     ],
+     [
+      "下山",
+      11
+     ],
+     [
+      "记得",
+      0
+     ],
+     [
+      "头盔",
+      4
+     ],
+     [
+      "系紧",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "favour",
+  "zh": "恩惠；帮忙",
+  "syllables": [
+   "fa",
+   "vour"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Can you do me a favour?",
+    "zh": "你能帮忙吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "帮忙",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She did a favour for her sick neighbour.",
+    "zh": "她帮了生病的邻居一个忙。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "帮",
+      3
+     ],
+     [
+      "生病",
+      6
+     ],
+     [
+      "邻居",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "May I ask a big favour of you after you finish your homework?",
+    "zh": "你做完作业以后，我能请你帮忙吗？",
+    "g": 3,
+    "cz": [
+     [
+      "你",
+      7
+     ],
+     [
+      "做完",
+      10
+     ],
+     [
+      "作业",
+      12
+     ],
+     [
+      "帮忙",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fax",
+  "zh": "传真",
+  "syllables": [
+   "fax"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandpa still uses a fax machine.",
+    "zh": "爷爷还在用传真机。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "传真",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please send the fax to Mr. Green before noon.",
+    "zh": "请在中午前把传真发给格林先生。",
+    "g": 2,
+    "cz": [
+     [
+      "中午前",
+      8
+     ],
+     [
+      "传真",
+      3
+     ],
+     [
+      "格林先生",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The office clerk sent three faxes to the big company last Friday morning.",
+    "zh": "上周五早上，办公室职员给那家大公司发了三份传真。",
+    "g": 3,
+    "cz": [
+     [
+      "上周五",
+      11
+     ],
+     [
+      "早上",
+      12
+     ],
+     [
+      "办公室",
+      1
+     ],
+     [
+      "大公司",
+      9
+     ],
+     [
+      "传真",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "feast",
+  "zh": "盛宴",
+  "syllables": [
+   "feast"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "What a big feast!",
+    "zh": "多么丰盛的盛宴啊！",
+    "g": 1,
+    "cz": [
+     [
+      "丰盛",
+      2
+     ],
+     [
+      "盛宴",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The family made a big feast for New Year.",
+    "zh": "这家人为新年做了盛宴。",
+    "g": 2,
+    "cz": [
+     [
+      "这家人",
+      1
+     ],
+     [
+      "新年",
+      7
+     ],
+     [
+      "盛宴",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "At the wedding feast, everyone enjoyed the delicious food and cheerful music together.",
+    "zh": "在婚宴上，大家一起享用美味的食物和欢乐的音乐。",
+    "g": 3,
+    "cz": [
+     [
+      "婚宴",
+      3
+     ],
+     [
+      "一起",
+      12
+     ],
+     [
+      "享用",
+      5
+     ],
+     [
+      "美味",
+      7
+     ],
+     [
+      "音乐",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "feather",
+  "zh": "羽毛",
+  "syllables": [
+   "feath",
+   "er"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The feather is light.",
+    "zh": "羽毛很轻。",
+    "g": 1,
+    "cz": [
+     [
+      "羽毛",
+      1
+     ],
+     [
+      "轻",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A white feather fell from the bird's wing.",
+    "zh": "一根白羽毛从鸟的翅膀上落下来。",
+    "g": 2,
+    "cz": [
+     [
+      "白",
+      1
+     ],
+     [
+      "羽毛",
+      2
+     ],
+     [
+      "翅膀",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The wind blew the small feather high into the blue sky this morning.",
+    "zh": "今天早上，风把小羽毛吹上了蓝天。",
+    "g": 3,
+    "cz": [
+     [
+      "今天早上",
+      12
+     ],
+     [
+      "风",
+      1
+     ],
+     [
+      "羽毛",
+      5
+     ],
+     [
+      "蓝天",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fee",
+  "zh": "费用",
+  "syllables": [
+   "fee"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The club fee is low.",
+    "zh": "俱乐部的费用很低。",
+    "g": 1,
+    "cz": [
+     [
+      "俱乐部",
+      1
+     ],
+     [
+      "费用",
+      2
+     ],
+     [
+      "低",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Students pay a small fee for the school trip.",
+    "zh": "学生们为学校旅行付一点费用。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      0
+     ],
+     [
+      "学校旅行",
+      8
+     ],
+     [
+      "费用",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad asked the bank about the monthly fee before opening the new account.",
+    "zh": "开户之前，爸爸向银行问了每月的费用。",
+    "g": 3,
+    "cz": [
+     [
+      "开户",
+      9
+     ],
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "银行",
+      3
+     ],
+     [
+      "每月",
+      6
+     ],
+     [
+      "费用",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fellow",
+  "zh": "同伴，家伙",
+  "syllables": [
+   "fel",
+   "low"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He is a kind fellow.",
+    "zh": "他是个友善的家伙。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "友善",
+      3
+     ],
+     [
+      "家伙",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her fellow students helped her carry the heavy box.",
+    "zh": "她的同伴们帮她搬沉重的箱子。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "同伴",
+      1
+     ],
+     [
+      "箱子",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The young fellow waved to his friends as the train slowly left the station.",
+    "zh": "火车慢慢离站时，那个年轻的伙计向朋友们挥手。",
+    "g": 3,
+    "cz": [
+     [
+      "火车",
+      9
+     ],
+     [
+      "慢慢",
+      10
+     ],
+     [
+      "伙计",
+      2
+     ],
+     [
+      "朋友",
+      6
+     ],
+     [
+      "挥手",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "female",
+  "zh": "女性的；雌性",
+  "syllables": [
+   "fe",
+   "male"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The female panda has a baby.",
+    "zh": "这只雌熊猫有个宝宝。",
+    "g": 1,
+    "cz": [
+     [
+      "雌",
+      1
+     ],
+     [
+      "熊猫",
+      2
+     ],
+     [
+      "宝宝",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our team needs two female players for the game.",
+    "zh": "我们队需要两名女队员参加比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "我们队",
+      1
+     ],
+     [
+      "女",
+      4
+     ],
+     [
+      "比赛",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The zoo's newest female elephant weighs less than the huge male one beside her.",
+    "zh": "动物园最新的雌象比旁边的雄象体重轻。",
+    "g": 3,
+    "cz": [
+     [
+      "动物园",
+      1
+     ],
+     [
+      "雌象",
+      3
+     ],
+     [
+      "雄象",
+      10
+     ],
+     [
+      "体重",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fence",
+  "zh": "栅栏，篱笆",
+  "syllables": [
+   "fence"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old fence needs paint.",
+    "zh": "旧栅栏需要刷漆了。",
+    "g": 1,
+    "cz": [
+     [
+      "旧",
+      1
+     ],
+     [
+      "栅栏",
+      2
+     ],
+     [
+      "刷漆",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad built a wooden fence around the garden.",
+    "zh": "爸爸在花园周围建了木栅栏。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "花园",
+      7
+     ],
+     [
+      "木栅栏",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The white fence around the farm keeps the sheep safely inside the green field.",
+    "zh": "农场周围的白色栅栏把羊安全地圈在绿地里。",
+    "g": 3,
+    "cz": [
+     [
+      "农场",
+      5
+     ],
+     [
+      "白色栅栏",
+      2
+     ],
+     [
+      "羊",
+      8
+     ],
+     [
+      "绿地",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fibre",
+  "zh": "纤维",
+  "syllables": [
+   "fi",
+   "bre"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Vegetables have a lot of fibre.",
+    "zh": "蔬菜含有很多纤维。",
+    "g": 1,
+    "cz": [
+     [
+      "蔬菜",
+      0
+     ],
+     [
+      "纤维",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Whole wheat bread gives you healthy fibre.",
+    "zh": "全麦面包给你健康的纤维。",
+    "g": 2,
+    "cz": [
+     [
+      "全麦面包",
+      2
+     ],
+     [
+      "健康",
+      5
+     ],
+     [
+      "纤维",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Eating food with plenty of fibre helps your body digest meals well every day.",
+    "zh": "每天吃富含纤维的食物能帮助你的身体很好地消化。",
+    "g": 3,
+    "cz": [
+     [
+      "每天",
+      13
+     ],
+     [
+      "富含纤维",
+      5
+     ],
+     [
+      "食物",
+      1
+     ],
+     [
+      "身体",
+      8
+     ],
+     [
+      "消化",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fiction",
+  "zh": "小说；虚构",
+  "syllables": [
+   "fic",
+   "tion"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I enjoy reading fiction.",
+    "zh": "我喜欢读小说。",
+    "g": 1,
+    "cz": [
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "小说",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This science fiction story happens on a far planet.",
+    "zh": "这个科幻小说的故事发生在遥远的星球上。",
+    "g": 2,
+    "cz": [
+     [
+      "科幻小说",
+      2
+     ],
+     [
+      "故事",
+      3
+     ],
+     [
+      "星球",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "My uncle writes science fiction books about robots and space travel.",
+    "zh": "我叔叔写关于机器人和太空旅行的科幻小说。",
+    "g": 3,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "机器人",
+      7
+     ],
+     [
+      "太空旅行",
+      9
+     ],
+     [
+      "科幻小说",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fierce",
+  "zh": "凶猛的",
+  "syllables": [
+   "fierce"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The lion looks fierce.",
+    "zh": "狮子看起来很凶猛。",
+    "g": 1,
+    "cz": [
+     [
+      "狮子",
+      1
+     ],
+     [
+      "凶猛",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A fierce storm hit the small fishing town.",
+    "zh": "一场猛烈的暴风雨袭击了小镇。",
+    "g": 2,
+    "cz": [
+     [
+      "猛烈",
+      1
+     ],
+     [
+      "暴风雨",
+      2
+     ],
+     [
+      "小镇",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The two teams had a fierce game, and neither side wanted to give up.",
+    "zh": "两队进行了一场激烈的比赛，谁都不想放弃。",
+    "g": 3,
+    "cz": [
+     [
+      "两队",
+      2
+     ],
+     [
+      "激烈",
+      5
+     ],
+     [
+      "比赛",
+      6
+     ],
+     [
+      "放弃",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fighter",
+  "zh": "战士；战斗机",
+  "syllables": [
+   "fight",
+   "er"
+  ],
+  "tones": [
+   4,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My uncle is a fighter pilot.",
+    "zh": "我叔叔是战斗机飞行员。",
+    "g": 1,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "战斗机",
+      4
+     ],
+     [
+      "飞行员",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The brave fighter saved the child from the fire.",
+    "zh": "勇敢的战士从火中救出了孩子。",
+    "g": 2,
+    "cz": [
+     [
+      "勇敢",
+      1
+     ],
+     [
+      "战士",
+      2
+     ],
+     [
+      "孩子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old fighter told us exciting stories about his young days in the army.",
+    "zh": "老战士给我们讲了他年轻时在部队的精彩故事。",
+    "g": 3,
+    "cz": [
+     [
+      "老战士",
+      2
+     ],
+     [
+      "年轻时",
+      9
+     ],
+     [
+      "部队",
+      13
+     ],
+     [
+      "精彩",
+      5
+     ],
+     [
+      "故事",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "file",
+  "zh": "文件，档案",
+  "syllables": [
+   "file"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This file is too big.",
+    "zh": "这个文件太大了。",
+    "g": 1,
+    "cz": [
+     [
+      "文件",
+      1
+     ],
+     [
+      "太大",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please save the file before you close it.",
+    "zh": "关闭之前请保存这个文件。",
+    "g": 2,
+    "cz": [
+     [
+      "关闭",
+      6
+     ],
+     [
+      "保存",
+      1
+     ],
+     [
+      "文件",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher put every student's homework into one file on her computer.",
+    "zh": "老师把每个学生的作业放进电脑里的一个文件。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "学生",
+      4
+     ],
+     [
+      "作业",
+      5
+     ],
+     [
+      "电脑",
+      11
+     ],
+     [
+      "文件",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]
