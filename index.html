@@ -1416,9 +1416,10 @@ function drawVKeys(t) {                 // drawn in the pads' slot while typing 
     var pr = vkPress && vkPress.ch === k.ch && t - vkPress.t0 < 0.15;
     var lift = 0;
     if (pr) { var pa = Math.max(0, 1 - (t - vkPress.t0) / 0.15); lift = pa * pa; }   // ease-out: pops up fast, settles back — the iOS lift; clamped so a clock jump can't blow the scale up
-    var sc = 1 + 0.18 * lift, up = 6 * lift;
+    var wide = k.ch === ' ';            // the wide bar answers a press by glowing alone — a 1.18× pop on a Z~M-wide bar reads as jelly (user call, 2026-12-07)
+    var sc = wide ? 1 : 1 + 0.18 * lift, up = wide ? 0 : 6 * lift;
     cx.save();
-    if (lift > 0) { cx.shadowColor = 'rgba(0,0,0,0.5)'; cx.shadowBlur = 16 * lift; cx.shadowOffsetY = 7 * lift; }   // floating above the board
+    if (lift > 0 && !wide) { cx.shadowColor = 'rgba(0,0,0,0.5)'; cx.shadowBlur = 16 * lift; cx.shadowOffsetY = 7 * lift; }   // floating above the board — letter caps only, the bar stays put
     cx.translate(k.x + k.w / 2, k.y + k.h / 2 - up);
     cx.scale(sc, sc);
     var kg = cx.createLinearGradient(0, -k.h / 2, 0, k.h / 2);
@@ -1429,11 +1430,7 @@ function drawVKeys(t) {                 // drawn in the pads' slot while typing 
     cx.strokeStyle = pr ? 'rgba(78,205,196,0.9)' : 'rgba(255,255,255,0.22)';
     cx.lineWidth = 2;
     roundRect(-k.w / 2, -k.h / 2, k.w, k.h, 10); cx.stroke();
-    if (k.ch === ' ') {                  // space: an OUTLINED word-bar, no label — same visual family as the letter caps, not a solid white brick
-      cx.strokeStyle = pr ? 'rgba(18,18,31,0.92)' : 'rgba(255,255,255,0.4)';
-      cx.lineWidth = 2;
-      roundRect(-k.w * 0.28, -5, k.w * 0.56, 10, 5); cx.stroke();
-    } else {
+    if (k.ch !== ' ') {                  // space reads as a plain wide cap — no inner bar: bar-in-bar read as a ring-in-ring once the bar grew to Z~M width (user call 2026-12-07)
       cx.fillStyle = pr ? 'rgba(18,18,31,0.92)' : 'rgba(255,255,255,0.85)';
       cx.font = '600 ' + Math.round(Math.min(20, k.w * 0.42)) + 'px ' + FONT;
       cx.fillText(k.ch, 0, pr ? 2 : 0);
