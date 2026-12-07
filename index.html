@@ -1502,14 +1502,14 @@ function tap(x, y) {
     var odx = x - osp.x, ody = y - osp.y;
     if (odx * odx + ody * ody <= osp.r * osp.r) {
       if (petMood === 'cheer' && now() - petMoodAt < 0.9) { state = 'pet'; petMood = 'idle'; uiSnd('close'); }
-      else { petMood = 'cheer'; petMoodAt = now(); uiSnd('lift'); }
+      else { petMood = 'cheer'; petMoodAt = now(); uiSnd('open'); }   // 'lift' isn't a uiSnd kind — the tap had motion but stayed silent (real-device catch 2026-12-07)
       return;
     }
     tryLogoTap(x, y); return;
   }
   if (state === 'pet') {                 // the feeding page: back pill walks out, feed pill feeds — anything else is ignored
     var pp = petPills();
-    if (x >= pp.back.x && x <= pp.back.x + pp.back.w && y >= pp.back.y && y <= pp.back.y + pp.back.h) { state = 'start'; uiSnd('close'); return; }
+    if (x >= pp.back.x && x <= pp.back.x + pp.back.w && y >= pp.back.y && y <= pp.back.y + pp.back.h) { state = bookFrom === 'play' ? 'play' : 'start'; uiSnd('close'); return; }   // a pause-time visit walks back into the paused run (bookFrom is shared with the book page — pet and book never coexist)
     if (x >= pp.feed.x && x <= pp.feed.x + pp.feed.w && y >= pp.feed.y && y <= pp.feed.y + pp.feed.h) { feedOtter(); return; }
     return;
   }
@@ -1580,7 +1580,7 @@ window.addEventListener('keydown', function (e) {
     if (awaitRepeat) { confirmRepeat(); return; } // space confirms the repeat, not pause
     if (typing && state === 'play') { handleType(' '); return; }   // space types a space — or sails on when done
     if (state === 'book') { state = bookFrom; return; }   // space and Esc both walk out of the book — space must NOT fall through to startGame
-    if (state === 'pet') { state = 'start'; return; }     // same rule for the feeding page — space exits, never starts
+    if (state === 'pet') { state = bookFrom === 'play' ? 'play' : 'start'; return; }     // same rule for the feeding page — space exits, never starts
     if (state === 'play') {
       if (performance.now() - confirmAt > 400) togglePause();
     } else startGame();                            // space is the only way in — no stray key, no stray tap
@@ -1589,7 +1589,7 @@ window.addEventListener('keydown', function (e) {
   if (k === 'escape') {
     if (settingsOpen) { if (settingsTab === 4 && histOpen >= 0) { histOpen = -1; return; } closeSettings(); return; }   // Esc closes the replay first, then the panel
     if (state === 'book') { state = bookFrom; return; }
-    if (state === 'pet') { state = 'start'; return; }
+    if (state === 'pet') { state = bookFrom === 'play' ? 'play' : 'start'; return; }
   }
   if (k === 'enter' && replayView && replayView.forceDone) {   // wedged playback: Enter force-continues
     replayView.forceDone();
@@ -2721,6 +2721,7 @@ var SETTING_ROWS = [
   { key: 'bombs',      label: '炸弹关卡',   en: 'BOMBS', tab: 0 },
   { key: 'tick',       label: '节拍底音',   en: 'METRONOME', tab: 1 },
   { key: 'book',   label: '词卡册',             en: 'CARD BOOK', tab: 5, nav: true },
+  { key: 'pet',    label: '獭獭 · 喂扇贝',      en: 'OTTER',     tab: 5, nav: true },
   { key: 'author', label: '作者 JerryBobAI',    en: 'AUTHOR',    tab: 5, link: 'https://github.com/JerryBobAI' },
   { key: 'site',   label: '个人网站 jerrybob.com', en: 'WEBSITE',  tab: 5, link: 'https://jerrybob.com' },
   { key: 'onemac', label: '造物站 onemac.fun',  en: 'CREATIONS', tab: 5, link: 'https://onemac.fun' },
@@ -3057,7 +3058,7 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
   for (var i = 0; i < rows.length; i++) {
     var r = rows[i], ry = b.y + b.m.headH + b.m.tabH + i * b.m.rowH + b.m.rowH / 2;
     if (Math.abs(y - ry) > b.m.rowH / 2 - 6) continue;
-    if (r.nav) { bookFrom = settingsFromPlay ? 'play' : 'start'; settingsOpen = false; settingsFromPlay = false; uiSnd('close'); state = 'book'; bookScroll = 0; return; }   // in-app page: panel hands off to the card book — NEVER closeSettings() here, its fromPlay path un-pauses and the run keeps playing blind behind the book
+    if (r.nav) { bookFrom = settingsFromPlay ? 'play' : 'start'; settingsOpen = false; settingsFromPlay = false; uiSnd('close'); if (r.key === 'pet') { state = 'pet'; } else { state = 'book'; bookScroll = 0; } return; }   // in-app page: panel hands off to the card book or the otter — NEVER closeSettings() here, its fromPlay path un-pauses and the run keeps playing blind behind the page; pet's exit reads bookFrom too, so a pause-time visit walks back into the paused run
     if (r.link) { window.open(r.link, '_blank'); return; }   // about rows jump out — a tap is a user gesture, so no popup block
     if (r.info) return;                               // display-only: version row ignores taps
     if (r.tone) {
@@ -3406,7 +3407,7 @@ function drawScallop(x, y, s) {                          // the currency: a litt
   cx.beginPath(); cx.arc(0, 6, 3.2, 0, 7); cx.fill();    // the hinge
   cx.restore();
 }
-function drawOtter(x, y, s, t, mood) {                   // flat jelly rebuild of mascot-otter-ref: brown dumpling body, cream belly, big eyes, whiskers, one paw pair; mood idle|cheer|eat
+function drawOtter(x, y, s, t, mood) {                   // flat jelly rebuild of mascot-otter-ref: BIG head / small body (the baby-schema core of the ref's cuteness), huge glossy eyes, ω smile, paws raised; mood idle|cheer|eat
   var lvBoost = 1 + Math.min(petLv() - 1, 9) * 0.035;    // levels show as a gentle size gain, capped at +31% — outfits wait on the kid caring
   cx.save();
   cx.translate(x, y);
@@ -3416,58 +3417,77 @@ function drawOtter(x, y, s, t, mood) {                   // flat jelly rebuild o
   cx.translate(0, -hop);
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
 
-  var fur = '#b8895c', furDeep = '#9a6a42', cream = '#f2e3cf', ink = '#4a2e1c';
+  var fur = '#b8895c', furDeep = '#8f6038', cream = '#f2e3cf', ink = '#3d2418';
   cx.fillStyle = furDeep;                                // the flat tail peeks behind, right side
-  cx.save(); cx.translate(30, 26); cx.rotate(0.45);
-  cx.beginPath(); cx.ellipse(0, 0, 15, 9, 0, 0, 7); cx.fill(); cx.restore();
-  cx.beginPath();                                        // ears first, tucked behind the head's upper slope — low ears read hamster
-  cx.arc(-25, -49, 7.5, 0, 7); cx.arc(25, -49, 7.5, 0, 7); cx.fill();
-  cx.fillStyle = fur;                                    // head circle + pear body, one fur colour
-  cx.beginPath(); cx.arc(0, -18, 34, 0, 7); cx.fill();
-  cx.beginPath(); cx.ellipse(0, 14, 37, 33, 0, 0, 7); cx.fill();
-  cx.fillStyle = 'rgba(255,255,255,0.16)';               // jelly highlight, upper-left arc
-  cx.beginPath(); cx.ellipse(-16, -30, 12, 7, -0.6, 0, 7); cx.fill();
-  cx.fillStyle = cream;                                  // belly + muzzle patch
-  cx.beginPath(); cx.ellipse(0, 20, 25, 23, 0, 0, 7); cx.fill();
-  cx.beginPath(); cx.ellipse(0, -10, 17, 13, 0, 0, 7); cx.fill();
+  cx.save(); cx.translate(28, 24); cx.rotate(0.45);
+  cx.beginPath(); cx.ellipse(0, 0, 14, 8.5, 0, 0, 7); cx.fill(); cx.restore();
+  cx.fillStyle = furDeep;                                // ears: bumps off the head's upper slope, inner-ear deep — the ref's round nubs
+  cx.beginPath(); cx.arc(-28, -58, 8.5, 0, 7); cx.arc(28, -58, 8.5, 0, 7); cx.fill();
+  cx.fillStyle = fur;                                    // head circle + small pear body — head leads the silhouette
+  cx.beginPath(); cx.arc(0, -24, 40, 0, 7); cx.fill();
+  cx.beginPath(); cx.ellipse(0, 18, 34, 30, 0, 0, 7); cx.fill();
+  cx.fillStyle = 'rgba(90,50,25,0.16)';                  // soft under-shadow: the volume hint flat style can afford
+  cx.beginPath(); cx.ellipse(0, 36, 26, 11, 0, 0, 7); cx.fill();
+  cx.fillStyle = cream;                                  // belly
+  cx.beginPath(); cx.ellipse(0, 22, 24, 21, 0, 0, 7); cx.fill();
+  cx.fillStyle = 'rgba(255,255,255,0.20)';               // jelly highlight, big and upper-left
+  cx.beginPath(); cx.ellipse(-19, -42, 14, 8, -0.7, 0, 7); cx.fill();
+
+  cx.fillStyle = cream;                                  // muzzle patch, wide — the ref's puffed cheeks
+  cx.beginPath(); cx.ellipse(0, -9, 21, 16, 0, 0, 7); cx.fill();
 
   var closed = (t % 4.3) < 0.14 && mood === 'idle';      // the idle blink window
-  cx.fillStyle = ink; cx.strokeStyle = ink; cx.lineWidth = 3; cx.lineCap = 'round';
-  for (var ei = -1; ei <= 1; ei += 2) {                  // eyes: dots idle, ^ arcs cheering, happy lids eating
-    if (closed) { cx.beginPath(); cx.moveTo(ei * 13 - 4, -26); cx.lineTo(ei * 13 + 4, -26); cx.stroke(); }
-    else if (mood !== 'idle') { cx.beginPath(); cx.arc(ei * 13, -24, 5, Math.PI * 1.15, Math.PI * 1.85); cx.stroke(); }
-    else {
-      cx.beginPath(); cx.ellipse(ei * 13, -26, 5.5, 6, 0, 0, 7); cx.fill();
-      cx.fillStyle = '#fff';
-      cx.beginPath(); cx.arc(ei * 13 + 1.8, -28.2, 1.9, 0, 7); cx.fill();
+  for (var ei = -1; ei <= 1; ei += 2) {                  // eyes: huge glossy beads — three-layer highlight is where the 3D charm lives
+    if (closed) {
+      cx.strokeStyle = ink; cx.lineWidth = 3; cx.lineCap = 'round';
+      cx.beginPath(); cx.moveTo(ei * 16 - 5, -28); cx.lineTo(ei * 16 + 5, -28); cx.stroke();
+    } else if (mood !== 'idle') {
+      cx.strokeStyle = ink; cx.lineWidth = 3.5; cx.lineCap = 'round';
+      cx.beginPath(); cx.arc(ei * 16, -26, 6.5, Math.PI * 1.15, Math.PI * 1.85); cx.stroke();
+    } else {
       cx.fillStyle = ink;
+      cx.beginPath(); cx.ellipse(ei * 16, -28, 8.5, 9.5, 0, 0, 7); cx.fill();
+      cx.fillStyle = '#fff';                             // the big highlight, upper-left of the bead
+      cx.beginPath(); cx.ellipse(ei * 16 - 2.8, -31.5, 3.4, 4, 0, 0, 7); cx.fill();
+      cx.beginPath(); cx.arc(ei * 16 + 3.2, -23.5, 1.5, 0, 7); cx.fill();   // the small spark, lower-right
+      cx.fillStyle = 'rgba(255,255,255,0.30)';           // the bottom reflection arc
+      cx.beginPath(); cx.ellipse(ei * 16, -21.5, 4.5, 1.8, 0, 0, 7); cx.fill();
     }
   }
-  cx.fillStyle = furDeep;                                // the nose
-  cx.beginPath(); cx.ellipse(0, -17, 5.2, 4, 0, 0, 7); cx.fill();
-  cx.strokeStyle = ink; cx.lineWidth = 2;                // the mouth, one verb per mood
-  if (mood === 'idle') { cx.beginPath(); cx.arc(0, -14, 5, 0.35, Math.PI - 0.35); cx.stroke(); }
-  else {                                                 // cheer/eat: an open mouth — cream interior, pink tongue; eat chews
+  cx.fillStyle = '#5a3320';                              // the nose + its own spark
+  cx.beginPath(); cx.ellipse(0, -16, 5.5, 4.5, 0, 0, 7); cx.fill();
+  cx.fillStyle = 'rgba(255,255,255,0.5)';
+  cx.beginPath(); cx.ellipse(-1.6, -17.6, 1.5, 1.1, 0, 0, 7); cx.fill();
+  cx.strokeStyle = ink; cx.lineWidth = 2.2; cx.lineCap = 'round';   // the mouth, one verb per mood
+  if (mood === 'idle') {                                 // ω smile — two arcs, the ends lift
+    cx.beginPath(); cx.arc(-3.8, -11, 3.8, Math.PI * 0.12, Math.PI * 0.88); cx.stroke();
+    cx.beginPath(); cx.arc(3.8, -11, 3.8, Math.PI * 0.12, Math.PI * 0.88); cx.stroke();
+  } else {                                               // cheer/eat: an open mouth — deep interior, pink tongue; eat chews
     var chew = mood === 'eat' ? 1 + 0.25 * Math.sin((t - petMoodAt) * 9) : 1;
     cx.fillStyle = '#5c3320';
-    cx.beginPath(); cx.ellipse(0, -8, 6, (mood === 'eat' ? 5 : 7) * chew, 0, 0, 7); cx.fill();
+    cx.beginPath(); cx.ellipse(0, -7, 6.5, (mood === 'eat' ? 5 : 8) * chew, 0, 0, 7); cx.fill();
     cx.fillStyle = '#e88a9a';
-    cx.beginPath(); cx.ellipse(0, -5.5, 3.5, 2.2 * chew, 0, 0, 7); cx.fill();
+    cx.beginPath(); cx.ellipse(0, -4.5, 3.8, 2.4 * chew, 0, 0, 7); cx.fill();
   }
   cx.strokeStyle = 'rgba(255,255,255,0.75)'; cx.lineWidth = 1;   // whiskers, three per side
   for (var wi = -1; wi <= 1; wi += 2) for (var wj = 0; wj < 3; wj++) {
     cx.beginPath();
-    cx.moveTo(wi * 18, -13 + wj * 4);
-    cx.quadraticCurveTo(wi * 27, -12 + wj * 4, wi * 33, -10 + wj * 5.5);
+    cx.moveTo(wi * 21, -12 + wj * 4.5);
+    cx.quadraticCurveTo(wi * 30, -11 + wj * 4.5, wi * 36, -9 + wj * 6);
     cx.stroke();
   }
-  cx.fillStyle = fur;                                    // paw pair — raised cheering, cupped under the scallop while eating
-  var py = mood === 'cheer' ? -8 : 6, px = mood === 'eat' ? 9 : 15;
-  cx.beginPath(); cx.arc(-px, py, 6.5, 0, 7); cx.arc(px, py, 6.5, 0, 7); cx.fill();
-  if (mood === 'eat') drawScallop(0, -2, 0.9);           // the snack itself, held between the paws
+  cx.fillStyle = fur;                                    // paw pair raised on the chest, finger seams on — the ref's "holding" pose
+  var pawY = mood === 'cheer' ? -10 : -1, pawX = mood === 'eat' ? 8 : 12.5;
+  cx.beginPath(); cx.arc(-pawX, pawY, 7.5, 0, 7); cx.arc(pawX, pawY, 7.5, 0, 7); cx.fill();
+  cx.strokeStyle = 'rgba(90,50,25,0.45)'; cx.lineWidth = 1.4;
+  for (var fi = -1; fi <= 1; fi += 2) {
+    cx.beginPath(); cx.moveTo(fi * pawX - 2.5, pawY + 5.5); cx.lineTo(fi * pawX - 2.5, pawY + 7.5); cx.stroke();
+    cx.beginPath(); cx.moveTo(fi * pawX + 2.5, pawY + 5.5); cx.lineTo(fi * pawX + 2.5, pawY + 7.5); cx.stroke();
+  }
+  if (mood === 'eat') drawScallop(0, -4, 0.85);          // the snack itself, held between the paws
   if (mood === 'idle' && PET.sc >= 5 && Date.now() - PET.last > 86400e3) {   // hungry hint: three thought dots, never a penalty face
     cx.fillStyle = 'rgba(255,255,255,0.5)';
-    for (var di = 0; di < 3; di++) { cx.beginPath(); cx.arc(-14 + di * 9, -56, 2.2, 0, 7); cx.fill(); }
+    for (var di = 0; di < 3; di++) { cx.beginPath(); cx.arc(-14 + di * 9, -72, 2.2, 0, 7); cx.fill(); }
   }
   cx.restore();
 }
@@ -3483,7 +3503,7 @@ function feedOtter() {                                   // one tap = five scall
   PET.sc -= 5; PET.fed += 5; PET.last = Date.now();
   savePet();
   petMood = 'eat'; petMoodAt = now();
-  uiSnd('lift');
+  uiSnd('go');                                           // C5-E5-G5 walk-up: the happy munch fanfare ('lift' was never a kind — silent feed, same real-device catch)
 }
 function otterLine() {                                   // one sentence, kid-facing, no error framing — want > guilt
   if (petMood === 'eat' && now() - petMoodAt < 0.9) return '好吃！咔嚓咔嚓～';
