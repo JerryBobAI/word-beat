@@ -10,6 +10,15 @@ const TMP = '/tmp/wb-genvoice-incr';
 const dump = JSON.parse(fs.readFileSync(path.join(__dirname, 'words-dump.json'), 'utf8'));
 const idxPath = path.join(OUT, 'index.json');
 const idx = JSON.parse(fs.readFileSync(idxPath, 'utf8'));
+const LOCK = '/tmp/wb-genvoice-incr.lock';
+if (fs.existsSync(LOCK)) {
+  let alive = false;
+  try { process.kill(+fs.readFileSync(LOCK, 'utf8'), 0); alive = true; } catch {}
+  if (alive) { console.error('ABORT: another genvoice-incr is running (pid ' + fs.readFileSync(LOCK, 'utf8') + ')'); process.exit(1); }
+  fs.rmSync(LOCK, { force: true });
+}
+fs.writeFileSync(LOCK, String(process.pid));
+process.on('exit', () => { try { fs.rmSync(LOCK, { force: true }); } catch {} });
 const have = new Set(Object.keys(idx.clips));
 
 // last existing pack number -> new packs continue after it
@@ -59,9 +68,9 @@ function synth(j, cb) {
   };
   run(0);
 }
-const pool = 6; let ji = 0;
+const pool = 6; let ji = 0; let assembleStarted = false;
 function worker() {
-  if (ji >= jobs.length) { if (done >= jobs.length) assemble(); return; }
+  if (ji >= jobs.length) { if (done >= jobs.length && !assembleStarted) { assembleStarted = true; assemble(); } return; }
   const j = jobs[ji++];
   synth(j, () => { done++; if (done % 200 === 0) console.log(done + '/' + jobs.length + (failed.length ? ' failed=' + failed.length : '')); worker(); });
 }
