@@ -578,6 +578,14 @@ var REVIEW = {};                                        // word -> { s: 1-5, due
 var REVIEW_GAPS = [1, 2, 4, 7, 15];                     // days until the next due date after a clean pass at stage s (GAPS[s]); the stage-5 pass graduates the word
 function saveReview() { try { localStorage.setItem('wb-review', JSON.stringify(REVIEW)); } catch (e) {} }
 try { var rvs = JSON.parse(localStorage.getItem('wb-review') || 'null'); if (rvs && typeof rvs === 'object') REVIEW = rvs; } catch (e) {}
+var runSave = null;                                     // today's unfinished run — a reload lands back mid-run instead of redealing from word 1 (user call 2026-12-07)
+try { runSave = JSON.parse(localStorage.getItem('wb-run') || 'null'); } catch (e) {}
+function saveRun() {
+  if (SHOT) return;
+  runSave = { day: todayStr(), diff: settings.difficulty, words: WORDS.map(function (w) { return w.word; }), ix: wordIx };
+  try { localStorage.setItem('wb-run', JSON.stringify(runSave)); } catch (e) {}
+}
+function clearRun() { runSave = null; try { localStorage.removeItem('wb-run'); } catch (e) {} }
 function todayStr(offsetDays) {                         // local-timezone YYYY-MM-DD — toISOString would drift a late-evening session into tomorrow
   var d = new Date();
   if (offsetDays) d.setDate(d.getDate() + offsetDays);
@@ -801,8 +809,9 @@ function nextWord() {
     }
   }
   wordIx++;
-  if (wordIx < WORDS.length) buildWord(wordIx);
+  if (wordIx < WORDS.length) { saveRun(); buildWord(wordIx); }
   else {
+    clearRun();                         // the run is done — the next entry deals a fresh one
     state = 'result'; resultAt = now(); uiSnd('finish');
     ACH.games++; saveAch();
     unlockBadge('tier');                // a full run always lands Tier Clear — the finisher badge
@@ -836,11 +845,20 @@ function startGame() {
     var kb = rb && rb.due <= t0 ? 0 : seen.indexOf(b.word) >= 0 ? 2 : 1;
     return ka - kb;
   });
-  wordIx = 0; particles = []; floats = []; rings = [];
-  WORDS = deck.slice(0, RUN_LENS[settings.runLen].n);   // the run deals a slice of the tier pool — unseen words still lead (user call, 2026-12-06); the run ends wherever WORDS.length lands, badges and counters follow
+  particles = []; floats = []; rings = [];
+  var resumed = false;                  // today's unfinished run resumes where it left off — a reload must not redeal from word 1 (user call 2026-12-07)
+  if (runSave && runSave.day === todayStr() && runSave.diff === settings.difficulty && runSave.ix > 0 && runSave.ix < runSave.words.length) {
+    var rw = runSave.words.map(function (s) { for (var i = 0; i < deck.length; i++) if (deck[i].word === s) return deck[i]; return null; });
+    if (rw.indexOf(null) < 0) { WORDS = rw; wordIx = runSave.ix; resumed = true; }   // every word still in this tier's pool — resume; otherwise fall through to a fresh deal
+  }
+  if (!resumed) {
+    wordIx = 0;
+    WORDS = deck.slice(0, RUN_LENS[settings.runLen].n);   // the run deals a slice of the tier pool — unseen words still lead (user call, 2026-12-06); the run ends wherever WORDS.length lands, badges and counters follow
+  }
+  saveRun();
   state = 'play';
   uiSnd('go');
-  buildWord(0);
+  buildWord(wordIx);
 }
 
 // ---------------------------------------------------------------- judging
