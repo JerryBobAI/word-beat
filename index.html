@@ -2146,7 +2146,7 @@ function draw() {
     var siL = sentIntro.lay || (sentIntro.lay = layoutSent(sentIntro.t));   // the panel, the glide and the banner share ONE layout — nothing reflows between them (user call, 2026-12-06)
     cx.fillStyle = 'rgba(255,255,255,0.9)';
     drawSentLayout(siL, H * 0.42, siL.fs);          // already the title's final shape: the size and row count it will land in
-    drawZhWrapped(sentIntro.zh, H * 0.42 + siL.rows * siL.lineH + 26, 'rgba(255,255,255,0.5)', Math.min(24, siL.fs * 0.82));   // zh clears the wrapped rows and tracks the title's size — 0.82 keeps the CJK square from out-sizing its Latin line
+    drawZhWrapped(sentIntro.zh, H * 0.42 + siL.rows * siL.lineH + 26, 'rgba(255,255,255,0.5)', Math.min(20, heroFs * 0.82));   // zh clears the wrapped rows; fs anchors heroFs with the SAME expression as the hero line — layoutSent and the banner measure slightly differently (24.2 vs 24.7 on one-liners), and two anchors made the zh visibly swell through the glide (user call, 2026-12-07)
   }
   if (sentFly) {                                   // the read sentence glides up into the hero slot as the drop starts — a handoff, not a cut
     var fp2 = Math.min(1, (t - sentFly.t0) / 0.6);
@@ -2156,8 +2156,8 @@ function draw() {
       var L7 = sentFly.lay;
       cx.fillStyle = 'rgba(255,255,255,0.9)';
       drawSentLayout(L7, H * 0.42 + (heroY - H * 0.42) * fe, L7.fs);   // rows are final from frame one — only y travels (user call, 2026-12-06)
-      var z0 = H * 0.42 + L7.rows * L7.lineH + 26, zFs0 = Math.min(24, L7.fs * 0.82), zFs1 = Math.min(20, heroFs * 0.82);   // both ends track their own layout — the shrink is now a glide, not a step
-      drawZhWrapped(sentFly.zh, z0 + (heroZhY - z0) * fe, 'rgba(255,255,255,0.5)', zFs0 + (zFs1 - zFs0) * fe);   // the wrap rides along
+      var z0 = H * 0.42 + L7.rows * L7.lineH + 26, zFs = Math.min(20, heroFs * 0.82);   // one constant through the glide — same anchor as the intro panel and the hero line, so the size never moves when row counts match
+      drawZhWrapped(sentFly.zh, z0 + (heroZhY - z0) * fe, 'rgba(255,255,255,0.5)', zFs);   // the wrap rides along
     }
   }
   if (heroOut) {                                   // the old sentence lifts out of the title as the next word takes over — a relay, not a swap
