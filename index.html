@@ -146,6 +146,13 @@ function prefetchVoice() {                // the current word's pack plus the ne
   if (c) ensureVoiceBuf(c.f);
   var nx = WORDS[wordIx + 1];
   if (nx) { var c2 = VOICE.idx[nx.word]; if (c2) ensureVoiceBuf(c2.f); }
+  for (var wi = wordIx; wi <= wordIx + 1; wi++) {          // syllable clips live in their own packs — without these the tap falls through to speechSynthesis, which is dead on iPad/iPhone (user 2026-12-07)
+    var wd = WORDS[wi];
+    if (wd && wd.syllables) for (var si = 0; si < wd.syllables.length; si++) {
+      var sc = VOICE.idx[wd.syllables[si]];
+      if (sc) ensureVoiceBuf(sc.f);
+    }
+  }
 }
 function ensureVoiceBuf(f) {              // fetch + decode one pack; keep only the freshest few in memory (iPad RAM safety)
   if (VOICE.bufs[f] || VOICE.loading[f]) return;
@@ -153,7 +160,7 @@ function ensureVoiceBuf(f) {              // fetch + decode one pack; keep only 
   fetch('voice/' + f).then(function (r) { return r.arrayBuffer(); }).then(vdecode).then(function (buf) {
     VOICE.bufs[f] = buf; delete VOICE.loading[f];
     VOICE.ord.push(f);
-    while (VOICE.ord.length > 4) delete VOICE.bufs[VOICE.ord.shift()];
+    while (VOICE.ord.length > 8) delete VOICE.bufs[VOICE.ord.shift()];   // word + syllable packs of two words need more than 4 slots
   }).catch(function () { delete VOICE.loading[f]; });
 }
 var vq = [], vqBusy = false, vqSrc = null; // speechSynthesis queued natively; BufferSources don't — keep our own FIFO
