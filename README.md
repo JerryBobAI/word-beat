@@ -4,9 +4,11 @@
 
 线上版本：[onemac.fun/word-beat/](https://onemac.fun/word-beat/)
 
+Word Beat is a browser rhythm game for 6–8 year olds: the syllables of a word become falling notes. Hit a note and the syllable is spoken; clear the word and it plays back. No signup, no uploads — everything runs in one HTML file.
+
 ## 玩法
 
-- 100 词按难度分级，键盘 D F J K 四车道或触屏点按
+- 1,595 词、7 个难度档，键盘 D F J K 四车道或触屏点按
 - 判定窗口、连击与朗读时轴都绑在音节上，谱面数据按 chart JSON schema 组织（`words.json`）
 - 记录留本地，无账号无上传
 
@@ -23,7 +25,7 @@ npx serve .        # 或 python3 -m http.server
 ```
 index.html    全部游戏逻辑（单文件）
 words.json    词库 + 音节切分 + 谱面数据
-voice/        词与音节朗读音频（651 词 / 5678 clips；大资产，走 R2）
+voice/        词与音节朗读音频（13,928 个片段，切片自 1,596 个音频文件，约 200 MB）
 icons.json    PWA 图标清单
 tools/        词表与谱面生成工具
 ```
@@ -36,4 +38,8 @@ tools/        词表与谱面生成工具
 npx wrangler r2 object put onemac-audio/word-beat/voice/<file> --remote
 ```
 
-GitHub 仓库用途：源码备份（JerryBobAI/word-beat，private）。
+GitHub 仓库：[JerryBobAI/word-beat](https://github.com/JerryBobAI/word-beat)，MIT License。仓库包含约 200 MB 预生成音频；只需要代码时可 `git clone --filter=blob:none` 浅取，或 `git sparse-checkout set index.html words.json tools`。
+
+## License
+
+MIT
