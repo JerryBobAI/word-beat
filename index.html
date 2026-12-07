@@ -3300,11 +3300,10 @@ function drawStart() {
     cx.fillText('键盘 D F J K  ·  空格 确认 / 暂停', W / 2, BY + 58 * S);
   }
   var bp = bookPill();                                   // card-book door: the collection loop gets its own page
-  var bpa = 0.5 + 0.5 * Math.sin(t * 2.2);
-  cx.strokeStyle = 'rgba(255,255,255,' + (0.16 + 0.14 * bpa) + ')';
+  cx.strokeStyle = 'rgba(255,255,255,0.3)';              // steady, not breathing — the start screen already has the pill glowing to tap (user call, 2026-12-07)
   cx.lineWidth = 2;
   roundRect(bp.x, bp.y, bp.w, bp.h, bp.h / 2); cx.stroke();
-  cx.fillStyle = 'rgba(255,255,255,' + (0.45 + 0.3 * bpa) + ')';
+  cx.fillStyle = 'rgba(255,255,255,0.6)';
   cx.font = '600 ' + Math.round(14 * S) + 'px ' + FONT;
   cx.fillText('词卡册 · CARD BOOK · ' + bookCount(), W / 2, bp.y + bp.h / 2);
   drawMark();                                          // provenance stamp: survives screenshots and reuploads
