@@ -544,7 +544,8 @@ var settings = { difficulty: 0, runLen: 0, echoWord: false, echoSent: false, chu
 var IS_TOUCH = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);   // coarse pointer ONLY — 'ontouchstart' in window is always true on desktop Chrome and mis-fired every touch downgrade on Macs (fonts, copy, pads all shrank)
 if (/[?&]touch/.test(location.search)) IS_TOUCH = true;   // staging: audit the touch-only path on a desktop
 function saveSet() { try { localStorage.setItem('wb-settings', JSON.stringify(settings)); } catch (e) {} }
-var ACH = { unlocked: {}, defuseTotal: 0, words: {}, games: 0 };    // badge wall + lifetime counters — the collection loop's long memory
+var ACH = { unlocked: {}, defuseTotal: 0, words: {}, games: 0, best: 0, total: 0 };   // badge wall + lifetime counters + score memory (best/total, pov-ride-world's pov.best borrow) — the collection loop's long memory
+var runRecFlag = null, runRecPrev = 0;                 // this run vs the lifetime best: 'new' broke it, 'first' is the maiden run — the result card reads these
 try {                                                   // only known shapes merge back; stale or foreign payloads can't poison it
   var achSaved = JSON.parse(localStorage.getItem('wb-achievements') || 'null');
   if (achSaved) { ACH.unlocked = achSaved.unlocked || {}; ACH.defuseTotal = achSaved.defuseTotal | 0; ACH.words = achSaved.words || {}; ACH.games = achSaved.games | 0; }
@@ -821,7 +822,12 @@ function nextWord() {
   else {
     clearRun();                         // the run is done — the next entry deals a fresh one
     state = 'result'; resultAt = now(); uiSnd('finish');
-    ACH.games++; saveAch();
+    ACH.games++;
+    ACH.total += score;                                  // lifetime scoreboard — every run's points keep accruing (pov-ride-world borrow, user call 2026-12-07)
+    runRecFlag = score <= 0 ? null : !ACH.best ? 'first' : score > ACH.best ? 'new' : null;
+    runRecPrev = ACH.best || 0;                          // captured BEFORE the best moves — the result card shows what the record was
+    if (runRecFlag === 'new') ACH.best = score;
+    saveAch();
     unlockBadge('tier');                // a full run always lands Tier Clear — the finisher badge
     if (!missN) unlockBadge('clean');   // zero misses across the whole deck — the run of a life
   }
@@ -2801,13 +2807,13 @@ function drawScoreTab(b, m) {            // the run's trophies and the rules tha
   var tight = ch < 235;
   var r = tight ? 18 : 24;
   var s1 = ch * 0.40, s2 = ch * 0.26;    // badge / record / scoring — section heights with visible air between them
-  tabCaption('徽章 · BADGES', top + 12);
-  drawBadgeRow(cx, W / 2, top + s1 * 0.52, Math.min(r, Math.floor((b.w - 184) / 10)));   // five coins at gap 2r+40 = 10r+160 wide — squeeze r before the row bleeds past the narrowed panel
   var learned = Object.keys(ACH.words).length;
+  tabCaption('徽章 · BADGES · 学会 ' + learned + ' / 100 词', top + 12);   // learned count lives in the caption — the record row below wants its fourth slot back
+  drawBadgeRow(cx, W / 2, top + s1 * 0.52, Math.min(r, Math.floor((b.w - 184) / 10)));   // five coins at gap 2r+40 = 10r+160 wide — squeeze r before the row bleeds past the narrowed panel
   var y2 = top + s1 + 8;
   tabCaption('战绩 · RECORD', y2 + 12);
-  var stats = [[ACH.games, '局对局'], [ACH.defuseTotal, '累计拆雷'], [learned + ' / 100', '学会词数']];
-  var bw = b.w / 3;
+  var stats = [[ACH.best || 0, '历史最高'], [ACH.total || 0, '累计得分'], [ACH.games, '局对局'], [ACH.defuseTotal, '累计拆雷']];   // best/total lead — the pov-ride-world scoreboard borrow (user call, 2026-12-07)
+  var bw = b.w / 4;
   for (var i = 0; i < stats.length; i++) {
     var bx = b.x + bw * (i + 0.5);
     cx.fillStyle = 'rgba(255,255,255,0.85)'; cx.font = '700 ' + (tight ? 16 : 20) + 'px ' + FONT;
@@ -3501,8 +3507,11 @@ function drawResult() {
   while (titleFs > 24 && cx.measureText('SESSION COMPLETE').width > W - 32) { titleFs -= 2; cx.font = '600 ' + titleFs + 'px ' + FONT; }
   cx.fillStyle = '#fff';
   cx.fillText('SESSION COMPLETE', W / 2, H * 0.185);
-  cx.font = '19px ' + FONT; cx.fillStyle = '#8a93ad';
-  cx.fillText(dateStr + ' · L' + (settings.difficulty + 1) + ' · 第 ' + ACH.games + ' 局', W / 2, H * 0.228);
+  cx.font = '19px ' + FONT;
+  var metaLine = dateStr + ' · L' + (settings.difficulty + 1) + ' · 第 ' + ACH.games + ' 局 · ' +
+    (runRecFlag === 'new' ? '★ 新纪录 · 原最佳 ' + runRecPrev : runRecFlag === 'first' ? '首次成绩' : '最佳 ' + (ACH.best || 0));
+  cx.fillStyle = runRecFlag === 'new' ? '#ffe14d' : '#8a93ad';
+  cx.fillText(metaLine, W / 2, H * 0.228);
   cx.font = '700 58px ' + FONT; cx.fillStyle = '#ffe14d';
   cx.fillText(score, W / 2, H * 0.285);                        // the score finally headlines the result screen
   cx.font = '17px ' + FONT;
@@ -3524,18 +3533,24 @@ function drawResult() {
   } else {
     segLine(accSegs.concat([{ t: ' · ', c: '#ccc' }], statSegs), H * 0.345);
   }
+  var sq = H < 780 ? Math.max(0.78, (H - 260) / 520) : 1;      // short-viewport squeeze: everything below the stats slides up proportionally — fixed H factors piled CARD BOOK, the wall and the pill into one collision (user screenshot, 2026-12-07)
   var badgeY = Math.max(H * 0.415, twoLine ? H * 0.345 + 60 : H * 0.345 + 40);   // coins never kiss the stat line — the two-line phone split ate the fixed 0.415 gap on short viewports (真机 2026-12-06)
   drawBadgeRow(cx, W / 2, badgeY, Math.min(28, (W - 48 - 160) / 10));   // five coins at gap 2r+40 = 10r+160 wide — squeeze r on phones so the row stays inside (drawBadgeRow's own tight-squeeze formula)
   // card book: every played word becomes a tilted polaroid — v1's collection loop, seeded here
   cx.fillStyle = '#8a93ad'; cx.font = '600 16px ' + FONT;
-  cx.fillText(wordIx > 15 ? '词卡收集 · CARD BOOK · ' + wordIx + ' 张' : '词卡收集 · CARD BOOK', W / 2, H * 0.55);
+  var cbY = Math.max(badgeY + 58, H * 0.345 + (H * 0.55 - H * 0.345) * sq);   // badge names + breathing room floor, else the squeezed slot
+  cx.fillText(wordIx > 15 ? '词卡收集 · CARD BOOK · ' + wordIx + ' 张' : '词卡收集 · CARD BOOK', W / 2, cbY);
   var cw = 88, ch = 62, cgx = 12, cgy = 14, ccols = 5;
   if (W < 560) {                                 // phone: 4 columns of slimmed cards, three rows cap the wall — 5×88px bled past a 390pt screen (review 2026-12-06)
     ccols = 4; cw = Math.min(88, (W - 40 - 3 * cgx) / ccols); ch = 52; cgy = 10;
+  } else if (H < 680) {                          // short desktop window: slimmer cards buy back a second row (user screenshot, 2026-12-07)
+    cw = 76; ch = 52; cgx = 10; cgy = 10;
   }
   var cgrid = ccols * cw + (ccols - 1) * cgx;
-  var ccx0 = W / 2 - cgrid / 2, cy0 = H * 0.60;
-  var rowsCap = W < 560 ? 2 : 3;                 // phone caps the wall at two rows — three pushed the share pill under Safari's URL bar on a ~745pt viewport (user call, 2026-12-06)
+  var ccx0 = W / 2 - cgrid / 2, cy0 = Math.max(cbY + 30, H * 0.345 + (H * 0.60 - H * 0.345) * sq);
+  var rowH = ch + cgy;
+  var rowsFit = Math.max(1, Math.floor((H - cy0 - (W < 560 ? 132 : 108) - 40) / rowH));   // rows the viewport can hold above the pill — the wall yields rows before the pill lands on it
+  var rowsCap = Math.min(W < 560 ? 2 : 3, rowsFit);
   var showN = ccols * rowsCap;                   // phone shows 8, desktop 15; the counter line keeps the played total
   var cfrom = Math.max(0, wordIx - showN);
   for (var ci = cfrom; ci < wordIx; ci++) {
@@ -3650,6 +3665,7 @@ if (SHOT) {
   }
   else if (/[?&]shot=9/.test(location.search)) {   // result card staging: a finished run, two fresh badges, 97/100 learned
     state = 'result'; wordIx = 25; score = 522; maxCombo = 23; perfectN = 18; goodN = 5; missN = 2; runDefuses = 4; ACH.games = 12;
+    runRecFlag = 'new'; runRecPrev = 480; ACH.best = 522; ACH.total = 3216;   // pose as the record-breaking run the meta line advertises
     for (var wi9 = 0; wi9 < 97; wi9++) ACH.words['w' + wi9] = 1;
     ACH.unlocked = { clean: 1, combo: 1, mines: 1, tier: 1 };
     newBadges = ['combo', 'mines'];
