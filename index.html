@@ -490,16 +490,47 @@ function ensureAudio() {
     us.buffer = ub; us.connect(actx.destination); us.start(0);
   } catch (e) { actx = null; }
 }
-function tickSound(t, strong) {
-  if (!actx) return;
+var TICKS = [                            // backing-beat voices, metronome-style — 0 is a real stop (the beat silences), 1 is the original wood
+  { name: '关闭', en: 'OFF' },
+  { name: '木块', en: 'WOOD' },
+  { name: '机械', en: 'METAL' },
+  { name: '电子', en: 'BEEP' },
+  { name: '鼓点', en: 'DRUM' }
+];
+function tickSound(t, strong) {          // strong = the downbeat of each 4-beat bar — the accent is what makes a metronome read as music, not noise
+  if (!actx || !settings.tick) return;   // OFF is a real pick: silence, not the fallback voice (the settings preview answers a 0-pick with the deny sound instead)
   var o = actx.createOscillator(), g = actx.createGain();
-  o.type = 'sine';
-  o.frequency.setValueAtTime(strong ? 880 : 440, t);
-  o.frequency.exponentialRampToValueAtTime(strong ? 220 : 330, t + 0.06);
-  g.gain.setValueAtTime(strong ? 0.5 : 0.22, t);
-  g.gain.exponentialRampToValueAtTime(0.001, t + 0.09);
-  o.connect(g); g.connect(actx.destination);
-  o.start(t); o.stop(t + 0.1);
+  if (settings.tick === 2) {             // METAL: a square click at ~2kHz — the mechanical pendulum wand's tick, all attack no body
+    o.type = 'square';
+    o.frequency.setValueAtTime(strong ? 2300 : 1800, t);
+    g.gain.setValueAtTime(strong ? 0.18 : 0.11, t);
+    g.gain.exponentialRampToValueAtTime(0.001, t + 0.03);
+    o.connect(g); g.connect(actx.destination);
+    o.start(t); o.stop(t + 0.04);
+  } else if (settings.tick === 3) {      // BEEP: pure sine, the accent an octave up — electronic metronome
+    o.type = 'sine';
+    o.frequency.setValueAtTime(strong ? 1318 : 880, t);
+    g.gain.setValueAtTime(strong ? 0.26 : 0.15, t);
+    g.gain.exponentialRampToValueAtTime(0.001, t + 0.07);
+    o.connect(g); g.connect(actx.destination);
+    o.start(t); o.stop(t + 0.08);
+  } else if (settings.tick === 4) {      // DRUM: a low triangle drop, the accent lands heavier — felt in the chest more than heard
+    o.type = 'triangle';
+    o.frequency.setValueAtTime(strong ? 220 : 170, t);
+    o.frequency.exponentialRampToValueAtTime(60, t + 0.10);
+    g.gain.setValueAtTime(strong ? 0.5 : 0.3, t);
+    g.gain.exponentialRampToValueAtTime(0.001, t + 0.12);
+    o.connect(g); g.connect(actx.destination);
+    o.start(t); o.stop(t + 0.13);
+  } else {                               // WOOD (default): the original sine glide down — a knuckle on wood
+    o.type = 'sine';
+    o.frequency.setValueAtTime(strong ? 880 : 440, t);
+    o.frequency.exponentialRampToValueAtTime(strong ? 220 : 330, t + 0.06);
+    g.gain.setValueAtTime(strong ? 0.5 : 0.22, t);
+    g.gain.exponentialRampToValueAtTime(0.001, t + 0.09);
+    o.connect(g); g.connect(actx.destination);
+    o.start(t); o.stop(t + 0.1);
+  }
 }
 function pianoNote(freq, when, vol) { // hit voice — synth recipe comes from TONES[settings.tone]
   if (!actx) return;
@@ -540,7 +571,7 @@ var shake = 0, bgShake = 0, pulse = 0, punch = 0, overlayA = 0;   // bgShake: bo
 var hitFlashLane = -1, hitFlashAt = -9;
 
 var phase = 'word';                     // 'word' | 'sentence'
-var settings = { difficulty: 0, runLen: 1, echoWord: false, echoSent: false, chunkFirst: true, tick: true, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0 };   // difficulty 0 = starter 500; runLen 1 = 10 words a run — the default held at 10 while the ladder grew a 5-word MINI bottom (user call, 2026-12-07); bombs are opt-in; keycaps 0 = D F J K for keyboard beginners
+var settings = { difficulty: 0, runLen: 1, echoWord: false, echoSent: false, chunkFirst: true, tick: 1, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0 };   // difficulty 0 = starter 500; runLen 1 = 10 words a run — the default held at 10 while the ladder grew a 5-word MINI bottom (user call, 2026-12-07); bombs are opt-in; keycaps 0 = D F J K for keyboard beginners
 var IS_TOUCH = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);   // coarse pointer ONLY — 'ontouchstart' in window is always true on desktop Chrome and mis-fired every touch downgrade on Macs (fonts, copy, pads all shrank)
 if (/[?&]touch/.test(location.search)) IS_TOUCH = true;   // staging: audit the touch-only path on a desktop
 function saveSet() { try { localStorage.setItem('wb-settings', JSON.stringify(settings)); } catch (e) {} }
@@ -1667,11 +1698,12 @@ setInterval(function () {
 
 // ---------------------------------------------------------------- metronome scheduler
 setInterval(function () {
-  if (!actx || state !== 'play' || paused || !settings.tick) return;   // tick off: nextTick keeps advancing so nothing backlogs
+  if (!actx || state !== 'play' || paused || !settings.tick) return;   // tick off (0 = the OFF pick): nextTick keeps advancing so nothing backlogs
   var t = actx.currentTime;
   if (nextTick < t) nextTick = t + 0.05;
   while (nextTick < t + 0.25) {
-    tickSound(nextTick, false);
+    tickSound(nextTick, tickN % 4 === 0);   // every 4th beat rings strong — a bar needs its downbeat to lean on
+    tickN++;
     nextTick += BEAT;
   }
 }, 90);
@@ -2726,7 +2758,7 @@ var SETTING_ROWS = [
   { key: 'echoSent',   label: '跟读句子',   en: 'ECHO SENTENCE', tab: 2 },
   { key: 'chunkFirst', label: '句子先分块', en: 'CHUNK FIRST', needs: 'echoSent', tab: 2 },
   { key: 'bombs',      label: '炸弹关卡',   en: 'BOMBS', tab: 0 },
-  { key: 'tick',       label: '节拍底音',   en: 'METRONOME', tab: 1 },
+  { key: 'tick',       label: '节拍底音',   en: 'METRONOME', tone: true, voices: TICKS, tab: 1 },
   { key: 'book',   label: '词卡册',             en: 'CARD BOOK', tab: 5, nav: true },
   { key: 'pet',    label: '獭獭 · 喂扇贝',      en: 'OTTER',     tab: 5, nav: true },
   { key: 'author', label: '作者 JerryBobAI',    en: 'AUTHOR',    tab: 5, link: 'https://github.com/JerryBobAI' },
@@ -3081,6 +3113,7 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
           var pt0 = actx.currentTime + 0.05;
           for (var pi = 0; pi < 4; pi++) pianoNote(PENTA[pi % PENTA.length], pt0 + pi * 0.09, 0.8);
         } else if (r.key === 'typeSnd') typeKey('a');   // one keystroke of the picked voice
+        else if (r.key === 'tick') { if (settings.tick) tickSound(actx.currentTime + 0.05, true); else uiSnd('deny'); }   // one strong beat of the picked tick — the OFF pick answers with the deny alone: that tier is silence, hear it by absence
         else keyThump();
       }
     } else {                                           // toggles take the whole row — a bigger target for small fingers
