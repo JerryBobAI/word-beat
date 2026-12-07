@@ -553,6 +553,22 @@ try {                                                   // only known shapes mer
   }
 } catch (e) {}
 function saveAch() { try { localStorage.setItem('wb-achievements', JSON.stringify(ACH)); } catch (e) {} }
+var PET = { sc: 0, fed: 0, last: 0 };                   // 獭獭养成账本：sc = scallop wallet · fed = lifetime scallops eaten (levels ride on it) · last = last feeding ts — merge-back copied from ACH
+try {
+  var petSaved = JSON.parse(localStorage.getItem('wb-pet') || 'null');
+  if (petSaved) { PET.sc = petSaved.sc | 0; PET.fed = petSaved.fed | 0; PET.last = petSaved.last | 0; }
+} catch (e) {}
+function savePet() { try { localStorage.setItem('wb-pet', JSON.stringify(PET)); } catch (e) {} }
+function petLv() { return 1 + Math.floor(PET.fed / 30); }   // every 30 scallops = one level; W1 shows the number + a size bonus, outfits wait on the kid caring
+function petRecent() {                                   // the retention gauge: distinct days + runs in ACH.hist's window — the "came back ≥3 days a week" verdict needs no new storage, the hist timestamps already carry it
+  var days = {}, n = 0;
+  for (var i = 0; i < ACH.hist.length; i++) {
+    var d = new Date(ACH.hist[i].ts), key = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+    if (!days[key]) { days[key] = 1; n++; }
+  }
+  return { days: n, runs: ACH.hist.length };
+}
+var petMood = 'idle', petMoodAt = -9;                    // transient: 'cheer' after a tap, 'eat' after feeding — drawOtter reads it, 0.9s windows then back to idle
 var BADGES = [                                          // v1 wall: five badges — the first lands within a sitting, that's the hook
   { id: 'clean', name: '首次全对', hue: '#ffe14d' },
   { id: 'combo', name: '连击 20', hue: '#ff9d4d' },
@@ -835,6 +851,8 @@ function nextWord() {
     ACH.hist.unshift({ ts: Date.now(), sc: score, mc: maxCombo, pf: perfectN, gd: goodN, ms: missN, df: runDefuses, g: ACH.games, dl: settings.difficulty, rec: runRecFlag, pv: runRecPrev, ws: WORDS.slice(0, wordIx).map(function (w) { return w.word; }) });   // the run's full snapshot — the history tab replays it verbatim, word wall included (user call, 2026-12-07)
     if (ACH.hist.length > 20) ACH.hist.length = 20;      // newest 20 stay; older runs age out like pov-ride-world's cap-30 log
     saveAch();
+    PET.sc += 1 + perfectN + runDefuses;                 // 獭獭的工钱: 1 per run + perfects + defuses — a 20-word clean-ish run lands ~12-21 scallops, one feeding (5) costs about half a run (user call 2026-12-07)
+    savePet();
     unlockBadge('tier');                // a full run always lands Tier Clear — the finisher badge
     if (!missN) unlockBadge('clean');   // zero misses across the whole deck — the run of a life
   }
@@ -1480,7 +1498,20 @@ function tap(x, y) {
     if (x >= sp.x && x <= sp.x + sp.w && y >= sp.y && y <= sp.y + sp.h) { startGame(); return; }
     var bp = bookPill();
     if (WORDS_ALL && x >= bp.x && x <= bp.x + bp.w && y >= bp.y && y <= bp.y + bp.h) { bookFrom = 'start'; state = 'book'; bookScroll = 0; return; }
+    var osp = otterSpot();               // 獭獭: first tap says hi (cheer), a quick second tap walks into the feeding page — one critter, two depths
+    var odx = x - osp.x, ody = y - osp.y;
+    if (odx * odx + ody * ody <= osp.r * osp.r) {
+      if (petMood === 'cheer' && now() - petMoodAt < 0.9) { state = 'pet'; petMood = 'idle'; uiSnd('close'); }
+      else { petMood = 'cheer'; petMoodAt = now(); uiSnd('lift'); }
+      return;
+    }
     tryLogoTap(x, y); return;
+  }
+  if (state === 'pet') {                 // the feeding page: back pill walks out, feed pill feeds — anything else is ignored
+    var pp = petPills();
+    if (x >= pp.back.x && x <= pp.back.x + pp.back.w && y >= pp.back.y && y <= pp.back.y + pp.back.h) { state = 'start'; uiSnd('close'); return; }
+    if (x >= pp.feed.x && x <= pp.feed.x + pp.feed.w && y >= pp.feed.y && y <= pp.feed.y + pp.feed.h) { feedOtter(); return; }
+    return;
   }
   if (state === 'result') {              // the pill exports the share card; anywhere else restarts — the hint says so, and touch-only kids need it
     if (now() - resultAt < 0.8) return;  // the last chart's splash clicks must not throw the card away — a beat of arrival time before restart fires (review 2026-12-06)
@@ -1549,6 +1580,7 @@ window.addEventListener('keydown', function (e) {
     if (awaitRepeat) { confirmRepeat(); return; } // space confirms the repeat, not pause
     if (typing && state === 'play') { handleType(' '); return; }   // space types a space — or sails on when done
     if (state === 'book') { state = bookFrom; return; }   // space and Esc both walk out of the book — space must NOT fall through to startGame
+    if (state === 'pet') { state = 'start'; return; }     // same rule for the feeding page — space exits, never starts
     if (state === 'play') {
       if (performance.now() - confirmAt > 400) togglePause();
     } else startGame();                            // space is the only way in — no stray key, no stray tap
@@ -1557,6 +1589,7 @@ window.addEventListener('keydown', function (e) {
   if (k === 'escape') {
     if (settingsOpen) { if (settingsTab === 4 && histOpen >= 0) { histOpen = -1; return; } closeSettings(); return; }   // Esc closes the replay first, then the panel
     if (state === 'book') { state = bookFrom; return; }
+    if (state === 'pet') { state = 'start'; return; }
   }
   if (k === 'enter' && replayView && replayView.forceDone) {   // wedged playback: Enter force-continues
     replayView.forceDone();
@@ -1800,6 +1833,7 @@ function draw() {
   if (state === 'result') { drawResult(); cx.restore(); drawChrome(t); return; }
   if (state === 'icons') { drawIconSheet(); cx.restore(); return; }
   if (state === 'book') { drawBook(); cx.restore(); return; }
+  if (state === 'pet') { drawPet(); cx.restore(); return; }   // the feeding page owns the frame like the book does — no play layers behind it
 
   if (!WORDS || !WORDS[wordIx]) { cx.restore(); drawChrome(t); return; }   // deck not dealt yet (shot staging waits on the async words.json) — chrome only, no ERR frame
   var wd = WORDS[wordIx];               // no countdown — blocks start falling straight away
@@ -2880,7 +2914,8 @@ function drawScoreTab(b, m) {            // the run's trophies and the rules tha
   tabCaption('徽章 · BADGES · 学会 ' + learned + ' / 100 词', top + 12);   // learned count lives in the caption — the record row below wants its fourth slot back
   drawBadgeRow(cx, W / 2, top + s1 * 0.52, Math.min(r, Math.floor((b.w - 184) / 10)));   // five coins at gap 2r+40 = 10r+160 wide — squeeze r before the row bleeds past the narrowed panel
   var y2 = top + s1 + 8;
-  tabCaption('战绩 · RECORD', y2 + 12);
+  var rc = petRecent();
+  tabCaption('战绩 · RECORD · 近7天 ' + rc.days + ' 天 ' + rc.runs + ' 局', y2 + 12);   // the retention gauge rides the caption — no new storage, hist timestamps already carry it (2026-12-07)
   var stats = [[ACH.best || 0, '历史最高'], [ACH.total || 0, '累计得分'], [ACH.games, '局对局'], [ACH.defuseTotal, '累计拆雷']];   // best/total lead — the pov-ride-world scoreboard borrow (user call, 2026-12-07)
   var bw = b.w / 4;
   for (var i = 0; i < stats.length; i++) {
@@ -3344,6 +3379,152 @@ function doShareBook() {                               // native share sheet fir
   } catch (err) { /* fall through to save */ }
   doSaveBook();
 }
+// ---------------------------------------------------------------- pet otter
+// 獭獭（voice-gallery mascot-otter-ref.png 的扁平果冻化重绘）: 养成循环 W1 —
+// 打局赚扇贝 → 獭獭页喂食 → 等级长体型。不进游戏画面（谱面纯净纪律），
+// 入口 = 启动页海獭本尊；情绪只做期待不做惩罚（儿童产品纪律）。
+function otterSpot() {                                   // the start-page perch, draw/tap share one truth (startPill discipline); desktop sits low-left (drawMark owns low-right), phones perch top-left clear of the pill stack
+  var s = W >= 560 ? 1 : 0.82;
+  return W >= 560 ? { x: 84, y: H - 118, s: s, r: 52 } : { x: 58, y: 112, s: s, r: 46 };
+}
+function drawScallop(x, y, s) {                          // the currency: a little fan shell — hinge dot, three ribs, cream on coral
+  cx.save();
+  cx.translate(x, y); cx.scale(s, s);
+  cx.fillStyle = '#f4c9a8';
+  cx.beginPath();
+  cx.moveTo(0, 6);
+  cx.arc(0, 6, 11, Math.PI * 1.08, Math.PI * 1.92);      // the fan opens upward
+  cx.closePath(); cx.fill();
+  cx.strokeStyle = 'rgba(122,74,44,0.55)'; cx.lineWidth = 1;
+  for (var i = -1; i <= 1; i++) {                        // three ribs
+    cx.beginPath();
+    cx.moveTo(0, 6);
+    cx.quadraticCurveTo(i * 5.5, 0, i * 8.5, -4.5);
+    cx.stroke();
+  }
+  cx.fillStyle = '#c8834f';
+  cx.beginPath(); cx.arc(0, 6, 3.2, 0, 7); cx.fill();    // the hinge
+  cx.restore();
+}
+function drawOtter(x, y, s, t, mood) {                   // flat jelly rebuild of mascot-otter-ref: brown dumpling body, cream belly, big eyes, whiskers, one paw pair; mood idle|cheer|eat
+  var lvBoost = 1 + Math.min(petLv() - 1, 9) * 0.035;    // levels show as a gentle size gain, capped at +31% — outfits wait on the kid caring
+  cx.save();
+  cx.translate(x, y);
+  var breathe = 1 + 0.015 * Math.sin(t * 2.4);
+  var hop = mood === 'cheer' ? Math.abs(Math.sin((t - petMoodAt) * 6.5)) * 16 : 0;
+  cx.scale(s * lvBoost * breathe, s * lvBoost * breathe * (1 - hop * 0.004));
+  cx.translate(0, -hop);
+  cx.textAlign = 'center'; cx.textBaseline = 'middle';
+
+  var fur = '#b8895c', furDeep = '#9a6a42', cream = '#f2e3cf', ink = '#4a2e1c';
+  cx.fillStyle = furDeep;                                // the flat tail peeks behind, right side
+  cx.save(); cx.translate(30, 26); cx.rotate(0.45);
+  cx.beginPath(); cx.ellipse(0, 0, 15, 9, 0, 0, 7); cx.fill(); cx.restore();
+  cx.beginPath();                                        // ears first, tucked behind the head's upper slope — low ears read hamster
+  cx.arc(-25, -49, 7.5, 0, 7); cx.arc(25, -49, 7.5, 0, 7); cx.fill();
+  cx.fillStyle = fur;                                    // head circle + pear body, one fur colour
+  cx.beginPath(); cx.arc(0, -18, 34, 0, 7); cx.fill();
+  cx.beginPath(); cx.ellipse(0, 14, 37, 33, 0, 0, 7); cx.fill();
+  cx.fillStyle = 'rgba(255,255,255,0.16)';               // jelly highlight, upper-left arc
+  cx.beginPath(); cx.ellipse(-16, -30, 12, 7, -0.6, 0, 7); cx.fill();
+  cx.fillStyle = cream;                                  // belly + muzzle patch
+  cx.beginPath(); cx.ellipse(0, 20, 25, 23, 0, 0, 7); cx.fill();
+  cx.beginPath(); cx.ellipse(0, -10, 17, 13, 0, 0, 7); cx.fill();
+
+  var closed = (t % 4.3) < 0.14 && mood === 'idle';      // the idle blink window
+  cx.fillStyle = ink; cx.strokeStyle = ink; cx.lineWidth = 3; cx.lineCap = 'round';
+  for (var ei = -1; ei <= 1; ei += 2) {                  // eyes: dots idle, ^ arcs cheering, happy lids eating
+    if (closed) { cx.beginPath(); cx.moveTo(ei * 13 - 4, -26); cx.lineTo(ei * 13 + 4, -26); cx.stroke(); }
+    else if (mood !== 'idle') { cx.beginPath(); cx.arc(ei * 13, -24, 5, Math.PI * 1.15, Math.PI * 1.85); cx.stroke(); }
+    else {
+      cx.beginPath(); cx.ellipse(ei * 13, -26, 5.5, 6, 0, 0, 7); cx.fill();
+      cx.fillStyle = '#fff';
+      cx.beginPath(); cx.arc(ei * 13 + 1.8, -28.2, 1.9, 0, 7); cx.fill();
+      cx.fillStyle = ink;
+    }
+  }
+  cx.fillStyle = furDeep;                                // the nose
+  cx.beginPath(); cx.ellipse(0, -17, 5.2, 4, 0, 0, 7); cx.fill();
+  cx.strokeStyle = ink; cx.lineWidth = 2;                // the mouth, one verb per mood
+  if (mood === 'idle') { cx.beginPath(); cx.arc(0, -14, 5, 0.35, Math.PI - 0.35); cx.stroke(); }
+  else {                                                 // cheer/eat: an open mouth — cream interior, pink tongue; eat chews
+    var chew = mood === 'eat' ? 1 + 0.25 * Math.sin((t - petMoodAt) * 9) : 1;
+    cx.fillStyle = '#5c3320';
+    cx.beginPath(); cx.ellipse(0, -8, 6, (mood === 'eat' ? 5 : 7) * chew, 0, 0, 7); cx.fill();
+    cx.fillStyle = '#e88a9a';
+    cx.beginPath(); cx.ellipse(0, -5.5, 3.5, 2.2 * chew, 0, 0, 7); cx.fill();
+  }
+  cx.strokeStyle = 'rgba(255,255,255,0.75)'; cx.lineWidth = 1;   // whiskers, three per side
+  for (var wi = -1; wi <= 1; wi += 2) for (var wj = 0; wj < 3; wj++) {
+    cx.beginPath();
+    cx.moveTo(wi * 18, -13 + wj * 4);
+    cx.quadraticCurveTo(wi * 27, -12 + wj * 4, wi * 33, -10 + wj * 5.5);
+    cx.stroke();
+  }
+  cx.fillStyle = fur;                                    // paw pair — raised cheering, cupped under the scallop while eating
+  var py = mood === 'cheer' ? -8 : 6, px = mood === 'eat' ? 9 : 15;
+  cx.beginPath(); cx.arc(-px, py, 6.5, 0, 7); cx.arc(px, py, 6.5, 0, 7); cx.fill();
+  if (mood === 'eat') drawScallop(0, -2, 0.9);           // the snack itself, held between the paws
+  if (mood === 'idle' && PET.sc >= 5 && Date.now() - PET.last > 86400e3) {   // hungry hint: three thought dots, never a penalty face
+    cx.fillStyle = 'rgba(255,255,255,0.5)';
+    for (var di = 0; di < 3; di++) { cx.beginPath(); cx.arc(-14 + di * 9, -56, 2.2, 0, 7); cx.fill(); }
+  }
+  cx.restore();
+}
+function petPills() {                                    // feeding page geometry, draw/tap one truth
+  var can = PET.sc >= 5;
+  return {
+    back: { x: 14, y: 24, w: 40, h: 40 },
+    feed: { x: W / 2 - 110, y: H * 0.76, w: 220, h: 48, can: can }
+  };
+}
+function feedOtter() {                                   // one tap = five scallops; the 0.9s eat window lives in drawOtter via petMood
+  if (PET.sc < 5) return;
+  PET.sc -= 5; PET.fed += 5; PET.last = Date.now();
+  savePet();
+  petMood = 'eat'; petMoodAt = now();
+  uiSnd('lift');
+}
+function otterLine() {                                   // one sentence, kid-facing, no error framing — want > guilt
+  if (petMood === 'eat' && now() - petMoodAt < 0.9) return '好吃！咔嚓咔嚓～';
+  if (petMood === 'cheer' && now() - petMoodAt < 0.9) return '耶！一起打节拍！';
+  if (Date.now() - PET.last < 86400e3) return '今天吃得饱饱的！';
+  if (PET.sc >= 5) return '好想吃扇贝呀…';
+  return '打一局就有扇贝啦！';
+}
+function drawPet() {                                     // the feeding page — the book page's little sibling: back pill, big otter, one action
+  var t = now(), pp = petPills();
+  cx.textAlign = 'center'; cx.textBaseline = 'middle';
+  cx.fillStyle = '#fff'; cx.font = '600 34px ' + FONT;
+  cx.fillText('獭獭 · OTTER', W / 2, 64);
+  cx.font = '13px ' + FONT; cx.fillStyle = '#8a93ad';
+  cx.fillText('打局赚扇贝 · 喂獭獭 · 长大大', W / 2, 92);
+  var mood = petMood !== 'idle' && now() - petMoodAt < 0.9 ? petMood : 'idle';
+  drawOtter(W / 2, H * 0.40, 2.1, t, mood);
+  cx.font = '600 22px ' + FONT; cx.fillStyle = '#fff';   // name + level
+  cx.fillText('獭獭 Lv.' + petLv(), W / 2, H * 0.585);
+  cx.font = '600 18px ' + FONT;                          // wallet row: scallop + count share one centred box (coin-pair discipline — icon and text move as one)
+  var wal = '× ' + PET.sc, walW = cx.measureText(wal).width, walX = W / 2 - (26 + 8 + walW) / 2;
+  drawScallop(walX + 13, H * 0.645, 1.15);
+  cx.fillStyle = '#ffe14d';
+  cx.fillText(wal, walX + 26 + 8 + walW / 2, H * 0.645);
+  cx.font = '15px ' + FONT; cx.fillStyle = '#8a93ad';    // level ladder, the whole system in one line
+  cx.fillText('再喂 ' + (30 - PET.fed % 30) + ' 个升到 Lv.' + (petLv() + 1), W / 2, H * 0.695);
+  cx.font = '600 19px ' + FONT; cx.fillStyle = '#b8c4e0';
+  cx.fillText(otterLine(), W / 2, H * 0.735);
+  var a = 0.5 + 0.5 * Math.sin(t * 3);
+  cx.strokeStyle = pp.feed.can ? 'rgba(78,205,196,' + (0.35 + 0.45 * a) + ')' : 'rgba(255,255,255,0.18)';
+  cx.lineWidth = 3;
+  roundRect(pp.feed.x, pp.feed.y, pp.feed.w, pp.feed.h, 24); cx.stroke();
+  cx.fillStyle = pp.feed.can ? 'rgba(255,255,255,' + (0.55 + 0.45 * a) + ')' : 'rgba(255,255,255,0.3)';
+  cx.font = '600 20px ' + FONT;
+  cx.fillText(pp.feed.can ? '喂 5 个扇贝' : '扇贝不够啦 · 打一局吧', W / 2, pp.feed.y + pp.feed.h / 2);
+  cx.strokeStyle = 'rgba(255,255,255,0.3)'; cx.lineWidth = 2;   // the back pill, book-page kin
+  roundRect(pp.back.x, pp.back.y, pp.back.w, pp.back.h, pp.back.h / 2); cx.stroke();
+  cx.fillStyle = 'rgba(255,255,255,0.75)';
+  cx.font = '700 22px ' + FONT;
+  cx.fillText('←', pp.back.x + pp.back.w / 2, pp.back.y + pp.back.h / 2);
+}
 function drawStart() {
   var t = now();
   var S = startScale(), pill = startPill();
@@ -3389,6 +3570,9 @@ function drawStart() {
   cx.fillStyle = 'rgba(255,255,255,0.6)';
   cx.font = '600 ' + Math.round(14 * S) + 'px ' + FONT;
   cx.fillText('词卡册 · CARD BOOK · ' + bookCount(), W / 2, bp.y + bp.h / 2);
+  var osp = otterSpot();                                 // 獭獭 on the start page — tap it for a hello, tap again to visit the feeding page (drawPet)
+  var om = petMood === 'cheer' && now() - petMoodAt < 0.9 ? 'cheer' : 'idle';
+  drawOtter(osp.x, osp.y, osp.s, t, om);
   drawMark();                                          // provenance stamp: survives screenshots and reuploads
 }
 function drawMark() {                  // bottom-right provenance: quiet enough to ignore, persistent enough to trace
@@ -3909,6 +4093,15 @@ if (SHOT) {
     curSent = WORDS[2].sents[1];
     sentIntro = curSent;
     buildChart(WORDS[2].syllables, 'word', WORDS[2].tones);   // the previous word's stage stays behind the panel, like the real hand-off
+  }
+  else if (/[?&]shot=17/.test(location.search)) {   // pet page staging: fed-today pose — wallet full, level climbing
+    state = 'pet';
+    PET = { sc: 14, fed: 42, last: Date.now() - 3600e3 };
+  }
+  else if (/[?&]shot=18/.test(location.search)) {   // pet page staging: the eat bite mid-chew — mood pinned inside the 0.9s window against the frozen clock
+    state = 'pet';
+    PET = { sc: 9, fed: 45, last: Date.now() };
+    petMood = 'eat'; petMoodAt = 1.6;
   }
   else if (/[?&]shot=2/.test(location.search)) {   // result-screen staging: full card book
     state = 'result'; wordIx = WORDS.length;
