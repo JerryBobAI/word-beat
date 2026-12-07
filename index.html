@@ -3445,13 +3445,13 @@ function drawOtter(x, y, s, t, mood) {                   // flat jelly rebuild o
       cx.strokeStyle = ink; cx.lineWidth = 3.5; cx.lineCap = 'round';
       cx.beginPath(); cx.arc(ei * 16, -26, 6.5, Math.PI * 1.15, Math.PI * 1.85); cx.stroke();
     } else {
-      cx.fillStyle = ink;
-      cx.beginPath(); cx.ellipse(ei * 16, -28, 8.5, 9.5, 0, 0, 7); cx.fill();
-      cx.fillStyle = '#fff';                             // the big highlight, upper-left of the bead
-      cx.beginPath(); cx.ellipse(ei * 16 - 2.8, -31.5, 3.4, 4, 0, 0, 7); cx.fill();
-      cx.beginPath(); cx.arc(ei * 16 + 3.2, -23.5, 1.5, 0, 7); cx.fill();   // the small spark, lower-right
-      cx.fillStyle = 'rgba(255,255,255,0.30)';           // the bottom reflection arc
-      cx.beginPath(); cx.ellipse(ei * 16, -21.5, 4.5, 1.8, 0, 0, 7); cx.fill();
+      cx.fillStyle = '#2f1c12';                          // the bead: big, round, a hair warmer than pure ink
+      cx.beginPath(); cx.ellipse(ei * 16, -27, 10.5, 11.5, 0, 0, 7); cx.fill();
+      cx.fillStyle = '#fff';                             // the HUGE highlight — near half the bead; small sparks on a dark bead read as squinting (user catch 2026-12-07)
+      cx.beginPath(); cx.ellipse(ei * 16 - 3, -30.5, 4.8, 5.6, 0, 0, 7); cx.fill();
+      cx.beginPath(); cx.arc(ei * 16 + 3.5, -22.5, 2.2, 0, 7); cx.fill();   // the small spark, lower-right
+      cx.fillStyle = 'rgba(255,255,255,0.38)';           // the bottom reflection crescent, brighter and wider
+      cx.beginPath(); cx.ellipse(ei * 16, -20.5, 6, 2.4, 0, 0, 7); cx.fill();
     }
   }
   cx.fillStyle = '#5a3320';                              // the nose + its own spark
@@ -3494,7 +3494,7 @@ function drawOtter(x, y, s, t, mood) {                   // flat jelly rebuild o
 function petPills() {                                    // feeding page geometry, draw/tap one truth
   var can = PET.sc >= 5;
   return {
-    back: { x: 14, y: 24, w: 40, h: 40 },
+    back: { x: 24, y: 44, w: 40, h: 40 },   // centre (44,64) rides the page-title line — bookBack's 14,24 hugs the corner and rows to the book's own 44px title, not this page's 64px one (real-device catch 2026-12-07)
     feed: { x: W / 2 - 110, y: H * 0.76, w: 220, h: 48, can: can }
   };
 }
