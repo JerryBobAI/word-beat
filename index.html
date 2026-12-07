@@ -1380,28 +1380,19 @@ function judgeY() { return H - 96; }    // top edge of the piano pads
 // virtual keyboard: touch-only kids (iPad) type the sentence on the canvas itself — the system keyboard is awkward and would break the style;
 // same chunky keycap language as the pads, sounds ride handleType's typeKey/typeErr for free
 var vkPress = null;                     // {ch, t0} — the tapped cap sinks and glows for 0.15s
-var VK_ROWS = ['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM '];   // row 3's last cap is the space bar
+var VK_ROWS = ['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM'];   // three letter rows; the space bar lives below on its own row — a real keyboard's space is a wide centre bar at the board's foot, not a sliver squeezed to row 3's end (user call, 2026-12-07)
 function vkKeys() {                     // geometry, recomputed per call — W/H are live
-  var gap = 7, kh = Math.max(38, Math.min(48, H * 0.055)), kbTop = H - 3 * kh - 2 * gap - 16;
+  var gap = 7, kh = Math.max(38, Math.min(48, H * 0.055)), kbTop = H - 4 * kh - 3 * gap - 16;
   var out = [];
   for (var r = 0; r < 3; r++) {
     var row = VK_ROWS[r], n = row.length;
     var wk = Math.min(58, (W - 24 - (n - 1) * gap) / n);
-    var spaceW = wk * 1.5;                             // the space bar spans 1.5 cells — it's the confirm key in every echo flow
     var rowW = n * wk + (n - 1) * gap;
-    if (r === 2) {                                     // row 3: the wide bar costs each letter half a cell — 7 letters + 1.5 = 8.5 units across 7 gaps
-      wk = Math.min(58, (W - 24 - (n - 1) * gap) / (n + 0.5));
-      spaceW = wk * 1.5;
-      rowW = (n - 1) * wk + spaceW + (n - 1) * gap;
-    }
     var x0 = (W - rowW) / 2, y0 = kbTop + r * (kh + gap);
-    var acc = x0;                                      // row 3 lays out per-key so the wide bar fits
-    for (var k = 0; k < n; k++) {
-      var wK = r === 2 && k === n - 1 ? spaceW : wk;
-      out.push({ ch: row[k], x: acc, y: y0, w: wK, h: kh });
-      acc += wK + gap;
-    }
+    for (var k = 0; k < n; k++) out.push({ ch: row[k], x: x0 + k * (wk + gap), y: y0, w: wk, h: kh });
   }
+  var spaceW = (W - 24) * 0.58;        // the bar takes a real keyboard's width (~58% of the board, centred) — it's the confirm key in every echo flow, thumbs land on it blind
+  out.push({ ch: ' ', x: (W - spaceW) / 2, y: kbTop + 3 * (kh + gap), w: spaceW, h: kh });
   return out;
 }
 function vkHit(x, y) {                  // null when the keyboard isn't up or the tap misses it — nearest-key-centre wins, the iOS-keyboard trick: 10 caps per row can't each own 44px on a 390pt phone, so the gap becomes a boundary instead of a dead zone (review 2026-12-06)
