@@ -3677,7 +3677,7 @@ function drawResult() {
   var cgrid = ccols * cw + (ccols - 1) * cgx;
   var ccx0 = W / 2 - cgrid / 2, cy0 = Math.max(cbY + (t5 ? 24 : 30), H * 0.345 + (H * 0.60 - H * 0.345) * sq);
   var rowH = ch + cgy;
-  var rowsFit = Math.max(1, Math.floor((H - cy0 - (H < 560 ? 96 : W < 560 ? 132 : 108) - 40) / rowH));   // rows the viewport can hold above the pill — the wall yields rows before the pill lands on it (iPhone-landscape keeps a slimmer pill floor)
+  var rowsFit = Math.max(1, Math.floor((H - cy0 - (H < 560 ? 96 : 100) - 40) / rowH));   // rows the viewport can hold above the pill — the wall yields rows before the pill lands on it; 100 = pill floor(34) + pill(46) + 20px breath
   var rowsCap = Math.min(W < 560 ? 2 : 3, rowsFit);
   var showN = ccols * rowsCap;                   // phone shows 8, desktop 15; the counter line keeps the played total
   var cfrom = Math.max(0, wordIx - showN);
@@ -3706,7 +3706,8 @@ function drawResult() {
   var a = 0.5 + 0.5 * Math.sin(t * 3);
   var drawnRows = Math.ceil(Math.min(wordIx - cfrom, showN) / ccols);
   var tapY = cy0 + drawnRows * (ch + cgy) + 40;                 // hugs the wall's DRAWN rows — wordIx alone counts rows the grid never shows
-  tapY = Math.min(tapY, H - (t5 ? 78 : 90));                     // the pills' floor never crosses Safari's bottom bar, even when content runs tall (t5 keeps the slim pill clear of it too)
+  if (H >= 680) tapY = Math.max(tapY, H - 57);                   // portrait/desktop: glue the pills near the bottom (tapY is the centre anchor — the pill's bottom edge lands 34px off the screen) — wall-hugging left a dead band under them (user call, 2026-12-07); rowsFit's 100px reserve keeps the wall clear
+  else tapY = Math.min(tapY, H - (t5 ? 78 : 90));                // short landscape keeps Safari's overlay bar clear, pills hugging the wall as before
   var wallW = ccols * cw + (ccols - 1) * cgx;
   var pw = Math.min(wallW / 2 - 6, (W - 40 - 12) / 2), ph = H < 560 ? 36 : H < 680 ? 40 : 46, py = tapY - ph / 2;   // both actions wear the same pill, side by side, centred — the pair never outgrows the card wall above it (user call 2026-12-07: 236px caps beat the wall's width; the pair now halves it); short windows slim the pill too
   replayPill = { x: W / 2 - pw - 6, y: py, w: pw, h: ph };
@@ -3729,8 +3730,7 @@ function drawResult() {
   cx.fillText('保存成绩卡', savePill.x + pw / 2 + (pillIc ? 14.5 : 0), rCy);
   if (pillIc) drawCameraIcon(savePill.x + pw / 2 - 54.5, rCy - 1, 10, '#4ecdc4');   // same 14px gap treatment as the replay pill (user call, 2026-12-07)
   cx.restore();
-  drawMark();                                          // provenance stamp: survives screenshots and reuploads
-}
+}   // no drawMark() — the pills now sit 34px off the bottom and the stamp sat right under them; exported score cards keep it
 
 // ---------------------------------------------------------------- shot mode
 var tabM = /[?&]tab=(\d+)/.exec(location.search);   // diagnostic: open the panel straight onto one tab, e.g. ?shot=7&tab=3
