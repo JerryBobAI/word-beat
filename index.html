@@ -46,6 +46,25 @@ document.addEventListener('visibilitychange', function () { if (!document.hidden
 window.addEventListener('focus', resize);
 history.pushState(null, '', location.href);             // 同 URL 压栈占位 — iOS 边缘侧滑返回消耗的是这条占位（不重载页面），SPA 无路由，真导航走 = 整页重载一切归零（用户实锤 2026-12-08「点进去后返回跳回顶部」）
 window.addEventListener('popstate', function () { history.pushState(null, '', location.href); });   // 侧滑后再补一条占位 — 侧滑永远无效果，退出走 App 内 back 按钮
+try { var _wbdbg = sessionStorage.getItem('wb-debug-last'); if (_wbdbg) console.log('[跨重载侦探] ⚠️ 页面曾被卸载/重载，卸载前状态:', _wbdbg); } catch (err) {}
+window.addEventListener('pagehide', function (e) {   // 跨重载侦探：页面真被导航/休眠/重载时留下最后状态 — 「等好一会跳顶」若伴随本日志出现 = Arc tab 休眠实锤
+  try { sessionStorage.setItem('wb-debug-last', JSON.stringify({ t: new Date().toISOString().slice(11, 19), scroll: Math.round(window.bookScroll), pv: themePreview, st: state, persisted: e.persisted })); } catch (err) {}
+});
+window.addEventListener('pageshow', function (e) { if (e.persisted) console.log('[跨重载侦探] bfcache 快照恢复'); });
+window.__wbProbe = [];   // [回顶侦探·轮询探针] 每 150ms 采样全状态 — 跳顶复现后控制台敲 __wbDump() 导出完整轨迹
+(function () {
+  var last = -1;
+  setInterval(function () {
+    try {
+      var s = Math.round(window.bookScroll), v = Math.round(bookVel || 0);
+      window.__wbProbe.push({ t: new Date().toISOString().slice(11, 19), s: s, v: v, tab: themeTab, lv: settings.difficulty, st: state, pv: themePreview || '', mx: Math.round(themeScrollMax()) });
+      if (window.__wbProbe.length > 800) window.__wbProbe.shift();
+      if (last >= 0 && s < last - 300) console.log('[回顶侦探·突变] ' + last + ' → ' + s + ' (tab=' + themeTab + ' st=' + state + ' pv=' + (themePreview || '') + ' v=' + v + ' mx=' + Math.round(themeScrollMax()) + ')');
+      last = s;
+    } catch (err) {}
+  }, 150);
+  window.__wbDump = function () { console.log('[探针轨迹] ' + JSON.stringify(window.__wbProbe)); };
+})();
 resize();
 
 // ---------------------------------------------------------------- chart data
@@ -1586,14 +1605,14 @@ function tap(x, y) {
   }
   if (state === 'book') {                // the book owns its taps even mid-pause (bookFrom='play'): every click resuming the run behind the page would be chaos
     bookVel = 0;                         // a finger back on the page kills the coast — grabbing a moving list stops it dead
-    bookDrag = { x: x, y: y, s: bookScroll, moved: false };
+    bookDrag = { x: x, y: y, s: window.bookScroll, moved: false, first: true, hostile: false };   // first/hostile：首帧大步（合成序列特征）标记整段拖动不碰滚动（Arc 跳顶 2026-12-08）
     bookPress = bookButtonAt(x, y);
     return;
   }
   if (state === 'themes') {              // the theme page rides the same scroll machine — a tap starts the drag, the release decides tap vs scroll
     if (themeLvOpen) return;             // 档位弹层开着：按下不滚动背景列表
     bookVel = 0;
-    bookDrag = { x: x, y: y, s: themePreview ? previewScroll : bookScroll, moved: false };   // 预览页有自己的滚动位，拖的是词表不是册列表
+    bookDrag = { x: x, y: y, s: themePreview ? previewScroll : window.bookScroll, moved: false, first: true, hostile: false };   // 预览页有自己的滚动位，拖的是词表不是册列表
     return;
   }
   if (paused) {                          // frozen: the gear still answers, any other tap resumes — touch-only kids have no spacebar
@@ -1618,14 +1637,14 @@ function tap(x, y) {
     var sp = startPill();                // the same box drawStart paints — hit-testing can never drift from the drawing
     if (x >= sp.x && x <= sp.x + sp.w && y >= sp.y && y <= sp.y + sp.h) { startGame(); return; }
     var bp = bookPill();
-    if (WORDS_ALL && x >= bp.x && x <= bp.x + bp.w && y >= bp.y && y <= bp.y + bp.h) { bookFrom = 'start'; state = 'book'; bookScroll = 0; floats = []; return; }   // floats=[] — a payoff float caught mid-flight freezes on the page forever (pause clock stops, update()'s expiry loop gated)
+    if (WORDS_ALL && x >= bp.x && x <= bp.x + bp.w && y >= bp.y && y <= bp.y + bp.h) { bookFrom = 'start'; state = 'book'; window.bookScroll = 0; floats = []; return; }   // floats=[] — a payoff float caught mid-flight freezes on the page forever (pause clock stops, update()'s expiry loop gated)
     var tp = THEMES && THEMES.groups && THEMES.groups.length ? themePill() : null;   // 主题背诵入口 — 组元数据就绪才亮
     if (tp && hitBox(x, y, tp)) {          // 主题背诵入口 — 带着当前局进来：tab 落到对应类，选中行滚到首屏可见
       state = 'themes'; floats = []; uiSnd('open');
       var tt = themeTabOfSel(themeSel); if (tt) themeTab = tt;
-      bookScroll = themeFocusScroll();
+      console.trace('[回顶侦探] 进页 themeFocusScroll → ' + Math.round(themeFocusScroll()) + ' (此刻 window.bookScroll=' + Math.round(window.bookScroll) + ')'); window.bookScroll = themeFocusScroll();
       return;
-    }   // bookScroll=0 — 两页共用偏移，进页清零
+    }   // window.bookScroll=0 — 两页共用偏移，进页清零
     var osp = otterSpot();               // 獭獭: first tap says hi (cheer), a quick second tap walks into the feeding page — one critter, two depths
     var odx = x - osp.x, ody = y - osp.y;
     if (odx * odx + ody * ody <= osp.r * osp.r) {
@@ -1657,9 +1676,10 @@ function tap(x, y) {
   var lane = Math.max(0, Math.min(LANES - 1, (x / W * LANES) | 0));
   judge(lane);
 }
-cv.addEventListener('pointerdown', function (e) { e.preventDefault(); ensureAudio(); ttsUnlock(false); tap(e.clientX, e.clientY); });   // ensureAudio here too: iPadOS refuses the visibilitychange resume (no gesture behind it) and only a real touch reopens the audio gate (user call 2026-12-06)
+cv.addEventListener('pointerdown', function (e) { if (!e.isTrusted) { console.trace('[回顶侦探] 不可信 pointerdown 忽略 (y=' + e.clientY + ')'); return; } e.preventDefault(); ensureAudio(); ttsUnlock(false); tap(e.clientX, e.clientY); });   // ensureAudio here too: iPadOS refuses the visibilitychange resume (no gesture behind it) and only a real touch reopens the audio gate (user call 2026-12-06)   // isTrusted：扩展/脚本注入的假按下（inpage.js 嫌疑）不建 bookDrag
 window.addEventListener('pointercancel', function () { bookDrag = null; bookVel = 0; });   // 浏览器接管手势（老 touch-action 或系统级拦截）时 pointerup 永远不来 — 残留 bookDrag 会冻住惯性并让下次 move 飞跳
 window.addEventListener('pointermove', function (e) {   // card book scroll: pointer drags the page; 6px of travel flips a tap into a scroll
+  if (!e.isTrusted) { console.trace('[回顶侦探] 不可信 pointermove 忽略 (y=' + e.clientY + ', drag=' + !!bookDrag + ')'); return; }   // 扩展/脚本注入的假移动不碰滚动位（Arc 跳顶嫌疑路径 2026-12-08）
   if (state !== 'book' && state !== 'themes') {          // leaving the book clears the hover light and the pointer cursor
     if (bookHover || themeHover || prevHover) { bookHover = null; themeHover = null; prevHover = null; cv.style.cursor = 'default'; }
     return;
@@ -1682,19 +1702,29 @@ window.addEventListener('pointermove', function (e) {   // card book scroll: poi
     if (!IS_TOUCH) cv.style.cursor = (bookHover || themeHover) ? 'pointer' : 'default';
     return;
   }
-  var dy = e.clientY - bookDrag.y;
+  var ly = bookDrag.my == null ? bookDrag.y : bookDrag.my;   // 上一帧指针位（首帧=按下点）
+  var cy = Math.max(ly - 150, Math.min(ly + 150, e.clientY));   // 指针单步瞬移 >150px 非人手所能（Arc 停留后注入的合成 move，坐标一帧跳 624+）——钳进连续轨迹，瞬跳顶被压成 ≤150px 微调（2026-12-08 写零拦截实锤 1711）
+  if (cy !== e.clientY) console.trace('[回顶侦探] 异常指针步进: ' + Math.round(ly) + ' → ' + Math.round(e.clientY) + '，钳到 ' + Math.round(cy) + ' (downY=' + Math.round(bookDrag.y) + ' s=' + Math.round(bookDrag.s) + ')');
+  var dy = cy - bookDrag.y;
+  if (bookDrag.first) {   // 首帧验证：人手从静止起步一帧 ≤40px；合成序列要快速走完全程，首帧即大步（钳制上限附近）——hostile 会话整段不碰滚动，人手误伤松手重拖即自愈（2026-12-08 Arc 跳顶第四道防）
+    if (Math.abs(dy) > 80) { bookDrag.hostile = true; console.trace('[回顶侦探·hostile] 首帧步 ' + Math.round(dy) + 'px — 合成序列嫌疑，本次按下不滚动'); }
+    bookDrag.first = false;
+  }
+  if (bookDrag.hostile) { bookDrag.moved = true; bookDrag.my = cy; return; }   // moved=true：假抬起不当 tap 结案，不误点行
   if (Math.abs(dy) > 6) bookDrag.moved = true;
   if (bookDrag.moved) {
     var pv = state === 'themes' && themePreview;         // 预览页拖的是词表 — 册列表滚动位留在原处不动
     var dragMax = state === 'themes' ? (pv ? previewScrollMax() : themeScrollMax()) : bookScrollMax();
+    if (bookDrag.s - dy > 300 && dragMax < bookDrag.s - dy - 300) console.trace('[回顶侦探] 拖动clamp: 想到' + Math.round(bookDrag.s - dy) + ' 但 dragMax=' + Math.round(dragMax) + ' (h=' + Math.round(themeRows().h) + ' H=' + H + ')');
     var ns = Math.max(0, Math.min(dragMax, bookDrag.s - dy));
-    if (pv) previewScroll = ns; else bookScroll = ns;
+    if (pv) previewScroll = ns; else window.bookScroll = ns;
     var nw = performance.now(), md = Math.max(8, nw - (bookDrag.mt || nw - 16));
-    bookDrag.vy = 0.6 * (bookDrag.vy || 0) + 0.4 * (-(e.clientY - (bookDrag.my == null ? bookDrag.y : bookDrag.my)) / md * 1000);   // EMA-smoothed px/s (positive = scroll down) — single-sample velocity jitters on ProMotion
-    bookDrag.mt = nw; bookDrag.my = e.clientY;
+    bookDrag.vy = 0.6 * (bookDrag.vy || 0) + 0.4 * (-(cy - (bookDrag.my == null ? bookDrag.y : bookDrag.my)) / md * 1000);   // EMA-smoothed px/s (positive = scroll down) — single-sample velocity jitters on ProMotion
+    bookDrag.mt = nw; bookDrag.my = cy;   // 钳后的指针位进轨迹 — 错乱坐标不污染惯性速度与下一帧基准
   }
 });
 window.addEventListener('pointerup', function (e) {   // staged row changes land on release — a physical-switch feel with real press feedback
+  if (!e.isTrusted) { if (bookDrag) { bookDrag = null; bookVel = 0; } console.trace('[回顶侦探] 不可信 pointerup 忽略 (y=' + e.clientY + ')'); return; }   // 假抬起不当 tap 结案；真实按下+假抬起的组合清拖动防残留
   if (settingsOpen && setPress >= 0 && (setPress >= 100 ? panelHit(e.clientX, e.clientY) < 0 : panelHit(e.clientX, e.clientY) === setPress)) settingsTap(e.clientX, e.clientY);   // staged history rows (100+i) hand any panel release to settingsTap — it re-finds the row under the finger, so sliding off cancels
   setPress = -9;
   if (state === 'themes' && themeLvOpen) {             // 档位弹层不走 drag 机器（down 已短路不建 bookDrag）— 点击在这里直接结案：行命中选档，点外关闭，选完留在册里（用户裁定 2026-12-08）
@@ -1713,25 +1743,27 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
       if (state === 'themes') {                        // theme page: back walks out — 组行/对行点击先看词表预览再开打（用户裁定 2026-12-08；档位弹层在上面已拦截，走不到这）
         if (themePreview) {                            // 预览页自己的按钮组：back 回册、go 开局、词行朗读
           var pb = previewButtonAt(bx, by);
-          if (pb === 'back') { themePreview = null; previewScroll = 0; prevHover = null; bookScroll = prevBookScroll; uiSnd('close'); }
+          if (pb === 'back') { console.trace('[回顶侦探] back 恢复: prevBookScroll=' + Math.round(prevBookScroll)); themePreview = null; previewScroll = 0; prevHover = null; window.bookScroll = prevBookScroll; uiSnd('close'); }
           else if (pb === 'go') { themeSel = themePreview; saveTheme(); themePreview = null; previewScroll = 0; prevHover = null; uiSnd('go'); startGame(); }
           else if (pb && pb.indexOf('w:') === 0) say(pb.slice(2), 0.85);
-          return;
         }
+        else {
         var tb = themeButtonAt(bx, by);
         if (tb === 'back') { state = 'start'; uiSnd('close'); }
-        else if (tb && tb.indexOf('tab:') === 0) { themeTab = tb.slice(4); bookScroll = 0; uiSnd('move'); }
+        else if (tb && tb.indexOf('tab:') === 0) { if (window.bookScroll > 80) console.trace('[回顶侦探] tab 切换清零 (window.bookScroll=' + Math.round(window.bookScroll) + ')'); themeTab = tb.slice(4); window.bookScroll = 0; uiSnd('move'); }
+        else if (tb && tb.indexOf('h:') === 0) { var fk = tb.slice(2); themeFold[fk] = !themeFold[fk]; themeRowCache = {}; uiSnd('move'); }   // 组头折叠 toggle — 行缓存全清（各 tab/档重建是内存循环，成本可忽略）
         else if (tb === 'level') { themeLvOpen = true; lvHover = -1; uiSnd('open'); }   // 难度档行 → 弹档位选择器（原为直接开日常局）
-        else if (tb && tb.indexOf('g:') === 0) { prevBookScroll = bookScroll; themePreview = tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }
-        else if (tb && tb.indexOf('r:') === 0) { prevBookScroll = bookScroll; themePreview = 'root:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 词根局 — 同源词全族上桌，词根构件反复见面
-        else if (tb && tb.indexOf('f:') === 0) { prevBookScroll = bookScroll; themePreview = 'fam:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 词族局 — 同根词同屏对照
-        else if (tb && tb.indexOf('c:') === 0) { prevBookScroll = bookScroll; themePreview = 'conf:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 混淆局 — 易混对同屏对照
+        else if (tb && tb.indexOf('g:') === 0) { console.trace('[回顶侦探] 进预览记录: window.bookScroll=' + Math.round(window.bookScroll)); prevBookScroll = window.bookScroll; themePreview = tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }
+        else if (tb && tb.indexOf('r:') === 0) { console.trace('[回顶侦探] 进预览记录: window.bookScroll=' + Math.round(window.bookScroll)); prevBookScroll = window.bookScroll; themePreview = 'root:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 词根局 — 同源词全族上桌，词根构件反复见面
+        else if (tb && tb.indexOf('f:') === 0) { console.trace('[回顶侦探] 进预览记录: window.bookScroll=' + Math.round(window.bookScroll)); prevBookScroll = window.bookScroll; themePreview = 'fam:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 词族局 — 同根词同屏对照
+        else if (tb && tb.indexOf('c:') === 0) { console.trace('[回顶侦探] 进预览记录: window.bookScroll=' + Math.round(window.bookScroll)); prevBookScroll = window.bookScroll; themePreview = 'conf:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 混淆局 — 易混对同屏对照
+        }   // else 闭 — 预览页/册列表结案互斥；所有路径落到底部 bookDrag=null 统一清理（词行点读 return 跳清理导致鼠标黏住，2026-12-08 实锤）
       }
       else {
       var bk = bookBack();
       if (bx >= bk.x && bx <= bk.x + bk.w && by >= bk.y && by <= bk.y + bk.h) state = bookFrom;
-      else if (hitBox(bx, by, bookSeg().all)) { bookView = -1; bookScroll = 0; }
-      else if (hitBox(bx, by, bookSeg().lvl)) { bookView = settings.difficulty; bookScroll = 0; }
+      else if (hitBox(bx, by, bookSeg().all)) { bookView = -1; window.bookScroll = 0; }
+      else if (hitBox(bx, by, bookSeg().lvl)) { bookView = settings.difficulty; window.bookScroll = 0; }
       else if (hitBox(bx, by, bookSave())) doSaveBook();
       else if (hitBox(bx, by, bookShare())) doShareBook();
       else {
@@ -1771,12 +1803,13 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
 window.addEventListener('wheel', function (e) {        // card book scrolls with the wheel — trackpad kids get the same page
   if (state === 'themes') { themeWheel(e); return; }
   if (state !== 'book') return;
-  bookScroll = Math.max(0, Math.min(bookScrollMax(), bookScroll + e.deltaY));
+  _bsSkip = true; window.bookScroll = Math.max(0, Math.min(bookScrollMax(), window.bookScroll + e.deltaY)); _bsSkip = false;   // wheel 豁免守门 — 连续动量事件本就大幅
   e.preventDefault();
 }, { passive: false });
 function themeWheel(e) {                 // 主题页滚轮 — 同一本书的滚轮语义；预览页滚词表
   if (themePreview) { previewScroll = Math.max(0, Math.min(previewScrollMax(), previewScroll + e.deltaY)); e.preventDefault(); return; }
-  bookScroll = Math.max(0, Math.min(themeScrollMax(), bookScroll + e.deltaY));
+  if (window.bookScroll > 80 && themeScrollMax() < 80) console.trace('[回顶侦探] wheel clamp: scroll=' + Math.round(window.bookScroll) + ' max=' + Math.round(themeScrollMax()));
+  _bsSkip = true; window.bookScroll = Math.max(0, Math.min(themeScrollMax(), window.bookScroll + e.deltaY)); _bsSkip = false;   // wheel 豁免守门
   e.preventDefault();
 }
 window.addEventListener('keydown', function (e) {
@@ -3287,7 +3320,7 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
   for (var i = 0; i < rows.length; i++) {
     var r = rows[i], ry = b.y + b.m.headH + b.m.tabH + i * b.m.rowH + b.m.rowH / 2;
     if (Math.abs(y - ry) > b.m.rowH / 2 - 6) continue;
-    if (r.nav) { bookFrom = settingsFromPlay ? 'play' : 'start'; settingsOpen = false; settingsFromPlay = false; uiSnd('close'); if (r.key === 'pet') { state = 'pet'; } else if (r.key === 'themes') { state = 'themes'; bookScroll = 0; floats = []; } else { state = 'book'; bookScroll = 0; floats = []; } return; }   // in-app page: panel hands off to the card book / theme book / the otter — NEVER closeSettings() here, its fromPlay path un-pauses and the run keeps playing blind behind the page; pet's exit reads bookFrom too, so a pause-time visit walks back into the paused run; the book's floats=[] is the same frozen-float guard as its start-page entry
+    if (r.nav) { bookFrom = settingsFromPlay ? 'play' : 'start'; settingsOpen = false; settingsFromPlay = false; uiSnd('close'); if (r.key === 'pet') { state = 'pet'; } else if (r.key === 'themes') { state = 'themes'; window.bookScroll = 0; floats = []; } else { state = 'book'; window.bookScroll = 0; floats = []; } return; }   // in-app page: panel hands off to the card book / theme book / the otter — NEVER closeSettings() here, its fromPlay path un-pauses and the run keeps playing blind behind the page; pet's exit reads bookFrom too, so a pause-time visit walks back into the paused run; the book's floats=[] is the same frozen-float guard as its start-page entry
     if (r.link) { window.open(r.link, '_blank'); return; }   // about rows jump out — a tap is a user gesture, so no popup block
     if (r.info) return;                               // display-only: version row ignores taps
     if (r.tone) {
@@ -3338,7 +3371,20 @@ function startPill() {                                    // the start button's 
 // ---------------------------------------------------------------- card book
 // 词卡册收集页（docs/2026-12-06-词卡册收集页-实现计划.md）：四态卡（掌握/救援/见过/未见过），
 // 错词以「待救援」乌云贴出现，不做错误清单、不做进度图表——收集循环是长线钩子，家长只看一行摘要。
-var bookScroll = 0, bookDrag = null, bookFrom = 'start', bookVel = 0;   // where to walk back to: 'start', or 'play' (paused) when entered from the settings panel mid-game    // scroll offset + pending pointer drag (moved=true means it was a scroll, not a tap) + flick momentum in px/s (positive = scroll down)
+var _bookScrollV = 0, _bsT = -1e9, _bsSt = null, _bsTab = null, _bsSkip = false, bookDrag = null, bookFrom = 'start', bookVel = 0;   // scroll offset + pending pointer drag (moved=true means it was a scroll, not a tap) + flick momentum in px/s (positive = scroll down)
+try {   // [写零守门] 挂存取器：大幅跳零（>300 → <50）且 250ms 内 state/tab 未变 = 瞬跳（Arc 合成事件实锤），拒绝写入；合法清零（tab 切换/进页/导航）都伴随 state 或 tab 变化，不受影响
+  Object.defineProperty(window, 'bookScroll', {
+    get: function () { return _bookScrollV; },
+    set: function (v) {
+      var now = performance.now();
+      if (_bsSkip) { _bookScrollV = v; _bsT = now; return; }   // wheel 豁免 — 连续动量事件本就大幅
+      if (_bookScrollV > 300 && v < 50 && now - _bsT < 250 && _bsSt === state && _bsTab === themeTab) { console.trace('[写零拦截·拒绝] ' + Math.round(_bookScrollV) + ' → ' + v + '（' + Math.round(now - _bsT) + 'ms 前还是 ' + Math.round(_bookScrollV) + '，state/tab 未变 — 瞬跳已回滚）'); return; }
+      _bsT = now; _bsSt = state; _bsTab = themeTab;
+      _bookScrollV = v;
+    },
+    configurable: true
+  });
+} catch (err) { console.warn('[写零拦截] defineProperty 失败:', err.message); }
 var bookPress = null;                   // which book button the finger is down on ('back'/'all'/'lvl'/'save'/'share') — lights until release
 var bookHover = null;                   // desktop pointer rest — same ids, lights fainter than press
 var knownTapAt = -1e9;                  // arm time of the 已会 card's two-tap undo — a quick second tap walks the word back into the pool
@@ -3477,11 +3523,11 @@ function cardAt(x, y) {                  // which card sits under the pointer �
   var g = bookGrid(), pool = bookPool();
   var c = Math.floor((x - g.x0) / (g.cw + g.cgx));
   if (c < 0 || c >= g.cols) return null;
-  var r = Math.floor((y - g.y0 + bookScroll) / (g.ch + g.cgy));
+  var r = Math.floor((y - g.y0 + window.bookScroll) / (g.ch + g.cgy));
   if (r < 0 || r >= Math.ceil(pool.length / g.cols)) return null;
   var idx = r * g.cols + c;
   if (idx >= pool.length) return null;
-  var cxr = g.x0 + c * (g.cw + g.cgx), cyr = g.y0 + r * (g.ch + g.cgy) - bookScroll;
+  var cxr = g.x0 + c * (g.cw + g.cgx), cyr = g.y0 + r * (g.ch + g.cgy) - window.bookScroll;
   if (x < cxr || x > cxr + g.cw || y < cyr || y > cyr + g.ch) return null;
   return bookCardState(pool[idx]) <= 2 ? pool[idx] : null;
 }
@@ -3527,7 +3573,7 @@ function drawBook() {
   cx.fillStyle = 'rgba(138,147,173,0.75)'; cx.font = (W < 560 ? 10 : 11.5) + 'px ' + FONT;   // card-state legend — the cloud/grey/silhouette states had no on-page reading (user call, 2026-12-07)
   cx.fillText('已会角标 = 游戏里跳过的词 · 云朵 = 救援中 · 灰卡 = 见过没掌握 · ？ = 还没见过', W / 2, 134);
   var g = bookGrid();
-  bookScroll = Math.min(bookScroll, bookScrollMax());
+  window.bookScroll = Math.min(window.bookScroll, bookScrollMax());
   var clipTop = g.y0, clipBot = H - 68;   // cards roll in at the grid top and under the bottom bar — never through the header (iPad scroll-through, 2026-12-06)
   cx.save();
   cx.beginPath();
@@ -3536,7 +3582,7 @@ function drawBook() {
   for (i = 0; i < pool.length; i++) {
     var r = (i / g.cols) | 0, c = i % g.cols;
     var x = g.x0 + c * (g.cw + g.cgx) + g.cw / 2;
-    var y = g.y0 + r * (g.ch + g.cgy) + g.ch / 2 - bookScroll;
+    var y = g.y0 + r * (g.ch + g.cgy) + g.ch / 2 - window.bookScroll;
     if (y < clipTop - g.ch / 2 || y > clipBot + g.ch / 2) continue;   // viewport cull
     drawBookCard(pool[i], x, y, bookCardState(pool[i]), i);
   }
@@ -3564,7 +3610,7 @@ function drawBook() {
 function hitBox(x, y, b) { return x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h; }   // the shared-box pattern's tiny sibling
 // ---------------------------------------------------------------- theme mode
 // 主题背诵模式（docs/2026-12-07-主题背诵模式-设计.md）：24 组选词页 + 主题发牌分支 + 混淆对同局相邻。
-// 滚动状态机复用词卡册的（bookScroll/bookDrag/bookVel/bookHover — 两页 never coexist），命中几何独立。
+// 滚动状态机复用词卡册的（window.bookScroll/bookDrag/bookVel/bookHover — 两页 never coexist），命中几何独立。
 var themeSel = null;                    // 当前主题 — 组名 / 'fam:<词根>' 词族局 / 'conf:<a>|<b>' 混淆局 / null = LEVEL 难度档；持久化 wb-theme，刷新后续局靠它对上 runSave.theme
 try { var ths = JSON.parse(localStorage.getItem('wb-theme') || 'null'); if (ths && typeof ths === 'string') themeSel = ths; } catch (e) {}
 function saveTheme() { try { if (themeSel) localStorage.setItem('wb-theme', JSON.stringify(themeSel)); else localStorage.removeItem('wb-theme'); } catch (e) {} }
@@ -3573,10 +3619,10 @@ var themeLvOpen = false;                // 档位选择弹层 — 难度档行�
 var lvHover = -1;                       // 弹层内 hover 行下标 — 弹层开着时背景 hover 全熄，只有这里亮（穿透实锤 2026-12-08）
 var themePreview = null;                // 组词表预览页 — 点行先看要学什么，底部按钮才开局（用户裁定 2026-12-08：「一点就开始都不知道自己大概要学习什么」）
 var prevBookScroll = 0;                 // 进预览前的册列表滚动位 — back 回册恢复，别让用户从册顶重来
-var previewScroll = 0;                  // 预览页词表滚动偏移 — 独立于 bookScroll，两页互不污染
+var previewScroll = 0;                  // 预览页词表滚动偏移 — 独立于 window.bookScroll，两页互不污染
 var prevHover = null;                   // 预览页 hover：'back' | 'go' | 'w:<word>'
 var themeStartWord = null;              // 词卡册「从这词的组开始」锁定的首词 — startGame 把它提到第一顺位后清空
-var themeHover = null;                  // desktop hover row — the scroll offset itself is bookScroll (两页 never coexist，进页清零)
+var themeHover = null;                  // desktop hover row — the scroll offset itself is window.bookScroll (两页 never coexist，进页清零)
 var ZH_OF = null;                       // word→中文释义 缓存 — 对行小注每帧要查，线性扫 1595 词会拖累 drawThemes
 function wordZh(w) {
   if (!ZH_OF) { ZH_OF = {}; for (var i = 0; i < WORDS_ALL.length; i++) ZH_OF[WORDS_ALL[i].word] = WORDS_ALL[i].zh || ''; }
@@ -3629,6 +3675,7 @@ function famBuckets() {
 }
 function themePairPool(sel) {           // 词族/混淆/词根局发牌池 — 关联度分层借词（用户实锤 2026-12-08：invent/invention 局混进 walk/mend，「对不上」）：①核心词所在词根的亲戚（invent 拽 prevent/adventure，共享构件语义真相关）②核心词参与的其它 fam 对伙伴（invention 局顺带 inventor）②.5 词族局同后缀家族（drive→driver 学的是 -er 派生，顺带 farmer/teacher 同规则词——词族局的关联是派生规则不是主题场景，drive 局拽 doctor/ferry「关联性在哪里」用户实锤）③核心词主题组兜底只补到局长+4 为止（首版 ① 漏了成员判定 + ③ 整组倒池，invent 局实锤 2288 词池、walk/mend 回归；核心词提首后借词只占局尾，小池局感才纯）— conf 局只用 ③（拼写对照局拽词根亲戚反而跑题）
   var core = themePairWords(sel), pool = core.slice(), lv = settings.difficulty + 1;
+  var fillN = RUN_LENS[settings.runLen].n + 4;   // 借词收口目标 = 局长+4 — 原只在 ③ 前声明；②.5 同后缀桶同样要收口（-er 桶在 7133 词库几十对，全量入池 = 无关词海，teach 局 138 词实锤 2026-12-08）
   var addW = function (e) { if (e && (e.lv || 1) <= lv && pool.indexOf(e) < 0) pool.push(e); };
   var isPair = sel.indexOf('root:') === 0 || sel.indexOf('fam:') === 0;
   if (isPair && WMAP) {
@@ -3652,6 +3699,7 @@ function themePairPool(sel) {           // 词族/混淆/词根局发牌池 — 
           for (var g4 = 0; g4 < FAM_GROUPS.length; g4++) if (FAM_GROUPS[g4][0].test(dp)) {
             var bk = famB[g4];
             for (var b4 = 0; b4 < bk.length; b4++) {
+              if (pool.length >= fillN) break;   // 收口 — 桶内取到局长+4 为止，跟 ③ 同口径；全量入池把「规则对照」稀释成词海
               if (bk[b4][0] === theW) continue;   // 自己的对跳过（已进核心）
               var dw = WMAP[bk[b4][1]];
               if (!dw || (dw.lv || 1) > lv) continue;   // 派生词不在档则整对不拽 — 光拽基词成无关联孤儿（speak 局拽 clean 但 cleaner 被档滤掉，「关联性」没了，用户实锤 2026-12-08）
@@ -3668,7 +3716,6 @@ function themePairPool(sel) {           // 词族/混淆/词根局发牌池 — 
   if (sel.indexOf('fam:') !== 0) {       // 词族局不走主题兜底 — 同后缀家族补不满宁可局小，也不混无关主题词（drive 局拽 doctor/ferry「关联性在哪里」用户实锤 2026-12-08）；root/conf 局照旧
     for (var i2 = 0; i2 < core.length; i2++) if (core[i2].th) for (var g = 0; g < core[i2].th.length; g++) groups[core[i2].th[g]] = true;
   }
-  var fillN = RUN_LENS[settings.runLen].n + 4;
   for (var gid in groups) {
     if (pool.length >= fillN) break;
     var gp = themePool(gid);
@@ -3868,6 +3915,7 @@ function themeTabs() {                  // tab 栏几何 — 一屏一类；无�
   return { x0: x0, rowW: rowW, y: 92, h: 36, tw: rowW / names.length, names: names };
 }
 var themeRowCache = {};                 // 'tab@lv' → 行布局 — 每帧重建太贵（scene tab 要跑 24 次 themePool 全表扫），档与 tab 不变直接吃缓存
+var themeFold = {};                     // 组头折叠态：'tab|组键' → true=收起 — root/fam/conf 长列表的二级分组开关（2026-12-08）；切档不清（键不含档），toggle 时清行缓存
 var FAM_GROUPS = [                      // 词族对按派生词后缀归组 — 748 对平铺没法扫（用户 2026-12-08「列表不好看」）；取对 [a,b] 的 b（派生词）后缀首个命中组，fam 是后缀派生对，后缀就是天然分组轴；组内保持 fam 表序（基词聚拢）
   [/(tion|sion)$/,                                               '-tion/-sion',       '动作→名词'],
   [/(er|or|ian|ist)$/,                                           '-er/-or/-ist',      '做…的人·物'],
@@ -3883,27 +3931,38 @@ var FAM_GROUPS = [                      // 词族对按派生词后缀归组 —
   [/(ed|en)$/,                                                   '-ed/-en',           '被动·完成'],
 ];
 function themeRowsFor(tab) {            // 行布局 — draw 与命中共享一个真相；tab 定内容，LEVEL 回归行固定每 tab 首行；累计口径下该档没有对应词的行整行不显示（用户裁定 2026-12-08「一个都没有就都不显示」）
-  if (!THEMES) return { rows: [], h: 0, rh: 54 };
+  if (!THEMES) return { rows: [], h: 0, rh: 54, total: 0 };
   var key = tab + '@' + settings.difficulty;
   if (themeRowCache[key]) return themeRowCache[key];
-  var rows = [], y = 146, RH = 54, GAP = 10, lv = settings.difficulty + 1, lvm = LVMAP;
+  var rows = [], y = 146, RH = 54, GAP = 10, lv = settings.difficulty + 1, lvm = LVMAP, total = 0;
   rows.push({ id: '__level', y: y, h: RH });
   y += RH + 16;
   if (tab === 'scene' || tab === 'type') {
     var gs = THEMES.groups.filter(function (g) { return g.kind === tab && themePool(g.id).length; });   // 组行：累计档内词数 > 0 才上桌 — themePool 已按累计档
+    total += gs.length;
     for (var gi = 0; gi < gs.length; gi++) { rows.push({ g: gs[gi], y: y, h: RH }); y += RH + GAP; }
   } else if (tab === 'root') {
     var rs = THEMES.roots || [];       // 旧缓存 themes.json 无 roots 表 — 空列表兜底，刷新后即满
+    var rB = {};                       // 首字母桶 — L7 193 根平铺 12 屏太长，按 id 首字母分节+组头折叠（用户裁定 2026-12-08「词根太多」）
     for (var ri = 0; ri < rs.length; ri++) {
       if (lvm) { var rc = 0; for (var rj = 0; rj < rs[ri].w.length; rj++) if (lvm[rs[ri].w[rj]] <= lv) rc++; if (!rc) continue; }   // 词根行：族内累计档有词才显示 — L7 是 L1-L6 的超集，行数单调递增；LVMAP 未就绪时全量放行（防御）
-      rows.push({ rt: rs[ri], y: y, h: RH }); y += RH + GAP;   // 词根行：{rt:{id,m,w}} — 构件大小与已知数画在行内
+      (rB[rs[ri].id[0]] = rB[rs[ri].id[0]] || []).push(rs[ri]);
+    }
+    var rKeys = Object.keys(rB).sort();
+    for (var rk = 0; rk < rKeys.length; rk++) {
+      var rArr = rB[rKeys[rk]].sort(function (a, b) { return a.id < b.id ? -1 : a.id > b.id ? 1 : 0; });   // 组内 a-z（用户裁定 2026-12-08「排序可以 a-z」）
+      total += rArr.length;
+      var rkey = 'root|' + rKeys[rk];
+      rows.push({ head: rKeys[rk].toUpperCase(), n: rArr.length, fold: rkey, y: y, h: 30 }); y += 34;
+      if (themeFold[rkey]) continue;   // 折叠：组头留位，内容行跳过 — 再点组头展开
+      for (var ri2 = 0; ri2 < rArr.length; ri2++) { rows.push({ rt: rArr[ri2], y: y, h: RH }); y += RH + GAP; }
     }
   } else {
     var pairs = tab === 'fam' ? THEMES.fam : THEMES.conf;   // 对行：{pair:[a,b], k:'fam'|'conf'} — 点击开词族局/混淆局
-    if (tab === 'fam') {               // 词族按派生词后缀归组 — 单遍分桶（每对只归首个命中组：ment/ent 等后缀交叉，逐组扫表会重复计数，L7 实锤 826>742）；组内保持 fam 表序；组内对全被档滤掉则组头也不显示（「一个都没有就都不显示」同口径）
+    if (tab === 'fam') {               // 词族按派生词后缀归组 — 单遍分桶（每对只归首个命中组：ment/ent 等后缀交叉，逐组扫表会重复计数，L7 实锤 826>742）；组内基座词 a-z（用户裁定 2026-12-08）；组内对全被档滤掉则组头也不显示（「一个都没有就都不显示」同口径）
       var buckets = [];
       for (var fg = 0; fg < FAM_GROUPS.length; fg++) buckets.push([]);
-      var unmatched = [];               // 不命中任何组的对 — 兜底桶放最后（-ly 后缀组兜掉残余）
+      var unmatched = [];               // 不命中任何组的对 — 兜底桶放最后
       for (var pi = 0; pi < pairs.length; pi++) {
         if (lvm && lvm[pairs[pi][0]] > lv && lvm[pairs[pi][1]] > lv) continue;   // 两词都在档之上才隐身 — 任一词在累计档内就显示
         var hitG = -1;
@@ -3913,42 +3972,57 @@ function themeRowsFor(tab) {            // 行布局 — draw 与命中共享一
       for (var fg3 = 0; fg3 <= FAM_GROUPS.length; fg3++) {
         var gRows = fg3 < FAM_GROUPS.length ? buckets[fg3] : unmatched;
         if (!gRows.length) continue;
+        gRows.sort(function (a, b) { return a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0; });   // 组内基座词 a-z — 742 对 11 桶单桶上百，字母序扫读（用户裁定 2026-12-08）
         var gLab = fg3 < FAM_GROUPS.length ? FAM_GROUPS[fg3][1] + ' · ' + FAM_GROUPS[fg3][2] : '其他';
-        rows.push({ head: gLab, n: gRows.length, y: y, h: 30 }); y += 34;
+        var fkey = 'fam|' + fg3;
+        total += gRows.length;
+        rows.push({ head: gLab, n: gRows.length, fold: fkey, y: y, h: 30 }); y += 34;
+        if (themeFold[fkey]) continue;
         for (var pi2 = 0; pi2 < gRows.length; pi2++) { rows.push({ pair: gRows[pi2], k: tab, y: y, h: RH }); y += RH + GAP; }
       }
     } else {
+      var cB = {};                       // 按对内最高档分节 — 累计口径保留全部对（与其他 4 tab 一致），本档新对在顶、低档复习依次沉底，节可折叠（用户裁定 2026-12-08「混淆也同理」）
       for (var pi = 0; pi < pairs.length; pi++) {
-        // 混淆对是「本档孩子会写的词里哪些易混」— 对内最高档=当前档才显示（窗口语义，用户裁定 2026-12-08）：
-        // 累计口径会把 lake/like、live/love 这类 L1 对灌进 L7 列表成噪音（fam/root 的跨档对照是教学本体，conf 不是——低档对对高年级只剩「太简单」）
-        if (lvm && Math.max(lvm[pairs[pi][0]] || 1, lvm[pairs[pi][1]] || 1) !== lv) continue;
-        rows.push({ pair: pairs[pi], k: tab, y: y, h: RH }); y += RH + GAP;
+        if (lvm && Math.max(lvm[pairs[pi][0]] || 1, lvm[pairs[pi][1]] || 1) > lv) continue;   // 对内最高档 > 当前档才隐身
+        var top = lvm ? Math.max(lvm[pairs[pi][0]] || 1, lvm[pairs[pi][1]] || 1) : 0;
+        (cB[top] = cB[top] || []).push(pairs[pi]);   // 节内保持 THEMES.conf 的字母序（push 序即表序）
+      }
+      var cKeys = Object.keys(cB).sort(function (a, b) { return b - a; });   // 档降序：本档在最上
+      for (var ck = 0; ck < cKeys.length; ck++) {
+        var cArr = cB[cKeys[ck]];
+        var clab = lvm ? (+cKeys[ck] === lv ? '本档新对' : 'L' + cKeys[ck] + ' 复习') : '混淆对';
+        var ckey = 'conf|' + cKeys[ck];
+        total += cArr.length;
+        rows.push({ head: clab, n: cArr.length, fold: ckey, y: y, h: 30 }); y += 34;
+        if (themeFold[ckey]) continue;
+        for (var pi2 = 0; pi2 < cArr.length; pi2++) { rows.push({ pair: cArr[pi2], k: tab, y: y, h: RH }); y += RH + GAP; }
       }
     }
   }
-  themeRowCache[key] = { rows: rows, h: y, rh: RH };
+  themeRowCache[key] = { rows: rows, h: y, rh: RH, total: total };
   return themeRowCache[key];
 }
 function themeRows() { return themeRowsFor(themeTab); }
-function themeScrollMax() { return Math.max(0, themeRows().h - (H - 150)); }
+var _lastScrollMax = -1;
+function themeScrollMax() { var m = Math.max(0, themeRows().h - (H - 150)); if (_lastScrollMax >= 0 && Math.abs(m - _lastScrollMax) > 200) console.trace('[回顶侦探] scrollMax 帧间跳变: ' + Math.round(_lastScrollMax) + ' → ' + Math.round(m) + ' (h=' + Math.round(themeRows().h) + ' H=' + H + ' tab=' + themeTab + ' 档=' + settings.difficulty + ')'); _lastScrollMax = m; return m; }
 function themeRowAt(x, y) {             // 指针下的行（__level / 组行 / 对行）— 滚动补偿后判定
   var R = themeRows();
   if (!R.rows.length) return null;
   var rowW = Math.min(W - 24, 600), x0 = W / 2 - rowW / 2;
-  var yy = y + bookScroll;
+  var yy = y + window.bookScroll;
   for (var i = 0; i < R.rows.length; i++) {
     var r = R.rows[i];
-    if (!(r.g || r.pair || r.rt || r.id === '__level')) continue;
+    if (!(r.g || r.pair || r.rt || r.id === '__level' || r.fold)) continue;   // fold 行 = 组头 — 可点折叠
     if (yy >= r.y && yy <= r.y + r.h && x >= x0 && x <= x0 + rowW) return r;
   }
   return null;
 }
 function themeButtonAt(x, y) {          // which theme button sits under the point — same idiom as bookButtonAt
   if (hitBox(x, y, themeBack())) return 'back';
-  var T = themeTabs();                   // tab 栏在滚动区外 — 永远可点，不参与 bookScroll 补偿
+  var T = themeTabs();                   // tab 栏在滚动区外 — 永远可点，不参与 window.bookScroll 补偿
   if (x >= T.x0 && x <= T.x0 + T.rowW && y >= T.y && y <= T.y + T.h) return 'tab:' + T.names[((x - T.x0) / T.tw) | 0][0];
   var r = themeRowAt(x, y);
-  return r ? (r.id === '__level' ? 'level' : r.g ? 'g:' + r.g.id : r.rt ? 'r:' + r.rt.id : (r.k === 'fam' ? 'f:' + r.pair[0] : 'c:' + r.pair.join('|'))) : null;
+  return r ? (r.id === '__level' ? 'level' : r.fold ? 'h:' + r.fold : r.g ? 'g:' + r.g.id : r.rt ? 'r:' + r.rt.id : (r.k === 'fam' ? 'f:' + r.pair[0] : 'c:' + r.pair.join('|'))) : null;
 }
 function drawThemes() {                  // 主题选择页 — book 页的兄弟：back pill、标题、滚动组列表
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
@@ -3989,21 +4063,24 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
     cx.fillText(tlab, tx + twd / 2, T.y + T.h / 2);
   }
   var R = themeRows();
-  bookScroll = Math.max(0, Math.min(bookScroll, themeScrollMax()));
+  if (window.bookScroll > 80 && themeScrollMax() < window.bookScroll - 400) console.trace('[回顶侦探] drawThemes clamp: scroll=' + Math.round(window.bookScroll) + ' max=' + Math.round(themeScrollMax()));
+  window.bookScroll = Math.max(0, Math.min(window.bookScroll, themeScrollMax()));
   var rowW = Math.min(W - 24, 600), x0 = W / 2 - rowW / 2;
   var clipTop = 138, clipBot = H - 12;   // tab 栏底 128 — 行滚到这儿才被裁，不穿 tab
   cx.save();
   cx.beginPath(); cx.rect(0, clipTop, W, clipBot - clipTop); cx.clip();
   for (var i = 0; i < R.rows.length; i++) {
-    var r = R.rows[i], ry = r.y - bookScroll;
+    var r = R.rows[i], ry = r.y - window.bookScroll;
     if (ry + r.h < clipTop || ry > clipBot) continue;   // viewport cull
-    if (r.head) {                        // 词族组头行 — 裸文字无卡片底，不参与 hover/命中（无 bid，themeRowAt 也天然跳过）
+    if (r.head) {                        // 组头行 — root/fam/conf 长列表的二级分组；点行折叠/展开（用户裁定 2026-12-08「词根太多/词族混淆同理」）
+      var warmH = themeHover === 'h:' + r.fold;
+      if (warmH) { cx.fillStyle = 'rgba(255,255,255,0.07)'; roundRect(x0, ry, rowW, r.h, 10); cx.fill(); }
       cx.textAlign = 'left';
-      cx.fillStyle = '#4ecdc4'; cx.font = '600 13px ' + FONT;
-      cx.fillText(r.head, x0 + 24, ry + r.h / 2 + 1);
+      cx.fillStyle = warmH ? '#7dffb2' : '#4ecdc4'; cx.font = '600 13px ' + FONT;
+      cx.fillText((themeFold[r.fold] ? '▸ ' : '▾ ') + r.head, x0 + 24, ry + r.h / 2 + 1);
       cx.textAlign = 'right';
       cx.fillStyle = 'rgba(138,147,173,0.9)'; cx.font = '11px ' + FONT;
-      cx.fillText(r.n + ' 对', x0 + rowW - 16, ry + r.h / 2 + 1);
+      cx.fillText(r.n + (themeTab === 'root' ? ' 根' : ' 对'), x0 + rowW - 16, ry + r.h / 2 + 1);
       continue;
     }
     var isLvl = r.id === '__level', gid = isLvl ? null : r.g ? r.g.id : null;
@@ -4020,8 +4097,7 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       cx.textAlign = 'left';
       cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.85)';
       cx.font = '600 16px ' + FONT;
-      var tabN = 0;                      // 括号备注当前 tab 的行数 — 切 tab/切档即变（用户 2026-12-08）
-      for (var tn = 0; tn < R.rows.length; tn++) if (R.rows[tn].g || R.rows[tn].rt || R.rows[tn].pair) tabN++;
+      var tabN = R.total || 0;           // 括号备注当前 tab 的内容总数 — 含折叠组里的行（行数遍历在折叠后会少算，themeRowsFor 生成时统计，用户 2026-12-08）
       cx.fillText('难度档 · L' + (settings.difficulty + 1) + '（' + tabN + '个）', x0 + 20, cy);
       cx.textAlign = 'right';            // 右端 › — 这行是选择器入口不是开局键（用户裁定 2026-12-08）
       cx.fillStyle = 'rgba(255,255,255,0.4)';
@@ -5039,11 +5115,12 @@ function frame() {
   else if (++frames % 240 === 0) resize();                 // steady-state fallback on a 4s cadence
   if ((state === 'book' || state === 'themes') && !bookDrag && bookVel) {   // flick momentum: the page coasts after the finger lifts (user call, 2026-12-07) — here, not in update(): its play-state guard returns before the book is ever reached; exp(-2.8·dt) ≈ ×0.955/frame @60Hz, a 2000px/s flick glides ~600px and settles
     var bdt = Math.min(0.05, lastFrame ? (nw - lastFrame) / 1000 : 0.016);
-    bookScroll += bookVel * bdt;
+    window.bookScroll += bookVel * bdt;
     bookVel *= Math.exp(-2.8 * bdt);
     if (Math.abs(bookVel) < 60) bookVel = 0;               // below a crawl just stop — endless micro-drift reads as lag
-    if (bookScroll <= 0) { bookScroll = 0; bookVel = 0; }
-    else if (bookScroll >= (state === 'themes' ? themeScrollMax() : bookScrollMax())) { bookScroll = state === 'themes' ? themeScrollMax() : bookScrollMax(); bookVel = 0; }   // hard clamp at both ends: coasting into the edge halts instead of rubber-banding
+    if (bookVel < -100 && window.bookScroll > 80) console.trace('[回顶侦探] 惯性负速: vel=' + Math.round(bookVel) + ' scroll=' + Math.round(window.bookScroll));
+    if (window.bookScroll <= 0) { window.bookScroll = 0; bookVel = 0; }
+    else if (window.bookScroll >= (state === 'themes' ? themeScrollMax() : bookScrollMax())) { if (state === 'themes' && window.bookScroll - themeScrollMax() > 300) console.trace('[回顶侦探] 惯性clamp拽回: scroll=' + Math.round(window.bookScroll) + ' → max=' + Math.round(themeScrollMax()) + ' (h=' + Math.round(themeRows().h) + ' H=' + H + ')'); window.bookScroll = state === 'themes' ? themeScrollMax() : bookScrollMax(); bookVel = 0; }   // hard clamp at both ends: coasting into the edge halts instead of rubber-banding
   }
   try { update(); draw(); } catch (e) {                    // a thrown error kills the rest of this frame and every frame after it — pin it on-screen so any screenshot IS the diagnosis
     lastErr = e;
