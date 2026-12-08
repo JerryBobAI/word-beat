@@ -84,6 +84,12 @@ if os.path.exists(FAM_EXTRA_PATH):
             _seen.add(_t)
             FAM.append(_t)
 
+# 同根冗余对裁剪（fam-trim-gen.cjs 生成：两词同一词根 → 词根局必带出对照，fam 入口重复）— 2026-12-08
+FAM_TRIM_PATH = os.path.join(ROOT, 'tools', 'fam-trim.json')
+if os.path.exists(FAM_TRIM_PATH):
+    _trim = set(map(tuple, json.load(open(FAM_TRIM_PATH))))
+    FAM = [p for p in FAM if tuple(p) not in _trim]
+
 # ---- 混淆对 conf（音形近对照，两侧都在词表才写入 themes.json）----
 CONF = [
     ('their', 'there'), ('quite', 'quiet'), ('then', 'than'),
