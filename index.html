@@ -969,6 +969,7 @@ function startGame() {
     } catch (e) {}
   }
   pendingTimers.length = 0;             // drop stale transitions from a dead run
+  themePreview = null; previewScroll = 0; prevHover = null;   // 预览页让位 — 键盘/其他路径绕过 go 按钮开局时残留页会盖住局（防御）
   awaitRepeat = null; sentIntro = null; replayView = null; heroOut = null;
   combo = 0; maxCombo = 0; perfectN = 0; goodN = 0; missN = 0; score = 0; runDefuses = 0; newBadges = [];
   var coreLock = null;                  // 词族/混淆局的核心词 — sort 后提首、slice 前锁定，两词必同局且相邻
@@ -1590,7 +1591,7 @@ function tap(x, y) {
   if (state === 'themes') {              // the theme page rides the same scroll machine — a tap starts the drag, the release decides tap vs scroll
     if (themeLvOpen) return;             // 档位弹层开着：按下不滚动背景列表
     bookVel = 0;
-    bookDrag = { x: x, y: y, s: bookScroll, moved: false };
+    bookDrag = { x: x, y: y, s: themePreview ? previewScroll : bookScroll, moved: false };   // 预览页有自己的滚动位，拖的是词表不是册列表
     return;
   }
   if (paused) {                          // frozen: the gear still answers, any other tap resumes — touch-only kids have no spacebar
@@ -1657,7 +1658,7 @@ function tap(x, y) {
 cv.addEventListener('pointerdown', function (e) { e.preventDefault(); ensureAudio(); ttsUnlock(false); tap(e.clientX, e.clientY); });   // ensureAudio here too: iPadOS refuses the visibilitychange resume (no gesture behind it) and only a real touch reopens the audio gate (user call 2026-12-06)
 window.addEventListener('pointermove', function (e) {   // card book scroll: pointer drags the page; 6px of travel flips a tap into a scroll
   if (state !== 'book' && state !== 'themes') {          // leaving the book clears the hover light and the pointer cursor
-    if (bookHover || themeHover) { bookHover = null; themeHover = null; cv.style.cursor = 'default'; }
+    if (bookHover || themeHover || prevHover) { bookHover = null; themeHover = null; prevHover = null; cv.style.cursor = 'default'; }
     return;
   }
   if (!bookDrag) {                                       // desktop hover feedback: the pill under the pointer lights, cursor turns pointer
@@ -1665,6 +1666,12 @@ window.addEventListener('pointermove', function (e) {   // card book scroll: poi
       themeHover = null; bookHover = null;
       lvHover = themeLvRowAt(e.clientX, e.clientY);
       if (!IS_TOUCH) cv.style.cursor = lvHover >= 0 ? 'pointer' : 'default';
+      return;
+    }
+    if (state === 'themes' && themePreview) {            // 预览页 hover：back/go/词行各自点亮，册列表 hover 全熄
+      themeHover = null; bookHover = null;
+      prevHover = previewButtonAt(e.clientX, e.clientY);
+      if (!IS_TOUCH) cv.style.cursor = prevHover ? 'pointer' : 'default';
       return;
     }
     if (state === 'themes') { themeHover = themeButtonAt(e.clientX, e.clientY); bookHover = null; }   // 两页各亮各的 hover — 之前 themes 也写 bookHover，themeHover 恒 null，主题页 hover 从没亮过（2026-12-08 实锤）
@@ -1675,8 +1682,10 @@ window.addEventListener('pointermove', function (e) {   // card book scroll: poi
   var dy = e.clientY - bookDrag.y;
   if (Math.abs(dy) > 6) bookDrag.moved = true;
   if (bookDrag.moved) {
-    var dragMax = state === 'themes' ? themeScrollMax() : bookScrollMax();
-    bookScroll = Math.max(0, Math.min(dragMax, bookDrag.s - dy));
+    var pv = state === 'themes' && themePreview;         // 预览页拖的是词表 — 册列表滚动位留在原处不动
+    var dragMax = state === 'themes' ? (pv ? previewScrollMax() : themeScrollMax()) : bookScrollMax();
+    var ns = Math.max(0, Math.min(dragMax, bookDrag.s - dy));
+    if (pv) previewScroll = ns; else bookScroll = ns;
     var nw = performance.now(), md = Math.max(8, nw - (bookDrag.mt || nw - 16));
     bookDrag.vy = 0.6 * (bookDrag.vy || 0) + 0.4 * (-(e.clientY - (bookDrag.my == null ? bookDrag.y : bookDrag.my)) / md * 1000);   // EMA-smoothed px/s (positive = scroll down) — single-sample velocity jitters on ProMotion
     bookDrag.mt = nw; bookDrag.my = e.clientY;
@@ -1698,15 +1707,22 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
   if ((state === 'book' || state === 'themes') && bookDrag) {
     if (!bookDrag.moved) {
       var bx = e.clientX, by = e.clientY;
-      if (state === 'themes') {                        // theme page: back walks out, a row deals — 组行/对行点击直接开局（档位弹层在上面已拦截，走不到这）
+      if (state === 'themes') {                        // theme page: back walks out — 组行/对行点击先看词表预览再开打（用户裁定 2026-12-08；档位弹层在上面已拦截，走不到这）
+        if (themePreview) {                            // 预览页自己的按钮组：back 回册、go 开局、词行朗读
+          var pb = previewButtonAt(bx, by);
+          if (pb === 'back') { themePreview = null; previewScroll = 0; prevHover = null; bookScroll = prevBookScroll; uiSnd('close'); }
+          else if (pb === 'go') { themeSel = themePreview; saveTheme(); themePreview = null; previewScroll = 0; prevHover = null; uiSnd('go'); startGame(); }
+          else if (pb && pb.indexOf('w:') === 0) say(pb.slice(2), 0.85);
+          return;
+        }
         var tb = themeButtonAt(bx, by);
         if (tb === 'back') { state = 'start'; uiSnd('close'); }
         else if (tb && tb.indexOf('tab:') === 0) { themeTab = tb.slice(4); bookScroll = 0; uiSnd('move'); }
         else if (tb === 'level') { themeLvOpen = true; lvHover = -1; uiSnd('open'); }   // 难度档行 → 弹档位选择器（原为直接开日常局）
-        else if (tb && tb.indexOf('g:') === 0) { themeSel = tb.slice(2); saveTheme(); startGame(); }
-        else if (tb && tb.indexOf('r:') === 0) { themeSel = 'root:' + tb.slice(2); saveTheme(); startGame(); }   // 词根局 — 同源词全族上桌，词根构件反复见面
-        else if (tb && tb.indexOf('f:') === 0) { themeSel = 'fam:' + tb.slice(2); saveTheme(); startGame(); }   // 词族局 — 同根词同屏对照
-        else if (tb && tb.indexOf('c:') === 0) { themeSel = 'conf:' + tb.slice(2); saveTheme(); startGame(); }   // 混淆局 — 易混对同屏对照
+        else if (tb && tb.indexOf('g:') === 0) { prevBookScroll = bookScroll; themePreview = tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }
+        else if (tb && tb.indexOf('r:') === 0) { prevBookScroll = bookScroll; themePreview = 'root:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 词根局 — 同源词全族上桌，词根构件反复见面
+        else if (tb && tb.indexOf('f:') === 0) { prevBookScroll = bookScroll; themePreview = 'fam:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 词族局 — 同根词同屏对照
+        else if (tb && tb.indexOf('c:') === 0) { prevBookScroll = bookScroll; themePreview = 'conf:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 混淆局 — 易混对同屏对照
       }
       else {
       var bk = bookBack();
@@ -1744,7 +1760,7 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
       }
       }
     }
-    if (bookDrag.moved) bookVel = Math.max(-4500, Math.min(4500, bookDrag.vy || 0));   // hand the finger's last velocity to the coast — a flick keeps gliding like native scroll
+    if (bookDrag.moved) bookVel = state === 'themes' && themePreview ? 0 : Math.max(-4500, Math.min(4500, bookDrag.vy || 0));   // 预览页无惯性 — 残留速度会在 back 回册时把册列表滚走
     bookDrag = null;
     bookPress = null;
   }
@@ -1755,7 +1771,8 @@ window.addEventListener('wheel', function (e) {        // card book scrolls with
   bookScroll = Math.max(0, Math.min(bookScrollMax(), bookScroll + e.deltaY));
   e.preventDefault();
 }, { passive: false });
-function themeWheel(e) {                 // 主题页滚轮 — 同一本书的滚轮语义
+function themeWheel(e) {                 // 主题页滚轮 — 同一本书的滚轮语义；预览页滚词表
+  if (themePreview) { previewScroll = Math.max(0, Math.min(previewScrollMax(), previewScroll + e.deltaY)); e.preventDefault(); return; }
   bookScroll = Math.max(0, Math.min(themeScrollMax(), bookScroll + e.deltaY));
   e.preventDefault();
 }
@@ -2949,12 +2966,9 @@ SETTING_ROWS.forEach(function (r) {    // self-heal stale saved values: an out-o
     saveSet();
   }
 });
-var PANEL = { w: 480, rowH: 70, headH: 84, tabH: 62, pad: 38 };  // panel geometry, shared by draw + hit tests (short screens still squeeze via panelMetrics); tabH 54→62 — the zh/en two-liner brushed both edges of the segment pill (user call, 2026-12-07)
-var MAX_TAB_ROWS = Math.max.apply(null, TABS.map(function (t, ti) {
-  return SETTING_ROWS.filter(function (r) { return r.tab === ti; }).length;
-}));                                   // geometry sizes to the fullest tab so switching never resizes the panel
+var PANEL = { w: 480, rowH: 70, headH: 84, tabH: 72, pad: 38 };  // panel geometry, shared by draw + hit tests (short screens still squeeze via panelMetrics); tabH 62→72 — the zh/en two-liner gets breathing room (user call, 2026-12-08)
 function panelMetrics() {              // short screens squeeze the panel: never taller than 70% of the viewport — no page scroll on iPad/phone
-  var rows = MAX_TAB_ROWS, budget = H * 0.7;
+  var rows = tabRows().length || 1, budget = H * 0.7;   // 面板按当前 tab 行数自适应（用户实锤 2026-12-08：按最高 tab 定高，玩法 tab 底部空一大块）
   var m = { headH: PANEL.headH, tabH: PANEL.tabH, rowH: PANEL.rowH, pad: PANEL.pad, en: true };
   if (m.headH + m.tabH + rows * m.rowH + m.pad <= budget) return m;
   m.headH = 62; m.tabH = 50; m.pad = 14;             // squeeze the chrome before squeezing the rows
@@ -2963,7 +2977,7 @@ function panelMetrics() {              // short screens squeeze the panel: never
   return m;
 }
 function panelBox() {
-  var m = panelMetrics(), h = m.headH + m.tabH + MAX_TAB_ROWS * m.rowH + m.pad;
+  var m = panelMetrics(), h = m.headH + m.tabH + tabRows().length * m.rowH + m.pad;
   var w = Math.min(PANEL.w, W - 12);   // phones: fill the viewport minus a sliver of backdrop each side — 480 fixed blew past 390pt screens (user call, 2026-12-06)
   return { x: W / 2 - w / 2, y: H / 2 - h / 2, w: w, h: h, m: m };
 }
@@ -3554,6 +3568,10 @@ function saveTheme() { try { if (themeSel) localStorage.setItem('wb-theme', JSON
 var themeTab = 'scene';                 // 主题页当前 tab — scene/type/fam/conf，会话内记忆不持久化
 var themeLvOpen = false;                // 档位选择弹层 — 难度档行点开，选完留在册里继续浏览（用户裁定 2026-12-08：行是入口不是开局键）
 var lvHover = -1;                       // 弹层内 hover 行下标 — 弹层开着时背景 hover 全熄，只有这里亮（穿透实锤 2026-12-08）
+var themePreview = null;                // 组词表预览页 — 点行先看要学什么，底部按钮才开局（用户裁定 2026-12-08：「一点就开始都不知道自己大概要学习什么」）
+var prevBookScroll = 0;                 // 进预览前的册列表滚动位 — back 回册恢复，别让用户从册顶重来
+var previewScroll = 0;                  // 预览页词表滚动偏移 — 独立于 bookScroll，两页互不污染
+var prevHover = null;                   // 预览页 hover：'back' | 'go' | 'w:<word>'
 var themeStartWord = null;              // 词卡册「从这词的组开始」锁定的首词 — startGame 把它提到第一顺位后清空
 var themeHover = null;                  // desktop hover row — the scroll offset itself is bookScroll (两页 never coexist，进页清零)
 var ZH_OF = null;                       // word→中文释义 缓存 — 对行小注每帧要查，线性扫 1595 词会拖累 drawThemes
@@ -3670,6 +3688,101 @@ function themeLvRowAt(x, y) {            // 弹层行下标 — 面板外/头区
   var i = Math.floor((y - lb.y - lb.head) / lb.rh);
   return i >= 0 && i < LEVELS.length ? i : -1;
 }
+function previewRows() {                 // 预览页词表 — pair 局显发牌池全量（词根亲戚/fam 伙伴打头在后），组局显组内累计档词；lv 升序 + 字母序，孩子先易后难
+  if (!themePreview) return [];
+  var isPair = themePreview.indexOf('root:') === 0 || themePreview.indexOf('fam:') === 0 || themePreview.indexOf('conf:') === 0;
+  var pool = isPair ? themePairPool(themePreview) : themePool(themePreview);
+  return pool.slice().sort(function (a, b) { return (a.lv || 1) - (b.lv || 1) || a.word.localeCompare(b.word); });
+}
+function previewCore() {                 // pair 局的核心词（本局必学，行上加 teal 标）— 组局返回空数组
+  if (!themePreview) return {};
+  var isPair = themePreview.indexOf('root:') === 0 || themePreview.indexOf('fam:') === 0 || themePreview.indexOf('conf:') === 0;
+  if (!isPair) return {};
+  var m = {};
+  themePairWords(themePreview).forEach(function (w) { m[w.word] = true; });
+  return m;
+}
+function previewBox() {                  // 预览页几何 — 列表区（top 到按钮上方）与按钮框
+  var top = 100, goH = 64, goW = Math.min(320, W - 80);
+  var go = { x: W / 2 - goW / 2, y: H - goH - 26, w: goW, h: goH };
+  return { top: top, bottom: go.y - 14, go: go, rh: 56 };
+}
+function previewScrollMax() {            // 词表内容超出的高度 — 行数 × 行高，减去可视区
+  var b = previewBox();
+  return Math.max(0, previewRows().length * b.rh + 8 - (b.bottom - b.top));
+}
+function previewButtonAt(x, y) {         // 预览页命中 — back pill / 开始按钮 / 词行
+  var bk = themeBack();
+  if (x >= bk.x && x <= bk.x + bk.w && y >= bk.y && y <= bk.y + bk.h) return 'back';
+  var b = previewBox();
+  if (x >= b.go.x && x <= b.go.x + b.go.w && y >= b.go.y && y <= b.go.y + b.go.h) return 'go';
+  if (x < 16 || x > W - 16 || y < b.top || y > b.bottom) return null;
+  var i = Math.floor((y - b.top + previewScroll) / b.rh);
+  var rows = previewRows();
+  return i >= 0 && i < rows.length ? 'w:' + rows[i].word : null;
+}
+function drawPreview() {                 // 组词表预览页 — 「点了就知道要学什么」：滚动词表 + 底部开局按钮（用户裁定 2026-12-08）
+  var rows = previewRows(), core = previewCore(), b = previewBox();
+  cx.textAlign = 'center'; cx.textBaseline = 'alphabetic';
+  var bk = themeBack();
+  cx.fillStyle = prevHover === 'back' ? 'rgba(255,255,255,0.17)' : 'rgba(255,255,255,0.10)';
+  roundRect(bk.x, bk.y, bk.w, bk.h, 20); cx.fill();
+  cx.strokeStyle = 'rgba(255,255,255,0.22)'; cx.lineWidth = 1.5;
+  roundRect(bk.x, bk.y, bk.w, bk.h, 20); cx.stroke();
+  var acx = bk.x + bk.w / 2, acy = bk.y + bk.h / 2;
+  cx.strokeStyle = 'rgba(255,255,255,0.85)'; cx.lineWidth = 2.5; cx.lineCap = 'round'; cx.lineJoin = 'round';
+  cx.beginPath();
+  cx.moveTo(acx + 8, acy); cx.lineTo(acx - 8, acy);
+  cx.moveTo(acx - 8, acy); cx.lineTo(acx - 2, acy - 6);
+  cx.moveTo(acx - 8, acy); cx.lineTo(acx - 2, acy + 6);
+  cx.stroke();
+  cx.lineCap = 'butt';
+  var title = themePreview || '';
+  if (themePreview && themePreview.indexOf('root:') === 0) {   // 词根行标题带构件义（rootRow 的 m）
+    var rr = THEMES && THEMES.roots ? THEMES.roots.find(function (r) { return r.id === themePreview.slice(5); }) : null;
+    title = themePreview.slice(5) + (rr ? ' · ' + rr.m : '');
+  } else if (themePreview && themePreview.indexOf('conf:') === 0) title = themePreview.slice(5).replace('|', ' / ');
+  else if (themePreview && themePreview.indexOf('fam:') === 0) title = themePreview.slice(4).replace('|', ' / ');
+  cx.fillStyle = '#fff'; cx.font = '600 22px ' + FONT;
+  cx.fillText(title, W / 2, 44);
+  cx.fillStyle = 'rgba(138,147,173,0.75)'; cx.font = (W < 560 ? 10 : 11.5) + 'px ' + FONT;
+  cx.fillText(rows.length + ' 个词 · 点单词听发音 · 底部按钮开始学习', W / 2, 76);
+  cx.save();                             // 词表裁剪滚动
+  cx.beginPath(); cx.rect(0, b.top, W, b.bottom - b.top); cx.clip();
+  for (var i = 0; i < rows.length; i++) {
+    var w = rows[i], y = b.top + i * b.rh - previewScroll;
+    if (y + b.rh < b.top || y > b.bottom) continue;
+    var isCore = core[w.word], known = KNOWN[w.word], hotW = prevHover === 'w:' + w.word;
+    cx.fillStyle = hotW ? (isCore ? 'rgba(78,205,196,0.20)' : 'rgba(255,255,255,0.12)') : isCore ? 'rgba(78,205,196,0.10)' : 'rgba(255,255,255,0.05)';
+    roundRect(16, y + 4, W - 32, b.rh - 8, 12); cx.fill();
+    if (isCore) { cx.fillStyle = 'rgba(78,205,196,0.9)'; cx.fillRect(16, y + 12, 3.5, b.rh - 24); }
+    cx.textBaseline = 'middle'; cx.textAlign = 'left';
+    cx.fillStyle = known ? 'rgba(255,255,255,0.38)' : isCore ? '#4ecdc4' : 'rgba(255,255,255,0.92)';
+    cx.font = '600 19px ' + FONT;
+    cx.fillText(w.word, 34, y + b.rh / 2 - 2);
+    cx.textAlign = 'right';
+    cx.fillStyle = known ? 'rgba(255,255,255,0.25)' : 'rgba(138,147,173,0.85)';
+    cx.font = '500 13px ' + FONT;
+    cx.fillText((known ? '已会 · ' : '') + w.zh, W - 34, y + b.rh / 2 - 2);
+    cx.textAlign = 'left';
+    cx.fillStyle = 'rgba(138,147,173,0.5)'; cx.font = '600 10px ' + FONT;
+    cx.fillText('L' + (w.lv || 1), 34, y + b.rh - 12);
+    cx.textBaseline = 'alphabetic';
+  }
+  cx.restore();
+  var grad = cx.createLinearGradient(0, b.bottom - 50, 0, b.bottom);   // 列表底部渐隐 — 词被按钮压住的提示
+  grad.addColorStop(0, 'rgba(13,15,30,0)'); grad.addColorStop(1, 'rgba(13,15,30,0.9)');
+  cx.fillStyle = grad; cx.fillRect(0, b.bottom - 50, W, 50);
+  var go = b.go, hot = prevHover === 'go';
+  cx.fillStyle = hot ? 'rgba(78,205,196,0.38)' : 'rgba(78,205,196,0.28)';
+  roundRect(go.x, go.y, go.w, go.h, 18); cx.fill();
+  cx.strokeStyle = 'rgba(78,205,196,0.85)'; cx.lineWidth = 2;
+  roundRect(go.x, go.y, go.w, go.h, 18); cx.stroke();
+  cx.fillStyle = '#4ecdc4'; cx.font = '600 18px ' + FONT;
+  cx.textAlign = 'center'; cx.textBaseline = 'middle';
+  cx.fillText('开始学习 · ' + rows.length + ' 词', W / 2, go.y + go.h / 2);
+  cx.textBaseline = 'alphabetic';
+}
 function themeTabs() {                  // tab 栏几何 — 一屏一类；无内容的 tab 整个不显示（L7 档内没有混淆对，空 tab 挂着不如藏掉，用户裁定 2026-12-08「一个都没有就都不显示」）
   var rowW = Math.min(W - 24, 600), x0 = W / 2 - rowW / 2;
   var names = [['scene', '场景'], ['type', '词类'], ['root', '词根'], ['fam', '词族'], ['conf', '混淆']].filter(function (n) { return themeRowsFor(n[0]).rows.length > 1; });   // rows[0] 恒为难度档行，>1 = 有真行；走 themeRowCache，零额外成本
@@ -3726,6 +3839,13 @@ function themeButtonAt(x, y) {          // which theme button sits under the poi
 }
 function drawThemes() {                  // 主题选择页 — book 页的兄弟：back pill、标题、滚动组列表
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
+  var T = themeTabs();                   // tab 几何先行 — 回落与清理都要用；纯计算无副作用
+  if (!T.names.some(function (n) { return n[0] === themeTab; })) themeTab = T.names[0][0];   // 切档后当前 tab 可能整档无行（如 L7 的混淆）— 回落第一个可用 tab，别停在空列表页
+  if (themeSel && !themeRows().rows.some(themeRowIsSel)) {   // 按档过滤后选中行可能整行隐身（换档残留，用户实锤 2026-12-08：pill 亮着 scope，L1 列表里找不到它）— 入口 pill 与列表必须一致，清掉残留回落「选组开打」
+    themeSel = null; saveTheme();
+  }
+  if (themePreview && !previewRows().length) { themePreview = null; previewScroll = 0; }   // 预览页同款残留：换档后组内一词皆无，别挂在空预览上
+  if (themePreview) { drawPreview(); return; }   // 预览页盖在册上 — 点行先看词表再开打（用户裁定 2026-12-08），back 回册，底部按钮才开局；拦截必须在列表页标题绘制之前（两层文字叠加实锤）、残留清理之后（先拦会跳过清理，L1 空预览挂着不清理实锤）
   var bk = themeBack();
   cx.fillStyle = themeHover === 'back' ? 'rgba(255,255,255,0.17)' : 'rgba(255,255,255,0.10)';
   roundRect(bk.x, bk.y, bk.w, bk.h, 20); cx.fill();
@@ -3742,12 +3862,7 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
   cx.fillStyle = '#fff'; cx.font = '600 22px ' + FONT;
   cx.fillText('主题背诵', W / 2, 44);
   cx.fillStyle = 'rgba(138,147,173,0.75)'; cx.font = (W < 560 ? 10 : 11.5) + 'px ' + FONT;
-  cx.fillText('点一行立刻开打 · 易混词与同根词会排在同一局对照', W / 2, 76);
-  var T = themeTabs();                   // tab 栏 — 一屏一类；选中 teal，其余暗底
-  if (!T.names.some(function (n) { return n[0] === themeTab; })) themeTab = T.names[0][0];   // 切档后当前 tab 可能整档无行（如 L7 的混淆）— 回落第一个可用 tab，别停在空列表页
-  if (themeSel && !themeRows().rows.some(themeRowIsSel)) {   // 按档过滤后选中行可能整行隐身（换档残留，用户实锤 2026-12-08：pill 亮着 scope，L1 列表里找不到它）— 入口 pill 与列表必须一致，清掉残留回落「选组开打」
-    themeSel = null; saveTheme();
-  }
+  cx.fillText('点一行先看词表 · 易混词与同根词会排在同一局对照', W / 2, 76);
   for (var ti = 0; ti < T.names.length; ti++) {
     var tid = T.names[ti][0], tlab = T.names[ti][1];
     var tx = T.x0 + ti * T.tw + 3, twd = T.tw - 6;
