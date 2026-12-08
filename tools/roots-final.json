@@ -1164,7 +1164,8 @@
    "pendulum",
    "pension",
    "suspend",
-   "suspension"
+   "suspension",
+   "spend"
   ]
  ],
  "phon": [
@@ -2394,7 +2395,8 @@
    "strengthen",
    "strain",
    "strong",
-   "strongly"
+   "strongly",
+   "stress"
   ]
  ],
  "fort": [
@@ -2494,6 +2496,51 @@
    "philosophy",
    "philosopher",
    "sophisticated"
+  ]
+ ],
+ "tend": [
+  "伸展；趋向",
+  [
+   "tend",
+   "tendency",
+   "attend",
+   "attention",
+   "attendant",
+   "extend",
+   "extension",
+   "extent",
+   "intend",
+   "intense",
+   "tension",
+   "contend",
+   "pretend"
+  ]
+ ],
+ "tect": [
+  "遮盖",
+  [
+   "protect",
+   "protection",
+   "protective",
+   "detect",
+   "detective",
+   "detection"
+  ]
+ ],
+ "par": [
+  "相等",
+  [
+   "compare",
+   "comparison",
+   "comparable",
+   "pair"
+  ]
+ ],
+ "vol": [
+  "意愿",
+  [
+   "volunteer",
+   "voluntary"
   ]
  ]
 }
