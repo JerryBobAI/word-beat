@@ -169,7 +169,9 @@ function vdecode(ab) {                    // decodeAudioData needs a context but
   return VDEC.decodeAudioData(ab);
 }
 function voiceInit() {
-  fetch('voice/index.json').then(function (r) { return r.json(); }).then(function (j) {
+  // ?v=2 破浏览器里 immutable 的旧清单 — 2026-12-08 全量补齐前线上只有 L1-L4 时代的 1653 词形，且曾被 immutable 缓存一年；
+  // worker 侧对清单已改发 no-store（worker.js r2Get），这个戳保持不变即可，之后清单不再进浏览器缓存
+  fetch('voice/index.json?v=2').then(function (r) { return r.json(); }).then(function (j) {
     VOICE.idx = j.clips; prefetchVoice();
   }).catch(function () {});
 }
