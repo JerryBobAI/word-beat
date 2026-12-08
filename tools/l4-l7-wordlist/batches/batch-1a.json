@@ -1,0 +1,202 @@
+[
+{
+ "word": "china", "zh": "瓷器", "syllables": ["chi","na"], "tones": [3,1], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "This old china is beautiful.", "zh": "这套旧瓷器很漂亮。", "g": 1, "cz": [["这套",0],["瓷器",2],["漂亮",4]]},
+  {"t": "Mom keeps her best china in the cabinet.", "zh": "妈妈把她最好的瓷器放在柜子里。", "g": 2, "cz": [["妈妈",0],["最好",3],["瓷器",4],["柜子",7]]},
+  {"t": "The children were careful not to break the beautiful china plates at the party.", "zh": "孩子们小心翼翼，生怕打碎派对上漂亮的瓷盘。", "g": 3, "cz": [["孩子们",1],["小心翼翼",3],["打碎",6],["派对",13],["瓷盘",9]]}
+ ]
+},
+{
+ "word": "chinese", "zh": "中文；中国人", "syllables": ["chi","nese"], "tones": [3,5], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "We learn Chinese at school.", "zh": "我们在学校学中文。", "g": 1, "cz": [["我们",0],["学校",4],["中文",2]]},
+  {"t": "My friend speaks Chinese very well.", "zh": "我的朋友中文说得很好。", "g": 2, "cz": [["朋友",1],["中文",3],["很好",5]]},
+  {"t": "Many students around the world are starting to learn Chinese because it is useful.", "zh": "世界各地的许多学生开始学中文，因为它很有用。", "g": 3, "cz": [["世界",4],["学生",1],["中文",9],["有用",13]]}
+ ]
+},
+{
+ "word": "choice", "zh": "选择", "syllables": ["choice"], "tones": [2], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "It is a good choice.", "zh": "这是一个好选择。", "g": 1, "cz": [["这",0],["好",3],["选择",4]]},
+  {"t": "You have a choice between tea and juice.", "zh": "你可以在茶和果汁之间做选择。", "g": 2, "cz": [["你",0],["茶",5],["果汁",7],["选择",3]]},
+  {"t": "Making the right choice is not always easy, but it is very important.", "zh": "做出正确的选择并不总是容易，但非常重要。", "g": 3, "cz": [["做出",0],["选择",3],["容易",7],["重要",12]]}
+ ]
+},
+{
+ "word": "church", "zh": "教堂", "syllables": ["church"], "tones": [4], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "The old church is nearby.", "zh": "那座老教堂就在附近。", "g": 1, "cz": [["那座",0],["教堂",2],["附近",4]]},
+  {"t": "They visit the church every Sunday morning.", "zh": "他们每个星期天早上都去教堂。", "g": 2, "cz": [["他们",0],["星期天早上",5],["教堂",3]]},
+  {"t": "The small white church on the hill has stood there for a hundred years.", "zh": "山上那座白色的小教堂已经在那里矗立了一百年。", "g": 3, "cz": [["山上",6],["小教堂",3],["一百年",13]]}
+ ]
+},
+{
+ "word": "circle", "zh": "圆；圆圈", "syllables": ["cir","cle"], "tones": [3,5], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "Draw a big circle.", "zh": "画一个大圆圈。", "g": 1, "cz": [["画",0],["大",2],["圆圈",3]]},
+  {"t": "The children sat in a circle to play games.", "zh": "孩子们围成一个圆圈玩游戏。", "g": 2, "cz": [["孩子们",1],["圆圈",5],["游戏",8]]},
+  {"t": "Our teacher asked us to draw a circle around the correct answer.", "zh": "老师让我们在正确答案周围画一个圆圈。", "g": 3, "cz": [["老师",1],["正确答案",11],["圆圈",7]]}
+ ]
+},
+{
+ "word": "clap", "zh": "拍手；鼓掌", "syllables": ["clap"], "tones": [4], "lv": 4, "pos": "v",
+ "sents": [
+  {"t": "Please clap your hands.", "zh": "请拍拍你的手。", "g": 1, "cz": [["请",0],["拍拍",1],["手",3]]},
+  {"t": "Everyone began to clap after the song.", "zh": "歌曲结束后大家都开始鼓掌。", "g": 2, "cz": [["歌曲",6],["大家",0],["鼓掌",3]]},
+  {"t": "When the girl finished her piano piece, the whole family clapped loudly.", "zh": "女孩弹完钢琴曲后，全家人都热烈鼓掌。", "g": 3, "cz": [["女孩",2],["钢琴曲",5],["全家人",9],["鼓掌",10]]}
+ ]
+},
+{
+ "word": "classmate", "zh": "同学", "syllables": ["class","mate"], "tones": [4,2], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "My classmate is very kind.", "zh": "我的同学很友善。", "g": 1, "cz": [["我",0],["同学",1],["友善",4]]},
+  {"t": "I helped my classmate with his homework.", "zh": "我帮助同学做作业。", "g": 2, "cz": [["我",0],["帮助",1],["同学",3],["作业",6]]},
+  {"t": "My new classmate from another city quickly made many friends at school.", "zh": "我的新同学来自另一座城市，很快在学校交了许多朋友。", "g": 3, "cz": [["新同学",2],["城市",5],["学校",11],["朋友",9]]}
+ ]
+},
+{
+ "word": "clone", "zh": "克隆", "syllables": ["clone"], "tones": [3], "lv": 4, "pos": "v",
+ "sents": [
+  {"t": "Scientists can clone animals.", "zh": "科学家能克隆动物。", "g": 1, "cz": [["科学家",0],["克隆",2],["动物",3]]},
+  {"t": "The film shows a machine that can clone people.", "zh": "这部电影展示了一台能克隆人的机器。", "g": 2, "cz": [["电影",1],["克隆",7],["机器",4]]},
+  {"t": "The students watched a film about how scientists learned to clone sheep.", "zh": "学生们看了一部电影，讲科学家如何学会克隆羊。", "g": 3, "cz": [["学生们",1],["电影",4],["科学家",7],["克隆",10]]}
+ ]
+},
+{
+ "word": "coal", "zh": "煤；煤炭", "syllables": ["coal"], "tones": [2], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "We burn coal to keep warm.", "zh": "我们烧煤取暖。", "g": 1, "cz": [["我们",0],["烧煤",2],["取暖",5]]},
+  {"t": "This factory uses coal to make electricity.", "zh": "这家工厂用煤来发电。", "g": 2, "cz": [["工厂",1],["煤",3],["发电",6]]},
+  {"t": "Long ago, people in this small town dug coal from the ground every winter.", "zh": "很久以前，这座小镇的人们每年冬天都从地下挖煤。", "g": 3, "cz": [["很久以前",0],["小镇",6],["冬天",13],["挖煤",8]]}
+ ]
+},
+{
+ "word": "coast", "zh": "海岸", "syllables": ["coast"], "tones": [2], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "We walked along the coast.", "zh": "我们沿着海岸散步。", "g": 1, "cz": [["我们",0],["海岸",4],["散步",1]]},
+  {"t": "Their house is near the beautiful coast.", "zh": "他们的房子在美丽的海岸附近。", "g": 2, "cz": [["他们",0],["房子",1],["海岸",6]]},
+  {"t": "In the summer holiday, we drove along the sunny coast together.", "zh": "暑假里，我们一起沿着阳光明媚的海岸开车兜风。", "g": 3, "cz": [["暑假",2],["一起",4],["海岸",9]]}
+ ]
+},
+{
+ "word": "coin", "zh": "硬币", "syllables": ["coin"], "tones": [2], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "I found a shiny coin.", "zh": "我发现了一枚闪亮的硬币。", "g": 1, "cz": [["我",0],["发现",1],["硬币",4]]},
+  {"t": "He put a coin into the machine.", "zh": "他把一枚硬币投进机器里。", "g": 2, "cz": [["他",0],["硬币",3],["机器",6]]},
+  {"t": "Grandpa keeps his oldest coin in a small box on his desk.", "zh": "爷爷把他最古老的硬币放在书桌上的小盒子里。", "g": 3, "cz": [["爷爷",0],["硬币",4],["书桌",11],["盒子",8]]}
+ ]
+},
+{
+ "word": "coke", "zh": "可乐", "syllables": ["coke"], "tones": [3], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "He wants a cold coke.", "zh": "他想要一杯冰可乐。", "g": 1, "cz": [["他",0],["一杯",3],["可乐",4]]},
+  {"t": "We drank coke and ate pizza together.", "zh": "我们一起喝可乐吃披萨。", "g": 2, "cz": [["我们",0],["可乐",2],["披萨",5]]},
+  {"t": "Mom says I can drink coke only after finishing all my vegetables.", "zh": "妈妈说我只有吃完所有蔬菜才能喝可乐。", "g": 3, "cz": [["妈妈",0],["蔬菜",11],["可乐",5]]}
+ ]
+},
+{
+ "word": "college", "zh": "学院；大学", "syllables": ["col","lege"], "tones": [3,5], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "My sister goes to college.", "zh": "我的姐姐在上大学。", "g": 1, "cz": [["我",0],["姐姐",1],["大学",4]]},
+  {"t": "He studied music at a small college.", "zh": "他在一所小学院学习音乐。", "g": 2, "cz": [["他",0],["学院",6],["音乐",2]]},
+  {"t": "After finishing high school, she plans to go to college and study computer science.", "zh": "高中毕业后，她打算上大学学习计算机科学。", "g": 3, "cz": [["高中",2],["大学",9],["计算机科学",12]]}
+ ]
+},
+{
+ "word": "colour", "zh": "颜色", "syllables": ["co","lour"], "tones": [3,5], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "What is your favourite colour?", "zh": "你最喜欢什么颜色？", "g": 1, "cz": [["你",0],["最喜欢",3],["颜色",4]]},
+  {"t": "The sky changes colour in the evening.", "zh": "傍晚时天空会变换颜色。", "g": 2, "cz": [["傍晚",6],["天空",1],["颜色",3]]},
+  {"t": "The artist mixed blue and yellow to make a new colour for her painting.", "zh": "画家把蓝色和黄色混合，为她的画调出新颜色。", "g": 3, "cz": [["画家",1],["蓝色",3],["黄色",5],["颜色",10]]}
+ ]
+},
+{
+ "word": "communication", "zh": "交流；沟通", "syllables": ["com","mu","ni","ca","tion"], "tones": [2,3,5,4,2], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "Good communication helps friendship grow.", "zh": "良好的交流帮助友谊成长。", "g": 1, "cz": [["良好",0],["交流",1],["友谊",3]]},
+  {"t": "Phones make communication between people much easier.", "zh": "手机让人们之间的沟通容易多了。", "g": 2, "cz": [["手机",0],["人们",4],["沟通",2]]},
+  {"t": "Today, communication with friends far away takes only a few seconds.", "zh": "如今，和远方朋友的交流只需要几秒钟。", "g": 3, "cz": [["如今",0],["朋友",3],["交流",1],["几秒钟",10]]}
+ ]
+},
+{
+ "word": "competition", "zh": "比赛；竞争", "syllables": ["com","pe","ti","tion"], "tones": [2,3,5,3], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "She won the singing competition.", "zh": "她赢得了歌唱比赛。", "g": 1, "cz": [["她",0],["赢得",1],["歌唱比赛",4]]},
+  {"t": "Our class joined a football competition last month.", "zh": "上个月我们班参加了一场足球比赛。", "g": 2, "cz": [["上个月",7],["班",1],["足球比赛",5]]},
+  {"t": "Although the competition was hard, the young players never stopped trying their best.", "zh": "虽然竞争很激烈，年轻的球员们从未停止全力以赴。", "g": 3, "cz": [["竞争",2],["激烈",4],["球员",7]]}
+ ]
+},
+{
+ "word": "composition", "zh": "作文；作品", "syllables": ["com","po","si","tion"], "tones": [2,3,5,4], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "I wrote a composition about spring.", "zh": "我写了一篇关于春天的作文。", "g": 1, "cz": [["我",0],["春天",5],["作文",3]]},
+  {"t": "The teacher read my composition to the whole class.", "zh": "老师把我的作文读给全班听。", "g": 2, "cz": [["老师",1],["作文",4],["全班",8]]},
+  {"t": "Her teacher says a good composition needs a clear beginning, middle and end.", "zh": "她的老师说，好作文需要清晰的开头、中间和结尾。", "g": 3, "cz": [["老师",1],["作文",5],["开头",9]]}
+ ]
+},
+{
+ "word": "conference", "zh": "会议", "syllables": ["con","fe","rence"], "tones": [2,3,5], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "Dad is at a conference today.", "zh": "爸爸今天在参加会议。", "g": 1, "cz": [["爸爸",0],["今天",5],["会议",4]]},
+  {"t": "The science conference will last for three days.", "zh": "这次科学会议将持续三天。", "g": 2, "cz": [["科学会议",2],["持续",4],["三天",7]]},
+  {"t": "Hundreds of teachers from different schools came to the conference to share ideas.", "zh": "来自不同学校的数百名老师参加会议分享想法。", "g": 3, "cz": [["学校",5],["老师",2],["会议",9],["想法",12]]}
+ ]
+},
+{
+ "word": "continue", "zh": "继续", "syllables": ["con","ti","nue"], "tones": [2,3,5], "lv": 4, "pos": "v",
+ "sents": [
+  {"t": "Please continue your story.", "zh": "请继续讲你的故事。", "g": 1, "cz": [["请",0],["继续",1],["故事",3]]},
+  {"t": "After a short rest, they continued their journey.", "zh": "短暂休息后，他们继续赶路。", "g": 2, "cz": [["休息",3],["继续",5],["赶路",7]]},
+  {"t": "Even when the rain started, the players decided to continue the game.", "zh": "即使下起了雨，球员们还是决定继续比赛。", "g": 3, "cz": [["雨",3],["球员",6],["继续",9]]}
+ ]
+},
+{
+ "word": "conversation", "zh": "谈话；对话", "syllables": ["con","ver","sa","tion"], "tones": [2,3,5,4], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "We had a long conversation.", "zh": "我们进行了一次长谈。", "g": 1, "cz": [["我们",0],["一次",2],["长谈",4]]},
+  {"t": "Their conversation about books lasted all evening.", "zh": "他们关于书籍的谈话持续了一整晚。", "g": 2, "cz": [["书籍",3],["谈话",1],["一整晚",6]]},
+  {"t": "A friendly conversation with an old friend can make a hard day brighter.", "zh": "和老朋友的一次友好交谈能让艰难的一天明亮起来。", "g": 3, "cz": [["老朋友",5],["交谈",2],["一天",10]]}
+ ]
+},
+{
+ "word": "cooker", "zh": "厨灶；炊具", "syllables": ["cook","er"], "tones": [3,5], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "The rice cooker is new.", "zh": "这个电饭煲是新的。", "g": 1, "cz": [["这个",0],["电饭煲",2],["新",4]]},
+  {"t": "Mom bought a big cooker for our new kitchen.", "zh": "妈妈为我们的新厨房买了一个大厨灶。", "g": 2, "cz": [["妈妈",0],["厨房",8],["厨灶",4]]},
+  {"t": "The old cooker in grandma's kitchen has cooked thousands of warm meals.", "zh": "奶奶厨房里的老炊具已经做了数千顿热饭。", "g": 3, "cz": [["奶奶",4],["厨房",5],["炊具",2],["热饭",11]]}
+ ]
+},
+{
+ "word": "cotton", "zh": "棉花；棉布", "syllables": ["cot","ton"], "tones": [3,5], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "This shirt is made of cotton.", "zh": "这件衬衫是棉布做的。", "g": 1, "cz": [["这件",0],["衬衫",1],["棉布",5]]},
+  {"t": "She likes to wear soft cotton clothes in summer.", "zh": "她夏天喜欢穿柔软的棉质衣服。", "g": 2, "cz": [["她",0],["夏天",8],["棉质",5]]},
+  {"t": "The farmers picked white cotton in the fields under the bright autumn sun.", "zh": "农民们在明媚的秋日下于田里采摘白棉花。", "g": 3, "cz": [["农民",1],["秋日",11],["田",7],["棉花",4]]}
+ ]
+},
+{
+ "word": "could", "zh": "能；可以", "syllables": ["could"], "tones": [2], "lv": 4, "pos": "v",
+ "sents": [
+  {"t": "Could you help me?", "zh": "你能帮我吗？", "g": 1, "cz": [["你",1],["能",0],["帮我",2]]},
+  {"t": "When he was five, he could already swim.", "zh": "他五岁时就会游泳了。", "g": 2, "cz": [["他",1],["五岁",3],["会",5],["游泳",7]]},
+  {"t": "If we left home earlier, we could watch the sunrise from the mountain top.", "zh": "如果我们早点出门，就能在山顶看日出了。", "g": 3, "cz": [["如果",1],["早点出门",4],["能",6],["山顶",12],["日出",9]]}
+ ]
+},
+{
+ "word": "country", "zh": "国家；乡村", "syllables": ["coun","try"], "tones": [4,2], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "China is a great country.", "zh": "中国是一个伟大的国家。", "g": 1, "cz": [["中国",0],["伟大",3],["国家",4]]},
+  {"t": "She lives on a quiet farm in the country.", "zh": "她住在乡村一个安静的农场里。", "g": 2, "cz": [["乡村",8],["安静",4],["农场",5]]},
+  {"t": "People from every country watched the friendly football match that evening.", "zh": "那天晚上，来自每个国家的人们观看了友好的足球赛。", "g": 3, "cz": [["那天晚上",9],["国家",3],["人们",0],["足球赛",8]]}
+ ]
+},
+{
+ "word": "countryside", "zh": "乡村；农村", "syllables": ["coun","try","side"], "tones": [4,2,5], "lv": 4, "pos": "n",
+ "sents": [
+  {"t": "The countryside is quiet and green.", "zh": "乡村安静又翠绿。", "g": 1, "cz": [["乡村",1],["安静",3],["翠绿",5]]},
+  {"t": "We spent the weekend walking in the countryside.", "zh": "我们周末在乡间散步。", "g": 2, "cz": [["我们",0],["周末",3],["乡间",7]]},
+  {"t": "In autumn, the countryside near their village turns golden with ripe rice fields.", "zh": "秋天，他们村子附近的乡野变成金黄色，稻田一片成熟。", "g": 3, "cz": [["秋天",1],["村子",6],["乡野",3],["稻田",11]]}
+ ]
+}
+]

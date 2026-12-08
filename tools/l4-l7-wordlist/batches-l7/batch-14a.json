@@ -1,0 +1,1943 @@
+[
+  {
+    "word": "homely",
+    "zh": "朴素的",
+    "syllables": [
+      "home",
+      "ly"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Their homely cabin feels warm.",
+        "zh": "他们朴素的小木屋很温暖。",
+        "g": 1,
+        "cz": [
+          [
+            "朴素",
+            1
+          ],
+          [
+            "木屋",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The inn was homely but clean and cozy.",
+        "zh": "这家小旅馆朴素但干净又舒适。",
+        "g": 2,
+        "cz": [
+          [
+            "小旅馆",
+            1
+          ],
+          [
+            "朴素",
+            3
+          ],
+          [
+            "干净",
+            5
+          ],
+          [
+            "舒适",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "She decorated her new apartment in a homely style with old photos.",
+        "zh": "她用旧照片把新公寓布置成朴素的风格。",
+        "g": 3,
+        "cz": [
+          [
+            "照片",
+            11
+          ],
+          [
+            "公寓",
+            4
+          ],
+          [
+            "朴素",
+            7
+          ],
+          [
+            "风格",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "homogeneous",
+    "zh": "均匀的",
+    "syllables": [
+      "ho",
+      "mo",
+      "ge",
+      "ne",
+      "ous"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4,
+      5
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This juice looks homogeneous.",
+        "zh": "这杯果汁看起来很均匀。",
+        "g": 1,
+        "cz": [
+          [
+            "果汁",
+            1
+          ],
+          [
+            "均匀",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Stir the batter until it becomes homogeneous.",
+        "zh": "搅拌面糊直到它变得均匀。",
+        "g": 2,
+        "cz": [
+          [
+            "搅拌",
+            0
+          ],
+          [
+            "面糊",
+            2
+          ],
+          [
+            "均匀",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The scientist checked that the mixture was completely homogeneous before starting the experiment.",
+        "zh": "科学家在开始实验前确认混合物完全均匀。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            1
+          ],
+          [
+            "实验",
+            12
+          ],
+          [
+            "混合物",
+            5
+          ],
+          [
+            "均匀",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hop",
+    "zh": "单脚跳",
+    "syllables": [
+      "hop"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Bunnies hop on the grass.",
+        "zh": "小兔子在草地上单脚跳。",
+        "g": 1,
+        "cz": [
+          [
+            "兔子",
+            0
+          ],
+          [
+            "草地",
+            4
+          ],
+          [
+            "跳",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The frogs hop across the wet stones quickly.",
+        "zh": "青蛙们快速地跳过湿漉漉的石头。",
+        "g": 2,
+        "cz": [
+          [
+            "青蛙",
+            1
+          ],
+          [
+            "跳",
+            2
+          ],
+          [
+            "石头",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The little sparrows hop along the path looking for crumbs of bread every morning.",
+        "zh": "小麻雀每天早上沿着小路蹦蹦跳跳地找面包屑。",
+        "g": 3,
+        "cz": [
+          [
+            "麻雀",
+            2
+          ],
+          [
+            "小路",
+            6
+          ],
+          [
+            "跳",
+            3
+          ],
+          [
+            "面包屑",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hose",
+    "zh": "软水管",
+    "syllables": [
+      "hose"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Dad waters flowers with a hose.",
+        "zh": "爸爸用软水管浇花。",
+        "g": 1,
+        "cz": [
+          [
+            "爸爸",
+            0
+          ],
+          [
+            "水管",
+            5
+          ],
+          [
+            "花",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "This hose is long enough to reach the yard.",
+        "zh": "这根软水管够长，能到院子那头。",
+        "g": 2,
+        "cz": [
+          [
+            "水管",
+            1
+          ],
+          [
+            "院子",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "Grandpa bought a new hose so he could water the vegetables without carrying buckets.",
+        "zh": "爷爷买了一根新软水管，这样他浇水时不用提桶了。",
+        "g": 3,
+        "cz": [
+          [
+            "爷爷",
+            0
+          ],
+          [
+            "水管",
+            4
+          ],
+          [
+            "浇水",
+            8
+          ],
+          [
+            "桶",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hospitality",
+    "zh": "热情款待",
+    "syllables": [
+      "hos",
+      "pi",
+      "tal",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4,
+      5
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "We thank them for their hospitality.",
+        "zh": "我们感谢他们的热情款待。",
+        "g": 1,
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "感谢",
+            1
+          ],
+          [
+            "款待",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The hotel is famous for its warm hospitality.",
+        "zh": "这家旅馆以热情款待而闻名。",
+        "g": 2,
+        "cz": [
+          [
+            "旅馆",
+            1
+          ],
+          [
+            "款待",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Guests always remember the warm hospitality they receive in that little seaside town.",
+        "zh": "客人们永远记得在那座海滨小镇感受到的热情款待。",
+        "g": 3,
+        "cz": [
+          [
+            "客人",
+            0
+          ],
+          [
+            "记得",
+            2
+          ],
+          [
+            "小镇",
+            12
+          ],
+          [
+            "款待",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hostage",
+    "zh": "人质",
+    "syllables": [
+      "hos",
+      "tage"
+    ],
+    "tones": [
+      1,
+      5
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The robot rescued the hostage safely.",
+        "zh": "机器人安全地救出了人质。",
+        "g": 1,
+        "cz": [
+          [
+            "机器人",
+            1
+          ],
+          [
+            "救出",
+            2
+          ],
+          [
+            "人质",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The brave firefighter carried the young hostage outside quickly.",
+        "zh": "勇敢的消防员迅速把年幼的人质抱到外面。",
+        "g": 2,
+        "cz": [
+          [
+            "消防员",
+            2
+          ],
+          [
+            "人质",
+            6
+          ],
+          [
+            "外面",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The police officer talked for hours until every hostage was able to walk free.",
+        "zh": "警察谈了几个小时，直到每一个人质都能平安离开。",
+        "g": 3,
+        "cz": [
+          [
+            "警察",
+            1
+          ],
+          [
+            "小时",
+            5
+          ],
+          [
+            "人质",
+            8
+          ],
+          [
+            "离开",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hound",
+    "zh": "猎犬",
+    "syllables": [
+      "hound"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The hound has a good nose.",
+        "zh": "这只猎犬鼻子很灵。",
+        "g": 1,
+        "cz": [
+          [
+            "猎犬",
+            1
+          ],
+          [
+            "鼻子",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The hound followed the fox trail through the woods.",
+        "zh": "猎犬沿着狐狸的踪迹穿过树林。",
+        "g": 2,
+        "cz": [
+          [
+            "猎犬",
+            1
+          ],
+          [
+            "狐狸",
+            4
+          ],
+          [
+            "树林",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The farmer used two hounds to guard his sheep from wolves during winter nights.",
+        "zh": "农夫在冬夜用两只猎犬保护羊群防狼。",
+        "g": 3,
+        "cz": [
+          [
+            "农夫",
+            1
+          ],
+          [
+            "冬夜",
+            12
+          ],
+          [
+            "猎犬",
+            4
+          ],
+          [
+            "羊",
+            8
+          ],
+          [
+            "狼",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hover",
+    "zh": "悬停",
+    "syllables": [
+      "hov",
+      "er"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The hummingbird hovers by flowers.",
+        "zh": "蜂鸟悬停在花边。",
+        "g": 1,
+        "cz": [
+          [
+            "蜂鸟",
+            1
+          ],
+          [
+            "悬停",
+            2
+          ],
+          [
+            "花",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The drone hovered above the playground for ten minutes.",
+        "zh": "无人机在操场上空悬停了十分钟。",
+        "g": 2,
+        "cz": [
+          [
+            "无人机",
+            1
+          ],
+          [
+            "操场",
+            5
+          ],
+          [
+            "悬停",
+            2
+          ],
+          [
+            "分钟",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "Because warm air rises, large eagles can hover almost without moving their wide wings.",
+        "zh": "因为暖空气不断上升，大鹰几乎不动翅膀就能悬停。",
+        "g": 3,
+        "cz": [
+          [
+            "鹰",
+            5
+          ],
+          [
+            "翅膀",
+            13
+          ],
+          [
+            "悬停",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "huddle",
+    "zh": "挤在一起",
+    "syllables": [
+      "hud",
+      "dle"
+    ],
+    "tones": [
+      1,
+      5
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Penguins huddle together to keep warm.",
+        "zh": "企鹅挤在一起取暖。",
+        "g": 1,
+        "cz": [
+          [
+            "企鹅",
+            0
+          ],
+          [
+            "挤在一起",
+            1
+          ],
+          [
+            "暖",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The players huddled around the coach after the game.",
+        "zh": "比赛结束后球员们围着教练聚在一起。",
+        "g": 2,
+        "cz": [
+          [
+            "球员",
+            1
+          ],
+          [
+            "教练",
+            5
+          ],
+          [
+            "聚在一起",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "When the storm grew stronger, the sheep huddled close together inside the wooden shelter.",
+        "zh": "暴风雨变大时，羊群紧紧挤在木棚里。",
+        "g": 3,
+        "cz": [
+          [
+            "暴风雨",
+            2
+          ],
+          [
+            "羊",
+            6
+          ],
+          [
+            "挤",
+            7
+          ],
+          [
+            "木棚",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hull",
+    "zh": "船体",
+    "syllables": [
+      "hull"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The boat has a red hull.",
+        "zh": "这艘船有一个红色的船体。",
+        "g": 1,
+        "cz": [
+          [
+            "船",
+            1
+          ],
+          [
+            "红色",
+            4
+          ],
+          [
+            "船体",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The workers painted the steel hull before sailing.",
+        "zh": "工人们在出航前给钢制船体上漆。",
+        "g": 2,
+        "cz": [
+          [
+            "工人",
+            1
+          ],
+          [
+            "出航",
+            7
+          ],
+          [
+            "船体",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Water leaked into the old fishing boat through a small crack in the hull.",
+        "zh": "海水从船体的一道小裂缝慢慢渗进旧渔船。",
+        "g": 3,
+        "cz": [
+          [
+            "船体",
+            13
+          ],
+          [
+            "裂缝",
+            10
+          ],
+          [
+            "渔船",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hum",
+    "zh": "哼唱",
+    "syllables": [
+      "hum"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Mom likes to hum while cooking.",
+        "zh": "妈妈喜欢边做饭边哼歌。",
+        "g": 1,
+        "cz": [
+          [
+            "妈妈",
+            0
+          ],
+          [
+            "做饭",
+            5
+          ],
+          [
+            "哼歌",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The man hummed a happy tune while walking home.",
+        "zh": "那个男人边走回家边哼着欢快的曲子。",
+        "g": 2,
+        "cz": [
+          [
+            "男人",
+            1
+          ],
+          [
+            "哼",
+            2
+          ],
+          [
+            "曲子",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The whole class started humming the same song during the long bus ride.",
+        "zh": "在漫长的校车旅程中，全班开始哼同一首歌。",
+        "g": 3,
+        "cz": [
+          [
+            "全班",
+            2
+          ],
+          [
+            "哼",
+            4
+          ],
+          [
+            "歌",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "humanitarian",
+    "zh": "人道主义者",
+    "syllables": [
+      "hu",
+      "man",
+      "i",
+      "tar",
+      "i",
+      "an"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4,
+      3,
+      5
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The humanitarian helps poor children.",
+        "zh": "人道主义者帮助贫困儿童。",
+        "g": 1,
+        "cz": [
+          [
+            "人道主义者",
+            1
+          ],
+          [
+            "儿童",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The humanitarian brought food and water to the camp.",
+        "zh": "人道主义者把食物和水送到营地。",
+        "g": 2,
+        "cz": [
+          [
+            "人道主义者",
+            1
+          ],
+          [
+            "食物",
+            3
+          ],
+          [
+            "水",
+            5
+          ],
+          [
+            "营地",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "Many countries sent doctors and humanitarian workers to help the flooded town rebuild schools.",
+        "zh": "许多国家派出医生和人道主义工作者，帮助被淹的城镇重建学校。",
+        "g": 3,
+        "cz": [
+          [
+            "国家",
+            1
+          ],
+          [
+            "医生",
+            3
+          ],
+          [
+            "人道主义",
+            5
+          ],
+          [
+            "学校",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "humanity",
+    "zh": "人类",
+    "syllables": [
+      "hu",
+      "man",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Books tell the story of humanity.",
+        "zh": "书籍讲述人类的故事。",
+        "g": 1,
+        "cz": [
+          [
+            "书籍",
+            0
+          ],
+          [
+            "人类",
+            5
+          ],
+          [
+            "故事",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Great art shows the beauty of humanity.",
+        "zh": "伟大的艺术展现人类之美。",
+        "g": 2,
+        "cz": [
+          [
+            "艺术",
+            1
+          ],
+          [
+            "人类",
+            6
+          ],
+          [
+            "美",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Scientists have studied how humanity spread across the world over many thousands of years.",
+        "zh": "科学家研究了人类如何在几千年间遍布世界。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "人类",
+            4
+          ],
+          [
+            "年",
+            13
+          ],
+          [
+            "世界",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "humidity",
+    "zh": "湿度",
+    "syllables": [
+      "hu",
+      "mid",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The humidity is high today.",
+        "zh": "今天湿度很高。",
+        "g": 1,
+        "cz": [
+          [
+            "今天",
+            4
+          ],
+          [
+            "湿度",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "In summer the humidity makes the air feel sticky.",
+        "zh": "夏天湿度让空气感觉黏糊糊的。",
+        "g": 2,
+        "cz": [
+          [
+            "夏天",
+            1
+          ],
+          [
+            "湿度",
+            3
+          ],
+          [
+            "空气",
+            6
+          ],
+          [
+            "黏",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The weather report says the humidity will drop after the wind arrives tomorrow morning.",
+        "zh": "天气预报说风明天早上到达后湿度会下降。",
+        "g": 3,
+        "cz": [
+          [
+            "天气",
+            1
+          ],
+          [
+            "风",
+            10
+          ],
+          [
+            "早上",
+            13
+          ],
+          [
+            "湿度",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "humiliation",
+    "zh": "羞辱",
+    "syllables": [
+      "hu",
+      "mil",
+      "i",
+      "a",
+      "tion"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4,
+      5
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The loss caused him deep humiliation.",
+        "zh": "这次失败让他深感羞辱。",
+        "g": 1,
+        "cz": [
+          [
+            "失败",
+            1
+          ],
+          [
+            "他",
+            3
+          ],
+          [
+            "羞辱",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "He could not forget the humiliation of that day.",
+        "zh": "他无法忘记那一天的羞辱。",
+        "g": 2,
+        "cz": [
+          [
+            "忘记",
+            3
+          ],
+          [
+            "那一天",
+            8
+          ],
+          [
+            "羞辱",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "After the painful humiliation the young player trained harder and won the next match.",
+        "zh": "经历痛苦的羞辱后，年轻球员更加刻苦训练，赢了下一场比赛。",
+        "g": 3,
+        "cz": [
+          [
+            "羞辱",
+            3
+          ],
+          [
+            "球员",
+            6
+          ],
+          [
+            "训练",
+            7
+          ],
+          [
+            "比赛",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hurl",
+    "zh": "猛投",
+    "syllables": [
+      "hurl"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Pitchers hurl the ball fast.",
+        "zh": "投手把球猛投出去。",
+        "g": 1,
+        "cz": [
+          [
+            "投手",
+            0
+          ],
+          [
+            "球",
+            3
+          ],
+          [
+            "猛投",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The angry giant hurled rocks down the hillside.",
+        "zh": "愤怒的巨人把石头猛扔下山坡。",
+        "g": 2,
+        "cz": [
+          [
+            "巨人",
+            2
+          ],
+          [
+            "石头",
+            4
+          ],
+          [
+            "扔",
+            3
+          ],
+          [
+            "山坡",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "During the storm the wind hurled rain against the windows all through the night.",
+        "zh": "暴风雨期间，风整夜把雨猛掷在窗户上。",
+        "g": 3,
+        "cz": [
+          [
+            "暴风雨",
+            2
+          ],
+          [
+            "风",
+            4
+          ],
+          [
+            "掷",
+            5
+          ],
+          [
+            "窗户",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hurrah",
+    "zh": "万岁",
+    "syllables": [
+      "hur",
+      "rah"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "pos": "int",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Hurrah! Our team won the game!",
+        "zh": "万岁！我们队赢了比赛！",
+        "g": 1,
+        "cz": [
+          [
+            "万岁",
+            0
+          ],
+          [
+            "队",
+            2
+          ],
+          [
+            "赢了",
+            3
+          ],
+          [
+            "比赛",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The children shouted hurrah when the clown appeared.",
+        "zh": "小丑出场时孩子们欢呼起来。",
+        "g": 2,
+        "cz": [
+          [
+            "小丑",
+            6
+          ],
+          [
+            "孩子",
+            1
+          ],
+          [
+            "欢呼",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "With a loud hurrah the crowd cheered the runners crossing the finish line.",
+        "zh": "人群大声欢呼，为冲过终点线的跑者喝彩。",
+        "g": 3,
+        "cz": [
+          [
+            "人群",
+            5
+          ],
+          [
+            "欢呼",
+            3
+          ],
+          [
+            "终点线",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hush",
+    "zh": "安静",
+    "syllables": [
+      "hush"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Hush! The baby is sleeping.",
+        "zh": "嘘！宝宝在睡觉。",
+        "g": 1,
+        "cz": [
+          [
+            "嘘",
+            0
+          ],
+          [
+            "睡觉",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The teacher hushed the noisy class quickly.",
+        "zh": "老师很快让吵闹的班级安静下来。",
+        "g": 2,
+        "cz": [
+          [
+            "老师",
+            1
+          ],
+          [
+            "班级",
+            5
+          ],
+          [
+            "安静",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "A gentle hush spread through the hall as the singer walked onto the stage.",
+        "zh": "当歌手走上舞台时，大厅里渐渐安静下来。",
+        "g": 3,
+        "cz": [
+          [
+            "歌手",
+            9
+          ],
+          [
+            "舞台",
+            13
+          ],
+          [
+            "大厅",
+            6
+          ],
+          [
+            "安静",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hydraulic",
+    "zh": "液压的",
+    "syllables": [
+      "hy",
+      "drau",
+      "lic"
+    ],
+    "tones": [
+      1,
+      3,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The machine uses hydraulic power.",
+        "zh": "这台机器使用液压动力。",
+        "g": 1,
+        "cz": [
+          [
+            "机器",
+            1
+          ],
+          [
+            "液压",
+            3
+          ],
+          [
+            "动力",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Hydraulic lifts can raise very heavy trucks easily.",
+        "zh": "液压升降机能轻松举起很重的卡车。",
+        "g": 2,
+        "cz": [
+          [
+            "液压",
+            0
+          ],
+          [
+            "升降机",
+            1
+          ],
+          [
+            "举起",
+            3
+          ],
+          [
+            "卡车",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The mechanic explained how hydraulic brakes stop a car by pushing liquid through pipes.",
+        "zh": "技师解释液压刹车如何通过推动液体让车停下。",
+        "g": 3,
+        "cz": [
+          [
+            "技师",
+            1
+          ],
+          [
+            "液压",
+            4
+          ],
+          [
+            "刹车",
+            5
+          ],
+          [
+            "液体",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hydrocarbon",
+    "zh": "碳氢化合物",
+    "syllables": [
+      "hy",
+      "dro",
+      "car",
+      "bon"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Oil contains many hydrocarbons.",
+        "zh": "石油含有许多碳氢化合物。",
+        "g": 1,
+        "cz": [
+          [
+            "石油",
+            0
+          ],
+          [
+            "碳氢化合物",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Burning hydrocarbons gives us heat and electricity.",
+        "zh": "燃烧碳氢化合物为我们提供热和电。",
+        "g": 2,
+        "cz": [
+          [
+            "燃烧",
+            0
+          ],
+          [
+            "碳氢化合物",
+            1
+          ],
+          [
+            "热",
+            4
+          ],
+          [
+            "电",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Scientists look for cleaner fuels with fewer hydrocarbons to protect the air in cities.",
+        "zh": "科学家寻找碳氢化合物更少的清洁燃料来保护城市空气。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "碳氢化合物",
+            7
+          ],
+          [
+            "燃料",
+            4
+          ],
+          [
+            "空气",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hymn",
+    "zh": "赞美诗",
+    "syllables": [
+      "hymn"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "We sang a hymn at school.",
+        "zh": "我们在学校唱了一首赞美诗。",
+        "g": 1,
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "学校",
+            5
+          ],
+          [
+            "唱",
+            1
+          ],
+          [
+            "赞美诗",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The choir practiced a hymn for the winter concert.",
+        "zh": "唱诗班为冬季音乐会排练一首赞美诗。",
+        "g": 2,
+        "cz": [
+          [
+            "唱诗班",
+            1
+          ],
+          [
+            "音乐会",
+            8
+          ],
+          [
+            "赞美诗",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Grandma still remembers every hymn she learned as a child in her small village.",
+        "zh": "奶奶还记得小时候在家乡小村庄学会的每一首赞美诗。",
+        "g": 3,
+        "cz": [
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "记得",
+            2
+          ],
+          [
+            "村庄",
+            13
+          ],
+          [
+            "赞美诗",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hypotheses",
+    "zh": "假设（复数）",
+    "syllables": [
+      "hy",
+      "poth",
+      "e",
+      "ses"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Scientists test hypotheses with experiments.",
+        "zh": "科学家用实验检验假设。",
+        "g": 1,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "实验",
+            4
+          ],
+          [
+            "假设",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Good hypotheses make science move forward step by step.",
+        "zh": "好的假设让科学一步步向前发展。",
+        "g": 2,
+        "cz": [
+          [
+            "假设",
+            1
+          ],
+          [
+            "科学",
+            3
+          ],
+          [
+            "发展",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The students wrote down three clear hypotheses before starting their experiments about plant growth.",
+        "zh": "学生们在开始植物生长实验前写下了三条清晰的假设。",
+        "g": 3,
+        "cz": [
+          [
+            "学生",
+            1
+          ],
+          [
+            "植物生长",
+            12
+          ],
+          [
+            "实验",
+            10
+          ],
+          [
+            "假设",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hypothesis",
+    "zh": "假设",
+    "syllables": [
+      "hy",
+      "poth",
+      "e",
+      "sis"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "My hypothesis was wrong.",
+        "zh": "我的假设错了。",
+        "g": 1,
+        "cz": [
+          [
+            "假设",
+            1
+          ],
+          [
+            "错",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Each test helps us check the hypothesis carefully.",
+        "zh": "每次测试都帮助我们仔细检验假设。",
+        "g": 2,
+        "cz": [
+          [
+            "测试",
+            1
+          ],
+          [
+            "检验",
+            4
+          ],
+          [
+            "假设",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "After weeks of testing, the team finally proved that their original hypothesis was right.",
+        "zh": "经过几周的测试，团队终于证明最初的假设是正确的。",
+        "g": 3,
+        "cz": [
+          [
+            "测试",
+            3
+          ],
+          [
+            "团队",
+            5
+          ],
+          [
+            "证明",
+            7
+          ],
+          [
+            "假设",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hysteria",
+    "zh": "歇斯底里",
+    "syllables": [
+      "hys",
+      "ter",
+      "i",
+      "a"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The crowd's hysteria grew quickly.",
+        "zh": "人群的歇斯底里迅速蔓延。",
+        "g": 1,
+        "cz": [
+          [
+            "人群",
+            1
+          ],
+          [
+            "歇斯底里",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Silly rumors caused hysteria among the worried fans.",
+        "zh": "愚蠢的谣言在担忧的歌迷中引起歇斯底里。",
+        "g": 2,
+        "cz": [
+          [
+            "谣言",
+            1
+          ],
+          [
+            "歌迷",
+            7
+          ],
+          [
+            "歇斯底里",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "When the power failed, a wave of hysteria moved through the nervous audience.",
+        "zh": "演出时停电，一阵歇斯底里在紧张的观众中蔓延。",
+        "g": 3,
+        "cz": [
+          [
+            "停电",
+            3
+          ],
+          [
+            "歇斯底里",
+            7
+          ],
+          [
+            "观众",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hysterical",
+    "zh": "歇斯底里的",
+    "syllables": [
+      "hys",
+      "ter",
+      "i",
+      "cal"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The loud baby grew hysterical.",
+        "zh": "哭闹的宝宝变得歇斯底里。",
+        "g": 1,
+        "cz": [
+          [
+            "哭闹",
+            1
+          ],
+          [
+            "宝宝",
+            2
+          ],
+          [
+            "歇斯底里",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The mother became hysterical when she heard the news.",
+        "zh": "听到消息后，妈妈变得歇斯底里。",
+        "g": 2,
+        "cz": [
+          [
+            "消息",
+            8
+          ],
+          [
+            "妈妈",
+            1
+          ],
+          [
+            "歇斯底里",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The comedian was so funny that the audience laughed until almost hysterical with joy.",
+        "zh": "喜剧演员太逗了，观众笑得几乎歇斯底里。",
+        "g": 3,
+        "cz": [
+          [
+            "喜剧演员",
+            1
+          ],
+          [
+            "观众",
+            7
+          ],
+          [
+            "笑",
+            8
+          ],
+          [
+            "歇斯底里",
+            11
+          ]
+        ]
+      }
+    ]
+  }
+]

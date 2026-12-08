@@ -1,0 +1,330 @@
+[
+ {
+  "word": "delete",
+  "zh": "删除",
+  "syllables": ["de", "lete"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Please delete the wrong word.", "zh": "请删掉写错的词。", "g": 1, "cz": [["请", 0], ["删掉", 1], ["写错的词", 4]]},
+   {"t": "I will delete these old photos tonight.", "zh": "今晚我会删掉这些旧照片。", "g": 2, "cz": [["今晚", 6], ["我", 0], ["删掉", 2]]},
+   {"t": "My sister deleted the game file by mistake yesterday afternoon.", "zh": "昨天下午，我姐姐不小心删掉了游戏文件。", "g": 3, "cz": [["昨天下午", 8], ["我姐姐", 1], ["不小心删掉了", 2], ["游戏文件", 5]]}
+  ]
+ },
+ {
+  "word": "deliberately",
+  "zh": "故意地",
+  "syllables": ["de", "lib", "er", "ate", "ly"],
+  "tones": [1, 5, 2, 3, 2],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "He deliberately broke my pencil.", "zh": "他故意弄坏了我的铅笔。", "g": 1, "cz": [["他", 0], ["故意", 1], ["弄坏了我的铅笔", 2]]},
+   {"t": "The boy deliberately hid his little sister's shoes.", "zh": "那个男孩故意把妹妹的鞋藏了起来。", "g": 2, "cz": [["那个男孩", 1], ["故意", 2], ["藏了起来", 3]]},
+   {"t": "She deliberately left the door open so the cat could walk in.", "zh": "她故意让门开着，好让猫走进来。", "g": 3, "cz": [["她", 0], ["故意", 1], ["让门开着", 2], ["猫", 8], ["走进来", 10]]}
+  ]
+ },
+ {
+  "word": "delicate",
+  "zh": "易碎的，精致的",
+  "syllables": ["del", "i", "cate"],
+  "tones": [5, 2, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Be careful with this delicate cup.", "zh": "小心这个易碎的杯子。", "g": 1, "cz": [["小心", 0], ["易碎的杯子", 4]]},
+   {"t": "Grandma grows delicate flowers in a small glass house.", "zh": "奶奶在小小的玻璃花房里种娇嫩的花。", "g": 2, "cz": [["奶奶", 0], ["玻璃花房", 6], ["娇嫩的花", 2]]},
+   {"t": "The baby's skin is very delicate, so we wash it with warm water only.", "zh": "宝宝的皮肤非常娇嫩，所以我们只用温水清洗。", "g": 3, "cz": [["宝宝的皮肤", 2], ["娇嫩", 5], ["温水", 11]]}
+  ]
+ },
+ {
+  "word": "delight",
+  "zh": "快乐；高兴",
+  "syllables": ["de", "light"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The toy brought her great delight.", "zh": "这个玩具给她带来极大的快乐。", "g": 1, "cz": [["玩具", 1], ["带来", 2], ["极大的快乐", 5]]},
+   {"t": "The children shouted with delight at the clown.", "zh": "孩子们看到小丑，高兴地欢呼起来。", "g": 2, "cz": [["孩子们", 1], ["小丑", 7], ["高兴地", 4], ["欢呼起来", 2]]},
+   {"t": "To our delight, the lost dog came home by itself on Friday evening.", "zh": "让我们高兴的是，走丢的狗星期五晚上自己回家了。", "g": 3, "cz": [["让我们高兴的是", 2], ["走丢的狗", 4], ["星期五晚上", 11], ["自己回家了", 9]]}
+  ]
+ },
+ {
+  "word": "delighted",
+  "zh": "高兴的",
+  "syllables": ["de", "light", "ed"],
+  "tones": [2, 5, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I am delighted to see you.", "zh": "见到你我很高兴。", "g": 1, "cz": [["我", 0], ["很高兴", 2]]},
+   {"t": "She was delighted with her birthday cake.", "zh": "她对自己的生日蛋糕很满意。", "g": 2, "cz": [["她", 0], ["很满意", 2]]},
+   {"t": "We were delighted when our class won the football game last Sunday.", "zh": "上周日我们班赢了足球赛，大家都很高兴。", "g": 3, "cz": [["上周日", 10], ["我们班", 4], ["赢了", 6], ["足球赛", 8], ["很高兴", 2]]}
+  ]
+ },
+ {
+  "word": "deliver",
+  "zh": "递送；投递",
+  "syllables": ["de", "liv", "er"],
+  "tones": [2, 5, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The postman delivers letters every day.", "zh": "邮递员每天送信。", "g": 1, "cz": [["邮递员", 1], ["每天", 4], ["送", 2]]},
+   {"t": "Mom asked the shop to deliver fresh flowers.", "zh": "妈妈请商店递送鲜花。", "g": 2, "cz": [["妈妈", 0], ["商店", 3], ["递送", 5]]},
+   {"t": "The farmer delivers fresh milk to our door before seven every morning.", "zh": "那位农民每天早上七点前把鲜牛奶送到我们家门口。", "g": 3, "cz": [["农民", 1], ["每天早上", 10], ["七点前", 9], ["鲜牛奶", 4], ["送到", 2]]}
+  ]
+ },
+ {
+  "word": "demand",
+  "zh": "要求；需要",
+  "syllables": ["de", "mand"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The boss demands an answer now.", "zh": "老板要求现在就给答复。", "g": 1, "cz": [["老板", 1], ["要求", 2], ["答复", 4]]},
+   {"t": "This work demands great care and time.", "zh": "这项工作需要极大的细心和时间。", "g": 2, "cz": [["这项工作", 1], ["需要", 2], ["细心", 4], ["时间", 6]]},
+   {"t": "Dad demanded to know who broke the kitchen window yesterday afternoon.", "zh": "爸爸要求知道昨天下午是谁打碎了厨房的窗户。", "g": 3, "cz": [["爸爸", 0], ["要求知道", 1], ["昨天下午", 9], ["打碎", 5], ["厨房的窗户", 7]]}
+  ]
+ }
+,
+ {
+  "word": "department",
+  "zh": "部门；科",
+  "syllables": ["de", "part", "ment"],
+  "tones": [2, 5, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad works in the sales department.", "zh": "爸爸在销售部门工作。", "g": 1, "cz": [["爸爸", 0], ["销售部门", 5], ["工作", 1]]},
+   {"t": "The toy department is on the fourth floor.", "zh": "玩具部门在四楼。", "g": 2, "cz": [["玩具部门在", 2], ["四楼", 6]]},
+   {"t": "My mother got a new job in the children's book department last month.", "zh": "上个月，我妈妈在童书部门找到了一份新工作。", "g": 3, "cz": [["上个月", 11], ["我妈妈在", 1], ["童书部门", 10], ["找到了一份", 2], ["新工作", 5]]}
+  ]
+ },
+ {
+  "word": "departure",
+  "zh": "出发；离开",
+  "syllables": ["de", "par", "ture"],
+  "tones": [2, 5, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The train's departure is at noon.", "zh": "火车中午出发。", "g": 1, "cz": [["火车", 1], ["中午", 4], ["出发", 2]]},
+   {"t": "Please arrive twenty minutes before departure.", "zh": "请在出发前二十分钟到达。", "g": 2, "cz": [["请在", 0], ["出发", 5], ["二十分钟", 2], ["到达", 1]]},
+   {"t": "The airport board showed our departure gate after we checked in our bags.", "zh": "行李托运好后，机场屏幕显示了我们的出发口。", "g": 3, "cz": [["行李托运好后", 8], ["机场屏幕", 1], ["显示了", 3], ["出发口", 5]]}
+  ]
+ },
+ {
+  "word": "depth",
+  "zh": "深度",
+  "syllables": ["depth"],
+  "tones": [5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The pool's depth is two metres.", "zh": "泳池深两米。", "g": 1, "cz": [["泳池", 1], ["深", 2], ["两米", 4]]},
+   {"t": "Fish live at different depths in the sea.", "zh": "鱼生活在海洋的不同深度。", "g": 2, "cz": [["鱼", 0], ["生活", 1], ["海洋", 6], ["深度", 4]]},
+   {"t": "The diver went down to a depth of thirty metres to see the fish.", "zh": "潜水员下潜到三十米的深度去看鱼。", "g": 3, "cz": [["潜水员", 1], ["下潜", 2], ["三十米的深度", 6], ["看", 11]]}
+  ]
+ },
+ {
+  "word": "description",
+  "zh": "描述；说明",
+  "syllables": ["de", "scrip", "tion"],
+  "tones": [2, 5, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Read the description of this toy.", "zh": "读一下这个玩具的说明。", "g": 1, "cz": [["读一下", 0], ["玩具", 4], ["说明", 2]]},
+   {"t": "The police asked her for a description.", "zh": "警察请她做个描述。", "g": 2, "cz": [["警察", 1], ["请她做个", 2], ["描述", 6]]},
+   {"t": "The book gives a clear description of how pandas live in the wild mountains.", "zh": "这本书清晰地描述了熊猫在深山里的生活。", "g": 3, "cz": [["这本书", 1], ["清晰地描述", 5], ["熊猫", 8], ["深山里", 12]]}
+  ]
+ },
+ {
+  "word": "desert",
+  "zh": "沙漠",
+  "syllables": ["des", "ert"],
+  "tones": [5, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Camels can cross the hot desert.", "zh": "骆驼能穿过炎热的沙漠。", "g": 1, "cz": [["骆驼", 0], ["穿过", 2], ["沙漠", 5]]},
+   {"t": "Very little rain falls in the desert.", "zh": "沙漠里雨水很少。", "g": 2, "cz": [["沙漠", 6], ["雨水", 2], ["很少", 3]]},
+   {"t": "The travelers walked for three days before they found water in the desert.", "zh": "旅行者们走了三天才在沙漠里找到水。", "g": 3, "cz": [["旅行者们", 1], ["走了三天", 2], ["在沙漠里", 12], ["找到水", 8]]}
+  ]
+ },
+ {
+  "word": "desperate",
+  "zh": "拼命的",
+  "syllables": ["des", "per", "ate"],
+  "tones": [5, 3, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "He was desperate for cold water.", "zh": "他拼命想喝凉水。", "g": 1, "cz": [["他", 0], ["拼命", 2], ["凉水", 4]]},
+   {"t": "The hungry dog made a desperate jump.", "zh": "那只饿狗拼命一跳。", "g": 2, "cz": [["饿狗", 2], ["拼命", 5]]},
+   {"t": "Lost in the snow, the skier made a desperate call for help.", "zh": "滑雪者被困雪中，拼命打电话求救。", "g": 3, "cz": [["滑雪者", 5], ["被困雪中", 1], ["拼命打电话", 8], ["求救", 10]]}
+  ]
+ },
+ {
+  "word": "destination",
+  "zh": "目的地",
+  "syllables": ["des", "ti", "na", "tion"],
+  "tones": [2, 1, 5, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our destination is the city zoo.", "zh": "我们的目的地是市动物园。", "g": 1, "cz": [["我们的目的地是", 1], ["动物园", 4]]},
+   {"t": "The bus reached its destination before dark.", "zh": "公交车在天黑前到达了目的地。", "g": 2, "cz": [["公交车", 1], ["天黑前", 5], ["到达了", 2], ["目的地", 4]]},
+   {"t": "After a long train ride, we finally saw our destination station across the river.", "zh": "坐了很长一段火车后，我们终于看到了河对面的目的地车站。", "g": 3, "cz": [["坐了很长一段火车", 3], ["终于", 6], ["目的地车站", 9]]}
+  ]
+ }
+,
+ {
+  "word": "destroy",
+  "zh": "毁坏；摧毁",
+  "syllables": ["de", "stroy"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Fire can destroy a whole forest.", "zh": "大火能毁掉整片森林。", "g": 1, "cz": [["大火", 0], ["毁掉", 2], ["整片森林", 4]]},
+   {"t": "The flood destroyed many small houses.", "zh": "洪水毁掉了很多小房子。", "g": 2, "cz": [["洪水", 1], ["毁掉了", 2], ["小房子", 4]]},
+   {"t": "People are planting trees to stop the wind from destroying the farmland.", "zh": "人们正在种树，防止风毁坏农田。", "g": 3, "cz": [["人们", 0], ["种树", 2], ["风", 7], ["毁坏", 9], ["农田", 10]]}
+  ]
+ },
+ {
+  "word": "detective",
+  "zh": "侦探",
+  "syllables": ["de", "tec", "tive"],
+  "tones": [2, 5, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The detective found three clues.", "zh": "侦探找到了三条线索。", "g": 1, "cz": [["侦探", 1], ["三条线索", 3]]},
+   {"t": "My favorite book is about a young detective.", "zh": "我最喜欢的书是关于一个小侦探的。", "g": 2, "cz": [["我最喜欢的书是关于", 1], ["小侦探", 7]]},
+   {"t": "The clever detective studied the footprints carefully and found the missing dog.", "zh": "聪明的侦探仔细研究脚印，找到了那只走丢的狗。", "g": 3, "cz": [["聪明的侦探", 2], ["仔细研究脚印", 3], ["走丢的狗", 10]]}
+  ]
+ },
+ {
+  "word": "determination",
+  "zh": "决心；坚定",
+  "syllables": ["de", "ter", "mi", "na", "tion"],
+  "tones": [2, 3, 1, 5, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Her determination surprised the whole team.", "zh": "她的决心让全队惊讶。", "g": 1, "cz": [["她的决心", 1], ["惊讶", 2]]},
+   {"t": "The little girl learned to swim with great determination.", "zh": "小女孩凭着极大的决心学会了游泳。", "g": 2, "cz": [["小女孩凭着", 2], ["极大的决心", 8], ["学会了游泳", 5]]},
+   {"t": "After falling many times, the boy skated across the ice with strong determination.", "zh": "摔倒很多次后，男孩凭着坚定的决心滑过了冰面。", "g": 3, "cz": [["摔倒很多次后", 1], ["男孩凭着", 5], ["坚定的决心", 12], ["滑过了冰面", 6]]}
+  ]
+ },
+ {
+  "word": "determine",
+  "zh": "决定；确定",
+  "syllables": ["de", "ter", "mine"],
+  "tones": [2, 5, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Weather will determine our picnic day.", "zh": "天气将决定我们野餐的日子。", "g": 1, "cz": [["天气", 0], ["决定", 2], ["日子", 4]]},
+   {"t": "The doctor will determine why my head hurts.", "zh": "医生会确定我头疼的原因。", "g": 2, "cz": [["医生", 1], ["确定", 3], ["头疼", 6]]},
+   {"t": "The map helped the team determine the best path up the snowy mountain.", "zh": "地图帮团队确定了上雪山的最佳路线。", "g": 3, "cz": [["地图", 1], ["团队", 4], ["确定了", 5], ["最佳路线", 7]]}
+  ]
+ },
+ {
+  "word": "devote",
+  "zh": "奉献",
+  "syllables": ["de", "vote"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Grandpa devotes his time to painting.", "zh": "爷爷把时间用于画画。", "g": 1, "cz": [["爷爷", 0], ["把时间", 3], ["用于", 1], ["画画", 5]]},
+   {"t": "She devotes two hours a day to reading.", "zh": "她每天把两小时用于阅读。", "g": 2, "cz": [["她", 0], ["每天把两小时用于", 1], ["阅读", 7]]},
+   {"t": "The scientist devotes his whole life to studying the stars above us.", "zh": "这位科学家把一生都用于研究头顶的星星。", "g": 3, "cz": [["科学家", 2], ["一生", 5], ["用于研究", 2], ["星星", 9]]}
+  ]
+ },
+ {
+  "word": "devotion",
+  "zh": "奉献；热爱",
+  "syllables": ["de", "vo", "tion"],
+  "tones": [2, 5, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We thank Mom for her devotion.", "zh": "我们感谢妈妈的付出。", "g": 1, "cz": [["我们", 0], ["感谢", 1], ["付出", 5]]},
+   {"t": "The gardener shows great devotion to his flowers.", "zh": "园丁对花倾注了极大的热爱。", "g": 2, "cz": [["园丁", 1], ["倾注了极大的热爱", 4]]},
+   {"t": "The old teacher was remembered for her devotion to her students.", "zh": "这位老教师因对学生的全心奉献而被铭记。", "g": 3, "cz": [["老教师", 2], ["学生", 9], ["全心奉献", 7]]}
+  ]
+ }
+,
+ {
+  "word": "diagram",
+  "zh": "示意图；图表",
+  "syllables": ["di", "a", "gram"],
+  "tones": [5, 2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Please draw a simple diagram.", "zh": "请画一张简单的示意图。", "g": 1, "cz": [["请画", 0], ["示意图", 4]]},
+   {"t": "This diagram shows how rain is formed.", "zh": "这张示意图展示了雨是怎样形成的。", "g": 2, "cz": [["示意图", 1], ["展示了", 2], ["雨", 4], ["形成", 6]]},
+   {"t": "The science book uses a clear diagram to explain how a bird's wing works.", "zh": "科学书用一张清晰的示意图解释鸟的翅膀是怎样工作的。", "g": 3, "cz": [["科学书", 1], ["清晰的示意图", 6], ["解释", 8], ["翅膀", 12]]}
+  ]
+ },
+ {
+  "word": "dial",
+  "zh": "拨号",
+  "syllables": ["di", "al"],
+  "tones": [5, 2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Please dial this number for me.", "zh": "请帮我拨这个号码。", "g": 1, "cz": [["请帮我", 0], ["拨", 1], ["号码", 3]]},
+   {"t": "He picked up the phone and dialed quickly.", "zh": "他拿起电话，快速地拨了号。", "g": 2, "cz": [["拿起电话", 1], ["快速地拨了号", 6]]},
+   {"t": "Remember to dial the country code first when you call your friend abroad.", "zh": "给国外的朋友打电话时，记得先拨国家代码。", "g": 3, "cz": [["给国外的朋友打电话", 10], ["记得", 0], ["先拨", 2], ["国家代码", 4]]}
+  ]
+ },
+ {
+  "word": "dictation",
+  "zh": "听写",
+  "syllables": ["dic", "ta", "tion"],
+  "tones": [2, 5, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We have dictation every Friday.", "zh": "我们每周五都有听写。", "g": 1, "cz": [["我们", 0], ["每周五", 3], ["听写", 2]]},
+   {"t": "Miss Li reads the words for our dictation.", "zh": "李老师给我们念单词做听写。", "g": 2, "cz": [["李老师", 1], ["念单词", 2], ["听写", 7]]},
+   {"t": "Tom practiced his dictation at home, so he made only one mistake in class.", "zh": "汤姆在家练了听写，所以课上只错了一个。", "g": 3, "cz": [["汤姆", 0], ["在家练了听写", 3], ["所以", 6], ["只错了一个", 9]]}
+  ]
+ },
+ {
+  "word": "differ",
+  "zh": "不同",
+  "syllables": ["dif", "fer"],
+  "tones": [5, 2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Our shoes differ in size.", "zh": "我们的鞋尺寸不同。", "g": 1, "cz": [["鞋", 1], ["尺寸不同", 2]]},
+   {"t": "The two pictures differ in color and shape.", "zh": "这两幅画在颜色和形状上不同。", "g": 2, "cz": [["这两幅画", 2], ["颜色", 5], ["形状", 6], ["不同", 3]]},
+   {"t": "My twin brother and I differ in many small ways.", "zh": "我和双胞胎哥哥在许多小地方不一样。", "g": 3, "cz": [["我和双胞胎哥哥", 2], ["不一样", 5]]}
+  ]
+ },
+ {
+  "word": "digest",
+  "zh": "消化",
+  "syllables": ["di", "gest"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Rice digests easily for most people.", "zh": "米饭对大多数人来说好消化。", "g": 1, "cz": [["米饭", 0], ["好消化", 1]]},
+   {"t": "Chewing well helps your stomach digest food.", "zh": "细嚼慢咽帮助胃消化食物。", "g": 2, "cz": [["细嚼慢咽", 0], ["胃", 4], ["消化", 5], ["食物", 6]]},
+   {"t": "After a big dinner, Grandpa took a slow walk to digest his food.", "zh": "晚饭吃得太饱后，爷爷慢慢散步来消化食物。", "g": 3, "cz": [["晚饭", 2], ["爷爷", 4], ["慢慢散步", 7], ["消化食物", 10]]}
+  ]
+ }
+]

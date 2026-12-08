@@ -1,0 +1,1891 @@
+[
+ {
+  "word": "reservation",
+  "zh": "预订",
+  "syllables": [
+   "res",
+   "er",
+   "va",
+   "tion"
+  ],
+  "tones": [
+   3,
+   3,
+   4,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I have a reservation.",
+    "zh": "我有预订。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "预订",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We made a reservation at the hotel.",
+    "zh": "我们在酒店做了预订。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "酒店",
+      6
+     ],
+     [
+      "预订",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My father called the restaurant to change our reservation to six o'clock.",
+    "zh": "我爸爸打电话给餐厅，把我们的预订改到六点。",
+    "g": 3,
+    "cz": [
+     [
+      "我爸爸",
+      0
+     ],
+     [
+      "餐厅",
+      4
+     ],
+     [
+      "预订",
+      8
+     ],
+     [
+      "六点",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reserve",
+  "zh": "预订",
+  "syllables": [
+   "re",
+   "serve"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please reserve a seat for me.",
+    "zh": "请给我预订一个座位。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "预订",
+      1
+     ],
+     [
+      "座位",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mom will reserve tickets for the show tonight.",
+    "zh": "妈妈要为今晚的演出预订门票。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "今晚",
+      7
+     ],
+     [
+      "预订",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "You can reserve a book online and pick it up at school.",
+    "zh": "你可以在网上预订图书，然后到学校取。",
+    "g": 3,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "网上",
+      5
+     ],
+     [
+      "预订",
+      2
+     ],
+     [
+      "图书",
+      4
+     ],
+     [
+      "学校",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "resign",
+  "zh": "辞职",
+  "syllables": [
+   "re",
+   "sign"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "My uncle will resign.",
+    "zh": "我叔叔要辞职。",
+    "g": 1,
+    "cz": [
+     [
+      "我叔叔",
+      0
+     ],
+     [
+      "辞职",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The manager resigned after the big game.",
+    "zh": "大赛后，经理辞职了。",
+    "g": 2,
+    "cz": [
+     [
+      "大赛后",
+      0
+     ],
+     [
+      "经理",
+      1
+     ],
+     [
+      "辞职",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The tired teacher decided to resign and open a small book shop.",
+    "zh": "疲惫的老师决定辞职，开一家小书店。",
+    "g": 3,
+    "cz": [
+     [
+      "疲惫的老师",
+      0
+     ],
+     [
+      "辞职",
+      5
+     ],
+     [
+      "书店",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "resist",
+  "zh": "抵抗",
+  "syllables": [
+   "re",
+   "sist"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I can't resist sweet cakes.",
+    "zh": "我忍不住想吃甜蛋糕。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "忍不住",
+      2
+     ],
+     [
+      "蛋糕",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The wall helped them resist the cold wind.",
+    "zh": "这堵墙帮助他们抵抗寒风。",
+    "g": 2,
+    "cz": [
+     [
+      "墙",
+      1
+     ],
+     [
+      "抵抗",
+      4
+     ],
+     [
+      "寒风",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The little plant managed to resist the frost and grew tall in spring.",
+    "zh": "小苗挺过了霜冻，春天长得高高的。",
+    "g": 3,
+    "cz": [
+     [
+      "小苗",
+      0
+     ],
+     [
+      "挺过",
+      5
+     ],
+     [
+      "霜冻",
+      7
+     ],
+     [
+      "春天",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "respond",
+  "zh": "回答",
+  "syllables": [
+   "re",
+   "spond"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please respond to my question.",
+    "zh": "请回答我的问题。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "回答",
+      1
+     ],
+     [
+      "问题",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The doctor will respond to your call soon.",
+    "zh": "医生很快就会回应你的电话。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "回应",
+      3
+     ],
+     [
+      "电话",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "When the teacher asked a hard question, the clever girl responded quickly.",
+    "zh": "老师提了一个难题时，聪明的女孩很快回应了。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      2
+     ],
+     [
+      "难题",
+      5
+     ],
+     [
+      "女孩",
+      9
+     ],
+     [
+      "回应",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "restrict",
+  "zh": "限制",
+  "syllables": [
+   "re",
+   "strict"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Rules restrict phone use.",
+    "zh": "规则限制手机使用。",
+    "g": 1,
+    "cz": [
+     [
+      "规则",
+      0
+     ],
+     [
+      "限制",
+      1
+     ],
+     [
+      "手机",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The school restricts sweets in the classroom.",
+    "zh": "学校限制在教室里吃甜食。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      0
+     ],
+     [
+      "限制",
+      2
+     ],
+     [
+      "教室",
+      6
+     ],
+     [
+      "甜食",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The heavy snow will restrict travel on the mountain road this weekend.",
+    "zh": "大雪将限制本周末山路上的出行。",
+    "g": 3,
+    "cz": [
+     [
+      "大雪",
+      0
+     ],
+     [
+      "限制",
+      4
+     ],
+     [
+      "本周末",
+      10
+     ],
+     [
+      "出行",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "restriction",
+  "zh": "限制",
+  "syllables": [
+   "re",
+   "stric",
+   "tion"
+  ],
+  "tones": [
+   3,
+   4,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "There is a new restriction.",
+    "zh": "有一项新限制。",
+    "g": 1,
+    "cz": [
+     [
+      "有",
+      0
+     ],
+     [
+      "新",
+      3
+     ],
+     [
+      "限制",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The pool has a height restriction for kids.",
+    "zh": "泳池对儿童有身高限制。",
+    "g": 2,
+    "cz": [
+     [
+      "泳池",
+      0
+     ],
+     [
+      "儿童",
+      7
+     ],
+     [
+      "身高",
+      4
+     ],
+     [
+      "限制",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Because of the rain, there is a speed restriction on the old bridge today.",
+    "zh": "因为下雨，今天老桥上有限速限制。",
+    "g": 3,
+    "cz": [
+     [
+      "因为下雨",
+      0
+     ],
+     [
+      "今天",
+      4
+     ],
+     [
+      "限速",
+      12
+     ],
+     [
+      "限制",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reuse",
+  "zh": "再利用",
+  "syllables": [
+   "re",
+   "use"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We can reuse glass bottles.",
+    "zh": "我们可以再利用玻璃瓶。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "再利用",
+      2
+     ],
+     [
+      "玻璃瓶",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma likes to reuse old boxes for storage.",
+    "zh": "奶奶喜欢把旧盒子再利用来收纳。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "旧盒子",
+      5
+     ],
+     [
+      "再利用",
+      3
+     ],
+     [
+      "收纳",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our class will reuse old paper to make pretty cards for the new year.",
+    "zh": "我们班要用旧纸再利用，做漂亮的新年贺卡。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班",
+      0
+     ],
+     [
+      "旧纸",
+      5
+     ],
+     [
+      "再利用",
+      3
+     ],
+     [
+      "贺卡",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reviewer",
+  "zh": "评论员",
+  "syllables": [
+   "re",
+   "view",
+   "er"
+  ],
+  "tones": [
+   3,
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The reviewer liked my story.",
+    "zh": "评论员喜欢我的故事。",
+    "g": 1,
+    "cz": [
+     [
+      "评论员",
+      1
+     ],
+     [
+      "喜欢",
+      2
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A film reviewer watches many movies each week.",
+    "zh": "影评员每周看很多电影。",
+    "g": 2,
+    "cz": [
+     [
+      "影评员",
+      2
+     ],
+     [
+      "每周",
+      6
+     ],
+     [
+      "电影",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The kind reviewer wrote nice words about my sister's first picture book.",
+    "zh": "那位好心的评论员为我姐姐的第一本图画书写了好评。",
+    "g": 3,
+    "cz": [
+     [
+      "评论员",
+      2
+     ],
+     [
+      "姐姐",
+      8
+     ],
+     [
+      "图画书",
+      10
+     ],
+     [
+      "好评",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "revision",
+  "zh": "修改",
+  "syllables": [
+   "re",
+   "vi",
+   "sion"
+  ],
+  "tones": [
+   3,
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I made one revision.",
+    "zh": "我做了一次修改。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "修改",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked for a revision of my essay.",
+    "zh": "老师要求修改我的作文。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "修改",
+      5
+     ],
+     [
+      "作文",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After one more revision, my story about the panda won a prize.",
+    "zh": "再修改一次后，我写的熊猫故事得了奖。",
+    "g": 3,
+    "cz": [
+     [
+      "修改",
+      3
+     ],
+     [
+      "熊猫",
+      8
+     ],
+     [
+      "故事",
+      5
+     ],
+     [
+      "奖",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "revolution",
+  "zh": "革命",
+  "syllables": [
+   "rev",
+   "o",
+   "lu",
+   "tion"
+  ],
+  "tones": [
+   2,
+   5,
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The story tells about a revolution.",
+    "zh": "这个故事讲的是一场革命。",
+    "g": 1,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "革命",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The museum has old pictures of the revolution.",
+    "zh": "博物馆有革命时期的旧图片。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "革命",
+      7
+     ],
+     [
+      "旧图片",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa told us how life changed for many people after the revolution.",
+    "zh": "爷爷告诉我们，革命之后许多人的生活变了。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "革命",
+      11
+     ],
+     [
+      "人",
+      8
+     ],
+     [
+      "生活",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reward",
+  "zh": "奖励",
+  "syllables": [
+   "re",
+   "ward"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Good work gets a reward.",
+    "zh": "好工作有奖励。",
+    "g": 1,
+    "cz": [
+     [
+      "好工作",
+      0
+     ],
+     [
+      "奖励",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She got a small reward for finding the keys.",
+    "zh": "她因为找到钥匙得到了小奖励。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "钥匙",
+      8
+     ],
+     [
+      "小奖励",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The police gave a big reward to the boy who returned the lost dog.",
+    "zh": "警察给了那个送还丢失小狗的男孩一大笔奖励。",
+    "g": 3,
+    "cz": [
+     [
+      "警察",
+      1
+     ],
+     [
+      "小狗",
+      13
+     ],
+     [
+      "男孩",
+      8
+     ],
+     [
+      "奖励",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rewind",
+  "zh": "倒带",
+  "syllables": [
+   "re",
+   "wind"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Rewind the video, please.",
+    "zh": "请把录像倒带。",
+    "g": 1,
+    "cz": [
+     [
+      "录像",
+      2
+     ],
+     [
+      "倒带",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Let me rewind the song and hear it again.",
+    "zh": "让我把这首歌倒带再听一遍。",
+    "g": 2,
+    "cz": [
+     [
+      "让我",
+      0
+     ],
+     [
+      "歌",
+      4
+     ],
+     [
+      "倒带",
+      2
+     ],
+     [
+      "再听",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The video stopped, so Dad had to rewind it to the start.",
+    "zh": "录像停了，爸爸只好把它倒回开头。",
+    "g": 3,
+    "cz": [
+     [
+      "录像",
+      1
+     ],
+     [
+      "爸爸",
+      4
+     ],
+     [
+      "倒回",
+      7
+     ],
+     [
+      "开头",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rewrite",
+  "zh": "重写",
+  "syllables": [
+   "re",
+   "write"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I will rewrite my answer.",
+    "zh": "我要重写我的答案。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "重写",
+      2
+     ],
+     [
+      "答案",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please rewrite this sentence more clearly.",
+    "zh": "请把这个句子重写得更清楚。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "句子",
+      3
+     ],
+     [
+      "重写",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The first draft was messy, so my sister had to rewrite the whole page.",
+    "zh": "初稿太乱，姐姐只好重写整页。",
+    "g": 3,
+    "cz": [
+     [
+      "初稿",
+      0
+     ],
+     [
+      "乱",
+      4
+     ],
+     [
+      "姐姐",
+      7
+     ],
+     [
+      "重写",
+      10
+     ],
+     [
+      "整页",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rhyme",
+  "zh": "押韵",
+  "syllables": [
+   "rhyme"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "These two words rhyme.",
+    "zh": "这两个词押韵。",
+    "g": 1,
+    "cz": [
+     [
+      "两个词",
+      1
+     ],
+     [
+      "押韵",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Cat rhymes with hat, said my brother.",
+    "zh": "哥哥说猫和帽子押韵。",
+    "g": 2,
+    "cz": [
+     [
+      "哥哥",
+      5
+     ],
+     [
+      "说",
+      4
+     ],
+     [
+      "押韵",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We made a funny song where every line ends with the same rhyme.",
+    "zh": "我们编了一首滑稽的歌，每行结尾都押同一个韵。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "滑稽",
+      3
+     ],
+     [
+      "歌",
+      4
+     ],
+     [
+      "押",
+      8
+     ],
+     [
+      "韵",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rid",
+  "zh": "摆脱",
+  "syllables": [
+   "rid"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Let's get rid of the mess.",
+    "zh": "我们摆脱这些乱东西吧。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "摆脱",
+      2
+     ],
+     [
+      "乱东西",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "You should get rid of that old broken kite.",
+    "zh": "你应该摆脱那个破风筝。",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "摆脱",
+      3
+     ],
+     [
+      "风筝",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Mom wants to get rid of the old sofa and buy a new one.",
+    "zh": "妈妈想处理掉旧沙发，买一个新的。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "处理掉",
+      4
+     ],
+     [
+      "旧沙发",
+      2
+     ],
+     [
+      "新的",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ridiculous",
+  "zh": "可笑的",
+  "syllables": [
+   "ri",
+   "dic",
+   "u",
+   "lous"
+  ],
+  "tones": [
+   3,
+   2,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That is a ridiculous idea.",
+    "zh": "那是个可笑的想法。",
+    "g": 1,
+    "cz": [
+     [
+      "可笑的",
+      3
+     ],
+     [
+      "想法",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Wearing three hats looks really ridiculous.",
+    "zh": "戴三顶帽子看起来真可笑。",
+    "g": 2,
+    "cz": [
+     [
+      "三顶帽子",
+      1
+     ],
+     [
+      "真可笑",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My little brother had the ridiculous thought that fish can climb trees.",
+    "zh": "我弟弟有过鱼会爬树的可笑想法。",
+    "g": 3,
+    "cz": [
+     [
+      "我弟弟",
+      0
+     ],
+     [
+      "鱼",
+      8
+     ],
+     [
+      "可笑",
+      5
+     ],
+     [
+      "想法",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rigid",
+  "zh": "僵硬的",
+  "syllables": [
+   "rig",
+   "id"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This old wire is rigid.",
+    "zh": "这根旧铁丝很僵硬。",
+    "g": 1,
+    "cz": [
+     [
+      "旧铁丝",
+      2
+     ],
+     [
+      "僵硬",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "His rigid leg needed a long rest.",
+    "zh": "他僵硬的腿需要长时间休息。",
+    "g": 2,
+    "cz": [
+     [
+      "僵硬的",
+      1
+     ],
+     [
+      "腿",
+      3
+     ],
+     [
+      "休息",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The gymnast stretched every day, but her back still felt rigid and tight.",
+    "zh": "体操运动员每天拉伸，可她的后背还是又僵又紧。",
+    "g": 3,
+    "cz": [
+     [
+      "体操运动员",
+      1
+     ],
+     [
+      "拉伸",
+      2
+     ],
+     [
+      "后背",
+      7
+     ],
+     [
+      "僵",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ripe",
+  "zh": "熟的",
+  "syllables": [
+   "ripe"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This banana is ripe.",
+    "zh": "这根香蕉熟了。",
+    "g": 1,
+    "cz": [
+     [
+      "香蕉",
+      1
+     ],
+     [
+      "熟了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Only pick apples that are ripe and red.",
+    "zh": "只摘熟透的红苹果。",
+    "g": 2,
+    "cz": [
+     [
+      "摘",
+      1
+     ],
+     [
+      "熟透",
+      5
+     ],
+     [
+      "红苹果",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The farmer waited for the melons to become ripe before the summer fair.",
+    "zh": "农民等着瓜熟，好赶上夏天集市。",
+    "g": 3,
+    "cz": [
+     [
+      "农民",
+      1
+     ],
+     [
+      "瓜熟",
+      8
+     ],
+     [
+      "夏天集市",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ripen",
+  "zh": "成熟",
+  "syllables": [
+   "ri",
+   "pen"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Sun will ripen the fruit.",
+    "zh": "阳光会使水果成熟。",
+    "g": 1,
+    "cz": [
+     [
+      "阳光",
+      0
+     ],
+     [
+      "成熟",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The green tomatoes will ripen in the sun.",
+    "zh": "绿番茄会在太阳下成熟。",
+    "g": 2,
+    "cz": [
+     [
+      "番茄",
+      1
+     ],
+     [
+      "太阳",
+      5
+     ],
+     [
+      "成熟",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa picked the pears early so they could ripen slowly in a basket.",
+    "zh": "爷爷早早摘下梨，让它们在篮子里慢慢成熟。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "梨",
+      3
+     ],
+     [
+      "篮子",
+      11
+     ],
+     [
+      "成熟",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "roast",
+  "zh": "烤",
+  "syllables": [
+   "roast"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We roast nuts at home.",
+    "zh": "我们在家烤坚果。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "烤",
+      1
+     ],
+     [
+      "坚果",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad will roast a chicken for dinner tonight.",
+    "zh": "爸爸今晚要烤鸡当晚餐。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "烤鸡",
+      4
+     ],
+     [
+      "晚餐",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "On cold days, my family likes to roast sweet potatoes by the fire.",
+    "zh": "天冷的时候，我们一家人喜欢在火边烤红薯。",
+    "g": 3,
+    "cz": [
+     [
+      "天冷",
+      0
+     ],
+     [
+      "一家人",
+      3
+     ],
+     [
+      "火边",
+      11
+     ],
+     [
+      "烤",
+      7
+     ],
+     [
+      "红薯",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rocket",
+  "zh": "火箭",
+  "syllables": [
+   "rock",
+   "et"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The rocket flew into space.",
+    "zh": "火箭飞进了太空。",
+    "g": 1,
+    "cz": [
+     [
+      "火箭",
+      1
+     ],
+     [
+      "太空",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We watched a big rocket launch on TV.",
+    "zh": "我们在电视上看火箭发射。",
+    "g": 2,
+    "cz": [
+     [
+      "电视",
+      6
+     ],
+     [
+      "火箭",
+      4
+     ],
+     [
+      "发射",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The little boy made a paper rocket and dreamed of flying to the moon.",
+    "zh": "小男孩做了纸火箭，梦想飞上月球。",
+    "g": 3,
+    "cz": [
+     [
+      "男孩",
+      2
+     ],
+     [
+      "纸火箭",
+      6
+     ],
+     [
+      "飞",
+      10
+     ],
+     [
+      "月球",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "roller",
+  "zh": "滚筒",
+  "syllables": [
+   "roll",
+   "er"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The roller spins very fast.",
+    "zh": "滚筒转得飞快。",
+    "g": 1,
+    "cz": [
+     [
+      "滚筒",
+      1
+     ],
+     [
+      "飞快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This paint roller covers the wall quickly.",
+    "zh": "这个滚筒很快刷完墙。",
+    "g": 2,
+    "cz": [
+     [
+      "滚筒",
+      2
+     ],
+     [
+      "刷完墙",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "At the park, my sister rode a roller coaster three times.",
+    "zh": "在公园里，我妹妹坐了三次过山车。",
+    "g": 3,
+    "cz": [
+     [
+      "公园",
+      1
+     ],
+     [
+      "妹妹",
+      4
+     ],
+     [
+      "三次",
+      9
+     ],
+     [
+      "过山车",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rooster",
+  "zh": "公鸡",
+  "syllables": [
+   "roos",
+   "ter"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The rooster crows at dawn.",
+    "zh": "公鸡天亮时打鸣。",
+    "g": 1,
+    "cz": [
+     [
+      "公鸡",
+      1
+     ],
+     [
+      "打鸣",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our loud rooster wakes up the whole farm.",
+    "zh": "我们的大嗓门公鸡叫醒整个农场。",
+    "g": 2,
+    "cz": [
+     [
+      "公鸡",
+      2
+     ],
+     [
+      "叫醒",
+      3
+     ],
+     [
+      "农场",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandma keeps a red rooster and ten hens behind her small house.",
+    "zh": "奶奶在小屋后面养了一只红公鸡和十只母鸡。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "小屋",
+      11
+     ],
+     [
+      "红公鸡",
+      4
+     ],
+     [
+      "母鸡",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rot",
+  "zh": "腐烂",
+  "syllables": [
+   "rot"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Wet wood can rot quickly.",
+    "zh": "湿木头烂得快。",
+    "g": 1,
+    "cz": [
+     [
+      "湿木头",
+      0
+     ],
+     [
+      "烂",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Fallen apples started to rot in the grass.",
+    "zh": "掉落的苹果开始在草里腐烂。",
+    "g": 2,
+    "cz": [
+     [
+      "苹果",
+      1
+     ],
+     [
+      "草里",
+      7
+     ],
+     [
+      "腐烂",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The pumpkins left in the rain began to rot before Halloween came.",
+    "zh": "淋雨的南瓜在万圣节前就开始腐烂了。",
+    "g": 3,
+    "cz": [
+     [
+      "淋雨",
+      0
+     ],
+     [
+      "南瓜",
+      1
+     ],
+     [
+      "万圣节前",
+      10
+     ],
+     [
+      "腐烂",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

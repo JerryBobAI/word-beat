@@ -1,0 +1,1891 @@
+[
+ {
+  "word": "degrade",
+  "zh": "降低；恶化",
+  "syllables": [
+   "de",
+   "grade"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Pollution can degrade the land.",
+    "zh": "污染会降低土地的质量。",
+    "g": 1,
+    "cz": [
+     [
+      "污染",
+      0
+     ],
+     [
+      "降低",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Trash on the beach will degrade the water.",
+    "zh": "海滩上的垃圾会降低海水的水质。",
+    "g": 2,
+    "cz": [
+     [
+      "海滩上",
+      3
+     ],
+     [
+      "垃圾",
+      0
+     ],
+     [
+      "降低",
+      5
+     ],
+     [
+      "海水",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Too much sun can degrade the old paint on our garden fence over time.",
+    "zh": "太多的阳光会随时间降低我们花园栅栏上旧漆的质量。",
+    "g": 3,
+    "cz": [
+     [
+      "太多的阳光",
+      2
+     ],
+     [
+      "降低",
+      4
+     ],
+     [
+      "花园栅栏",
+      10
+     ],
+     [
+      "旧漆",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "delicacy",
+  "zh": "美味佳肴",
+  "syllables": [
+   "del",
+   "i",
+   "ca",
+   "cy"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Sushi is a Japanese delicacy.",
+    "zh": "寿司是一道日本的美味佳肴。",
+    "g": 1,
+    "cz": [
+     [
+      "寿司",
+      0
+     ],
+     [
+      "美味佳肴",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mooncakes are a famous delicacy at the Mid-Autumn Festival.",
+    "zh": "月饼是中秋节著名的美味佳肴。",
+    "g": 2,
+    "cz": [
+     [
+      "月饼",
+      0
+     ],
+     [
+      "著名",
+      3
+     ],
+     [
+      "美味佳肴",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma cooked a sweet delicacy with rice and coconut for the whole family.",
+    "zh": "奶奶用米饭和椰子给全家做了一道甜美的佳肴。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "米饭",
+      6
+     ],
+     [
+      "椰子",
+      8
+     ],
+     [
+      "佳肴",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "delusion",
+  "zh": "错觉；妄想",
+  "syllables": [
+   "de",
+   "lu",
+   "sion"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "That belief is just a delusion.",
+    "zh": "那个想法只是一种错觉。",
+    "g": 1,
+    "cz": [
+     [
+      "想法",
+      1
+     ],
+     [
+      "错觉",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "He is under the delusion that fish can fly.",
+    "zh": "他有一种鱼会飞的错觉。",
+    "g": 2,
+    "cz": [
+     [
+      "鱼",
+      6
+     ],
+     [
+      "错觉",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The fox was under the delusion that he was the cleverest animal there.",
+    "zh": "狐狸误以为自己是最聪明的动物，这只是一种错觉。",
+    "g": 3,
+    "cz": [
+     [
+      "狐狸",
+      1
+     ],
+     [
+      "动物",
+      11
+     ],
+     [
+      "错觉",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "demography",
+  "zh": "人口统计学",
+  "syllables": [
+   "de",
+   "mog",
+   "ra",
+   "phy"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Demography studies groups of people.",
+    "zh": "人口统计学研究人群。",
+    "g": 1,
+    "cz": [
+     [
+      "人口统计学",
+      0
+     ],
+     [
+      "人群",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "She used demography to count people in the city.",
+    "zh": "她用人口统计学来统计城市里的人口。",
+    "g": 2,
+    "cz": [
+     [
+      "人口统计学",
+      2
+     ],
+     [
+      "人口",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Demography helps the city plan new schools by counting how many children live nearby.",
+    "zh": "人口统计学通过数一数附近住着多少孩子，来帮助城市规划新学校。",
+    "g": 3,
+    "cz": [
+     [
+      "人口统计学",
+      0
+     ],
+     [
+      "孩子",
+      11
+     ],
+     [
+      "学校",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "denial",
+  "zh": "否认；拒绝",
+  "syllables": [
+   "de",
+   "ni",
+   "al"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her denial surprised the whole class.",
+    "zh": "她的否认让全班都很惊讶。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "否认",
+      1
+     ],
+     [
+      "全班",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The boy's denial did not fool his mother.",
+    "zh": "男孩的否认骗不了他的妈妈。",
+    "g": 2,
+    "cz": [
+     [
+      "男孩",
+      1
+     ],
+     [
+      "否认",
+      2
+     ],
+     [
+      "妈妈",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Even after the denial, the little dog kept looking for his missing bone.",
+    "zh": "即使在被拒绝之后，小狗还是一直寻找丢失的骨头。",
+    "g": 3,
+    "cz": [
+     [
+      "拒绝",
+      3
+     ],
+     [
+      "小狗",
+      6
+     ],
+     [
+      "骨头",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "denote",
+  "zh": "表示；意味着",
+  "syllables": [
+   "de",
+   "note"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Red lights denote danger.",
+    "zh": "红灯表示危险。",
+    "g": 1,
+    "cz": [
+     [
+      "红灯",
+      0
+     ],
+     [
+      "表示",
+      2
+     ],
+     [
+      "危险",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A smile often denotes happiness in people.",
+    "zh": "微笑常常表示人们的开心。",
+    "g": 2,
+    "cz": [
+     [
+      "微笑",
+      1
+     ],
+     [
+      "表示",
+      3
+     ],
+     [
+      "开心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In our science book, the small sun symbol denotes a warm and sunny day.",
+    "zh": "在我们的科学书里，小太阳符号表示温暖晴朗的一天。",
+    "g": 3,
+    "cz": [
+     [
+      "科学",
+      2
+     ],
+     [
+      "符号",
+      7
+     ],
+     [
+      "表示",
+      8
+     ],
+     [
+      "一天",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "denounce",
+  "zh": "谴责；指责",
+  "syllables": [
+   "de",
+   "nounce"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Teachers denounce cheating in exams.",
+    "zh": "老师谴责考试作弊。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "谴责",
+      1
+     ],
+     [
+      "考试作弊",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The mayor will denounce the mean posters in town.",
+    "zh": "市长将谴责镇上那些恶劣的海报。",
+    "g": 2,
+    "cz": [
+     [
+      "市长",
+      1
+     ],
+     [
+      "谴责",
+      3
+     ],
+     [
+      "海报",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Many parents gathered to denounce the plan to close their small town school.",
+    "zh": "许多家长聚在一起，谴责关闭他们小镇学校的计划。",
+    "g": 3,
+    "cz": [
+     [
+      "家长",
+      1
+     ],
+     [
+      "谴责",
+      4
+     ],
+     [
+      "学校",
+      12
+     ],
+     [
+      "计划",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dependant",
+  "zh": "受抚养的人",
+  "syllables": [
+   "de",
+   "pen",
+   "dant"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Every child is a dependant.",
+    "zh": "每个孩子都是受抚养的人。",
+    "g": 1,
+    "cz": [
+     [
+      "孩子",
+      1
+     ],
+     [
+      "受抚养的人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom cares for each dependant in our family.",
+    "zh": "妈妈照顾我们家里的每一个受抚养的人。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "家里",
+      7
+     ],
+     [
+      "受抚养的人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa says every young dependant learns from the older people at home.",
+    "zh": "爷爷说，家里每个年幼的受抚养的人都向年长的人学习。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "家里",
+      11
+     ],
+     [
+      "年幼",
+      3
+     ],
+     [
+      "受抚养的人",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "depict",
+  "zh": "描绘；刻画",
+  "syllables": [
+   "de",
+   "pict"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "My drawing depicts our big dog.",
+    "zh": "我的画描绘了我们家的大狗。",
+    "g": 1,
+    "cz": [
+     [
+      "画",
+      1
+     ],
+     [
+      "描绘",
+      2
+     ],
+     [
+      "大狗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The mural depicts children playing in the park.",
+    "zh": "这幅壁画描绘了正在公园玩耍的孩子们。",
+    "g": 2,
+    "cz": [
+     [
+      "壁画",
+      1
+     ],
+     [
+      "描绘",
+      2
+     ],
+     [
+      "公园",
+      7
+     ],
+     [
+      "孩子们",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old painting on the wall depicts a quiet farming village long ago.",
+    "zh": "墙上那幅古画描绘了很久以前一个安静的农庄。",
+    "g": 3,
+    "cz": [
+     [
+      "古画",
+      2
+     ],
+     [
+      "描绘",
+      6
+     ],
+     [
+      "农庄",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "deploy",
+  "zh": "部署；调派",
+  "syllables": [
+   "de",
+   "ploy"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Rescuers deploy boats during floods.",
+    "zh": "救援队在洪水时调派船只。",
+    "g": 1,
+    "cz": [
+     [
+      "救援队",
+      0
+     ],
+     [
+      "洪水",
+      4
+     ],
+     [
+      "调派",
+      1
+     ],
+     [
+      "船只",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The coach will deploy new players at halftime.",
+    "zh": "教练会在中场休息时部署新球员。",
+    "g": 2,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "部署",
+      3
+     ],
+     [
+      "球员",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The city will deploy extra buses to carry students home after the big concert.",
+    "zh": "这座城市将调派额外的公交车，在大音乐会后送学生们回家。",
+    "g": 3,
+    "cz": [
+     [
+      "城市",
+      1
+     ],
+     [
+      "调派",
+      3
+     ],
+     [
+      "公交车",
+      5
+     ],
+     [
+      "学生",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "deportation",
+  "zh": "驱逐出境",
+  "syllables": [
+   "dep",
+   "or",
+   "ta",
+   "tion"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Deportation sends people back home.",
+    "zh": "驱逐出境就是让人们返回家乡。",
+    "g": 1,
+    "cz": [
+     [
+      "驱逐出境",
+      0
+     ],
+     [
+      "家乡",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The story bird faced deportation from the quiet island.",
+    "zh": "故事里的鸟面临被赶出安静小岛的驱逐出境。",
+    "g": 2,
+    "cz": [
+     [
+      "鸟",
+      2
+     ],
+     [
+      "小岛",
+      8
+     ],
+     [
+      "驱逐出境",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The bird knew that deportation meant leaving the warm island before winter came.",
+    "zh": "那只鸟知道，驱逐出境意味着冬天来临前就要离开温暖的岛。",
+    "g": 3,
+    "cz": [
+     [
+      "鸟",
+      1
+     ],
+     [
+      "驱逐出境",
+      4
+     ],
+     [
+      "冬天",
+      11
+     ],
+     [
+      "岛",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "deposition",
+  "zh": "证词；沉积",
+  "syllables": [
+   "dep",
+   "o",
+   "si",
+   "tion"
+  ],
+  "tones": [
+   3,
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The judge read the deposition.",
+    "zh": "法官阅读了那份证词。",
+    "g": 1,
+    "cz": [
+     [
+      "法官",
+      1
+     ],
+     [
+      "证词",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her long deposition helped the judge understand the case.",
+    "zh": "她长长的证词帮助法官理解了整个案子。",
+    "g": 2,
+    "cz": [
+     [
+      "证词",
+      2
+     ],
+     [
+      "法官",
+      5
+     ],
+     [
+      "案子",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The lawyer read every old deposition before the big trial began in the morning.",
+    "zh": "在大审判开始前的早上，律师读完了每一份旧证词。",
+    "g": 3,
+    "cz": [
+     [
+      "审判",
+      9
+     ],
+     [
+      "律师",
+      1
+     ],
+     [
+      "证词",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "deprive",
+  "zh": "剥夺；使失去",
+  "syllables": [
+   "de",
+   "prive"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't deprive the baby of sleep.",
+    "zh": "不要剥夺婴儿的睡眠。",
+    "g": 1,
+    "cz": [
+     [
+      "剥夺",
+      1
+     ],
+     [
+      "婴儿",
+      3
+     ],
+     [
+      "睡眠",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Worry can deprive a child of sleep at night.",
+    "zh": "担心会在夜里剥夺孩子的睡眠。",
+    "g": 2,
+    "cz": [
+     [
+      "夜里",
+      8
+     ],
+     [
+      "剥夺",
+      2
+     ],
+     [
+      "孩子",
+      4
+     ],
+     [
+      "睡眠",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Being stuck inside all week can deprive kids of fresh air and fun.",
+    "zh": "整周被困在室内会剥夺孩子们接触新鲜空气和乐趣的机会。",
+    "g": 3,
+    "cz": [
+     [
+      "剥夺",
+      6
+     ],
+     [
+      "孩子们",
+      7
+     ],
+     [
+      "新鲜空气",
+      9
+     ],
+     [
+      "乐趣",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "derivation",
+  "zh": "起源；词源",
+  "syllables": [
+   "der",
+   "i",
+   "va",
+   "tion"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This word has a Latin derivation.",
+    "zh": "这个词有拉丁语的词源。",
+    "g": 1,
+    "cz": [
+     [
+      "拉丁语",
+      4
+     ],
+     [
+      "词源",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Can you find the derivation of the word panda?",
+    "zh": "你能找出熊猫这个词的词源吗？",
+    "g": 2,
+    "cz": [
+     [
+      "熊猫",
+      8
+     ],
+     [
+      "词源",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our English teacher explained the old derivation of the word breakfast in class today.",
+    "zh": "今天课上，英语老师讲解了早餐这个单词的古老词源。",
+    "g": 3,
+    "cz": [
+     [
+      "英语老师",
+      2
+     ],
+     [
+      "早餐",
+      10
+     ],
+     [
+      "单词",
+      9
+     ],
+     [
+      "词源",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "descendant",
+  "zh": "后代；子孙",
+  "syllables": [
+   "de",
+   "scen",
+   "dant"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He is a descendant of kings.",
+    "zh": "他是国王的后代。",
+    "g": 1,
+    "cz": [
+     [
+      "国王",
+      5
+     ],
+     [
+      "后代",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My grandmother says we are descendants of fishermen.",
+    "zh": "奶奶说我们是渔民的后代。",
+    "g": 2,
+    "cz": [
+     [
+      "渔民",
+      7
+     ],
+     [
+      "后代",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old photo shows all the descendants of my great-grandfather.",
+    "zh": "这张老照片展示了我曾祖父的所有后代。",
+    "g": 3,
+    "cz": [
+     [
+      "老照片",
+      2
+     ],
+     [
+      "曾祖父",
+      9
+     ],
+     [
+      "后代",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "descent",
+  "zh": "下降；血统",
+  "syllables": [
+   "de",
+   "scent"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The plane began its slow descent.",
+    "zh": "飞机开始了缓慢的下降。",
+    "g": 1,
+    "cz": [
+     [
+      "飞机",
+      1
+     ],
+     [
+      "下降",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The pilot started the descent before the airport.",
+    "zh": "飞行员在到达机场前开始了下降。",
+    "g": 2,
+    "cz": [
+     [
+      "飞行员",
+      1
+     ],
+     [
+      "机场",
+      7
+     ],
+     [
+      "下降",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The hikers made a careful descent down the steep hill after lunch.",
+    "zh": "远足的人们午饭后沿着陡峭的山小心地下降。",
+    "g": 3,
+    "cz": [
+     [
+      "远足的人们",
+      1
+     ],
+     [
+      "午饭后",
+      10
+     ],
+     [
+      "山",
+      9
+     ],
+     [
+      "下降",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "designate",
+  "zh": "指定；任命",
+  "syllables": [
+   "des",
+   "ig",
+   "nate"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The teacher will designate a helper.",
+    "zh": "老师会指定一名小帮手。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "指定",
+      3
+     ],
+     [
+      "小帮手",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mom will designate a shelf for my toys.",
+    "zh": "妈妈会指定一个架子放我的玩具。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "指定",
+      2
+     ],
+     [
+      "架子",
+      4
+     ],
+     [
+      "玩具",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The school will designate one clean corner of the playground for the new garden.",
+    "zh": "学校将指定操场上一块干净的角落来建新花园。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "指定",
+      3
+     ],
+     [
+      "操场",
+      9
+     ],
+     [
+      "角落",
+      6
+     ],
+     [
+      "花园",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "desolate",
+  "zh": "荒凉的；冷清",
+  "syllables": [
+   "des",
+   "o",
+   "late"
+  ],
+  "tones": [
+   3,
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The old island looked desolate.",
+    "zh": "那座老岛看起来很荒凉。",
+    "g": 1,
+    "cz": [
+     [
+      "老岛",
+      2
+     ],
+     [
+      "荒凉",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Nobody lived on the desolate hill in winter.",
+    "zh": "冬天没有人住在那座荒凉的山上。",
+    "g": 2,
+    "cz": [
+     [
+      "冬天",
+      7
+     ],
+     [
+      "荒凉",
+      4
+     ],
+     [
+      "山",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After everyone left the beach, it felt quiet and desolate in the cold wind.",
+    "zh": "大家离开海滩后，它在冷风里显得安静又冷清。",
+    "g": 3,
+    "cz": [
+     [
+      "海滩",
+      4
+     ],
+     [
+      "冷风",
+      13
+     ],
+     [
+      "安静",
+      7
+     ],
+     [
+      "冷清",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "despatch",
+  "zh": "派遣；发送",
+  "syllables": [
+   "des",
+   "patch"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Dad will despatch the parcel today.",
+    "zh": "爸爸今天会发送这个包裹。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "今天",
+      5
+     ],
+     [
+      "发送",
+      2
+     ],
+     [
+      "包裹",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The office will despatch your new book tomorrow.",
+    "zh": "办事处明天会发送你的新书。",
+    "g": 2,
+    "cz": [
+     [
+      "办事处",
+      1
+     ],
+     [
+      "明天",
+      7
+     ],
+     [
+      "发送",
+      3
+     ],
+     [
+      "新书",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The post office will despatch all the holiday cards before the weekend comes.",
+    "zh": "邮局会在周末到来之前发送所有的节日贺卡。",
+    "g": 3,
+    "cz": [
+     [
+      "邮局",
+      2
+     ],
+     [
+      "周末",
+      11
+     ],
+     [
+      "发送",
+      4
+     ],
+     [
+      "贺卡",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "desperately",
+  "zh": "拼命地；极度地",
+  "syllables": [
+   "des",
+   "per",
+   "ate",
+   "ly"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "He desperately wanted a new bike.",
+    "zh": "他极度想要一辆新自行车。",
+    "g": 1,
+    "cz": [
+     [
+      "极度",
+      1
+     ],
+     [
+      "自行车",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The kitten desperately tried to climb the tall tree.",
+    "zh": "小猫拼命地想爬上那棵高树。",
+    "g": 2,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "拼命地",
+      2
+     ],
+     [
+      "爬",
+      5
+     ],
+     [
+      "高树",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "We desperately needed water after running the long race in the hot sun.",
+    "zh": "在烈日下跑完长跑后，我们极度地需要水。",
+    "g": 3,
+    "cz": [
+     [
+      "极度地",
+      1
+     ],
+     [
+      "水",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "destine",
+  "zh": "注定；命定",
+  "syllables": [
+   "des",
+   "tine"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They seemed destined to meet.",
+    "zh": "他们似乎注定要相遇。",
+    "g": 1,
+    "cz": [
+     [
+      "注定",
+      2
+     ],
+     [
+      "相遇",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The seed was destined to become a tall tree.",
+    "zh": "这颗种子注定要长成大树。",
+    "g": 2,
+    "cz": [
+     [
+      "种子",
+      1
+     ],
+     [
+      "注定",
+      3
+     ],
+     [
+      "大树",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Everyone believed the kind girl was destined to become a great doctor one day.",
+    "zh": "大家都相信善良的女孩注定会成为一位了不起的医生。",
+    "g": 3,
+    "cz": [
+     [
+      "女孩",
+      4
+     ],
+     [
+      "注定",
+      6
+     ],
+     [
+      "医生",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "destiny",
+  "zh": "命运；天数",
+  "syllables": [
+   "des",
+   "ti",
+   "ny"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "You can shape your own destiny.",
+    "zh": "你能塑造自己的命运。",
+    "g": 1,
+    "cz": [
+     [
+      "命运",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Hard work can change your destiny, said Grandpa.",
+    "zh": "爷爷说，努力可以改变你的命运。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      7
+     ],
+     [
+      "命运",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The story tells how a small boy finds his destiny on a long journey.",
+    "zh": "这个故事讲一个小男孩如何在漫长旅途中找到自己的命运。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "男孩",
+      6
+     ],
+     [
+      "旅途",
+      13
+     ],
+     [
+      "命运",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "detach",
+  "zh": "拆下；分开",
+  "syllables": [
+   "de",
+   "tach"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please detach this page carefully.",
+    "zh": "请小心地拆下这一页。",
+    "g": 1,
+    "cz": [
+     [
+      "小心地",
+      4
+     ],
+     [
+      "拆下",
+      1
+     ],
+     [
+      "这一页",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "You can detach the toy parts with your hands.",
+    "zh": "你可以用手拆下玩具零件。",
+    "g": 2,
+    "cz": [
+     [
+      "用手",
+      8
+     ],
+     [
+      "拆下",
+      2
+     ],
+     [
+      "玩具零件",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Detach the bottom card from the stack and give it to your partner.",
+    "zh": "从那一叠卡片中拆下最下面的一张，把它交给你的搭档。",
+    "g": 3,
+    "cz": [
+     [
+      "一叠卡片",
+      6
+     ],
+     [
+      "拆下",
+      0
+     ],
+     [
+      "搭档",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "detain",
+  "zh": "拘留；扣留",
+  "syllables": [
+   "de",
+   "tain"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The police may detain the thief.",
+    "zh": "警察可以拘留那个小偷。",
+    "g": 1,
+    "cz": [
+     [
+      "警察",
+      1
+     ],
+     [
+      "拘留",
+      3
+     ],
+     [
+      "小偷",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Heavy snow will detain the trains for a while.",
+    "zh": "大雪会把火车扣留在原地一段时间。",
+    "g": 2,
+    "cz": [
+     [
+      "大雪",
+      1
+     ],
+     [
+      "火车",
+      5
+     ],
+     [
+      "扣留",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The guard can detain any visitor who tries to enter without a ticket.",
+    "zh": "保安可以扣留任何没有票就想进入的访客。",
+    "g": 3,
+    "cz": [
+     [
+      "保安",
+      1
+     ],
+     [
+      "扣留",
+      3
+     ],
+     [
+      "票",
+      12
+     ],
+     [
+      "访客",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "detector",
+  "zh": "探测器",
+  "syllables": [
+   "de",
+   "tec",
+   "tor"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our smoke detector sounds loud.",
+    "zh": "我们的烟雾探测器声音很响。",
+    "g": 1,
+    "cz": [
+     [
+      "烟雾",
+      1
+     ],
+     [
+      "探测器",
+      2
+     ],
+     [
+      "声音",
+      3
+     ],
+     [
+      "响",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The metal detector beeped at the airport gate.",
+    "zh": "金属探测器在机场大门处发出了哔哔声。",
+    "g": 2,
+    "cz": [
+     [
+      "金属",
+      1
+     ],
+     [
+      "探测器",
+      2
+     ],
+     [
+      "机场",
+      6
+     ],
+     [
+      "门",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Dad bought a special detector to find old coins under the wet sand.",
+    "zh": "爸爸买了一个特别的探测器来找湿沙子下面的旧硬币。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "探测器",
+      4
+     ],
+     [
+      "沙子",
+      12
+     ],
+     [
+      "硬币",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

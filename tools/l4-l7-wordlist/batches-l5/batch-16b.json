@@ -1,0 +1,327 @@
+[
+ {
+  "word": "harvest",
+  "zh": "收获",
+  "syllables": ["har", "vest"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "We harvest rice in autumn.", "zh": "我们在秋天收获水稻。", "g": 1, "cz": [["我们", 0], ["秋天", 4], ["收获", 1], ["水稻", 2]]},
+   {"t": "Farmers harvest their corn in September every year.", "zh": "农民们每年九月收获玉米。", "g": 2, "cz": [["农民们", 0], ["每年九月", 6], ["收获", 1], ["玉米", 3]]},
+   {"t": "My grandfather harvests sweet apples from his big garden when autumn comes every year.", "zh": "每年秋天到来时，我爷爷都从他大大的园子里收获甜甜的苹果。", "g": 3, "cz": [["每年秋天到来时", 9], ["我爷爷", 1], ["从他大大的园子里", 5], ["收获", 2], ["甜甜的苹果", 3]]}
+  ]
+ },
+ {
+  "word": "hatch",
+  "zh": "孵出",
+  "syllables": ["hatch"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The hen hatches her eggs.", "zh": "母鸡孵出她的蛋。", "g": 1, "cz": [["母鸡", 0], ["孵出", 2], ["她的蛋", 3]]},
+   {"t": "Twelve baby ducks hatched from the eggs last week.", "zh": "上周十二只小鸭从蛋里孵出来了。", "g": 2, "cz": [["上周", 7], ["十二只小鸭", 0], ["从蛋里", 4], ["孵出来了", 3]]},
+   {"t": "The mother bird hatches her four eggs in the warm nest by the window.", "zh": "鸟妈妈在窗边温暖的巢里孵出她的四个蛋。", "g": 3, "cz": [["鸟妈妈", 1], ["在窗边温暖的巢里", 7], ["孵出", 3], ["她的四个蛋", 4]]}
+  ]
+ },
+ {
+  "word": "hawk",
+  "zh": "鹰",
+  "syllables": ["hawk"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "A big hawk flies high.", "zh": "一只大鹰飞得很高。", "g": 1, "cz": [["一只", 0], ["大鹰", 2], ["飞", 3], ["很高", 4]]},
+   {"t": "The hawk watches small rabbits from the tall tree.", "zh": "老鹰从大树上注视着小兔子。", "g": 2, "cz": [["老鹰", 1], ["从大树上", 5], ["注视着", 2], ["小兔子", 3]]},
+   {"t": "An old hawk flies over the golden fields to find a mouse for dinner.", "zh": "一只老公鹰在金黄的田野上空飞翔，想找一只老鼠当晚餐。", "g": 3, "cz": [["一只", 0], ["老公鹰", 2], ["在金黄的田野上空", 4], ["飞翔", 3], ["想找", 8], ["一只老鼠", 10], ["当晚餐", 11]]}
+  ]
+ },
+ {
+  "word": "hay",
+  "zh": "干草",
+  "syllables": ["hay"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The horse eats dry hay.", "zh": "马吃着干草。", "g": 1, "cz": [["马", 1], ["吃着", 2], ["干草", 4]]},
+   {"t": "Dad uses that machine to cut the hay.", "zh": "爸爸用那台机器割干草。", "g": 2, "cz": [["爸爸", 0], ["用那台机器", 1], ["割", 5], ["干草", 7]]},
+   {"t": "The farmer keeps fresh hay in the barn so his cows can eat.", "zh": "农夫把新鲜干草储存在谷仓里，好让他的奶牛能吃到。", "g": 3, "cz": [["农夫", 1], ["新鲜", 3], ["干草", 4], ["储存在谷仓里", 5], ["好让他的奶牛", 9], ["能吃到", 11]]}
+  ]
+ },
+ {
+  "word": "headline",
+  "zh": "标题",
+  "syllables": ["head", "line"],
+  "tones": [4, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I read the headline first.", "zh": "我先读标题。", "g": 1, "cz": [["我", 0], ["先读", 1], ["标题", 3]]},
+   {"t": "The photo of the panda is today's big headline.", "zh": "熊猫的照片是今天的大标题。", "g": 2, "cz": [["熊猫的照片", 0], ["是", 5], ["今天的", 6], ["大标题", 8]]},
+   {"t": "The exciting headline about our school team made all the students smile this morning.", "zh": "关于我们校队的激动人心的标题让所有学生今天早上都笑了。", "g": 3, "cz": [["关于我们校队的", 3], ["激动人心的标题", 2], ["让", 7], ["所有学生", 9], ["今天早上都笑了", 12]]}
+  ]
+ },
+ {
+  "word": "headmaster",
+  "zh": "男校长",
+  "syllables": ["head", "mas", "ter"],
+  "tones": [4, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our headmaster is very kind.", "zh": "我们的校长非常和蔼。", "g": 1, "cz": [["我们的", 0], ["校长", 1], ["非常和蔼", 2]]},
+   {"t": "The headmaster talks to the new students every Monday.", "zh": "校长每周一和新学生谈话。", "g": 2, "cz": [["校长", 1], ["每周一", 7], ["和新学生", 4], ["谈话", 2]]},
+   {"t": "Our headmaster opens the big library door for the reading class on Friday afternoon.", "zh": "周五下午，我们校长为阅读课打开大图书馆的门。", "g": 3, "cz": [["周五下午", 11], ["我们", 0], ["校长", 1], ["为阅读课", 7], ["打开大图书馆的门", 2]]}
+  ]
+ },
+ {
+  "word": "headmistress",
+  "zh": "女校长",
+  "syllables": ["head", "mis", "tress"],
+  "tones": [4, 4, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The headmistress welcomes us warmly.", "zh": "女校长热情地欢迎我们。", "g": 1, "cz": [["女校长", 1], ["热情地欢迎", 2], ["我们", 3]]},
+   {"t": "Our headmistress reads stories to the children after lunch.", "zh": "我们的女校长午饭过后给孩子们读故事。", "g": 2, "cz": [["我们的", 0], ["女校长", 1], ["午饭过后", 7], ["给孩子们读故事", 4]]},
+   {"t": "The kind headmistress gives a small gift to every student on Friday.", "zh": "这位和蔼的女校长在周五给每个学生一份小礼物。", "g": 3, "cz": [["这位和蔼的女校长", 2], ["在周五", 10], ["给每个学生", 7], ["一份小礼物", 5]]}
+  ]
+ },
+ {
+  "word": "headteacher",
+  "zh": "校长",
+  "syllables": ["head", "tea", "cher"],
+  "tones": [4, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My headteacher knows my name.", "zh": "我的校长知道我的名字。", "g": 1, "cz": [["我的", 0], ["校长", 1], ["知道", 2], ["我的名字", 3]]},
+   {"t": "The headteacher asks the class a fun question today.", "zh": "校长今天问全班一个有趣的问题。", "g": 2, "cz": [["校长", 1], ["今天", 8], ["问全班", 3], ["一个有趣的问题", 5]]},
+   {"t": "Our headteacher walks around the quiet classroom to see how everyone is writing.", "zh": "我们的校长在安静的教室里走来走去，看每个人写得怎么样。", "g": 3, "cz": [["我们的", 0], ["校长", 1], ["在安静的教室里走来走去", 2], ["看每个人写得怎么样", 8]]}
+  ]
+ },
+ {
+  "word": "heap",
+  "zh": "堆",
+  "syllables": ["heap"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "There is a heap of leaves.", "zh": "有一堆树叶。", "g": 1, "cz": [["有", 1], ["一堆", 3], ["树叶", 5]]},
+   {"t": "The boy jumps over the heap of yellow leaves.", "zh": "男孩跳过一堆黄叶子。", "g": 2, "cz": [["男孩", 1], ["跳过", 2], ["一堆", 5], ["黄叶子", 6]]},
+   {"t": "After the storm, workers move a huge heap of sand from the road.", "zh": "暴风雨过后，工人们把路上的一大堆沙子搬走。", "g": 3, "cz": [["暴风雨过后", 0], ["工人们", 3], ["把路上的", 6], ["一大堆", 7], ["沙子", 9], ["搬走", 4]]}
+  ]
+ },
+ {
+  "word": "hearing",
+  "zh": "听力",
+  "syllables": ["hear", "ing"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My grandma's hearing is not good.", "zh": "我奶奶的听力不好。", "g": 1, "cz": [["我奶奶的", 0], ["听力", 2], ["不好", 4]]},
+   {"t": "The doctor checks grandpa's hearing twice a year.", "zh": "医生每年检查两次爷爷的听力。", "g": 2, "cz": [["医生", 1], ["每年检查两次", 2], ["爷爷的", 3], ["听力", 4]]},
+   {"t": "After many loud concerts, the old singer worries that his hearing is getting worse.", "zh": "在许多吵闹的音乐会之后，老歌手担心自己的听力变得越来越差。", "g": 3, "cz": [["在许多吵闹的音乐会之后", 0], ["老歌手", 5], ["担心", 7], ["自己的", 9], ["听力", 10], ["变得越来越差", 11]]}
+  ]
+ },
+ {
+  "word": "heavily",
+  "zh": "猛烈地",
+  "syllables": ["hea", "vi", "ly"],
+  "tones": [4, 5, 5],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "Rain falls heavily today.", "zh": "今天雨下得很大。", "g": 1, "cz": [["今天", 3], ["雨", 0], ["下得", 1], ["很大", 2]]},
+   {"t": "It snows heavily in the mountains every winter.", "zh": "每年冬天山里雪下得很大。", "g": 2, "cz": [["每年冬天", 6], ["山里", 3], ["雪", 0], ["下得很大", 2]]},
+   {"t": "The box was so heavy that Tom breathed heavily after carrying it upstairs.", "zh": "箱子太重了，汤姆把它搬上楼后呼吸十分沉重。", "g": 3, "cz": [["箱子太重了", 0], ["汤姆把它搬上楼后", 9], ["呼吸十分沉重", 8]]}
+  ]
+ },
+ {
+  "word": "heel",
+  "zh": "脚后跟",
+  "syllables": ["heel"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My new shoes hurt my heels.", "zh": "我的新鞋弄疼我的脚后跟。", "g": 1, "cz": [["我的新鞋", 0], ["弄疼", 3], ["我的", 4], ["脚后跟", 5]]},
+   {"t": "A hole appears in the heel of my sock.", "zh": "我袜子的脚后跟破了一个洞。", "g": 2, "cz": [["我袜子的", 7], ["脚后跟", 5], ["破了一个洞", 1]]},
+   {"t": "The runner puts soft pads in her shoes to protect her heels.", "zh": "跑步者在鞋里放上软垫来保护她的脚后跟。", "g": 3, "cz": [["跑步者", 1], ["在鞋里放上软垫", 2], ["来保护", 8], ["她的", 10], ["脚后跟", 11]]}
+  ]
+ },
+ {
+  "word": "helicopter",
+  "zh": "直升机",
+  "syllables": ["hel", "i", "co", "pter"],
+  "tones": [4, 5, 4, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The red helicopter flies over us.", "zh": "红色直升机从我们头上飞过。", "g": 1, "cz": [["红色直升机", 1], ["从我们头上飞过", 2]]},
+   {"t": "A helicopter takes the sick man to the hospital.", "zh": "直升机把病人送到医院。", "g": 2, "cz": [["直升机", 1], ["把病人", 3], ["送到医院", 6]]},
+   {"t": "We watch a news helicopter fly above the busy city streets and take photos.", "zh": "我们看新闻直升机在繁忙的城市街道上空飞行并拍照。", "g": 3, "cz": [["我们", 0], ["看", 1], ["新闻", 3], ["直升机", 4], ["在繁忙的城市街道上空", 6], ["飞行", 5], ["并拍照", 11]]}
+  ]
+ },
+ {
+  "word": "herb",
+  "zh": "草药",
+  "syllables": ["herb"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This herb helps your cold.", "zh": "这种草药对你的感冒有帮助。", "g": 1, "cz": [["这种", 0], ["草药", 1], ["对你的感冒有帮助", 2]]},
+   {"t": "The doctor mixes a bitter herb into my medicine.", "zh": "医生把一种苦草药混进我的药里。", "g": 2, "cz": [["医生", 1], ["把一种", 3], ["苦草药", 5], ["混进我的药里", 6]]},
+   {"t": "In science class, we learn how people used herbs to make medicine long ago.", "zh": "在科学课上，我们学习很久以前人们如何用草药制药。", "g": 3, "cz": [["在科学课上", 0], ["我们学习", 3], ["很久以前", 11], ["人们如何用", 6], ["草药", 8], ["制药", 10]]}
+  ]
+ },
+ {
+  "word": "heroine",
+  "zh": "女主角",
+  "syllables": ["her", "o", "ine"],
+  "tones": [4, 3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The brave heroine saves the day.", "zh": "勇敢的女主角救了大家。", "g": 1, "cz": [["勇敢的", 1], ["女主角", 2], ["救了大家", 3]]},
+   {"t": "The young heroine fights the bad king bravely.", "zh": "年轻的女主角勇敢地对抗坏国王。", "g": 2, "cz": [["年轻的", 1], ["女主角", 2], ["勇敢地", 7], ["对抗坏国王", 3]]},
+   {"t": "At the end of the movie, the heroine finds her lost brother at home.", "zh": "在电影的结尾，女主角在家找到了她失踪的哥哥。", "g": 3, "cz": [["在电影的结尾", 0], ["女主角", 7], ["在家", 12], ["找到了她失踪的哥哥", 8]]}
+  ]
+ },
+ {
+  "word": "hey",
+  "zh": "嘿",
+  "syllables": ["hey"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "int",
+  "sents": [
+   {"t": "Hey, look at that kite!", "zh": "嘿，看那只风筝！", "g": 1, "cz": [["嘿", 0], ["看那只风筝", 1]]},
+   {"t": "Hey, Tom, can you throw me the ball?", "zh": "嘿，汤姆，你能把球扔给我吗？", "g": 2, "cz": [["嘿", 0], ["汤姆", 1], ["你能把球扔给我吗", 2]]},
+   {"t": "Hey, wait for me! I want to ride the yellow bike with you.", "zh": "嘿，等等我！我想和你一起骑那辆黄色自行车。", "g": 3, "cz": [["嘿", 0], ["等等我", 1], ["我想和你一起骑那辆黄色自行车", 4]]}
+  ]
+ },
+ {
+  "word": "hi",
+  "zh": "嗨",
+  "syllables": ["hi"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "int",
+  "sents": [
+   {"t": "Hi, Ben! How are you?", "zh": "嗨，本！你好吗？", "g": 1, "cz": [["嗨", 0], ["本", 1], ["你好吗", 2]]},
+   {"t": "Every morning, Amy says hi to her teacher.", "zh": "每天早上，艾米都对老师说嗨。", "g": 2, "cz": [["每天早上", 0], ["艾米", 2], ["对老师说", 5], ["嗨", 4]]},
+   {"t": "My friend waves and says hi when he sees me at the bus stop.", "zh": "在公交车站看见我时，我的朋友挥手并向我说嗨。", "g": 3, "cz": [["在公交车站看见我时", 12], ["我的朋友", 0], ["挥手", 2], ["并向我", 4], ["说嗨", 5]]}
+  ]
+ },
+ {
+  "word": "hibernate",
+  "zh": "冬眠",
+  "syllables": ["hi", "ber", "nate"],
+  "tones": [2, 5, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Bears hibernate in cold winters.", "zh": "熊在寒冷的冬天冬眠。", "g": 1, "cz": [["熊", 0], ["在寒冷的冬天", 2], ["冬眠", 1]]},
+   {"t": "Some animals hibernate under the ground until spring comes.", "zh": "有些动物在地下冬眠，直到春天来临。", "g": 2, "cz": [["有些动物", 1], ["在地下", 3], ["冬眠", 2], ["直到春天来临", 6]]},
+   {"t": "When the weather turns very cold, the little dormouse hibernates inside a warm hole.", "zh": "当天气变得非常冷时，小睡鼠在一个温暖的洞里冬眠。", "g": 3, "cz": [["当天气变得非常冷时", 1], ["小睡鼠", 7], ["在一个温暖的洞里", 10], ["冬眠", 9]]}
+  ]
+ },
+ {
+  "word": "hibernation",
+  "zh": "冬眠",
+  "syllables": ["hi", "ber", "na", "tion"],
+  "tones": [2, 5, 3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Hibernation is a long sleep.", "zh": "冬眠是一场长长的睡眠。", "g": 1, "cz": [["冬眠", 0], ["是一场长长的睡眠", 2]]},
+   {"t": "During hibernation, the bear's heart beats very slowly.", "zh": "冬眠期间，熊的心跳得非常慢。", "g": 2, "cz": [["冬眠", 1], ["期间", 0], ["熊的心跳得非常慢", 2]]},
+   {"t": "The science book says hibernation saves energy for small animals in the long winter.", "zh": "科学书上说，冬眠为小动物在漫长的冬天里保存能量。", "g": 3, "cz": [["科学书上说", 2], ["冬眠", 4], ["为小动物", 7], ["在漫长的冬天里", 10], ["保存能量", 5]]}
+  ]
+ },
+ {
+  "word": "highway",
+  "zh": "公路",
+  "syllables": ["high", "way"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The bus stops on the highway.", "zh": "公交车停在公路上。", "g": 1, "cz": [["公交车", 1], ["停在", 3], ["公路上", 5]]},
+   {"t": "Dad drives our car slowly on the busy highway.", "zh": "爸爸在繁忙的公路上慢慢开我们的车。", "g": 2, "cz": [["爸爸", 0], ["在繁忙的", 5], ["公路上", 8], ["慢慢开我们的车", 1]]},
+   {"t": "The new highway takes us to grandma's town in only two short hours.", "zh": "这条新公路只用短短两个小时就把我们带到奶奶的镇上。", "g": 3, "cz": [["这条", 0], ["新公路", 2], ["只用短短两个小时", 8], ["就把我们带到奶奶的镇上", 3]]}
+  ]
+ },
+ {
+  "word": "hillside",
+  "zh": "山坡",
+  "syllables": ["hill", "side"],
+  "tones": [4, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Green grass covers the hillside.", "zh": "绿草覆盖着山坡。", "g": 1, "cz": [["绿草", 0], ["覆盖着", 2], ["山坡", 4]]},
+   {"t": "The sheep walk down the green hillside.", "zh": "羊群走下绿色的山坡。", "g": 2, "cz": [["羊群", 1], ["走下", 2], ["绿色的", 5], ["山坡", 6]]},
+   {"t": "Wild flowers of many colours grow all over the sunny hillside in late spring.", "zh": "暮春时节，五颜六色的野花开满向阳的山坡。", "g": 3, "cz": [["暮春时节", 11], ["五颜六色的野花", 1], ["开满", 5], ["向阳的", 8], ["山坡", 10]]}
+  ]
+ },
+ {
+  "word": "hilly",
+  "zh": "多山的",
+  "syllables": ["hil", "ly"],
+  "tones": [4, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Our town is very hilly.", "zh": "我们的小镇非常多山。", "g": 1, "cz": [["我们的小镇", 0], ["非常", 3], ["多山", 4]]},
+   {"t": "Bikes are hard to ride on hilly roads.", "zh": "在多山的路上骑车很费力。", "g": 2, "cz": [["多山的", 6], ["路上骑车很费力", 4]]},
+   {"t": "The bus climbs up and down the hilly road, so the trip feels long.", "zh": "公交车在多山的路上爬上爬下，所以旅程感觉很漫长。", "g": 3, "cz": [["公交车", 1], ["在", 6], ["多山的", 7], ["路上爬上爬下", 2], ["所以旅程感觉很漫长", 9]]}
+  ]
+ },
+ {
+  "word": "hive",
+  "zh": "蜂巢",
+  "syllables": ["hive"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Bees fly back to the hive.", "zh": "蜜蜂飞回蜂巢。", "g": 1, "cz": [["蜜蜂", 0], ["飞回", 1], ["蜂巢", 5]]},
+   {"t": "The old tree holds a big golden hive.", "zh": "那棵老树上有一个金黄色的大蜂巢。", "g": 2, "cz": [["那棵老树上", 1], ["有一个", 4], ["金黄色的", 6], ["大蜂巢", 7]]},
+   {"t": "The beekeeper moves the wooden hive to a field full of flowers every May.", "zh": "每年五月，养蜂人都把木蜂巢搬到开满花的田里。", "g": 3, "cz": [["每年五月", 12], ["养蜂人", 1], ["都把", 3], ["木蜂巢", 5], ["搬到开满花的田里", 6]]}
+  ]
+ },
+ {
+  "word": "holy",
+  "zh": "神圣的",
+  "syllables": ["ho", "ly"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The old temple is holy.", "zh": "这座古庙很神圣。", "g": 1, "cz": [["这座古庙", 1], ["很", 3], ["神圣", 4]]},
+   {"t": "People sing quiet songs inside the holy church.", "zh": "人们在神圣的教堂里唱安静的圣歌。", "g": 2, "cz": [["人们", 0], ["在", 4], ["神圣的", 6], ["教堂里唱安静的圣歌", 3]]},
+   {"t": "Every Sunday morning, families walk to the holy temple to pray together and sing.", "zh": "每个星期天早上，一家人都走到神圣的庙里一起祈祷和唱歌。", "g": 3, "cz": [["每个星期天早上", 0], ["一家人", 3], ["都走到", 4], ["神圣的", 7], ["庙里一起祈祷和唱歌", 8]]}
+  ]
+ },
+ {
+  "word": "homeland",
+  "zh": "祖国",
+  "syllables": ["home", "land"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We love our beautiful homeland.", "zh": "我们热爱美丽的祖国。", "g": 1, "cz": [["我们", 0], ["热爱", 1], ["美丽的", 3], ["祖国", 4]]},
+   {"t": "The old man misses his homeland after many years.", "zh": "许多年后，老人想念他的祖国。", "g": 2, "cz": [["许多年后", 6], ["老人", 1], ["想念他的", 4], ["祖国", 5]]},
+   {"t": "The famous singer wrote a gentle song about her homeland and its green mountains.", "zh": "这位著名的歌手写了一首关于她的祖国和青山的温柔歌曲。", "g": 3, "cz": [["这位著名的歌手", 1], ["写了一首", 3], ["关于她的", 8], ["祖国", 9], ["和青山的温柔歌曲", 10]]}
+  ]
+ }
+]

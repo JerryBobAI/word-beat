@@ -1,0 +1,2068 @@
+[
+ {
+  "word": "carve",
+  "zh": "雕刻",
+  "syllables": [
+   "carve"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please carve my name here.",
+    "zh": "请在这里刻上我的名字。",
+    "g": 1,
+    "cz": [
+     [
+      "请在这里",
+      0
+     ],
+     [
+      "刻上",
+      1
+     ],
+     [
+      "我的名字",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa likes to carve little birds from wood.",
+    "zh": "爷爷喜欢用木头刻小鸟。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "用木头",
+      6
+     ],
+     [
+      "刻小鸟",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My uncle can carve a cute dog out of an apple in ten minutes.",
+    "zh": "我叔叔能在十分钟内把苹果刻成一只可爱的狗。",
+    "g": 3,
+    "cz": [
+     [
+      "我叔叔",
+      1
+     ],
+     [
+      "十分钟",
+      12
+     ],
+     [
+      "把苹果",
+      10
+     ],
+     [
+      "刻成",
+      3
+     ],
+     [
+      "可爱的狗",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cast",
+  "zh": "投掷",
+  "syllables": [
+   "cast"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Cast the line into the water.",
+    "zh": "把鱼线抛进水里。",
+    "g": 1,
+    "cz": [
+     [
+      "把鱼线",
+      2
+     ],
+     [
+      "抛进",
+      0
+     ],
+     [
+      "水里",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Ben can cast a fishing line very far now.",
+    "zh": "本现在能把鱼线抛得很远了。",
+    "g": 2,
+    "cz": [
+     [
+      "本",
+      0
+     ],
+     [
+      "现在",
+      8
+     ],
+     [
+      "鱼线",
+      5
+     ],
+     [
+      "抛得",
+      2
+     ],
+     [
+      "很远",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The fisherman taught me how to cast the net into the sea at sunrise.",
+    "zh": "渔民教我如何在日出时把网撒进大海。",
+    "g": 3,
+    "cz": [
+     [
+      "渔民",
+      1
+     ],
+     [
+      "教我",
+      2
+     ],
+     [
+      "日出时",
+      13
+     ],
+     [
+      "撒",
+      6
+     ],
+     [
+      "大海",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "castle",
+  "zh": "城堡",
+  "syllables": [
+   "cas",
+   "tle"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old castle looks great.",
+    "zh": "这座古老的城堡看起来很棒。",
+    "g": 1,
+    "cz": [
+     [
+      "这座",
+      0
+     ],
+     [
+      "古老的",
+      1
+     ],
+     [
+      "城堡",
+      2
+     ],
+     [
+      "看起来",
+      3
+     ],
+     [
+      "很棒",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We visited a famous castle near the mountains.",
+    "zh": "我们参观了一座山附近的著名城堡。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "参观了",
+      1
+     ],
+     [
+      "山",
+      7
+     ],
+     [
+      "著名城堡",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The king lived in a tall stone castle with a hundred rooms long ago.",
+    "zh": "很久以前，国王住在一座有一百个房间的高大石头城堡里。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      13
+     ],
+     [
+      "国王",
+      1
+     ],
+     [
+      "住在",
+      2
+     ],
+     [
+      "一百个房间",
+      10
+     ],
+     [
+      "高大石头城堡",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "catalogue",
+  "zh": "目录",
+  "syllables": [
+   "cat",
+   "a",
+   "logue"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Here is the toy catalogue.",
+    "zh": "这是玩具目录。",
+    "g": 1,
+    "cz": [
+     [
+      "这是",
+      1
+     ],
+     [
+      "玩具目录",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mum found a nice lamp in this catalogue.",
+    "zh": "妈妈在这本目录里发现了一盏漂亮的灯。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "这本目录",
+      7
+     ],
+     [
+      "发现了",
+      1
+     ],
+     [
+      "一盏漂亮的灯",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad ordered two storybooks and a map from the school book catalogue last week.",
+    "zh": "上周，爸爸从学校的图书目录订了两本故事书和一张地图。",
+    "g": 3,
+    "cz": [
+     [
+      "上周",
+      13
+     ],
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "学校",
+      9
+     ],
+     [
+      "图书目录",
+      11
+     ],
+     [
+      "订了",
+      1
+     ],
+     [
+      "两本故事书",
+      3
+     ],
+     [
+      "一张地图",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "catastrophe",
+  "zh": "大灾难",
+  "syllables": [
+   "ca",
+   "tas",
+   "tro",
+   "phe"
+  ],
+  "tones": [
+   4,
+   5,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The flood was a catastrophe.",
+    "zh": "那场洪水是一场大灾难。",
+    "g": 1,
+    "cz": [
+     [
+      "那场洪水",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "一场大灾难",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Losing our map in the forest was a catastrophe.",
+    "zh": "在森林里丢了地图真是一场灾难。",
+    "g": 2,
+    "cz": [
+     [
+      "在森林里",
+      5
+     ],
+     [
+      "丢了",
+      0
+     ],
+     [
+      "地图",
+      2
+     ],
+     [
+      "真是一场灾难",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "A big storm hit the town and the flood became a catastrophe for everyone.",
+    "zh": "一场大风暴袭击了小镇，洪水对每个人来说成了一场灾难。",
+    "g": 3,
+    "cz": [
+     [
+      "一场大风暴",
+      2
+     ],
+     [
+      "袭击了",
+      3
+     ],
+     [
+      "小镇",
+      5
+     ],
+     [
+      "洪水",
+      8
+     ],
+     [
+      "对每个人来说",
+      13
+     ],
+     [
+      "成了",
+      9
+     ],
+     [
+      "一场灾难",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "category",
+  "zh": "种类",
+  "syllables": [
+   "cat",
+   "e",
+   "go",
+   "ry"
+  ],
+  "tones": [
+   1,
+   5,
+   3,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Books are one category.",
+    "zh": "书是其中一种类别。",
+    "g": 1,
+    "cz": [
+     [
+      "书",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "一种类别",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Which category does this animal belong to?",
+    "zh": "这种动物属于哪一类？",
+    "g": 2,
+    "cz": [
+     [
+      "这种动物",
+      4
+     ],
+     [
+      "属于",
+      5
+     ],
+     [
+      "哪一类",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The library puts each new book into a category so children can find it.",
+    "zh": "图书馆把每本新书归入一个类别，这样孩子们就能找到它。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "把每本新书",
+      5
+     ],
+     [
+      "归入",
+      2
+     ],
+     [
+      "一个类别",
+      8
+     ],
+     [
+      "这样孩子们",
+      10
+     ],
+     [
+      "就能找到它",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cater",
+  "zh": "提供餐饮",
+  "syllables": [
+   "ca",
+   "ter"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "That company can cater parties.",
+    "zh": "那家公司能为派对供餐。",
+    "g": 1,
+    "cz": [
+     [
+      "那家公司",
+      1
+     ],
+     [
+      "派对",
+      4
+     ],
+     [
+      "供餐",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The hotel will cater my birthday party next Saturday.",
+    "zh": "下周六这家酒店将为我的生日派对供餐。",
+    "g": 2,
+    "cz": [
+     [
+      "下周六",
+      8
+     ],
+     [
+      "酒店",
+      1
+     ],
+     [
+      "为我的生日派对",
+      6
+     ],
+     [
+      "供餐",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A restaurant near our school will cater food for sports day next Friday afternoon.",
+    "zh": "下周五下午，我们学校附近的一家餐馆将为运动会供餐。",
+    "g": 3,
+    "cz": [
+     [
+      "下周五下午",
+      13
+     ],
+     [
+      "我们学校",
+      4
+     ],
+     [
+      "餐馆",
+      1
+     ],
+     [
+      "将为运动会",
+      9
+     ],
+     [
+      "供餐",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cathedral",
+  "zh": "大教堂",
+  "syllables": [
+   "ca",
+   "the",
+   "dral"
+  ],
+  "tones": [
+   3,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cathedral is very tall.",
+    "zh": "这座大教堂非常高。",
+    "g": 1,
+    "cz": [
+     [
+      "大教堂",
+      1
+     ],
+     [
+      "非常高",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We took photos in front of the old cathedral.",
+    "zh": "我们在古老的大教堂前拍了照片。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "古老的大教堂前",
+      8
+     ],
+     [
+      "拍了照片",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The big cathedral in the city center has beautiful windows and a tall tower.",
+    "zh": "市中心的大教堂有漂亮的窗户和一座高塔。",
+    "g": 3,
+    "cz": [
+     [
+      "市中心",
+      5
+     ],
+     [
+      "大教堂",
+      2
+     ],
+     [
+      "有",
+      7
+     ],
+     [
+      "漂亮的窗户",
+      9
+     ],
+     [
+      "一座高塔",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "catholic",
+  "zh": "天主教的",
+  "syllables": [
+   "cath",
+   "o",
+   "lic"
+  ],
+  "tones": [
+   1,
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is a Catholic church.",
+    "zh": "这是一座天主教堂。",
+    "g": 1,
+    "cz": [
+     [
+      "这是一座",
+      2
+     ],
+     [
+      "天主教堂",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My friend goes to a Catholic school nearby.",
+    "zh": "我的朋友在天主教学校上学，就在附近。",
+    "g": 2,
+    "cz": [
+     [
+      "我的朋友",
+      1
+     ],
+     [
+      "天主教",
+      5
+     ],
+     [
+      "学校",
+      6
+     ],
+     [
+      "上学",
+      2
+     ],
+     [
+      "就在附近",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The old Catholic church on Green Street opens its doors every Sunday morning.",
+    "zh": "绿街上那座古老的天主教堂每周日早上都开门。",
+    "g": 3,
+    "cz": [
+     [
+      "绿街上",
+      5
+     ],
+     [
+      "古老的天主教堂",
+      2
+     ],
+     [
+      "每周日早上",
+      11
+     ],
+     [
+      "开门",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cattle",
+  "zh": "牛",
+  "syllables": [
+   "cat",
+   "tle"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The farmer feeds his cattle.",
+    "zh": "农民喂养他的牛。",
+    "g": 1,
+    "cz": [
+     [
+      "农民",
+      1
+     ],
+     [
+      "喂养",
+      2
+     ],
+     [
+      "他的牛",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A hundred cattle walked across the quiet road.",
+    "zh": "一百头牛走过安静的路。",
+    "g": 2,
+    "cz": [
+     [
+      "一百头牛",
+      2
+     ],
+     [
+      "走过",
+      3
+     ],
+     [
+      "安静的路",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Every morning the farmer leads his cattle to the green field behind the river.",
+    "zh": "每天早上，农民都把牛带到河后面的绿草地上。",
+    "g": 3,
+    "cz": [
+     [
+      "每天早上",
+      0
+     ],
+     [
+      "农民",
+      3
+     ],
+     [
+      "把牛",
+      6
+     ],
+     [
+      "带到",
+      7
+     ],
+     [
+      "河后面",
+      13
+     ],
+     [
+      "绿草地上",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "caution",
+  "zh": "小心",
+  "syllables": [
+   "cau",
+   "tion"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Use caution near the fire.",
+    "zh": "靠近火时要小心。",
+    "g": 1,
+    "cz": [
+     [
+      "靠近火时",
+      4
+     ],
+     [
+      "小心",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "You should cross that old bridge with caution.",
+    "zh": "过那座旧桥时你应该小心。",
+    "g": 2,
+    "cz": [
+     [
+      "过",
+      2
+     ],
+     [
+      "那座旧桥",
+      5
+     ],
+     [
+      "时你应该",
+      1
+     ],
+     [
+      "小心",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked us to walk with caution on the wet and slippery floor.",
+    "zh": "老师要求我们在又湿又滑的地板上小心行走。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "要求我们",
+      2
+     ],
+     [
+      "在又湿又滑的",
+      10
+     ],
+     [
+      "地板上小心",
+      7
+     ],
+     [
+      "行走",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cautious",
+  "zh": "小心的",
+  "syllables": [
+   "cau",
+   "tious"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Be cautious near deep water.",
+    "zh": "在深水附近要小心。",
+    "g": 1,
+    "cz": [
+     [
+      "在深水附近",
+      4
+     ],
+     [
+      "要小心",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "My cat is cautious around loud noises.",
+    "zh": "我的猫在吵闹声周围很小心。",
+    "g": 2,
+    "cz": [
+     [
+      "我的猫",
+      1
+     ],
+     [
+      "在吵闹声周围",
+      6
+     ],
+     [
+      "很小心",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma is always cautious when she crosses the busy street by the market.",
+    "zh": "奶奶在市场旁过繁忙的街道时总是很小心。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "在市场旁过",
+      6
+     ],
+     [
+      "繁忙的街道时",
+      9
+     ],
+     [
+      "总是",
+      2
+     ],
+     [
+      "很小心",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "celebration",
+  "zh": "庆祝",
+  "syllables": [
+   "cel",
+   "e",
+   "bra",
+   "tion"
+  ],
+  "tones": [
+   2,
+   5,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "What a happy celebration!",
+    "zh": "多么快乐的庆祝啊！",
+    "g": 1,
+    "cz": [
+     [
+      "多么快乐的",
+      2
+     ],
+     [
+      "庆祝",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The whole school had a big celebration yesterday.",
+    "zh": "昨天全校举行了盛大的庆祝。",
+    "g": 2,
+    "cz": [
+     [
+      "昨天",
+      7
+     ],
+     [
+      "全校",
+      2
+     ],
+     [
+      "举行了",
+      3
+     ],
+     [
+      "盛大的庆祝",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our town holds a big celebration with music and games on May Day.",
+    "zh": "五月节那天，我们镇举办有音乐和游戏的盛大庆祝。",
+    "g": 3,
+    "cz": [
+     [
+      "五月节那天",
+      12
+     ],
+     [
+      "我们镇",
+      1
+     ],
+     [
+      "举办",
+      2
+     ],
+     [
+      "有音乐和游戏的",
+      7
+     ],
+     [
+      "盛大庆祝",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cell",
+  "zh": "细胞",
+  "syllables": [
+   "cell"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our body has many cells.",
+    "zh": "我们的身体有许多细胞。",
+    "g": 1,
+    "cz": [
+     [
+      "我们的身体",
+      1
+     ],
+     [
+      "有许多",
+      2
+     ],
+     [
+      "细胞",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every living thing is made of tiny cells.",
+    "zh": "每个生物都由微小的细胞组成。",
+    "g": 2,
+    "cz": [
+     [
+      "每个生物",
+      2
+     ],
+     [
+      "都由",
+      3
+     ],
+     [
+      "微小的",
+      6
+     ],
+     [
+      "细胞",
+      7
+     ],
+     [
+      "组成",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Under the microscope we saw one small cell live and grow all by itself.",
+    "zh": "在显微镜下，我们看到一个小小的细胞能自己活着长大。",
+    "g": 3,
+    "cz": [
+     [
+      "在显微镜下",
+      2
+     ],
+     [
+      "我们看到",
+      3
+     ],
+     [
+      "一个小小的",
+      5
+     ],
+     [
+      "细胞",
+      7
+     ],
+     [
+      "能自己",
+      13
+     ],
+     [
+      "活着长大",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cellar",
+  "zh": "地窖",
+  "syllables": [
+   "cel",
+   "lar"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandpa keeps apples in the cellar.",
+    "zh": "爷爷把苹果放在地窖里。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "把苹果",
+      2
+     ],
+     [
+      "放在",
+      1
+     ],
+     [
+      "地窖里",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The cellar under our house stays cool in summer.",
+    "zh": "我们房子下面的地窖夏天很凉快。",
+    "g": 2,
+    "cz": [
+     [
+      "我们房子",
+      4
+     ],
+     [
+      "下面的地窖",
+      1
+     ],
+     [
+      "夏天",
+      8
+     ],
+     [
+      "很凉快",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "When the storm came, our family hid in the dark cellar under the kitchen.",
+    "zh": "暴风雨来的时候，我们全家躲进了厨房下面的黑地窖。",
+    "g": 3,
+    "cz": [
+     [
+      "暴风雨来的时候",
+      2
+     ],
+     [
+      "我们全家",
+      5
+     ],
+     [
+      "躲进了",
+      6
+     ],
+     [
+      "厨房",
+      13
+     ],
+     [
+      "下面的黑地窖",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "centigrade",
+  "zh": "摄氏的",
+  "syllables": [
+   "cen",
+   "ti",
+   "grade"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Water freezes at zero degrees centigrade.",
+    "zh": "水在零摄氏度结冰。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "在零",
+      3
+     ],
+     [
+      "摄氏度结冰",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Today it is thirty degrees centigrade in Beijing.",
+    "zh": "今天北京是三十摄氏度。",
+    "g": 2,
+    "cz": [
+     [
+      "今天",
+      0
+     ],
+     [
+      "北京",
+      7
+     ],
+     [
+      "是三十",
+      2
+     ],
+     [
+      "摄氏度",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In summer the water in this lake can reach twenty-eight degrees centigrade.",
+    "zh": "夏天这个湖里的水温能达到二十八摄氏度。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天",
+      1
+     ],
+     [
+      "这个湖里的水温",
+      3
+     ],
+     [
+      "能达到",
+      8
+     ],
+     [
+      "二十八",
+      9
+     ],
+     [
+      "摄氏度",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "centimetre",
+  "zh": "厘米",
+  "syllables": [
+   "cen",
+   "ti",
+   "me",
+   "tre"
+  ],
+  "tones": [
+   1,
+   5,
+   3,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My pencil is ten centimetres long.",
+    "zh": "我的铅笔有十厘米长。",
+    "g": 1,
+    "cz": [
+     [
+      "我的铅笔",
+      1
+     ],
+     [
+      "有十",
+      3
+     ],
+     [
+      "厘米",
+      4
+     ],
+     [
+      "长",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The little fish is only three centimetres long.",
+    "zh": "这条小鱼只有三厘米长。",
+    "g": 2,
+    "cz": [
+     [
+      "这条小鱼",
+      2
+     ],
+     [
+      "只有",
+      3
+     ],
+     [
+      "三",
+      5
+     ],
+     [
+      "厘米",
+      6
+     ],
+     [
+      "长",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The plant grew five centimetres taller in the warm sun this week.",
+    "zh": "这周在温暖的阳光下，这棵植物长高了五厘米。",
+    "g": 3,
+    "cz": [
+     [
+      "这周在温暖的阳光下",
+      11
+     ],
+     [
+      "这棵植物",
+      1
+     ],
+     [
+      "长高了",
+      2
+     ],
+     [
+      "五",
+      3
+     ],
+     [
+      "厘米",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "central",
+  "zh": "中心的",
+  "syllables": [
+   "cen",
+   "tral"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We live near the central park.",
+    "zh": "我们住在中心公园附近。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "住在",
+      1
+     ],
+     [
+      "中心公园",
+      4
+     ],
+     [
+      "附近",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The library is in the central part of town.",
+    "zh": "图书馆在城镇的中心地带。",
+    "g": 2,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "在城镇的",
+      8
+     ],
+     [
+      "中心地带",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The new train station in the central square will open to everyone next spring.",
+    "zh": "中心广场的新火车站将于明年春天向所有人开放。",
+    "g": 3,
+    "cz": [
+     [
+      "中心广场",
+      6
+     ],
+     [
+      "的新火车站",
+      3
+     ],
+     [
+      "将于明年春天",
+      13
+     ],
+     [
+      "向所有人",
+      11
+     ],
+     [
+      "开放",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "certificate",
+  "zh": "证书",
+  "syllables": [
+   "cer",
+   "tif",
+   "i",
+   "cate"
+  ],
+  "tones": [
+   4,
+   1,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She won a swimming certificate.",
+    "zh": "她赢得了游泳证书。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "赢得了",
+      1
+     ],
+     [
+      "游泳证书",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Tom got a certificate for reading twenty books.",
+    "zh": "汤姆因读了二十本书获得一张证书。",
+    "g": 2,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "因读了",
+      5
+     ],
+     [
+      "二十本书",
+      6
+     ],
+     [
+      "获得一张证书",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "At the end of the course every student receives a certificate from our teacher.",
+    "zh": "课程结束时，每个学生都会收到老师颁发的一张证书。",
+    "g": 3,
+    "cz": [
+     [
+      "课程结束时",
+      5
+     ],
+     [
+      "每个学生",
+      7
+     ],
+     [
+      "都会收到",
+      8
+     ],
+     [
+      "老师颁发的一张证书",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "chairwoman",
+  "zh": "女主席",
+  "syllables": [
+   "chair",
+   "wom",
+   "an"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The chairwoman opened the meeting.",
+    "zh": "女主席宣布会议开始。",
+    "g": 1,
+    "cz": [
+     [
+      "女主席",
+      1
+     ],
+     [
+      "宣布",
+      2
+     ],
+     [
+      "会议开始",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our chairwoman speaks first at every school meeting.",
+    "zh": "每次学校会议我们的女主席都第一个发言。",
+    "g": 2,
+    "cz": [
+     [
+      "每次学校会议",
+      7
+     ],
+     [
+      "我们的女主席",
+      1
+     ],
+     [
+      "都第一个发言",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The kind chairwoman thanked every helper by name at the meeting last Friday afternoon.",
+    "zh": "上周五下午，那位和气的女主席在会议上逐一感谢了每位帮助者。",
+    "g": 3,
+    "cz": [
+     [
+      "上周五下午",
+      13
+     ],
+     [
+      "那位和气的女主席",
+      2
+     ],
+     [
+      "在会议上",
+      10
+     ],
+     [
+      "逐一",
+      3
+     ],
+     [
+      "感谢了",
+      3
+     ],
+     [
+      "每位帮助者",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "challenging",
+  "zh": "有挑战性的",
+  "syllables": [
+   "chal",
+   "len",
+   "ging"
+  ],
+  "tones": [
+   1,
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This math problem is challenging.",
+    "zh": "这道数学题很有挑战性。",
+    "g": 1,
+    "cz": [
+     [
+      "这道数学题",
+      2
+     ],
+     [
+      "很有挑战性",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Climbing the tall mountain was challenging but fun.",
+    "zh": "爬那座高山很有挑战性但很有趣。",
+    "g": 2,
+    "cz": [
+     [
+      "爬那座高山",
+      3
+     ],
+     [
+      "很有挑战性",
+      5
+     ],
+     [
+      "但很有趣",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My teacher says learning a new language is challenging but it opens many doors.",
+    "zh": "老师说学一门新语言很有挑战性，但它为我们打开许多门。",
+    "g": 3,
+    "cz": [
+     [
+      "老师说",
+      1
+     ],
+     [
+      "学一门新语言",
+      6
+     ],
+     [
+      "很有挑战性",
+      8
+     ],
+     [
+      "但它为我们",
+      10
+     ],
+     [
+      "打开",
+      11
+     ],
+     [
+      "许多门",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "champion",
+  "zh": "冠军",
+  "syllables": [
+   "cham",
+   "pi",
+   "on"
+  ],
+  "tones": [
+   1,
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My sister is the champion.",
+    "zh": "我姐姐是冠军。",
+    "g": 1,
+    "cz": [
+     [
+      "我姐姐",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "冠军",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young champion runs faster than everyone.",
+    "zh": "这位年轻冠军跑得比所有人都快。",
+    "g": 2,
+    "cz": [
+     [
+      "这位年轻冠军",
+      2
+     ],
+     [
+      "跑得",
+      3
+     ],
+     [
+      "比所有人都快",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "After months of hard practice, my brother finally became the table tennis champion here.",
+    "zh": "经过几个月的刻苦练习，我哥哥终于成了这里的乒乓球冠军。",
+    "g": 3,
+    "cz": [
+     [
+      "经过几个月的",
+      1
+     ],
+     [
+      "刻苦练习",
+      4
+     ],
+     [
+      "我哥哥",
+      6
+     ],
+     [
+      "终于成了",
+      7
+     ],
+     [
+      "这里的",
+      13
+     ],
+     [
+      "乒乓球冠军",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "changeable",
+  "zh": "易变的",
+  "syllables": [
+   "change",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Spring weather is very changeable.",
+    "zh": "春天的天气很多变。",
+    "g": 1,
+    "cz": [
+     [
+      "春天的天气",
+      1
+     ],
+     [
+      "很多变",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Take an umbrella because the weather is changeable today.",
+    "zh": "带上伞，因为今天天气多变。",
+    "g": 2,
+    "cz": [
+     [
+      "带上伞",
+      2
+     ],
+     [
+      "因为今天",
+      8
+     ],
+     [
+      "天气",
+      5
+     ],
+     [
+      "多变",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The weather report says the changeable wind will bring rain and sunshine tomorrow.",
+    "zh": "天气预报说明天多变的风会带来雨和阳光。",
+    "g": 3,
+    "cz": [
+     [
+      "天气预报",
+      2
+     ],
+     [
+      "说明天",
+      12
+     ],
+     [
+      "多变的",
+      5
+     ],
+     [
+      "风",
+      6
+     ],
+     [
+      "会带来",
+      8
+     ],
+     [
+      "雨和阳光",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "chaos",
+  "zh": "混乱",
+  "syllables": [
+   "cha",
+   "os"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The room was in chaos.",
+    "zh": "房间一片混乱。",
+    "g": 1,
+    "cz": [
+     [
+      "房间",
+      1
+     ],
+     [
+      "一片混乱",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The sudden fire caused chaos in the busy market.",
+    "zh": "突然的火灾在繁忙的市场引起了混乱。",
+    "g": 2,
+    "cz": [
+     [
+      "火灾",
+      2
+     ],
+     [
+      "在繁忙的市场",
+      8
+     ],
+     [
+      "引起了",
+      3
+     ],
+     [
+      "混乱",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "When the lights went out, there was chaos in the big supermarket.",
+    "zh": "灯灭的时候，大超市里一片混乱。",
+    "g": 3,
+    "cz": [
+     [
+      "灯灭的时候",
+      2
+     ],
+     [
+      "大超市里",
+      11
+     ],
+     [
+      "一片混乱",
+      7
+     ]
+    ]
+   }
+  ]
+ }
+]

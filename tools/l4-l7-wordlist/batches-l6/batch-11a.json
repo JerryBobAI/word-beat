@@ -1,0 +1,1841 @@
+[
+ {
+  "word": "habitual",
+  "zh": "习惯性的",
+  "syllables": [
+   "ha",
+   "bit",
+   "u",
+   "al"
+  ],
+  "tones": [
+   2,
+   1,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He is a habitual reader.",
+    "zh": "他是个习惯性读书的人。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "习惯性",
+      3
+     ],
+     [
+      "读书的人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Habitual exercise keeps my grandmother strong and happy.",
+    "zh": "习惯性的锻炼让我的奶奶强壮又快乐。",
+    "g": 2,
+    "cz": [
+     [
+      "习惯性的锻炼",
+      0
+     ],
+     [
+      "奶奶",
+      4
+     ],
+     [
+      "强壮",
+      5
+     ],
+     [
+      "快乐",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My uncle is a habitual runner who gets up before the sun rises.",
+    "zh": "我叔叔是个习惯性晨跑的人，他总是太阳升起前就起床。",
+    "g": 3,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "习惯性",
+      4
+     ],
+     [
+      "晨跑",
+      5
+     ],
+     [
+      "起床",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "halt",
+  "zh": "停止",
+  "syllables": [
+   "halt"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The train halted at the station.",
+    "zh": "火车在车站停了下来。",
+    "g": 1,
+    "cz": [
+     [
+      "火车",
+      1
+     ],
+     [
+      "车站",
+      5
+     ],
+     [
+      "停",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The rain halted our football game for an hour.",
+    "zh": "一场雨让我们的足球赛停了一个小时。",
+    "g": 2,
+    "cz": [
+     [
+      "雨",
+      1
+     ],
+     [
+      "足球赛",
+      5
+     ],
+     [
+      "停",
+      2
+     ],
+     [
+      "一个小时",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The old bus halted at every stop so grandma could get off safely.",
+    "zh": "那辆旧公交车每一站都停，好让奶奶安全下车。",
+    "g": 3,
+    "cz": [
+     [
+      "旧公交车",
+      2
+     ],
+     [
+      "每一站",
+      5
+     ],
+     [
+      "停",
+      3
+     ],
+     [
+      "奶奶",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "harden",
+  "zh": "变硬",
+  "syllables": [
+   "har",
+   "den"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The glue hardens very fast.",
+    "zh": "胶水很快变硬。",
+    "g": 1,
+    "cz": [
+     [
+      "胶水",
+      1
+     ],
+     [
+      "很快",
+      3
+     ],
+     [
+      "变硬",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Chocolate hardens quickly in the cold fridge.",
+    "zh": "巧克力在冰凉的冰箱里很快变硬。",
+    "g": 2,
+    "cz": [
+     [
+      "巧克力",
+      0
+     ],
+     [
+      "冰箱",
+      6
+     ],
+     [
+      "变硬",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Wet clay hardens in the sun and becomes a hard little bowl by evening.",
+    "zh": "湿黏土在太阳下变硬，到傍晚就成了一个小硬碗。",
+    "g": 3,
+    "cz": [
+     [
+      "黏土",
+      1
+     ],
+     [
+      "太阳",
+      5
+     ],
+     [
+      "变硬",
+      2
+     ],
+     [
+      "傍晚",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hardware",
+  "zh": "硬件",
+  "syllables": [
+   "hard",
+   "ware"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our new computer has fast hardware.",
+    "zh": "我们的新电脑有很快的硬件。",
+    "g": 1,
+    "cz": [
+     [
+      "电脑",
+      2
+     ],
+     [
+      "硬件",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The game needs strong hardware to run well.",
+    "zh": "这个游戏需要强大的硬件才能流畅运行。",
+    "g": 2,
+    "cz": [
+     [
+      "游戏",
+      1
+     ],
+     [
+      "硬件",
+      4
+     ],
+     [
+      "运行",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa says the hardware inside his old computer is too slow for new games.",
+    "zh": "爷爷说他那台旧电脑里的硬件跑新游戏太慢了。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "旧电脑",
+      7
+     ],
+     [
+      "硬件",
+      3
+     ],
+     [
+      "游戏",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hare",
+  "zh": "野兔",
+  "syllables": [
+   "hare"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The hare runs very fast.",
+    "zh": "野兔跑得非常快。",
+    "g": 1,
+    "cz": [
+     [
+      "野兔",
+      1
+     ],
+     [
+      "跑",
+      2
+     ],
+     [
+      "快",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A brown hare hid quietly behind the tall grass.",
+    "zh": "一只棕色的野兔静静地躲在高高的草丛后面。",
+    "g": 2,
+    "cz": [
+     [
+      "棕色",
+      1
+     ],
+     [
+      "野兔",
+      2
+     ],
+     [
+      "躲",
+      3
+     ],
+     [
+      "草丛",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the proud hare laughed at the turtle and lost the race.",
+    "zh": "故事里，骄傲的野兔嘲笑乌龟，结果输了比赛。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "骄傲的野兔",
+      5
+     ],
+     [
+      "乌龟",
+      9
+     ],
+     [
+      "比赛",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "harness",
+  "zh": "背带；马具",
+  "syllables": [
+   "har",
+   "ness"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The climber wears a safety harness.",
+    "zh": "攀岩者穿着安全背带。",
+    "g": 1,
+    "cz": [
+     [
+      "攀岩者",
+      1
+     ],
+     [
+      "安全背带",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad checks my harness before we climb up.",
+    "zh": "爸爸在我们爬高之前检查我的背带。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "爬",
+      6
+     ],
+     [
+      "背带",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The little horse wore a soft red harness with shiny bells around its neck.",
+    "zh": "小马戴着柔软的红色马具，脖子上有亮晶晶的铃铛。",
+    "g": 3,
+    "cz": [
+     [
+      "小马",
+      2
+     ],
+     [
+      "马具",
+      7
+     ],
+     [
+      "铃铛",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "harsh",
+  "zh": "严厉的；刺耳的",
+  "syllables": [
+   "harsh"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Mom is never harsh with me.",
+    "zh": "妈妈对我从不严厉。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "严厉",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Nobody likes the harsh words he said yesterday.",
+    "zh": "没有人喜欢他昨天说的刺耳的话。",
+    "g": 2,
+    "cz": [
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "昨天",
+      7
+     ],
+     [
+      "刺耳的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The coach sounds harsh when he shouts, but he wants every kid to win.",
+    "zh": "教练喊的时候听起来很严厉，但他想让每个孩子都赢。",
+    "g": 3,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "严厉",
+      3
+     ],
+     [
+      "孩子",
+      11
+     ],
+     [
+      "赢",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "haste",
+  "zh": "匆忙",
+  "syllables": [
+   "haste"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Don't pack your things with haste.",
+    "zh": "收拾东西别太匆忙。",
+    "g": 1,
+    "cz": [
+     [
+      "收拾",
+      1
+     ],
+     [
+      "匆忙",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In his haste, he forgot his lunch box.",
+    "zh": "匆忙之中，他忘记带饭盒了。",
+    "g": 2,
+    "cz": [
+     [
+      "匆忙",
+      2
+     ],
+     [
+      "忘记",
+      4
+     ],
+     [
+      "饭盒",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "She packed in great haste and left her water bottle at home.",
+    "zh": "她匆忙收拾行李，把水壶落在家里了。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "匆忙",
+      4
+     ],
+     [
+      "水壶",
+      8
+     ],
+     [
+      "家里",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hasten",
+  "zh": "加快",
+  "syllables": [
+   "has",
+   "ten"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The bell hastened our steps.",
+    "zh": "铃声加快了我们的脚步。",
+    "g": 1,
+    "cz": [
+     [
+      "铃声",
+      1
+     ],
+     [
+      "加快",
+      2
+     ],
+     [
+      "脚步",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Warm sun hastens the little seeds in spring.",
+    "zh": "春天里，温暖的阳光加快种子的生长。",
+    "g": 2,
+    "cz": [
+     [
+      "阳光",
+      1
+     ],
+     [
+      "加快",
+      2
+     ],
+     [
+      "种子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The loud alarm hastened everyone out of the building in just two minutes.",
+    "zh": "警报声让大家更快跑出大楼，只用了两分钟。",
+    "g": 3,
+    "cz": [
+     [
+      "警报声",
+      2
+     ],
+     [
+      "更快",
+      3
+     ],
+     [
+      "大楼",
+      8
+     ],
+     [
+      "两分钟",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hasty",
+  "zh": "匆忙的",
+  "syllables": [
+   "hast",
+   "y"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He made a hasty choice.",
+    "zh": "他做了个匆忙的决定。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "匆忙的",
+      3
+     ],
+     [
+      "决定",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Eating in a hasty way is bad for you.",
+    "zh": "吃得太匆忙对你不好。",
+    "g": 2,
+    "cz": [
+     [
+      "吃",
+      0
+     ],
+     [
+      "匆忙",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The hasty squirrel grabbed the wrong nut and had to climb back again.",
+    "zh": "匆忙的松鼠抓错了坚果，只好再爬回去一次。",
+    "g": 3,
+    "cz": [
+     [
+      "匆忙的",
+      1
+     ],
+     [
+      "松鼠",
+      2
+     ],
+     [
+      "抓错",
+      3
+     ],
+     [
+      "坚果",
+      6
+     ],
+     [
+      "爬",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hateful",
+  "zh": "可恶的",
+  "syllables": [
+   "hate",
+   "ful"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Mean words are hateful.",
+    "zh": "恶言是可恶的。",
+    "g": 1,
+    "cz": [
+     [
+      "恶言",
+      1
+     ],
+     [
+      "可恶的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The hateful smoke made everyone cough in the room.",
+    "zh": "那股可恶的烟让屋里每个人都咳嗽了。",
+    "g": 2,
+    "cz": [
+     [
+      "可恶的",
+      1
+     ],
+     [
+      "烟",
+      2
+     ],
+     [
+      "咳嗽",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Nobody wants to play with Ben because his hateful words hurt friends.",
+    "zh": "没人想和本玩，因为他那些可恶的话伤了好朋友。",
+    "g": 3,
+    "cz": [
+     [
+      "本",
+      5
+     ],
+     [
+      "可恶的",
+      8
+     ],
+     [
+      "伤",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hatred",
+  "zh": "憎恨",
+  "syllables": [
+   "ha",
+   "tred"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Hatred hurts your own heart.",
+    "zh": "憎恨会伤害你自己的心。",
+    "g": 1,
+    "cz": [
+     [
+      "憎恨",
+      0
+     ],
+     [
+      "伤",
+      1
+     ],
+     [
+      "心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Fill your heart with love, not hatred.",
+    "zh": "用爱填满心，而不是憎恨。",
+    "g": 2,
+    "cz": [
+     [
+      "爱",
+      3
+     ],
+     [
+      "憎恨",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The two friends said sorry, let the hatred go, and played football together again.",
+    "zh": "两个朋友道了歉，放下了憎恨，又一起踢足球了。",
+    "g": 3,
+    "cz": [
+     [
+      "朋友",
+      2
+     ],
+     [
+      "憎恨",
+      7
+     ],
+     [
+      "足球",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hazard",
+  "zh": "危险",
+  "syllables": [
+   "haz",
+   "ard"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Wet floors are a hazard.",
+    "zh": "湿地板有危险。",
+    "g": 1,
+    "cz": [
+     [
+      "地板",
+      1
+     ],
+     [
+      "危险",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Broken glass on the road is a real hazard.",
+    "zh": "路上的碎玻璃真是个危险。",
+    "g": 2,
+    "cz": [
+     [
+      "碎玻璃",
+      1
+     ],
+     [
+      "危险",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The teacher showed us a poster about fire hazards at school.",
+    "zh": "老师给我们看了一张关于学校火灾隐患的海报。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "学校",
+      10
+     ],
+     [
+      "火灾隐患",
+      8
+     ],
+     [
+      "海报",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "heading",
+  "zh": "标题",
+  "syllables": [
+   "head",
+   "ing"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The heading is at the top.",
+    "zh": "标题在最上面。",
+    "g": 1,
+    "cz": [
+     [
+      "标题",
+      1
+     ],
+     [
+      "上面",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Read the heading first, then read the story.",
+    "zh": "先读标题，再读故事。",
+    "g": 2,
+    "cz": [
+     [
+      "标题",
+      2
+     ],
+     [
+      "故事",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Lily wrote a funny heading above her drawing, and everyone in class laughed happily.",
+    "zh": "莉莉在她的画上面写了个有趣的标题，全班都开心地笑了。",
+    "g": 3,
+    "cz": [
+     [
+      "莉莉",
+      0
+     ],
+     [
+      "标题",
+      4
+     ],
+     [
+      "全班",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "headquarters",
+  "zh": "总部",
+  "syllables": [
+   "head",
+   "quar",
+   "ters"
+  ],
+  "tones": [
+   2,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The headquarters is a big building.",
+    "zh": "总部是一栋大楼。",
+    "g": 1,
+    "cz": [
+     [
+      "总部",
+      1
+     ],
+     [
+      "大楼",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Uncle Li works at the headquarters near the river.",
+    "zh": "李叔叔在河边附近的总部上班。",
+    "g": 2,
+    "cz": [
+     [
+      "李叔叔",
+      0
+     ],
+     [
+      "河边",
+      7
+     ],
+     [
+      "总部",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Fire headquarters got the call and sent three trucks to the burning house.",
+    "zh": "消防总部接到电话，派了三辆卡车去着火的房子。",
+    "g": 3,
+    "cz": [
+     [
+      "消防",
+      0
+     ],
+     [
+      "总部",
+      1
+     ],
+     [
+      "电话",
+      4
+     ],
+     [
+      "卡车",
+      8
+     ],
+     [
+      "房子",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "heal",
+  "zh": "治愈；愈合",
+  "syllables": [
+   "heal"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The cut will heal soon.",
+    "zh": "伤口很快会愈合。",
+    "g": 1,
+    "cz": [
+     [
+      "伤口",
+      1
+     ],
+     [
+      "愈合",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A good sleep helps the body heal faster.",
+    "zh": "好的睡眠帮助身体更快愈合。",
+    "g": 2,
+    "cz": [
+     [
+      "睡眠",
+      2
+     ],
+     [
+      "身体",
+      5
+     ],
+     [
+      "愈合",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The kind nurse sang a soft song and the sick girl began to heal.",
+    "zh": "善良的护士唱了首轻柔的歌，生病的女孩开始愈合了。",
+    "g": 3,
+    "cz": [
+     [
+      "护士",
+      2
+     ],
+     [
+      "歌",
+      6
+     ],
+     [
+      "女孩",
+      10
+     ],
+     [
+      "愈合",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "heating",
+  "zh": "暖气",
+  "syllables": [
+   "heat",
+   "ing"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The heating keeps our room warm.",
+    "zh": "暖气让我们的房间很暖和。",
+    "g": 1,
+    "cz": [
+     [
+      "暖气",
+      1
+     ],
+     [
+      "房间",
+      4
+     ],
+     [
+      "暖和",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We turn the heating on when snow falls outside.",
+    "zh": "外面下雪时，我们就打开暖气。",
+    "g": 2,
+    "cz": [
+     [
+      "下雪",
+      6
+     ],
+     [
+      "暖气",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In the cold north, heating starts early so children study in warm classrooms.",
+    "zh": "在寒冷的北方，暖气开得早，孩子们在暖和的教室里学习。",
+    "g": 3,
+    "cz": [
+     [
+      "北方",
+      2
+     ],
+     [
+      "暖气",
+      4
+     ],
+     [
+      "孩子",
+      8
+     ],
+     [
+      "学习",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hedge",
+  "zh": "树篱",
+  "syllables": [
+   "hedge"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The rabbit hides under the hedge.",
+    "zh": "兔子藏在树篱下面。",
+    "g": 1,
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "树篱",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa cuts the green hedge every Sunday morning.",
+    "zh": "爷爷每周日早上修剪绿树篱。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "周日",
+      6
+     ],
+     [
+      "修剪",
+      1
+     ],
+     [
+      "树篱",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Little birds built a nest inside the thick hedge, safe from the hungry cat.",
+    "zh": "小鸟们把巢筑在厚厚的树篱里，躲开了饥饿的猫。",
+    "g": 3,
+    "cz": [
+     [
+      "小鸟",
+      1
+     ],
+     [
+      "巢",
+      4
+     ],
+     [
+      "树篱",
+      8
+     ],
+     [
+      "猫",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "heir",
+  "zh": "继承人",
+  "syllables": [
+   "heir"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The prince is the heir.",
+    "zh": "王子是继承人。",
+    "g": 1,
+    "cz": [
+     [
+      "王子",
+      1
+     ],
+     [
+      "继承人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the kind princess becomes the heir.",
+    "zh": "故事里，善良的公主成了继承人。",
+    "g": 2,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "公主",
+      5
+     ],
+     [
+      "继承人",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The old king died, and his young heir promised to care for every family.",
+    "zh": "老国王去世了，他年轻的继承人答应照顾每一个家庭。",
+    "g": 3,
+    "cz": [
+     [
+      "国王",
+      2
+     ],
+     [
+      "继承人",
+      7
+     ],
+     [
+      "家庭",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hell",
+  "zh": "地狱",
+  "syllables": [
+   "hell"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The storybook talks about hell.",
+    "zh": "这本故事书讲到地狱。",
+    "g": 1,
+    "cz": [
+     [
+      "故事书",
+      1
+     ],
+     [
+      "地狱",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the old tale, bad people go to hell.",
+    "zh": "在古老的故事里，坏人会下地狱。",
+    "g": 2,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "坏人",
+      4
+     ],
+     [
+      "地狱",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The dark hole in the story looked like hell, and nobody went near.",
+    "zh": "故事里那个黑洞看起来像地狱，没有人靠近。",
+    "g": 3,
+    "cz": [
+     [
+      "黑洞",
+      2
+     ],
+     [
+      "地狱",
+      8
+     ],
+     [
+      "靠近",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "helpless",
+  "zh": "无助的",
+  "syllables": [
+   "help",
+   "less"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The kitten looked small and helpless.",
+    "zh": "小猫看起来又小又无助。",
+    "g": 1,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "无助",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The boy felt helpless without his map.",
+    "zh": "没有地图，男孩感到很无助。",
+    "g": 2,
+    "cz": [
+     [
+      "地图",
+      6
+     ],
+     [
+      "男孩",
+      1
+     ],
+     [
+      "无助",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The baby bird sat on the grass, helpless, until a kind girl came.",
+    "zh": "小鸟宝宝坐在草地上，很无助，直到一位善良的女孩走来。",
+    "g": 3,
+    "cz": [
+     [
+      "小鸟宝宝",
+      2
+     ],
+     [
+      "无助",
+      7
+     ],
+     [
+      "女孩",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hence",
+  "zh": "因此",
+  "syllables": [
+   "hence"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "He studied hard, hence he passed.",
+    "zh": "他学习很努力，因此通过了。",
+    "g": 1,
+    "cz": [
+     [
+      "努力",
+      1
+     ],
+     [
+      "因此",
+      3
+     ],
+     [
+      "通过",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The road was wet, hence we walked slowly.",
+    "zh": "路面很湿，因此我们走得很慢。",
+    "g": 2,
+    "cz": [
+     [
+      "湿",
+      3
+     ],
+     [
+      "因此",
+      4
+     ],
+     [
+      "慢",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The store ran out of milk, hence Mom went to the big market.",
+    "zh": "商店的牛奶卖完了，因此妈妈去了大市场。",
+    "g": 3,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "牛奶",
+      4
+     ],
+     [
+      "因此",
+      6
+     ],
+     [
+      "妈妈",
+      7
+     ],
+     [
+      "市场",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "herd",
+  "zh": "兽群",
+  "syllables": [
+   "herd"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The herd moved across the field.",
+    "zh": "兽群穿过田野。",
+    "g": 1,
+    "cz": [
+     [
+      "兽群",
+      1
+     ],
+     [
+      "田野",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A herd of sheep walked slowly down the hill.",
+    "zh": "一大群绵羊慢慢走下山坡。",
+    "g": 2,
+    "cz": [
+     [
+      "一大群",
+      1
+     ],
+     [
+      "绵羊",
+      3
+     ],
+     [
+      "山坡",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The farmer watched his herd of cows cross the bridge before the rain.",
+    "zh": "下雨前，农夫看着他的牛群走过木桥。",
+    "g": 3,
+    "cz": [
+     [
+      "雨",
+      12
+     ],
+     [
+      "农夫",
+      1
+     ],
+     [
+      "牛群",
+      4
+     ],
+     [
+      "木桥",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "heroic",
+  "zh": "英勇的",
+  "syllables": [
+   "he",
+   "ro",
+   "ic"
+  ],
+  "tones": [
+   1,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The firefighter is heroic.",
+    "zh": "消防员很英勇。",
+    "g": 1,
+    "cz": [
+     [
+      "消防员",
+      1
+     ],
+     [
+      "英勇",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Everyone cheered for the heroic lifeguard at the pool.",
+    "zh": "大家都为泳池边英勇的救生员欢呼。",
+    "g": 2,
+    "cz": [
+     [
+      "泳池",
+      8
+     ],
+     [
+      "英勇的",
+      4
+     ],
+     [
+      "救生员",
+      5
+     ],
+     [
+      "欢呼",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The heroic boy jumped into the river and saved his little dog.",
+    "zh": "英勇的男孩跳进河里，救了他的小狗。",
+    "g": 3,
+    "cz": [
+     [
+      "英勇的",
+      1
+     ],
+     [
+      "男孩",
+      2
+     ],
+     [
+      "河",
+      6
+     ],
+     [
+      "救",
+      8
+     ],
+     [
+      "小狗",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hesitate",
+  "zh": "犹豫",
+  "syllables": [
+   "hes",
+   "i",
+   "tate"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't hesitate to ask for help.",
+    "zh": "别犹豫，尽管求助。",
+    "g": 1,
+    "cz": [
+     [
+      "犹豫",
+      1
+     ],
+     [
+      "求助",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "May hesitated a moment before answering the hard question.",
+    "zh": "梅犹豫了一下才回答那道难题。",
+    "g": 2,
+    "cz": [
+     [
+      "梅",
+      0
+     ],
+     [
+      "犹豫",
+      1
+     ],
+     [
+      "难题",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked who could try, and Leo did not hesitate at all.",
+    "zh": "老师问谁能来试试，利奥一点也没有犹豫。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "试试",
+      5
+     ],
+     [
+      "利奥",
+      7
+     ],
+     [
+      "犹豫",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]

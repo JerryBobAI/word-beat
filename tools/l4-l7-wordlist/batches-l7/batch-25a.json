@@ -1,0 +1,1895 @@
+[
+ {
+  "word": "proverb",
+  "zh": "谚语",
+  "syllables": [
+   "prov",
+   "erb"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "This proverb is easy.",
+    "zh": "这句谚语很简单。",
+    "g": 1,
+    "cz": [
+     [
+      "这句",
+      0
+     ],
+     [
+      "谚语",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "My grandma often teaches me an old proverb.",
+    "zh": "奶奶经常教我一句古老的谚语。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      1
+     ],
+     [
+      "古老的",
+      6
+     ],
+     [
+      "谚语",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The old proverb says that a friend in need is a friend indeed.",
+    "zh": "这句古老的谚语说，患难见真情。",
+    "g": 3,
+    "cz": [
+     [
+      "古老的",
+      1
+     ],
+     [
+      "谚语",
+      2
+     ],
+     [
+      "说",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "provocative",
+  "zh": "挑衅的",
+  "syllables": [
+   "pro",
+   "vo",
+   "ca",
+   "tive"
+  ],
+  "tones": [
+   3,
+   2,
+   1,
+   4
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "His question was provocative.",
+    "zh": "他的问题很挑衅。",
+    "g": 1,
+    "cz": [
+     [
+      "问题",
+      1
+     ],
+     [
+      "挑衅",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The provocative headline made many readers angry.",
+    "zh": "那个挑衅的标题让许多读者很生气。",
+    "g": 2,
+    "cz": [
+     [
+      "挑衅的",
+      1
+     ],
+     [
+      "读者",
+      5
+     ],
+     [
+      "生气",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "His provocative speech started a big argument between the two groups of students.",
+    "zh": "他挑衅的演讲在两组学生之间引发了一场激烈的争论。",
+    "g": 3,
+    "cz": [
+     [
+      "挑衅的",
+      1
+     ],
+     [
+      "演讲",
+      2
+     ],
+     [
+      "学生",
+      12
+     ],
+     [
+      "争论",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "provoke",
+  "zh": "激怒",
+  "syllables": [
+   "pro",
+   "voke"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Don't provoke the dog.",
+    "zh": "别去激怒那只狗。",
+    "g": 1,
+    "cz": [
+     [
+      "激怒",
+      1
+     ],
+     [
+      "狗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "His rude words provoked an angry reply from her.",
+    "zh": "他粗鲁的话激怒了她，招来愤怒的回击。",
+    "g": 2,
+    "cz": [
+     [
+      "粗鲁的",
+      1
+     ],
+     [
+      "话",
+      2
+     ],
+     [
+      "激怒了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The clown's funny faces provoked loud laughter from all the children at the party.",
+    "zh": "小丑的滑稽鬼脸惹得派对上所有的孩子哈哈大笑。",
+    "g": 3,
+    "cz": [
+     [
+      "小丑的",
+      1
+     ],
+     [
+      "惹得",
+      4
+     ],
+     [
+      "孩子",
+      10
+     ],
+     [
+      "哈哈大笑",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "provost",
+  "zh": "教务长",
+  "syllables": [
+   "prov",
+   "ost"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The provost knows everyone.",
+    "zh": "教务长认识每个人。",
+    "g": 1,
+    "cz": [
+     [
+      "教务长",
+      1
+     ],
+     [
+      "每个人",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our college provost greeted the new students warmly.",
+    "zh": "我们学院的教务长热情地迎接新生。",
+    "g": 2,
+    "cz": [
+     [
+      "学院的",
+      1
+     ],
+     [
+      "教务长",
+      2
+     ],
+     [
+      "新生",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The provost announced that the college library will stay open during the exam weeks.",
+    "zh": "教务长宣布，考试周期间学院图书馆将照常开放。",
+    "g": 3,
+    "cz": [
+     [
+      "教务长",
+      1
+     ],
+     [
+      "宣布",
+      2
+     ],
+     [
+      "考试",
+      12
+     ],
+     [
+      "学院",
+      5
+     ],
+     [
+      "开放",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "proximity",
+  "zh": "邻近",
+  "syllables": [
+   "prox",
+   "im",
+   "it",
+   "y"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "I like the proximity of shops.",
+    "zh": "我喜欢商店邻近的住处。",
+    "g": 1,
+    "cz": [
+     [
+      "商店",
+      5
+     ],
+     [
+      "邻近",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The house's proximity to the school saves us time.",
+    "zh": "房子邻近学校，为我们节省时间。",
+    "g": 2,
+    "cz": [
+     [
+      "房子",
+      1
+     ],
+     [
+      "邻近",
+      2
+     ],
+     [
+      "学校",
+      5
+     ],
+     [
+      "节省",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The proximity of the airport brings noise but also many jobs to this town.",
+    "zh": "机场邻近此地，既带来噪音也给这个镇带来许多工作。",
+    "g": 3,
+    "cz": [
+     [
+      "机场",
+      4
+     ],
+     [
+      "邻近",
+      1
+     ],
+     [
+      "噪音",
+      6
+     ],
+     [
+      "镇",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prudent",
+  "zh": "谨慎的",
+  "syllables": [
+   "pru",
+   "dent"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Be prudent near the road.",
+    "zh": "在马路边要谨慎。",
+    "g": 1,
+    "cz": [
+     [
+      "马路",
+      4
+     ],
+     [
+      "谨慎",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "A prudent student checks her homework twice.",
+    "zh": "谨慎的学生会把作业检查两遍。",
+    "g": 2,
+    "cz": [
+     [
+      "谨慎的",
+      1
+     ],
+     [
+      "学生",
+      2
+     ],
+     [
+      "检查",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "It is prudent to save some of your money for unexpected problems later.",
+    "zh": "为以后意想不到的问题存些钱是谨慎的做法。",
+    "g": 3,
+    "cz": [
+     [
+      "问题",
+      11
+     ],
+     [
+      "存",
+      4
+     ],
+     [
+      "钱",
+      8
+     ],
+     [
+      "谨慎的",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "publicity",
+  "zh": "宣传",
+  "syllables": [
+   "pub",
+   "lic",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The show got publicity.",
+    "zh": "这个节目得到了宣传。",
+    "g": 1,
+    "cz": [
+     [
+      "节目",
+      1
+     ],
+     [
+      "宣传",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Good publicity helped the small bakery sell more bread.",
+    "zh": "好的宣传帮这家小面包店卖出更多面包。",
+    "g": 2,
+    "cz": [
+     [
+      "宣传",
+      1
+     ],
+     [
+      "面包店",
+      5
+     ],
+     [
+      "更多面包",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The new library received wide publicity in local newspapers and on the radio.",
+    "zh": "这座新图书馆在当地报纸和电台上得到了广泛宣传。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      2
+     ],
+     [
+      "报纸",
+      8
+     ],
+     [
+      "电台",
+      12
+     ],
+     [
+      "宣传",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pulley",
+  "zh": "滑轮",
+  "syllables": [
+   "pul",
+   "ley"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The pulley lifts heavy rocks.",
+    "zh": "滑轮能吊起重石头。",
+    "g": 1,
+    "cz": [
+     [
+      "滑轮",
+      1
+     ],
+     [
+      "石头",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We used a pulley to raise the flag.",
+    "zh": "我们用滑轮把旗帜升起来。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "滑轮",
+      3
+     ],
+     [
+      "旗帜",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The old well uses a rusty pulley and a long rope to draw water.",
+    "zh": "那口老井用生锈的滑轮和长绳子来打水。",
+    "g": 3,
+    "cz": [
+     [
+      "老井",
+      2
+     ],
+     [
+      "滑轮",
+      6
+     ],
+     [
+      "绳子",
+      10
+     ],
+     [
+      "打水",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pumpkin",
+  "zh": "南瓜",
+  "syllables": [
+   "pump",
+   "kin"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "This pumpkin is huge.",
+    "zh": "这个南瓜真大。",
+    "g": 1,
+    "cz": [
+     [
+      "这个",
+      0
+     ],
+     [
+      "南瓜",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We carved a funny face into the pumpkin.",
+    "zh": "我们在南瓜上刻了一张滑稽的脸。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "南瓜",
+      7
+     ],
+     [
+      "脸",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every autumn the farm sells pumpkins of many different sizes and shapes to visitors.",
+    "zh": "每年秋天农场都向游客出售各种大小和形状的南瓜。",
+    "g": 3,
+    "cz": [
+     [
+      "秋天",
+      1
+     ],
+     [
+      "农场",
+      3
+     ],
+     [
+      "游客",
+      13
+     ],
+     [
+      "南瓜",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pyjamas",
+  "zh": "睡衣",
+  "syllables": [
+   "py",
+   "ja",
+   "mas"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "My pyjamas have stars.",
+    "zh": "我的睡衣有星星图案。",
+    "g": 1,
+    "cz": [
+     [
+      "睡衣",
+      1
+     ],
+     [
+      "星星",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She bought a new pair of pyjamas yesterday.",
+    "zh": "她昨天买了一套新睡衣。",
+    "g": 2,
+    "cz": [
+     [
+      "昨天",
+      7
+     ],
+     [
+      "买",
+      1
+     ],
+     [
+      "睡衣",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "After his warm bath the boy put on his pyjamas and went to bed.",
+    "zh": "洗完热水澡后，男孩穿上睡衣上床睡觉。",
+    "g": 3,
+    "cz": [
+     [
+      "热水澡",
+      3
+     ],
+     [
+      "男孩",
+      5
+     ],
+     [
+      "睡衣",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "qualitative",
+  "zh": "定性的",
+  "syllables": [
+   "qual",
+   "i",
+   "ta",
+   "tive"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "This is qualitative research.",
+    "zh": "这是定性研究。",
+    "g": 1,
+    "cz": [
+     [
+      "定性",
+      2
+     ],
+     [
+      "研究",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The qualitative method studies how people feel about things.",
+    "zh": "定性方法研究人们对事物的感受。",
+    "g": 2,
+    "cz": [
+     [
+      "定性",
+      1
+     ],
+     [
+      "方法",
+      2
+     ],
+     [
+      "感受",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The qualitative part of the study collected interviews instead of numbers from the students.",
+    "zh": "研究的定性部分收集学生访谈，而非数字数据。",
+    "g": 3,
+    "cz": [
+     [
+      "研究的",
+      5
+     ],
+     [
+      "定性",
+      1
+     ],
+     [
+      "学生",
+      13
+     ],
+     [
+      "数字",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quantify",
+  "zh": "量化",
+  "syllables": [
+   "quan",
+   "ti",
+   "fy"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Can you quantify that?",
+    "zh": "你能把它量化吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "量化",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Scientists quantify the pollution in the river every month.",
+    "zh": "科学家每个月都对河里的污染进行量化。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "河里",
+      6
+     ],
+     [
+      "污染",
+      3
+     ],
+     [
+      "量化",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "It is hard to quantify how much happiness a kind action brings to people.",
+    "zh": "很难量化一个善举能给人们带来多少快乐。",
+    "g": 3,
+    "cz": [
+     [
+      "量化",
+      4
+     ],
+     [
+      "善举",
+      10
+     ],
+     [
+      "人们",
+      13
+     ],
+     [
+      "快乐",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quantitative",
+  "zh": "定量的",
+  "syllables": [
+   "quan",
+   "ti",
+   "ta",
+   "tive"
+  ],
+  "tones": [
+   2,
+   4,
+   1,
+   3
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "He loves quantitative data.",
+    "zh": "他喜欢定量数据。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "定量",
+      2
+     ],
+     [
+      "数据",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The quantitative results showed a rise in scores.",
+    "zh": "定量结果显示分数有所上升。",
+    "g": 2,
+    "cz": [
+     [
+      "定量",
+      1
+     ],
+     [
+      "结果",
+      2
+     ],
+     [
+      "分数",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked for quantitative evidence such as charts and exact numbers.",
+    "zh": "老师要求用图表和精确数字这样的定量证据。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "图表",
+      8
+     ],
+     [
+      "数字",
+      11
+     ],
+     [
+      "定量",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quartz",
+  "zh": "石英",
+  "syllables": [
+   "quartz"
+  ],
+  "tones": [
+   3
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The quartz shines brightly.",
+    "zh": "石英闪闪发光。",
+    "g": 1,
+    "cz": [
+     [
+      "石英",
+      1
+     ],
+     [
+      "闪闪发光",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Many watches use quartz to keep accurate time.",
+    "zh": "许多手表用石英来保持时间准确。",
+    "g": 2,
+    "cz": [
+     [
+      "手表",
+      1
+     ],
+     [
+      "石英",
+      3
+     ],
+     [
+      "时间",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The geologist found a shiny piece of white quartz inside the dark cave.",
+    "zh": "地质学家在黑暗的洞穴里发现了一块闪亮的白石英。",
+    "g": 3,
+    "cz": [
+     [
+      "地质学家",
+      1
+     ],
+     [
+      "洞穴",
+      12
+     ],
+     [
+      "白石英",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quench",
+  "zh": "解渴；扑灭",
+  "syllables": [
+   "quench"
+  ],
+  "tones": [
+   2
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Water quenches my thirst.",
+    "zh": "水能解渴。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "解渴",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The cold juice quenched our thirst after the game.",
+    "zh": "比赛过后冰果汁解了我们的渴。",
+    "g": 2,
+    "cz": [
+     [
+      "果汁",
+      2
+     ],
+     [
+      "解了",
+      3
+     ],
+     [
+      "渴",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Firefighters quickly quenched the burning hay before it spread to the nearby barn.",
+    "zh": "消防员迅速扑灭燃烧的干草，火势没有蔓延到旁边的谷仓。",
+    "g": 3,
+    "cz": [
+     [
+      "消防员",
+      0
+     ],
+     [
+      "扑灭",
+      2
+     ],
+     [
+      "干草",
+      5
+     ],
+     [
+      "谷仓",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quest",
+  "zh": "探险",
+  "syllables": [
+   "quest"
+  ],
+  "tones": [
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The quest begins now.",
+    "zh": "探险现在开始。",
+    "g": 1,
+    "cz": [
+     [
+      "探险",
+      1
+     ],
+     [
+      "开始",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The knights set out on a quest for treasure.",
+    "zh": "骑士们踏上寻宝探险之旅。",
+    "g": 2,
+    "cz": [
+     [
+      "骑士们",
+      1
+     ],
+     [
+      "寻宝",
+      8
+     ],
+     [
+      "探险",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Each quest in the game sends players to find magic keys.",
+    "zh": "游戏里的每个任务都会派玩家去寻找魔法钥匙。",
+    "g": 3,
+    "cz": [
+     [
+      "游戏",
+      4
+     ],
+     [
+      "任务",
+      1
+     ],
+     [
+      "玩家",
+      6
+     ],
+     [
+      "魔法钥匙",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "questionable",
+  "zh": "可疑的",
+  "syllables": [
+   "ques",
+   "tion",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "That story sounds questionable.",
+    "zh": "那个故事听起来可疑。",
+    "g": 1,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "可疑",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The stranger's questionable offer made the children feel unsafe.",
+    "zh": "陌生人的可疑提议让孩子们感到不安全。",
+    "g": 2,
+    "cz": [
+     [
+      "陌生人",
+      1
+     ],
+     [
+      "可疑",
+      2
+     ],
+     [
+      "提议",
+      3
+     ],
+     [
+      "不安全",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The judge refused the questionable evidence because nobody could prove where it came from.",
+    "zh": "法官拒绝了那份可疑的证据，因为没人能证明它的来源。",
+    "g": 3,
+    "cz": [
+     [
+      "法官",
+      1
+     ],
+     [
+      "可疑的",
+      4
+     ],
+     [
+      "证据",
+      5
+     ],
+     [
+      "证明",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quiver",
+  "zh": "颤抖",
+  "syllables": [
+   "quiv",
+   "er"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The cold makes me quiver.",
+    "zh": "寒冷让我颤抖。",
+    "g": 1,
+    "cz": [
+     [
+      "寒冷",
+      1
+     ],
+     [
+      "让我",
+      2
+     ],
+     [
+      "颤抖",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little rabbit quivered with fear during the storm.",
+    "zh": "暴风雨中小兔子害怕得直颤抖。",
+    "g": 2,
+    "cz": [
+     [
+      "暴风雨",
+      8
+     ],
+     [
+      "小兔子",
+      2
+     ],
+     [
+      "害怕",
+      5
+     ],
+     [
+      "颤抖",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "I felt the ground quiver slightly when the heavy trucks passed our old house.",
+    "zh": "重型卡车驶过时，我感到地面在轻轻颤抖。",
+    "g": 3,
+    "cz": [
+     [
+      "卡车",
+      9
+     ],
+     [
+      "感到",
+      1
+     ],
+     [
+      "地面",
+      3
+     ],
+     [
+      "颤抖",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "radial",
+  "zh": "放射状的",
+  "syllables": [
+   "ra",
+   "di",
+   "al"
+  ],
+  "tones": [
+   1,
+   2,
+   3
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Radial lines spread outward.",
+    "zh": "放射状线条向外伸展。",
+    "g": 1,
+    "cz": [
+     [
+      "放射状",
+      0
+     ],
+     [
+      "线条",
+      1
+     ],
+     [
+      "伸展",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The tire shop sells strong radial tires for trucks.",
+    "zh": "轮胎店出售卡车用的结实子午线轮胎。",
+    "g": 2,
+    "cz": [
+     [
+      "轮胎店",
+      2
+     ],
+     [
+      "卡车",
+      8
+     ],
+     [
+      "子午线",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The city has a radial pattern of roads spreading out from a central square.",
+    "zh": "这座城市的道路呈放射状，从中心广场向外扩散。",
+    "g": 3,
+    "cz": [
+     [
+      "城市",
+      1
+     ],
+     [
+      "道路",
+      7
+     ],
+     [
+      "放射状",
+      4
+     ],
+     [
+      "广场",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "radiant",
+  "zh": "容光焕发的",
+  "syllables": [
+   "ra",
+   "di",
+   "ant"
+  ],
+  "tones": [
+   1,
+   2,
+   4
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Mom looks radiant today.",
+    "zh": "妈妈今天容光焕发。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "今天",
+      3
+     ],
+     [
+      "容光焕发",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Her radiant smile warmed the whole classroom.",
+    "zh": "她容光焕发的笑容温暖了整间教室。",
+    "g": 2,
+    "cz": [
+     [
+      "容光焕发的",
+      1
+     ],
+     [
+      "笑容",
+      2
+     ],
+     [
+      "教室",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The radiant sun made every dewdrop on the grass sparkle like tiny jewels.",
+    "zh": "灿烂的阳光让草上的每颗露珠都像小宝石一样闪耀。",
+    "g": 3,
+    "cz": [
+     [
+      "灿烂的",
+      1
+     ],
+     [
+      "阳光",
+      2
+     ],
+     [
+      "露珠",
+      5
+     ],
+     [
+      "宝石",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "radiator",
+  "zh": "暖气片",
+  "syllables": [
+   "ra",
+   "di",
+   "a",
+   "tor"
+  ],
+  "tones": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The radiator feels warm.",
+    "zh": "暖气片摸起来很暖。",
+    "g": 1,
+    "cz": [
+     [
+      "暖气片",
+      1
+     ],
+     [
+      "很暖",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our old radiator keeps the bedroom cozy in winter.",
+    "zh": "冬天里我们的旧暖气片让卧室很舒适。",
+    "g": 2,
+    "cz": [
+     [
+      "冬天",
+      8
+     ],
+     [
+      "暖气片",
+      2
+     ],
+     [
+      "卧室",
+      5
+     ],
+     [
+      "舒适",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Do not dry wet gloves on the radiator because they may block the heat.",
+    "zh": "不要把湿手套放在暖气片上，以免挡住热量。",
+    "g": 3,
+    "cz": [
+     [
+      "手套",
+      4
+     ],
+     [
+      "暖气片",
+      7
+     ],
+     [
+      "热量",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rainforest",
+  "zh": "雨林",
+  "syllables": [
+   "rain",
+   "for",
+   "est"
+  ],
+  "tones": [
+   4,
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Monkeys live in rainforests.",
+    "zh": "猴子生活在雨林里。",
+    "g": 1,
+    "cz": [
+     [
+      "猴子",
+      0
+     ],
+     [
+      "雨林里",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The tall trees of the rainforest block most sunlight.",
+    "zh": "雨林的高大树木挡住了大部分阳光。",
+    "g": 2,
+    "cz": [
+     [
+      "雨林的",
+      5
+     ],
+     [
+      "树木",
+      2
+     ],
+     [
+      "阳光",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Scientists say many rainforest plants could give us new medicines if we protect them.",
+    "zh": "科学家说，如果我们保护雨林植物，许多植物能变成新药。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "保护",
+      12
+     ],
+     [
+      "雨林",
+      3
+     ],
+     [
+      "植物",
+      4
+     ],
+     [
+      "新药",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "raisin",
+  "zh": "葡萄干",
+  "syllables": [
+   "rai",
+   "sin"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Raisins are dried grapes.",
+    "zh": "葡萄干是晾干的果实。",
+    "g": 1,
+    "cz": [
+     [
+      "葡萄干",
+      0
+     ],
+     [
+      "晾干",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom adds sweet raisins to the morning oatmeal.",
+    "zh": "妈妈往早晨的燕麦粥里加甜葡萄干。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "燕麦粥",
+      7
+     ],
+     [
+      "葡萄干",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The baker mixed plump raisins into the dough to make the bread taste sweet.",
+    "zh": "面包师把饱满的葡萄干揉进面团，让面包尝起来香甜。",
+    "g": 3,
+    "cz": [
+     [
+      "面包师",
+      1
+     ],
+     [
+      "葡萄干",
+      4
+     ],
+     [
+      "面团",
+      7
+     ],
+     [
+      "面包",
+      11
+     ],
+     [
+      "香甜",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rally",
+  "zh": "集会",
+  "syllables": [
+   "ral",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Our school holds a rally.",
+    "zh": "我们学校举行集会。",
+    "g": 1,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "集会",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The tired team rallied and won the final game.",
+    "zh": "疲惫的球队重新振作，赢得了决赛。",
+    "g": 2,
+    "cz": [
+     [
+      "疲惫的",
+      1
+     ],
+     [
+      "球队",
+      2
+     ],
+     [
+      "振作",
+      3
+     ],
+     [
+      "决赛",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Thousands of people attended the peace rally in the city park last Saturday.",
+    "zh": "上周六数千人在城市公园参加了和平集会。",
+    "g": 3,
+    "cz": [
+     [
+      "上周六",
+      12
+     ],
+     [
+      "公园",
+      10
+     ],
+     [
+      "参加",
+      3
+     ],
+     [
+      "集会",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ramble",
+  "zh": "漫步",
+  "syllables": [
+   "ram",
+   "ble"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "We rambled around the lake.",
+    "zh": "我们在湖边漫步。",
+    "g": 1,
+    "cz": [
+     [
+      "湖",
+      4
+     ],
+     [
+      "漫步",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The old man rambled slowly through the quiet garden.",
+    "zh": "老人慢慢地穿过安静的花园漫步。",
+    "g": 2,
+    "cz": [
+     [
+      "老人",
+      2
+     ],
+     [
+      "花园",
+      8
+     ],
+     [
+      "漫步",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "On sunny afternoons we love rambling along the river path near our village.",
+    "zh": "晴朗的午后，我们喜欢沿着村边的河畔小径漫步。",
+    "g": 3,
+    "cz": [
+     [
+      "午后",
+      2
+     ],
+     [
+      "村",
+      12
+     ],
+     [
+      "河畔",
+      8
+     ],
+     [
+      "漫步",
+      5
+     ]
+    ]
+   }
+  ]
+ }
+]

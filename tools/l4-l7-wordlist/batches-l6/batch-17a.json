@@ -1,0 +1,152 @@
+[
+ { "word": "necessarily", "zh": "必然地", "syllables": ["nec", "es", "sa", "ri", "ly"], "tones": [2, 4, 3, 1, 5], "lv": 6, "pos": "adv", "sents": [
+  {"t": "Big dogs are not necessarily dangerous.", "zh": "大狗不一定危险。", "g": 1, "cz": [["不一定", 4]]},
+  {"t": "More expensive things are not necessarily better.", "zh": "更贵的东西不一定更好。", "g": 2, "cz": [["不一定", 5]]},
+  {"t": "If a plan is good, following it will necessarily help you improve.", "zh": "如果一个计划好，照着做就必然会帮你进步。", "g": 3, "cz": [["必然会", 8]]}
+ ]
+ },
+ { "word": "necessity", "zh": "必需品", "syllables": ["ne", "ces", "si", "ty"], "tones": [1, 4, 2, 5], "lv": 6, "pos": "n", "sents": [
+  {"t": "Water is a necessity.", "zh": "水是必需品。", "g": 1, "cz": [["必需品", 3]]},
+  {"t": "Food and sleep are a necessity for everyone.", "zh": "食物和睡眠是每个人的必需品。", "g": 2, "cz": [["必需品", 5]]},
+  {"t": "In the desert, carrying enough water is a necessity for every traveler.", "zh": "在沙漠里，带够水是每个旅行者的必需品。", "g": 3, "cz": [["必需品", 8]]}
+ ]
+ },
+ { "word": "needless", "zh": "不必要的", "syllables": ["need", "less"], "tones": [4, 1], "lv": 6, "pos": "adj", "sents": [
+  {"t": "Don't worry about needless things.", "zh": "别担心不必要的事。", "g": 1, "cz": [["不必要", 3]]},
+  {"t": "Crying over spilled milk is needless and unhelpful.", "zh": "为打翻的牛奶哭泣是不必要也没用的。", "g": 2, "cz": [["不必要", 5]]},
+  {"t": "The teacher said that buying needless toys wastes money and space at home.", "zh": "老师说买不必要的玩具浪费钱又占家里的空间。", "g": 3, "cz": [["不必要的", 5]]}
+ ]
+ },
+ { "word": "negative", "zh": "负面的；消极的", "syllables": ["neg", "a", "tive"], "tones": [1, 4, 2], "lv": 6, "pos": "adj", "sents": [
+  {"t": "Try not to be negative.", "zh": "尽量别消极。", "g": 1, "cz": [["消极", 4]]},
+  {"t": "His negative words made the little girl feel sad.", "zh": "他负面的话语让小女孩感到难过。", "g": 2, "cz": [["负面的", 1]]},
+  {"t": "When you fail a test, negative thoughts make it harder to try again.", "zh": "考试没考好时，消极的想法会让你更难再试。", "g": 3, "cz": [["消极", 5]]}
+ ]
+ },
+ { "word": "neglect", "zh": "忽视", "syllables": ["ne", "glect"], "tones": [1, 5], "lv": 6, "pos": "v", "sents": [
+  {"t": "Don't neglect your homework.", "zh": "别忽视你的作业。", "g": 1, "cz": [["忽视", 1]]},
+  {"t": "Some parents neglect their kids' feelings at times.", "zh": "有些父母有时会忽视孩子的感受。", "g": 2, "cz": [["忽视", 2]]},
+  {"t": "If you neglect watering the flowers for a week, they will droop and die.", "zh": "如果一整周都忽视浇水，花就会蔫掉死掉。", "g": 3, "cz": [["忽视", 2]]}
+ ]
+ },
+ { "word": "negro", "zh": "黑人（旧称）", "syllables": ["ne", "gro"], "tones": [2, 1], "lv": 6, "pos": "n", "sents": [
+  {"t": "The Negro leagues were famous.", "zh": "黑人棒球联盟曾经很有名。", "g": 1, "cz": [["黑人", 1]]},
+  {"t": "In old history books, Negro was a common word.", "zh": "在旧的历史书里，黑人是个常见词。", "g": 2, "cz": [["黑人", 4]]},
+  {"t": "Our teacher said Negro appears in old books, but people choose respectful words now.", "zh": "老师说黑人出现在旧书里，但如今人们会用更尊重的词。", "g": 3, "cz": [["黑人", 3]]}
+ ]
+ },
+ { "word": "neighborhood", "zh": "街区；附近", "syllables": ["neigh", "bor", "hood"], "tones": [2, 1, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "Our neighborhood has a park.", "zh": "我们街区有一个公园。", "g": 1, "cz": [["街区", 1]]},
+  {"t": "The whole neighborhood joined the spring cleanup day.", "zh": "整个街区的人都参加了春季大扫除。", "g": 2, "cz": [["街区", 2]]},
+  {"t": "Mr. Chen has lived in this quiet neighborhood for twenty years and knows everyone.", "zh": "陈先生在这个安静的街区住了二十年，认识每个人。", "g": 3, "cz": [["街区", 7]]}
+ ]
+ },
+ { "word": "neutral", "zh": "中立的", "syllables": ["neu", "tral"], "tones": [2, 4], "lv": 6, "pos": "adj", "sents": [
+  {"t": "The judge stays neutral.", "zh": "法官保持中立。", "g": 1, "cz": [["中立", 3]]},
+  {"t": "The referee must stay neutral during the game.", "zh": "裁判在比赛中必须保持中立。", "g": 2, "cz": [["中立", 4]]},
+  {"t": "In our class debate, the teacher stayed neutral and did not pick a side.", "zh": "班级辩论时，老师保持中立，没有提前站队。", "g": 3, "cz": [["中立", 7]]}
+ ]
+ },
+ { "word": "nevertheless", "zh": "然而；不过", "syllables": ["nev", "er", "the", "less"], "tones": [4, 1, 4, 5], "lv": 6, "pos": "adv", "sents": [
+  {"t": "Nevertheless, we kept trying.", "zh": "尽管如此，我们仍在坚持。", "g": 1, "cz": [["尽管如此", 0]]},
+  {"t": "It was cold; nevertheless, we went swimming.", "zh": "天很冷；尽管如此，我们还是去游泳了。", "g": 2, "cz": [["尽管如此", 3]]},
+  {"t": "The problem was hard; nevertheless, Lin finished it before dinner and got it right.", "zh": "题目很难；尽管如此，小林晚饭前还是做完了，而且全对。", "g": 3, "cz": [["尽管如此", 4]]}
+ ]
+ },
+ { "word": "newly", "zh": "新近", "syllables": ["new", "ly"], "tones": [4, 1], "lv": 6, "pos": "adv", "sents": [
+  {"t": "This is a newly opened shop.", "zh": "这是一家新开的店。", "g": 1, "cz": [["新开的", 3]]},
+  {"t": "The newly planted tree needs water every morning.", "zh": "新栽的树每天早上都需要浇水。", "g": 2, "cz": [["新栽的", 1]]},
+  {"t": "Our school library has newly bought picture books about space on the front shelf.", "zh": "学校图书馆新买的太空绘本放在最前面的书架上。", "g": 3, "cz": [["新买的", 4]]}
+ ]
+ },
+ { "word": "nitrogen", "zh": "氮", "syllables": ["ni", "tro", "gen"], "tones": [2, 4, 1], "lv": 6, "pos": "n", "sents": [
+  {"t": "Air contains lots of nitrogen.", "zh": "空气中含有大量的氮。", "g": 1, "cz": [["氮", 4]]},
+  {"t": "Nitrogen makes up most of the air we breathe.", "zh": "氮占我们呼吸的空气的大部分。", "g": 2, "cz": [["氮", 0]]},
+  {"t": "Farmers add fertilizer with nitrogen so their corn can grow tall and green.", "zh": "农民施用含氮的肥料，好让玉米长得又高又绿。", "g": 3, "cz": [["氮", 4]]}
+ ]
+ },
+ { "word": "nonsense", "zh": "胡说", "syllables": ["non", "sense"], "tones": [4, 2], "lv": 6, "pos": "n", "sents": [
+  {"t": "Stop talking nonsense, please.", "zh": "请别胡说了。", "g": 1, "cz": [["胡说", 2]]},
+  {"t": "The story about flying cats is pure nonsense.", "zh": "会飞的猫的故事纯属胡说。", "g": 2, "cz": [["胡说", 7]]},
+  {"t": "My brother said the dog ate his homework, but that was silly nonsense.", "zh": "弟弟说是狗吃掉了他的作业，那真是胡说。", "g": 3, "cz": [["胡说", 12]]}
+ ]
+ },
+ { "word": "normally", "zh": "通常", "syllables": ["nor", "mal", "ly"], "tones": [2, 4, 1], "lv": 6, "pos": "adv", "sents": [
+  {"t": "I normally walk to school.", "zh": "我通常走路去上学。", "g": 1, "cz": [["通常", 1]]},
+  {"t": "The shop normally opens at eight in the morning.", "zh": "这家店通常早上八点开门。", "g": 2, "cz": [["通常", 2]]},
+  {"t": "Grandpa normally walks after dinner, but today it started to rain heavily outside.", "zh": "爷爷通常晚饭后散步，但今天外面下起了大雨。", "g": 3, "cz": [["通常", 1]]}
+ ]
+ },
+ { "word": "noticeable", "zh": "明显的", "syllables": ["no", "tice", "a", "ble"], "tones": [1, 4, 3, 5], "lv": 6, "pos": "adj", "sents": [
+  {"t": "The change was very noticeable.", "zh": "变化非常明显。", "g": 1, "cz": [["明显", 4]]},
+  {"t": "Her drawing skill showed a noticeable jump this term.", "zh": "这学期她画画水平的进步是明显的。", "g": 2, "cz": [["明显的", 5]]},
+  {"t": "After a month of practice, his piano showed noticeable improvement that surprised everyone.", "zh": "练习一个月后，他的钢琴有了明显的进步，让大家吃了一惊。", "g": 3, "cz": [["明显的", 8]]}
+ ]
+ },
+ { "word": "notify", "zh": "通知", "syllables": ["no", "ti", "fy"], "tones": [1, 4, 2], "lv": 6, "pos": "v", "sents": [
+  {"t": "Please notify your teacher first.", "zh": "请先通知你的老师。", "g": 1, "cz": [["通知", 1]]},
+  {"t": "The school will notify parents about the field trip.", "zh": "学校会就郊游的事通知家长。", "g": 2, "cz": [["通知", 3]]},
+  {"t": "If the flight time changes, the airline will notify passengers by phone or email.", "zh": "如果航班时间变了，航空公司会用电话或邮件通知乘客。", "g": 3, "cz": [["通知", 8]]}
+ ]
+ },
+ { "word": "notion", "zh": "观念；想法", "syllables": ["no", "tion"], "tones": [1, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "That notion sounds strange.", "zh": "那个想法听起来很奇怪。", "g": 1, "cz": [["想法", 1]]},
+  {"t": "He has a clear notion of what fairness means.", "zh": "他对公平的含义有清楚的观念。", "g": 2, "cz": [["观念", 4]]},
+  {"t": "Long ago, the common notion that the earth was flat was taught in schools.", "zh": "很久以前，地球是平的这一普遍观念还在学校里教。", "g": 3, "cz": [["观念", 4]]}
+ ]
+ },
+ { "word": "noun", "zh": "名词", "syllables": ["noun"], "tones": [1], "lv": 6, "pos": "n", "sents": [
+  {"t": "Dog is a noun.", "zh": "dog 这个单词是名词。", "g": 1, "cz": [["名词", 3]]},
+  {"t": "In the sentence, apple works as a noun.", "zh": "在句子里，苹果这个词作名词。", "g": 2, "cz": [["名词", 7]]},
+  {"t": "Our teacher asked us to find one noun in every line of the poem.", "zh": "老师让我们在诗的每一行里找一个名词。", "g": 3, "cz": [["名词", 7]]}
+ ]
+ },
+ { "word": "nucleus", "zh": "细胞核", "syllables": ["nu", "cle", "us"], "tones": [2, 1, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "Every cell has a nucleus.", "zh": "每个细胞都有细胞核。", "g": 1, "cz": [["细胞核", 4]]},
+  {"t": "The nucleus is the control center of the cell.", "zh": "细胞核是细胞的控制中心。", "g": 2, "cz": [["细胞核", 1]]},
+  {"t": "Under the microscope, we saw the dark nucleus inside each cell of the onion.", "zh": "在显微镜下，我们看到了洋葱每个细胞里深色的细胞核。", "g": 3, "cz": [["细胞核", 7]]}
+ ]
+ },
+ { "word": "nuisance", "zh": "讨厌的人或事", "syllables": ["nui", "sance"], "tones": [2, 1], "lv": 6, "pos": "n", "sents": [
+  {"t": "The flies are a nuisance.", "zh": "苍蝇真讨厌。", "g": 1, "cz": [["讨厌", 4]]},
+  {"t": "The barking dog next door became a real nuisance.", "zh": "隔壁的狗叫声成了一个真正的麻烦。", "g": 2, "cz": [["麻烦", 8]]},
+  {"t": "The mosquitoes around our tent were such a nuisance that nobody could sleep well.", "zh": "帐篷周围的蚊子太讨厌了，没人能睡好觉。", "g": 3, "cz": [["讨厌", 8]]}
+ ]
+ },
+ { "word": "numerous", "zh": "众多的", "syllables": ["nu", "mer", "ous"], "tones": [2, 4, 1], "lv": 6, "pos": "adj", "sents": [
+  {"t": "The pond has numerous fish.", "zh": "池塘里有许许多多的鱼。", "g": 1, "cz": [["许许多多", 3]]},
+  {"t": "Numerous students signed up for the science club.", "zh": "许多学生报名参加了科学社。", "g": 2, "cz": [["许多", 0]]},
+  {"t": "During the festival, numerous lanterns floated on the river and lit up the water.", "zh": "节日里，无数的灯笼漂在河面上，照亮了河水。", "g": 3, "cz": [["无数", 3]]}
+ ]
+ },
+ { "word": "objection", "zh": "反对；异议", "syllables": ["ob", "jec", "tion"], "tones": [2, 4, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "I have no objection.", "zh": "我不反对。", "g": 1, "cz": [["反对", 3]]},
+  {"t": "Mom had no objection to our sleepover plan.", "zh": "妈妈对我们的过夜计划没有反对。", "g": 2, "cz": [["反对", 3]]},
+  {"t": "Nobody raised an objection when the class voted to move the picnic day.", "zh": "班级投票改期野餐日时，没有人提出异议。", "g": 3, "cz": [["异议", 3]]}
+ ]
+ },
+ { "word": "objective", "zh": "目标；客观的", "syllables": ["ob", "jec", "tive"], "tones": [2, 4, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "Our objective is simple: win.", "zh": "我们的目标很简单：赢。", "g": 1, "cz": [["目标", 1]]},
+  {"t": "The team set one main objective for this season.", "zh": "球队为本赛季定了一个主要目标。", "g": 2, "cz": [["目标", 5]]},
+  {"t": "A good referee stays objective and judges every play fairly, whichever team is playing.", "zh": "好的裁判会客观地判罚每一次攻防，不管哪支队伍上场。", "g": 3, "cz": [["客观", 4]]}
+ ]
+ },
+ { "word": "obligation", "zh": "义务；责任", "syllables": ["ob", "li", "ga", "tion"], "tones": [2, 1, 4, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "Every citizen has obligations.", "zh": "每个公民都有义务。", "g": 1, "cz": [["义务", 3]]},
+  {"t": "Parents have an obligation to keep their children safe.", "zh": "父母有保护孩子安全的义务。", "g": 2, "cz": [["义务", 3]]},
+  {"t": "If you borrow books, you have an obligation to return them on time.", "zh": "借了书，你就有按时归还的义务。", "g": 3, "cz": [["义务", 7]]}
+ ]
+ },
+ { "word": "oblige", "zh": "迫使", "syllables": ["o", "blige"], "tones": [1, 2], "lv": 6, "pos": "v", "sents": [
+  {"t": "Rules oblige us all.", "zh": "规则约束着我们所有人。", "g": 1, "cz": [["约束", 1]]},
+  {"t": "The school rules oblige us to wear uniforms.", "zh": "校规迫使我们穿上校服。", "g": 2, "cz": [["迫使", 3]]},
+  {"t": "Heavy snow obliged the team to move the game indoors, but fans still came.", "zh": "大雪迫使球队把比赛挪进室内，但球迷们还是来了。", "g": 3, "cz": [["迫使", 2]]}
+ ]
+ },
+ { "word": "obscure", "zh": "难懂的", "syllables": ["ob", "scure"], "tones": [2, 4], "lv": 6, "pos": "adj", "sents": [
+  {"t": "That old word seems obscure.", "zh": "那个旧词显得很难懂。", "g": 1, "cz": [["难懂", 4]]},
+  {"t": "The meaning of the poem was obscure to us.", "zh": "这首诗的含义对我们来说很晦涩。", "g": 2, "cz": [["晦涩", 6]]},
+  {"t": "Grandpa told an obscure story about the village that even Dad had never heard.", "zh": "爷爷讲了一个关于村子的鲜为人知的故事，连爸爸都没听过。", "g": 3, "cz": [["鲜为人知", 3]]}
+ ]
+ }
+]

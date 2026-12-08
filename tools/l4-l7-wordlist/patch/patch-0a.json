@@ -1,0 +1,1577 @@
+[
+ {
+  "word": "ancient",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Ancient stories still teach us today.",
+    "zh": "古老的故事今天仍教着我们。",
+    "g": 1,
+    "cz": [
+     [
+      "古老的故事",
+      0
+     ],
+     [
+      "今天",
+      5
+     ],
+     [
+      "仍教着我们",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The Great Wall is an ancient wonder.",
+    "zh": "长城是古老的奇迹。",
+    "g": 2,
+    "cz": [
+     [
+      "长城",
+      2
+     ],
+     [
+      "是",
+      3
+     ],
+     [
+      "古老的奇迹",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "These ancient stones have stood here for more than two thousand years.",
+    "zh": "这些古老的石头已经在这里立了两千多年。",
+    "g": 3,
+    "cz": [
+     [
+      "这些古老的石头",
+      1
+     ],
+     [
+      "已经在这里立了",
+      3
+     ],
+     [
+      "两千多年",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "apple",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "I eat an apple.",
+    "zh": "我吃一个苹果。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "吃",
+      1
+     ],
+     [
+      "苹果",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The apple does not fall far from the tree.",
+    "zh": "苹果落地不离树。",
+    "g": 2,
+    "cz": [
+     [
+      "苹果",
+      1
+     ],
+     [
+      "落地",
+      4
+     ],
+     [
+      "不离树",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "As the saying goes, an apple a day keeps the doctor away.",
+    "zh": "俗话说，一天一苹果，医生远离我。",
+    "g": 3,
+    "cz": [
+     [
+      "俗话说",
+      0
+     ],
+     [
+      "一天一苹果",
+      5
+     ],
+     [
+      "医生远离我",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "banana",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "I eat sweet bananas.",
+    "zh": "我吃甜香蕉。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "吃",
+      1
+     ],
+     [
+      "甜香蕉",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa grows sweet bananas every summer.",
+    "zh": "爷爷每年夏天种甜香蕉。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      1
+     ],
+     [
+      "每年夏天",
+      5
+     ],
+     [
+      "种甜香蕉",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Bananas ripen faster when you store them beside ripe apples.",
+    "zh": "香蕉和熟苹果放在一起会熟得更快。",
+    "g": 3,
+    "cz": [
+     [
+      "香蕉",
+      0
+     ],
+     [
+      "和熟苹果",
+      9
+     ],
+     [
+      "放在一起",
+      5
+     ],
+     [
+      "会熟得更快",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "big",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "That is a big dog.",
+    "zh": "那是一只大狗。",
+    "g": 1,
+    "cz": [
+     [
+      "那",
+      0
+     ],
+     [
+      "是一只",
+      1
+     ],
+     [
+      "大狗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Small daily steps add up to something big.",
+    "zh": "每天一小步，加起来就是大成就。",
+    "g": 2,
+    "cz": [
+     [
+      "每天一小步",
+      2
+     ],
+     [
+      "加起来",
+      3
+     ],
+     [
+      "就是大成就",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The bigger the dream, the more it takes to reach it.",
+    "zh": "梦想越大，实现它需要付出越多。",
+    "g": 3,
+    "cz": [
+     [
+      "梦想",
+      3
+     ],
+     [
+      "越大",
+      1
+     ],
+     [
+      "实现它需要付出越多",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "birthday",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Happy birthday to you!",
+    "zh": "祝你生日快乐！",
+    "g": 1,
+    "cz": [
+     [
+      "祝你",
+      2
+     ],
+     [
+      "生日快乐",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Her birthday cake looks like a castle.",
+    "zh": "她的生日蛋糕像一座城堡。",
+    "g": 2,
+    "cz": [
+     [
+      "她的生日蛋糕",
+      1
+     ],
+     [
+      "像一座城堡",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "We sang happy songs and ate cake at her birthday party last night.",
+    "zh": "昨晚我们在她的生日聚会上唱快乐的歌、吃蛋糕。",
+    "g": 3,
+    "cz": [
+     [
+      "昨晚",
+      11
+     ],
+     [
+      "在她的生日聚会上",
+      9
+     ],
+     [
+      "唱快乐的歌、吃蛋糕",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brave",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Brave kids still feel afraid sometimes.",
+    "zh": "勇敢的孩子有时也会害怕。",
+    "g": 1,
+    "cz": [
+     [
+      "勇敢的孩子",
+      0
+     ],
+     [
+      "有时",
+      5
+     ],
+     [
+      "也会害怕",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "You are brave when you try again after failing.",
+    "zh": "失败后再试一次就是勇敢。",
+    "g": 2,
+    "cz": [
+     [
+      "失败后再试一次",
+      6
+     ],
+     [
+      "就是勇敢",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The brave little girl walked through the dark forest to find her lost cat.",
+    "zh": "勇敢的小女孩穿过黑暗的森林去找她丢失的猫。",
+    "g": 3,
+    "cz": [
+     [
+      "勇敢的小女孩",
+      1
+     ],
+     [
+      "穿过黑暗的森林",
+      4
+     ],
+     [
+      "去找她丢失的猫",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bright",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Bright minds need practice.",
+    "zh": "聪明的头脑需要练习。",
+    "g": 1,
+    "cz": [
+     [
+      "聪明的",
+      0
+     ],
+     [
+      "头脑",
+      1
+     ],
+     [
+      "需要练习",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Keep one corner of your life always bright.",
+    "zh": "让生活的一角永远明亮。",
+    "g": 2,
+    "cz": [
+     [
+      "让生活的一角",
+      4
+     ],
+     [
+      "永远明亮",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The bright morning sun came through the window and woke everyone in the house.",
+    "zh": "明亮的晨光穿过窗户，叫醒了屋里的每个人。",
+    "g": 3,
+    "cz": [
+     [
+      "明亮的晨光",
+      1
+     ],
+     [
+      "穿过窗户",
+      4
+     ],
+     [
+      "叫醒了屋里的每个人",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cold",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "I feel cold today.",
+    "zh": "我今天觉得冷。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "今天",
+      3
+     ],
+     [
+      "觉得冷",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The colder it gets outside, the warmer home feels.",
+    "zh": "外面越冷，家里越显温暖。",
+    "g": 2,
+    "cz": [
+     [
+      "外面",
+      3
+     ],
+     [
+      "越冷",
+      1
+     ],
+     [
+      "家里",
+      7
+     ],
+     [
+      "越显温暖",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Some people catch colds more easily than others when winter comes.",
+    "zh": "冬天来的时候，有些人比别人更容易感冒。",
+    "g": 3,
+    "cz": [
+     [
+      "冬天来的时候",
+      8
+     ],
+     [
+      "有些人",
+      0
+     ],
+     [
+      "比别人",
+      6
+     ],
+     [
+      "更容易感冒",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "communicate",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Music helps people communicate without words.",
+    "zh": "音乐帮人们不用语言也能交流。",
+    "g": 1,
+    "cz": [
+     [
+      "音乐",
+      0
+     ],
+     [
+      "帮人们",
+      1
+     ],
+     [
+      "不用语言也能交流",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Learn to listen well before you communicate with others.",
+    "zh": "和别人交流之前先学会好好倾听。",
+    "g": 2,
+    "cz": [
+     [
+      "和别人",
+      7
+     ],
+     [
+      "交流",
+      6
+     ],
+     [
+      "之前",
+      4
+     ],
+     [
+      "先学会好好倾听",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "People who communicate well with others usually have more close friends.",
+    "zh": "善于和别人交流的人通常有更多好朋友。",
+    "g": 3,
+    "cz": [
+     [
+      "善于和别人交流的人",
+      2
+     ],
+     [
+      "通常",
+      6
+     ],
+     [
+      "有更多好朋友",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "courage",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Saying sorry takes courage.",
+    "zh": "说对不起需要勇气。",
+    "g": 1,
+    "cz": [
+     [
+      "说",
+      0
+     ],
+     [
+      "对不起",
+      1
+     ],
+     [
+      "需要勇气",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Courage is being afraid and going anyway.",
+    "zh": "勇气就是害怕也要往前走。",
+    "g": 2,
+    "cz": [
+     [
+      "勇气",
+      0
+     ],
+     [
+      "就是",
+      1
+     ],
+     [
+      "害怕也要往前走",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "It takes courage to speak in front of the whole class.",
+    "zh": "在全班面前发言需要勇气。",
+    "g": 3,
+    "cz": [
+     [
+      "在全班面前发言",
+      3
+     ],
+     [
+      "需要",
+      0
+     ],
+     [
+      "勇气",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "create",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "I love to create.",
+    "zh": "我喜欢创造。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "创造",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We create our futures one choice at a time.",
+    "zh": "我们用一个个选择创造未来。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "用一个个选择",
+      6
+     ],
+     [
+      "创造未来",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Every child is born with hands that are ready to create things.",
+    "zh": "每个孩子生来就带着准备创造事物的双手。",
+    "g": 3,
+    "cz": [
+     [
+      "每个孩子",
+      0
+     ],
+     [
+      "生来就带着",
+      2
+     ],
+     [
+      "准备创造事物的双手",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "culture",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Every country has its own culture.",
+    "zh": "每个国家有自己的文化。",
+    "g": 1,
+    "cz": [
+     [
+      "每个国家",
+      0
+     ],
+     [
+      "有自己的文化",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Food, clothes and festivals all carry culture.",
+    "zh": "食物、衣服和节日都承载文化。",
+    "g": 2,
+    "cz": [
+     [
+      "食物",
+      0
+     ],
+     [
+      "衣服",
+      1
+     ],
+     [
+      "和节日",
+      3
+     ],
+     [
+      "都承载",
+      5
+     ],
+     [
+      "文化",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "When you visit another country, you can learn a lot about its culture.",
+    "zh": "当你去另一个国家时，你能学到很多关于它的文化。",
+    "g": 3,
+    "cz": [
+     [
+      "当你去另一个国家时",
+      0
+     ],
+     [
+      "你能学到很多",
+      5
+     ],
+     [
+      "关于它的文化",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "deep",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Still waters run deep.",
+    "zh": "静水流深。",
+    "g": 1,
+    "cz": [
+     [
+      "静水",
+      0
+     ],
+     [
+      "流",
+      2
+     ],
+     [
+      "深",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The deeper the roots, the taller the tree grows.",
+    "zh": "根扎得越深，树长得越高。",
+    "g": 2,
+    "cz": [
+     [
+      "根扎得越深",
+      1
+     ],
+     [
+      "树长得越高",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The diver went deep into the sea to look for the old ship.",
+    "zh": "潜水员潜到大海深处去找那艘旧船。",
+    "g": 3,
+    "cz": [
+     [
+      "潜水员",
+      0
+     ],
+     [
+      "潜到大海深处",
+      3
+     ],
+     [
+      "去找那艘旧船",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "discover",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Scientists discover new stars every year.",
+    "zh": "科学家每年发现新星星。",
+    "g": 1,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "每年",
+      4
+     ],
+     [
+      "发现新星星",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "You discover yourself when you try new things.",
+    "zh": "尝试新事物时你会发现新的自己。",
+    "g": 2,
+    "cz": [
+     [
+      "尝试新事物时",
+      6
+     ],
+     [
+      "你会发现新的自己",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Columbus sailed across the ocean to discover a new world long ago.",
+    "zh": "很久以前哥伦布横渡大海去发现新世界。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      10
+     ],
+     [
+      "哥伦布横渡大海",
+      0
+     ],
+     [
+      "去发现新世界",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dog",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "I love my dog.",
+    "zh": "我爱我的小狗。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "爱",
+      1
+     ],
+     [
+      "我的小狗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dogs worked as guards long ago.",
+    "zh": "很久以前狗当看门犬。",
+    "g": 2,
+    "cz": [
+     [
+      "很久以前",
+      4
+     ],
+     [
+      "狗",
+      0
+     ],
+     [
+      "当看门犬",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "A well-trained dog can understand more than a hundred words.",
+    "zh": "训练有素的狗能听懂一百多个词。",
+    "g": 3,
+    "cz": [
+     [
+      "训练有素的狗",
+      2
+     ],
+     [
+      "能听懂",
+      4
+     ],
+     [
+      "一百多个词",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "dream",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Work hard, and dreams come true.",
+    "zh": "努力工作，梦想就会成真。",
+    "g": 1,
+    "cz": [
+     [
+      "努力工作",
+      0
+     ],
+     [
+      "梦想就会成真",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My dream is to be a pilot.",
+    "zh": "我的梦想是当飞行员。",
+    "g": 2,
+    "cz": [
+     [
+      "我的梦想",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "当飞行员",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She never stopped chasing her dream, even when things got really hard.",
+    "zh": "即使事情变得很艰难，她也从没停止追逐她的梦想。",
+    "g": 3,
+    "cz": [
+     [
+      "即使事情变得很艰难",
+      6
+     ],
+     [
+      "她也从没停止",
+      0
+     ],
+     [
+      "追逐她的梦想",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "eat",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "What you eat matters.",
+    "zh": "你吃什么很重要。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "吃什么",
+      2
+     ],
+     [
+      "很重要",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Eat breakfast like a king, lunch like a prince.",
+    "zh": "早餐吃得像国王，午餐吃得像王子。",
+    "g": 2,
+    "cz": [
+     [
+      "早餐",
+      0
+     ],
+     [
+      "吃得像国王",
+      4
+     ],
+     [
+      "午餐",
+      5
+     ],
+     [
+      "吃得像王子",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "We sit together and eat dinner as a family every single evening.",
+    "zh": "每天晚上我们都一家人坐在一起吃晚饭。",
+    "g": 3,
+    "cz": [
+     [
+      "每天晚上",
+      9
+     ],
+     [
+      "我们都一家人坐在一起",
+      0
+     ],
+     [
+      "吃晚饭",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "effort",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Effort makes you strong.",
+    "zh": "努力让你变强。",
+    "g": 1,
+    "cz": [
+     [
+      "努力",
+      0
+     ],
+     [
+      "让",
+      1
+     ],
+     [
+      "你变强",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Effort beats talent when talent stops trying.",
+    "zh": "天才不努力时，努力就会赢。",
+    "g": 2,
+    "cz": [
+     [
+      "天才不努力时",
+      3
+     ],
+     [
+      "努力就会赢",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "If you put real effort into something you love, good things will happen.",
+    "zh": "如果你把真正的努力放进热爱的事情里，好事就会发生。",
+    "g": 3,
+    "cz": [
+     [
+      "如果你把真正的努力",
+      4
+     ],
+     [
+      "放进热爱的事情里",
+      5
+     ],
+     [
+      "好事就会发生",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "environment",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "We keep the environment clean.",
+    "zh": "我们保持环境干净。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "保持",
+      1
+     ],
+     [
+      "环境干净",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Protecting the environment starts with small habits.",
+    "zh": "保护环境从小习惯开始。",
+    "g": 2,
+    "cz": [
+     [
+      "保护环境",
+      2
+     ],
+     [
+      "从",
+      3
+     ],
+     [
+      "小习惯开始",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Everyone in our school helps take care of the environment around us.",
+    "zh": "学校里的每个人都帮助照顾我们身边的环境。",
+    "g": 3,
+    "cz": [
+     [
+      "学校里的每个人",
+      0
+     ],
+     [
+      "都帮助照顾",
+      4
+     ],
+     [
+      "我们身边的环境",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "experiment",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Failed experiments teach what books cannot.",
+    "zh": "失败的实验教给书教不了的东西。",
+    "g": 1,
+    "cz": [
+     [
+      "失败的实验",
+      1
+     ],
+     [
+      "教给",
+      2
+     ],
+     [
+      "书教不了的东西",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We grew beans in a little experiment.",
+    "zh": "我们在小实验里种了豆子。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "在小实验里",
+      6
+     ],
+     [
+      "种了豆子",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Our class did a science experiment to see whether plants need light to grow.",
+    "zh": "我们班做了一个科学实验，想看看植物是否需要光才能生长。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班做了一个科学实验",
+      5
+     ],
+     [
+      "想看看",
+      6
+     ],
+     [
+      "植物是否需要光才能生长",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fast",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Real growth is not fast.",
+    "zh": "真正的成长不快。",
+    "g": 1,
+    "cz": [
+     [
+      "真正的",
+      0
+     ],
+     [
+      "成长",
+      1
+     ],
+     [
+      "不快",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The faster technology moves, the slower wisdom grows.",
+    "zh": "技术跑得越快，智慧长得越慢。",
+    "g": 2,
+    "cz": [
+     [
+      "技术",
+      2
+     ],
+     [
+      "跑得越快",
+      1
+     ],
+     [
+      "智慧",
+      6
+     ],
+     [
+      "长得越慢",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The cheetah runs so fast that it catches most animals on the grass.",
+    "zh": "猎豹跑得那么快，能抓住草原上大多数动物。",
+    "g": 3,
+    "cz": [
+     [
+      "猎豹跑得那么快",
+      4
+     ],
+     [
+      "能抓住",
+      6
+     ],
+     [
+      "草原上大多数动物",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "festival",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Which festival do you love most?",
+    "zh": "你最喜欢哪个节日？",
+    "g": 1,
+    "cz": [
+     [
+      "你最喜欢",
+      4
+     ],
+     [
+      "哪个节日",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Families get together during the big festivals every year.",
+    "zh": "每年大节日期间家人团聚。",
+    "g": 2,
+    "cz": [
+     [
+      "每年",
+      7
+     ],
+     [
+      "大节日期间",
+      6
+     ],
+     [
+      "家人团聚",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "During the Spring Festival, we visit relatives and eat dumplings together.",
+    "zh": "春节期间，我们走亲戚，一起吃饺子。",
+    "g": 3,
+    "cz": [
+     [
+      "春节期间",
+      3
+     ],
+     [
+      "我们走亲戚",
+      4
+     ],
+     [
+      "一起吃饺子",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "flower",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "I see a flower.",
+    "zh": "我看见一朵花。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "看见",
+      1
+     ],
+     [
+      "一朵花",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Every flower that blooms once pushed through dark soil.",
+    "zh": "每朵盛开的花都顶开过黑暗的泥土。",
+    "g": 2,
+    "cz": [
+     [
+      "每朵盛开的花",
+      1
+     ],
+     [
+      "都顶开过",
+      4
+     ],
+     [
+      "黑暗的泥土",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "A flower blooms first for itself, and the world notices.",
+    "zh": "花先为自己开放，世界自然会注意到。",
+    "g": 3,
+    "cz": [
+     [
+      "花",
+      1
+     ],
+     [
+      "先为自己开放",
+      4
+     ],
+     [
+      "世界自然会注意到",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "friend",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "He is my friend.",
+    "zh": "他是我的朋友。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "是我的",
+      1
+     ],
+     [
+      "朋友",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Friends are the family we choose for ourselves.",
+    "zh": "朋友是我们为自己选择的家人。",
+    "g": 2,
+    "cz": [
+     [
+      "朋友",
+      0
+     ],
+     [
+      "是我们为自己",
+      4
+     ],
+     [
+      "选择的",
+      5
+     ],
+     [
+      "家人",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A true friend stays beside you when times get hard.",
+    "zh": "真正的朋友在困难时也陪着你。",
+    "g": 3,
+    "cz": [
+     [
+      "真正的朋友",
+      2
+     ],
+     [
+      "在困难时",
+      7
+     ],
+     [
+      "也陪着你",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "friendship",
+  "lv": 4,
+  "sents": [
+   {
+    "t": "Friendship grows in shared laughter.",
+    "zh": "友谊在共同的笑声里长大。",
+    "g": 1,
+    "cz": [
+     [
+      "友谊",
+      0
+     ],
+     [
+      "在共同的笑声里",
+      3
+     ],
+     [
+      "长大",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Time tests friendship, and true ones last.",
+    "zh": "时间考验友谊，真的友谊留到最后。",
+    "g": 2,
+    "cz": [
+     [
+      "时间",
+      0
+     ],
+     [
+      "考验",
+      1
+     ],
+     [
+      "友谊",
+      2
+     ],
+     [
+      "真的友谊留到最后",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Their friendship began in primary school and has lasted for twenty years.",
+    "zh": "他们的友谊始于小学，已经持续了二十年。",
+    "g": 3,
+    "cz": [
+     [
+      "他们的友谊",
+      1
+     ],
+     [
+      "始于小学",
+      2
+     ],
+     [
+      "已经持续了二十年",
+      7
+     ]
+    ]
+   }
+  ]
+ }
+]

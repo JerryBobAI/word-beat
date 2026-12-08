@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>L4 图标成色检查</title>
+<style>
+  body { margin: 0; background: #12121e; color: #e8eaf2; font-family: "PingFang SC", sans-serif; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 30px 24px; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  h2 { font-size: 15px; color: #9aa0b8; margin: 18px 0 10px; }
+  .grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 12px; }
+  .card { background: #1a1a2c; border: 1px solid #2a2a42; border-radius: 10px; padding: 10px 4px 6px; text-align: center; }
+  .w { font-weight: 700; font-size: 12px; margin-top: 5px; color: #c7cbe0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>L4 图标 · 渲染参数与游戏一致（24×24 · stroke 1.6 · round）</h1>
+  <h2 id="cnt"></h2>
+  <div class="grid" id="grid"></div>
+</div>
+<script>
+// lucide 组在上、AI 组在下，网格统一渲染
+async function load() {
+  const lucide = await fetch('icons-lucide-l4.json').then(r => r.json());
+  const aiFiles = ['ai-icons-l4-1.json', 'ai-icons-l4-2.json', 'ai-icons-l4-3.json', 'ai-icons-l4-4.json'];
+  const ais = await Promise.all(aiFiles.map(f => fetch(f).then(r => r.json()).catch(() => ({}))));
+  const ai = {};
+  ais.forEach(g => Object.assign(ai, g));
+  document.getElementById('cnt').textContent =
+    `lucide ${Object.keys(lucide).length} · AI ${Object.keys(ai).length}/${ais.length ? 55 : 0}（缺文件组按 0 计）`;
+  const grid = document.getElementById('grid');
+  const draw = (name, e) => {
+    const card = document.createElement('div');
+    card.className = 'card';
+    const cv = document.createElement('canvas');
+    const s = 3.4;
+    cv.width = Math.round(24 * s); cv.height = Math.round(24 * s);
+    const c = cv.getContext('2d');
+    c.scale(s, s); c.lineJoin = 'round'; c.lineCap = 'round'; c.lineWidth = 1.6;
+    c.strokeStyle = '#e8eaf2'; c.globalAlpha = 0.95;
+    for (const d of e.paths) c.stroke(new Path2D(d));
+    card.appendChild(cv);
+    const lbl = document.createElement('div');
+    lbl.className = 'w'; lbl.textContent = name;
+    card.appendChild(lbl);
+    grid.appendChild(card);
+  };
+  for (const [name, e] of Object.entries(lucide)) draw(name, e);
+  for (const [name, e] of Object.entries(ai)) draw(name, e);
+}
+load();
+</script>
+</body>
+</html>

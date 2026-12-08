@@ -1,0 +1,127 @@
+[
+ {"word": "acceleration", "zh": "加速", "syllables": ["ac", "cel", "er", "a", "tion"], "tones": [2, 4, 3, 3, 5], "lv": 6, "pos": "n", "sents": [
+  {"t": "The car has great acceleration.", "zh": "这辆车加速很猛。", "g": 1, "cz": [["这", 0], ["车", 1], ["加速", 2], ["很猛", 4]]},
+  {"t": "The new train shows amazing acceleration when it starts.", "zh": "这辆新火车一启动就展现出惊人的加速。", "g": 2, "cz": [["这辆新火车", 0], ["一启动", 6], ["展现出", 3], ["惊人的", 4], ["加速", 5]]},
+  {"t": "The sports car goes fast because its engine gives strong acceleration.", "zh": "这辆赛车跑得快，因为发动机给它很强的加速。", "g": 3, "cz": [["这辆赛车", 0], ["跑得快", 3], ["因为", 5], ["发动机", 7], ["给它", 8], ["加速", 10]]}
+ ]},
+ {"word": "acceptable", "zh": "可接受的", "syllables": ["ac", "cept", "a", "ble"], "tones": [3, 2, 4, 5], "lv": 6, "pos": "adj", "sents": [
+  {"t": "Your answer is acceptable.", "zh": "你的回答是可以接受的。", "g": 1, "cz": [["你的", 0], ["回答", 1], ["是", 2], ["可以接受的", 3]]},
+  {"t": "Wearing a school hat is acceptable in summer.", "zh": "夏天戴校帽是可以接受的。", "g": 2, "cz": [["夏天戴校帽", 0], ["是可以接受的", 5]]},
+  {"t": "My handwriting is acceptable but I will write better next time.", "zh": "我的书写还算可以接受，但下次我会写得更好。", "g": 3, "cz": [["我的书写", 0], ["可以接受", 3], ["但", 4], ["下次", 9], ["写得更好", 7]]}
+ ]},
+ {"word": "acceptance", "zh": "接纳", "syllables": ["ac", "cep", "tance"], "tones": [3, 4, 2], "lv": 6, "pos": "n", "sents": [
+  {"t": "Her idea won acceptance.", "zh": "她的想法赢得了大家的接纳。", "g": 1, "cz": [["她的", 0], ["想法", 1], ["赢得了", 2], ["接纳", 3]]},
+  {"t": "The new student got warm acceptance from the class.", "zh": "新同学受到了全班热情的接纳。", "g": 2, "cz": [["新同学", 0], ["受到了", 3], ["全班", 7], ["热情的", 4], ["接纳", 5]]},
+  {"t": "After weeks of practice his speech won full acceptance from everyone at school.", "zh": "练习了几个星期后，他的演讲赢得了全校人的完全接纳。", "g": 3, "cz": [["练习了几个星期后", 0], ["他的演讲", 4], ["赢得了", 6], ["全校人", 10], ["完全接纳", 8]]}
+ ]},
+ {"word": "accessory", "zh": "配饰", "syllables": ["ac", "ces", "so", "ry"], "tones": [3, 3, 2, 5], "lv": 6, "pos": "n", "sents": [
+  {"t": "She bought a pink accessory.", "zh": "她买了一个粉色配饰。", "g": 1, "cz": [["她", 0], ["买了", 1], ["粉色", 3], ["配饰", 4]]},
+  {"t": "My phone comes with a free accessory.", "zh": "我的手机附带一个免费配饰。", "g": 2, "cz": [["我的手机", 0], ["附带", 2], ["免费", 5], ["配饰", 6]]},
+  {"t": "For her birthday Lisa got a shiny accessory for her hair.", "zh": "过生日时，丽莎收到了一个亮闪闪的头发配饰。", "g": 3, "cz": [["过生日时", 0], ["丽莎", 2], ["收到了", 3], ["亮闪闪的", 5], ["配饰", 7]]}
+ ]},
+ {"word": "accidental", "zh": "偶然的", "syllables": ["ac", "ci", "den", "tal"], "tones": [3, 3, 4, 2], "lv": 6, "pos": "adj", "sents": [
+  {"t": "The spill was accidental.", "zh": "洒出来是偶然的。", "g": 1, "cz": [["洒出来", 1], ["是", 2], ["偶然的", 3]]},
+  {"t": "His funny answer was accidental and made everyone laugh.", "zh": "他有趣的回答是偶然的，把大家都逗笑了。", "g": 2, "cz": [["他有趣的回答", 0], ["是偶然的", 4], ["逗笑了", 6]]},
+  {"t": "Dad said the hole in the paper was accidental so nobody said sorry.", "zh": "爸爸说纸上的洞是偶然弄的，所以没人道歉。", "g": 3, "cz": [["爸爸说", 0], ["纸上的洞", 2], ["偶然弄的", 8], ["道歉", 10]]}
+ ]},
+ {"word": "accommodate", "zh": "容纳", "syllables": ["ac", "com", "mo", "date"], "tones": [3, 4, 2, 5], "lv": 6, "pos": "v", "sents": [
+  {"t": "The hotel can accommodate us.", "zh": "这家酒店能容纳我们。", "g": 1, "cz": [["这家酒店", 1], ["容纳", 3], ["我们", 4]]},
+  {"t": "The big tent can accommodate twenty kids at camp.", "zh": "营地的大帐篷能容纳二十个孩子。", "g": 2, "cz": [["营地", 7], ["大帐篷", 1], ["容纳", 4], ["二十个孩子", 5]]},
+  {"t": "Our new hall is big enough to accommodate all the parents on open day.", "zh": "开放日那天，我们的新礼堂足够容纳所有家长。", "g": 3, "cz": [["开放日那天", 0], ["我们的新礼堂", 3], ["足够容纳", 7], ["所有家长", 8]]}
+ ]},
+ {"word": "accord", "zh": "一致", "syllables": ["ac", "cord"], "tones": [3, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "We sang in accord.", "zh": "我们唱得整齐一致。", "g": 1, "cz": [["我们", 0], ["唱得", 1], ["一致", 3]]},
+  {"t": "The two teams played in accord and won.", "zh": "两队配合一致，赢了比赛。", "g": 2, "cz": [["两队", 0], ["配合", 3], ["一致", 5], ["赢了比赛", 6]]},
+  {"t": "The class made rules in accord with the teacher's wishes.", "zh": "全班按老师的意愿一致地制定规则。", "g": 3, "cz": [["全班", 0], ["按老师的意愿", 2], ["一致地", 5], ["制定规则", 1]]}
+ ]},
+ {"word": "accordance", "zh": "依照", "syllables": ["ac", "cord", "ance"], "tones": [3, 4, 2], "lv": 6, "pos": "n", "sents": [
+  {"t": "Act in accordance with rules.", "zh": "依照规则行动。", "g": 1, "cz": [["依照", 2], ["规则", 4], ["行动", 0]]},
+  {"t": "He packed his bag in accordance with the list.", "zh": "他依照清单收拾了书包。", "g": 2, "cz": [["他", 0], ["依照", 5], ["清单", 8], ["收拾了书包", 1]]},
+  {"t": "The cake tastes best when it is made in accordance with the book.", "zh": "蛋糕照着书上做味道最好。", "g": 3, "cz": [["蛋糕", 1], ["照着书上做", 9], ["味道最好", 2]]}
+ ]},
+ {"word": "accordingly", "zh": "相应地", "syllables": ["ac", "cord", "ing", "ly"], "tones": [3, 4, 2, 1], "lv": 6, "pos": "adv", "sents": [
+  {"t": "It rained, so we acted accordingly.", "zh": "下雨了，所以我们相应地做了安排。", "g": 1, "cz": [["下雨了", 0], ["我们", 3], ["相应地", 5]]},
+  {"t": "The road was icy so the driver drove accordingly.", "zh": "路面结冰，所以司机相应地小心开车。", "g": 2, "cz": [["路面结冰", 0], ["司机", 6], ["相应地", 8], ["小心开车", 7]]},
+  {"t": "Tom read the weather report and packed accordingly for the school trip.", "zh": "汤姆看了天气预报，为学校郊游相应地打包了行李。", "g": 3, "cz": [["汤姆", 0], ["看了天气预报", 1], ["学校郊游", 9], ["相应地", 7], ["打包了行李", 6]]}
+ ]},
+ {"word": "accurate", "zh": "准确的", "syllables": ["ac", "cu", "rate"], "tones": [3, 2, 4], "lv": 6, "pos": "adj", "sents": [
+  {"t": "Her count was accurate.", "zh": "她数得很准确。", "g": 1, "cz": [["她", 0], ["数得", 1], ["准确", 3]]},
+  {"t": "The weather app gives accurate news about tomorrow's rain.", "zh": "天气软件给出关于明天下雨的准确消息。", "g": 2, "cz": [["天气软件", 0], ["给出", 3], ["关于明天下雨", 6], ["准确", 4]]},
+  {"t": "In science class we measure three times to keep our answers accurate.", "zh": "科学课上我们量三次，让答案保持准确。", "g": 3, "cz": [["科学课上", 0], ["我们量三次", 3], ["答案", 9], ["准确", 11]]}
+ ]},
+ {"word": "accustom", "zh": "使习惯", "syllables": ["ac", "cus", "tom"], "tones": [3, 4, 2], "lv": 6, "pos": "v", "sents": [
+  {"t": "Cats accustom themselves to new homes.", "zh": "猫会让自己习惯新家。", "g": 1, "cz": [["猫", 0], ["习惯", 1], ["新家", 4]]},
+  {"t": "You will accustom yourself to the new school soon.", "zh": "你很快会让自己习惯新学校。", "g": 2, "cz": [["你", 0], ["习惯", 2], ["新学校", 6]]},
+  {"t": "After a week Ben began to accustom himself to the cold pool water.", "zh": "一个星期后，本开始让自己习惯泳池的凉水。", "g": 3, "cz": [["一个星期后", 0], ["本", 3], ["开始", 4], ["习惯", 6], ["凉水", 10]]}
+ ]},
+ {"word": "ad", "zh": "广告", "syllables": ["ad"], "tones": [5], "lv": 6, "pos": "n", "sents": [
+  {"t": "I saw a funny ad.", "zh": "我看了一个有趣的广告。", "g": 1, "cz": [["看了", 1], ["有趣的", 3], ["广告", 4]]},
+  {"t": "The TV ad showed a cute dog wearing shoes.", "zh": "电视广告里有一只穿着鞋的可爱小狗。", "g": 2, "cz": [["电视广告", 2], ["里有", 3], ["穿着鞋", 7], ["可爱小狗", 5]]},
+  {"t": "A toy ad played during the cartoon and my sister wanted it.", "zh": "动画片里播了一个玩具广告，我妹妹就想要了。", "g": 3, "cz": [["动画片", 5], ["播了", 3], ["玩具广告", 2], ["我妹妹", 9], ["想要", 10]]}
+ ]},
+ {"word": "additional", "zh": "额外的", "syllables": ["ad", "di", "tion", "al"], "tones": [3, 4, 2, 1], "lv": 6, "pos": "adj", "sents": [
+  {"t": "We need additional chairs.", "zh": "我们需要额外的椅子。", "g": 1, "cz": [["我们", 0], ["需要", 1], ["额外的", 2], ["椅子", 3]]},
+  {"t": "The recipe asks for two additional eggs before mixing.", "zh": "食谱要求搅拌前再加两个额外的鸡蛋。", "g": 2, "cz": [["食谱", 0], ["要求", 2], ["搅拌前", 7], ["再加", 4], ["额外的", 5], ["鸡蛋", 6]]},
+  {"t": "Our teacher said we can bring one additional book from home on Friday.", "zh": "老师说星期五我们可以从家里多带一本额外的书。", "g": 3, "cz": [["老师", 0], ["说", 1], ["星期五", 11], ["我们可以", 3], ["从家里", 9], ["多带一本", 5], ["额外的书", 7]]}
+ ]},
+ {"word": "adhere", "zh": "粘附", "syllables": ["ad", "here"], "tones": [3, 4], "lv": 6, "pos": "v", "sents": [
+  {"t": "Wet paper can adhere.", "zh": "湿纸能粘附住。", "g": 1, "cz": [["湿纸", 0], ["能", 2], ["粘附", 3]]},
+  {"t": "The sticker will adhere well to a clean wall.", "zh": "贴纸能很好地粘附在干净的墙上。", "g": 2, "cz": [["贴纸", 1], ["很好地", 4], ["粘附", 3], ["干净的墙", 7]]},
+  {"t": "Press the paper pieces hard so they adhere strongly all day.", "zh": "用力压住纸片，让它们一整天都牢牢粘附。", "g": 3, "cz": [["用力压住", 0], ["纸片", 2], ["一整天", 9], ["牢牢粘附", 7]]}
+ ]},
+ {"word": "adjective", "zh": "形容词", "syllables": ["ad", "jec", "tive"], "tones": [3, 3, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "Happy is a common adjective.", "zh": "Happy 是一个常见形容词。", "g": 1, "cz": [["Happy", 0], ["常见", 3], ["形容词", 4]]},
+  {"t": "The word big in big dog is an adjective.", "zh": "big dog 里的 big 是一个形容词。", "g": 2, "cz": [["里的", 4], ["是一个", 6], ["形容词", 8]]},
+  {"t": "The teacher asked us to find one adjective that describes our best friend.", "zh": "老师让我们找一个能形容最好朋友的形容词。", "g": 3, "cz": [["老师让我们", 0], ["找一个", 3], ["形容", 8], ["最好朋友", 10], ["形容词", 7]]}
+ ]},
+ {"word": "advanced", "zh": "高级的", "syllables": ["ad", "vanced"], "tones": [3, 4], "lv": 6, "pos": "adj", "sents": [
+  {"t": "He reads advanced books.", "zh": "他读高级的书。", "g": 1, "cz": [["他", 0], ["读", 1], ["高级的", 2], ["书", 3]]},
+  {"t": "My sister joined an advanced swim class.", "zh": "我姐姐参加了高级游泳班。", "g": 2, "cz": [["我姐姐", 0], ["参加了", 2], ["高级", 4], ["游泳班", 5]]},
+  {"t": "After two years the robot club moved to advanced lessons with real motors.", "zh": "两年后，机器人社团升到了带真实马达的高级课程。", "g": 3, "cz": [["两年后", 0], ["机器人社团", 3], ["升到了", 6], ["真实马达", 11], ["高级课程", 8]]}
+ ]},
+ {"word": "adverb", "zh": "副词", "syllables": ["ad", "verb"], "tones": [3, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "Quickly is an adverb.", "zh": "Quickly 是一个副词。", "g": 1, "cz": [["Quickly", 0], ["是一个", 1], ["副词", 3]]},
+  {"t": "In run fast, fast works as an adverb.", "zh": "在 run fast 里，fast 作副词。", "g": 2, "cz": [["在", 0], ["run fast", 1], ["fast", 3], ["作副词", 7]]},
+  {"t": "The teacher showed how an adverb can change the way a story sounds.", "zh": "老师展示了副词如何改变故事的听感。", "g": 3, "cz": [["老师", 0], ["展示了", 2], ["副词", 5], ["改变", 7], ["故事的听感", 8]]}
+ ]},
+ {"word": "advisable", "zh": "明智的", "syllables": ["ad", "vis", "a", "ble"], "tones": [3, 2, 4, 5], "lv": 6, "pos": "adj", "sents": [
+  {"t": "Rest is advisable today.", "zh": "今天休息是明智的。", "g": 1, "cz": [["休息", 0], ["是", 1], ["明智的", 2]]},
+  {"t": "It is advisable to drink water before running.", "zh": "跑步前喝水是明智的。", "g": 2, "cz": [["跑步前", 6], ["喝水", 4], ["是明智的", 2]]},
+  {"t": "It is advisable to take an umbrella because the sky looks dark.", "zh": "天空看起来很暗，带把伞是明智的。", "g": 3, "cz": [["天空", 8], ["看起来很暗", 9], ["带把伞", 4], ["是明智的", 2]]}
+ ]},
+ {"word": "affluent", "zh": "富裕的", "syllables": ["af", "flu", "ent"], "tones": [3, 2, 4], "lv": 6, "pos": "adj", "sents": [
+  {"t": "That town is affluent.", "zh": "那个小镇很富裕。", "g": 1, "cz": [["那个小镇", 1], ["富裕", 3]]},
+  {"t": "The affluent family gave books to the village school.", "zh": "富裕的家庭给乡村学校捐了书。", "g": 2, "cz": [["富裕的家庭", 1], ["给乡村学校", 6], ["捐了书", 3]]},
+  {"t": "An affluent merchant paid for a new bridge so children could cross safely.", "zh": "一位富裕的商人出钱建新桥，让孩子们安全过河。", "g": 3, "cz": [["一位富裕的商人", 1], ["出钱建", 3], ["新桥", 6], ["安全过河", 11]]}
+ ]},
+ {"word": "agony", "zh": "极度痛苦", "syllables": ["ag", "o", "ny"], "tones": [3, 1, 2], "lv": 6, "pos": "n", "sents": [
+  {"t": "The toothache was real agony.", "zh": "牙疼真是极度痛苦。", "g": 1, "cz": [["牙疼", 1], ["真是", 2], ["极度痛苦", 4]]},
+  {"t": "He waited in agony until the doctor came.", "zh": "他痛苦地等着，直到医生来。", "g": 2, "cz": [["他", 0], ["痛苦地等着", 3], ["直到医生来", 4]]},
+  {"t": "The boy cried in agony until dad lifted the heavy stone off.", "zh": "男孩痛苦地哭喊，直到爸爸把沉重的大石头挪开。", "g": 3, "cz": [["男孩", 0], ["痛苦地哭喊", 4], ["直到", 5], ["爸爸", 6], ["沉重的大石头", 8]]}
+ ]},
+ {"word": "alert", "zh": "警觉的", "syllables": ["a", "lert"], "tones": [1, 4], "lv": 6, "pos": "adj", "sents": [
+  {"t": "The cat looks alert.", "zh": "这只猫看起来很警觉。", "g": 1, "cz": [["这只猫", 0], ["很", 2], ["警觉", 3]]},
+  {"t": "Stay alert when you cross the busy road.", "zh": "过马路时要保持警觉。", "g": 2, "cz": [["过马路时", 2], ["保持警觉", 1]]},
+  {"t": "The guard dog stayed alert all night and barked at a strange cat.", "zh": "看门狗整夜保持警觉，对着一只陌生的猫大声叫。", "g": 3, "cz": [["看门狗", 0], ["整夜", 5], ["保持警觉", 4], ["陌生的猫", 10], ["大声叫", 7]]}
+ ]},
+ {"word": "alloy", "zh": "合金", "syllables": ["al", "loy"], "tones": [3, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "Bronze is a famous alloy.", "zh": "青铜是一种著名的合金。", "g": 1, "cz": [["青铜", 0], ["是一种", 1], ["著名的", 3], ["合金", 4]]},
+  {"t": "This strong alloy mixes copper and tin together.", "zh": "这种坚固的合金把铜和锡混在一起。", "g": 2, "cz": [["这种坚固的合金", 2], ["把铜", 3], ["和锡", 6], ["混在一起", 7]]},
+  {"t": "The workers mixed two metals and made a new alloy for planes.", "zh": "工人们把两种金属混在一起，做出了一种新的飞机合金。", "g": 3, "cz": [["工人们", 0], ["把两种金属混在一起", 1], ["做出了", 6], ["一种新的", 8], ["飞机合金", 9]]}
+ ]},
+ {"word": "alter", "zh": "改动", "syllables": ["al", "ter"], "tones": [3, 4], "lv": 6, "pos": "v", "sents": [
+  {"t": "Tailors alter old clothes.", "zh": "裁缝改动旧衣服。", "g": 1, "cz": [["裁缝", 0], ["改动", 1], ["旧衣服", 2]]},
+  {"t": "Mom asked the tailor to alter my pants.", "zh": "妈妈让裁缝改动我的裤子。", "g": 2, "cz": [["妈妈", 0], ["让", 1], ["裁缝", 3], ["改动", 5], ["我的裤子", 6]]},
+  {"t": "Grandpa used scissors to alter the big shirt for my little brother.", "zh": "爷爷用剪刀改动那件大衬衫，给我弟弟穿。", "g": 3, "cz": [["爷爷", 0], ["用剪刀", 2], ["改动", 4], ["那件大衬衫", 5], ["给我弟弟穿", 9]]}
+ ]},
+ {"word": "aluminum", "zh": "铝", "syllables": ["a", "lu", "mi", "num"], "tones": [1, 2, 3, 2], "lv": 6, "pos": "n", "sents": [
+  {"t": "The can is made of aluminum.", "zh": "那个罐子是铝做的。", "g": 1, "cz": [["那个罐子", 1], ["是", 2], ["铝做的", 5]]},
+  {"t": "Airplane wings use light aluminum to fly well.", "zh": "飞机机翼用轻铝，才能飞得好。", "g": 2, "cz": [["飞机机翼", 0], ["用", 2], ["轻铝", 4], ["才能飞得好", 5]]},
+  {"t": "We recycled the aluminum foil after the picnic to make new things.", "zh": "野餐后我们回收了铝箔，用来做新东西。", "g": 3, "cz": [["野餐后", 5], ["我们回收了", 1], ["铝箔", 3], ["用来做新东西", 8]]}
+ ]},
+ {"word": "amongst", "zh": "在……中间", "syllables": ["a", "mongst"], "tones": [1, 4], "lv": 6, "pos": "prep", "sents": [
+  {"t": "She sat amongst friends.", "zh": "她坐在朋友们中间。", "g": 1, "cz": [["她", 0], ["坐在", 1], ["朋友们", 3], ["中间", 2]]},
+  {"t": "The little rabbit hid amongst the tall green grass.", "zh": "小兔子藏在高高的绿草中间。", "g": 2, "cz": [["小兔子", 0], ["藏在", 2], ["高高的绿草", 6], ["中间", 4]]},
+  {"t": "Amongst all the stars in the sky the children found the brightest one.", "zh": "在满天的星星中间，孩子们找到了最亮的那一颗。", "g": 3, "cz": [["在满天的星星中间", 0], ["孩子们", 7], ["找到了", 8], ["最亮的那一颗", 10]]}
+ ]}
+]

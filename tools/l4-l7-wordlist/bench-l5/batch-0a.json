@@ -1,0 +1,62 @@
+[
+ {"word": "abandon", "zh": "放弃", "syllables": ["a", "ban", "don"], "tones": [3, 2, 4], "lv": 5, "pos": "v",
+  "sents": [
+   {"t": "Don't abandon your dream.", "zh": "不要放弃你的梦想。", "g": 1, "cz": [["不要", 0], ["放弃", 1], ["你的梦想", 2]]},
+   {"t": "The dog was abandoned in the park.", "zh": "那只狗被遗弃在公园里。", "g": 2, "cz": [["那只狗", 1], ["遗弃", 3], ["在公园里", 4]]},
+   {"t": "He had to abandon his old car because it was too broken to fix.", "zh": "他不得不放弃他的旧车，因为它太破修不好了。", "g": 3, "cz": [["他", 0], ["不得不", 1], ["放弃", 3], ["他的旧车", 4], ["因为它太破修不好了", 7]]}
+  ]},
+ {"word": "abnormal", "zh": "不正常的", "syllables": ["ab", "nor", "mal"], "tones": [3, 2, 5], "lv": 5, "pos": "adj",
+  "sents": [
+   {"t": "The test result looks abnormal.", "zh": "检查结果看起来不正常。", "g": 1, "cz": [["检查结果", 0], ["看起来", 3], ["不正常", 4]]},
+   {"t": "It is abnormal to see snow in summer.", "zh": "夏天看到雪是不正常的。", "g": 2, "cz": [["夏天", 6], ["看到雪", 4], ["是不正常的", 2]]},
+   {"t": "The doctor said my heart rate was abnormal after drinking too much coffee.", "zh": "医生说喝太多咖啡后我的心跳不正常。", "g": 3, "cz": [["医生说", 0], ["喝太多咖啡", 9], ["后我的心跳", 8], ["不正常", 7]]}
+  ]},
+ {"word": "aboard", "zh": "上船；上车", "syllables": ["a", "board"], "tones": [2, 3], "lv": 5, "pos": "adv",
+  "sents": [
+   {"t": "Welcome aboard the big ship!", "zh": "欢迎登上大船！", "g": 1, "cz": [["欢迎", 0], ["登上", 1], ["大船", 4]]},
+   {"t": "All the passengers went aboard before it rained.", "zh": "下雨前，所有乘客都上了船。", "g": 2, "cz": [["下雨前", 5], ["所有乘客", 0], ["都上了船", 4]]},
+   {"t": "The train doors closed and everyone was safely aboard on the long trip home.", "zh": "车门关上了，大家都安全地上了车，开始回家的长途旅程。", "g": 3, "cz": [["车门关上了", 0], ["大家", 5], ["都安全地上了车", 8], ["开始回家的长途旅程", 9]]}
+  ]},
+ {"word": "abolish", "zh": "废除", "syllables": ["a", "bol", "ish"], "tones": [2, 4, 3], "lv": 5, "pos": "v",
+  "sents": [
+   {"t": "They will abolish the old rule.", "zh": "他们将废除旧规定。", "g": 1, "cz": [["他们", 0], ["将", 1], ["废除", 2], ["旧规定", 4]]},
+   {"t": "The school abolished the uniform rule last year.", "zh": "学校去年废除了校服规定。", "g": 2, "cz": [["学校", 1], ["去年", 7], ["废除了", 2], ["校服规定", 4]]},
+   {"t": "Many people hoped the new leader would abolish the unfair law very quickly.", "zh": "许多人希望新领导会很快废除那条不公平的法律。", "g": 3, "cz": [["许多人", 0], ["希望", 2], ["新领导", 5], ["会很快", 11], ["废除", 7], ["那条不公平的法律", 9]]}
+  ]},
+ {"word": "abortion", "zh": "堕胎；流产", "syllables": ["a", "bor", "tion"], "tones": [2, 4, 1], "lv": 5, "pos": "n",
+  "sents": [
+   {"t": "The doctor talked about abortion.", "zh": "医生谈到了堕胎话题。", "g": 1, "cz": [["医生", 1], ["谈到了", 2], ["堕胎话题", 4]]},
+   {"t": "They discussed the abortion question at the meeting today.", "zh": "他们今天在会上讨论了堕胎问题。", "g": 2, "cz": [["他们", 0], ["今天", 8], ["在会上", 7], ["讨论了", 1], ["堕胎问题", 3]]},
+   {"t": "The two sides argued about the abortion law for many hours without stopping.", "zh": "双方围绕堕胎法争论了几个小时都不停。", "g": 3, "cz": [["双方", 2], ["围绕", 4], ["堕胎法", 6], ["争论了", 3], ["几个小时", 10], ["都不停", 11]]}
+  ]},
+ {"word": "abrupt", "zh": "突然的", "syllables": ["ab", "rupt"], "tones": [2, 5], "lv": 5, "pos": "adj",
+  "sents": [
+   {"t": "The bus made an abrupt stop.", "zh": "公交车突然刹车。", "g": 1, "cz": [["公交车", 1], ["突然", 4], ["刹车", 5]]},
+   {"t": "The music came to an abrupt end.", "zh": "音乐突然停了。", "g": 2, "cz": [["音乐", 1], ["突然", 5], ["停了", 6]]},
+   {"t": "The meeting ended in an abrupt way when the fire alarm rang loudly.", "zh": "火警大声响起时，会议突然结束了。", "g": 3, "cz": [["火警", 9], ["大声响起时", 11], ["会议", 1], ["突然结束了", 5]]}
+  ]},
+ {"word": "absence", "zh": "缺席", "syllables": ["ab", "sence"], "tones": [3, 1], "lv": 5, "pos": "n",
+  "sents": [
+   {"t": "Her absence made everyone sad.", "zh": "她的缺席让大家难过。", "g": 1, "cz": [["她的", 0], ["缺席", 1], ["让大家难过", 2]]},
+   {"t": "The teacher noticed Tom's absence this morning.", "zh": "老师注意到汤姆今天早上缺课了。", "g": 2, "cz": [["老师", 1], ["注意到", 2], ["汤姆", 3], ["今天早上", 5], ["缺课了", 4]]},
+   {"t": "The long absence of the class monitor made us worried about him a lot.", "zh": "班长长时间没来，我们都很担心他。", "g": 3, "cz": [["班长", 6], ["长时间没来", 2], ["我们都很担心他", 8]]}
+  ]},
+ {"word": "absolute", "zh": "绝对的", "syllables": ["ab", "so", "lute"], "tones": [3, 2, 4], "lv": 5, "pos": "adj",
+  "sents": [
+   {"t": "I have absolute trust in you.", "zh": "我完全信任你。", "g": 1, "cz": [["我", 0], ["完全", 2], ["信任", 3], ["你", 5]]},
+   {"t": "The king had absolute power over his country.", "zh": "国王对他的国家拥有绝对的权力。", "g": 2, "cz": [["国王", 1], ["对他的国家", 6], ["拥有", 2], ["绝对的权力", 3]]},
+   {"t": "There is absolute silence in the library, so please turn off your phone.", "zh": "图书馆里绝对安静，所以请把手机关掉。", "g": 3, "cz": [["图书馆里", 5], ["绝对安静", 2], ["所以", 7], ["请把手机关掉", 8]]}
+  ]},
+ {"word": "absorb", "zh": "吸收", "syllables": ["ab", "sorb"], "tones": [1, 4], "lv": 5, "pos": "v",
+  "sents": [
+   {"t": "Plants absorb water through their roots.", "zh": "植物通过根部吸收水分。", "g": 1, "cz": [["植物", 0], ["通过根部", 3], ["吸收", 1], ["水分", 2]]},
+   {"t": "The sponge can absorb all the juice quickly.", "zh": "海绵能很快吸干所有的果汁。", "g": 2, "cz": [["海绵", 1], ["能", 2], ["很快", 7], ["吸干", 3], ["所有的果汁", 5]]},
+   {"t": "This clever little robot can absorb sunlight and turn it into clean power.", "zh": "这台聪明的小机器人能吸收阳光，把它变成清洁的电力。", "g": 3, "cz": [["这台聪明的小机器人", 3], ["能", 4], ["吸收", 5], ["阳光", 6], ["把它变成清洁的电力", 8]]}
+  ]},
+ {"word": "abstract", "zh": "抽象的", "syllables": ["ab", "stract"], "tones": [3, 5], "lv": 5, "pos": "adj",
+  "sents": [
+   {"t": "This idea is too abstract.", "zh": "这个想法太抽象了。", "g": 1, "cz": [["这个想法", 1], ["太", 3], ["抽象了", 4]]},
+   {"t": "The painting looks abstract but it is beautiful.", "zh": "这幅画看起来很抽象，但很美。", "g": 2, "cz": [["这幅画", 1], ["看起来", 2], ["很抽象", 3], ["但很美", 4]]},
+   {"t": "The art teacher asked us to draw an abstract picture of our happy dream.", "zh": "美术老师让我们画一幅表现快乐梦想的抽象画。", "g": 3, "cz": [["美术老师", 2], ["让我们", 4], ["画一幅", 6], ["表现快乐梦想的", 9], ["抽象画", 8]]}
+  ]}
+]

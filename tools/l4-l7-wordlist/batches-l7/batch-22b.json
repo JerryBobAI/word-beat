@@ -1,0 +1,1945 @@
+[
+ {
+  "word": "peer",
+  "zh": "同龄人",
+  "syllables": [
+   "peer"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "g": 1,
+    "t": "My peer likes the same games.",
+    "zh": "我的同龄人喜欢同样的游戏。",
+    "cz": [
+     [
+      "同龄人",
+      1
+     ],
+     [
+      "游戏",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "A child learns many skills by watching each peer.",
+    "zh": "孩子通过观察每个同龄人学会许多技能。",
+    "cz": [
+     [
+      "孩子",
+      1
+     ],
+     [
+      "同龄人",
+      8
+     ],
+     [
+      "技能",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Teenagers often care deeply about the opinions of every peer in their social group.",
+    "zh": "青少年往往非常在意他们社交圈里每个同龄人的看法。",
+    "cz": [
+     [
+      "青少年",
+      0
+     ],
+     [
+      "社交",
+      12
+     ],
+     [
+      "同龄人",
+      9
+     ],
+     [
+      "看法",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "penalty",
+  "zh": "处罚",
+  "syllables": [
+   "pen",
+   "al",
+   "ty"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Breaking a rule brings a penalty.",
+    "zh": "违反规则会带来处罚。",
+    "cz": [
+     [
+      "规则",
+      2
+     ],
+     [
+      "处罚",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The referee gave a penalty for the rough tackle.",
+    "zh": "裁判对那次粗野铲球判了处罚。",
+    "cz": [
+     [
+      "裁判",
+      1
+     ],
+     [
+      "铲球",
+      8
+     ],
+     [
+      "处罚",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The team lost the match because the star player missed a crucial penalty kick.",
+    "zh": "因为明星球员罚失了关键的点球，球队输掉了这场比赛。",
+    "cz": [
+     [
+      "球员",
+      8
+     ],
+     [
+      "点球",
+      12
+     ],
+     [
+      "球队",
+      1
+     ],
+     [
+      "比赛",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pendulum",
+  "zh": "钟摆",
+  "syllables": [
+   "pen",
+   "du",
+   "lum"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "g": 1,
+    "t": "The pendulum swings side to side.",
+    "zh": "钟摆左右来回摆动。",
+    "cz": [
+     [
+      "钟摆",
+      1
+     ],
+     [
+      "摆动",
+      2
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Grandfather repaired the pendulum of the old clock.",
+    "zh": "爷爷修好了那座旧时钟的钟摆。",
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "时钟",
+      7
+     ],
+     [
+      "钟摆",
+      3
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The scientist measured how the pendulum slows down until it finally stops moving completely.",
+    "zh": "科学家测量钟摆如何逐渐减慢，直到它完全停止运动。",
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "测量",
+      2
+     ],
+     [
+      "钟摆",
+      5
+     ],
+     [
+      "停止",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "penetration",
+  "zh": "渗透",
+  "syllables": [
+   "pen",
+   "e",
+   "tra",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "g": 1,
+    "t": "The arrow's penetration pierced the target.",
+    "zh": "箭深深穿透了靶子。",
+    "cz": [
+     [
+      "箭",
+      1
+     ],
+     [
+      "穿透",
+      2
+     ],
+     [
+      "靶子",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Engineers tested the wall's penetration resistance before the storms.",
+    "zh": "工程师在风暴来临前测试了墙体的抗渗透性。",
+    "cz": [
+     [
+      "工程师",
+      0
+     ],
+     [
+      "测试",
+      1
+     ],
+     [
+      "墙体",
+      3
+     ],
+     [
+      "渗透",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The report studied the market penetration of new phones among young buyers in cities.",
+    "zh": "这份报告研究了新手机在大城市年轻买家中的市场渗透。",
+    "cz": [
+     [
+      "报告",
+      1
+     ],
+     [
+      "手机",
+      8
+     ],
+     [
+      "买家",
+      11
+     ],
+     [
+      "渗透",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "perception",
+  "zh": "感知",
+  "syllables": [
+   "per",
+   "cep",
+   "tion"
+  ],
+  "tones": [
+   2,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Bright colors change our perception.",
+    "zh": "鲜艳的颜色会改变我们的感知。",
+    "cz": [
+     [
+      "颜色",
+      1
+     ],
+     [
+      "感知",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Fog can change your depth perception on mountain roads.",
+    "zh": "雾会在山路上改变你的深度感知。",
+    "cz": [
+     [
+      "雾",
+      0
+     ],
+     [
+      "山路",
+      8
+     ],
+     [
+      "感知",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Our perception of beauty changes as we grow older and explore the world.",
+    "zh": "随着年龄增长、见识更多的世界，我们对美的感知也会改变。",
+    "cz": [
+     [
+      "年龄",
+      7
+     ],
+     [
+      "世界",
+      12
+     ],
+     [
+      "感知",
+      1
+     ],
+     [
+      "改变",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "perch",
+  "zh": "栖息",
+  "syllables": [
+   "perch"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Birds perch on the wire.",
+    "zh": "鸟儿栖息在电线上。",
+    "cz": [
+     [
+      "鸟儿",
+      0
+     ],
+     [
+      "栖息",
+      1
+     ],
+     [
+      "电线",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The parrot likes to perch near the kitchen window.",
+    "zh": "那只鹦鹉喜欢栖息在厨房窗户附近。",
+    "cz": [
+     [
+      "鹦鹉",
+      1
+     ],
+     [
+      "栖息",
+      4
+     ],
+     [
+      "窗户",
+      8
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Small birds often perch on one leg to keep the other foot warm.",
+    "zh": "小鸟常常单腿栖息，让另一只脚保暖。",
+    "cz": [
+     [
+      "小鸟",
+      1
+     ],
+     [
+      "栖息",
+      3
+     ],
+     [
+      "脚",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "perfection",
+  "zh": "完美",
+  "syllables": [
+   "per",
+   "fec",
+   "tion"
+  ],
+  "tones": [
+   2,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Her drawing was close to perfection.",
+    "zh": "她的画几乎达到了完美。",
+    "cz": [
+     [
+      "画",
+      1
+     ],
+     [
+      "完美",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Years of practice brought his cooking near perfection.",
+    "zh": "多年的练习使他的烹饪接近完美。",
+    "cz": [
+     [
+      "练习",
+      2
+     ],
+     [
+      "烹饪",
+      5
+     ],
+     [
+      "完美",
+      7
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The athlete trains every morning because she believes perfection comes from small daily efforts.",
+    "zh": "这位运动员每天早晨都训练，因为她相信完美来自每天的小努力。",
+    "cz": [
+     [
+      "运动员",
+      1
+     ],
+     [
+      "训练",
+      2
+     ],
+     [
+      "完美",
+      8
+     ],
+     [
+      "努力",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "peril",
+  "zh": "危险",
+  "syllables": [
+   "per",
+   "il"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "g": 1,
+    "t": "The boat faced great peril.",
+    "zh": "小船面临着巨大的危险。",
+    "cz": [
+     [
+      "船",
+      1
+     ],
+     [
+      "危险",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The explorers crossed the desert at their peril.",
+    "zh": "探险者们冒着危险穿越了沙漠。",
+    "cz": [
+     [
+      "探险者",
+      1
+     ],
+     [
+      "危险",
+      7
+     ],
+     [
+      "沙漠",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The old fisherman knew calm seas could hide sudden peril beneath their shining surface.",
+    "zh": "老渔民知道平静的海面下可能藏着突然的危险。",
+    "cz": [
+     [
+      "渔民",
+      2
+     ],
+     [
+      "海面",
+      5
+     ],
+     [
+      "危险",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "perimeter",
+  "zh": "周长",
+  "syllables": [
+   "pe",
+   "rim",
+   "e",
+   "ter"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "g": 1,
+    "t": "We measured the garden's perimeter.",
+    "zh": "我们测量了花园的周长。",
+    "cz": [
+     [
+      "花园",
+      3
+     ],
+     [
+      "周长",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Our teacher drew the perimeter of a square field.",
+    "zh": "老师画出了一个正方形场地的周长。",
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "正方形",
+      7
+     ],
+     [
+      "周长",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Guards walked along the perimeter of the camp hourly to stop anyone entering secretly.",
+    "zh": "警卫每小时沿营地周边巡逻，防止任何人偷偷溜进来。",
+    "cz": [
+     [
+      "警卫",
+      0
+     ],
+     [
+      "周边",
+      4
+     ],
+     [
+      "巡逻",
+      8
+     ],
+     [
+      "偷偷",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "periodic",
+  "zh": "周期性的",
+  "syllables": [
+   "pe",
+   "ri",
+   "od",
+   "ic"
+  ],
+  "tones": [
+   2,
+   1,
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "g": 1,
+    "t": "The lamp makes periodic flashes.",
+    "zh": "这盏灯会周期性地闪光。",
+    "cz": [
+     [
+      "灯",
+      1
+     ],
+     [
+      "周期性",
+      3
+     ],
+     [
+      "闪光",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The doctor suggested periodic check-ups for growing children.",
+    "zh": "医生建议成长中的孩子做周期性体检。",
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "孩子",
+      7
+     ],
+     [
+      "周期性",
+      3
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Halley's Comet is a periodic visitor returning to our sky about every seventy-six years.",
+    "zh": "哈雷彗星是一位周期性的访客，大约每七十六年回归我们的天空。",
+    "cz": [
+     [
+      "彗星",
+      1
+     ],
+     [
+      "周期性",
+      4
+     ],
+     [
+      "访客",
+      5
+     ],
+     [
+      "回归",
+      6
+     ],
+     [
+      "天空",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "periodical",
+  "zh": "期刊",
+  "syllables": [
+   "pe",
+   "ri",
+   "od",
+   "i",
+   "cal"
+  ],
+  "tones": [
+   2,
+   1,
+   2,
+   4,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Dad reads a science periodical.",
+    "zh": "爸爸读一本科学期刊。",
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "科学",
+      3
+     ],
+     [
+      "期刊",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The library receives a new periodical every single month.",
+    "zh": "图书馆每个月都会收到一本新期刊。",
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "月",
+      8
+     ],
+     [
+      "期刊",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The professor published his latest research in a well-known periodical read by doctors worldwide.",
+    "zh": "教授把他最新的研究发表在一份全球医生都阅读的知名期刊上。",
+    "cz": [
+     [
+      "教授",
+      1
+     ],
+     [
+      "研究",
+      5
+     ],
+     [
+      "医生",
+      12
+     ],
+     [
+      "阅读",
+      10
+     ],
+     [
+      "期刊",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "peripheral",
+  "zh": "外围的",
+  "syllables": [
+   "pe",
+   "riph",
+   "er",
+   "al"
+  ],
+  "tones": [
+   2,
+   1,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "g": 1,
+    "t": "The farm lies in peripheral hills.",
+    "zh": "农场坐落在外围的山丘里。",
+    "cz": [
+     [
+      "农场",
+      1
+     ],
+     [
+      "外围",
+      4
+     ],
+     [
+      "山丘",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The factory moved to peripheral districts for cheaper land.",
+    "zh": "工厂搬到了地价更便宜的外围城区。",
+    "cz": [
+     [
+      "工厂",
+      1
+     ],
+     [
+      "地价",
+      8
+     ],
+     [
+      "外围",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Computers often need extra memory for handling devices connected through their peripheral ports.",
+    "zh": "电脑常需要额外内存来处理通过外围接口连接的设备。",
+    "cz": [
+     [
+      "电脑",
+      0
+     ],
+     [
+      "内存",
+      4
+     ],
+     [
+      "外围",
+      11
+     ],
+     [
+      "设备",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "perish",
+  "zh": "消亡",
+  "syllables": [
+   "per",
+   "ish"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Flowers perish without any water.",
+    "zh": "没有水，花朵很快就会死亡。",
+    "cz": [
+     [
+      "水",
+      4
+     ],
+     [
+      "花",
+      0
+     ],
+     [
+      "死亡",
+      1
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Many fish perished when the lake dried up.",
+    "zh": "湖水干涸时，许多鱼都死亡了。",
+    "cz": [
+     [
+      "湖水",
+      5
+     ],
+     [
+      "鱼",
+      1
+     ],
+     [
+      "死亡",
+      2
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Ancient ruins remind us that even mighty empires can perish when people stop cooperating.",
+    "zh": "古代遗迹提醒我们，当人们停止合作时，连强大的帝国也会消亡。",
+    "cz": [
+     [
+      "遗迹",
+      1
+     ],
+     [
+      "提醒",
+      2
+     ],
+     [
+      "帝国",
+      7
+     ],
+     [
+      "消亡",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "permeate",
+  "zh": "弥漫",
+  "syllables": [
+   "per",
+   "me",
+   "ate"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Sweet smells permeate the bakery.",
+    "zh": "甜香味弥漫着面包店。",
+    "cz": [
+     [
+      "甜香",
+      0
+     ],
+     [
+      "弥漫",
+      2
+     ],
+     [
+      "面包店",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The smell of fresh bread permeates our house.",
+    "zh": "新鲜面包的香味弥漫了我们的房子。",
+    "cz": [
+     [
+      "面包",
+      4
+     ],
+     [
+      "香味",
+      1
+     ],
+     [
+      "弥漫",
+      5
+     ],
+     [
+      "房子",
+      7
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Sunlight can permeate the morning fog and warm every quiet corner of the field.",
+    "zh": "阳光能透过晨雾，温暖田野上每个安静的角落。",
+    "cz": [
+     [
+      "阳光",
+      0
+     ],
+     [
+      "透过",
+      2
+     ],
+     [
+      "晨雾",
+      5
+     ],
+     [
+      "角落",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "permissible",
+  "zh": "可允许的",
+  "syllables": [
+   "per",
+   "mis",
+   "si",
+   "ble"
+  ],
+  "tones": [
+   2,
+   2,
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Running here is not permissible.",
+    "zh": "在这里奔跑是不被允许的。",
+    "cz": [
+     [
+      "奔跑",
+      0
+     ],
+     [
+      "允许",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Wearing hats indoors is not permissible at this school.",
+    "zh": "在这所学校，室内戴帽子是不被允许的。",
+    "cz": [
+     [
+      "学校",
+      8
+     ],
+     [
+      "戴帽子",
+      1
+     ],
+     [
+      "允许",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The lab manual lists every permissible action so that new students avoid dangerous mistakes.",
+    "zh": "实验手册列出了每一项允许的操作，以便新生避免危险的错误。",
+    "cz": [
+     [
+      "手册",
+      2
+     ],
+     [
+      "允许",
+      5
+     ],
+     [
+      "新生",
+      10
+     ],
+     [
+      "错误",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "perpendicular",
+  "zh": "垂直的",
+  "syllables": [
+   "per",
+   "pen",
+   "dic",
+   "u",
+   "lar"
+  ],
+  "tones": [
+   2,
+   2,
+   1,
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Draw a perpendicular line here.",
+    "zh": "在这里画一条垂直线。",
+    "cz": [
+     [
+      "画",
+      0
+     ],
+     [
+      "垂直",
+      2
+     ],
+     [
+      "线",
+      3
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The mast stands perpendicular to the boat's deck.",
+    "zh": "桅杆与船的甲板垂直。",
+    "cz": [
+     [
+      "桅杆",
+      1
+     ],
+     [
+      "甲板",
+      7
+     ],
+     [
+      "垂直",
+      3
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "In geometry we learned that two walls can meet at a perpendicular ninety-degree angle.",
+    "zh": "在几何课上我们学到，两面墙能以垂直的九十度角相交。",
+    "cz": [
+     [
+      "几何",
+      1
+     ],
+     [
+      "墙",
+      6
+     ],
+     [
+      "垂直",
+      11
+     ],
+     [
+      "相交",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "perpetual",
+  "zh": "永久的",
+  "syllables": [
+   "per",
+   "pet",
+   "u",
+   "al"
+  ],
+  "tones": [
+   2,
+   2,
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "g": 1,
+    "t": "The machine needs perpetual care.",
+    "zh": "这台机器需要持续的照料。",
+    "cz": [
+     [
+      "机器",
+      1
+     ],
+     [
+      "持续",
+      3
+     ],
+     [
+      "照料",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The desert faces perpetual heat during long summers.",
+    "zh": "漫长的夏季里沙漠面临持续的高温。",
+    "cz": [
+     [
+      "沙漠",
+      1
+     ],
+     [
+      "持续",
+      3
+     ],
+     [
+      "高温",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The lighthouse keeper lived in perpetual motion between the light and the stairs.",
+    "zh": "灯塔看守人在照看灯与修楼梯之间持续忙碌。",
+    "cz": [
+     [
+      "灯塔",
+      1
+     ],
+     [
+      "看守",
+      2
+     ],
+     [
+      "持续",
+      5
+     ],
+     [
+      "忙碌",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "perplex",
+  "zh": "使困惑",
+  "syllables": [
+   "per",
+   "plex"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Magic tricks often perplex me.",
+    "zh": "魔术常常使我困惑。",
+    "cz": [
+     [
+      "魔术",
+      0
+     ],
+     [
+      "我",
+      4
+     ],
+     [
+      "困惑",
+      3
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "This strange map will perplex any first-time visitor.",
+    "zh": "这张奇怪的地图会让初次到访的游客困惑。",
+    "cz": [
+     [
+      "地图",
+      2
+     ],
+     [
+      "游客",
+      7
+     ],
+     [
+      "困惑",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The detective admitted that the suspect's contradictory story continued to perplex the entire team.",
+    "zh": "侦探承认，嫌疑人前后矛盾的故事让整个团队都很困惑。",
+    "cz": [
+     [
+      "侦探",
+      1
+     ],
+     [
+      "故事",
+      7
+     ],
+     [
+      "团队",
+      13
+     ],
+     [
+      "困惑",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "persecute",
+  "zh": "迫害",
+  "syllables": [
+   "per",
+   "se",
+   "cute"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Bullies persecute weaker students.",
+    "zh": "恶霸迫害弱小的学生。",
+    "cz": [
+     [
+      "迫害",
+      1
+     ],
+     [
+      "学生",
+      3
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Long ago some rulers persecuted people for their beliefs.",
+    "zh": "很久以前，一些统治者因信仰而迫害他人。",
+    "cz": [
+     [
+      "统治者",
+      3
+     ],
+     [
+      "信仰",
+      8
+     ],
+     [
+      "迫害",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "History books describe how ancient thinkers were persecuted simply for sharing new scientific ideas.",
+    "zh": "历史书记述了古代思想家仅因分享新的科学思想就遭到迫害。",
+    "cz": [
+     [
+      "历史书",
+      0
+     ],
+     [
+      "思想家",
+      5
+     ],
+     [
+      "思想",
+      13
+     ],
+     [
+      "迫害",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "persevere",
+  "zh": "坚持不懈",
+  "syllables": [
+   "per",
+   "se",
+   "vere"
+  ],
+  "tones": [
+   2,
+   1,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Good learners persevere through mistakes.",
+    "zh": "好的学习者会坚持不懈地面对错误。",
+    "cz": [
+     [
+      "学习者",
+      1
+     ],
+     [
+      "坚持不懈",
+      2
+     ],
+     [
+      "错误",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The hiker chose to persevere up the steep trail.",
+    "zh": "那名徒步者坚持着爬上了陡峭的小径。",
+    "cz": [
+     [
+      "徒步者",
+      1
+     ],
+     [
+      "坚持",
+      4
+     ],
+     [
+      "陡峭",
+      7
+     ],
+     [
+      "小径",
+      8
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Scientists persevere for years because one honest experiment can finally unlock a stubborn mystery.",
+    "zh": "科学家们坚持多年，因为一次诚实的实验终于能解开顽固的谜题。",
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "坚持",
+      1
+     ],
+     [
+      "实验",
+      7
+     ],
+     [
+      "谜题",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "persistence",
+  "zh": "坚持",
+  "syllables": [
+   "per",
+   "sis",
+   "tence"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Her persistence impressed the coach.",
+    "zh": "她的坚持打动了教练。",
+    "cz": [
+     [
+      "坚持",
+      1
+     ],
+     [
+      "教练",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The ant's persistence amazed every young observer.",
+    "zh": "蚂蚁的坚持让每个小观察者惊叹。",
+    "cz": [
+     [
+      "蚂蚁",
+      1
+     ],
+     [
+      "坚持",
+      2
+     ],
+     [
+      "观察者",
+      6
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The scientist's persistence paid off when the difficult experiment succeeded after two hundred tries.",
+    "zh": "这位科学家的坚持得到了回报，艰难的实验在两百次尝试后成功了。",
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "坚持",
+      2
+     ],
+     [
+      "实验",
+      8
+     ],
+     [
+      "尝试",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "persistent",
+  "zh": "执着的",
+  "syllables": [
+   "per",
+   "sis",
+   "tent"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "g": 1,
+    "t": "The persistent dog followed us.",
+    "zh": "那只执着的狗一路跟着我们。",
+    "cz": [
+     [
+      "执着",
+      1
+     ],
+     [
+      "狗",
+      2
+     ],
+     [
+      "我们",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Persistent rain kept the whole family indoors all weekend.",
+    "zh": "持续的降雨让全家人整个周末都待在室内。",
+    "cz": [
+     [
+      "持续",
+      0
+     ],
+     [
+      "降雨",
+      1
+     ],
+     [
+      "室内",
+      6
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "A persistent salesman knocked three times before dad finally agreed to listen politely.",
+    "zh": "一位执着的推销员敲了三次门，爸爸才终于同意礼貌地听一听。",
+    "cz": [
+     [
+      "执着",
+      1
+     ],
+     [
+      "推销员",
+      2
+     ],
+     [
+      "爸爸",
+      7
+     ],
+     [
+      "同意",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "perspiration",
+  "zh": "汗水",
+  "syllables": [
+   "per",
+   "spi",
+   "ra",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "g": 1,
+    "t": "His perspiration soaked his shirt.",
+    "zh": "他的汗水浸湿了衬衫。",
+    "cz": [
+     [
+      "汗水",
+      1
+     ],
+     [
+      "衬衫",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Cool perspiration covered the runner's face after the race.",
+    "zh": "长跑结束后，清凉的汗水布满了选手的脸。",
+    "cz": [
+     [
+      "汗水",
+      1
+     ],
+     [
+      "选手",
+      4
+     ],
+     [
+      "脸",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The coach reminded us success is one part inspiration and two parts honest perspiration.",
+    "zh": "教练提醒我们，成功是一分灵感加两分诚实的汗水。",
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "灵感",
+      8
+     ],
+     [
+      "汗水",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "persuasion",
+  "zh": "说服",
+  "syllables": [
+   "per",
+   "sua",
+   "sion"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "g": 1,
+    "t": "He tried persuasion, not force.",
+    "zh": "他靠说服，而不是强迫。",
+    "cz": [
+     [
+      "说服",
+      2
+     ],
+     [
+      "强迫",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Gentle persuasion got the scared kitten into its carrier.",
+    "zh": "温和的说服让受惊的小猫进了笼子。",
+    "cz": [
+     [
+      "说服",
+      1
+     ],
+     [
+      "小猫",
+      5
+     ],
+     [
+      "笼子",
+      8
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "With quiet persuasion our guide convinced the group to visit the smaller museum first.",
+    "zh": "靠着平和的说服，我们的向导说服了全组先去参观较小的博物馆。",
+    "cz": [
+     [
+      "说服",
+      2
+     ],
+     [
+      "向导",
+      4
+     ],
+     [
+      "博物馆",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pertinent",
+  "zh": "有关的",
+  "syllables": [
+   "per",
+   "ti",
+   "nent"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "g": 1,
+    "t": "Ask only pertinent questions.",
+    "zh": "只问相关的问题。",
+    "cz": [
+     [
+      "相关",
+      2
+     ],
+     [
+      "问题",
+      3
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Keep your comments pertinent to our meeting topic.",
+    "zh": "请让你的发言切合我们的会议主题。",
+    "cz": [
+     [
+      "发言",
+      2
+     ],
+     [
+      "切合",
+      3
+     ],
+     [
+      "会议",
+      6
+     ],
+     [
+      "主题",
+      7
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "A good detective records every pertinent detail, even facts that seem unimportant at first.",
+    "zh": "优秀的侦探会记录每一条相关的细节，即使是起初看似不重要的信息。",
+    "cz": [
+     [
+      "侦探",
+      2
+     ],
+     [
+      "记录",
+      3
+     ],
+     [
+      "相关",
+      5
+     ],
+     [
+      "细节",
+      6
+     ],
+     [
+      "信息",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,2089 @@
+[
+ {
+  "word": "rather",
+  "zh": "宁愿；相当",
+  "syllables": [
+   "rath",
+   "er"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "I would rather stay.",
+    "zh": "我宁愿留下来。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "宁愿",
+      2
+     ],
+     [
+      "留下来",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The little dog was rather shy at first.",
+    "zh": "这只小狗起初相当害羞。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "起初",
+      7
+     ],
+     [
+      "相当",
+      4
+     ],
+     [
+      "害羞",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Rather than wait for the bus, we decided to walk home together.",
+    "zh": "我们决定一起走路回家，而不是等公交车。",
+    "g": 3,
+    "cz": [
+     [
+      "一起",
+      6
+     ],
+     [
+      "走路回家",
+      9
+     ],
+     [
+      "而不是",
+      0
+     ],
+     [
+      "公交车",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "realise",
+  "zh": "意识到；实现",
+  "syllables": [
+   "rea",
+   "lise"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I realise my mistake.",
+    "zh": "我意识到我的错误。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "意识到",
+      1
+     ],
+     [
+      "错误",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She didn't realise how late it was.",
+    "zh": "她没有意识到已经很晚了。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "意识到",
+      2
+     ],
+     [
+      "晚",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Only after the exam did he realise the value of daily practice.",
+    "zh": "直到考试之后，他才意识到每天练习的价值。",
+    "g": 3,
+    "cz": [
+     [
+      "考试",
+      3
+     ],
+     [
+      "意识到",
+      6
+     ],
+     [
+      "每天",
+      10
+     ],
+     [
+      "练习",
+      11
+     ],
+     [
+      "价值",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "receive",
+  "zh": "收到；接到",
+  "syllables": [
+   "re",
+   "ceive"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I receive a letter.",
+    "zh": "我收到一封信。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "收到",
+      1
+     ],
+     [
+      "一封信",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Did you receive my email about the trip?",
+    "zh": "你收到我关于旅行的邮件了吗？",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "收到",
+      2
+     ],
+     [
+      "旅行",
+      7
+     ],
+     [
+      "邮件",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every spring, the old teacher receives warm cards from her students.",
+    "zh": "每年春天，这位老教师都会收到学生们温暖的卡片。",
+    "g": 3,
+    "cz": [
+     [
+      "春天",
+      1
+     ],
+     [
+      "老教师",
+      4
+     ],
+     [
+      "收到",
+      5
+     ],
+     [
+      "学生",
+      10
+     ],
+     [
+      "卡片",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "recent",
+  "zh": "最近的",
+  "syllables": [
+   "re",
+   "cent"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is a recent photo.",
+    "zh": "这是一张近期的照片。",
+    "g": 1,
+    "cz": [
+     [
+      "这是",
+      0
+     ],
+     [
+      "近期",
+      3
+     ],
+     [
+      "照片",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Their team won two recent games in a row.",
+    "zh": "他们的队伍最近连赢了两场比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "队伍",
+      1
+     ],
+     [
+      "最近",
+      4
+     ],
+     [
+      "连赢",
+      5
+     ],
+     [
+      "比赛",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In recent years, more families have moved to this quiet town.",
+    "zh": "近年来，更多家庭搬到了这个安静的小镇。",
+    "g": 3,
+    "cz": [
+     [
+      "近年来",
+      1
+     ],
+     [
+      "家庭",
+      4
+     ],
+     [
+      "搬到",
+      6
+     ],
+     [
+      "安静",
+      9
+     ],
+     [
+      "小镇",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "recite",
+  "zh": "背诵；朗诵",
+  "syllables": [
+   "re",
+   "cite"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I can recite poems.",
+    "zh": "我会背诵诗歌。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "背诵",
+      2
+     ],
+     [
+      "诗歌",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She loves to recite her favourite poem.",
+    "zh": "她喜欢背诵她最喜欢的诗。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "背诵",
+      3
+     ],
+     [
+      "最喜欢",
+      5
+     ],
+     [
+      "诗",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The young girl stood up and recited a famous Tang poem clearly.",
+    "zh": "小女孩站了起来，清晰地背诵了一首著名的唐诗。",
+    "g": 3,
+    "cz": [
+     [
+      "小女孩",
+      2
+     ],
+     [
+      "背诵",
+      6
+     ],
+     [
+      "著名",
+      8
+     ],
+     [
+      "唐诗",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "recorder",
+  "zh": "竖笛；录音机",
+  "syllables": [
+   "re",
+   "cor",
+   "der"
+  ],
+  "tones": [
+   3,
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I play the recorder.",
+    "zh": "我吹竖笛。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "吹",
+      1
+     ],
+     [
+      "竖笛",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We learn sweet songs on the recorder.",
+    "zh": "我们用竖笛学习动听的歌曲。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "竖笛",
+      6
+     ],
+     [
+      "动听",
+      2
+     ],
+     [
+      "歌曲",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa used an old recorder to save grandma's favourite songs.",
+    "zh": "爷爷用一台旧录音机保存了奶奶最喜欢的歌曲。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "录音机",
+      4
+     ],
+     [
+      "保存",
+      6
+     ],
+     [
+      "奶奶",
+      7
+     ],
+     [
+      "歌曲",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "refuse",
+  "zh": "拒绝",
+  "syllables": [
+   "re",
+   "fuse"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They refuse to go.",
+    "zh": "他们拒绝去。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "拒绝",
+      1
+     ],
+     [
+      "去",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The kind boy never refuses to help his friends.",
+    "zh": "善良的男孩从不拒绝帮助他的朋友。",
+    "g": 2,
+    "cz": [
+     [
+      "善良",
+      1
+     ],
+     [
+      "男孩",
+      2
+     ],
+     [
+      "拒绝",
+      4
+     ],
+     [
+      "朋友",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Although the prize was big, she refused to give up her studies.",
+    "zh": "虽然奖品很大，她还是拒绝放弃学业。",
+    "g": 3,
+    "cz": [
+     [
+      "奖品",
+      2
+     ],
+     [
+      "拒绝",
+      6
+     ],
+     [
+      "放弃",
+      8
+     ],
+     [
+      "学业",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "regard",
+  "zh": "看待；认为",
+  "syllables": [
+   "re",
+   "gard"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "He regards her as family.",
+    "zh": "他把她看作家人。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "看作",
+      1
+     ],
+     [
+      "家人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "People regard the old library as a treasure.",
+    "zh": "人们把这座旧图书馆看作珍宝。",
+    "g": 2,
+    "cz": [
+     [
+      "人们",
+      0
+     ],
+     [
+      "旧",
+      3
+     ],
+     [
+      "图书馆",
+      4
+     ],
+     [
+      "看作",
+      1
+     ],
+     [
+      "珍宝",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "We should regard every small mistake as a chance to learn something new.",
+    "zh": "我们应该把每一个小错误看作学习新东西的机会。",
+    "g": 3,
+    "cz": [
+     [
+      "应该",
+      1
+     ],
+     [
+      "错误",
+      5
+     ],
+     [
+      "看作",
+      2
+     ],
+     [
+      "学习",
+      10
+     ],
+     [
+      "机会",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "regret",
+  "zh": "后悔；遗憾",
+  "syllables": [
+   "re",
+   "gret"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I regret my words.",
+    "zh": "我后悔我说的话。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "后悔",
+      1
+     ],
+     [
+      "话",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "You will regret missing your friend's birthday party.",
+    "zh": "你会后悔错过朋友的生日聚会。",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "后悔",
+      2
+     ],
+     [
+      "错过",
+      3
+     ],
+     [
+      "生日聚会",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Looking back, the old man never regretted the years he spent teaching.",
+    "zh": "回首往事，老人从不后悔他教书度过的岁月。",
+    "g": 3,
+    "cz": [
+     [
+      "老人",
+      4
+     ],
+     [
+      "后悔",
+      6
+     ],
+     [
+      "教书",
+      11
+     ],
+     [
+      "岁月",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "remain",
+  "zh": "保持；留下",
+  "syllables": [
+   "re",
+   "main"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please remain in your seats.",
+    "zh": "请留在座位上。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "留在",
+      1
+     ],
+     [
+      "座位",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The museum will remain open until eight tonight.",
+    "zh": "博物馆今晚将开放到八点。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "今晚",
+      7
+     ],
+     [
+      "开放",
+      3
+     ],
+     [
+      "八点",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "These old photos will remain in our hearts for many long years.",
+    "zh": "这些旧照片将长留在我们心中许多年。",
+    "g": 3,
+    "cz": [
+     [
+      "旧照片",
+      2
+     ],
+     [
+      "长留",
+      4
+     ],
+     [
+      "心中",
+      7
+     ],
+     [
+      "许多年",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "repair",
+  "zh": "修理",
+  "syllables": [
+   "re",
+   "pair"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Dad can repair bikes.",
+    "zh": "爸爸会修理自行车。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "修理",
+      2
+     ],
+     [
+      "自行车",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Uncle Wang repairs old toys and gives them away.",
+    "zh": "王叔叔修理旧玩具并把它们送人。",
+    "g": 2,
+    "cz": [
+     [
+      "王叔叔",
+      0
+     ],
+     [
+      "修理",
+      2
+     ],
+     [
+      "旧玩具",
+      4
+     ],
+     [
+      "送人",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The students repaired the broken benches in the park last weekend.",
+    "zh": "上周末，学生们修理了公园里破损的长椅。",
+    "g": 3,
+    "cz": [
+     [
+      "上周末",
+      9
+     ],
+     [
+      "学生",
+      1
+     ],
+     [
+      "修理",
+      2
+     ],
+     [
+      "长椅",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "repeat",
+  "zh": "重复",
+  "syllables": [
+   "re",
+   "peat"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please repeat the word.",
+    "zh": "请重复这个词。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "重复",
+      1
+     ],
+     [
+      "词",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher repeats new words so everyone can hear.",
+    "zh": "老师重复新单词，让每个人都能听见。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "重复",
+      2
+     ],
+     [
+      "新单词",
+      4
+     ],
+     [
+      "每个人",
+      6
+     ],
+     [
+      "听见",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The little parrot repeated everything my brother said, and we all laughed.",
+    "zh": "小鹦鹉重复了我哥哥说的一切，我们都笑了。",
+    "g": 3,
+    "cz": [
+     [
+      "小鹦鹉",
+      1
+     ],
+     [
+      "重复",
+      3
+     ],
+     [
+      "哥哥",
+      6
+     ],
+     [
+      "我们",
+      9
+     ],
+     [
+      "笑了",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reply",
+  "zh": "回复；回答",
+  "syllables": [
+   "re",
+   "ply"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please reply to me.",
+    "zh": "请尽快回复我。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "回复",
+      1
+     ],
+     [
+      "我",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He always replies to my messages after dinner.",
+    "zh": "他总是在晚饭后回复我的消息。",
+    "g": 2,
+    "cz": [
+     [
+      "总是",
+      1
+     ],
+     [
+      "晚饭",
+      7
+     ],
+     [
+      "回复",
+      2
+     ],
+     [
+      "消息",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She smiled and replied that she would love to join our club.",
+    "zh": "她微笑着回复说她很乐意加入我们的俱乐部。",
+    "g": 3,
+    "cz": [
+     [
+      "微笑",
+      1
+     ],
+     [
+      "回复",
+      3
+     ],
+     [
+      "加入",
+      9
+     ],
+     [
+      "俱乐部",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "require",
+  "zh": "需要；要求",
+  "syllables": [
+   "re",
+   "quire"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Plants require water and light.",
+    "zh": "植物需要水和光。",
+    "g": 1,
+    "cz": [
+     [
+      "植物",
+      0
+     ],
+     [
+      "需要",
+      1
+     ],
+     [
+      "水",
+      2
+     ],
+     [
+      "光",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This recipe requires only three simple things.",
+    "zh": "这个食谱只需要三样简单的东西。",
+    "g": 2,
+    "cz": [
+     [
+      "食谱",
+      1
+     ],
+     [
+      "只需要",
+      2
+     ],
+     [
+      "简单",
+      5
+     ],
+     [
+      "东西",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Growing a beautiful garden requires patience and a lot of care.",
+    "zh": "打造一个美丽的花园需要耐心和大量的照料。",
+    "g": 3,
+    "cz": [
+     [
+      "花园",
+      3
+     ],
+     [
+      "需要",
+      4
+     ],
+     [
+      "耐心",
+      5
+     ],
+     [
+      "照料",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "research",
+  "zh": "研究",
+  "syllables": [
+   "re",
+   "search"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I do research on birds.",
+    "zh": "我做鸟类研究。",
+    "g": 1,
+    "cz": [
+     [
+      "做",
+      1
+     ],
+     [
+      "鸟类",
+      4
+     ],
+     [
+      "研究",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The students research sea animals for their science project.",
+    "zh": "学生们为科学项目研究海洋动物。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      1
+     ],
+     [
+      "科学项目",
+      7
+     ],
+     [
+      "研究",
+      2
+     ],
+     [
+      "海洋动物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Years of careful research helped the doctors find a better cure.",
+    "zh": "多年细致的研究帮助医生找到了更好的疗法。",
+    "g": 3,
+    "cz": [
+     [
+      "细致",
+      2
+     ],
+     [
+      "研究",
+      3
+     ],
+     [
+      "帮助",
+      4
+     ],
+     [
+      "医生",
+      6
+     ],
+     [
+      "疗法",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "retell",
+  "zh": "复述",
+  "syllables": [
+   "re",
+   "tell"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please retell the story.",
+    "zh": "请复述这个故事。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "复述",
+      1
+     ],
+     [
+      "故事",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Can you retell the story in your own words?",
+    "zh": "你能用自己的话复述这个故事吗？",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "自己的话",
+      6
+     ],
+     [
+      "复述",
+      2
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to retell the folk tale to our parents.",
+    "zh": "老师让我们把民间故事复述给父母听。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "民间故事",
+      7
+     ],
+     [
+      "复述",
+      5
+     ],
+     [
+      "父母",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "return",
+  "zh": "返回；归还",
+  "syllables": [
+   "re",
+   "turn"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Birds return in spring.",
+    "zh": "鸟儿春天回来。",
+    "g": 1,
+    "cz": [
+     [
+      "鸟儿",
+      0
+     ],
+     [
+      "春天",
+      3
+     ],
+     [
+      "回来",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Please return these books to the library by Friday.",
+    "zh": "请在周五之前把这些书还给图书馆。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "周五",
+      8
+     ],
+     [
+      "书",
+      3
+     ],
+     [
+      "还给",
+      1
+     ],
+     [
+      "图书馆",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The lost dog found its way home and returned to its family safely.",
+    "zh": "走失的狗找到了回家的路，安全地回到了家人身边。",
+    "g": 3,
+    "cz": [
+     [
+      "走失",
+      1
+     ],
+     [
+      "狗",
+      2
+     ],
+     [
+      "回家",
+      5
+     ],
+     [
+      "回到",
+      8
+     ],
+     [
+      "家人",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "review",
+  "zh": "复习；回顾",
+  "syllables": [
+   "re",
+   "view"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Let's review our words.",
+    "zh": "我们复习单词吧。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "复习",
+      1
+     ],
+     [
+      "单词",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She reviews her notes before every maths test.",
+    "zh": "每次数学考试前她都复习笔记。",
+    "g": 2,
+    "cz": [
+     [
+      "数学",
+      6
+     ],
+     [
+      "考试",
+      7
+     ],
+     [
+      "复习",
+      1
+     ],
+     [
+      "笔记",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Before the final exam, the whole class reviewed the difficult grammar together.",
+    "zh": "期末考试前，全班一起复习了难懂的语法。",
+    "g": 3,
+    "cz": [
+     [
+      "期末考试",
+      3
+     ],
+     [
+      "全班",
+      5
+     ],
+     [
+      "一起",
+      11
+     ],
+     [
+      "复习",
+      7
+     ],
+     [
+      "语法",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "riddle",
+  "zh": "谜语",
+  "syllables": [
+   "rid",
+   "dle"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like this riddle.",
+    "zh": "我喜欢这个谜语。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "谜语",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa told us a funny riddle at dinner.",
+    "zh": "晚饭时爷爷给我们讲了一个有趣的谜语。",
+    "g": 2,
+    "cz": [
+     [
+      "晚饭",
+      7
+     ],
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "有趣",
+      4
+     ],
+     [
+      "谜语",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Nobody in the class could solve the clever riddle the new boy wrote.",
+    "zh": "班里没有人能解开新来的男孩写的那个巧妙的谜语。",
+    "g": 3,
+    "cz": [
+     [
+      "班里",
+      3
+     ],
+     [
+      "解开",
+      5
+     ],
+     [
+      "男孩",
+      11
+     ],
+     [
+      "巧妙",
+      7
+     ],
+     [
+      "谜语",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rock",
+  "zh": "岩石",
+  "syllables": [
+   "rock"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I sit on a rock.",
+    "zh": "我坐在一块岩石上。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "坐",
+      1
+     ],
+     [
+      "岩石",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Smooth rocks line the edge of the quiet river.",
+    "zh": "光滑的岩石排列在安静的河边。",
+    "g": 2,
+    "cz": [
+     [
+      "光滑",
+      0
+     ],
+     [
+      "岩石",
+      1
+     ],
+     [
+      "安静",
+      7
+     ],
+     [
+      "河边",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The children climbed the big rock to watch the sunset over the sea.",
+    "zh": "孩子们爬上大岩石去看海上的日落。",
+    "g": 3,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "爬上",
+      2
+     ],
+     [
+      "岩石",
+      5
+     ],
+     [
+      "海上",
+      11
+     ],
+     [
+      "日落",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rope",
+  "zh": "绳子",
+  "syllables": [
+   "rope"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Pull the rope, please.",
+    "zh": "请拉绳子。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      3
+     ],
+     [
+      "拉",
+      0
+     ],
+     [
+      "绳子",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The jumper swings the long rope round and round.",
+    "zh": "跳绳的人把长绳子一圈一圈地甩。",
+    "g": 2,
+    "cz": [
+     [
+      "跳绳",
+      1
+     ],
+     [
+      "长绳子",
+      5
+     ],
+     [
+      "甩",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "During sports day, two friends turned the rope while others jumped in pairs.",
+    "zh": "运动会那天，两个朋友摇绳子，其他人成对跳。",
+    "g": 3,
+    "cz": [
+     [
+      "运动会",
+      2
+     ],
+     [
+      "朋友",
+      4
+     ],
+     [
+      "摇绳子",
+      7
+     ],
+     [
+      "成对",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rose",
+  "zh": "玫瑰",
+  "syllables": [
+   "rose"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The rose is red.",
+    "zh": "玫瑰是红色的。",
+    "g": 1,
+    "cz": [
+     [
+      "玫瑰",
+      1
+     ],
+     [
+      "是",
+      2
+     ],
+     [
+      "红色的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom plants sweet roses beside our front door.",
+    "zh": "妈妈在门前种了芳香的玫瑰。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "门前",
+      6
+     ],
+     [
+      "种",
+      1
+     ],
+     [
+      "玫瑰",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "On Teachers' Day, every student gave the kind teacher a fresh rose.",
+    "zh": "教师节那天，每个学生都送给善良的老师一支新鲜的玫瑰。",
+    "g": 3,
+    "cz": [
+     [
+      "教师节",
+      2
+     ],
+     [
+      "学生",
+      4
+     ],
+     [
+      "老师",
+      8
+     ],
+     [
+      "新鲜",
+      10
+     ],
+     [
+      "玫瑰",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "row",
+  "zh": "一排；划船",
+  "syllables": [
+   "row"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We sat in a row.",
+    "zh": "我们坐成一排。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "坐",
+      1
+     ],
+     [
+      "一排",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The students row across the lake every Sunday morning.",
+    "zh": "学生们每周日早上划船穿过湖面。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      1
+     ],
+     [
+      "周日",
+      6
+     ],
+     [
+      "早上",
+      7
+     ],
+     [
+      "划船",
+      2
+     ],
+     [
+      "湖面",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the library, our teacher showed us a whole row of picture books.",
+    "zh": "在图书馆里，老师给我们看了整整一排图画书。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      2
+     ],
+     [
+      "老师",
+      4
+     ],
+     [
+      "一排",
+      9
+     ],
+     [
+      "图画书",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rubber",
+  "zh": "橡皮",
+  "syllables": [
+   "rub",
+   "ber"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My rubber is white.",
+    "zh": "我的橡皮是白色的。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "橡皮",
+      1
+     ],
+     [
+      "白色",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "I borrowed a rubber to clean my wrong answer.",
+    "zh": "我借了一块橡皮来擦掉错误的答案。",
+    "g": 2,
+    "cz": [
+     [
+      "借",
+      1
+     ],
+     [
+      "橡皮",
+      3
+     ],
+     [
+      "错误",
+      7
+     ],
+     [
+      "答案",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Soft rubber soles make running shoes comfortable for long sports lessons.",
+    "zh": "柔软的橡胶鞋底让跑步鞋在长时间的体育课上很舒适。",
+    "g": 3,
+    "cz": [
+     [
+      "柔软",
+      0
+     ],
+     [
+      "橡胶",
+      1
+     ],
+     [
+      "体育课",
+      9
+     ],
+     [
+      "舒适",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rubbish",
+  "zh": "垃圾",
+  "syllables": [
+   "rub",
+   "bish"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Put rubbish in the bin.",
+    "zh": "把垃圾放进垃圾桶。",
+    "g": 1,
+    "cz": [
+     [
+      "垃圾",
+      1
+     ],
+     [
+      "放",
+      0
+     ],
+     [
+      "垃圾桶",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please take the rubbish out after breakfast.",
+    "zh": "请在早饭后把垃圾拿出去。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "早饭",
+      6
+     ],
+     [
+      "垃圾",
+      3
+     ],
+     [
+      "拿出去",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our class cleaned the playground and picked up every piece of rubbish.",
+    "zh": "我们班打扫了操场，捡起了每一片垃圾。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班",
+      0
+     ],
+     [
+      "打扫",
+      2
+     ],
+     [
+      "操场",
+      4
+     ],
+     [
+      "捡起",
+      6
+     ],
+     [
+      "垃圾",
+      11
+     ]
+    ]
+   }
+  ]
+ }
+]

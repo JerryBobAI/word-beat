@@ -1,0 +1,1851 @@
+[
+ {
+  "word": "blink",
+  "zh": "眨眼",
+  "syllables": [
+   "blink"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Rabbits blink very slowly.",
+    "zh": "兔子眨眼很慢。",
+    "g": 1,
+    "cz": [
+     [
+      "兔子",
+      0
+     ],
+     [
+      "眨眼",
+      1
+     ],
+     [
+      "很慢",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Blink your eyes when the light gets bright.",
+    "zh": "灯光变亮时，请眨眨眼睛。",
+    "g": 2,
+    "cz": [
+     [
+      "灯光变亮时",
+      7
+     ],
+     [
+      "请眨眨眼睛",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "The little girl tried not to blink during the staring game with her cat.",
+    "zh": "小女孩在和小猫玩瞪眼游戏时，尽量不眨眼。",
+    "g": 3,
+    "cz": [
+     [
+      "小女孩",
+      2
+     ],
+     [
+      "瞪眼游戏",
+      9
+     ],
+     [
+      "不眨眼",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "blond",
+  "zh": "金发的",
+  "syllables": [
+   "blond"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My cousin has blond hair.",
+    "zh": "我的表姐有一头金发。",
+    "g": 1,
+    "cz": [
+     [
+      "我的表姐",
+      1
+     ],
+     [
+      "金发",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The blond boy sits next to me in class.",
+    "zh": "那个金发男孩坐在我旁边。",
+    "g": 2,
+    "cz": [
+     [
+      "那个金发男孩",
+      1
+     ],
+     [
+      "坐在我旁边",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our new neighbor is a blond lady who brings cookies every Sunday afternoon.",
+    "zh": "我们的新邻居是一位金发女士，每周日下午都带饼干来。",
+    "g": 3,
+    "cz": [
+     [
+      "我们的新邻居",
+      2
+     ],
+     [
+      "金发女士",
+      5
+     ],
+     [
+      "每周日下午",
+      11
+     ],
+     [
+      "饼干",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "blunder",
+  "zh": "大错",
+  "syllables": [
+   "blun",
+   "der"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I made a blunder today.",
+    "zh": "我今天犯了个大错。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "犯了个大错",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He made a blunder and lost the chess game.",
+    "zh": "他走错一步，输掉了这盘棋。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "走错一步",
+      3
+     ],
+     [
+      "这盘棋",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our team made a big blunder, and the other team scored easily.",
+    "zh": "我们队犯了个大错，对方轻松得分了。",
+    "g": 3,
+    "cz": [
+     [
+      "我们队",
+      0
+     ],
+     [
+      "犯了个大错",
+      5
+     ],
+     [
+      "对方",
+      8
+     ],
+     [
+      "轻松得分了",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bluntly",
+  "zh": "直率地",
+  "syllables": [
+   "blunt",
+   "ly"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "My aunt speaks very bluntly.",
+    "zh": "我姑姑说话很直率。",
+    "g": 1,
+    "cz": [
+     [
+      "我姑姑",
+      1
+     ],
+     [
+      "很直率",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa bluntly told me my drawing was messy.",
+    "zh": "爷爷直率地说我的画很乱。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "直率地",
+      1
+     ],
+     [
+      "我的画",
+      5
+     ],
+     [
+      "很乱",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The coach spoke bluntly to the team after they lost the easy match.",
+    "zh": "球队输了这场容易的比赛后，教练说得很直率。",
+    "g": 3,
+    "cz": [
+     [
+      "球队",
+      6
+     ],
+     [
+      "比赛",
+      12
+     ],
+     [
+      "教练",
+      1
+     ],
+     [
+      "很直率",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "blur",
+  "zh": "模糊",
+  "syllables": [
+   "blur"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The photo is a blur.",
+    "zh": "这张照片很模糊。",
+    "g": 1,
+    "cz": [
+     [
+      "照片",
+      1
+     ],
+     [
+      "很模糊",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Rain on the window made the view a blur.",
+    "zh": "窗上的雨水让外面的景色一片模糊。",
+    "g": 2,
+    "cz": [
+     [
+      "窗上的雨水",
+      0
+     ],
+     [
+      "景色",
+      6
+     ],
+     [
+      "一片模糊",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Without my glasses, the words on the board become a blur.",
+    "zh": "不戴眼镜时，黑板上的字都变得模糊。",
+    "g": 3,
+    "cz": [
+     [
+      "不戴眼镜",
+      0
+     ],
+     [
+      "黑板上的字",
+      4
+     ],
+     [
+      "模糊",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "blush",
+  "zh": "脸红",
+  "syllables": [
+   "blush"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Tom begins to blush.",
+    "zh": "汤姆开始脸红了。",
+    "g": 1,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "脸红",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She will blush if you sing to her.",
+    "zh": "如果你给她唱歌，她会脸红的。",
+    "g": 2,
+    "cz": [
+     [
+      "如果",
+      3
+     ],
+     [
+      "给她唱歌",
+      5
+     ],
+     [
+      "脸红",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The shy boy started to blush when the class sang him a birthday song.",
+    "zh": "全班给他唱生日歌时，害羞的男孩脸红了。",
+    "g": 3,
+    "cz": [
+     [
+      "全班",
+      8
+     ],
+     [
+      "生日歌",
+      12
+     ],
+     [
+      "害羞的男孩",
+      2
+     ],
+     [
+      "脸红",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "boiler",
+  "zh": "锅炉",
+  "syllables": [
+   "boil",
+   "er"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old boiler is noisy.",
+    "zh": "这台旧锅炉很吵。",
+    "g": 1,
+    "cz": [
+     [
+      "旧锅炉",
+      2
+     ],
+     [
+      "很吵",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma's boiler keeps the whole house warm in winter.",
+    "zh": "奶奶家的锅炉让整个房子冬天都很暖和。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶家的锅炉",
+      1
+     ],
+     [
+      "整个房子",
+      5
+     ],
+     [
+      "冬天",
+      8
+     ],
+     [
+      "暖和",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The worker came to fix our broken boiler before the cold weather arrived.",
+    "zh": "天气变冷之前，工人来修好了我们坏掉的锅炉。",
+    "g": 3,
+    "cz": [
+     [
+      "天气",
+      11
+     ],
+     [
+      "工人",
+      1
+     ],
+     [
+      "修好",
+      4
+     ],
+     [
+      "坏掉的锅炉",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bourgeois",
+  "zh": "资产阶级",
+  "syllables": [
+   "bour",
+   "geois"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We read about the bourgeois.",
+    "zh": "我们读了关于资产阶级的内容。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "资产阶级",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In history we learned about the bourgeois of France.",
+    "zh": "历史课上我们了解了法国的资产阶级。",
+    "g": 2,
+    "cz": [
+     [
+      "历史课",
+      1
+     ],
+     [
+      "法国的",
+      8
+     ],
+     [
+      "资产阶级",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The museum has paintings that show how the bourgeois lived two hundred years ago.",
+    "zh": "博物馆里的画作展示了资产阶级两百年前的生活。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "画作",
+      3
+     ],
+     [
+      "资产阶级",
+      8
+     ],
+     [
+      "两百年前",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brace",
+  "zh": "支架；牙套",
+  "syllables": [
+   "brace"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Ben wears a knee brace.",
+    "zh": "本戴着膝盖支架。",
+    "g": 1,
+    "cz": [
+     [
+      "本",
+      0
+     ],
+     [
+      "膝盖支架",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My tooth brace feels tight after the dentist visit.",
+    "zh": "看完牙医后，我的牙套觉得很紧。",
+    "g": 2,
+    "cz": [
+     [
+      "牙医",
+      7
+     ],
+     [
+      "牙套",
+      2
+     ],
+     [
+      "很紧",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After hurting his knee at soccer practice, Tim wore a brace for six weeks.",
+    "zh": "在足球训练中膝盖受伤后，蒂姆戴了六个星期支架。",
+    "g": 3,
+    "cz": [
+     [
+      "足球训练",
+      5
+     ],
+     [
+      "膝盖",
+      3
+     ],
+     [
+      "六个星期",
+      13
+     ],
+     [
+      "支架",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "breakdown",
+  "zh": "故障",
+  "syllables": [
+   "break",
+   "down"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our car had a breakdown.",
+    "zh": "我们的车出了故障。",
+    "g": 1,
+    "cz": [
+     [
+      "车",
+      1
+     ],
+     [
+      "出了故障",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A breakdown stopped the bus on the busy road.",
+    "zh": "一次故障让公共汽车停在了繁忙的路上。",
+    "g": 2,
+    "cz": [
+     [
+      "故障",
+      1
+     ],
+     [
+      "公共汽车",
+      4
+     ],
+     [
+      "繁忙的路上",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Dad checked the engine carefully because the old truck had a breakdown last winter.",
+    "zh": "因为旧卡车去年冬天出过故障，爸爸仔细检查了发动机。",
+    "g": 3,
+    "cz": [
+     [
+      "旧卡车",
+      8
+     ],
+     [
+      "去年冬天",
+      13
+     ],
+     [
+      "故障",
+      11
+     ],
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "发动机",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bribe",
+  "zh": "贿赂",
+  "syllables": [
+   "bribe"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Do not bribe the dog!",
+    "zh": "不可以贿赂小狗！",
+    "g": 1,
+    "cz": [
+     [
+      "不可以",
+      1
+     ],
+     [
+      "贿赂",
+      2
+     ],
+     [
+      "小狗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He tried to bribe the guard with two cookies.",
+    "zh": "他想用两块饼干贿赂门卫。",
+    "g": 2,
+    "cz": [
+     [
+      "他想",
+      0
+     ],
+     [
+      "饼干",
+      8
+     ],
+     [
+      "贿赂",
+      3
+     ],
+     [
+      "门卫",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The referee refused the cake because no one may bribe him before a game.",
+    "zh": "裁判拒收了那块蛋糕，因为谁都不能在比赛前贿赂他。",
+    "g": 3,
+    "cz": [
+     [
+      "裁判",
+      1
+     ],
+     [
+      "蛋糕",
+      4
+     ],
+     [
+      "比赛",
+      13
+     ],
+     [
+      "贿赂",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bridle",
+  "zh": "马勒",
+  "syllables": [
+   "bri",
+   "dle"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The horse wears a bridle.",
+    "zh": "马戴着马勒。",
+    "g": 1,
+    "cz": [
+     [
+      "马",
+      1
+     ],
+     [
+      "马勒",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad cleaned the leather bridle in the warm sunshine.",
+    "zh": "爸爸在暖和的阳光下清洗皮马勒。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "阳光",
+      8
+     ],
+     [
+      "皮马勒",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Before the riding lesson, the coach showed me how to fit the bridle.",
+    "zh": "上马术课前，教练教我怎样给马戴上马勒。",
+    "g": 3,
+    "cz": [
+     [
+      "马术课",
+      3
+     ],
+     [
+      "教练",
+      5
+     ],
+     [
+      "马勒",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brightness",
+  "zh": "亮度",
+  "syllables": [
+   "bright",
+   "ness"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Turn down the brightness, please.",
+    "zh": "请把亮度调低。",
+    "g": 1,
+    "cz": [
+     [
+      "亮度",
+      3
+     ],
+     [
+      "调低",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "The screen's brightness hurts my eyes at night.",
+    "zh": "晚上屏幕的亮度伤我的眼睛。",
+    "g": 2,
+    "cz": [
+     [
+      "晚上",
+      7
+     ],
+     [
+      "屏幕的",
+      1
+     ],
+     [
+      "亮度",
+      2
+     ],
+     [
+      "眼睛",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We changed the lamp's brightness so the baby could sleep in the next room.",
+    "zh": "我们调了灯的亮度，让隔壁的宝宝能睡觉。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "灯的亮度",
+      4
+     ],
+     [
+      "隔壁的宝宝",
+      7
+     ],
+     [
+      "睡觉",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "broaden",
+  "zh": "拓宽",
+  "syllables": [
+   "broad",
+   "en"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Reading can broaden your mind.",
+    "zh": "阅读能拓宽你的思维。",
+    "g": 1,
+    "cz": [
+     [
+      "阅读",
+      0
+     ],
+     [
+      "拓宽",
+      2
+     ],
+     [
+      "思维",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Trips to new places broaden a child's world.",
+    "zh": "去新地方的旅行能拓宽孩子的世界。",
+    "g": 2,
+    "cz": [
+     [
+      "去新地方的旅行",
+      0
+     ],
+     [
+      "拓宽",
+      4
+     ],
+     [
+      "孩子的世界",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher says that learning music will broaden what we know about other countries.",
+    "zh": "老师说，学音乐会拓宽我们对其他国家的了解。",
+    "g": 3,
+    "cz": [
+     [
+      "老师说",
+      1
+     ],
+     [
+      "学音乐",
+      5
+     ],
+     [
+      "拓宽",
+      7
+     ],
+     [
+      "其他国家",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "browse",
+  "zh": "浏览",
+  "syllables": [
+   "browse"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I browse book stores.",
+    "zh": "我逛书店浏览图书。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "书店",
+      3
+     ],
+     [
+      "浏览",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We browse the library shelves for funny books.",
+    "zh": "我们在图书馆书架上浏览有趣的书。",
+    "g": 2,
+    "cz": [
+     [
+      "图书馆",
+      3
+     ],
+     [
+      "书架",
+      4
+     ],
+     [
+      "浏览",
+      1
+     ],
+     [
+      "有趣的书",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "On rainy afternoons my sister likes to browse the old bookshop near our school.",
+    "zh": "下雨的下午，姐姐喜欢去学校附近的旧书店浏览图书。",
+    "g": 3,
+    "cz": [
+     [
+      "下雨的下午",
+      1
+     ],
+     [
+      "姐姐",
+      4
+     ],
+     [
+      "学校附近",
+      13
+     ],
+     [
+      "旧书店",
+      10
+     ],
+     [
+      "浏览",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brutal",
+  "zh": "残酷的",
+  "syllables": [
+   "bru",
+   "tal"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That was a brutal workout.",
+    "zh": "那是一次残酷的锻炼。",
+    "g": 1,
+    "cz": [
+     [
+      "一次残酷的",
+      3
+     ],
+     [
+      "锻炼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The game was brutal, but we never gave up.",
+    "zh": "比赛很残酷，但我们从没放弃。",
+    "g": 2,
+    "cz": [
+     [
+      "比赛",
+      1
+     ],
+     [
+      "残酷",
+      3
+     ],
+     [
+      "放弃",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The training was so brutal that even the strongest players asked for a rest.",
+    "zh": "训练残酷得连最强壮的队员都要求休息一会儿。",
+    "g": 3,
+    "cz": [
+     [
+      "训练",
+      1
+     ],
+     [
+      "残酷",
+      4
+     ],
+     [
+      "队员",
+      9
+     ],
+     [
+      "休息",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "buffalo",
+  "zh": "水牛",
+  "syllables": [
+   "buf",
+   "fa",
+   "lo"
+  ],
+  "tones": [
+   1,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A big buffalo drinks water.",
+    "zh": "一头大水牛在喝水。",
+    "g": 1,
+    "cz": [
+     [
+      "大水牛",
+      2
+     ],
+     [
+      "喝水",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The water buffalo works hard in the muddy field.",
+    "zh": "水牛在泥泞的田里努力干活。",
+    "g": 2,
+    "cz": [
+     [
+      "水牛",
+      2
+     ],
+     [
+      "泥泞的田",
+      7
+     ],
+     [
+      "干活",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The farmer let his buffalo rest under a tree when the sun grew hot.",
+    "zh": "太阳变热时，农夫让他的水牛在树下休息。",
+    "g": 3,
+    "cz": [
+     [
+      "太阳",
+      11
+     ],
+     [
+      "农夫",
+      1
+     ],
+     [
+      "水牛",
+      4
+     ],
+     [
+      "树下",
+      8
+     ],
+     [
+      "休息",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bug",
+  "zh": "虫子",
+  "syllables": [
+   "bug"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Look at that green bug!",
+    "zh": "看那只绿色的虫子！",
+    "g": 1,
+    "cz": [
+     [
+      "看",
+      0
+     ],
+     [
+      "绿色的",
+      3
+     ],
+     [
+      "虫子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A tiny bug crawled across my notebook.",
+    "zh": "一只小虫子爬过我的笔记本。",
+    "g": 2,
+    "cz": [
+     [
+      "小虫子",
+      2
+     ],
+     [
+      "笔记本",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa says the bug that lights up at night is called a firefly.",
+    "zh": "爷爷说，晚上会发光的虫子叫萤火虫。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "发光",
+      5
+     ],
+     [
+      "虫子",
+      3
+     ],
+     [
+      "萤火虫",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bugle",
+  "zh": "军号",
+  "syllables": [
+   "bu",
+   "gle"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He plays a silver bugle.",
+    "zh": "他吹一把银色的军号。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "银色",
+      3
+     ],
+     [
+      "军号",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The scout woke us with a loud bugle call.",
+    "zh": "童子军用响亮的军号声叫醒了我们。",
+    "g": 2,
+    "cz": [
+     [
+      "童子军",
+      1
+     ],
+     [
+      "军号",
+      7
+     ],
+     [
+      "叫醒",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Every morning at camp, a boy plays the bugle to wake the sleepy kids.",
+    "zh": "营地里每天早上都有一个男孩吹军号叫醒贪睡的孩子。",
+    "g": 3,
+    "cz": [
+     [
+      "营地",
+      3
+     ],
+     [
+      "每天早上",
+      1
+     ],
+     [
+      "男孩",
+      5
+     ],
+     [
+      "军号",
+      8
+     ],
+     [
+      "孩子",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bulletin",
+  "zh": "简报",
+  "syllables": [
+   "bul",
+   "le",
+   "tin"
+  ],
+  "tones": [
+   1,
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Read the class bulletin.",
+    "zh": "读一读班级简报。",
+    "g": 1,
+    "cz": [
+     [
+      "班级简报",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom pinned the school bulletin onto the kitchen wall.",
+    "zh": "妈妈把学校简报钉在厨房墙上。",
+    "g": 2,
+    "cz": [
+     [
+      "学校简报",
+      4
+     ],
+     [
+      "厨房墙上",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Students write a weekly bulletin so parents know about parties and tests.",
+    "zh": "学生们写每周简报，让家长了解聚会和考试。",
+    "g": 3,
+    "cz": [
+     [
+      "学生们",
+      0
+     ],
+     [
+      "每周简报",
+      4
+     ],
+     [
+      "家长",
+      6
+     ],
+     [
+      "考试",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bump",
+  "zh": "碰撞",
+  "syllables": [
+   "bump"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Careful! You will bump it.",
+    "zh": "小心！你会撞到它的。",
+    "g": 1,
+    "cz": [
+     [
+      "小心",
+      0
+     ],
+     [
+      "撞到",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "I always bump my head on this low door.",
+    "zh": "我总在这个矮门上撞到头。",
+    "g": 2,
+    "cz": [
+     [
+      "矮门",
+      7
+     ],
+     [
+      "撞到头",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The two bumper cars bump into each other and everyone starts laughing loudly.",
+    "zh": "两辆碰碰车互相碰撞，大家都开始大声笑起来。",
+    "g": 3,
+    "cz": [
+     [
+      "碰碰车",
+      3
+     ],
+     [
+      "碰撞",
+      4
+     ],
+     [
+      "大家",
+      9
+     ],
+     [
+      "大声笑",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bureaucracy",
+  "zh": "官僚主义",
+  "syllables": [
+   "bu",
+   "reau",
+   "cra",
+   "cy"
+  ],
+  "tones": [
+   1,
+   5,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Bureaucracy means too many rules.",
+    "zh": "官僚主义就是规则太多。",
+    "g": 1,
+    "cz": [
+     [
+      "官僚主义",
+      0
+     ],
+     [
+      "规则",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Too much bureaucracy slowed down our new park project.",
+    "zh": "太多的官僚主义拖慢了我们的新公园项目。",
+    "g": 2,
+    "cz": [
+     [
+      "官僚主义",
+      2
+     ],
+     [
+      "拖慢",
+      3
+     ],
+     [
+      "新公园项目",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Getting my lost school card back took weeks of paperwork and office bureaucracy.",
+    "zh": "因为手续和办公室的官僚主义，补回校园卡花了几个星期。",
+    "g": 3,
+    "cz": [
+     [
+      "手续",
+      9
+     ],
+     [
+      "办公室",
+      11
+     ],
+     [
+      "官僚主义",
+      12
+     ],
+     [
+      "校园卡",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "burner",
+  "zh": "炉头",
+  "syllables": [
+   "burn",
+   "er"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The stove has four burners.",
+    "zh": "炉子有四个炉头。",
+    "g": 1,
+    "cz": [
+     [
+      "炉子",
+      1
+     ],
+     [
+      "四个炉头",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom cooked the soup on the left burner.",
+    "zh": "妈妈在左边的炉头上煮汤。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "左边的炉头",
+      7
+     ],
+     [
+      "煮汤",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher heated water on a small burner to show us how steam rises.",
+    "zh": "老师在小炉头上加热水，给我们看水蒸气怎样上升。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "小炉头",
+      7
+     ],
+     [
+      "加热水",
+      2
+     ],
+     [
+      "水蒸气",
+      12
+     ],
+     [
+      "上升",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bushel",
+  "zh": "蒲式耳",
+  "syllables": [
+   "bush",
+   "el"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We picked a bushel of apples.",
+    "zh": "我们摘了一蒲式耳苹果。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "一蒲式耳",
+      3
+     ],
+     [
+      "苹果",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The farmer sold a bushel of corn today.",
+    "zh": "农夫今天卖了一蒲式耳玉米。",
+    "g": 2,
+    "cz": [
+     [
+      "农夫",
+      1
+     ],
+     [
+      "一蒲式耳",
+      4
+     ],
+     [
+      "玉米",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandma measured the apples and said one full bushel would make ten sweet pies.",
+    "zh": "奶奶量了量苹果，说满满一蒲式耳能做十个甜派。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "苹果",
+      3
+     ],
+     [
+      "一蒲式耳",
+      8
+     ],
+     [
+      "十个",
+      11
+     ],
+     [
+      "甜派",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "butt",
+  "zh": "顶撞",
+  "syllables": [
+   "butt"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The little goat butts me.",
+    "zh": "小山羊顶撞我。",
+    "g": 1,
+    "cz": [
+     [
+      "小山羊",
+      2
+     ],
+     [
+      "顶撞",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our goat butts the gate when he wants grass.",
+    "zh": "我们的山羊想要青草时就顶撞栅栏门。",
+    "g": 2,
+    "cz": [
+     [
+      "山羊",
+      1
+     ],
+     [
+      "青草",
+      8
+     ],
+     [
+      "顶撞",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "At the farm we learned that a goat butts things with its head.",
+    "zh": "在农场我们了解到，山羊会用头顶撞东西打招呼。",
+    "g": 3,
+    "cz": [
+     [
+      "农场",
+      2
+     ],
+     [
+      "山羊",
+      7
+     ],
+     [
+      "头",
+      12
+     ],
+     [
+      "顶撞",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

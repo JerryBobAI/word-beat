@@ -1,0 +1,327 @@
+[
+ {
+  "word": "lack",
+  "zh": "缺乏",
+  "syllables": ["lack"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Some students lack confidence.", "zh": "有些学生缺乏信心。", "g": 1, "cz": [["有些", 0], ["学生", 1], ["缺乏", 2], ["信心", 3]]},
+   {"t": "These plants will die because they lack water.", "zh": "这些植物会枯死，因为它们缺水。", "g": 2, "cz": [["这些植物", 0], ["枯死", 2], ["因为它们", 4], ["缺水", 6]]},
+   {"t": "The team lost the match because many players lack experience in big games.", "zh": "这支球队输了比赛，因为许多球员缺乏大赛经验。", "g": 3, "cz": [["球队", 1], ["输了比赛", 3], ["缺乏", 8], ["大赛经验", 12]]}
+  ]
+ },
+ {
+  "word": "ladder",
+  "zh": "梯子",
+  "syllables": ["lad", "der"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Climb up the ladder slowly.", "zh": "慢慢爬上梯子。", "g": 1, "cz": [["慢慢", 4], ["爬上", 0], ["梯子", 3]]},
+   {"t": "Dad uses a tall ladder to pick apples.", "zh": "爸爸用高梯子摘苹果。", "g": 2, "cz": [["爸爸", 0], ["高", 3], ["梯子", 4], ["摘苹果", 7]]},
+   {"t": "The window cleaner set his long ladder against the wall and climbed up.", "zh": "擦窗工人把长梯子靠在墙上，然后爬了上去。", "g": 3, "cz": [["擦窗工人", 2], ["长梯子", 6], ["靠在墙上", 8], ["爬了上去", 11]]}
+  ]
+ },
+ {
+  "word": "lame",
+  "zh": "瘸的",
+  "syllables": ["lame"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The old dog is lame.", "zh": "这只老狗是瘸的。", "g": 1, "cz": [["这", 0], ["老狗", 2], ["瘸的", 4]]},
+   {"t": "A lame horse cannot run fast in races.", "zh": "瘸腿的马在比赛中跑不快。", "g": 2, "cz": [["瘸腿的", 1], ["马", 2], ["比赛中", 6], ["跑不快", 4]]},
+   {"t": "After the accident, the lame horse walked slowly and the farmer fed it well.", "zh": "事故以后，那匹瘸的马走得很慢，农夫把它喂得很好。", "g": 3, "cz": [["事故", 2], ["瘸的马", 4], ["走得很慢", 7], ["农夫", 10], ["喂", 11]]}
+  ]
+ },
+ {
+  "word": "lantern",
+  "zh": "灯笼",
+  "syllables": ["lan", "tern"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The red lantern looks beautiful.", "zh": "红灯笼看起来很漂亮。", "g": 1, "cz": [["红灯笼", 2], ["看起来", 3], ["很漂亮", 4]]},
+   {"t": "We hung a lantern at the gate.", "zh": "我们在门口挂了一盏灯笼。", "g": 2, "cz": [["我们", 0], ["门口", 5], ["挂", 1], ["灯笼", 3]]},
+   {"t": "During the festival, children carry small paper lanterns around the streets at night.", "zh": "节日期间，孩子们晚上提着小纸灯笼在街上走。", "g": 3, "cz": [["节日", 2], ["孩子们", 3], ["晚上", 12], ["提着", 4], ["小纸灯笼", 7]]}
+  ]
+ },
+ {
+  "word": "lap",
+  "zh": "大腿面",
+  "syllables": ["lap"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The cat sits on my lap.", "zh": "猫坐在我的腿上。", "g": 1, "cz": [["猫", 1], ["坐", 2], ["我", 4], ["腿", 5]]},
+   {"t": "Grandpa holds the sleepy baby on his lap.", "zh": "爷爷把瞌睡的宝宝抱在腿上。", "g": 2, "cz": [["爷爷", 0], ["瞌睡的", 3], ["宝宝", 4], ["腿上", 7]]},
+   {"t": "The runner was tired on the last lap, so his friends shouted his name.", "zh": "最后一圈时赛跑者累了，所以朋友们大声喊他的名字。", "g": 3, "cz": [["最后一圈", 7], ["赛跑者", 1], ["累了", 3], ["朋友们", 10], ["喊他的名字", 11]]}
+  ]
+ },
+ {
+  "word": "laser",
+  "zh": "激光",
+  "syllables": ["la", "ser"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The laser cuts the metal.", "zh": "激光切割金属。", "g": 1, "cz": [["激光", 1], ["切割", 2], ["金属", 4]]},
+   {"t": "This machine uses a laser to cut paper.", "zh": "这台机器用激光剪纸。", "g": 2, "cz": [["这台机器", 1], ["用", 2], ["激光", 4], ["剪纸", 7]]},
+   {"t": "Doctors now use a small laser to treat some eye problems without any pain.", "zh": "医生现在用小激光治疗一些眼病，一点也不疼。", "g": 3, "cz": [["医生", 0], ["现在", 1], ["小激光", 5], ["治疗", 7], ["眼病", 10], ["一点", 13]]}
+  ]
+ },
+ {
+  "word": "lately",
+  "zh": "最近",
+  "syllables": ["late", "ly"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "Have you seen him lately?", "zh": "你最近见过他吗？", "g": 1, "cz": [["你", 1], ["最近", 4], ["见过", 2], ["他", 3]]},
+   {"t": "It has rained a lot here lately.", "zh": "最近这里下了很多雨。", "g": 2, "cz": [["最近", 6], ["这里", 5], ["下了很多雨", 2]]},
+   {"t": "Grandfather has been ill lately, so we visit him at the hospital every day.", "zh": "爷爷最近生病了，所以我们每天去医院看他。", "g": 3, "cz": [["爷爷", 0], ["最近", 4], ["生病", 3], ["我们", 6], ["医院", 11], ["看他", 8]]}
+  ]
+ },
+ {
+  "word": "later",
+  "zh": "后来",
+  "syllables": ["lat", "er"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "I will call you later.", "zh": "我晚点给你打电话。", "g": 1, "cz": [["我", 0], ["晚点", 4], ["打电话", 2]]},
+   {"t": "She did her homework first and played later.", "zh": "她先做作业，后来才玩。", "g": 2, "cz": [["她", 0], ["先", 4], ["做作业", 3], ["后来", 7], ["玩", 6]]},
+   {"t": "Tom missed the bus and reached school later because his teacher drove him.", "zh": "汤姆错过了公交车，因为老师开车送他，他后来才到学校。", "g": 3, "cz": [["汤姆", 0], ["错过", 1], ["老师", 10], ["开车送他", 11], ["后来", 7], ["到学校", 6]]}
+  ]
+ },
+ {
+  "word": "latest",
+  "zh": "最新的",
+  "syllables": ["lat", "est"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This is her latest book.", "zh": "这是她最新的书。", "g": 1, "cz": [["这是", 1], ["她", 2], ["最新", 3], ["书", 4]]},
+   {"t": "Have you heard the latest news about the show?", "zh": "你听说演出的最新消息了吗？", "g": 2, "cz": [["你", 1], ["听说", 2], ["演出", 8], ["最新", 4], ["消息", 5]]},
+   {"t": "The newspaper printed the latest football results on its sports page for the fans.", "zh": "报纸在体育版刊登了最新的足球赛果，给球迷们看。", "g": 3, "cz": [["报纸", 1], ["体育版", 9], ["刊登", 2], ["最新", 4], ["足球赛果", 6], ["球迷", 13]]}
+  ]
+ },
+ {
+  "word": "latter",
+  "zh": "后者",
+  "syllables": ["lat", "ter"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I like the latter song more.", "zh": "我更喜欢后面那首歌。", "g": 1, "cz": [["我", 0], ["更喜欢", 1], ["后面那首", 3], ["歌", 4]]},
+   {"t": "Tea and milk: I prefer the latter one.", "zh": "茶和牛奶，我更喜欢后者。", "g": 2, "cz": [["茶", 0], ["牛奶", 2], ["更喜欢", 4], ["后者", 6]]},
+   {"t": "The shop sells two kinds of bread, and we always buy the latter one.", "zh": "这家店卖两种面包，我们总是买后一种。", "g": 3, "cz": [["这家店", 1], ["卖", 2], ["两种面包", 6], ["我们", 8], ["买后一种", 12]]}
+  ]
+ },
+ {
+  "word": "laughter",
+  "zh": "笑声",
+  "syllables": ["laugh", "ter"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Her laughter fills the room.", "zh": "她的笑声充满房间。", "g": 1, "cz": [["她的", 0], ["笑声", 1], ["充满", 2], ["房间", 4]]},
+   {"t": "The whole class burst into laughter at the joke.", "zh": "全班听到这个笑话都发出笑声。", "g": 2, "cz": [["全班", 2], ["笑话", 8], ["笑声", 5]]},
+   {"t": "The clown made many mistakes on purpose, so the children's laughter filled the tent.", "zh": "小丑故意出很多错，孩子们的笑声充满了整个帐篷。", "g": 3, "cz": [["小丑", 1], ["故意", 6], ["出很多错", 4], ["孩子们的", 9], ["笑声", 10], ["充满", 11], ["帐篷", 13]]}
+  ]
+ },
+ {
+  "word": "laundry",
+  "zh": "洗衣",
+  "syllables": ["laun", "dry"],
+  "tones": [3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Mom is doing the laundry.", "zh": "妈妈正在洗衣服。", "g": 1, "cz": [["妈妈", 0], ["正在", 1], ["洗衣服", 4]]},
+   {"t": "Please put your dirty clothes in the laundry basket.", "zh": "请把你的脏衣服放进洗衣篮。", "g": 2, "cz": [["请", 0], ["脏衣服", 4], ["放进", 1], ["洗衣篮", 7]]},
+   {"t": "Every Saturday, my sister washes all the laundry by hand and hangs it outside.", "zh": "每个星期六，我姐姐都用手洗完所有的衣物，晾在外面。", "g": 3, "cz": [["每个星期六", 0], ["姐姐", 3], ["用手洗", 4], ["衣物", 7], ["晾在外面", 13]]}
+  ]
+ },
+ {
+  "word": "lavatory",
+  "zh": "盥洗室",
+  "syllables": ["la", "va", "to", "ry"],
+  "tones": [2, 3, 5, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The lavatory is on the left.", "zh": "盥洗室在左边。", "g": 1, "cz": [["盥洗室", 1], ["在", 2], ["左边", 5]]},
+   {"t": "May I go to the lavatory, please?", "zh": "请问我可以去盥洗室吗？", "g": 2, "cz": [["请问", 0], ["我", 1], ["去", 2], ["盥洗室", 5]]},
+   {"t": "The driver stopped the bus so everyone could visit the lavatory at the station.", "zh": "司机停了车，好让每个人都能在车站用盥洗室。", "g": 3, "cz": [["司机", 1], ["停了车", 2], ["每个人", 6], ["车站", 13], ["盥洗室", 10]]}
+  ]
+ },
+ {
+  "word": "leading",
+  "zh": "领先的",
+  "syllables": ["lead", "ing"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "She is the leading runner now.", "zh": "她现在是领先的跑者。", "g": 1, "cz": [["她", 0], ["现在", 5], ["领先的", 3], ["跑者", 4]]},
+   {"t": "The leading team has scored three goals.", "zh": "领先的球队已经进了三个球。", "g": 2, "cz": [["领先的", 1], ["球队", 2], ["进了", 4], ["三个球", 6]]},
+   {"t": "Our team is the leading one in the city and won every game.", "zh": "我们队是这个城市里领先的一支，赢了每场比赛。", "g": 3, "cz": [["我们队", 1], ["城市", 8], ["领先", 4], ["赢了", 10], ["每场比赛", 12]]}
+  ]
+ },
+ {
+  "word": "league",
+  "zh": "联赛",
+  "syllables": ["league"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our team plays in a league.", "zh": "我们队参加联赛。", "g": 1, "cz": [["我们队", 0], ["参加", 2], ["联赛", 5]]},
+   {"t": "The best teams play in the top league.", "zh": "最好的球队在顶级联赛踢球。", "g": 2, "cz": [["最好的", 1], ["球队", 2], ["顶级联赛", 7]]},
+   {"t": "The little football club worked hard and finally joined the national league last summer.", "zh": "这家小足球俱乐部很努力，去年夏天终于加入了全国联赛。", "g": 3, "cz": [["小足球俱乐部", 3], ["去年夏天", 13], ["加入", 8], ["全国联赛", 11]]}
+  ]
+ },
+ {
+  "word": "leak",
+  "zh": "漏",
+  "syllables": ["leak"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Water leaks from the pipe.", "zh": "水从管子里漏出来。", "g": 1, "cz": [["水", 0], ["管子", 4], ["漏出来", 1]]},
+   {"t": "Dad quickly fixed the leak in the roof.", "zh": "爸爸很快修好了屋顶上的漏处。", "g": 2, "cz": [["爸爸", 0], ["很快", 2], ["修好", 3], ["屋顶", 6], ["漏处", 4]]},
+   {"t": "The old tank had a small leak, so the water ran out overnight.", "zh": "旧水箱有个小漏点，水一夜之间就流光了。", "g": 3, "cz": [["旧水箱", 2], ["小漏点", 6], ["水", 9], ["流光", 10]]}
+  ]
+ },
+ {
+  "word": "learned",
+  "zh": "博学的",
+  "syllables": ["learn", "ed"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The learned teacher knows many things.", "zh": "博学的老师懂得很多东西。", "g": 1, "cz": [["博学的", 1], ["老师", 2], ["懂得", 3], ["东西", 5]]},
+   {"t": "Everyone asks the learned old man for advice.", "zh": "大家都向博学的老人请教。", "g": 2, "cz": [["大家", 0], ["博学的", 3], ["老人", 5], ["请教", 7]]},
+   {"t": "The learned professor gave a talk about stars that young students could understand.", "zh": "这位博学的教授讲了一堂关于星星的课，小学生都能听懂。", "g": 3, "cz": [["博学的", 1], ["教授", 2], ["讲", 3], ["星星", 7], ["学生", 10], ["听懂", 12]]}
+  ]
+ },
+ {
+  "word": "leather",
+  "zh": "皮革",
+  "syllables": ["leath", "er"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "These shoes are made of leather.", "zh": "这些鞋是皮革做的。", "g": 1, "cz": [["这些鞋", 1], ["皮革", 5], ["做的", 3]]},
+   {"t": "He bought a strong leather bag yesterday.", "zh": "他昨天买了一个结实的皮革包。", "g": 2, "cz": [["他", 0], ["昨天", 6], ["买", 1], ["结实", 3], ["皮革包", 4]]},
+   {"t": "My father keeps his important papers in a brown leather case at home.", "zh": "我爸爸把重要文件放在家里的棕色皮革盒子里。", "g": 3, "cz": [["爸爸", 1], ["重要文件", 5], ["家里", 12], ["皮革盒子", 9]]}
+  ]
+ },
+ {
+  "word": "lecture",
+  "zh": "讲座",
+  "syllables": ["lec", "ture"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We listen to a science lecture.", "zh": "我们听科学讲座。", "g": 1, "cz": [["我们", 0], ["听", 2], ["科学", 4], ["讲座", 5]]},
+   {"t": "The professor gave an interesting lecture about animals.", "zh": "教授做了一场关于动物的有趣讲座。", "g": 2, "cz": [["教授", 1], ["动物", 2], ["有趣", 4], ["讲座", 5]]},
+   {"t": "Our class went to the museum to hear a famous writer's lecture about stories.", "zh": "我们班去博物馆听了一位著名作家的故事写作讲座。", "g": 3, "cz": [["我们班", 1], ["博物馆", 6], ["著名作家", 10], ["讲座", 11]]}
+  ]
+ },
+ {
+  "word": "leftover",
+  "zh": "剩饭",
+  "syllables": ["left", "o", "ver"],
+  "tones": [1, 5, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We eat the leftover rice today.", "zh": "我们今天吃剩饭。", "g": 1, "cz": [["我们", 0], ["今天", 5], ["剩饭", 3]]},
+   {"t": "Mom makes soup from the leftover chicken.", "zh": "妈妈用剩下的鸡肉做汤。", "g": 2, "cz": [["妈妈", 0], ["剩下的", 5], ["鸡肉", 2], ["汤", 1]]},
+   {"t": "After the big dinner, grandma saved the leftover food for lunch the next day.", "zh": "丰盛的晚餐后，奶奶把剩菜留作第二天午饭。", "g": 3, "cz": [["丰盛的晚餐", 3], ["奶奶", 4], ["剩菜", 7], ["第二天午饭", 13]]}
+  ]
+ },
+ {
+  "word": "lemon",
+  "zh": "柠檬",
+  "syllables": ["lem", "on"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This lemon smells very fresh.", "zh": "这个柠檬闻起来很新鲜。", "g": 1, "cz": [["这个", 2], ["柠檬", 1], ["闻起来", 3], ["很新鲜", 4]]},
+   {"t": "She adds lemon juice to her fish.", "zh": "她在鱼里加柠檬汁。", "g": 2, "cz": [["她", 0], ["鱼", 6], ["加", 1], ["柠檬汁", 2]]},
+   {"t": "The lemon tree in our garden gives us fresh fruit every summer.", "zh": "我们花园里的柠檬树每年夏天都结出新鲜的果实。", "g": 3, "cz": [["花园", 5], ["柠檬树", 1], ["每年夏天", 11], ["果实", 9]]}
+  ]
+ },
+ {
+  "word": "length",
+  "zh": "长度",
+  "syllables": ["length"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "What is the rope's length?", "zh": "这条绳子的长度是多少？", "g": 1, "cz": [["绳子", 3], ["长度", 4], ["多少", 1]]},
+   {"t": "Please measure the length of your desk.", "zh": "请量一量你课桌的长度。", "g": 2, "cz": [["请", 0], ["量一量", 1], ["课桌", 2], ["长度", 3]]},
+   {"t": "The pool is twenty-five metres in length, so we need a longer rope.", "zh": "泳池长度是二十五米，所以我们需要一根更长的绳子。", "g": 3, "cz": [["泳池", 1], ["长度", 6], ["二十五米", 4], ["更长的绳子", 12]]}
+  ]
+ },
+ {
+  "word": "less",
+  "zh": "更少的",
+  "syllables": ["less"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "det",
+  "sents": [
+   {"t": "I want less sugar, please.", "zh": "我想要少一点糖。", "g": 1, "cz": [["我", 0], ["少一点", 2], ["糖", 3]]},
+   {"t": "He eats less candy to keep his teeth healthy.", "zh": "他少吃糖果来保持牙齿健康。", "g": 2, "cz": [["他", 0], ["少吃", 3], ["糖果", 2], ["牙齿", 1], ["健康", 5]]},
+   {"t": "Because of the rain, there was less noise on the playground today.", "zh": "因为下雨，今天操场上的吵闹声少了。", "g": 3, "cz": [["因为下雨", 3], ["今天", 11], ["操场", 10], ["吵闹声", 7], ["少了", 6]]}
+  ]
+ },
+ {
+  "word": "liberate",
+  "zh": "解放",
+  "syllables": ["lib", "er", "ate"],
+  "tones": [1, 5, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The soldiers liberate the village.", "zh": "士兵们解放了村庄。", "g": 1, "cz": [["士兵们", 1], ["解放", 2], ["村庄", 4]]},
+   {"t": "The army came to liberate the small town.", "zh": "军队来解放这座小镇。", "g": 2, "cz": [["军队", 1], ["解放", 4], ["小镇", 3]]},
+   {"t": "The brave soldiers fought for many days to liberate the people in the mountains.", "zh": "勇敢的士兵们奋战了许多天，去解放山里的人们。", "g": 3, "cz": [["勇敢的", 2], ["士兵们", 1], ["奋战", 3], ["解放", 8], ["山里的人们", 10]]}
+  ]
+ },
+ {
+  "word": "liberation",
+  "zh": "解放",
+  "syllables": ["lib", "e", "ra", "tion"],
+  "tones": [1, 5, 3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The country celebrates its liberation day.", "zh": "这个国家庆祝解放日。", "g": 1, "cz": [["国家", 2], ["庆祝", 1], ["解放日", 4]]},
+   {"t": "The whole city held a party for its liberation.", "zh": "整座城市为解放举行了一场庆祝会。", "g": 2, "cz": [["整座城市", 3], ["解放", 8], ["举行", 3], ["庆祝会", 5]]},
+   {"t": "The museum keeps old photos showing happy crowds on liberation day.", "zh": "博物馆保存着解放那天欢乐人群的老照片。", "g": 3, "cz": [["博物馆", 1], ["解放", 9], ["欢乐人群", 7], ["老照片", 4]]}
+  ]
+ }
+]

@@ -1,0 +1,1907 @@
+[
+ {
+  "word": "flatter",
+  "zh": "奉承",
+  "syllables": [
+   "flat",
+   "ter"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They flatter the king.",
+    "zh": "他们奉承国王。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "奉承",
+      1
+     ],
+     [
+      "国王",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Some workers flatter the boss to get raises.",
+    "zh": "一些员工奉承老板来获得加薪。",
+    "g": 2,
+    "cz": [
+     [
+      "员工",
+      1
+     ],
+     [
+      "奉承",
+      2
+     ],
+     [
+      "老板",
+      4
+     ],
+     [
+      "加薪",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Clever salesmen flatter customers about their taste, hoping they will buy more shoes.",
+    "zh": "聪明的推销员奉承顾客的品味，希望他们买更多鞋。",
+    "g": 3,
+    "cz": [
+     [
+      "推销员",
+      1
+     ],
+     [
+      "奉承",
+      2
+     ],
+     [
+      "顾客",
+      3
+     ],
+     [
+      "鞋",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "flaw",
+  "zh": "缺点；瑕疵",
+  "syllables": [
+   "flaw"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The bowl has a flaw.",
+    "zh": "这个碗有个瑕疵。",
+    "g": 1,
+    "cz": [
+     [
+      "碗",
+      1
+     ],
+     [
+      "瑕疵",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The judge found a big flaw in my plan.",
+    "zh": "评委在我的计划里发现一个大缺点。",
+    "g": 2,
+    "cz": [
+     [
+      "评委",
+      1
+     ],
+     [
+      "计划",
+      8
+     ],
+     [
+      "发现",
+      2
+     ],
+     [
+      "缺点",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "One small flaw in the design made the whole bridge unsafe.",
+    "zh": "设计里的一个小瑕疵让整座桥都不安全。",
+    "g": 3,
+    "cz": [
+     [
+      "设计",
+      5
+     ],
+     [
+      "瑕疵",
+      2
+     ],
+     [
+      "桥",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fling",
+  "zh": "扔；投",
+  "syllables": [
+   "fling"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Fling the ball to me.",
+    "zh": "把球扔给我。",
+    "g": 1,
+    "cz": [
+     [
+      "球",
+      2
+     ],
+     [
+      "扔",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "The boy likes to fling stones into the river.",
+    "zh": "男孩喜欢把石子扔进河里。",
+    "g": 2,
+    "cz": [
+     [
+      "男孩",
+      1
+     ],
+     [
+      "石子",
+      5
+     ],
+     [
+      "扔",
+      4
+     ],
+     [
+      "河",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In winter the children fling snowballs at each other and laugh loudly outside.",
+    "zh": "冬天孩子们互相扔雪球，在外面开怀大笑。",
+    "g": 3,
+    "cz": [
+     [
+      "冬天",
+      1
+     ],
+     [
+      "孩子",
+      3
+     ],
+     [
+      "扔",
+      4
+     ],
+     [
+      "雪球",
+      5
+     ],
+     [
+      "笑",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fluctuate",
+  "zh": "波动",
+  "syllables": [
+   "fluc",
+   "tu",
+   "ate"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Prices fluctuate every week.",
+    "zh": "价格每周都在波动。",
+    "g": 1,
+    "cz": [
+     [
+      "价格",
+      0
+     ],
+     [
+      "波动",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The temperature will fluctuate between hot and cold.",
+    "zh": "气温会在冷热之间来回波动。",
+    "g": 2,
+    "cz": [
+     [
+      "气温",
+      1
+     ],
+     [
+      "冷",
+      7
+     ],
+     [
+      "热",
+      5
+     ],
+     [
+      "波动",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Coin prices can fluctuate a lot, so smart collectors wait before they sell.",
+    "zh": "硬币价格会大幅波动，所以聪明的收藏家会等待时机。",
+    "g": 3,
+    "cz": [
+     [
+      "硬币",
+      0
+     ],
+     [
+      "价格",
+      1
+     ],
+     [
+      "波动",
+      3
+     ],
+     [
+      "收藏家",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fluctuation",
+  "zh": "波动",
+  "syllables": [
+   "fluc",
+   "tu",
+   "a",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We saw a fluctuation in price.",
+    "zh": "我们看到价格的波动。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "价格",
+      5
+     ],
+     [
+      "波动",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Doctors study the fluctuation of your heart rate.",
+    "zh": "医生研究心率的波动。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "心率",
+      6
+     ],
+     [
+      "波动",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A sudden fluctuation in temperature can crack thin glass in the lab.",
+    "zh": "温度的突然波动会让实验室里的薄玻璃开裂。",
+    "g": 3,
+    "cz": [
+     [
+      "温度",
+      4
+     ],
+     [
+      "波动",
+      2
+     ],
+     [
+      "玻璃",
+      8
+     ],
+     [
+      "开裂",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fluorescent",
+  "zh": "荧光的",
+  "syllables": [
+   "fluo",
+   "res",
+   "cent"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The fluorescent light is bright.",
+    "zh": "荧光灯很亮。",
+    "g": 1,
+    "cz": [
+     [
+      "荧光",
+      1
+     ],
+     [
+      "灯",
+      2
+     ],
+     [
+      "亮",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We planted flowers under the fluorescent lamp in winter.",
+    "zh": "冬天我们把花放在荧光灯下养。",
+    "g": 2,
+    "cz": [
+     [
+      "冬天",
+      8
+     ],
+     [
+      "花",
+      2
+     ],
+     [
+      "荧光",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The fluorescent tubes in the classroom flickered, so the school replaced them all.",
+    "zh": "教室里的荧光灯管闪烁，所以学校把它们全换了。",
+    "g": 3,
+    "cz": [
+     [
+      "教室",
+      5
+     ],
+     [
+      "荧光",
+      1
+     ],
+     [
+      "闪烁",
+      6
+     ],
+     [
+      "学校",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "flutter",
+  "zh": "飘动",
+  "syllables": [
+   "flut",
+   "ter"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Leaves flutter in the wind.",
+    "zh": "树叶在风中飘动。",
+    "g": 1,
+    "cz": [
+     [
+      "树叶",
+      0
+     ],
+     [
+      "风",
+      4
+     ],
+     [
+      "飘动",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The butterfly fluttered around the bright flowers.",
+    "zh": "蝴蝶绕着鲜艳的花朵飞舞。",
+    "g": 2,
+    "cz": [
+     [
+      "蝴蝶",
+      1
+     ],
+     [
+      "花朵",
+      6
+     ],
+     [
+      "飞舞",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A yellow butterfly fluttered past the window and landed softly on my open book.",
+    "zh": "一只黄蝴蝶飘然飞过窗户，轻轻落在我翻开的书上。",
+    "g": 3,
+    "cz": [
+     [
+      "蝴蝶",
+      2
+     ],
+     [
+      "飞",
+      3
+     ],
+     [
+      "窗户",
+      6
+     ],
+     [
+      "书",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "flux",
+  "zh": "流动；变动",
+  "syllables": [
+   "flux"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The market is in flux.",
+    "zh": "市场正处于变动中。",
+    "g": 1,
+    "cz": [
+     [
+      "市场",
+      1
+     ],
+     [
+      "变动",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The rules stay in flux at the new school.",
+    "zh": "新学校的规则一直处于变动中。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      8
+     ],
+     [
+      "规则",
+      1
+     ],
+     [
+      "变动",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In times of flux, warm days and cold nights trade places quickly.",
+    "zh": "在变动时期，暖天和寒夜会快速交替。",
+    "g": 3,
+    "cz": [
+     [
+      "变动",
+      3
+     ],
+     [
+      "暖天",
+      4
+     ],
+     [
+      "寒夜",
+      7
+     ],
+     [
+      "交替",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "foam",
+  "zh": "泡沫",
+  "syllables": [
+   "foam"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Soap makes white foam.",
+    "zh": "肥皂会产生白色泡沫。",
+    "g": 1,
+    "cz": [
+     [
+      "肥皂",
+      0
+     ],
+     [
+      "泡沫",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Waves left soft foam on the sandy beach.",
+    "zh": "海浪在沙滩上留下柔软的泡沫。",
+    "g": 2,
+    "cz": [
+     [
+      "海浪",
+      0
+     ],
+     [
+      "沙滩",
+      6
+     ],
+     [
+      "泡沫",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He blew foam from the soap and watched bubbles float into the air.",
+    "zh": "他吹出肥皂泡沫，看着泡泡飘上天空。",
+    "g": 3,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "泡沫",
+      2
+     ],
+     [
+      "泡泡",
+      8
+     ],
+     [
+      "飘",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "foil",
+  "zh": "箔；锡纸",
+  "syllables": [
+   "foil"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Cover the food with foil.",
+    "zh": "用箔纸盖住食物。",
+    "g": 1,
+    "cz": [
+     [
+      "用",
+      3
+     ],
+     [
+      "箔纸",
+      4
+     ],
+     [
+      "盖住",
+      0
+     ],
+     [
+      "食物",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom wrapped the fish in shiny foil before cooking.",
+    "zh": "妈妈烹饪前把鱼用闪亮的锡纸包起来。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "烹饪",
+      8
+     ],
+     [
+      "鱼",
+      3
+     ],
+     [
+      "锡纸",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "She covered the tray with foil so the chicken would stay juicy.",
+    "zh": "她用锡纸盖上托盘，让鸡肉保持多汁。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "锡纸",
+      5
+     ],
+     [
+      "托盘",
+      3
+     ],
+     [
+      "鸡肉",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "follower",
+  "zh": "追随者",
+  "syllables": [
+   "fol",
+   "low",
+   "er"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The dog is a loyal follower.",
+    "zh": "这只狗是忠实的追随者。",
+    "g": 1,
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "追随者",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The young singer has many loyal followers online.",
+    "zh": "这位年轻歌手在网上有很多忠实追随者。",
+    "g": 2,
+    "cz": [
+     [
+      "歌手",
+      2
+     ],
+     [
+      "网上",
+      7
+     ],
+     [
+      "追随者",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "As a follower of the scientist, she repeated his experiments carefully every day.",
+    "zh": "作为这位科学家的追随者，她每天都认真重复他的实验。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      5
+     ],
+     [
+      "追随者",
+      2
+     ],
+     [
+      "实验",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "footpath",
+  "zh": "小路",
+  "syllables": [
+   "foot",
+   "path"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We walk on the footpath.",
+    "zh": "我们走在小路上。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "小路",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The narrow footpath leads to the old mill.",
+    "zh": "这条狭窄的小路通向旧磨坊。",
+    "g": 2,
+    "cz": [
+     [
+      "狭窄",
+      1
+     ],
+     [
+      "小路",
+      2
+     ],
+     [
+      "磨坊",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The stone footpath crosses the valley and leads hikers straight to the lake.",
+    "zh": "这条石铺小路穿过山谷，把远足者一直引向湖边。",
+    "g": 3,
+    "cz": [
+     [
+      "石",
+      1
+     ],
+     [
+      "小路",
+      2
+     ],
+     [
+      "山谷",
+      5
+     ],
+     [
+      "湖",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fore",
+  "zh": "前部",
+  "syllables": [
+   "fore"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The ship's fore is the front.",
+    "zh": "船的前部就是最前面。",
+    "g": 1,
+    "cz": [
+     [
+      "船",
+      1
+     ],
+     [
+      "前部",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The sailor watches from the fore of the ship.",
+    "zh": "水手从船的前部瞭望。",
+    "g": 2,
+    "cz": [
+     [
+      "水手",
+      1
+     ],
+     [
+      "船",
+      8
+     ],
+     [
+      "前部",
+      5
+     ],
+     [
+      "瞭望",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Sailors at the fore were the first to see land after weeks at sea.",
+    "zh": "在海上漂了几周后，前部的水手最先看到陆地。",
+    "g": 3,
+    "cz": [
+     [
+      "前部",
+      3
+     ],
+     [
+      "水手",
+      0
+     ],
+     [
+      "陆地",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "forge",
+  "zh": "锻造",
+  "syllables": [
+   "forge"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They forge iron tools.",
+    "zh": "他们锻造铁器。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "锻造",
+      1
+     ],
+     [
+      "铁器",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The blacksmith can forge a strong horseshoe quickly.",
+    "zh": "铁匠能快速锻造出坚固的马蹄铁。",
+    "g": 2,
+    "cz": [
+     [
+      "铁匠",
+      1
+     ],
+     [
+      "锻造",
+      3
+     ],
+     [
+      "马蹄铁",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, workers forged heavy swords by hand over hot fires.",
+    "zh": "很久以前，工人们在旺火上用手锻造沉重的剑。",
+    "g": 3,
+    "cz": [
+     [
+      "工人",
+      2
+     ],
+     [
+      "锻造",
+      3
+     ],
+     [
+      "剑",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "formerly",
+  "zh": "以前",
+  "syllables": [
+   "for",
+   "mer",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1,
+   1
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "She formerly lived here.",
+    "zh": "她以前住在这里。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "以前",
+      1
+     ],
+     [
+      "住",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "This shop was formerly a small bakery selling bread.",
+    "zh": "这家店以前是卖面包的小店。",
+    "g": 2,
+    "cz": [
+     [
+      "店",
+      1
+     ],
+     [
+      "以前",
+      3
+     ],
+     [
+      "面包",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The museum was formerly a train station, and its big clock still works.",
+    "zh": "这座博物馆以前是火车站，它的大钟至今还能走。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "以前",
+      3
+     ],
+     [
+      "火车站",
+      6
+     ],
+     [
+      "钟",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "formidable",
+  "zh": "强大的",
+  "syllables": [
+   "for",
+   "mi",
+   "da",
+   "ble"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That is a formidable team.",
+    "zh": "那是一支强大的队伍。",
+    "g": 1,
+    "cz": [
+     [
+      "强大",
+      3
+     ],
+     [
+      "队伍",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young boxer faced a formidable opponent tonight.",
+    "zh": "这位年轻拳手今晚面对强大的对手。",
+    "g": 2,
+    "cz": [
+     [
+      "拳手",
+      2
+     ],
+     [
+      "今晚",
+      7
+     ],
+     [
+      "强大",
+      5
+     ],
+     [
+      "对手",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The mountain in winter is a formidable challenge, so only skilled climbers attempt it.",
+    "zh": "冬天的这座山是强大的挑战，所以只有熟练的登山者会尝试。",
+    "g": 3,
+    "cz": [
+     [
+      "冬天",
+      3
+     ],
+     [
+      "山",
+      1
+     ],
+     [
+      "强大",
+      6
+     ],
+     [
+      "挑战",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "formulate",
+  "zh": "制定",
+  "syllables": [
+   "for",
+   "mu",
+   "late"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We formulate a plan.",
+    "zh": "我们制定一个计划。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "制定",
+      1
+     ],
+     [
+      "计划",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The team will formulate new rules for the game.",
+    "zh": "团队将为游戏制定新规则。",
+    "g": 2,
+    "cz": [
+     [
+      "团队",
+      1
+     ],
+     [
+      "游戏",
+      8
+     ],
+     [
+      "制定",
+      3
+     ],
+     [
+      "规则",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Scientists formulated a new theory after years of careful tests and checks.",
+    "zh": "科学家们经过多年仔细测试后制定了新理论。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "测试",
+      9
+     ],
+     [
+      "制定",
+      1
+     ],
+     [
+      "理论",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "formulation",
+  "zh": "配方",
+  "syllables": [
+   "for",
+   "mu",
+   "la",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This is a new formulation.",
+    "zh": "这是一种新配方。",
+    "g": 1,
+    "cz": [
+     [
+      "配方",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The factory changed the formulation of the soft drink.",
+    "zh": "工厂改变了这种汽水的配方。",
+    "g": 2,
+    "cz": [
+     [
+      "工厂",
+      1
+     ],
+     [
+      "汽水",
+      7
+     ],
+     [
+      "配方",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The exact formulation of the famous cola drink is a closely guarded secret.",
+    "zh": "这种著名可乐饮料的确切配方是一个严守的秘密。",
+    "g": 3,
+    "cz": [
+     [
+      "可乐",
+      6
+     ],
+     [
+      "配方",
+      2
+     ],
+     [
+      "秘密",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "forsake",
+  "zh": "抛弃",
+  "syllables": [
+   "for",
+   "sake"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Never forsake your friends.",
+    "zh": "永远不要抛弃朋友。",
+    "g": 1,
+    "cz": [
+     [
+      "抛弃",
+      1
+     ],
+     [
+      "朋友",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He promised he would never forsake his old dog.",
+    "zh": "他承诺永远不会抛弃他的老狗。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "抛弃",
+      5
+     ],
+     [
+      "老狗",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The captain vowed to never forsake his ship and stayed until the end.",
+    "zh": "船长发誓永不抛弃他的船，并坚持到最后。",
+    "g": 3,
+    "cz": [
+     [
+      "船长",
+      1
+     ],
+     [
+      "抛弃",
+      5
+     ],
+     [
+      "船",
+      7
+     ],
+     [
+      "坚持",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fort",
+  "zh": "堡垒",
+  "syllables": [
+   "fort"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The kids built a fort.",
+    "zh": "孩子们建了个堡垒。",
+    "g": 1,
+    "cz": [
+     [
+      "孩子",
+      1
+     ],
+     [
+      "堡垒",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Soldiers guarded the old stone fort at night.",
+    "zh": "士兵们夜间守卫古老的石头堡垒。",
+    "g": 2,
+    "cz": [
+     [
+      "士兵",
+      0
+     ],
+     [
+      "守卫",
+      1
+     ],
+     [
+      "堡垒",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The children built a secret fort from blankets and told scary stories inside.",
+    "zh": "孩子们用毯子建了个秘密堡垒，还在里面讲恐怖故事。",
+    "g": 3,
+    "cz": [
+     [
+      "孩子",
+      1
+     ],
+     [
+      "毯子",
+      7
+     ],
+     [
+      "堡垒",
+      5
+     ],
+     [
+      "故事",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "forthcoming",
+  "zh": "即将到来的",
+  "syllables": [
+   "forth",
+   "com",
+   "ing"
+  ],
+  "tones": [
+   2,
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Look at the forthcoming show.",
+    "zh": "看看即将到来的演出。",
+    "g": 1,
+    "cz": [
+     [
+      "即将到来",
+      3
+     ],
+     [
+      "演出",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We are ready for the forthcoming winter holidays.",
+    "zh": "我们为即将到来的寒假做好了准备。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "即将到来",
+      5
+     ],
+     [
+      "寒假",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The forthcoming game stayed secret until the company finally showed a trailer.",
+    "zh": "即将到来的游戏一直保密，直到公司终于放出预告片。",
+    "g": 3,
+    "cz": [
+     [
+      "即将到来",
+      1
+     ],
+     [
+      "游戏",
+      2
+     ],
+     [
+      "保密",
+      3
+     ],
+     [
+      "公司",
+      7
+     ],
+     [
+      "预告片",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fortress",
+  "zh": "要塞",
+  "syllables": [
+   "fort",
+   "ress"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "That old fortress is huge.",
+    "zh": "那座古老的要塞很大。",
+    "g": 1,
+    "cz": [
+     [
+      "要塞",
+      2
+     ],
+     [
+      "大",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The army protected the fortress with tall thick walls.",
+    "zh": "军队用高厚的城墙保护要塞。",
+    "g": 2,
+    "cz": [
+     [
+      "军队",
+      1
+     ],
+     [
+      "城墙",
+      8
+     ],
+     [
+      "保护",
+      2
+     ],
+     [
+      "要塞",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Enemies attacked the mountain fortress for days, but its strong walls never fell.",
+    "zh": "敌人连续几天进攻山中要塞，但坚固的城墙始终未倒。",
+    "g": 3,
+    "cz": [
+     [
+      "敌人",
+      0
+     ],
+     [
+      "进攻",
+      1
+     ],
+     [
+      "要塞",
+      4
+     ],
+     [
+      "城墙",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "forum",
+  "zh": "论坛",
+  "syllables": [
+   "fo",
+   "rum"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I posted on the forum.",
+    "zh": "我在论坛上发帖。",
+    "g": 1,
+    "cz": [
+     [
+      "论坛",
+      4
+     ],
+     [
+      "发帖",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Students share homework tips on the school forum.",
+    "zh": "学生们在学校论坛上分享学习技巧。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      0
+     ],
+     [
+      "学校",
+      6
+     ],
+     [
+      "论坛",
+      7
+     ],
+     [
+      "分享",
+      1
+     ],
+     [
+      "技巧",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In ancient Rome, the forum was an open square where citizens debated public matters.",
+    "zh": "在古罗马，论坛是市民公开辩论公共事务的开阔广场。",
+    "g": 3,
+    "cz": [
+     [
+      "古罗马",
+      2
+     ],
+     [
+      "论坛",
+      4
+     ],
+     [
+      "市民",
+      10
+     ],
+     [
+      "辩论",
+      11
+     ],
+     [
+      "广场",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fossil",
+  "zh": "化石",
+  "syllables": [
+   "fos",
+   "sil"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We found a fossil.",
+    "zh": "我们找到了化石。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "化石",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The museum shows a huge fish fossil.",
+    "zh": "博物馆展示一个巨大的鱼化石。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "鱼",
+      5
+     ],
+     [
+      "化石",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Scientists studied a dinosaur fossil and learned what it ate millions of years ago.",
+    "zh": "科学家研究恐龙化石，了解它几百万年前吃什么。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "恐龙",
+      3
+     ],
+     [
+      "化石",
+      4
+     ],
+     [
+      "年前",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "foster",
+  "zh": "抚养；培养",
+  "syllables": [
+   "fos",
+   "ter"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They foster cute kittens.",
+    "zh": "他们抚养可爱的小猫。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "抚养",
+      1
+     ],
+     [
+      "小猫",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The family decided to foster two young puppies.",
+    "zh": "这家人决定抚养两只小狗。",
+    "g": 2,
+    "cz": [
+     [
+      "家人",
+      1
+     ],
+     [
+      "抚养",
+      4
+     ],
+     [
+      "小狗",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Good teachers foster a love of reading by sharing wonderful stories every week.",
+    "zh": "好老师每周分享精彩故事，培养孩子们对阅读的热爱。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "故事",
+      10
+     ],
+     [
+      "培养",
+      2
+     ],
+     [
+      "阅读",
+      6
+     ]
+    ]
+   }
+  ]
+ }
+]

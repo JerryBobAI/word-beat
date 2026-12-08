@@ -1,0 +1,129 @@
+[
+ {"word":"consecutive","zh":"连续的","syllables":["con","sec","u","tive"],"tones":[2,3,1,4],"lv":7,"pos":"adj","sents":[
+  {"t":"Three consecutive days were sunny.","zh":"连续三天都是晴天。","g":1,"cz":[["连续",1],["晴天",4]]},
+  {"t":"Our team won five consecutive games this month.","zh":"我们队这个月连赢了五场比赛。","g":2,"cz":[["我们队",1],["这个月",6],["连赢",4],["五场比赛",5]]},
+  {"t":"Our class read a book for ten consecutive days and won a small prize.","zh":"我们班连续十天读一本书，赢得了一个小奖品。","g":3,"cz":[["我们班",1],["连续",7],["十天",6],["一本书",4],["小奖品",13]]}
+ ]},
+ {"word":"consequent","zh":"随之而来的","syllables":["con","se","quent"],"tones":[2,3,4],"lv":7,"pos":"adj","sents":[
+  {"t":"The consequent mess made Mom upset.","zh":"随之而来的混乱让妈妈不高兴。","g":1,"cz":[["随之而来的",1],["混乱",2],["妈妈",4]]},
+  {"t":"Tom forgot his homework, and consequent trouble followed.","zh":"汤姆忘了作业，随之而来的麻烦跟着来了。","g":2,"cz":[["汤姆",0],["作业",3],["随之而来的",5],["麻烦",6]]},
+  {"t":"The storm broke the window, and consequent rain wet our classroom floor.","zh":"暴风雨打破了窗户，随之而来的雨水打湿了教室地板。","g":3,"cz":[["暴风雨",1],["窗户",4],["随之而来的",6],["雨水",7],["教室",10]]}
+ ]},
+ {"word":"consistently","zh":"始终如一","syllables":["con","sist","ent","ly"],"tones":[2,1,3,5],"lv":7,"pos":"adv","sents":[
+  {"t":"She consistently does her homework.","zh":"她始终如一地做作业。","g":1,"cz":[["她",0],["始终如一",1],["做作业",4]]},
+  {"t":"My sister consistently scores high marks in math tests.","zh":"我姐姐数学测验始终如一地得高分。","g":2,"cz":[["我姐姐",1],["数学",7],["测验",8],["始终如一",2],["高分",5]]},
+  {"t":"Our team practiced every morning and consistently played well in every game this season.","zh":"我们队每天早上都练习，整个赛季每场比赛都始终如一地踢得好。","g":3,"cz":[["我们队",1],["每天早上",4],["练习",2],["每场比赛",11],["始终如一",6]]}
+ ]},
+ {"word":"console","zh":"安慰","syllables":["con","sole"],"tones":[2,4],"lv":7,"pos":"v","sents":[
+  {"t":"Mom will console the crying baby.","zh":"妈妈会安慰哭闹的宝宝。","g":1,"cz":[["妈妈",0],["安慰",2],["宝宝",5]]},
+  {"t":"Dad tried to console me after my team lost.","zh":"我的球队输了以后，爸爸试着安慰我。","g":2,"cz":[["球队",7],["爸爸",0],["安慰",3],["我",4]]},
+  {"t":"My brother cried when his kite broke, so I used candy to console him.","zh":"弟弟的风筝坏了哭了起来，我用糖果安慰他。","g":3,"cz":[["弟弟",1],["风筝",5],["糖果",10],["安慰",12]]}
+ ]},
+ {"word":"consolidate","zh":"合并","syllables":["con","sol","i","date"],"tones":[2,1,3,4],"lv":7,"pos":"v","sents":[
+  {"t":"We consolidated two boxes into one.","zh":"我们把两个箱子合并成一个。","g":1,"cz":[["我们",0],["两个",2],["箱子",3],["合并成",1],["一个",5]]},
+  {"t":"Please consolidate your notes into one big notebook.","zh":"请把你的笔记合并成一个厚厚的笔记本。","g":2,"cz":[["请",0],["笔记",3],["合并",1],["笔记本",7]]},
+  {"t":"Our school will consolidate the two small libraries into one big reading room.","zh":"我们学校将把两个小图书馆合并成一个大阅览室。","g":3,"cz":[["我们学校",1],["图书馆",7],["合并成",3],["大阅览室",12]]}
+ ]},
+ {"word":"conspicuous","zh":"显眼的","syllables":["con","spic","u","ous"],"tones":[2,1,3,4],"lv":7,"pos":"adj","sents":[
+  {"t":"The red balloon was very conspicuous.","zh":"红气球非常显眼。","g":1,"cz":[["红气球",2],["非常",4],["显眼",5]]},
+  {"t":"His bright yellow hat was conspicuous in the crowd.","zh":"他亮黄色的帽子在人群里很显眼。","g":2,"cz":[["帽子",3],["人群",8],["显眼",5]]},
+  {"t":"My white cat was conspicuous on the dark sofa, so I found her quickly.","zh":"我的白猫在深色沙发上很显眼，所以我很快就找到了她。","g":3,"cz":[["白猫",2],["沙发",8],["显眼",4],["很快",13]]}
+ ]},
+ {"word":"constituent","zh":"成分","syllables":["con","stit","u","ent"],"tones":[2,1,3,4],"lv":7,"pos":"n","sents":[
+  {"t":"Flour is an important cake constituent.","zh":"面粉是蛋糕的重要成分。","g":1,"cz":[["面粉",0],["蛋糕",4],["重要",3],["成分",5]]},
+  {"t":"Salt is a key constituent of mom's tasty soup.","zh":"盐是妈妈做的美味汤里的关键成分。","g":2,"cz":[["盐",0],["妈妈",6],["汤",8],["关键成分",4]]},
+  {"t":"Our teacher said water is a major constituent of most drinks at home.","zh":"老师说水是家里大多数饮品的主要成分。","g":3,"cz":[["老师",1],["水",3],["饮品",10],["主要成分",7]]}
+ ]},
+ {"word":"constitute","zh":"构成","syllables":["con","stit","ute"],"tones":[2,1,4],"lv":7,"pos":"v","sents":[
+  {"t":"Four squares constitute one big square.","zh":"四个正方形构成一个大正方形。","g":1,"cz":[["四个",0],["正方形",1],["构成",2],["大正方形",5]]},
+  {"t":"Ten points constitute one star on our chart.","zh":"十个点构成我们图表上的一颗星。","g":2,"cz":[["十个点",0],["构成",2],["图表",7],["一颗星",4]]},
+  {"t":"The four youngest kids in class constitute our team for sports day.","zh":"班里四个最小的孩子构成我们运动会那天的队伍。","g":3,"cz":[["班里",5],["四个",1],["孩子",3],["构成",6],["运动会",10],["队伍",8]]}
+ ]},
+ {"word":"constrain","zh":"约束","syllables":["con","strain"],"tones":[2,4],"lv":7,"pos":"v","sents":[
+  {"t":"Rules constrain us at school.","zh":"规则在学校限制我们。","g":1,"cz":[["规则",0],["学校",4],["限制",1]]},
+  {"t":"Small shoes constrain my feet and hurt a little.","zh":"小鞋子约束我的双脚，穿着有点疼。","g":2,"cz":[["小鞋子",1],["约束",2],["双脚",4],["疼",6]]},
+  {"t":"A low fence was built to constrain the goats near our garden.","zh":"我家花园附近建了一道矮栅栏来约束山羊。","g":3,"cz":[["花园",11],["矮栅栏",2],["约束",6],["山羊",8]]}
+ ]}
+,
+ {"word":"constraint","zh":"限制","syllables":["con","straint"],"tones":[2,5],"lv":7,"pos":"n","sents":[
+  {"t":"Time is a big constraint today.","zh":"今天时间是个大限制。","g":1,"cz":[["今天",5],["时间",0],["限制",4]]},
+  {"t":"Money was a constraint on our class trip.","zh":"钱是我们班级旅行的一个限制。","g":2,"cz":[["钱",0],["班级旅行",6],["限制",3]]},
+  {"t":"Our small kitchen was a constraint when we baked ten cakes together.","zh":"我们的小厨房是个限制，因为我们一起烤了十个蛋糕。","g":3,"cz":[["小厨房",2],["限制",5],["烤",8],["十个蛋糕",10]]}
+ ]},
+ {"word":"consul","zh":"领事","syllables":["con","sul"],"tones":[2,3],"lv":7,"pos":"n","sents":[
+  {"t":"The consul helps people abroad.","zh":"领事在国外帮助人们。","g":1,"cz":[["领事",1],["国外",4],["帮助",2],["人们",3]]},
+  {"t":"Our class met the consul at the city hall.","zh":"我们班在市政厅见到了领事。","g":2,"cz":[["我们班",0],["市政厅",7],["领事",4]]},
+  {"t":"We learned that a consul lived far away and helped travelers long ago.","zh":"我们了解到很久以前有领事住在远方并帮助旅人。","g":3,"cz":[["了解到",1],["很久以前",11],["领事",4],["旅人",10]]}
+ ]},
+ {"word":"consultancy","zh":"咨询公司","syllables":["con","sul","tan","cy"],"tones":[2,3,1,5],"lv":7,"pos":"n","sents":[
+  {"t":"Dad works for a big consultancy.","zh":"爸爸在一家大咨询公司工作。","g":1,"cz":[["爸爸",0],["大咨询公司",5],["工作",1]]},
+  {"t":"Mom runs a small consultancy that helps local schools.","zh":"妈妈经营一家帮助当地学校的小咨询公司。","g":2,"cz":[["妈妈",0],["当地学校",8],["小咨询公司",4]]},
+  {"t":"My aunt joined a consultancy last year to advise farms on saving water.","zh":"我姑姑去年加入一家咨询公司，为农场节水提建议。","g":3,"cz":[["姑姑",1],["咨询公司",4],["农场",9],["节水",11]]}
+ ]},
+ {"word":"contaminate","zh":"污染","syllables":["con","tam","i","nate"],"tones":[2,3,1,4],"lv":7,"pos":"v","sents":[
+  {"t":"Dirty hands contaminate our food.","zh":"脏手会污染我们的食物。","g":1,"cz":[["脏手",0],["污染",2],["食物",4]]},
+  {"t":"Oil from cars can contaminate the river water.","zh":"汽车的油会污染河水。","g":2,"cz":[["汽车",2],["污染",4],["河水",6]]},
+  {"t":"Trash on the beach can contaminate the sand and hurt little crabs.","zh":"海滩上的垃圾会污染沙子，伤害小螃蟹。","g":3,"cz":[["海滩",3],["垃圾",0],["污染",5],["小螃蟹",11]]}
+ ]},
+ {"word":"contamination","zh":"污染","syllables":["con","tam","i","na","tion"],"tones":[2,3,1,2,4],"lv":7,"pos":"n","sents":[
+  {"t":"Wash hands to stop contamination.","zh":"洗手能防止污染。","g":1,"cz":[["洗手",0],["防止",3],["污染",4]]},
+  {"t":"The pond showed signs of contamination after the rain.","zh":"下雨之后，池塘出现了污染的迹象。","g":2,"cz":[["下雨",8],["池塘",1],["出现",2],["污染",5],["迹象",3]]},
+  {"t":"Scientists checked the water for contamination after the old pipe broke near our town.","zh":"旧水管在我们镇附近破裂后，科学家检查了水的污染情况。","g":3,"cz":[["旧水管",8],["科学家",0],["检查",1],["污染",5]]}
+ ]},
+ {"word":"contemplate","zh":"沉思","syllables":["con","tem","plate"],"tones":[2,3,4],"lv":7,"pos":"v","sents":[
+  {"t":"I sit and contemplate the stars.","zh":"我坐着沉思，望着星星。","g":1,"cz":[["我",0],["坐着",1],["沉思",3],["星星",5]]},
+  {"t":"The old turtle stopped to contemplate the quiet pond.","zh":"老乌龟停下来，静静望着池塘沉思。","g":2,"cz":[["老乌龟",2],["停下来",3],["池塘",8],["沉思",5]]},
+  {"t":"Before choosing his science project, Ben sat quietly to contemplate all his ideas.","zh":"在选科学项目之前，本静静地坐着沉思他所有的想法。","g":3,"cz":[["科学项目",3],["本",5],["沉思",9],["想法",12]]}
+ ]},
+ {"word":"contemptuous","zh":"轻蔑的","syllables":["con","temp","tu","ous"],"tones":[2,3,1,4],"lv":7,"pos":"adj","sents":[
+  {"t":"The proud peacock looked contemptuous.","zh":"骄傲的孔雀一脸轻蔑。","g":1,"cz":[["骄傲的孔雀",2],["轻蔑",4]]},
+  {"t":"The rooster gave a contemptuous look at small chicks.","zh":"公鸡轻蔑地看了小鸡们一眼。","g":2,"cz":[["公鸡",1],["轻蔑",4],["小鸡",8]]},
+  {"t":"In the story the rich man gave a contemptuous laugh at the old coat.","zh":"故事里，富人对那件旧外套发出轻蔑的笑声。","g":3,"cz":[["故事",2],["富人",4],["旧外套",13],["轻蔑",8]]}
+ ]},
+ {"word":"contend","zh":"竞争","syllables":["con","tend"],"tones":[2,4],"lv":7,"pos":"v","sents":[
+  {"t":"Two teams contend for the cup.","zh":"两队竞争奖杯。","g":1,"cz":[["两队",0],["竞争",2],["奖杯",5]]},
+  {"t":"Five runners will contend for the gold medal today.","zh":"今天五名选手将竞争金牌。","g":2,"cz":[["今天",8],["五名选手",1],["竞争",3],["金牌",6]]},
+  {"t":"My brother and his friend contend each year for the top class score.","zh":"我哥哥和他的朋友每年都竞争班级最高分。","g":3,"cz":[["哥哥",1],["朋友",4],["竞争",5],["最高分",10]]}
+ ]},
+ {"word":"context","zh":"上下文","syllables":["con","text"],"tones":[2,5],"lv":7,"pos":"n","sents":[
+  {"t":"Guess new words from the context.","zh":"根据上下文猜生词。","g":1,"cz":[["上下文",5],["生词",2]]},
+  {"t":"Read the whole story first to get the context.","zh":"先读完整篇故事来了解上下文。","g":2,"cz":[["读",0],["故事",3],["了解",6],["上下文",8]]},
+  {"t":"A good reader can guess hard words from the context of the sentence.","zh":"好的读者能根据句子的上下文猜出难词。","g":3,"cz":[["读者",2],["句子",12],["上下文",9],["难词",6]]}
+ ]}
+,
+ {"word":"continental","zh":"大陆的","syllables":["con","ti","nen","tal"],"tones":[2,1,3,4],"lv":7,"pos":"adj","sents":[
+  {"t":"The map shows continental shapes.","zh":"地图上画着大陆的形状。","g":1,"cz":[["地图",1],["大陆的",3],["形状",4]]},
+  {"t":"The teacher showed big continental shapes on the map.","zh":"老师在地图上展示大陆的形状。","g":2,"cz":[["老师",1],["地图",8],["大陆的",4],["形状",5]]},
+  {"t":"We learned that continental land moves very slowly, only a few centimeters each year.","zh":"我们了解到大陆的陆地每年只移动几厘米。","g":3,"cz":[["了解到",1],["大陆的",3],["每年",12],["移动",5],["厘米",11]]}
+ ]},
+ {"word":"contrive","zh":"设法","syllables":["con","trive"],"tones":[2,4],"lv":7,"pos":"v","sents":[
+  {"t":"The fox contrived a clever plan.","zh":"狐狸想出了一个巧妙的计划。","g":1,"cz":[["狐狸",1],["想出了",2],["巧妙",4],["计划",5]]},
+  {"t":"The mice contrived a way to move the cheese.","zh":"老鼠们想出了一个搬奶酪的办法。","g":2,"cz":[["老鼠们",1],["想出",2],["奶酪",8],["办法",4]]},
+  {"t":"Students contrived a simple machine from rubber bands to lift a heavy bag.","zh":"学生们设法用橡皮筋做成简易机器提起重袋子。","g":3,"cz":[["学生们",0],["设法",1],["橡皮筋",6],["机器",4],["重袋子",12]]}
+ ]},
+ {"word":"contrived","zh":"做作的","syllables":["con","trived"],"tones":[2,5],"lv":7,"pos":"adj","sents":[
+  {"t":"The ending felt a bit contrived.","zh":"这个结尾显得有点做作。","g":1,"cz":[["结尾",1],["做作",5]]},
+  {"t":"My report said the ending seemed contrived.","zh":"我的报告说结尾显得很做作。","g":2,"cz":[["报告",1],["结尾",4],["做作",6]]},
+  {"t":"The class thought the last scene was contrived because the dog returned too fast.","zh":"全班觉得最后一幕很做作，因为狗回来得太快了。","g":3,"cz":[["全班",1],["一幕",5],["做作",7],["狗",10]]}
+ ]},
+ {"word":"controversy","zh":"争议","syllables":["con","tro","ver","sy"],"tones":[2,3,4,5],"lv":7,"pos":"n","sents":[
+  {"t":"The new rule caused big controversy.","zh":"新规则引起了大争议。","g":1,"cz":[["新规则",2],["大争议",5]]},
+  {"t":"There was controversy about changing the school lunch menu.","zh":"关于改学校午餐菜单存在争议。","g":2,"cz":[["学校午餐",6],["菜单",8],["争议",2]]},
+  {"t":"Moving the tree house caused controversy among kids because some liked the old spot.","zh":"挪动树屋在孩子们中引起了争议，因为有人喜欢老位置。","g":3,"cz":[["树屋",2],["孩子",7],["争议",5],["老位置",12]]}
+ ]},
+ {"word":"convene","zh":"集会","syllables":["con","vene"],"tones":[2,4],"lv":7,"pos":"v","sents":[
+  {"t":"Our club will convene at noon.","zh":"我们社团中午集会。","g":1,"cz":[["我们社团",1],["集会",3]]},
+  {"t":"The student council convened to plan the spring fair.","zh":"学生会集会筹划春季义卖会。","g":2,"cz":[["学生会",2],["集会",3],["春季",7],["义卖会",8]]},
+  {"t":"The teachers convened this morning to plan sports day for our grade.","zh":"老师们今天早上集会，为我们年级筹划运动会。","g":3,"cz":[["老师们",1],["集会",2],["年级",11],["运动会",7]]}
+ ]},
+ {"word":"converge","zh":"汇聚","syllables":["con","verge"],"tones":[2,3],"lv":7,"pos":"v","sents":[
+  {"t":"Two rivers converge near my town.","zh":"两条河在我家镇附近汇聚。","g":1,"cz":[["两条河",1],["镇",5],["汇聚",2]]},
+  {"t":"All paths converge at the big oak tree.","zh":"所有小路都汇聚到大橡树下。","g":2,"cz":[["小路",1],["汇聚",2],["大橡树",6]]},
+  {"t":"Birds from three gardens converge on our feeder each morning to eat seeds.","zh":"每天早上，三个花园的鸟汇聚到我们的喂食器吃食。","g":3,"cz":[["每天早上",9],["花园",3],["鸟",0],["汇聚",4],["喂食器",7]]}
+ ]},
+ {"word":"converse","zh":"交谈","syllables":["con","verse"],"tones":[2,4],"lv":7,"pos":"v","sents":[
+  {"t":"I converse with my grandma daily.","zh":"我每天和奶奶交谈。","g":1,"cz":[["我",0],["每天",5],["奶奶",4],["交谈",1]]},
+  {"t":"The two friends converse in English after class.","zh":"放学后两个朋友用英语交谈。","g":2,"cz":[["朋友",2],["英语",5],["交谈",3]]},
+  {"t":"At dinner we often converse about school and share funny stories.","zh":"晚饭时我们常交谈学校里的事，分享有趣的故事。","g":3,"cz":[["晚饭",1],["交谈",4],["学校里",6],["故事",10]]}
+ ]}
+]

@@ -1,0 +1,9025 @@
+{
+ "meta": {
+  "tier": "L5",
+  "source": "ECDICT gk tag cumulative diffset",
+  "date": "2026-12-07",
+  "note": "gk minus words.json owned forms; dot-abbreviations (mr./ms./no.) excluded; dirty form \"cance\" (ECDICT typo of cancer, which is already owned lv2) removed 2026-12-07"
+ },
+ "words": [
+  {
+   "word": "abandon",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "abnormal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "aboard",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "abolish",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "abortion",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "abrupt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "absence",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "absolute",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "absorb",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "abstract",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "absurd",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "abundant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "abuse",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "academic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "academy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "accelerate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "access",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "accessible",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "accommodation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "accompany",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "accomplish",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "accountant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "accumulate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "accuracy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "accuse",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "accustomed",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "achievement",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "acid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "acknowledge",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "acquaintance",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "acquire",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "acquisition",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "acre",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "actor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "actress",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "actual",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "acute",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "adapt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "adaptation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "addicted",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "addition",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "adequate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "adjust",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "adjustment",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "administration",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "admirable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "admire",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "admission",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "admit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "adolescence",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "adolescent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "adopt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "adore",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "adult",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "advance",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "advertise",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "advocate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "aeroplane",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "affair",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "affection",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "africa",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "african",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "afterward",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "agency",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "agenda",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "agent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "aggression",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "agricultural",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "agriculture",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ahead",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "aid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "aids",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "aim",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "aircraft",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "airmail",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "airspace",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "alcoholic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "algebra",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "alike",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "allergic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "alley",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "allocate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "allowance",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "alongside",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "alphabet",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "alternative",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "altitude",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "altogether",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "aluminium",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "am",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "amateur",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "amaze",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ambassador",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ambiguous",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ambition",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ambulance",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ample",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "amuse",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "amusement",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "analysis",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ancestor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "anecdote",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "anger",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ankle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "anniversary",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "announce",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "announcement",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "annual",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "antarctic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "antarctica",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "antique",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "anxiety",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "anxious",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "anyhow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "apartment",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "apologize",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "apology",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "apparent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "appeal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "appendix",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "appetite",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "applaud",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "applicant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "application",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "appoint",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "appointment",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "appreciation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "approach",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "appropriate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "approve",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "approximately",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "apron",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "arab",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "arabic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "arbitrary",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "arch",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "architect",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "architecture",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "arctic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "are",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "argument",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "arise",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "arithmetic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "armchair",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "arrange",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "arrest",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "arrival",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "arrow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "artificial",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "artist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ash",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ashamed",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "aspect",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "assess",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "assessment",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "assist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "assistance",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "assistant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "associate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "association",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "assume",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "assumption",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "astonish",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "astronaut",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "astronomer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "astronomy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "athlete",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "athletic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "athletics",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "atmosphere",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "atom",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "attach",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "attain",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "attempt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "attend",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "attentively",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "attitude",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "attraction",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "attractive",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "audience",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "authentic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "author",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "automatic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "autonomous",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "avenue",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "aware",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "awesome",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "awkward",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bachelor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "backache",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "backward",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bacon",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bacterium",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "badly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "badminton",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "baggage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bakery",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "balcony",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ballet",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ballpoint",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ban",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "band",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bandage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bang",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "barber",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "barbershop",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bargain",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bark",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "barrier",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "basement",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "basin",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "basis",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bat",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bathe",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bathrobe",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bathtub",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "battery",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "battle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "battleground",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bay",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "beam",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "beancurd",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "beard",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "beast",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "beauty",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bedclothes",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "beddings",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "beehive",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "beer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "beginning",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "behalf",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "behave",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "being",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "belgium",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "belief",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "belly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bench",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "beneath",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "beneficial",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "betray",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "better",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bingo",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "biochemistry",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "biography",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "biology",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "birdcage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "birthplace",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bishop",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bite",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "blanket",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "block",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "blouse",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "boating",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bomb",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bond",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bonus",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bookcase",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bookmark",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bookshelf",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bookshop",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "boom",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "boot",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "booth",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "border",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "botanical",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "botany",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bound",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "boundary",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bowling",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "boxing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "boycott",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "brand",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bravery",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "breakthrough",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "breathless",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "brewery",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "brick",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bride",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bridegroom",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "brief",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "brilliant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "britain",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "british",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "broad",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "broadcast",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "brochure",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "broken",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "broom",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "brotherhood",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "brunch",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bucket",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "buddhism",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "buddhist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "buffet",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bun",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bunch",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bungalow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "burden",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bureaucratic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "burglar",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "burial",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "burst",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bury",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "bush",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "businessman",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "businesswoman",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "butcher",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cab",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cafeteria",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "calculate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "campaign",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "canadian",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "canal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "candidate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "canteen",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "capsule",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "caption",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "carbon",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "carpenter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "carriage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "carrier",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "carve",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cast",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "castle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "catalogue",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "catastrophe",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "category",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cater",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cathedral",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "catholic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cattle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "caution",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cautious",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "celebration",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cell",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cellar",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "centigrade",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "centimetre",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "central",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "certificate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chairwoman",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "challenging",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "champion",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "changeable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chaos",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chapter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "characteristic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chart",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chat",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cheek",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cheerful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cheers",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chef",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chemist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cheque",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chew",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chick",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chief",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "childhood",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chimney",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chips",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "choir",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "choke",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "chorus",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "christian",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cigar",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cigarette",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "circuit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "circulate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "circumstance",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "circus",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "citizen",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "civil",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "civilian",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "civilization",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "clarify",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "classic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "classical",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "classify",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "claw",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "clay",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cleaner",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "clearly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "clerk",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "click",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "climate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "clinic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "clothing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "clumsy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cock",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cocoa",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "coincidence",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "collar",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "colleague",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "collection",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "collision",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "comb",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "combine",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "comedy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "comfort",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "comma",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "command",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "comment",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "commit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "commitment",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "committee",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "communism",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "communist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "companion",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "compass",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "compensate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "competence",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "competitor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "complex",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "component",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "comprehension",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "compromise",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "compulsory",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "comrade",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "concentrate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "concept",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "concern",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "conclude",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "conclusion",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "concrete",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "condemn",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "conduct",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "conductor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "confidential",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "conflict",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "confuse",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "congratulate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "congratulation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "connection",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "conscience",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "consensus",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "consequence",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "conservation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "conservative",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "considerate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "consideration",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "consist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "consistent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "constant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "constitution",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "construct",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "construction",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "consult",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "consultant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "consume",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "contain",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "contemporary",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "content",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "continent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "contradict",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "contradictory",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "contrary",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "contribute",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "contribution",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "controversial",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "convenience",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "convenient",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "conventional",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "convey",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "convince",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cookie",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "coral",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cordless",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "corn",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "corporation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "correction",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "correspond",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "corrupt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cosy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cottage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "counter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "courtyard",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cowboy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "creature",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "crew",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "criminal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "criterion",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "crossroads",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "crowd",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "crowded",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cube",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cubic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cuisine",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cupboard",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "currency",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "curriculum",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "curtain",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cushion",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "custom",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "customs",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cycle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "cyclist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dam",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "damp",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "darkness",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dash",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "database",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dawn",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "daylight",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "deadline",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "debate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "debt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "decade",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "declare",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "decline",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "decorate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "decoration",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "decrease",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "deed",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "deeply",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "deer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "defeat",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "defence",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "defend",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "delay",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "delete",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "deliberately",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "delicate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "delight",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "delighted",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "deliver",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "demand",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "department",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "departure",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "depth",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "description",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "desert",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "desperate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "destination",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "destroy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "detective",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "determination",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "determine",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "devote",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "devotion",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "diagram",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dial",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dictation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "differ",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "digest",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "digital",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dignity",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dilemma",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dimension",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dine",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dioxide",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dip",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "diploma",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "directory",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dirt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "disability",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "disabled",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "disadvantage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "disagree",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "disagreement",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "disappear",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "disappoint",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "disappointment",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "disaster",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "discount",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "discourage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "discrimination",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "disgusting",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dislike",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "disobey",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "distant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "distinction",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "distinguish",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "distribute",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "district",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "disturbing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dive",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "diverse",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "division",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dizzy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "does",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dormitory",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dot",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "download",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "downtown",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "downward",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dr",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "draft",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "drag",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "drawback",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "drawing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "drier",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "drill",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "drown",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "drunk",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dusk",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dust",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dustbin",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dusty",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dynamic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "dynasty",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "eager",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "eagle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "earn",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "earthquake",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ease",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "easily",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "easter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "eastern",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "eastwards",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ecology",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "edition",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "editor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "educate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "educator",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "eggplant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "egyptian",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "elect",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "electrical",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "electronic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "elegant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "embarrass",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "embassy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "emperor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "empire",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "employ",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "encouragement",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ending",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "endless",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "energetic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "enjoyable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "enlarge",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "enquiry",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "enterprise",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "entertainment",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "enthusiastic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "entire",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "entrance",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "entry",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "envy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "equality",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "equip",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "error",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "erupt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "escape",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "essay",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "evaluate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "evident",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "evolution",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "exactly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "exchange",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "exist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "existence",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "exit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "expand",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "expectation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "expense",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "expert",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "explanation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "explicit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "explode",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "exploit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "explorer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "export",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "expose",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "expression",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "extension",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "extraordinary",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "extreme",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "eyesight",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "eyewitness",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "f",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "facial",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fade",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "failure",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fairly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fairness",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "faith",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fancy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fantasy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fare",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fasten",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "favour",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fax",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "feast",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "feather",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fee",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fellow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "female",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fence",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fibre",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fiction",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fierce",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fighter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "file",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "finance",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fingernail",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "firefighter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fireplace",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "firewood",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "firework",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "firmly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "flame",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "flaming",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "flash",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "flashlight",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "flee",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "flesh",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "flexible",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "flight",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "float",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "flood",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "flour",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "flow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fluency",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fluent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fog",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "foggy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "folk",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "following",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fond",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "foolish",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "forbid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "forecast",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "forehead",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "foresee",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "forgetful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "forgive",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "format",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "former",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fortnight",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fortunate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fortune",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "found",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "founding",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fountain",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fragile",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fragrant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "framework",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "franc",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "freeway",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "freezing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "french",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "frenchman",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "frequent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "friction",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fried",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fright",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "frighten",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "frontier",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "frost",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fuel",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "function",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "fundamental",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "furnished",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gain",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gale",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gallery",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gallon",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "garage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "garbage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gardening",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "garlic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "garment",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gather",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gay",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gentle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "geometry",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "german",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "germany",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gifted",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "glance",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "glare",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "glasshouse",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "globe",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "glory",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "glue",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "goldfish",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "goodness",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "goods",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "govern",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gown",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "graduate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "graduation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "grain",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "grand",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "grandparents",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "graph",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "grasp",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "grateful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gravity",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "greece",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "greedy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "greek",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "greengrocer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "greet",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "grill",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "grocer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "growth",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gruel",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "guarantee",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "guidance",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "guide",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "gymnastics",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ha",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "haircut",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hammer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "handful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "handkerchief",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "handtruck",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "handy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "happily",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "happiness",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "harbour",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hardship",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hardworking",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "harm",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "harmful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "harmless",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "harvest",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hatch",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hawk",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hay",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "headline",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "headmaster",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "headmistress",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "headteacher",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "heap",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hearing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "heavily",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "heel",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "helicopter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "herb",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "heroine",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hey",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hi",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hibernate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hibernation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "highway",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hillside",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hilly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hive",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "holy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "homeland",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "honey",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hook",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hooray",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hopeful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hopeless",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "host",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hostess",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "housewife",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "howl",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "humour",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hunger",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hunt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hunter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hurricane",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "hydrogen",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "iceland",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "identification",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "identity",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "idiom",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "illegal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "immediate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "immigration",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "import",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "importance",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "impression",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "incident",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "incorrect",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "indeed",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "independent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "indicate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "inform",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "initial",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "injury",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "inland",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "inn",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "innocent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "insert",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "inspect",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "instant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "institute",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "institution",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "instruct",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "instrument",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "insure",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "intend",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "interpreter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "interval",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "inventor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "invitation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ireland",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "irish",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "irrigate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "irrigation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "italian",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "italy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "jam",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "jar",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "jaw",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "jazz",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "jeep",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "jet",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "jewel",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "jog",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "journalist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "judgement",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "juicy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "jungle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "junior",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "justice",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "kangaroo",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "keeper",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "kettle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "kindergarten",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "kingdom",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "labourer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lack",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ladder",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lame",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lantern",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lap",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "laser",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lately",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "later",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "latest",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "latter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "laughter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "laundry",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lavatory",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "leading",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "league",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "leak",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "learned",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "leather",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lecture",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "leftover",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lemon",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "length",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "less",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "liberate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "liberation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "liberty",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "librarian",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lifetime",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lightning",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "likely",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lip",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "literary",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "literature",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "litre",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "living",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "loaf",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "locust",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lorry",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "loss",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "loudly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "loudspeaker",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "lounge",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "luggage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "maid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mailbox",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mainland",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "major",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "majority",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "male",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mankind",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "maple",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "marathon",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "marble",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "married",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mask",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mass",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mat",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mature",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "maximum",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "means",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "meanwhile",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "medal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "media",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "melon",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "memorial",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "memorize",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mentally",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "merchant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "merciful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mercy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "merely",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "merry",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "messy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mexican",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mexico",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "microcomputer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "microscope",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "microwave",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "midday",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "midnight",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mild",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "millionaire",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "minibus",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "minimum",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "miniskirt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "minister",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ministry",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "minority",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "minus",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "missile",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mistaken",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "misunderstand",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mixture",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mm",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mobile",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "modem",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "modest",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "monument",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mop",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "moral",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "moscow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "moslem",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mosquito",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "motherland",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "motivation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "motor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "motorbike",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "motto",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mountainous",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mourn",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "moustache",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mouthful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "movement",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mud",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "muddy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "multiply",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mushroom",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "musical",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "musician",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mustard",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "mutton",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nationality",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nationwide",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "navy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nearby",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "neat",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "necklace",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "necktie",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "needle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "negotiate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "neighbourhood",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nephew",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nest",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "net",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "niece",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "noble",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "noisily",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "noisy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "northeast",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "northwards",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "northwest",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "novelist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nowadays",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nowhere",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nuclear",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "numb",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nursery",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nursing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nut",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nutrition",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "nylon",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "obey",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "obtain",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "obvious",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "occupation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "occur",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "oceania",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "offence",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "official",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "offshore",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "oh",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "oilfield",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "olympic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "omelette",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "onto",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "opener",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "opening",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "operate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "operator",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "opinion",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "oppose",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "opposite",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "optimistic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "optional",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "oral",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "orbit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ordinary",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "organ",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "organise",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "organiser",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "origin",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ottawa",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ouch",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ought",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "outcome",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "outdoors",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "outer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "outgoing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "outing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "outline",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "output",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "outspoken",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "outstanding",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "outward",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "oval",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "overcome",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "overhead",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "overlook",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "overweight",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ownership",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ox",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "oxygen",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pace",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "packet",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "paddle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "painful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "painter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "painting",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "panic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "paperwork",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "paragraph",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "parallel",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "parcel",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "paris",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "parking",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "parrot",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "participate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "partly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "partner",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "passive",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "patent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pause",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pea",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "peaceful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "peach",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "peasant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pedestrian",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pension",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pepper",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "perform",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "performer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "permanent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "permit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "personally",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "personnel",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "persuade",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pest",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "petrol",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "phenomenon",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "photographer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "phrase",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "physician",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "physicist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pianist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pile",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pillow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pin",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pine",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pineapple",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pint",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "platform",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "player",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "playmate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "playroom",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pleased",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "plot",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "plug",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "plus",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "poet",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "poison",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "poisonous",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pole",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "polish",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "political",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "politician",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pollute",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pollution",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "popcorn",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "porridge",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "port",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "portable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "porter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "possess",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "possession",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "postage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "postbox",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "postcode",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "poster",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "postpone",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pour",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "powerful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "practical",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "prairie",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pray",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "prayer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "precious",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "precise",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "predict",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "prefer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "preference",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "prejudice",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "premier",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "preparation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "prescription",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "presentation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "preserve",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pressure",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "preview",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "primitive",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "printer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "printing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "probable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "procedure",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "product",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "production",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "profession",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "prohibit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "properly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "protection",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "province",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pub",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "publicly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "publish",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pulse",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "punctual",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "punctuate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "punctuation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "punishment",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "purchase",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "puzzle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "puzzled",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "pyramid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "quake",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "qualification",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "quantity",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "quarrel",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "questionnaire",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "queue",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "quilt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "quiz",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "racial",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "radiation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "radioactive",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "radium",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rag",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rail",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rainbow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rainfall",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "random",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "range",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rare",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ray",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "razor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "react",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reading",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reality",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reasonable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rebuild",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "receipt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "receiver",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reception",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "receptionist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "recipe",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "recognise",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "recommend",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "recover",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "recreation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rectangle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "recycle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "redirect",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "refer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "referee",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reference",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reflect",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reform",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "refresh",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "refreshments",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "refrigerator",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "refusal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "regardless",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "regards",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "register",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "regulation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reject",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "relate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "relationship",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "relay",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "relevant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reliable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "relief",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "religious",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rely",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "remark",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "remind",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "remote",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "remove",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "repairs",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "replace",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reporter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "represent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "representative",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "republic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reputation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "request",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "requirement",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rescue",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "resemble",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reservation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reserve",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "resign",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "resist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "respond",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "restrict",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "restriction",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reuse",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reviewer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "revision",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "revolution",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "reward",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rewind",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rewrite",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rhyme",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ridiculous",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rigid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ripe",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ripen",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "roast",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rocket",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "roller",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rooster",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rot",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "roundabout",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "routine",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "royal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "rugby",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "runner",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "running",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sacred",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sacrifice",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sadness",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sailing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sailor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "salesgirl",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "salesman",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "saleswoman",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "salty",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "salute",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "satellite",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "satisfaction",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "saucer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "savage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "saying",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scan",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scar",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scare",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scene",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scenery",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sceptical",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scholar",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scholarship",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "schoolmate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scientific",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scissors",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scold",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scores",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scotland",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scottish",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scratch",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "scream",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sculpture",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "seagull",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "seal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "seaman",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "seashell",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "seaside",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "seaweed",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "secondhand",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "section",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "secure",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "seed",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "seek",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "seize",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "select",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "self",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "selfish",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "semicircle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "senior",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sensitive",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "separately",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "separation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "session",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "settlement",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "settler",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "severe",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sew",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sex",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shabby",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shade",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shadow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shanghai",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shark",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sharpen",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sharpener",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shave",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shaver",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sheet",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shelter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shooting",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shopkeeper",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shopping",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shore",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shortcoming",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shortly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shot",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shrink",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "shuttle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sickness",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sideway",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sideways",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sigh",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sightseeing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "signal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "signature",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "significance",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "simplify",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "simply",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sincerely",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "singer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sixteenth",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "skateboard",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ski",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "skilled",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "skillful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "skillfully",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "skipping",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "skyscraper",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "slave",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "slavery",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sleeve",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "slice",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "slide",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "slip",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "smelly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "smog",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "smoker",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "smoking",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "snack",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "snatch",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sneaker",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sneeze",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sniff",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "snowball",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sob",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "socialism",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "socialist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "socket",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "softball",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "software",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "soil",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "solar",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sorrow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "southeast",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "southwest",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "souvenirs",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "spaceship",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "spade",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "spanish",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sparrow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "spear",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "specialist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "spelling",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "spin",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "spiritual",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "spit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "splendid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "spoken",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sponsor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "spoonful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "spot",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "spy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "squeeze",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "squid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "squirrel",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stadium",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stain",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stainless",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stair",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stare",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "starvation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "starve",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "statement",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "statistics",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "statue",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "status",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "steady",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "steam",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "steep",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "steward",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stewardess",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stocking",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stomachache",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stopwatch",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "storage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stout",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stove",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "straightforward",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "strait",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "straw",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "strengthen",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "strike",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "string",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "struggle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "stubborn",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "studio",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "subjective",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "submit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "subscribe",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "substitute",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "subtraction",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "suffering",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "suit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "suitable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "suitcase",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "suite",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "summary",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sunburnt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sunlight",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sunrise",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sunset",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sunshine",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "super",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "superb",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "superior",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "superman",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "supreme",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "surgeon",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "surplus",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "surround",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "surrounding",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "survival",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "survive",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "suspension",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "swallow",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "swap",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "swear",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "swell",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "swift",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "swiss",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "switzerland",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sword",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "sympathy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "symphony",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "symptom",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "systematic",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tailor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "talent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tank",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tanker",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "target",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tasteless",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tasty",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "teamwork",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "teapot",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tease",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "technical",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "technique",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "teenager",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "telegram",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "telegraph",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "telescope",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "temple",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "temporary",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "temptation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tend",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tendency",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tension",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tentative",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "terminal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "terrify",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "terror",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "textbook",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "thankful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "theft",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "theme",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "theoretical",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "therefore",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "thermos",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "thief",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "thinking",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "thirst",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "thorough",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "thriller",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "throughout",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "thunder",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "thunderstorm",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "thus",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tibet",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tick",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "timetable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tin",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tip",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tissue",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "title",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "toast",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tobacco",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tokyo",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tolerate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tomb",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tortoise",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "totally",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tourism",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tournament",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "track",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tractor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "trainer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tram",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "transform",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "translation",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "translator",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "transparent",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "trap",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "traveler",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tremble",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "trend",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "trial",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "triangle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "troop",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "troublesome",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "truly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "trunk",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tune",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "turkey",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tutor",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "twin",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "typewriter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "typhoon",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "typist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "tyre",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unbearable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unbelievable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "uncertain",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "uncomfortable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unconditional",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unconscious",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "underline",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "understanding",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "undertake",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "undivided",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "undo",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unemployment",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unfair",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unfit",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unfold",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unfortunate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unfortunately",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unhappy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unhealthy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unimportant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "union",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unique",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unite",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "universal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unknown",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unlike",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unmarried",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unpleasant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unrest",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unsafe",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unsuccessful",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "untrue",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unusual",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "unwilling",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "upper",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "upward",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "urban",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "urge",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "useless",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "user",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vacant",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vague",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vain",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "valid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "valley",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "valuable",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vanilla",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "variety",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "various",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vase",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vast",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "veal",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "version",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vertical",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vest",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "via",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vice",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "victim",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "videophone",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "viewer",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "villager",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vinegar",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "violate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "violence",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "violinist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "virtue",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "virus",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "visa",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "visual",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vital",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vivid",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "vocabulary",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "volcano",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "voluntary",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "voyage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wag",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wage",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "waist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "waiter",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "waitress",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "walkman",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wallet",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "walnut",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wander",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "ward",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "warehouse",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "warmth",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "warning",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "washroom",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wave",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wax",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wayside",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "weakness",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wealthy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "weatherman",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "weed",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "weekly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "weep",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "welfare",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "westerner",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "westwards",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wherever",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "whichever",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "whisper",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "whistle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "widespread",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wildlife",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "willing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "willingly",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "willingness",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "windbreaker",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "withdraw",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "witness",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "woo",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wooden",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "woollen",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "workday",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "workforce",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "workmate",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "workplace",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "works",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "worldwide",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "worm",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "worn",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "worried",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "worse",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "worst",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "worthless",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "worthwhile",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "worthy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wounded",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wrestle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wrinkle",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "wrist",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "writing",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "yawn",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "yell",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "yoghurt",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "youth",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "yummy",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "zipper",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "zone",
+   "lv": 5,
+   "pos": ""
+  },
+  {
+   "word": "zoom",
+   "lv": 5,
+   "pos": ""
+  }
+ ]
+}

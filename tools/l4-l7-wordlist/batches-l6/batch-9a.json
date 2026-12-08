@@ -1,0 +1,327 @@
+[
+ {
+  "word": "fashionable",
+  "zh": "时髦的",
+  "syllables": ["fash", "ion", "a", "ble"],
+  "tones": [3, 1, 4, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "She wears fashionable shoes.", "zh": "她穿着时髦的鞋。", "g": 1, "cz": [["她", 0], ["时髦的", 2], ["鞋", 3]]},
+   {"t": "My sister buys fashionable clothes every month.", "zh": "我妹妹每个月都买时髦的衣服。", "g": 2, "cz": [["我妹妹", 0], ["每个月", 5], ["时髦的衣服", 3]]},
+   {"t": "Last week, the girl in the fashionable red coat waved at me happily.", "zh": "上周，那个穿着时髦红外套的女孩开心地向我挥手。", "g": 3, "cz": [["上周", 1], ["时髦", 6], ["女孩", 3], ["挥手", 9]]}
+  ]
+ },
+ {
+  "word": "fatal",
+  "zh": "致命的",
+  "syllables": ["fa", "tal"],
+  "tones": [5, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "It was a fatal mistake.", "zh": "那是个致命的错误。", "g": 1, "cz": [["那", 0], ["致命的", 3], ["错误", 4]]},
+   {"t": "The doctor said his illness was not fatal.", "zh": "医生说他的病不致命。", "g": 2, "cz": [["医生", 1], ["说", 2], ["他的病", 3], ["不致命", 7]]},
+   {"t": "The little bird flew into the window, but the hurt was not fatal.", "zh": "小鸟撞上了窗户，但伤并不致命。", "g": 3, "cz": [["小鸟", 0], ["窗户", 6], ["伤", 9], ["致命", 12]]}
+  ]
+ },
+ {
+  "word": "fate",
+  "zh": "命运",
+  "syllables": ["fate"],
+  "tones": [5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "I believe in fate.", "zh": "我相信命运。", "g": 1, "cz": [["我", 0], ["相信", 1], ["命运", 3]]},
+   {"t": "He worked hard to change his fate.", "zh": "他努力改变自己的命运。", "g": 2, "cz": [["他", 0], ["努力", 1], ["改变", 4], ["命运", 6]]},
+   {"t": "The old woman told me that good luck would change my fate one day.", "zh": "老奶奶告诉我，好运总有一天会改变我的命运。", "g": 3, "cz": [["老奶奶", 1], ["告诉我", 3], ["好运", 7], ["改变", 9], ["命运", 11]]}
+  ]
+ },
+ {
+  "word": "fatigue",
+  "zh": "疲劳",
+  "syllables": ["fa", "tigue"],
+  "tones": [4, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Sleep ends my fatigue.", "zh": "睡觉消除我的疲劳。", "g": 1, "cz": [["睡觉", 0], ["我的", 2], ["疲劳", 3]]},
+   {"t": "He felt deep fatigue after the long run.", "zh": "长跑之后，他感到深深的疲劳。", "g": 2, "cz": [["长跑之后", 4], ["他", 0], ["感到", 1], ["疲劳", 3]]},
+   {"t": "Grandpa drank some sweet tea because hard work in the field gave him fatigue.", "zh": "爷爷喝了些甜茶，因为在地里辛苦干活让他疲劳。", "g": 3, "cz": [["爷爷", 0], ["甜茶", 4], ["辛苦干活", 6], ["疲劳", 13]]}
+  ]
+ },
+ {
+  "word": "faulty",
+  "zh": "有故障的",
+  "syllables": ["fault", "y"],
+  "tones": [3, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The faulty bell is very quiet.", "zh": "那只铃铛有故障，非常安静。", "g": 1, "cz": [["铃铛有故障", 1], ["非常", 4], ["安静", 5]]},
+   {"t": "A faulty wire made the lights go out.", "zh": "有故障的电线让灯都灭了。", "g": 2, "cz": [["有故障的电线", 1], ["灯", 5], ["灭了", 6]]},
+   {"t": "Dad stopped the old car because its faulty brakes could not work.", "zh": "爸爸停下了旧车，因为有故障的刹车不好用了。", "g": 3, "cz": [["爸爸", 0], ["旧车", 4], ["有故障的刹车", 7], ["不好用了", 9]]}
+  ]
+ },
+ {
+  "word": "favorable",
+  "zh": "有利的",
+  "syllables": ["fa", "vor", "a", "ble"],
+  "tones": [4, 1, 3, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "We got a favorable answer.", "zh": "我们得到了有利的答复。", "g": 1, "cz": [["我们", 0], ["有利的", 3], ["答复", 4]]},
+   {"t": "Sunny days are favorable for a picnic.", "zh": "晴天有利于外出野餐。", "g": 2, "cz": [["晴天", 1], ["有利", 3], ["野餐", 6]]},
+   {"t": "The coach said the cool wind was favorable for our long race on Friday.", "zh": "教练说凉风对我们周五的长跑比赛有利。", "g": 3, "cz": [["教练", 1], ["凉风", 5], ["长跑比赛", 11], ["有利", 7]]}
+  ]
+ },
+ {
+  "word": "favorite",
+  "zh": "最喜欢的",
+  "syllables": ["fa", "vo", "rite"],
+  "tones": [4, 3, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Blue is my favorite color.", "zh": "蓝色是我最喜欢的颜色。", "g": 1, "cz": [["蓝色", 0], ["我", 2], ["最喜欢的", 3], ["颜色", 4]]},
+   {"t": "Ice cream is my favorite food in summer.", "zh": "冰淇淋是我夏天最喜欢的食物。", "g": 2, "cz": [["冰淇淋", 0], ["我", 3], ["夏天", 7], ["最喜欢的", 4], ["食物", 5]]},
+   {"t": "My grandmother always makes my favorite soup when I go to her house.", "zh": "我每次去奶奶家，奶奶总是做我最喜欢的汤。", "g": 3, "cz": [["我", 0], ["奶奶", 1], ["做", 3], ["最喜欢的", 5], ["汤", 6]]}
+  ]
+ },
+ {
+  "word": "favourable",
+  "zh": "有利的",
+  "syllables": ["fa", "vou", "ra", "ble"],
+  "tones": [4, 1, 3, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The news was favourable.", "zh": "这个消息是有利的。", "g": 1, "cz": [["消息", 1], ["有利的", 3]]},
+   {"t": "We heard favourable news about our school team today.", "zh": "今天我们听到了关于校队的有利消息。", "g": 2, "cz": [["今天", 8], ["我们", 0], ["听到了", 1], ["校队", 6], ["有利消息", 2]]},
+   {"t": "The farmer smiled because spring brought favourable weather for every crop.", "zh": "农民笑了，因为春天带来了对每种庄稼都有利的好天气。", "g": 3, "cz": [["农民", 1], ["笑了", 2], ["春天", 4], ["庄稼", 10], ["有利", 6]]}
+  ]
+ },
+ {
+  "word": "fearful",
+  "zh": "害怕的",
+  "syllables": ["fear", "ful"],
+  "tones": [4, 3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The mouse looked fearful.", "zh": "老鼠看起来很害怕。", "g": 1, "cz": [["老鼠", 1], ["害怕", 3]]},
+   {"t": "She was fearful of the big dog at first.", "zh": "起初她很怕那只大狗。", "g": 2, "cz": [["起初", 8], ["她", 0], ["怕", 2], ["大狗", 6]]},
+   {"t": "The fearful boy held his mother's hand as they walked past the loud river.", "zh": "害怕的男孩紧紧拉着妈妈的手，走过喧闹的河边。", "g": 3, "cz": [["害怕的", 1], ["男孩", 2], ["紧紧", 7], ["妈妈的手", 5], ["走过", 9], ["河边", 13]]}
+  ]
+ },
+ {
+  "word": "feasible",
+  "zh": "可行的",
+  "syllables": ["fea", "si", "ble"],
+  "tones": [2, 4, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "That plan is not feasible.", "zh": "那个计划不可行。", "g": 1, "cz": [["那个计划", 1], ["不可行", 4]]},
+   {"t": "The tree house plan seems feasible to us all.", "zh": "树屋计划在我们看来都可行。", "g": 2, "cz": [["树屋计划", 1], ["我们", 7], ["可行", 5]]},
+   {"t": "Dad said our flower plan was feasible if everyone helped on Sunday.", "zh": "爸爸说，只要大家周日帮忙，我们的种花计划就是可行的。", "g": 3, "cz": [["爸爸", 0], ["大家", 8], ["周日", 11], ["种花计划", 4], ["可行的", 6]]}
+  ]
+ },
+ {
+  "word": "federal",
+  "zh": "联邦的",
+  "syllables": ["fed", "er", "al"],
+  "tones": [2, 3, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "We visited a federal park.", "zh": "我们参观了一个联邦公园。", "g": 1, "cz": [["我们", 0], ["参观", 1], ["联邦", 3], ["公园", 4]]},
+   {"t": "The federal park near our city is free.", "zh": "我们市附近的联邦公园是免费的。", "g": 2, "cz": [["我们市附近的", 4], ["联邦公园", 1], ["免费的", 7]]},
+   {"t": "The federal library opened last month, and kids can borrow three books a week.", "zh": "联邦图书馆上个月开放，孩子们每周能借三本书。", "g": 3, "cz": [["联邦", 1], ["图书馆", 2], ["上个月", 5], ["开放", 3], ["孩子们", 7], ["每周", 12], ["能借", 9], ["三本书", 11]]}
+  ]
+ },
+ {
+  "word": "feeble",
+  "zh": "虚弱的",
+  "syllables": ["fee", "ble"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The feeble kitten cannot jump.", "zh": "虚弱的小猫跳不起来。", "g": 1, "cz": [["虚弱的", 1], ["小猫", 2], ["跳不起来", 4]]},
+   {"t": "Grandma's feeble hands still knit warm gloves for us.", "zh": "奶奶虚弱的双手仍为我们织温暖的手套。", "g": 2, "cz": [["奶奶", 0], ["虚弱的", 1], ["双手", 2], ["织", 4], ["手套", 6]]},
+   {"t": "After a week of being sick, the puppy gave a feeble bark.", "zh": "病了一周之后，小狗虚弱地叫了一声。", "g": 3, "cz": [["一周", 2], ["小狗", 7], ["虚弱地", 10], ["叫了一声", 11]]}
+  ]
+ },
+ {
+  "word": "feedback",
+  "zh": "反馈",
+  "syllables": ["feed", "back"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The teacher gave me feedback.", "zh": "老师给了我反馈。", "g": 1, "cz": [["老师", 1], ["我", 3], ["反馈", 4]]},
+   {"t": "My coach gives us helpful feedback after each game.", "zh": "我的教练每场比赛后都给我们有用的反馈。", "g": 2, "cz": [["我的", 0], ["教练", 1], ["比赛后", 8], ["给", 2], ["反馈", 5]]},
+   {"t": "Please write your feedback about the science class so our teacher can improve it.", "zh": "请写下你对科学课的反馈，好让老师改进它。", "g": 3, "cz": [["写下", 1], ["科学课", 7], ["反馈", 3], ["老师", 10], ["改进", 12]]}
+  ]
+ },
+ {
+  "word": "fertile",
+  "zh": "肥沃的",
+  "syllables": ["fer", "tile"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "This fertile soil grows corn.", "zh": "这片肥沃的土壤种玉米。", "g": 1, "cz": [["肥沃的", 1], ["土壤", 2], ["玉米", 4]]},
+   {"t": "Farmers love the fertile land beside the great river.", "zh": "农民喜爱大河旁边肥沃的土地。", "g": 2, "cz": [["农民", 0], ["喜爱", 1], ["肥沃的", 3], ["土地", 4]]},
+   {"t": "The seeds grew fast because the garden soil was rich and fertile.", "zh": "种子长得快，因为园子里的土壤又富又肥沃。", "g": 3, "cz": [["种子", 1], ["快", 3], ["土壤", 7], ["肥沃", 11]]}
+  ]
+ },
+ {
+  "word": "fertilizer",
+  "zh": "肥料",
+  "syllables": ["fer", "ti", "li", "zer"],
+  "tones": [2, 4, 4, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The farmer buys fertilizer.", "zh": "农民购买肥料。", "g": 1, "cz": [["农民", 1], ["购买", 2], ["肥料", 3]]},
+   {"t": "Too much fertilizer can hurt the little flowers.", "zh": "太多肥料会伤害小花。", "g": 2, "cz": [["太多", 0], ["肥料", 2], ["伤害", 4], ["小花", 6]]},
+   {"t": "Grandpa spread fertilizer around each tomato plant so they would grow big and red.", "zh": "爷爷在每个番茄植株周围撒肥料，好让它们长得又大又红。", "g": 3, "cz": [["爷爷", 0], ["番茄植株", 6], ["撒", 1], ["肥料", 2], ["长得", 10], ["又大又红", 11]]}
+  ]
+ },
+ {
+  "word": "filter",
+  "zh": "过滤",
+  "syllables": ["fil", "ter"],
+  "tones": [1, 3],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "I filter the dirty water.", "zh": "我过滤脏水。", "g": 1, "cz": [["我", 0], ["过滤", 1], ["脏水", 4]]},
+   {"t": "Mom uses a cloth to filter the juice.", "zh": "妈妈用布来过滤果汁。", "g": 2, "cz": [["妈妈", 0], ["布", 3], ["过滤", 5], ["果汁", 7]]},
+   {"t": "This bottle can filter river water so we can drink on our hike.", "zh": "这个瓶子能过滤河水，我们徒步时就能喝了。", "g": 3, "cz": [["瓶子", 1], ["过滤", 3], ["河水", 5], ["我们", 7], ["徒步", 12], ["喝了", 9]]}
+  ]
+ },
+ {
+  "word": "financial",
+  "zh": "财政的",
+  "syllables": ["fi", "nan", "cial"],
+  "tones": [3, 2, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "My family has a financial problem.", "zh": "我家遇到了财政难题。", "g": 1, "cz": [["我家", 1], ["财政", 4], ["难题", 5]]},
+   {"t": "Uncle Li gives the family financial help every year.", "zh": "李叔叔每年在经济上帮助我们家。", "g": 2, "cz": [["李叔叔", 1], ["每年", 7], ["经济上", 5], ["帮助", 2]]},
+   {"t": "The school gave the boy financial help so he could join the Beijing trip.", "zh": "学校给那个男孩经济帮助，让他能参加北京之行。", "g": 3, "cz": [["学校", 1], ["男孩", 4], ["经济帮助", 5], ["北京", 12]]}
+  ]
+ },
+ {
+  "word": "finding",
+  "zh": "发现",
+  "syllables": ["find", "ing"],
+  "tones": [4, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "This is a big finding.", "zh": "这是个重大发现。", "g": 1, "cz": [["重大", 3], ["发现", 4]]},
+   {"t": "The scientist shared her new finding with the class.", "zh": "科学家和全班分享她的新发现。", "g": 2, "cz": [["科学家", 1], ["分享", 2], ["新发现", 5]]},
+   {"t": "After many tries, the girl made an important finding about how plants drink water.", "zh": "经过多次尝试，女孩有了关于植物怎么喝水的重要发现。", "g": 3, "cz": [["多次尝试", 1], ["女孩", 4], ["植物", 11], ["喝水", 12], ["重要发现", 8]]}
+  ]
+ },
+ {
+  "word": "fireman",
+  "zh": "消防员",
+  "syllables": ["fire", "man"],
+  "tones": [4, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The fireman saved the cat.", "zh": "消防员救了那只猫。", "g": 1, "cz": [["消防员", 1], ["救", 2], ["猫", 4]]},
+   {"t": "A kind fireman came to our school last Friday.", "zh": "上周五一位和气的消防员来到我们学校。", "g": 2, "cz": [["上周五", 7], ["消防员", 2], ["来到", 3], ["我们学校", 6]]},
+   {"t": "The brave fireman carried the old man out of the tall building quickly.", "zh": "勇敢的消防员迅速把老人抱出了高楼。", "g": 3, "cz": [["消防员", 2], ["老人", 6], ["抱出了", 3], ["高楼", 11]]}
+  ]
+ },
+ {
+  "word": "flare",
+  "zh": "闪光",
+  "syllables": ["flare"],
+  "tones": [4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "The fire flares in the wind.", "zh": "火在风中闪动。", "g": 1, "cz": [["火", 1], ["风", 5], ["闪动", 2]]},
+   {"t": "The little fire flared up in the strong wind.", "zh": "小火在大风里突然闪亮起来。", "g": 2, "cz": [["小火", 2], ["大风", 8], ["闪亮起来", 3]]},
+   {"t": "The lamp flared brightly for a second, then the room went dark again.", "zh": "灯闪亮了一下，然后房间又暗了下来。", "g": 3, "cz": [["灯", 1], ["闪亮", 2], ["房间", 9], ["暗", 11]]}
+  ]
+ },
+ {
+  "word": "flavour",
+  "zh": "味道",
+  "syllables": ["fla", "vour"],
+  "tones": [4, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "I like this flavour best.", "zh": "我最喜欢这个味道。", "g": 1, "cz": [["我", 0], ["最喜欢", 1], ["味道", 3]]},
+   {"t": "The ice cream has a sweet mango flavour today.", "zh": "今天的冰淇淋有甜甜的芒果味。", "g": 2, "cz": [["冰淇淋", 2], ["甜甜的", 5], ["芒果味", 7]]},
+   {"t": "Grandma's dumplings keep the rich flavour of her hometown in every bite.", "zh": "奶奶的饺子每一口都留着家乡的浓郁味道。", "g": 3, "cz": [["奶奶的", 0], ["饺子", 1], ["每一口", 10], ["家乡", 7], ["味道", 5]]}
+  ]
+ },
+ {
+  "word": "fleet",
+  "zh": "舰队",
+  "syllables": ["fleet"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The king has a fleet.", "zh": "国王有一支舰队。", "g": 1, "cz": [["国王", 1], ["舰队", 4]]},
+   {"t": "A small fleet of boats sailed out to fish.", "zh": "一支小船队出海捕鱼。", "g": 2, "cz": [["小船队", 2], ["出海", 5], ["捕鱼", 8]]},
+   {"t": "The fishing fleet came home at sunset with boats full of fish.", "zh": "日落时捕鱼船队回港，船上装满了鱼。", "g": 3, "cz": [["日落时", 5], ["捕鱼", 1], ["船队", 2], ["回港", 3], ["鱼", 11]]}
+  ]
+ },
+ {
+  "word": "flock",
+  "zh": "羊群",
+  "syllables": ["flock"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "A flock of sheep eats grass.", "zh": "一群羊在吃草。", "g": 1, "cz": [["一群羊", 1], ["吃", 4], ["草", 5]]},
+   {"t": "The farmer watched his flock on the green hill.", "zh": "农夫在绿山上看着他的羊群。", "g": 2, "cz": [["农夫", 1], ["绿山", 7], ["羊群", 4]]},
+   {"t": "The flock moved down the hill slowly when the farmer called them for dinner.", "zh": "农夫叫羊群吃晚饭时，它们慢慢走下山坡。", "g": 3, "cz": [["农夫", 9], ["羊群", 1], ["吃晚饭", 12], ["慢慢", 6], ["山坡", 5]]}
+  ]
+ },
+ {
+  "word": "flourish",
+  "zh": "繁荣；茂盛",
+  "syllables": ["flour", "ish"],
+  "tones": [4, 3],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "These flowers flourish in spring.", "zh": "这些花在春天长得很茂盛。", "g": 1, "cz": [["这些花", 1], ["春天", 4], ["茂盛", 2]]},
+   {"t": "The small shop began to flourish last year.", "zh": "小店从去年开始兴隆起来。", "g": 2, "cz": [["小店", 2], ["去年", 7], ["兴隆起来", 5]]},
+   {"t": "With clean water and warm sun, our garden plants flourish all summer.", "zh": "有干净的水和温暖的阳光，我们园子里的植物整个夏天都长得很茂盛。", "g": 3, "cz": [["干净的水", 1], ["温暖的", 4], ["植物", 8], ["夏天", 11], ["茂盛", 9]]}
+  ]
+ },
+ {
+  "word": "fluid",
+  "zh": "液体",
+  "syllables": ["flu", "id"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Water is a common fluid.", "zh": "水是一种常见液体。", "g": 1, "cz": [["水", 0], ["常见", 3], ["液体", 4]]},
+   {"t": "The doctor told him to drink more fluids.", "zh": "医生叫他多喝一些液体。", "g": 2, "cz": [["医生", 1], ["叫", 2], ["喝", 5], ["液体", 7]]},
+   {"t": "On a hot day your body loses fluid, so remember to drink water.", "zh": "热天身体会流失液体，所以要记得喝水。", "g": 3, "cz": [["热天", 2], ["身体", 5], ["流失", 6], ["液体", 7], ["喝水", 11]]}
+  ]
+ }
+]

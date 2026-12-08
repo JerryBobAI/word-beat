@@ -1,0 +1,2167 @@
+[
+ {
+  "word": "unusually",
+  "zh": "异常地",
+  "syllables": [
+   "un",
+   "u",
+   "sual",
+   "ly"
+  ],
+  "tones": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "It is unusually cold today.",
+    "g": 1,
+    "zh": "今天异常地冷。",
+    "cz": [
+     [
+      "今天",
+      4
+     ],
+     [
+      "异常地",
+      2
+     ],
+     [
+      "冷",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The dog was unusually quiet all morning long.",
+    "g": 2,
+    "zh": "那条狗整个上午异常地安静。",
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "上午",
+      6
+     ],
+     [
+      "异常地",
+      3
+     ],
+     [
+      "安静",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The clock ticked unusually loud last night, so nobody in the house could sleep.",
+    "g": 3,
+    "zh": "昨晚老钟异常地响，屋里没人能睡着。",
+    "cz": [
+     [
+      "昨晚",
+      6
+     ],
+     [
+      "钟",
+      1
+     ],
+     [
+      "异常地",
+      3
+     ],
+     [
+      "响",
+      4
+     ],
+     [
+      "睡着",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "upright",
+  "zh": "直立的",
+  "syllables": [
+   "up",
+   "right"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Stand upright and look ahead.",
+    "g": 1,
+    "zh": "站得笔直向前看。",
+    "cz": [
+     [
+      "站",
+      0
+     ],
+     [
+      "笔直",
+      1
+     ],
+     [
+      "看",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The soldier stood upright during the whole parade.",
+    "g": 2,
+    "zh": "士兵在整个阅兵中都站得笔直。",
+    "cz": [
+     [
+      "士兵",
+      1
+     ],
+     [
+      "阅兵",
+      7
+     ],
+     [
+      "笔直",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The guards stood upright at the gate while the queen walked slowly past them.",
+    "g": 3,
+    "zh": "卫兵在大门口笔直站立，女王缓缓走过他们身边。",
+    "cz": [
+     [
+      "卫兵",
+      1
+     ],
+     [
+      "大门",
+      6
+     ],
+     [
+      "笔直",
+      3
+     ],
+     [
+      "女王",
+      9
+     ],
+     [
+      "走过",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "uptodate",
+  "zh": "最新的",
+  "syllables": [
+   "up",
+   "to",
+   "date"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My phone is uptodate now.",
+    "g": 1,
+    "zh": "我的手机现在是最新的。",
+    "cz": [
+     [
+      "手机",
+      1
+     ],
+     [
+      "现在",
+      4
+     ],
+     [
+      "最新",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The school website is uptodate with this term's events.",
+    "g": 2,
+    "zh": "学校网站已更新到本学期的最新活动。",
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "网站",
+      2
+     ],
+     [
+      "最新",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The travel app stays uptodate, so it always shows the newest train times.",
+    "g": 3,
+    "zh": "旅行应用保持最新，总能查到最新的班次。",
+    "cz": [
+     [
+      "旅行",
+      1
+     ],
+     [
+      "应用",
+      2
+     ],
+     [
+      "最新",
+      4
+     ],
+     [
+      "班次",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "upwards",
+  "zh": "向上",
+  "syllables": [
+   "up",
+   "wards"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The balloon flew upwards quickly.",
+    "g": 1,
+    "zh": "气球飞快地向上飘。",
+    "cz": [
+     [
+      "气球",
+      1
+     ],
+     [
+      "向上",
+      3
+     ],
+     [
+      "飘",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Smoke from the fire rose upwards into the sky.",
+    "g": 2,
+    "zh": "火焰冒出的烟向上飘进天空。",
+    "cz": [
+     [
+      "烟",
+      0
+     ],
+     [
+      "向上",
+      5
+     ],
+     [
+      "天空",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The rocket climbed upwards for miles before the excited children lost sight of it.",
+    "g": 3,
+    "zh": "火箭向上爬升数英里，兴奋的孩子们才看不见它。",
+    "cz": [
+     [
+      "火箭",
+      1
+     ],
+     [
+      "向上",
+      3
+     ],
+     [
+      "英里",
+      5
+     ],
+     [
+      "孩子",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "usage",
+  "zh": "用法",
+  "syllables": [
+   "u",
+   "sage"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Check the usage of this word.",
+    "g": 1,
+    "zh": "查一下这个词的用法。",
+    "cz": [
+     [
+      "查",
+      0
+     ],
+     [
+      "词",
+      5
+     ],
+     [
+      "用法",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The teacher explained the usage of that phrase clearly.",
+    "g": 2,
+    "zh": "老师清楚地讲解了那个短语的用法。",
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "清楚",
+      8
+     ],
+     [
+      "短语",
+      7
+     ],
+     [
+      "用法",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dictionaries show example sentences so learners can understand the correct usage of words.",
+    "g": 3,
+    "zh": "词典给出例句，帮助学习者理解单词的正确用法。",
+    "cz": [
+     [
+      "词典",
+      0
+     ],
+     [
+      "例句",
+      3
+     ],
+     [
+      "学习者",
+      5
+     ],
+     [
+      "正确",
+      9
+     ],
+     [
+      "用法",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "utility",
+  "zh": "公用事业",
+  "syllables": [
+   "u",
+   "til",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Water is a public utility.",
+    "g": 1,
+    "zh": "自来水是一种公用事业。",
+    "cz": [
+     [
+      "自来水",
+      0
+     ],
+     [
+      "公用事业",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The city utility company fixed the broken pipes fast.",
+    "g": 2,
+    "zh": "市公用事业公司很快修好了破裂的水管。",
+    "cz": [
+     [
+      "市",
+      1
+     ],
+     [
+      "公用事业",
+      2
+     ],
+     [
+      "公司",
+      3
+     ],
+     [
+      "修好",
+      4
+     ],
+     [
+      "水管",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The utility bills rose this winter because the family used more heat than usual.",
+    "g": 3,
+    "zh": "今年冬天公用事业账单上涨，因为这家人取暖比平时多。",
+    "cz": [
+     [
+      "冬天",
+      5
+     ],
+     [
+      "公用事业",
+      1
+     ],
+     [
+      "账单",
+      2
+     ],
+     [
+      "上涨",
+      3
+     ],
+     [
+      "家人",
+      8
+     ],
+     [
+      "平时",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "utilize",
+  "zh": "利用",
+  "syllables": [
+   "u",
+   "ti",
+   "lize"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please utilize every piece of paper.",
+    "g": 1,
+    "zh": "请利用每一张纸。",
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "利用",
+      1
+     ],
+     [
+      "纸",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The factory utilizes sunshine to make clean power.",
+    "g": 2,
+    "zh": "工厂利用阳光来生产清洁电力。",
+    "cz": [
+     [
+      "工厂",
+      1
+     ],
+     [
+      "利用",
+      2
+     ],
+     [
+      "阳光",
+      3
+     ],
+     [
+      "清洁",
+      6
+     ],
+     [
+      "电力",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Smart farmers utilize old rainwater to grow vegetables during the long dry summer months.",
+    "g": 3,
+    "zh": "聪明的农民利用积存的雨水，在漫长干燥的夏季种菜。",
+    "cz": [
+     [
+      "农民",
+      1
+     ],
+     [
+      "利用",
+      2
+     ],
+     [
+      "雨水",
+      4
+     ],
+     [
+      "夏季",
+      12
+     ],
+     [
+      "种菜",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "utmost",
+  "zh": "最大的",
+  "syllables": [
+   "ut",
+   "most"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Try your utmost best today.",
+    "g": 1,
+    "zh": "今天尽你最大的努力。",
+    "cz": [
+     [
+      "今天",
+      4
+     ],
+     [
+      "最大",
+      2
+     ],
+     [
+      "努力",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She drove with utmost care in the heavy rain.",
+    "g": 2,
+    "zh": "她在暴雨中开车，怀着最大的小心。",
+    "cz": [
+     [
+      "暴雨",
+      8
+     ],
+     [
+      "开车",
+      1
+     ],
+     [
+      "最大",
+      3
+     ],
+     [
+      "小心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The doctors did their utmost to save the sick child after the night operation.",
+    "g": 3,
+    "zh": "医生们尽了最大的努力，连夜做手术抢救病童。",
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "最大",
+      4
+     ],
+     [
+      "夜",
+      12
+     ],
+     [
+      "手术",
+      13
+     ],
+     [
+      "抢救",
+      6
+     ],
+     [
+      "病童",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "utter",
+  "zh": "说出",
+  "syllables": [
+   "ut",
+   "ter"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The baby uttered a cry.",
+    "g": 1,
+    "zh": "婴儿发出一声啼哭。",
+    "cz": [
+     [
+      "婴儿",
+      1
+     ],
+     [
+      "发出",
+      2
+     ],
+     [
+      "啼哭",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He uttered a scream when the light went out.",
+    "g": 2,
+    "zh": "灯灭时他发出一声尖叫。",
+    "cz": [
+     [
+      "灯",
+      6
+     ],
+     [
+      "发出",
+      1
+     ],
+     [
+      "尖叫",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The witness uttered the stranger's name clearly, and everyone in the courtroom turned around.",
+    "g": 3,
+    "zh": "证人清楚说出了陌生人的名字，法庭里所有人猛然回头。",
+    "cz": [
+     [
+      "证人",
+      1
+     ],
+     [
+      "说",
+      2
+     ],
+     [
+      "陌生人",
+      4
+     ],
+     [
+      "名字",
+      5
+     ],
+     [
+      "法庭",
+      11
+     ],
+     [
+      "回头",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vacuum",
+  "zh": "真空",
+  "syllables": [
+   "vac",
+   "u",
+   "um"
+  ],
+  "tones": [
+   4,
+   1,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Outer space is a vacuum.",
+    "g": 1,
+    "zh": "外层空间是真空。",
+    "cz": [
+     [
+      "外层",
+      0
+     ],
+     [
+      "空间",
+      1
+     ],
+     [
+      "真空",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad cleaned the carpet with the vacuum cleaner.",
+    "g": 2,
+    "zh": "爸爸用真空吸尘器清洁地毯。",
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "真空",
+      6
+     ],
+     [
+      "清洁",
+      1
+     ],
+     [
+      "地毯",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Sound cannot travel through a vacuum, so astronauts use radios to talk in space.",
+    "g": 3,
+    "zh": "声音无法在真空中传播，宇航员只能用无线电在太空通话。",
+    "cz": [
+     [
+      "声音",
+      0
+     ],
+     [
+      "真空",
+      5
+     ],
+     [
+      "宇航员",
+      7
+     ],
+     [
+      "太空",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "van",
+  "zh": "货车",
+  "syllables": [
+   "van"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The white van is new.",
+    "g": 1,
+    "zh": "那辆白色货车是新的。",
+    "cz": [
+     [
+      "白色",
+      1
+     ],
+     [
+      "货车",
+      2
+     ],
+     [
+      "新",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A red van carried the boxes to school.",
+    "g": 2,
+    "zh": "一辆红色货车把箱子运到学校。",
+    "cz": [
+     [
+      "红色",
+      1
+     ],
+     [
+      "货车",
+      2
+     ],
+     [
+      "箱子",
+      5
+     ],
+     [
+      "学校",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The baker loaded bread into his van before the morning market opened at six.",
+    "g": 3,
+    "zh": "面包师赶在早市六点开门前把面包装进货车。",
+    "cz": [
+     [
+      "面包师",
+      1
+     ],
+     [
+      "早市",
+      9
+     ],
+     [
+      "面包",
+      3
+     ],
+     [
+      "装进",
+      4
+     ],
+     [
+      "货车",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vanish",
+  "zh": "消失",
+  "syllables": [
+   "van",
+   "ish"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The rabbit vanished quickly.",
+    "g": 1,
+    "zh": "兔子很快消失了。",
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "很快",
+      3
+     ],
+     [
+      "消失",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The dinosaur bones seemed to vanish overnight.",
+    "g": 2,
+    "zh": "恐龙骨头似乎一夜之间消失了。",
+    "cz": [
+     [
+      "恐龙",
+      1
+     ],
+     [
+      "骨头",
+      2
+     ],
+     [
+      "消失",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "When the sun rose, the morning mist began to vanish from the quiet valley.",
+    "g": 3,
+    "zh": "太阳升起时，晨雾开始从安静的山谷里消失。",
+    "cz": [
+     [
+      "太阳",
+      2
+     ],
+     [
+      "晨雾",
+      6
+     ],
+     [
+      "开始",
+      7
+     ],
+     [
+      "安静",
+      12
+     ],
+     [
+      "山谷",
+      13
+     ],
+     [
+      "消失",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vanity",
+  "zh": "虚荣",
+  "syllables": [
+   "van",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   4,
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Vanity makes people unhappy sometimes.",
+    "g": 1,
+    "zh": "虚荣有时让人不快乐。",
+    "cz": [
+     [
+      "虚荣",
+      0
+     ],
+     [
+      "有时",
+      4
+     ],
+     [
+      "快乐",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Her vanity stopped her from wearing old shoes.",
+    "g": 2,
+    "zh": "她的虚荣让她不肯穿旧鞋。",
+    "cz": [
+     [
+      "虚荣",
+      1
+     ],
+     [
+      "穿",
+      5
+     ],
+     [
+      "旧鞋",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The peacock's vanity shows in the way it proudly spreads its tail for visitors.",
+    "g": 3,
+    "zh": "孔雀的虚荣体现在它骄傲地向游客展开尾巴的样子里。",
+    "cz": [
+     [
+      "孔雀",
+      1
+     ],
+     [
+      "虚荣",
+      2
+     ],
+     [
+      "骄傲",
+      8
+     ],
+     [
+      "游客",
+      13
+     ],
+     [
+      "尾巴",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vapour",
+  "zh": "蒸汽",
+  "syllables": [
+   "va",
+   "pour"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Hot vapour rose from tea.",
+    "g": 1,
+    "zh": "热蒸汽从茶里升起。",
+    "cz": [
+     [
+      "热",
+      0
+     ],
+     [
+      "蒸汽",
+      1
+     ],
+     [
+      "茶",
+      4
+     ],
+     [
+      "升起",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Warm vapour filled the bathroom after her shower.",
+    "g": 2,
+    "zh": "她淋浴后浴室里充满温热蒸汽。",
+    "cz": [
+     [
+      "浴室",
+      4
+     ],
+     [
+      "充满",
+      2
+     ],
+     [
+      "蒸汽",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The morning vapour rose from the lake and hid the hills from the fishermen.",
+    "g": 3,
+    "zh": "湖面升起的蒸汽遮住了渔夫的视线。",
+    "cz": [
+     [
+      "湖面",
+      6
+     ],
+     [
+      "升起",
+      3
+     ],
+     [
+      "蒸汽",
+      2
+     ],
+     [
+      "渔夫",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "variable",
+  "zh": "多变的",
+  "syllables": [
+   "va",
+   "ria",
+   "ble"
+  ],
+  "tones": [
+   4,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Spring weather is very variable.",
+    "g": 1,
+    "zh": "春天的天气很多变。",
+    "cz": [
+     [
+      "春天",
+      0
+     ],
+     [
+      "天气",
+      1
+     ],
+     [
+      "多变",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The variable wind made sailing hard today.",
+    "g": 2,
+    "zh": "多变的风让今天的航行很困难。",
+    "cz": [
+     [
+      "多变",
+      1
+     ],
+     [
+      "风",
+      2
+     ],
+     [
+      "今天",
+      6
+     ],
+     [
+      "航行",
+      4
+     ],
+     [
+      "困难",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The variable winds pushed our little boat in different directions all afternoon.",
+    "g": 3,
+    "zh": "多变的风整个下午把小船吹向不同方向。",
+    "cz": [
+     [
+      "多变",
+      1
+     ],
+     [
+      "风",
+      2
+     ],
+     [
+      "下午",
+      11
+     ],
+     [
+      "小船",
+      6
+     ],
+     [
+      "方向",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "variation",
+  "zh": "变化",
+  "syllables": [
+   "va",
+   "ri",
+   "a",
+   "tion"
+  ],
+  "tones": [
+   4,
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like this variation a lot.",
+    "g": 1,
+    "zh": "我很喜欢这个变化。",
+    "cz": [
+     [
+      "很",
+      5
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "变化",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "There is little variation in the desert temperature.",
+    "g": 2,
+    "zh": "沙漠的温度几乎没有变化。",
+    "cz": [
+     [
+      "沙漠",
+      6
+     ],
+     [
+      "温度",
+      7
+     ],
+     [
+      "变化",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The musician played a lively variation of the folk song for the happy crowd.",
+    "g": 3,
+    "zh": "音乐家为民谣演奏了一段活泼的变奏，观众很开心。",
+    "cz": [
+     [
+      "音乐家",
+      1
+     ],
+     [
+      "民谣",
+      8
+     ],
+     [
+      "活泼",
+      4
+     ],
+     [
+      "变奏",
+      5
+     ],
+     [
+      "观众",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vary",
+  "zh": "不同",
+  "syllables": [
+   "va",
+   "ry"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Prices vary from shop to shop.",
+    "g": 1,
+    "zh": "各家商店价格不同。",
+    "cz": [
+     [
+      "商店",
+      3
+     ],
+     [
+      "价格",
+      0
+     ],
+     [
+      "不同",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The twins' hobbies vary in many interesting ways.",
+    "g": 2,
+    "zh": "双胞胎的爱好在许多方面彼此不同。",
+    "cz": [
+     [
+      "双胞胎",
+      1
+     ],
+     [
+      "爱好",
+      2
+     ],
+     [
+      "不同",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "School meal prices vary across the country, and some families pay much more.",
+    "g": 3,
+    "zh": "学校餐价在全国各地不同，有些家庭要付更多的钱。",
+    "cz": [
+     [
+      "学校餐价",
+      2
+     ],
+     [
+      "不同",
+      3
+     ],
+     [
+      "家庭",
+      9
+     ],
+     [
+      "付",
+      10
+     ],
+     [
+      "钱",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "veil",
+  "zh": "面纱",
+  "syllables": [
+   "veil"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The bride wore a white veil.",
+    "g": 1,
+    "zh": "新娘戴着白色面纱。",
+    "cz": [
+     [
+      "新娘",
+      1
+     ],
+     [
+      "白色",
+      4
+     ],
+     [
+      "面纱",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Thin clouds drew a soft veil across the moon.",
+    "g": 2,
+    "zh": "薄云像软面纱一样遮住月亮。",
+    "cz": [
+     [
+      "薄云",
+      1
+     ],
+     [
+      "面纱",
+      5
+     ],
+     [
+      "遮住",
+      6
+     ],
+     [
+      "月亮",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The dancer lifted her silver veil slowly, and the theatre fell silent at once.",
+    "g": 3,
+    "zh": "舞者缓缓掀起银色面纱，剧院顿时安静下来。",
+    "cz": [
+     [
+      "舞者",
+      1
+     ],
+     [
+      "掀起",
+      2
+     ],
+     [
+      "面纱",
+      5
+     ],
+     [
+      "剧院",
+      9
+     ],
+     [
+      "顿时",
+      13
+     ],
+     [
+      "安静",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "velocity",
+  "zh": "速度",
+  "syllables": [
+   "ve",
+   "lo",
+   "ci",
+   "ty"
+  ],
+  "tones": [
+   4,
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The train has high velocity.",
+    "g": 1,
+    "zh": "这列火车速度很快。",
+    "cz": [
+     [
+      "火车",
+      1
+     ],
+     [
+      "速度",
+      4
+     ],
+     [
+      "很快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The storm wind reached terrible velocity near the coast.",
+    "g": 2,
+    "zh": "风暴在海岸附近达到可怕的速度。",
+    "cz": [
+     [
+      "风暴",
+      1
+     ],
+     [
+      "海岸",
+      8
+     ],
+     [
+      "附近",
+      6
+     ],
+     [
+      "达到",
+      3
+     ],
+     [
+      "可怕",
+      4
+     ],
+     [
+      "速度",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The physics teacher showed how a falling ball gains velocity every second it drops.",
+    "g": 3,
+    "zh": "物理老师演示下落的小球每秒如何增加速度。",
+    "cz": [
+     [
+      "物理",
+      1
+     ],
+     [
+      "老师",
+      2
+     ],
+     [
+      "下落",
+      6
+     ],
+     [
+      "小球",
+      7
+     ],
+     [
+      "秒",
+      11
+     ],
+     [
+      "速度",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "velvet",
+  "zh": "天鹅绒",
+  "syllables": [
+   "vel",
+   "vet"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cat loves soft velvet.",
+    "g": 1,
+    "zh": "猫咪喜欢柔软的天鹅绒。",
+    "cz": [
+     [
+      "猫咪",
+      1
+     ],
+     [
+      "喜欢",
+      2
+     ],
+     [
+      "柔软",
+      3
+     ],
+     [
+      "天鹅绒",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma sewed a red velvet ribbon on my hat.",
+    "g": 2,
+    "zh": "奶奶在我的帽子上缝了红色天鹅绒缎带。",
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "帽子",
+      8
+     ],
+     [
+      "红色",
+      3
+     ],
+     [
+      "天鹅绒",
+      4
+     ],
+     [
+      "缎带",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The magician pulled a velvet scarf from the empty hat, amazing all the children.",
+    "g": 3,
+    "zh": "魔术师从空帽子里拉出天鹅绒巾，孩子们惊叹不已。",
+    "cz": [
+     [
+      "魔术师",
+      1
+     ],
+     [
+      "帽子",
+      9
+     ],
+     [
+      "拉出",
+      2
+     ],
+     [
+      "天鹅绒",
+      4
+     ],
+     [
+      "孩子",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "venture",
+  "zh": "冒险",
+  "syllables": [
+   "ven",
+   "ture"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't venture near the river.",
+    "g": 1,
+    "zh": "不要冒险靠近河边。",
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "冒险",
+      1
+     ],
+     [
+      "河边",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young bear ventured far from its mother.",
+    "g": 2,
+    "zh": "小熊冒险离开妈妈很远。",
+    "cz": [
+     [
+      "小熊",
+      2
+     ],
+     [
+      "冒险",
+      3
+     ],
+     [
+      "妈妈",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Few climbers venture up the icy peak in winter, when the winds howl.",
+    "g": 3,
+    "zh": "冬天几乎没人冒险攀登冰峰，那时寒风整夜呼啸。",
+    "cz": [
+     [
+      "冬天",
+      8
+     ],
+     [
+      "冒险",
+      2
+     ],
+     [
+      "攀登",
+      6
+     ],
+     [
+      "冰峰",
+      5
+     ],
+     [
+      "寒风",
+      11
+     ],
+     [
+      "呼啸",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "verb",
+  "zh": "动词",
+  "syllables": [
+   "verb"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Jump is an action verb.",
+    "g": 1,
+    "zh": "跳跃是一个动作动词。",
+    "cz": [
+     [
+      "跳跃",
+      0
+     ],
+     [
+      "动作",
+      3
+     ],
+     [
+      "动词",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to underline every verb.",
+    "g": 2,
+    "zh": "老师让我们给每个动词画下划线。",
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "动词",
+      7
+     ],
+     [
+      "下划线",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A verb can show an action or a state, like run or seem.",
+    "g": 3,
+    "zh": "动词可以表示动作或状态，例如跑、好像。",
+    "cz": [
+     [
+      "动词",
+      1
+     ],
+     [
+      "动作",
+      5
+     ],
+     [
+      "状态",
+      8
+     ],
+     [
+      "跑",
+      10
+     ],
+     [
+      "好像",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "verify",
+  "zh": "核实",
+  "syllables": [
+   "ver",
+   "i",
+   "fy"
+  ],
+  "tones": [
+   4,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please verify the answer first.",
+    "g": 1,
+    "zh": "请先核实答案。",
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "先",
+      4
+     ],
+     [
+      "核实",
+      1
+     ],
+     [
+      "答案",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom checked the receipt to verify the total.",
+    "g": 2,
+    "zh": "妈妈核对收据来核实总额。",
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "核对",
+      1
+     ],
+     [
+      "收据",
+      3
+     ],
+     [
+      "核实",
+      5
+     ],
+     [
+      "总额",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Scientists repeat each experiment many times to verify that the surprising result is true.",
+    "g": 3,
+    "zh": "科学家多次重复实验，核实那个惊人的结果是真的。",
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "多次",
+      4
+     ],
+     [
+      "重复",
+      1
+     ],
+     [
+      "实验",
+      3
+     ],
+     [
+      "核实",
+      7
+     ],
+     [
+      "结果",
+      11
+     ],
+     [
+      "真",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vessel",
+  "zh": "船",
+  "syllables": [
+   "ves",
+   "sel"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The little vessel sails today.",
+    "g": 1,
+    "zh": "小船今天出航。",
+    "cz": [
+     [
+      "小船",
+      2
+     ],
+     [
+      "今天",
+      4
+     ],
+     [
+      "出航",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A fishing vessel returned to the harbour at dusk.",
+    "g": 2,
+    "zh": "一艘渔船黄昏时回到港口。",
+    "cz": [
+     [
+      "渔船",
+      2
+     ],
+     [
+      "黄昏",
+      8
+     ],
+     [
+      "回到",
+      3
+     ],
+     [
+      "港口",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The coast guard rescued three sailors from a sinking vessel during the night storm.",
+    "g": 3,
+    "zh": "海岸警卫队在夜间风暴中从沉没的船上救起三名水手。",
+    "cz": [
+     [
+      "海岸警卫队",
+      1
+     ],
+     [
+      "夜间",
+      12
+     ],
+     [
+      "风暴",
+      13
+     ],
+     [
+      "船",
+      9
+     ],
+     [
+      "救起",
+      3
+     ],
+     [
+      "水手",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "veteran",
+  "zh": "老兵",
+  "syllables": [
+   "vet",
+   "er",
+   "an"
+  ],
+  "tones": [
+   3,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My grandpa is a veteran.",
+    "g": 1,
+    "zh": "我的爷爷是老兵。",
+    "cz": [
+     [
+      "爷爷",
+      1
+     ],
+     [
+      "老兵",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old veteran told stories about the war.",
+    "g": 2,
+    "zh": "那位老兵讲述战争的故事。",
+    "cz": [
+     [
+      "老兵",
+      2
+     ],
+     [
+      "讲述",
+      3
+     ],
+     [
+      "战争",
+      7
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After thirty years, the veteran driver knows every quiet street in this city.",
+    "g": 3,
+    "zh": "干了三十年，这位老司机熟悉城里每条安静的街道。",
+    "cz": [
+     [
+      "三十年",
+      2
+     ],
+     [
+      "老司机",
+      4
+     ],
+     [
+      "熟悉",
+      6
+     ],
+     [
+      "城里",
+      12
+     ],
+     [
+      "安静",
+      8
+     ],
+     [
+      "街道",
+      9
+     ]
+    ]
+   }
+  ]
+ }
+]

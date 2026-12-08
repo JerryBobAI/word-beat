@@ -1,0 +1,1895 @@
+[
+  {
+    "word": "nourishment",
+    "zh": "营养",
+    "syllables": [
+      "nour",
+      "ish",
+      "ment"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Plants get nourishment from sunlight.",
+        "zh": "植物从阳光中获取营养。",
+        "g": 1,
+        "cz": [
+          [
+            "阳光",
+            4
+          ],
+          [
+            "营养",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Good nourishment helps children grow strong and healthy.",
+        "zh": "良好的营养帮助孩子长得强壮健康。",
+        "g": 2,
+        "cz": [
+          [
+            "营养",
+            1
+          ],
+          [
+            "孩子",
+            3
+          ],
+          [
+            "强壮",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The doctor said that proper nourishment is the key to a quick recovery.",
+        "zh": "医生说适当的营养是快速康复的关键。",
+        "g": 3,
+        "cz": [
+          [
+            "医生",
+            1
+          ],
+          [
+            "营养",
+            5
+          ],
+          [
+            "康复",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "novelty",
+    "zh": "新奇",
+    "syllables": [
+      "nov",
+      "el",
+      "ty"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The novelty of the toy faded.",
+        "zh": "玩具的新奇感很快就消退了。",
+        "g": 1,
+        "cz": [
+          [
+            "玩具",
+            4
+          ],
+          [
+            "新奇",
+            1
+          ],
+          [
+            "消退",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The novelty of city life soon disappeared.",
+        "zh": "城市生活的新奇感很快就消失了。",
+        "g": 2,
+        "cz": [
+          [
+            "城市",
+            3
+          ],
+          [
+            "新奇",
+            1
+          ],
+          [
+            "消失",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The shop sells unusual novelties that tourists love to buy as gifts.",
+        "zh": "这家商店出售游客们喜爱购买的新奇小礼物。",
+        "g": 3,
+        "cz": [
+          [
+            "商店",
+            1
+          ],
+          [
+            "游客",
+            6
+          ],
+          [
+            "新奇",
+            4
+          ],
+          [
+            "礼物",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "numerical",
+    "zh": "数值的",
+    "syllables": [
+      "nu",
+      "mer",
+      "i",
+      "cal"
+    ],
+    "tones": [
+      2,
+      4,
+      4,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Please enter your numerical code.",
+        "zh": "请输入你的数字代码。",
+        "g": 1,
+        "cz": [
+          [
+            "数字",
+            3
+          ],
+          [
+            "代码",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The numerical data shows our sales doubled.",
+        "zh": "这些数字数据显示我们的销量翻倍了。",
+        "g": 2,
+        "cz": [
+          [
+            "数字",
+            1
+          ],
+          [
+            "显示",
+            3
+          ],
+          [
+            "销量",
+            5
+          ],
+          [
+            "翻倍",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Scientists use numerical methods to solve problems that are too hard for algebra alone.",
+        "zh": "科学家用数值方法解决那些对代数来说太难的问题。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "数值",
+            2
+          ],
+          [
+            "代数",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "nun",
+    "zh": "修女",
+    "syllables": [
+      "nun"
+    ],
+    "tones": [
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "A nun lives in the church.",
+        "zh": "一位修女住在教堂里。",
+        "g": 1,
+        "cz": [
+          [
+            "修女",
+            1
+          ],
+          [
+            "教堂",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The kind nun teaches music to the village children.",
+        "zh": "善良的修女教村里的孩子们音乐。",
+        "g": 2,
+        "cz": [
+          [
+            "修女",
+            2
+          ],
+          [
+            "孩子",
+            8
+          ],
+          [
+            "音乐",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The elderly nun spent thirty years caring for sick people in the mountain village.",
+        "zh": "这位年长的修女花了三十年在山村照顾病人。",
+        "g": 3,
+        "cz": [
+          [
+            "修女",
+            2
+          ],
+          [
+            "山村",
+            13
+          ],
+          [
+            "照顾",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "nurture",
+    "zh": "培养",
+    "syllables": [
+      "nur",
+      "ture"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Parents nurture their babies with love.",
+        "zh": "父母用爱培养婴儿。",
+        "g": 1,
+        "cz": [
+          [
+            "父母",
+            0
+          ],
+          [
+            "培养",
+            1
+          ],
+          [
+            "婴儿",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Teachers nurture the talents of every student in class.",
+        "zh": "老师培养班里每个学生的才能。",
+        "g": 2,
+        "cz": [
+          [
+            "老师",
+            0
+          ],
+          [
+            "培养",
+            1
+          ],
+          [
+            "才能",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "It takes patient work to nurture a small garden into a beautiful space.",
+        "zh": "需要耐心的工作才能把小花园培育成美丽的空间。",
+        "g": 3,
+        "cz": [
+          [
+            "耐心",
+            2
+          ],
+          [
+            "花园",
+            8
+          ],
+          [
+            "培育",
+            5
+          ],
+          [
+            "空间",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "oak",
+    "zh": "橡树",
+    "syllables": [
+      "oak"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The big oak gives us shade.",
+        "zh": "这棵大橡树给我们阴凉。",
+        "g": 1,
+        "cz": [
+          [
+            "橡树",
+            2
+          ],
+          [
+            "阴凉",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Birds build their nests in the tall oak tree.",
+        "zh": "鸟儿在高高的橡树上筑巢。",
+        "g": 2,
+        "cz": [
+          [
+            "鸟儿",
+            0
+          ],
+          [
+            "橡树",
+            7
+          ],
+          [
+            "筑巢",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The farmer planted oaks along the road so travelers could rest in their shade.",
+        "zh": "农夫在路边种橡树，好让旅行者在树荫下休息。",
+        "g": 3,
+        "cz": [
+          [
+            "农夫",
+            1
+          ],
+          [
+            "路边",
+            6
+          ],
+          [
+            "橡树",
+            3
+          ],
+          [
+            "休息",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "oar",
+    "zh": "桨",
+    "syllables": [
+      "oar"
+    ],
+    "tones": [
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Each oar moves the boat.",
+        "zh": "每支桨都推动小船。",
+        "g": 1,
+        "cz": [
+          [
+            "桨",
+            1
+          ],
+          [
+            "小船",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The rower lost an oar in the deep river.",
+        "zh": "划手在河里丢了一支桨。",
+        "g": 2,
+        "cz": [
+          [
+            "划手",
+            1
+          ],
+          [
+            "河",
+            8
+          ],
+          [
+            "桨",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The old fisherman carved each oar by hand from a single piece of wood.",
+        "zh": "老渔夫用一整块木头手工雕刻每支桨。",
+        "g": 3,
+        "cz": [
+          [
+            "渔夫",
+            2
+          ],
+          [
+            "木头",
+            13
+          ],
+          [
+            "雕刻",
+            3
+          ],
+          [
+            "桨",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "oath",
+    "zh": "誓言",
+    "syllables": [
+      "oath"
+    ],
+    "tones": [
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The witness made an oath.",
+        "zh": "证人许下誓言。",
+        "g": 1,
+        "cz": [
+          [
+            "证人",
+            1
+          ],
+          [
+            "誓言",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Every new citizen must take an oath of loyalty.",
+        "zh": "每位新公民都必须立下忠诚誓言。",
+        "g": 2,
+        "cz": [
+          [
+            "公民",
+            2
+          ],
+          [
+            "忠诚",
+            8
+          ],
+          [
+            "誓言",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Medical students take an oath promising to help their patients before they practise.",
+        "zh": "医学生在开始执业前宣誓承诺帮助病人。",
+        "g": 3,
+        "cz": [
+          [
+            "医学生",
+            1
+          ],
+          [
+            "宣誓",
+            4
+          ],
+          [
+            "病人",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "obedience",
+    "zh": "服从",
+    "syllables": [
+      "o",
+      "be",
+      "di",
+      "ence"
+    ],
+    "tones": [
+      2,
+      4,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The dog shows great obedience.",
+        "zh": "这只狗服从性很好。",
+        "g": 1,
+        "cz": [
+          [
+            "狗",
+            1
+          ],
+          [
+            "服从",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The trainer rewards the dog for obedience.",
+        "zh": "训练员奖励狗的服从表现。",
+        "g": 2,
+        "cz": [
+          [
+            "训练员",
+            1
+          ],
+          [
+            "奖励",
+            2
+          ],
+          [
+            "服从",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The children learned that obedience to their parents kept them safe in dangerous situations.",
+        "zh": "孩子们知道服从父母能让他们在危险情况下保持安全。",
+        "g": 3,
+        "cz": [
+          [
+            "孩子",
+            1
+          ],
+          [
+            "服从",
+            4
+          ],
+          [
+            "父母",
+            7
+          ],
+          [
+            "危险",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "obedient",
+    "zh": "顺从的",
+    "syllables": [
+      "o",
+      "be",
+      "di",
+      "ent"
+    ],
+    "tones": [
+      2,
+      4,
+      1,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "My puppy is very obedient.",
+        "zh": "我的小狗非常顺从。",
+        "g": 1,
+        "cz": [
+          [
+            "小狗",
+            1
+          ],
+          [
+            "顺从",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The obedient dog waited by the door all day.",
+        "zh": "这只顺从的狗整天在门口等着。",
+        "g": 2,
+        "cz": [
+          [
+            "顺从",
+            1
+          ],
+          [
+            "狗",
+            2
+          ],
+          [
+            "门",
+            6
+          ],
+          [
+            "等",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The obedient students finished all their homework before they went out to play football.",
+        "zh": "这些顺从的学生在出去踢足球前做完了所有作业。",
+        "g": 3,
+        "cz": [
+          [
+            "顺从",
+            1
+          ],
+          [
+            "学生",
+            2
+          ],
+          [
+            "足球",
+            13
+          ],
+          [
+            "作业",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "obese",
+    "zh": "肥胖的",
+    "syllables": [
+      "o",
+      "bese"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The vet helped the obese dog.",
+        "zh": "兽医帮助这只肥胖的狗。",
+        "g": 1,
+        "cz": [
+          [
+            "兽医",
+            1
+          ],
+          [
+            "肥胖",
+            4
+          ],
+          [
+            "狗",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Doctors advise obese patients to exercise more every day.",
+        "zh": "医生建议肥胖的病人每天多运动。",
+        "g": 2,
+        "cz": [
+          [
+            "医生",
+            0
+          ],
+          [
+            "肥胖",
+            2
+          ],
+          [
+            "病人",
+            3
+          ],
+          [
+            "运动",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The vet put the obese cat on a diet so it could play again.",
+        "zh": "兽医给这只肥胖的猫制定了节食计划，让它能重新玩耍。",
+        "g": 3,
+        "cz": [
+          [
+            "兽医",
+            1
+          ],
+          [
+            "肥胖",
+            4
+          ],
+          [
+            "节食",
+            8
+          ],
+          [
+            "玩耍",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "obscene",
+    "zh": "淫秽的",
+    "syllables": [
+      "ob",
+      "scene"
+    ],
+    "tones": [
+      3,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The obscene scene was cut.",
+        "zh": "那个淫秽镜头被删掉了。",
+        "g": 1,
+        "cz": [
+          [
+            "淫秽",
+            1
+          ],
+          [
+            "镜头",
+            2
+          ],
+          [
+            "删",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The film was banned for its obscene language.",
+        "zh": "这部电影因淫秽台词被禁映。",
+        "g": 2,
+        "cz": [
+          [
+            "电影",
+            1
+          ],
+          [
+            "淫秽",
+            6
+          ],
+          [
+            "台词",
+            7
+          ],
+          [
+            "禁映",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The publisher refused to print the book because it contained several obscene passages.",
+        "zh": "出版社拒绝出版这本书，因为其中有几段淫秽内容。",
+        "g": 3,
+        "cz": [
+          [
+            "出版社",
+            1
+          ],
+          [
+            "拒绝",
+            2
+          ],
+          [
+            "书",
+            6
+          ],
+          [
+            "淫秽",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "obsession",
+    "zh": "痴迷",
+    "syllables": [
+      "ob",
+      "ses",
+      "sion"
+    ],
+    "tones": [
+      2,
+      4,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Her obsession is collecting stamps.",
+        "zh": "她痴迷于收集邮票。",
+        "g": 1,
+        "cz": [
+          [
+            "痴迷",
+            1
+          ],
+          [
+            "收集",
+            3
+          ],
+          [
+            "邮票",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "His obsession with video games worried his parents.",
+        "zh": "他对电子游戏的痴迷让父母担心。",
+        "g": 2,
+        "cz": [
+          [
+            "游戏",
+            4
+          ],
+          [
+            "痴迷",
+            1
+          ],
+          [
+            "父母",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Her obsession with cleanliness made her wash her hands twenty times every single day.",
+        "zh": "她对清洁的痴迷让她每天洗手二十次。",
+        "g": 3,
+        "cz": [
+          [
+            "清洁",
+            3
+          ],
+          [
+            "痴迷",
+            1
+          ],
+          [
+            "洗手",
+            6
+          ],
+          [
+            "二十",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "obstinate",
+    "zh": "固执的",
+    "syllables": [
+      "ob",
+      "sti",
+      "nate"
+    ],
+    "tones": [
+      2,
+      4,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The obstinate mule would not move.",
+        "zh": "这头固执的骡子不肯走。",
+        "g": 1,
+        "cz": [
+          [
+            "固执",
+            1
+          ],
+          [
+            "骡子",
+            2
+          ],
+          [
+            "走",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The obstinate boy refused to share his toys.",
+        "zh": "这个固执的男孩拒绝分享玩具。",
+        "g": 2,
+        "cz": [
+          [
+            "固执",
+            1
+          ],
+          [
+            "男孩",
+            2
+          ],
+          [
+            "拒绝",
+            3
+          ],
+          [
+            "玩具",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The obstinate old man would not change his mind after everyone explained the danger.",
+        "zh": "这位固执的老人在大家解释了危险之后仍不改变主意。",
+        "g": 3,
+        "cz": [
+          [
+            "固执",
+            1
+          ],
+          [
+            "老人",
+            3
+          ],
+          [
+            "解释",
+            11
+          ],
+          [
+            "危险",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "odor",
+    "zh": "气味",
+    "syllables": [
+      "o",
+      "dor"
+    ],
+    "tones": [
+      1,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "A strange odor filled the room.",
+        "zh": "一股奇怪的气味充满了房间。",
+        "g": 1,
+        "cz": [
+          [
+            "气味",
+            2
+          ],
+          [
+            "房间",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The odor of fresh bread made everyone hungry.",
+        "zh": "新鲜面包的气味让大家都饿了。",
+        "g": 2,
+        "cz": [
+          [
+            "面包",
+            4
+          ],
+          [
+            "气味",
+            1
+          ],
+          [
+            "饿",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The students reported a strange odor, so the teacher opened all the windows.",
+        "zh": "学生们报告有奇怪的气味，于是老师打开了所有窗户。",
+        "g": 3,
+        "cz": [
+          [
+            "学生",
+            1
+          ],
+          [
+            "气味",
+            5
+          ],
+          [
+            "老师",
+            8
+          ],
+          [
+            "窗户",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "offensive",
+    "zh": "冒犯的",
+    "syllables": [
+      "of",
+      "fen",
+      "sive"
+    ],
+    "tones": [
+      2,
+      4,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "That word is offensive to people.",
+        "zh": "那个词很冒犯人。",
+        "g": 1,
+        "cz": [
+          [
+            "词",
+            1
+          ],
+          [
+            "冒犯",
+            3
+          ],
+          [
+            "人",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Please do not make offensive jokes in class.",
+        "zh": "请不要在课上开冒犯性的玩笑。",
+        "g": 2,
+        "cz": [
+          [
+            "课",
+            7
+          ],
+          [
+            "冒犯",
+            4
+          ],
+          [
+            "玩笑",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The comedian apologized for his offensive remarks about people who were watching the show.",
+        "zh": "这位喜剧演员为他对观众的冒犯言论道歉。",
+        "g": 3,
+        "cz": [
+          [
+            "喜剧演员",
+            1
+          ],
+          [
+            "观众",
+            8
+          ],
+          [
+            "冒犯",
+            5
+          ],
+          [
+            "道歉",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "offset",
+    "zh": "抵消",
+    "syllables": [
+      "off",
+      "set"
+    ],
+    "tones": [
+      4,
+      2
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Sales offset the extra costs.",
+        "zh": "销售额抵消了额外成本。",
+        "g": 1,
+        "cz": [
+          [
+            "销售额",
+            0
+          ],
+          [
+            "抵消",
+            1
+          ],
+          [
+            "成本",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Their savings offset the high travel costs.",
+        "zh": "他们的积蓄抵消了高额的旅行成本。",
+        "g": 2,
+        "cz": [
+          [
+            "积蓄",
+            1
+          ],
+          [
+            "抵消",
+            2
+          ],
+          [
+            "成本",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The company planted thousands of trees to offset the pollution produced by its factories.",
+        "zh": "这家公司种了数千棵树来抵消其工厂产生的污染。",
+        "g": 3,
+        "cz": [
+          [
+            "公司",
+            1
+          ],
+          [
+            "树",
+            5
+          ],
+          [
+            "抵消",
+            7
+          ],
+          [
+            "污染",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "offspring",
+    "zh": "后代",
+    "syllables": [
+      "off",
+      "spring"
+    ],
+    "tones": [
+      4,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The bird feeds its offspring.",
+        "zh": "这只鸟喂养它的后代。",
+        "g": 1,
+        "cz": [
+          [
+            "鸟",
+            1
+          ],
+          [
+            "喂养",
+            2
+          ],
+          [
+            "后代",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "A frog has hundreds of offspring each spring.",
+        "zh": "一只青蛙每年春天有数百个后代。",
+        "g": 2,
+        "cz": [
+          [
+            "青蛙",
+            1
+          ],
+          [
+            "春天",
+            7
+          ],
+          [
+            "后代",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Parent penguins protect their offspring from the cold until the young birds can swim.",
+        "zh": "企鹅父母保护后代免受寒冷，直到幼鸟能游泳。",
+        "g": 3,
+        "cz": [
+          [
+            "企鹅",
+            1
+          ],
+          [
+            "保护",
+            2
+          ],
+          [
+            "后代",
+            4
+          ],
+          [
+            "游泳",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ohm",
+    "zh": "欧姆",
+    "syllables": [
+      "ohm"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "An ohm measures resistance.",
+        "zh": "欧姆是测量电阻的单位。",
+        "g": 1,
+        "cz": [
+          [
+            "欧姆",
+            1
+          ],
+          [
+            "电阻",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The teacher explained that an ohm measures electrical resistance.",
+        "zh": "老师解释欧姆如何测量电阻。",
+        "g": 2,
+        "cz": [
+          [
+            "老师",
+            1
+          ],
+          [
+            "欧姆",
+            5
+          ],
+          [
+            "电阻",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The science museum lets visitors measure resistance in ohms with simple copper wires.",
+        "zh": "科学博物馆让参观者用简单的铜线测量以欧姆为单位的电阻。",
+        "g": 3,
+        "cz": [
+          [
+            "博物馆",
+            2
+          ],
+          [
+            "参观者",
+            4
+          ],
+          [
+            "铜线",
+            12
+          ],
+          [
+            "欧姆",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "olive",
+    "zh": "橄榄",
+    "syllables": [
+      "ol",
+      "ive"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "I love olive oil on bread.",
+        "zh": "我喜欢面包上的橄榄油。",
+        "g": 1,
+        "cz": [
+          [
+            "面包",
+            5
+          ],
+          [
+            "橄榄",
+            2
+          ],
+          [
+            "油",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The green olive tasted salty in the salad.",
+        "zh": "沙拉里的绿橄榄尝起来很咸。",
+        "g": 2,
+        "cz": [
+          [
+            "沙拉",
+            7
+          ],
+          [
+            "橄榄",
+            2
+          ],
+          [
+            "咸",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The farmer harvests olives every autumn and presses them into oil at his mill.",
+        "zh": "农夫每年秋天收获橄榄，并在自己的磨坊里把它们榨成油。",
+        "g": 3,
+        "cz": [
+          [
+            "农夫",
+            1
+          ],
+          [
+            "秋天",
+            5
+          ],
+          [
+            "橄榄",
+            3
+          ],
+          [
+            "油",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "onward",
+    "zh": "向前",
+    "syllables": [
+      "on",
+      "ward"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The soldiers marched onward.",
+        "zh": "士兵们继续向前行军。",
+        "g": 1,
+        "cz": [
+          [
+            "士兵",
+            1
+          ],
+          [
+            "向前",
+            3
+          ],
+          [
+            "行军",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "From Monday onward, we will start work at seven.",
+        "zh": "从周一起，我们将七点开始工作。",
+        "g": 2,
+        "cz": [
+          [
+            "从周一起",
+            2
+          ],
+          [
+            "开始",
+            5
+          ],
+          [
+            "工作",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "From that day onward, the young athlete trained harder than anyone on the team.",
+        "zh": "从那天起，这位年轻运动员训练得比队里任何人都刻苦。",
+        "g": 3,
+        "cz": [
+          [
+            "从那天起",
+            3
+          ],
+          [
+            "运动员",
+            6
+          ],
+          [
+            "训练",
+            7
+          ],
+          [
+            "刻苦",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "onwards",
+    "zh": "向前",
+    "syllables": [
+      "on",
+      "wards"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "They walked onwards in the rain.",
+        "zh": "他们在雨中继续向前走。",
+        "g": 1,
+        "cz": [
+          [
+            "雨",
+            5
+          ],
+          [
+            "向前",
+            2
+          ],
+          [
+            "走",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "From five o'clock onwards, the library gets very quiet.",
+        "zh": "从五点起，图书馆变得非常安静。",
+        "g": 2,
+        "cz": [
+          [
+            "从五点起",
+            3
+          ],
+          [
+            "图书馆",
+            5
+          ],
+          [
+            "安静",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "From spring onwards, the couple saved every coin to buy a small house.",
+        "zh": "从春天起，这对夫妇省下每一枚硬币去买小房子。",
+        "g": 3,
+        "cz": [
+          [
+            "从春天起",
+            2
+          ],
+          [
+            "夫妇",
+            4
+          ],
+          [
+            "硬币",
+            7
+          ],
+          [
+            "房子",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "opaque",
+    "zh": "不透明的",
+    "syllables": [
+      "o",
+      "paque"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The thick glass is opaque.",
+        "zh": "这块厚玻璃不透明。",
+        "g": 1,
+        "cz": [
+          [
+            "玻璃",
+            2
+          ],
+          [
+            "不透明",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The bathroom window uses opaque glass for privacy.",
+        "zh": "浴室的窗户使用不透明玻璃保护隐私。",
+        "g": 2,
+        "cz": [
+          [
+            "浴室",
+            1
+          ],
+          [
+            "不透明",
+            4
+          ],
+          [
+            "隐私",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The frozen window was so opaque that we could not see the garden.",
+        "zh": "结霜的窗户太不透明了，我们看不见花园。",
+        "g": 3,
+        "cz": [
+          [
+            "窗户",
+            2
+          ],
+          [
+            "不透明",
+            5
+          ],
+          [
+            "花园",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "opium",
+    "zh": "鸦片",
+    "syllables": [
+      "o",
+      "pi",
+      "um"
+    ],
+    "tones": [
+      2,
+      3,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The museum shows opium trade history.",
+        "zh": "博物馆展示鸦片贸易的历史。",
+        "g": 1,
+        "cz": [
+          [
+            "博物馆",
+            1
+          ],
+          [
+            "鸦片",
+            3
+          ],
+          [
+            "历史",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The class learned about the opium trade.",
+        "zh": "这节课讲了鸦片贸易的历史。",
+        "g": 2,
+        "cz": [
+          [
+            "课",
+            1
+          ],
+          [
+            "鸦片",
+            5
+          ],
+          [
+            "贸易",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The harbor museum explains how the opium trade changed the city long ago.",
+        "zh": "港口博物馆讲解鸦片贸易如何在很久以前改变了这座城市。",
+        "g": 3,
+        "cz": [
+          [
+            "博物馆",
+            2
+          ],
+          [
+            "鸦片",
+            6
+          ],
+          [
+            "贸易",
+            7
+          ],
+          [
+            "城市",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "optimal",
+    "zh": "最佳的",
+    "syllables": [
+      "op",
+      "ti",
+      "mal"
+    ],
+    "tones": [
+      1,
+      4,
+      2
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Find the optimal route home.",
+        "zh": "找出回家的最佳路线。",
+        "g": 1,
+        "cz": [
+          [
+            "最佳",
+            2
+          ],
+          [
+            "路线",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The coach chose the optimal race plan.",
+        "zh": "教练为比赛选了最佳方案。",
+        "g": 2,
+        "cz": [
+          [
+            "教练",
+            1
+          ],
+          [
+            "最佳",
+            4
+          ],
+          [
+            "方案",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Engineers tested many designs until they found the optimal shape for the turbine blades.",
+        "zh": "工程师测试了许多设计，直到找到涡轮叶片的最佳形状。",
+        "g": 3,
+        "cz": [
+          [
+            "工程师",
+            0
+          ],
+          [
+            "设计",
+            3
+          ],
+          [
+            "最佳",
+            8
+          ],
+          [
+            "形状",
+            9
+          ]
+        ]
+      }
+    ]
+  }
+]

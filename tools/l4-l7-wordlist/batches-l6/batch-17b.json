@@ -1,0 +1,2049 @@
+[
+ {
+  "word": "observation",
+  "zh": "观察",
+  "syllables": [
+   "ob",
+   "ser",
+   "va",
+   "tion"
+  ],
+  "tones": [
+   3,
+   3,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Careful observation helps scientists a lot.",
+    "zh": "仔细观察对科学家很有帮助。",
+    "g": 1,
+    "cz": [
+     [
+      "观察",
+      1
+     ],
+     [
+      "科学家",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The scientist made a careful observation of the stars.",
+    "zh": "这位科学家对星星做了仔细的观察。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "做了",
+      2
+     ],
+     [
+      "仔细的",
+      4
+     ],
+     [
+      "观察",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My teacher says that good observation is the first step of every science experiment.",
+    "zh": "我的老师说，良好的观察是每一次科学实验的第一步。",
+    "g": 3,
+    "cz": [
+     [
+      "我的老师",
+      1
+     ],
+     [
+      "良好的",
+      4
+     ],
+     [
+      "观察",
+      5
+     ],
+     [
+      "科学实验",
+      13
+     ],
+     [
+      "第一步",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "observer",
+  "zh": "观察者",
+  "syllables": [
+   "ob",
+   "ser",
+   "ver"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The observer wrote everything down.",
+    "zh": "观察者把一切都写了下来。",
+    "g": 1,
+    "cz": [
+     [
+      "观察者",
+      1
+     ],
+     [
+      "一切",
+      3
+     ],
+     [
+      "写了下来",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The observer watched the birds for two hours.",
+    "zh": "观察者观鸟观了两个小时。",
+    "g": 2,
+    "cz": [
+     [
+      "观察者",
+      1
+     ],
+     [
+      "两个小时",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The young observer waited behind a tree and wrote down what the squirrels did.",
+    "zh": "小观察者等在树后面，写下松鼠们做的事。",
+    "g": 3,
+    "cz": [
+     [
+      "观察者",
+      2
+     ],
+     [
+      "等在",
+      3
+     ],
+     [
+      "树后面",
+      6
+     ],
+     [
+      "写下",
+      8
+     ],
+     [
+      "松鼠",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "obstacle",
+  "zh": "障碍",
+  "syllables": [
+   "ob",
+   "sta",
+   "cle"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Fear is a big obstacle.",
+    "zh": "恐惧是一个大障碍。",
+    "g": 1,
+    "cz": [
+     [
+      "恐惧",
+      0
+     ],
+     [
+      "障碍",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Money was the main obstacle to our plan.",
+    "zh": "钱是我们计划的主要障碍。",
+    "g": 2,
+    "cz": [
+     [
+      "钱",
+      0
+     ],
+     [
+      "计划",
+      7
+     ],
+     [
+      "主要",
+      3
+     ],
+     [
+      "障碍",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The team worked together all weekend and finally cleared every obstacle in their way.",
+    "zh": "全队整个周末一起努力，终于清除了路上的一切障碍。",
+    "g": 3,
+    "cz": [
+     [
+      "全队",
+      1
+     ],
+     [
+      "整个周末",
+      5
+     ],
+     [
+      "终于",
+      7
+     ],
+     [
+      "清除了",
+      8
+     ],
+     [
+      "障碍",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "obviously",
+  "zh": "显然",
+  "syllables": [
+   "ob",
+   "vi",
+   "ous",
+   "ly"
+  ],
+  "tones": [
+   3,
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "He is obviously very happy today.",
+    "zh": "他今天显然非常开心。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "今天",
+      5
+     ],
+     [
+      "显然",
+      2
+     ],
+     [
+      "开心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The answer is obviously wrong, so please try again.",
+    "zh": "这个答案显然错了，请再试一次。",
+    "g": 2,
+    "cz": [
+     [
+      "答案",
+      1
+     ],
+     [
+      "显然",
+      3
+     ],
+     [
+      "错了",
+      4
+     ],
+     [
+      "再试",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The dog was obviously excited and ran across the yard to greet us.",
+    "zh": "那条狗显然很兴奋，跑过院子来迎接我们。",
+    "g": 3,
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "显然",
+      3
+     ],
+     [
+      "兴奋",
+      4
+     ],
+     [
+      "院子",
+      9
+     ],
+     [
+      "迎接",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "occasional",
+  "zh": "偶尔的",
+  "syllables": [
+   "oc",
+   "ca",
+   "sion",
+   "al"
+  ],
+  "tones": [
+   3,
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Grandpa takes an occasional walk.",
+    "zh": "爷爷偶尔散一次步。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "偶尔",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We get occasional rain here, even in winter.",
+    "zh": "我们这里偶尔下雨，甚至在冬天。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "偶尔",
+      2
+     ],
+     [
+      "下雨",
+      3
+     ],
+     [
+      "冬天",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Except for occasional visits from the postman, the quiet village stays calm all day.",
+    "zh": "除了邮递员偶尔来访，安静的村庄一整天都很平静。",
+    "g": 3,
+    "cz": [
+     [
+      "偶尔",
+      2
+     ],
+     [
+      "来访",
+      3
+     ],
+     [
+      "安静的",
+      8
+     ],
+     [
+      "村庄",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "occasionally",
+  "zh": "偶尔；有时",
+  "syllables": [
+   "oc",
+   "ca",
+   "sion",
+   "al",
+   "ly"
+  ],
+  "tones": [
+   3,
+   1,
+   3,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "We occasionally eat noodles for dinner.",
+    "zh": "我们偶尔晚饭吃面条。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "偶尔",
+      1
+     ],
+     [
+      "晚饭",
+      5
+     ],
+     [
+      "面条",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My uncle occasionally tells us funny stories after supper.",
+    "zh": "叔叔偶尔在晚饭后给我们讲有趣的故事。",
+    "g": 2,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "偶尔",
+      2
+     ],
+     [
+      "晚饭",
+      8
+     ],
+     [
+      "有趣的故事",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandma lives far away, so we occasionally call her on the phone at night.",
+    "zh": "奶奶住得很远，所以我们偶尔在晚上打电话给她。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "住得很远",
+      1
+     ],
+     [
+      "偶尔",
+      6
+     ],
+     [
+      "晚上",
+      13
+     ],
+     [
+      "打电话",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "occupy",
+  "zh": "占用；占据",
+  "syllables": [
+   "oc",
+   "cu",
+   "py"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Boxes occupy too much space.",
+    "zh": "盒子占用太多空间。",
+    "g": 1,
+    "cz": [
+     [
+      "盒子",
+      0
+     ],
+     [
+      "占用",
+      1
+     ],
+     [
+      "空间",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The big sofa occupies most of our living room.",
+    "zh": "大沙发占据了客厅的大部分空间。",
+    "g": 2,
+    "cz": [
+     [
+      "大沙发",
+      2
+     ],
+     [
+      "占据了",
+      3
+     ],
+     [
+      "客厅",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Reading occupies most of my free time, and I enjoy it very much.",
+    "zh": "阅读占用了我大部分的空闲时间，我非常喜欢。",
+    "g": 3,
+    "cz": [
+     [
+      "阅读",
+      0
+     ],
+     [
+      "占用了",
+      1
+     ],
+     [
+      "空闲时间",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "occurrence",
+  "zh": "发生的事情",
+  "syllables": [
+   "oc",
+   "cur",
+   "rence"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A strange occurrence woke everyone up.",
+    "zh": "一件怪事把大家都吵醒了。",
+    "g": 1,
+    "cz": [
+     [
+      "怪事",
+      2
+     ],
+     [
+      "吵醒了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The occurrence of rainbow colors made the children cheer.",
+    "zh": "彩虹颜色的出现让孩子们欢呼。",
+    "g": 2,
+    "cz": [
+     [
+      "彩虹颜色",
+      4
+     ],
+     [
+      "出现",
+      1
+     ],
+     [
+      "孩子们",
+      7
+     ],
+     [
+      "欢呼",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The old book records an occurrence that surprised the whole town many years ago.",
+    "zh": "这本旧书记录了一件很多年前让全镇惊讶的事情。",
+    "g": 3,
+    "cz": [
+     [
+      "旧书",
+      2
+     ],
+     [
+      "记录了",
+      3
+     ],
+     [
+      "惊讶",
+      7
+     ],
+     [
+      "事情",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "odd",
+  "zh": "奇怪的；奇数",
+  "syllables": [
+   "odd"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That odd sound came again.",
+    "zh": "那个奇怪的声音又来了。",
+    "g": 1,
+    "cz": [
+     [
+      "奇怪的",
+      1
+     ],
+     [
+      "声音",
+      2
+     ],
+     [
+      "又",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Seven, nine and eleven are all odd numbers.",
+    "zh": "七、九和十一都是奇数。",
+    "g": 2,
+    "cz": [
+     [
+      "七",
+      0
+     ],
+     [
+      "九",
+      1
+     ],
+     [
+      "十一",
+      3
+     ],
+     [
+      "奇数",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "It seemed odd to see snow in May, but the children were happy.",
+    "zh": "五月看到雪似乎很奇怪，但孩子们很开心。",
+    "g": 3,
+    "cz": [
+     [
+      "五月",
+      7
+     ],
+     [
+      "奇怪",
+      2
+     ],
+     [
+      "孩子们",
+      10
+     ],
+     [
+      "开心",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "odour",
+  "zh": "气味；臭味",
+  "syllables": [
+   "od",
+   "our"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A bad odour filled the room.",
+    "zh": "一股臭味充满了房间。",
+    "g": 1,
+    "cz": [
+     [
+      "臭味",
+      2
+     ],
+     [
+      "充满了",
+      3
+     ],
+     [
+      "房间",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The sweet odour of flowers filled our classroom.",
+    "zh": "花朵的甜香充满了我们的教室。",
+    "g": 2,
+    "cz": [
+     [
+      "花朵的",
+      4
+     ],
+     [
+      "甜香",
+      2
+     ],
+     [
+      "充满了",
+      5
+     ],
+     [
+      "教室",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The strange odour in the kitchen came from the fish that Dad was cooking.",
+    "zh": "厨房里的怪味来自爸爸正在做的鱼。",
+    "g": 3,
+    "cz": [
+     [
+      "厨房里",
+      5
+     ],
+     [
+      "怪味",
+      2
+     ],
+     [
+      "爸爸",
+      11
+     ],
+     [
+      "鱼",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "offend",
+  "zh": "冒犯；得罪",
+  "syllables": [
+   "of",
+   "fend"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't offend your good friends.",
+    "zh": "不要冒犯你的好朋友。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "冒犯",
+      1
+     ],
+     [
+      "好朋友",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "His rude words offended many people at the party.",
+    "zh": "他无礼的话冒犯了许多聚会上的客人。",
+    "g": 2,
+    "cz": [
+     [
+      "无礼的话",
+      2
+     ],
+     [
+      "冒犯了",
+      3
+     ],
+     [
+      "客人",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Please be kind to others, because a single unkind word can easily offend them.",
+    "zh": "请善待他人，因为一句不友善的话很容易冒犯他们。",
+    "g": 3,
+    "cz": [
+     [
+      "善待",
+      2
+     ],
+     [
+      "他人",
+      4
+     ],
+     [
+      "不友善的话",
+      8
+     ],
+     [
+      "冒犯",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "okay",
+  "zh": "好的；可以",
+  "syllables": [
+   "o",
+   "kay"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "int",
+  "sents": [
+   {
+    "t": "Okay, let's start the game now.",
+    "zh": "好的，我们现在开始游戏吧。",
+    "g": 1,
+    "cz": [
+     [
+      "好的",
+      0
+     ],
+     [
+      "开始",
+      2
+     ],
+     [
+      "游戏",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Is everything okay with your new bike, Tom?",
+    "zh": "汤姆，你的新自行车一切还好吗？",
+    "g": 2,
+    "cz": [
+     [
+      "汤姆",
+      7
+     ],
+     [
+      "自行车",
+      6
+     ],
+     [
+      "还好",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The doctor said my leg was okay, so I can walk every day now.",
+    "zh": "医生说我的腿没事了，所以我现在可以每天走路。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "我的腿",
+      4
+     ],
+     [
+      "没事",
+      6
+     ],
+     [
+      "走路",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "omit",
+  "zh": "省略；遗漏",
+  "syllables": [
+   "o",
+   "mit"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please do not omit any details.",
+    "zh": "请不要遗漏任何细节。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      2
+     ],
+     [
+      "遗漏",
+      3
+     ],
+     [
+      "细节",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Tom often omits small words when he writes English.",
+    "zh": "汤姆写英语时经常漏掉小词。",
+    "g": 2,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "英语",
+      8
+     ],
+     [
+      "漏掉",
+      2
+     ],
+     [
+      "小词",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The girl copied the poem so carefully that she did not omit one word.",
+    "zh": "这个女孩抄诗太认真了，一个字都没有漏掉。",
+    "g": 3,
+    "cz": [
+     [
+      "女孩",
+      1
+     ],
+     [
+      "抄",
+      2
+     ],
+     [
+      "漏掉",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "operational",
+  "zh": "运转的；操作的",
+  "syllables": [
+   "o",
+   "pe",
+   "ra",
+   "tion",
+   "al"
+  ],
+  "tones": [
+   3,
+   3,
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The new machine is fully operational.",
+    "zh": "这台新机器已全面运转。",
+    "g": 1,
+    "cz": [
+     [
+      "新机器",
+      2
+     ],
+     [
+      "运转",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old train station became operational again last month.",
+    "zh": "那座旧火车站上个月重新投入运转。",
+    "g": 2,
+    "cz": [
+     [
+      "旧火车站",
+      3
+     ],
+     [
+      "上个月",
+      8
+     ],
+     [
+      "投入运转",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The workers fixed the broken parts, and the robot became operational again this morning.",
+    "zh": "工人们修好了损坏的零件，机器人今天早上恢复运转。",
+    "g": 3,
+    "cz": [
+     [
+      "工人们",
+      1
+     ],
+     [
+      "修好了",
+      2
+     ],
+     [
+      "机器人",
+      8
+     ],
+     [
+      "恢复运转",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "opponent",
+  "zh": "对手",
+  "syllables": [
+   "op",
+   "po",
+   "nent"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My opponent played very well.",
+    "zh": "我的对手打得非常好。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "对手",
+      1
+     ],
+     [
+      "打得非常好",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "In the final, his opponent was taller than him.",
+    "zh": "决赛中，他的对手比他还高。",
+    "g": 2,
+    "cz": [
+     [
+      "决赛",
+      2
+     ],
+     [
+      "对手",
+      4
+     ],
+     [
+      "高",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Before the chess game began, the young player politely shook hands with his opponent.",
+    "zh": "国际象棋比赛开始前，小棋手礼貌地和对手握了握手。",
+    "g": 3,
+    "cz": [
+     [
+      "国际象棋",
+      2
+     ],
+     [
+      "开始前",
+      4
+     ],
+     [
+      "小棋手",
+      7
+     ],
+     [
+      "对手",
+      13
+     ],
+     [
+      "握手",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "oppress",
+  "zh": "压迫",
+  "syllables": [
+   "op",
+   "press"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Evil kings oppress poor people.",
+    "zh": "恶王压迫穷苦的人们。",
+    "g": 1,
+    "cz": [
+     [
+      "恶王",
+      1
+     ],
+     [
+      "压迫",
+      2
+     ],
+     [
+      "穷苦",
+      3
+     ],
+     [
+      "人们",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In that story, a greedy king oppresses his people.",
+    "zh": "在那个故事里，一个贪婪的国王压迫他的人民。",
+    "g": 2,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "贪婪的",
+      4
+     ],
+     [
+      "国王",
+      5
+     ],
+     [
+      "压迫",
+      6
+     ],
+     [
+      "人民",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "We learn from history books that unfair laws can oppress common people badly.",
+    "zh": "我们从历史书里了解到，不公正的法律会严重压迫普通人。",
+    "g": 3,
+    "cz": [
+     [
+      "历史书",
+      4
+     ],
+     [
+      "不公正",
+      6
+     ],
+     [
+      "法律",
+      7
+     ],
+     [
+      "压迫",
+      9
+     ],
+     [
+      "普通人",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "optical",
+  "zh": "光学的；视觉的",
+  "syllables": [
+   "op",
+   "ti",
+   "cal"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The telescope is an optical tool.",
+    "zh": "望远镜是一种光学工具。",
+    "g": 1,
+    "cz": [
+     [
+      "望远镜",
+      1
+     ],
+     [
+      "光学",
+      4
+     ],
+     [
+      "工具",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The science teacher showed us an optical experiment today.",
+    "zh": "科学老师今天给我们看了一个光学实验。",
+    "g": 2,
+    "cz": [
+     [
+      "科学老师",
+      2
+     ],
+     [
+      "今天",
+      8
+     ],
+     [
+      "光学",
+      6
+     ],
+     [
+      "实验",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The museum has an optical room where mirrors make people look tall or short.",
+    "zh": "博物馆有一间光学屋，镜子能让人看起来又高又矮。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "光学",
+      4
+     ],
+     [
+      "镜子",
+      7
+     ],
+     [
+      "高",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "optics",
+  "zh": "光学",
+  "syllables": [
+   "op",
+   "tics"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Optics is the science of light.",
+    "zh": "光学是研究光的科学。",
+    "g": 1,
+    "cz": [
+     [
+      "光学",
+      0
+     ],
+     [
+      "光的",
+      5
+     ],
+     [
+      "科学",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My cousin studies optics at a famous university.",
+    "zh": "我表哥在一所著名大学学习光学。",
+    "g": 2,
+    "cz": [
+     [
+      "表哥",
+      1
+     ],
+     [
+      "大学",
+      7
+     ],
+     [
+      "光学",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We visited the optics lab and watched light bend through a glass prism.",
+    "zh": "我们参观了光学实验室，看光线穿过玻璃棱镜发生弯折。",
+    "g": 3,
+    "cz": [
+     [
+      "参观了",
+      1
+     ],
+     [
+      "光学",
+      3
+     ],
+     [
+      "光线",
+      7
+     ],
+     [
+      "玻璃",
+      11
+     ],
+     [
+      "棱镜",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "orchestra",
+  "zh": "管弦乐队",
+  "syllables": [
+   "or",
+   "che",
+   "stra"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The school orchestra plays every Friday.",
+    "zh": "学校管弦乐队每周五演奏。",
+    "g": 1,
+    "cz": [
+     [
+      "管弦乐队",
+      2
+     ],
+     [
+      "演奏",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The musicians in the orchestra practiced hard all summer.",
+    "zh": "管弦乐队里的乐手整个夏天都刻苦练习。",
+    "g": 2,
+    "cz": [
+     [
+      "管弦乐队",
+      4
+     ],
+     [
+      "乐手",
+      1
+     ],
+     [
+      "整个夏天",
+      8
+     ],
+     [
+      "练习",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "When the conductor waved his hands, the whole orchestra began to play.",
+    "zh": "指挥一挥手，整个管弦乐队就开始演奏。",
+    "g": 3,
+    "cz": [
+     [
+      "指挥",
+      2
+     ],
+     [
+      "挥手",
+      3
+     ],
+     [
+      "管弦乐队",
+      8
+     ],
+     [
+      "演奏",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "orderly",
+  "zh": "整齐的；有秩序的",
+  "syllables": [
+   "or",
+   "der",
+   "ly"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The books are in orderly rows.",
+    "zh": "书本排成整齐的几排。",
+    "g": 1,
+    "cz": [
+     [
+      "书本",
+      1
+     ],
+     [
+      "整齐的",
+      4
+     ],
+     [
+      "排",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The children left the classroom in an orderly line.",
+    "zh": "孩子们排着整齐的队伍离开了教室。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "整齐的",
+      7
+     ],
+     [
+      "队伍",
+      8
+     ],
+     [
+      "教室",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Without the teacher in the room, the students stayed orderly and kept reading.",
+    "zh": "老师不在教室里，学生们依然保持秩序，继续读书。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      2
+     ],
+     [
+      "教室",
+      5
+     ],
+     [
+      "学生们",
+      7
+     ],
+     [
+      "秩序",
+      9
+     ],
+     [
+      "读书",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ore",
+  "zh": "矿石",
+  "syllables": [
+   "ore"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The mine is full of ore.",
+    "zh": "这座矿里全是矿石。",
+    "g": 1,
+    "cz": [
+     [
+      "矿",
+      1
+     ],
+     [
+      "矿石",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Workers dug deep into the mountain to find ore.",
+    "zh": "工人们挖进大山深处寻找矿石。",
+    "g": 2,
+    "cz": [
+     [
+      "工人们",
+      0
+     ],
+     [
+      "挖进",
+      1
+     ],
+     [
+      "矿石",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In science class we learned that metal comes from ore under the ground.",
+    "zh": "科学课上我们学到，金属来自地下埋藏的矿石。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      2
+     ],
+     [
+      "金属",
+      6
+     ],
+     [
+      "地下",
+      12
+     ],
+     [
+      "矿石",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "organic",
+  "zh": "有机的",
+  "syllables": [
+   "or",
+   "ga",
+   "nic"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Mom buys organic vegetables for us.",
+    "zh": "妈妈给我们买有机蔬菜。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "有机",
+      2
+     ],
+     [
+      "蔬菜",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The farm sells organic apples at the weekend market.",
+    "zh": "农场在周末市场卖有机苹果。",
+    "g": 2,
+    "cz": [
+     [
+      "农场",
+      1
+     ],
+     [
+      "周末市场",
+      8
+     ],
+     [
+      "有机",
+      3
+     ],
+     [
+      "苹果",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa grows organic rice, so no bad chemicals are used at all.",
+    "zh": "爷爷种有机大米，所以完全不用有害的化学品。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "有机",
+      2
+     ],
+     [
+      "大米",
+      3
+     ],
+     [
+      "化学品",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "organism",
+  "zh": "生物；有机体",
+  "syllables": [
+   "or",
+   "gan",
+   "ism"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Every living organism needs water.",
+    "zh": "每个活的生物都需要水。",
+    "g": 1,
+    "cz": [
+     [
+      "生物",
+      2
+     ],
+     [
+      "需要",
+      3
+     ],
+     [
+      "水",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Under the microscope, we saw a tiny organism move.",
+    "zh": "在显微镜下，我们看到一个小小的生物在动。",
+    "g": 2,
+    "cz": [
+     [
+      "显微镜",
+      2
+     ],
+     [
+      "看到",
+      4
+     ],
+     [
+      "生物",
+      7
+     ],
+     [
+      "动",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The scientist studied a strange organism that can live in hot water and ice.",
+    "zh": "这位科学家研究了一种既能在热水里也能在冰里生存的奇怪生物。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "研究了",
+      2
+     ],
+     [
+      "热水",
+      11
+     ],
+     [
+      "冰",
+      13
+     ],
+     [
+      "奇怪生物",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "orient",
+  "zh": "确定方向",
+  "syllables": [
+   "or",
+   "i",
+   "ent"
+  ],
+  "tones": [
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Use the map to orient yourself.",
+    "zh": "用地图给自己确定方向。",
+    "g": 1,
+    "cz": [
+     [
+      "地图",
+      2
+     ],
+     [
+      "确定方向",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Hikers use a compass to orient themselves in forests.",
+    "zh": "徒步者用指南针在森林里确定方向。",
+    "g": 2,
+    "cz": [
+     [
+      "徒步者",
+      0
+     ],
+     [
+      "指南针",
+      3
+     ],
+     [
+      "森林",
+      8
+     ],
+     [
+      "确定方向",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Each runner looked at the map to orient himself before the race started.",
+    "zh": "每个选手在比赛开始前都看地图给自己确定方位。",
+    "g": 3,
+    "cz": [
+     [
+      "选手",
+      1
+     ],
+     [
+      "比赛开始前",
+      11
+     ],
+     [
+      "地图",
+      5
+     ],
+     [
+      "确定方位",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "oriental",
+  "zh": "东方的",
+  "syllables": [
+   "o",
+   "ri",
+   "en",
+   "tal"
+  ],
+  "tones": [
+   3,
+   3,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The shop sells oriental art pieces.",
+    "zh": "这家店卖东方艺术品。",
+    "g": 1,
+    "cz": [
+     [
+      "东方",
+      3
+     ],
+     [
+      "艺术品",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The museum shows a fine oriental carpet.",
+    "zh": "博物馆展出一块精美的东方地毯。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "展出",
+      2
+     ],
+     [
+      "东方",
+      5
+     ],
+     [
+      "地毯",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The teahouse is decorated in an oriental style, with paper lanterns by the door.",
+    "zh": "这家茶馆按东方风格装饰，门口挂着纸灯笼。",
+    "g": 3,
+    "cz": [
+     [
+      "茶馆",
+      1
+     ],
+     [
+      "东方风格",
+      6
+     ],
+     [
+      "门口",
+      13
+     ],
+     [
+      "纸灯笼",
+      9
+     ]
+    ]
+   }
+  ]
+ }
+]

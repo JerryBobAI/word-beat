@@ -1,0 +1,327 @@
+[
+ {
+  "word": "irish",
+  "zh": "爱尔兰的",
+  "syllables": ["ir", "ish"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "He likes Irish music.", "zh": "他喜欢爱尔兰音乐。", "g": 1, "cz": [["他", 0], ["喜欢", 1], ["爱尔兰", 2], ["音乐", 3]]},
+   {"t": "Her friend is from an Irish family.", "zh": "她的朋友来自爱尔兰家庭。", "g": 2, "cz": [["她的朋友", 0], ["来自", 3], ["爱尔兰", 5], ["家庭", 6]]},
+   {"t": "Last summer we visited a small Irish town with green hills and castles.", "zh": "去年夏天我们参观了一个有绿色山丘和城堡的爱尔兰小镇。", "g": 3, "cz": [["去年夏天", 0], ["我们", 2], ["参观", 3], ["绿色", 9], ["山丘", 10], ["爱尔兰", 6], ["小镇", 7]]}
+  ]
+ },
+ {
+  "word": "irrigate",
+  "zh": "灌溉",
+  "syllables": ["ir", "ri", "gate"],
+  "tones": [2, 1, 4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Farmers irrigate their fields.", "zh": "农民灌溉他们的田地。", "g": 1, "cz": [["农民", 0], ["灌溉", 1], ["田地", 3]]},
+   {"t": "They irrigate the farm when the rain stops.", "zh": "雨停了他们就灌溉农场。", "g": 2, "cz": [["雨停了", 4], ["他们", 0], ["灌溉", 1], ["农场", 3]]},
+   {"t": "The farmers irrigate the dry fields every evening after the hot sunny day.", "zh": "在炎热晴朗的一天过后，农民们每天傍晚都灌溉干旱的田地。", "g": 3, "cz": [["农民们", 1], ["每天傍晚", 6], ["灌溉", 2], ["干旱", 4], ["田地", 5]]}
+  ]
+ },
+ {
+  "word": "irrigation",
+  "zh": "灌溉",
+  "syllables": ["ir", "ri", "ga", "tion"],
+  "tones": [2, 1, 4, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Irrigation helps the crops grow.", "zh": "灌溉帮助庄稼生长。", "g": 1, "cz": [["灌溉", 0], ["帮助", 1], ["庄稼", 3], ["生长", 4]]},
+   {"t": "This canal brings water for irrigation.", "zh": "这条运河引水来灌溉。", "g": 2, "cz": [["这条运河", 0], ["引水", 2], ["灌溉", 5]]},
+   {"t": "Good irrigation keeps the vegetables green during the long dry summer.", "zh": "漫长的干旱夏季里，良好的灌溉让蔬菜保持翠绿。", "g": 3, "cz": [["漫长的干旱夏季里", 7], ["良好", 0], ["灌溉", 1], ["蔬菜", 4], ["翠绿", 5]]}
+  ]
+ },
+ {
+  "word": "italian",
+  "zh": "意大利的",
+  "syllables": ["i", "ta", "lian"],
+  "tones": [2, 3, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I love Italian food.", "zh": "我喜欢意大利食物。", "g": 1, "cz": [["我", 0], ["喜欢", 1], ["意大利", 2], ["食物", 3]]},
+   {"t": "Grandpa makes tasty Italian pizza at home.", "zh": "爷爷在家做美味的意大利披萨。", "g": 2, "cz": [["爷爷", 0], ["在家", 5], ["做", 1], ["美味的", 2], ["意大利", 3], ["披萨", 4]]},
+   {"t": "My uncle learned to cook real Italian dishes during his trip to Rome.", "zh": "我叔叔在罗马旅行期间学会了做正宗的意大利菜。", "g": 3, "cz": [["我叔叔", 1], ["罗马", 12], ["旅行", 10], ["学会了", 2], ["正宗的", 5], ["意大利菜", 6]]}
+  ]
+ },
+ {
+  "word": "italy",
+  "zh": "意大利",
+  "syllables": ["i", "ta", "ly"],
+  "tones": [2, 1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Italy has many old cities.", "zh": "意大利有许多古老的城市。", "g": 1, "cz": [["意大利", 0], ["有", 1], ["许多", 2], ["古老", 3], ["城市", 4]]},
+   {"t": "My aunt wants to visit Italy next year.", "zh": "我姑妈想明年去意大利。", "g": 2, "cz": [["我姑妈", 1], ["想", 2], ["明年", 6], ["意大利", 5]]},
+   {"t": "Her family took a boat trip around Italy and saw beautiful blue seas.", "zh": "她一家乘船环游意大利，看到了美丽的蓝色大海。", "g": 3, "cz": [["她一家", 1], ["乘船", 2], ["环游", 4], ["意大利", 6], ["看到", 7], ["蓝色", 10], ["大海", 11]]}
+  ]
+ },
+ {
+  "word": "jam",
+  "zh": "果酱",
+  "syllables": ["jam"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I want some jam.", "zh": "我想要一些果酱。", "g": 1, "cz": [["我", 0], ["想要", 1], ["一些", 2], ["果酱", 3]]},
+   {"t": "Mom spreads strawberry jam on my bread.", "zh": "妈妈把草莓果酱涂在我的面包上。", "g": 2, "cz": [["妈妈", 0], ["草莓", 2], ["果酱", 3], ["涂", 1], ["面包", 6]]},
+   {"t": "Grandma makes sweet jam from the apples in her garden every autumn.", "zh": "奶奶每年秋天都用她花园里的苹果做甜果酱。", "g": 3, "cz": [["奶奶", 0], ["每年秋天", 9], ["花园", 7], ["苹果", 5], ["甜", 2], ["果酱", 3]]}
+  ]
+ },
+ {
+  "word": "jar",
+  "zh": "罐子",
+  "syllables": ["jar"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The jar is full.", "zh": "罐子满了。", "g": 1, "cz": [["罐子", 1], ["满", 3]]},
+   {"t": "Please put the cookies in this glass jar.", "zh": "请把饼干放进这个玻璃罐子。", "g": 2, "cz": [["请", 0], ["饼干", 2], ["放进", 1], ["玻璃", 6], ["罐子", 7]]},
+   {"t": "There is still some honey left in the old jar on the table.", "zh": "桌上那个旧罐子里还剩一些蜂蜜。", "g": 3, "cz": [["桌上", 10], ["旧", 8], ["罐子", 9], ["还剩", 2], ["蜂蜜", 4]]}
+  ]
+ },
+ {
+  "word": "jaw",
+  "zh": "下巴",
+  "syllables": ["jaw"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My jaw hurts a little.", "zh": "我的下巴有点疼。", "g": 1, "cz": [["我的", 0], ["下巴", 1], ["有点疼", 3]]},
+   {"t": "The cartoon fish has a big yellow jaw.", "zh": "这条卡通鱼有一个黄色的大下巴。", "g": 2, "cz": [["这条卡通鱼", 2], ["有", 3], ["黄色的", 6], ["大", 5], ["下巴", 7]]},
+   {"t": "The little boy opened his jaw wide to show the doctor his sore throat.", "zh": "小男孩张大下巴，让医生看他的喉咙。", "g": 3, "cz": [["小男孩", 2], ["张大", 3], ["下巴", 5], ["医生", 10], ["喉咙", 13]]}
+  ]
+ },
+ {
+  "word": "jazz",
+  "zh": "爵士乐",
+  "syllables": ["jazz"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad plays jazz on the piano.", "zh": "爸爸用钢琴弹爵士乐。", "g": 1, "cz": [["爸爸", 0], ["钢琴", 5], ["弹", 1], ["爵士乐", 2]]},
+   {"t": "We listened to smooth jazz after dinner.", "zh": "晚饭后我们听了轻柔的爵士乐。", "g": 2, "cz": [["晚饭后", 6], ["我们", 0], ["听了", 1], ["轻柔的", 3], ["爵士乐", 4]]},
+   {"t": "The band played lively jazz all night at the school music festival.", "zh": "在学校音乐节上，乐队整晚演奏欢快的爵士乐。", "g": 3, "cz": [["在学校音乐节上", 9], ["乐队", 1], ["整晚", 6], ["演奏", 2], ["欢快的", 3], ["爵士乐", 4]]}
+  ]
+ },
+ {
+  "word": "jeep",
+  "zh": "吉普车",
+  "syllables": ["jeep"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The green jeep is fast.", "zh": "那辆绿色吉普车很快。", "g": 1, "cz": [["绿色", 1], ["吉普车", 2], ["很快", 4]]},
+   {"t": "Uncle drove his jeep up the muddy hill.", "zh": "叔叔开着他的吉普车爬上泥泞的山坡。", "g": 2, "cz": [["叔叔", 0], ["开着", 1], ["他的", 2], ["吉普车", 3], ["泥泞", 6], ["山坡", 7]]},
+   {"t": "The soldiers rode an old jeep along the river road to the farm.", "zh": "士兵们沿着河边公路开着一辆旧吉普车去农场。", "g": 3, "cz": [["士兵们", 1], ["河边公路", 8], ["旧", 4], ["吉普车", 5], ["农场", 12]]}
+  ]
+ },
+ {
+  "word": "jet",
+  "zh": "喷气式飞机",
+  "syllables": ["jet"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The jet flies very fast.", "zh": "喷气式飞机飞得很快。", "g": 1, "cz": [["喷气式飞机", 1], ["飞得", 2], ["很快", 4]]},
+   {"t": "A silver jet went over our heads.", "zh": "一架银色喷气式飞机从我们头顶飞过。", "g": 2, "cz": [["一架", 0], ["银色", 1], ["喷气式飞机", 2], ["头顶", 6]]},
+   {"t": "We watched a huge jet take off from the airport into the clouds.", "zh": "我们看着一架巨大的喷气式飞机从机场起飞，钻进云层。", "g": 3, "cz": [["我们", 0], ["巨大的", 3], ["喷气式飞机", 4], ["机场", 9], ["云层", 12]]}
+  ]
+ },
+ {
+  "word": "jewel",
+  "zh": "宝石",
+  "syllables": ["jew", "el"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The crown has a red jewel.", "zh": "皇冠上有一颗红宝石。", "g": 1, "cz": [["皇冠", 1], ["红", 4], ["宝石", 5]]},
+   {"t": "She wears a small jewel on her necklace.", "zh": "她的项链上戴着一颗小宝石。", "g": 2, "cz": [["她的项链上", 7], ["戴着", 1], ["小", 3], ["宝石", 4]]},
+   {"t": "The old box in the museum holds shining jewels from a faraway kingdom.", "zh": "博物馆里的旧盒子里装着来自遥远王国的闪亮宝石。", "g": 3, "cz": [["博物馆", 4], ["旧盒子", 2], ["王国", 11], ["闪亮", 7], ["宝石", 8]]}
+  ]
+ },
+ {
+  "word": "jog",
+  "zh": "慢跑",
+  "syllables": ["jog"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "I jog in the park.", "zh": "我在公园慢跑。", "g": 1, "cz": [["我", 0], ["公园", 4], ["慢跑", 1]]},
+   {"t": "Grandpa jogs around the lake every morning.", "zh": "爷爷每天早上绕着湖慢跑。", "g": 2, "cz": [["爷爷", 0], ["每天早上", 6], ["湖", 4], ["慢跑", 1]]},
+   {"t": "My father jogs three kilometers along the river before breakfast on Sundays.", "zh": "星期天爸爸早餐前沿着河慢跑三公里。", "g": 3, "cz": [["爸爸", 1], ["早餐前", 9], ["河", 7], ["慢跑", 2], ["三公里", 3]]}
+  ]
+ },
+ {
+  "word": "journalist",
+  "zh": "记者",
+  "syllables": ["jour", "nal", "ist"],
+  "tones": [3, 1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The journalist writes news stories.", "zh": "记者写新闻报道。", "g": 1, "cz": [["记者", 1], ["写", 2], ["新闻报道", 3]]},
+   {"t": "A young journalist asked me about our school.", "zh": "一位年轻记者问了我们学校的情况。", "g": 2, "cz": [["一位年轻", 1], ["记者", 2], ["问了", 3], ["学校", 7]]},
+   {"t": "The brave journalist traveled to the mountains to report on the big snowstorm.", "zh": "勇敢的记者去山区报道那场大暴风雪。", "g": 3, "cz": [["勇敢", 1], ["记者", 2], ["山区", 6], ["报道", 8], ["暴风雪", 12]]}
+  ]
+ },
+ {
+  "word": "judgement",
+  "zh": "判断",
+  "syllables": ["judge", "ment"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Trust your own judgement.", "zh": "相信你自己的判断。", "g": 1, "cz": [["相信", 0], ["你自己", 1], ["判断", 3]]},
+   {"t": "The referee made a fair judgement in the game.", "zh": "裁判在比赛中做出了公正的判断。", "g": 2, "cz": [["裁判", 1], ["比赛", 8], ["公正", 4], ["判断", 5]]},
+   {"t": "Mom said good judgement keeps us safe when we cross the busy street.", "zh": "妈妈说，过繁忙的马路时，好的判断能保证我们安全。", "g": 3, "cz": [["妈妈", 0], ["繁忙", 11], ["马路", 12], ["判断", 3], ["安全", 6]]}
+  ]
+ },
+ {
+  "word": "juicy",
+  "zh": "多汁的",
+  "syllables": ["jui", "cy"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This peach is sweet and juicy.", "zh": "这个桃子又甜又多汁。", "g": 1, "cz": [["桃子", 1], ["又甜", 3], ["多汁", 5]]},
+   {"t": "Mom bought some juicy oranges at the market.", "zh": "妈妈在市场买了多汁的橙子。", "g": 2, "cz": [["妈妈", 0], ["市场", 7], ["多汁的", 3], ["橙子", 4]]},
+   {"t": "The watermelons from Grandma's garden are big, red and juicy in summer.", "zh": "夏天奶奶园子里的西瓜又大又红又多汁。", "g": 3, "cz": [["夏天", 11], ["奶奶", 3], ["西瓜", 1], ["多汁", 9]]}
+  ]
+ },
+ {
+  "word": "jungle",
+  "zh": "丛林",
+  "syllables": ["jun", "gle"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Monkeys live in the jungle.", "zh": "猴子生活在丛林里。", "g": 1, "cz": [["猴子", 0], ["生活", 1], ["丛林", 4]]},
+   {"t": "The tiger hid quietly in the dark jungle.", "zh": "老虎悄悄藏在黑暗的丛林里。", "g": 2, "cz": [["老虎", 1], ["悄悄", 3], ["黑暗", 6], ["丛林", 7]]},
+   {"t": "The explorers walked through the thick jungle to find the old hidden temple.", "zh": "探险者们穿过茂密的丛林去寻找古老的隐藏神庙。", "g": 3, "cz": [["探险者们", 1], ["穿过", 2], ["茂密", 5], ["丛林", 6], ["神庙", 12]]}
+  ]
+ },
+ {
+  "word": "junior",
+  "zh": "年少的",
+  "syllables": ["ju", "nior"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "My junior brother is funny.", "zh": "我年少的弟弟很有趣。", "g": 1, "cz": [["我", 0], ["年少", 1], ["弟弟", 2], ["有趣", 4]]},
+   {"t": "She joined the junior football club last spring.", "zh": "她去年春天加入了少年足球队。", "g": 2, "cz": [["她", 0], ["去年春天", 7], ["加入了", 1], ["少年", 3], ["足球队", 4]]},
+   {"t": "The junior students sang a cheerful song for their teachers at the party.", "zh": "低年级学生在晚会上为老师们唱了一首欢快的歌。", "g": 3, "cz": [["低年级学生", 1], ["晚会", 12], ["老师", 9], ["唱了", 3], ["欢快的歌", 6]]}
+  ]
+ },
+ {
+  "word": "justice",
+  "zh": "正义",
+  "syllables": ["jus", "tice"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The hero stands for justice.", "zh": "英雄代表正义。", "g": 1, "cz": [["英雄", 1], ["代表", 2], ["正义", 4]]},
+   {"t": "Fair judges bring justice to the people.", "zh": "公正的法官为人民带来正义。", "g": 2, "cz": [["公正", 0], ["法官", 1], ["人民", 6], ["带来", 2], ["正义", 3]]},
+   {"t": "In the story, the kind king gave justice to poor farmers in the village.", "zh": "故事里，善良的国王为村里贫穷的农民伸张了正义。", "g": 3, "cz": [["故事", 2], ["国王", 5], ["农民", 10], ["伸张了正义", 7]]}
+  ]
+ },
+ {
+  "word": "kangaroo",
+  "zh": "袋鼠",
+  "syllables": ["kan", "ga", "roo"],
+  "tones": [2, 1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The kangaroo jumps very high.", "zh": "袋鼠跳得很高。", "g": 1, "cz": [["袋鼠", 1], ["跳得", 2], ["很高", 4]]},
+   {"t": "A mother kangaroo carries her baby in a pocket.", "zh": "袋鼠妈妈用口袋带着她的宝宝。", "g": 2, "cz": [["袋鼠妈妈", 2], ["口袋", 8], ["宝宝", 5]]},
+   {"t": "At the zoo, we saw a tall kangaroo resting under a shady green tree.", "zh": "在动物园，我们看见一只高高的袋鼠在绿荫树下休息。", "g": 3, "cz": [["动物园", 2], ["看见", 4], ["高高的", 6], ["袋鼠", 7], ["休息", 8]]}
+  ]
+ },
+ {
+  "word": "keeper",
+  "zh": "饲养员",
+  "syllables": ["keep", "er"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The zoo keeper feeds the lions.", "zh": "动物园饲养员喂狮子。", "g": 1, "cz": [["动物园", 1], ["饲养员", 2], ["喂", 3], ["狮子", 5]]},
+   {"t": "The keeper gives the pandas fresh bamboo every day.", "zh": "饲养员每天给熊猫新鲜竹子。", "g": 2, "cz": [["饲养员", 1], ["每天", 7], ["熊猫", 4], ["新鲜", 5], ["竹子", 6]]},
+   {"t": "The kind keeper stayed late at night to watch over the sick baby elephant.", "zh": "善良的饲养员深夜守护着生病的小象。", "g": 3, "cz": [["善良", 1], ["饲养员", 2], ["深夜", 6], ["守护", 8], ["小象", 13]]}
+  ]
+ },
+ {
+  "word": "kettle",
+  "zh": "水壶",
+  "syllables": ["ket", "tle"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The kettle is on the fire.", "zh": "水壶在火上。", "g": 1, "cz": [["水壶", 1], ["火", 5]]},
+   {"t": "Grandma boils water in a big kettle.", "zh": "奶奶用大水壶烧水。", "g": 2, "cz": [["奶奶", 0], ["大", 5], ["水壶", 6], ["烧水", 1]]},
+   {"t": "Put the clean kettle on the table, and we will make hot tea together.", "zh": "把干净的水壶放到桌上，我们一起泡热茶。", "g": 3, "cz": [["干净", 2], ["水壶", 3], ["桌上", 6], ["一起", 13], ["热茶", 12]]}
+  ]
+ },
+ {
+  "word": "kindergarten",
+  "zh": "幼儿园",
+  "syllables": ["kin", "der", "gar", "ten"],
+  "tones": [2, 1, 3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My sister goes to kindergarten.", "zh": "我妹妹上幼儿园。", "g": 1, "cz": [["我妹妹", 1], ["幼儿园", 4]]},
+   {"t": "The kids sing songs in the kindergarten every Friday.", "zh": "孩子们每周五在幼儿园唱歌。", "g": 2, "cz": [["孩子们", 1], ["每周五", 8], ["幼儿园", 6], ["唱歌", 2]]},
+   {"t": "Little Tom made many paper flowers for his kindergarten teacher on Teachers' Day.", "zh": "教师节那天，小汤姆为他的幼儿园老师做了许多纸花。", "g": 3, "cz": [["教师节", 11], ["小汤姆", 1], ["幼儿园", 8], ["老师", 9], ["纸花", 5]]}
+  ]
+ },
+ {
+  "word": "kingdom",
+  "zh": "王国",
+  "syllables": ["king", "dom"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The old king rules the kingdom.", "zh": "老国王统治着王国。", "g": 1, "cz": [["老国王", 2], ["统治", 3], ["王国", 5]]},
+   {"t": "In the story, a dragon guards the small kingdom.", "zh": "故事里一条龙守卫着小王国。", "g": 2, "cz": [["故事", 2], ["龙", 4], ["守卫", 5], ["小", 7], ["王国", 8]]},
+   {"t": "Long ago, a wise queen led her kingdom through many difficult years of war.", "zh": "很久以前，一位智慧的女王带领她的王国度过了艰难的战争岁月。", "g": 3, "cz": [["很久以前", 1], ["女王", 4], ["带领", 5], ["王国", 7], ["战争", 13]]}
+  ]
+ },
+ {
+  "word": "labourer",
+  "zh": "劳工",
+  "syllables": ["la", "bour", "er"],
+  "tones": [1, 2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The labourer works on the farm.", "zh": "劳工在农场干活。", "g": 1, "cz": [["劳工", 1], ["农场", 5], ["干活", 2]]},
+   {"t": "A strong labourer carried heavy bags of rice.", "zh": "一名强壮的劳工扛着重重的米袋。", "g": 2, "cz": [["一名强壮", 1], ["劳工", 2], ["米袋", 5]]},
+   {"t": "Every morning the labourer digs the fields until the hot sun goes down.", "zh": "每天早上劳工都翻地，直到火热的太阳下山。", "g": 3, "cz": [["每天早上", 0], ["劳工", 3], ["翻地", 4], ["太阳", 10], ["下山", 12]]}
+  ]
+ }
+]

@@ -1,0 +1,327 @@
+[
+ {
+  "word": "democracy",
+  "zh": "民主",
+  "syllables": ["de", "moc", "ra", "cy"],
+  "tones": [2, 4, 3, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Our class uses democracy.", "zh": "我们班实行民主。", "g": 1, "cz": [["我们班", 0], ["实行", 2], ["民主", 3]]},
+   {"t": "In a democracy, children can share ideas.", "zh": "在民主制度里，孩子可以分享想法。", "g": 2, "cz": [["在民主制度里", 2], ["孩子", 3], ["可以", 4], ["分享", 5], ["想法", 6]]},
+   {"t": "The teacher said a good democracy lets everyone vote for the class rules.", "zh": "老师说，好的民主让每个人都能为班级规则投票。", "g": 3, "cz": [["老师说", 1], ["好的民主", 5], ["让", 6], ["每个人", 7], ["班级规则", 12], ["投票", 8]]}
+  ]
+ },
+ {
+  "word": "democratic",
+  "zh": "民主的",
+  "syllables": ["dem", "o", "crat", "ic"],
+  "tones": [3, 1, 4, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "We made a democratic choice.", "zh": "我们做了一次民主的选择。", "g": 1, "cz": [["我们", 0], ["做了", 1], ["民主的", 3], ["选择", 4]]},
+   {"t": "Our club is democratic, so we all vote together.", "zh": "我们俱乐部是民主的，所以大家一起投票。", "g": 2, "cz": [["我们俱乐部", 1], ["是", 2], ["民主的", 3], ["所以", 4], ["一起", 8], ["投票", 7]]},
+   {"t": "The students chose a democratic way to pick the team captain this year.", "zh": "今年学生们选了一种民主的方式来挑选队长。", "g": 3, "cz": [["学生们", 1], ["选了", 2], ["一种", 3], ["民主的", 4], ["方式", 5], ["挑选", 7], ["队长", 10]]}
+  ]
+ },
+ {
+  "word": "demonstrate",
+  "zh": "演示",
+  "syllables": ["dem", "on", "strate"],
+  "tones": [2, 1, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Can you demonstrate it?", "zh": "你能演示一下吗？", "g": 1, "cz": [["你", 1], ["能", 0], ["演示一下", 2]]},
+   {"t": "The teacher will demonstrate the science game for us.", "zh": "老师会为我们演示这个科学游戏。", "g": 2, "cz": [["老师", 1], ["会", 2], ["为我们", 7], ["演示", 3], ["科学游戏", 5]]},
+   {"t": "Please demonstrate how the new robot walks across the table slowly.", "zh": "请演示一下新机器人怎样慢慢走过桌子。", "g": 3, "cz": [["请", 0], ["演示一下", 1], ["新机器人", 5], ["怎样", 2], ["慢慢", 10], ["走过", 6], ["桌子", 9]]}
+  ]
+ },
+ {
+  "word": "dense",
+  "zh": "密集的",
+  "syllables": ["dense"],
+  "tones": [4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The forest is dense.", "zh": "这片森林很密集。", "g": 1, "cz": [["这片森林", 1], ["很", 2], ["密集", 3]]},
+   {"t": "Trees grow dense and tall in this green park.", "zh": "这个绿色公园里的树长得密集又高。", "g": 2, "cz": [["这个绿色公园里", 6], ["树", 0], ["长得", 1], ["密集", 2], ["又高", 4]]},
+   {"t": "The smoke was so dense that we could not see the door.", "zh": "烟太密集了，我们看不见门。", "g": 3, "cz": [["烟", 1], ["太", 3], ["密集", 4], ["我们", 6], ["看不见", 9], ["门", 11]]}
+  ]
+ },
+ {
+  "word": "density",
+  "zh": "密度",
+  "syllables": ["den", "si", "ty"],
+  "tones": [2, 1, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "This city has high density.", "zh": "这座城市密度很高。", "g": 1, "cz": [["这座城市", 1], ["密度", 4], ["很高", 3]]},
+   {"t": "The density of people here makes the street busy.", "zh": "这里的人口密度让街道很热闹。", "g": 2, "cz": [["这里的", 4], ["人口密度", 1], ["让", 5], ["街道", 7], ["热闹", 8]]},
+   {"t": "The teacher showed us the density of water with a simple test in class.", "zh": "老师在课上用简单的实验给我们看了水的密度。", "g": 3, "cz": [["老师", 1], ["在课上", 12], ["用", 8], ["简单的", 10], ["实验", 11], ["给我们", 3], ["水的", 7], ["密度", 5]]}
+  ]
+ },
+ {
+  "word": "deny",
+  "zh": "否认",
+  "syllables": ["de", "ny"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "I deny taking it.", "zh": "我否认拿了它。", "g": 1, "cz": [["我", 0], ["否认", 1], ["拿了", 2], ["它", 3]]},
+   {"t": "The boy will not deny breaking the toy.", "zh": "男孩不会否认弄坏了玩具。", "g": 2, "cz": [["男孩", 1], ["不会", 2], ["否认", 4], ["弄坏了", 5], ["玩具", 7]]},
+   {"t": "The cat seemed to deny eating the fish on the table.", "zh": "小猫好像否认吃了桌上的鱼。", "g": 3, "cz": [["小猫", 1], ["好像", 2], ["否认", 4], ["吃了", 5], ["桌上的", 9], ["鱼", 7]]}
+  ]
+ },
+ {
+  "word": "depart",
+  "zh": "出发",
+  "syllables": ["de", "part"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "The train will depart.", "zh": "火车要出发了。", "g": 1, "cz": [["火车", 1], ["要出发了", 3]]},
+   {"t": "Our bus will depart from school at four o'clock.", "zh": "我们的巴士四点从学校出发。", "g": 2, "cz": [["我们的", 0], ["巴士", 1], ["四点", 7], ["从学校", 5], ["出发", 3]]},
+   {"t": "The plane will depart early, so we must get up before sunrise.", "zh": "飞机会提早出发，所以我们必须在日出前起床。", "g": 3, "cz": [["飞机", 1], ["会", 2], ["提早", 4], ["出发", 3], ["所以", 5], ["我们必须", 7], ["在日出前", 10], ["起床", 9]]}
+  ]
+ },
+ {
+  "word": "dependent",
+  "zh": "依赖的",
+  "syllables": ["de", "pen", "dent"],
+  "tones": [2, 1, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Babies are dependent on their mom.", "zh": "婴儿依赖他们的妈妈。", "g": 1, "cz": [["婴儿", 0], ["依赖", 2], ["他们的", 4], ["妈妈", 5]]},
+   {"t": "The little plant is dependent on water and light.", "zh": "小植物依赖水和阳光。", "g": 2, "cz": [["小植物", 2], ["依赖", 4], ["水", 6], ["阳光", 8]]},
+   {"t": "My old phone is dependent on its charger and cannot move far.", "zh": "我的旧手机依赖充电器，不能走远。", "g": 3, "cz": [["我的旧手机", 2], ["依赖", 4], ["充电器", 7], ["不能", 9], ["走远", 10]]}
+  ]
+ },
+ {
+  "word": "depress",
+  "zh": "使沮丧",
+  "syllables": ["de", "press"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Rainy days depress me.", "zh": "雨天让我沮丧。", "g": 1, "cz": [["雨天", 0], ["让", 2], ["我", 3], ["沮丧", 2]]},
+   {"t": "Too much homework may depress a tired student.", "zh": "太多作业可能让疲倦的学生沮丧。", "g": 2, "cz": [["太多作业", 2], ["可能", 3], ["让", 4], ["疲倦的", 6], ["学生", 7], ["沮丧", 4]]},
+   {"t": "Cold gray weather can depress people, so mom makes hot soup for us.", "zh": "又冷又阴的天气会让人沮丧，所以妈妈给我们做热汤。", "g": 3, "cz": [["又冷又阴的天气", 2], ["会", 3], ["让人沮丧", 4], ["所以", 6], ["妈妈", 7], ["给我们", 11], ["热汤", 10]]}
+  ]
+ },
+ {
+  "word": "depression",
+  "zh": "沮丧",
+  "syllables": ["de", "pres", "sion"],
+  "tones": [2, 4, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The sad movie gave me depression.", "zh": "悲伤的电影让我很沮丧。", "g": 1, "cz": [["悲伤的电影", 1], ["让", 3], ["我", 4], ["很沮丧", 5]]},
+   {"t": "Long gray days can bring a quiet depression.", "zh": "长长的阴天会带来一种安静的沮丧。", "g": 2, "cz": [["长长的阴天", 2], ["会", 3], ["带来", 4], ["一种", 5], ["安静的沮丧", 7]]},
+   {"t": "When his best friend moved away, a deep depression stayed with him for weeks.", "zh": "最好的朋友搬走后，深深的沮丧陪了他好几个星期。", "g": 3, "cz": [["最好的朋友", 3], ["搬走后", 4], ["深深的沮丧", 8], ["陪了他", 9], ["好几个星期", 13]]}
+  ]
+ },
+ {
+  "word": "deputy",
+  "zh": "副手",
+  "syllables": ["dep", "u", "ty"],
+  "tones": [2, 1, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Our deputy helps the leader.", "zh": "我们的副手帮助队长。", "g": 1, "cz": [["我们的", 0], ["副手", 1], ["帮助", 2], ["队长", 4]]},
+   {"t": "The deputy teacher will lead the class today.", "zh": "副老师今天会带领全班。", "g": 2, "cz": [["副老师", 1], ["今天", 7], ["会", 3], ["带领", 4], ["全班", 6]]},
+   {"t": "When the head teacher is away, her deputy takes care of all the students.", "zh": "班主任不在时，她的副手照顾所有学生。", "g": 3, "cz": [["班主任", 3], ["不在时", 5], ["她的", 6], ["副手", 7], ["照顾", 8], ["所有学生", 13]]}
+  ]
+ },
+ {
+  "word": "derive",
+  "zh": "得到",
+  "syllables": ["de", "rive"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "I derive joy from books.", "zh": "我从书中得到快乐。", "g": 1, "cz": [["我", 0], ["从书中", 3], ["得到", 1], ["快乐", 2]]},
+   {"t": "Plants can derive food from the warm sunlight.", "zh": "植物能从温暖的阳光中得到食物。", "g": 2, "cz": [["植物", 0], ["能", 1], ["从温暖的阳光中", 6], ["得到", 2], ["食物", 3]]},
+   {"t": "We can derive many new words by adding small pieces to old words.", "zh": "我们可以通过在旧词上加小片段得到许多新词。", "g": 3, "cz": [["我们", 0], ["可以", 1], ["通过在旧词上", 11], ["加小片段", 9], ["得到", 2], ["许多新词", 5]]}
+  ]
+ },
+ {
+  "word": "descend",
+  "zh": "下降",
+  "syllables": ["de", "scend"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Slowly, we descend the stairs.", "zh": "我们慢慢地走下楼梯。", "g": 1, "cz": [["我们", 1], ["慢慢地", 0], ["走下楼梯", 2]]},
+   {"t": "The birds descend slowly from the tall tree.", "zh": "鸟儿从高高的树上慢慢下降。", "g": 2, "cz": [["鸟儿", 1], ["从高高的树上", 6], ["慢慢", 3], ["下降", 2]]},
+   {"t": "The elevator will descend six floors to take us down to the pool.", "zh": "电梯会下降六层，把我们带到游泳池。", "g": 3, "cz": [["电梯", 1], ["会", 2], ["下降", 3], ["六层", 5], ["把我们带到", 9], ["游泳池", 12]]}
+  ]
+ },
+ {
+  "word": "desirable",
+  "zh": "令人向往的",
+  "syllables": ["de", "si", "ra", "ble"],
+  "tones": [2, 1, 3, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "That new bike looks desirable.", "zh": "那辆新自行车看起来令人向往。", "g": 1, "cz": [["那辆新自行车", 2], ["看起来", 3], ["令人向往", 4]]},
+   {"t": "A good night's sleep is desirable for every child.", "zh": "睡个好觉对每个孩子都是令人向往的。", "g": 2, "cz": [["睡个好觉", 3], ["对每个孩子", 8], ["都是", 4], ["令人向往的", 5]]},
+   {"t": "Winning the reading prize is desirable, but reading every day matters more to us.", "zh": "赢得阅读奖是令人向往的，但每天阅读对我们更重要。", "g": 3, "cz": [["赢得", 0], ["阅读奖", 3], ["是", 4], ["令人向往的", 5], ["但", 6], ["每天阅读", 8], ["对我们", 13], ["更重要", 10]]}
+  ]
+ },
+ {
+  "word": "despair",
+  "zh": "绝望",
+  "syllables": ["de", "spair"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Do not despair, try again!", "zh": "别绝望，再试一次！", "g": 1, "cz": [["别", 1], ["绝望", 2], ["再试一次", 4]]},
+   {"t": "The lost puppy felt despair until Ben found it.", "zh": "迷路的小狗感到绝望，直到本找到它。", "g": 2, "cz": [["迷路的小狗", 2], ["感到", 3], ["绝望", 4], ["直到", 5], ["本", 6], ["找到", 7], ["它", 8]]},
+   {"t": "When the kite fell into the river, we felt despair, but dad saved it.", "zh": "风筝掉进河里时我们很绝望，但爸爸把它救了回来。", "g": 3, "cz": [["风筝掉进河里时", 6], ["我们", 7], ["很绝望", 9], ["但", 10], ["爸爸", 11], ["把它救了回来", 12]]}
+  ]
+ },
+ {
+  "word": "despise",
+  "zh": "鄙视",
+  "syllables": ["de", "spise"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "I despise mean tricks.", "zh": "我鄙视恶劣的把戏。", "g": 1, "cz": [["我", 0], ["鄙视", 1], ["恶劣的", 2], ["把戏", 3]]},
+   {"t": "Good players despise cheating in any simple game.", "zh": "好的玩家在任何游戏中都鄙视作弊。", "g": 2, "cz": [["好的玩家", 1], ["在任何游戏中", 7], ["都", 4], ["鄙视", 2], ["作弊", 3]]},
+   {"t": "The honest students despise copying answers because it is not fair to others.", "zh": "诚实的学生鄙视抄答案，因为这对别人不公平。", "g": 3, "cz": [["诚实的学生", 2], ["鄙视", 3], ["抄答案", 5], ["因为", 6], ["这对", 7], ["别人", 12], ["不公平", 10]]}
+  ]
+ },
+ {
+  "word": "destruction",
+  "zh": "破坏",
+  "syllables": ["de", "struc", "tion"],
+  "tones": [2, 4, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Storms cause great destruction.", "zh": "风暴造成巨大破坏。", "g": 1, "cz": [["风暴", 0], ["造成", 1], ["巨大", 2], ["破坏", 3]]},
+   {"t": "The storm left terrible destruction across the small town.", "zh": "风暴给小镇留下了可怕的破坏。", "g": 2, "cz": [["风暴", 1], ["给小镇留下了", 8], ["可怕的", 3], ["破坏", 4]]},
+   {"t": "Bees help flowers grow, so destroying them would bring destruction to our food.", "zh": "蜜蜂帮助花朵生长，所以毁掉它们会给我们的食物带来破坏。", "g": 3, "cz": [["蜜蜂", 0], ["帮助", 1], ["花朵生长", 2], ["所以", 4], ["毁掉它们", 6], ["给我们的食物", 12], ["带来破坏", 9]]}
+  ]
+ },
+ {
+  "word": "destructive",
+  "zh": "破坏性的",
+  "syllables": ["de", "struc", "tive"],
+  "tones": [2, 4, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "That storm is destructive.", "zh": "那场风暴很有破坏性。", "g": 1, "cz": [["那场风暴", 1], ["很有", 2], ["破坏性", 3]]},
+   {"t": "Strong winds are destructive to little sand houses.", "zh": "强风对小小的沙屋有破坏性。", "g": 2, "cz": [["强风", 1], ["对", 4], ["小小的沙屋", 7], ["有破坏性", 3]]},
+   {"t": "The kids learned that a destructive storm can break windows and old trees.", "zh": "孩子们了解到，破坏性的风暴能打破窗户和老树。", "g": 3, "cz": [["孩子们", 1], ["了解到", 2], ["破坏性的风暴", 5], ["能", 7], ["打破", 8], ["窗户", 9], ["老树", 12]]}
+  ]
+ },
+ {
+  "word": "detect",
+  "zh": "察觉",
+  "syllables": ["de", "tect"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Dogs can detect smells.", "zh": "狗能察觉气味。", "g": 1, "cz": [["狗", 0], ["能", 1], ["察觉", 2], ["气味", 3]]},
+   {"t": "Our noses detect many smells in the kitchen.", "zh": "我们的鼻子能察觉厨房里的许多气味。", "g": 2, "cz": [["我们的鼻子", 1], ["能察觉", 2], ["厨房里的", 7], ["许多", 3], ["气味", 4]]},
+   {"t": "The clever robot can detect when someone walks near the door at night.", "zh": "聪明的机器人能察觉夜里有人走近门口。", "g": 3, "cz": [["聪明的机器人", 2], ["能察觉", 4], ["夜里", 12], ["有人走近", 7], ["门口", 10]]}
+  ]
+ },
+ {
+  "word": "detection",
+  "zh": "探测",
+  "syllables": ["de", "tec", "tion"],
+  "tones": [2, 4, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Smoke detection alarms are helpful.", "zh": "烟雾探测警报很有用。", "g": 1, "cz": [["烟雾探测警报", 1], ["很有用", 4]]},
+   {"t": "Early detection of a fire keeps the school safe.", "zh": "对火灾的早期探测能让学校安全。", "g": 2, "cz": [["对火灾的早期", 4], ["探测", 1], ["能让", 5], ["学校", 7], ["安全", 8]]},
+   {"t": "The robot uses sound detection to find a lost toy under the bed.", "zh": "机器人用声音探测来找床底下丢失的玩具。", "g": 3, "cz": [["机器人", 1], ["用声音", 3], ["探测", 4], ["来找", 6], ["床底下丢失的玩具", 9]]}
+  ]
+ },
+ {
+  "word": "devil",
+  "zh": "恶魔",
+  "syllables": ["dev", "il"],
+  "tones": [4, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The devil lives in old stories.", "zh": "恶魔住在古老的故事里。", "g": 1, "cz": [["恶魔", 1], ["住在", 2], ["古老的故事里", 5]]},
+   {"t": "In the tale, a clever rabbit tricks the devil.", "zh": "在故事里，聪明的兔子捉弄了恶魔。", "g": 2, "cz": [["在故事里", 2], ["聪明的兔子", 5], ["捉弄了", 6], ["恶魔", 8]]},
+   {"t": "The devil in the story hides in a dark cave by the sea.", "zh": "故事里的恶魔藏在海边一个黑暗的洞里。", "g": 3, "cz": [["故事里的", 3], ["恶魔", 1], ["藏在", 5], ["海边", 11], ["黑暗的洞里", 9]]}
+  ]
+ },
+ {
+  "word": "devise",
+  "zh": "设计出",
+  "syllables": ["de", "vise"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "We devise a fun plan.", "zh": "我们设计出一个有趣的计划。", "g": 1, "cz": [["我们", 0], ["设计出", 1], ["一个有趣的计划", 4]]},
+   {"t": "The team will devise a game for sports day.", "zh": "队伍会为运动会设计一个游戏。", "g": 2, "cz": [["队伍", 1], ["会", 2], ["为运动会", 8], ["设计", 3], ["游戏", 5]]},
+   {"t": "Grandpa helped us devise a simple map so we could find the hidden gift.", "zh": "爷爷帮我们设计了一张简单的地图，好找到藏起来的礼物。", "g": 3, "cz": [["爷爷", 0], ["帮我们", 2], ["设计了", 3], ["一张简单的地图", 6], ["好找到", 10], ["藏起来的礼物", 13]]}
+  ]
+ },
+ {
+  "word": "dew",
+  "zh": "露水",
+  "syllables": ["dew"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Morning dew is shiny.", "zh": "清晨的露水亮晶晶。", "g": 1, "cz": [["清晨的", 0], ["露水", 1], ["亮晶晶", 3]]},
+   {"t": "Soft dew covers the grass early every morning.", "zh": "每天清晨柔柔的露水盖住草地。", "g": 2, "cz": [["每天清晨", 6], ["柔柔的露水", 1], ["盖住", 2], ["草地", 4]]},
+   {"t": "The spider web was full of dew and looked like little pearls.", "zh": "蜘蛛网挂满了露水，看起来像小珍珠。", "g": 3, "cz": [["蜘蛛网", 1], ["挂满了", 3], ["露水", 6], ["看起来", 8], ["像小珍珠", 10]]}
+  ]
+ },
+ {
+  "word": "dialect",
+  "zh": "方言",
+  "syllables": ["dia", "lect"],
+  "tones": [4, 2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandma speaks a funny dialect.", "zh": "奶奶说一种有趣的方言。", "g": 1, "cz": [["奶奶", 0], ["说", 1], ["一种", 2], ["有趣的", 3], ["方言", 4]]},
+   {"t": "People in the south speak a different dialect.", "zh": "南方人说一种不同的方言。", "g": 2, "cz": [["南方人", 3], ["说", 4], ["一种", 5], ["不同的", 6], ["方言", 7]]},
+   {"t": "My cousin moved away, so now he mixes the local dialect with our words.", "zh": "表哥搬走后，现在说话会夹杂当地方言和我们家乡话。", "g": 3, "cz": [["表哥", 1], ["搬走后", 3], ["现在", 6], ["夹杂", 7], ["当地方言", 10], ["和我们家乡话", 13]]}
+  ]
+ },
+ {
+  "word": "dialog",
+  "zh": "对话",
+  "syllables": ["di", "a", "log"],
+  "tones": [1, 1, 2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Read the dialog aloud.", "zh": "大声读这段对话。", "g": 1, "cz": [["大声读", 0], ["这段对话", 2]]},
+   {"t": "The funny dialog in the cartoon made us laugh.", "zh": "卡通里有趣的对话让我们大笑。", "g": 2, "cz": [["卡通里", 5], ["有趣的", 1], ["对话", 2], ["让我们", 7], ["大笑", 8]]},
+   {"t": "The two friends wrote a short dialog for the class play about sharing lunch.", "zh": "两个朋友为班级话剧写了一段关于分享午餐的对话。", "g": 3, "cz": [["两个朋友", 2], ["为班级话剧", 10], ["写了", 3], ["一段", 4], ["关于分享午餐的", 12], ["对话", 6]]}
+  ]
+ }
+]

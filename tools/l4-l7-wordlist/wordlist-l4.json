@@ -1,0 +1,2472 @@
+{
+ "meta": {
+  "source": "ECDICT tag:zk（中考考纲）差集",
+  "generated": "2026-12-07",
+  "lv": 4,
+  "total": 491,
+  "blacklisted": [],
+  "decisions": [
+   "D1 按实际差集（ECDICT tag:zk 491 词）",
+   "D2 严格按考纲不分档",
+   "敏感词只在 L1-L3 过滤（已生效）；L4+ 初中生档按考纲全收，不踢（2026-12-07 用户裁决）",
+   "96 个无lv老词补 lv4 回收 + 69 个占位词条档位校正（words.json 手术另记）"
+  ]
+ },
+ "words": [
+  {
+   "word": "able",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "abroad",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "absent",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "accent",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "accident",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "ache",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "achieve",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "action",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "active",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "address",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "advice",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "advise",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "afford",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "agreement",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "airline",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "airplane",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "airport",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "aloud",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "although",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "america",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "american",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "ant",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "anybody",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "anyone",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "anyway",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "anywhere",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "appear",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "area",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "article",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "asia",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "asian",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "atlantic",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "australia",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "australian",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "avoid",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "balloon",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "bank",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "baseball",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "basic",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "beach",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "behaviour",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "bike",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "birth",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "biscuit",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "bit",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "blood",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "boring",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "breath",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "cabbage",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "camel",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "camp",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "candle",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "capital",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "captain",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "careful",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "careless",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "catch",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "cd",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "ceiling",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "cent",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "centre",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "century",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "certain",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "chairman",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "chalk",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "chant",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "cheer",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "cheese",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "chemistry",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "chess",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "china",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "chinese",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "choice",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "church",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "circle",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "clap",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "classmate",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "clone",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "coal",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "coast",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "coin",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "coke",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "college",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "colour",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "communication",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "competition",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "composition",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "conference",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "continue",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "conversation",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "cooker",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "cotton",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "could",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "country",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "countryside",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "cruel",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "daily",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "danger",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "dead",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "deaf",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "death",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "decision",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "dentist",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "describe",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "development",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "dialogue",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "dictionary",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "difference",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "difficulty",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "director",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "discovery",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "discuss",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "discussion",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "dismiss",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "downstairs",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "dozen",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "drawer",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "drug",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "drum",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "dumpling",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "dvd",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "earth",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "eighth",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "elder",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "electric",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "enemy",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "england",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "english",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "europe",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "european",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "everybody",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "everyday",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "everyone",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "everything",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "exam",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "examination",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "excite",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "famous",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "fantastic",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "fear",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "feed",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "fetch",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "fifty",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "final",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "fisherman",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "flag",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "foreign",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "foreigner",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "forward",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "freeze",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "gate",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "geography",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "gesture",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "god",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "golden",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "goodbye",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "goose",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "grandchild",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "granddaughter",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "grandson",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "granny",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "greeting",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "guest",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "guitar",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "gun",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "gym",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "gymnasium",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "hall",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "ham",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "handbag",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "handsome",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "handwriting",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "hang",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "hardly",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "headache",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "health",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "heaven",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "height",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "hero",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "hers",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "herself",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "himself",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "hobby",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "hole",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "home",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "hometown",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "honour",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "hotdog",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "hour",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "housework",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "however",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "humorous",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "i",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "illness",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "impossible",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "increase",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "india",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "indian",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "influence",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "ink",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "intention",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "interest",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "interesting",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "into",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "introduction",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "iron",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "itself",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "japan",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "japanese",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "joy",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "keyboard",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "kill",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "kilo",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "kilogram",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "kilometre",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "king",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "lab",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "laboratory",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "labour",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "lamb",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "lamp",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "land",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "large",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "leader",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "least",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "lemonade",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "license",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "life",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "litter",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "lively",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "london",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "luck",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "machine",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "madame",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "magazine",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "mail",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "manager",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "marriage",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "master",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "mathematics",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "me",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "meaning",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "medical",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "member",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "mend",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "mention",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "metal",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "method",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "metre",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "mile",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "minute",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "model",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "monitor",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "month",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "most",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "movie",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "murder",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "my",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "myself",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "name",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "natural",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "nearly",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "neighbour",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "nervous",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "newspaper",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "ninety",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "ninth",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "nobody",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "nod",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "none",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "nor",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "northern",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "not",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "nothing",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "ocean",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "officer",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "once",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "oneself",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "operation",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "ours",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "ourselves",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "overcoat",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "owner",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pacific",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "package",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "page",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pair",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "palace",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pale",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pancake",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "panda",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "passage",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "passenger",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "passport",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "path",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pence",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "penny",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "percent",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "personal",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pet",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "phone",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "photograph",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "physics",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pilot",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pioneer",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pity",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pleasant",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pleasure",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "plenty",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "poem",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "police",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "policeman",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pond",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pool",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pop",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "population",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pork",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "postcard",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "postman",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "practise",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "present",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "president",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "prevent",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pride",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "primary",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "print",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "prison",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "prisoner",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "private",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "produce",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "programme",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "pronunciation",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "protect",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "prove",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "provide",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "punish",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "purple",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "purse",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "quarter",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "queen",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "quick",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "railway",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "raincoat",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "rapid",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "rat",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "rather",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "realise",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "receive",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "recent",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "recite",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "recorder",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "refuse",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "regard",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "regret",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "remain",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "repair",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "repeat",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "reply",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "require",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "research",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "retell",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "return",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "review",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "riddle",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "rock",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "rope",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "rose",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "row",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "rubber",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "rubbish",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "russia",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "russian",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "safety",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "sail",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "sand",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "satisfy",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "sausage",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "scientist",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "secretary",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "seldom",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "sentence",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "servant",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "serve",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "seventh",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "seventy",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "several",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "shelf",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "shine",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "silence",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "silent",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "silk",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "silly",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "silver",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "similar",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "sixth",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "sixty",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "sleepy",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "soap",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "social",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "socks",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "soldier",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "somebody",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "someone",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "something",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "somewhere",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "sort",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "southern",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "spare",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "speaker",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "speech",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "stairs",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "stamp",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "steel",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "storm",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "stranger",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "stream",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "success",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "sudden",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "suggest",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "supper",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "supply",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "suppose",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "surface",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "sweep",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "swimming",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "swing",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "symbol",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "tale",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "technology",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "television",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "tennis",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "tent",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "tenth",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "term",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "theatre",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "theirs",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "themselves",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "thread",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "tidy",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "tiny",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "toilet",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "ton",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "toothache",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "toothbrush",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "toothpaste",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "tour",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "tourist",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "tower",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "traditional",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "training",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "trousers",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "truth",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "twice",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "underground",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "until",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "upon",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "upstairs",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "used",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "useful",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "usual",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "value",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "vcd",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "victory",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "violin",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "visitor",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "volleyball",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "war",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "wealth",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "website",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "week",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "weekday",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "weigh",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "western",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "whale",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "whatever",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "wheat",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "whenever",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "whom",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "wine",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "winner",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "wise",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "wolf",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "word",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "worker",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "would",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "wound",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "yard",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "yours",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "yourself",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "yourselves",
+   "lv": 4,
+   "pos": ""
+  },
+  {
+   "word": "zebra",
+   "lv": 4,
+   "pos": ""
+  }
+ ]
+}

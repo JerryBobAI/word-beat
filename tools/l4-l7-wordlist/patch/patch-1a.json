@@ -1,0 +1,227 @@
+[
+ {
+  "word": "school",
+  "lv": 4,
+  "sents": [
+   {"t": "School is a place to learn.", "zh": "学校是学习的地方。", "g": 1, "cz": [["学校", 0], ["是", 1], ["学习的地方", 5]]},
+   {"t": "I walk to school with my friends every morning.", "zh": "我每天早上和朋友一起走路上学。", "g": 2, "cz": [["我", 0], ["每天早上", 7], ["和朋友", 4], ["走路上学", 3]]},
+   {"t": "The school my mom went to is older than my grandma.", "zh": "妈妈上的那所学校比奶奶年纪还大。", "g": 3, "cz": [["妈妈上的那所学校", 1], ["比奶奶年纪还大", 9]]}
+  ]
+ },
+ {
+  "word": "sea",
+  "lv": 4,
+  "sents": [
+   {"t": "The sea is big and blue.", "zh": "大海是又大又蓝的。", "g": 1, "cz": [["大海", 1], ["是", 2], ["又大又蓝的", 3]]},
+   {"t": "The sea keeps secrets older than any country.", "zh": "大海守着比任何国家都古老的秘密。", "g": 2, "cz": [["大海", 1], ["守着", 2], ["比任何国家都古老的秘密", 3]]},
+   {"t": "All rivers run into the sea, yet the sea never fills.", "zh": "百川入海，海却永不满溢。", "g": 3, "cz": [["百川", 1], ["入海", 5], ["海却永不满溢", 8]]}
+  ]
+ },
+ {
+  "word": "season",
+  "lv": 4,
+  "sents": [
+   {"t": "Which season do you like best?", "zh": "你最喜欢哪个季节？", "g": 1, "cz": [["你最喜欢", 4], ["哪个季节", 1]]},
+   {"t": "Leaves turn gold in autumn, my favorite season.", "zh": "叶子在秋天变金黄，那是我最爱的季节。", "g": 2, "cz": [["叶子", 0], ["在秋天", 4], ["变金黄", 2], ["那是我最爱的季节", 7]]},
+   {"t": "When one season ends and another begins, birds fly to warmer places.", "zh": "一个季节结束，另一个季节开始时，鸟儿飞去温暖的地方。", "g": 3, "cz": [["一个季节结束", 2], ["另一个季节开始时", 5], ["鸟儿", 7], ["飞去温暖的地方", 8]]}
+  ]
+ },
+ {
+  "word": "secret",
+  "lv": 4,
+  "sents": [
+   {"t": "Best friends keep each other's secrets.", "zh": "好朋友互相保守秘密。", "g": 1, "cz": [["好朋友", 1], ["互相保守秘密", 5]]},
+   {"t": "She whispered the secret into my ear.", "zh": "她把秘密悄悄说进我耳朵。", "g": 2, "cz": [["她", 0], ["把秘密", 3], ["悄悄说进我耳朵", 4]]},
+   {"t": "The secret she told me stayed between us for years.", "zh": "她告诉我的秘密，我们守了好多年。", "g": 3, "cz": [["她告诉我的秘密", 1], ["我们", 4], ["守了好多年", 5]]}
+  ]
+ },
+ {
+  "word": "sleep",
+  "lv": 4,
+  "sents": [
+   {"t": "Please go to sleep now.", "zh": "现在去睡觉吧。", "g": 1, "cz": [["现在", 4], ["去", 1], ["睡觉", 3]]},
+   {"t": "Scientists say the brain cleans itself while we sleep.", "zh": "科学家说大脑在我们睡觉时自我清洁。", "g": 2, "cz": [["科学家说", 0], ["大脑", 3], ["在我们睡觉时", 8], ["自我清洁", 4]]},
+   {"t": "When we sleep well, our bodies grow and our brains remember new things.", "zh": "我们睡得好时，身体在长大，大脑记住新东西。", "g": 3, "cz": [["我们", 1], ["睡得好", 2], ["身体在长大", 5], ["大脑记住新东西", 9]]}
+  ]
+ },
+ {
+  "word": "slow",
+  "lv": 4,
+  "sents": [
+   {"t": "The turtle is slow.", "zh": "乌龟很慢。", "g": 1, "cz": [["乌龟", 1], ["很", 2], ["慢", 3]]},
+   {"t": "Traffic moves even slower when it rains.", "zh": "下雨时车流更慢。", "g": 2, "cz": [["下雨时", 6], ["车流", 0], ["更慢", 3]]},
+   {"t": "Slow and steady wins the race, the old story goes.", "zh": "老故事说，慢而稳的人赢得比赛。", "g": 3, "cz": [["老故事说", 7], ["慢而稳的", 0], ["人赢得比赛", 3]]}
+  ]
+ },
+ {
+  "word": "smile",
+  "lv": 4,
+  "sents": [
+   {"t": "Your smile brightens the whole room.", "zh": "你的微笑照亮整个房间。", "g": 1, "cz": [["你的微笑", 1], ["照亮", 2], ["整个房间", 3]]},
+   {"t": "Smile at others and they smile back.", "zh": "你对别人微笑，别人也会回以微笑。", "g": 2, "cz": [["你对别人微笑", 0], ["别人也会", 5], ["回以微笑", 6]]},
+   {"t": "When you smile at a friend who is sad, the sadness becomes smaller.", "zh": "你对难过的朋友微笑时，难过就变小了。", "g": 3, "cz": [["你", 1], ["对难过的朋友", 5], ["微笑时", 2], ["难过就变小了", 10]]}
+  ]
+ },
+ {
+  "word": "society",
+  "lv": 4,
+  "sents": [
+   {"t": "Kindness holds society together.", "zh": "善良把社会连在一起。", "g": 1, "cz": [["善良", 0], ["把社会连在一起", 2]]},
+   {"t": "Everyone in society has a role to play.", "zh": "社会里每个人都有自己的角色。", "g": 2, "cz": [["社会里", 2], ["每个人都有", 0], ["自己的角色", 5]]},
+   {"t": "A society grows stronger when people help each other without being asked.", "zh": "当大家主动互相帮助时，社会就变得更强大。", "g": 3, "cz": [["当大家主动互相帮助时", 5], ["社会", 1], ["就变得更强大", 3]]}
+  ]
+ },
+ {
+  "word": "spring",
+  "lv": 4,
+  "sents": [
+   {"t": "Flowers open everywhere in spring.", "zh": "春天到处开花。", "g": 1, "cz": [["春天", 4], ["到处开花", 0]]},
+   {"t": "We fly kites on warm spring days.", "zh": "我们在温暖的春日放风筝。", "g": 2, "cz": [["我们", 0], ["在温暖的春日", 5], ["放风筝", 2]]},
+   {"t": "When spring arrives after the long winter, the whole world seems to wake up.", "zh": "漫长的冬天过后，春天到来时，整个世界好像都醒来了。", "g": 3, "cz": [["漫长的冬天过后", 6], ["春天", 1], ["到来时", 2], ["整个世界", 9], ["好像都醒来了", 10]]}
+  ]
+ },
+ {
+  "word": "star",
+  "lv": 4,
+  "sents": [
+   {"t": "I see a star.", "zh": "我看见一颗星星。", "g": 1, "cz": [["我", 0], ["看见", 1], ["一颗星星", 3]]},
+   {"t": "Stars cannot shine without darkness around them.", "zh": "没有四周的黑，星星无从闪亮。", "g": 2, "cz": [["没有四周的黑", 4], ["星星", 0], ["无从闪亮", 2]]},
+   {"t": "A star that fell long ago still lights the sky tonight.", "zh": "很久以前坠落的星，今晚仍在发光。", "g": 3, "cz": [["很久以前坠落的星", 1], ["今晚仍在发光", 10]]}
+  ]
+ },
+ {
+  "word": "succeed",
+  "lv": 4,
+  "sents": [
+   {"t": "Work hard and you will succeed.", "zh": "努力工作你就会成功。", "g": 1, "cz": [["努力工作", 0], ["你就会成功", 5]]},
+   {"t": "To succeed early, learn from those who failed.", "zh": "想早点成功，向失败的人学习。", "g": 2, "cz": [["想早点成功", 1], ["向失败的人", 6], ["学习", 3]]},
+   {"t": "If you want to succeed, keep practicing even when nothing seems to work.", "zh": "如果你想成功，就算看起来毫无进展，也要坚持练习。", "g": 3, "cz": [["如果你想成功", 4], ["就算看起来毫无进展", 9], ["也要坚持练习", 6]]}
+  ]
+ },
+ {
+  "word": "teacher",
+  "lv": 4,
+  "sents": [
+   {"t": "My teacher is kind.", "zh": "我的老师很亲切。", "g": 1, "cz": [["我", 0], ["老师", 1], ["很亲切", 3]]},
+   {"t": "A good teacher makes hard things look easy.", "zh": "好老师让难事变简单。", "g": 2, "cz": [["好老师", 2], ["让难事变简单", 3]]},
+   {"t": "The best teachers teach from the heart, not from the book.", "zh": "最好的老师用心教，而不是照本宣科。", "g": 3, "cz": [["最好的老师", 2], ["用心教", 6], ["而不是照本宣科", 7]]}
+  ]
+ },
+ {
+  "word": "train",
+  "lv": 4,
+  "sents": [
+   {"t": "Trains are long and fast.", "zh": "火车又长又快。", "g": 1, "cz": [["火车", 0], ["又长", 2], ["又快", 4]]},
+   {"t": "Missing one train taught him to always leave early.", "zh": "误了一趟火车教会他永远早出门。", "g": 2, "cz": [["误了一趟火车", 2], ["教会他", 3], ["永远早出门", 7]]},
+   {"t": "The train was so crowded that we stood all the way to grandma's town.", "zh": "火车太挤了，我们一路站到奶奶住的小镇。", "g": 3, "cz": [["火车", 1], ["太挤了", 4], ["我们", 6], ["一路站到奶奶住的小镇", 7]]}
+  ]
+ },
+ {
+  "word": "travel",
+  "lv": 4,
+  "sents": [
+   {"t": "Trains make travel easy and fun.", "zh": "火车让旅行又轻松又好玩。", "g": 1, "cz": [["火车", 0], ["让旅行", 2], ["又轻松又好玩", 3]]},
+   {"t": "Where did you travel with your family last year?", "zh": "你去年和家人去哪儿旅行了？", "g": 2, "cz": [["你", 2], ["去年", 7], ["和家人", 6], ["去哪儿旅行了", 3]]},
+   {"t": "Traveling to a new city teaches you things no book can teach.", "zh": "去新城市旅行能教你书本教不了的东西。", "g": 3, "cz": [["旅行", 0], ["教你", 5], ["书本教不了的东西", 7]]}
+  ]
+ },
+ {
+  "word": "treasure",
+  "lv": 4,
+  "sents": [
+   {"t": "Grandma's stories are our family treasure.", "zh": "奶奶的故事是我们家的珍宝。", "g": 1, "cz": [["奶奶的故事", 0], ["是我们家的珍宝", 5]]},
+   {"t": "Time is the treasure nobody can buy.", "zh": "时间是没人买得到的珍宝。", "g": 2, "cz": [["时间", 0], ["是", 1], ["没人买得到的珍宝", 3]]},
+   {"t": "The chest in the attic held a treasure map from fifty years ago.", "zh": "阁楼的箱子里藏着一张五十年前的藏宝图。", "g": 3, "cz": [["阁楼的箱子里", 2], ["藏着", 5], ["五十年前", 10], ["藏宝图", 7]]}
+  ]
+ },
+ {
+  "word": "trust",
+  "lv": 4,
+  "sents": [
+   {"t": "Trust takes years to build.", "zh": "信任要花很多年建立。", "g": 1, "cz": [["信任", 0], ["要花很多年", 1], ["建立", 4]]},
+   {"t": "Trust breaks easily, but it repairs slowly over time.", "zh": "信任容易破碎，但会随时间慢慢修复。", "g": 2, "cz": [["信任", 0], ["容易破碎", 1], ["随时间", 8], ["慢慢修复", 5]]},
+   {"t": "Once a friend's trust is broken, winning it back takes a very long time.", "zh": "朋友的信任一旦打破，重新赢回要花很长很长时间。", "g": 3, "cz": [["朋友的信任", 3], ["一旦打破", 5], ["重新赢回", 6], ["要花很长很长时间", 9]]}
+  ]
+ },
+ {
+  "word": "visit",
+  "lv": 4,
+  "sents": [
+   {"t": "We visit the museum every month.", "zh": "我们每个月参观博物馆。", "g": 1, "cz": [["我们", 0], ["每个月", 4], ["参观博物馆", 1]]},
+   {"t": "Come and visit us during the summer holiday.", "zh": "暑假来我们家玩呀！", "g": 2, "cz": [["暑假", 6], ["来我们家", 2], ["玩呀", 3]]},
+   {"t": "When grandma visits our city, she always brings food from her little village.", "zh": "奶奶来我们城市做客时，总带她小村庄的点心。", "g": 3, "cz": [["奶奶", 1], ["来我们城市", 2], ["总带", 7], ["点心", 8]]}
+  ]
+ },
+ {
+  "word": "weather",
+  "lv": 4,
+  "sents": [
+   {"t": "How is the weather today?", "zh": "今天天气怎么样？", "g": 1, "cz": [["今天天气", 3], ["怎么样", 0]]},
+   {"t": "The weather turns cold in late autumn.", "zh": "深秋天气转冷。", "g": 2, "cz": [["深秋", 6], ["天气", 1], ["转冷", 2]]},
+   {"t": "The weather changed so quickly that we ran home before the rain started.", "zh": "天气变得太快，我们在下雨前跑回了家。", "g": 3, "cz": [["天气", 1], ["变得太快", 2], ["我们", 6], ["在下雨前", 9], ["跑回了家", 7]]}
+  ]
+ },
+ {
+  "word": "weekend",
+  "lv": 4,
+  "sents": [
+   {"t": "Weekends are for rest and play.", "zh": "周末用来休息和玩耍。", "g": 1, "cz": [["周末", 0], ["用来", 1], ["休息和玩耍", 3]]},
+   {"t": "We go to the park on weekends.", "zh": "我们周末去公园。", "g": 2, "cz": [["我们", 0], ["周末", 6], ["去公园", 4]]},
+   {"t": "Every weekend, dad tells us stories about the places he explored as a kid.", "zh": "每个周末，爸爸都给我们讲他小时候探险去过的地方。", "g": 3, "cz": [["每个周末", 1], ["爸爸", 2], ["都给我们讲", 3], ["他小时候", 11], ["探险去过的地方", 10]]}
+  ]
+ },
+ {
+  "word": "wish",
+  "lv": 4,
+  "sents": [
+   {"t": "My wish is a puppy.", "zh": "我的愿望是有一只小狗。", "g": 1, "cz": [["我的愿望", 1], ["小狗", 4]]},
+   {"t": "Close your eyes and make a wish.", "zh": "闭上眼睛许个愿。", "g": 2, "cz": [["闭上眼睛", 2], ["许个愿", 6]]},
+   {"t": "Before blowing the candles, she made a wish that grandma would soon get better.", "zh": "吹蜡烛前，她许愿奶奶能快点好起来。", "g": 3, "cz": [["吹蜡烛前", 3], ["她", 4], ["许愿", 7], ["奶奶", 9], ["能快点好起来", 12]]}
+  ]
+ },
+ {
+  "word": "write",
+  "lv": 4,
+  "sents": [
+   {"t": "Writing is thinking made visible.", "zh": "写作是看得见的思考。", "g": 1, "cz": [["写作", 0], ["是看得见的思考", 4]]},
+   {"t": "Those who write stories never truly grow old.", "zh": "写故事的人不会真正变老。", "g": 2, "cz": [["写故事的人", 2], ["不会真正", 4], ["变老", 6]]},
+   {"t": "When I write about my day, I notice small things I almost forgot.", "zh": "当我写下这一天的事，就会注意到差点忘记的小事。", "g": 3, "cz": [["写下这一天的事", 2], ["就会注意到", 7], ["差点忘记的小事", 9]]}
+  ]
+ },
+ {
+  "word": "adventure",
+  "lv": 5,
+  "sents": [
+   {"t": "Books are full of adventure.", "zh": "书里全是冒险。", "g": 1, "cz": [["书里", 0], ["全是", 1], ["冒险", 4]]},
+   {"t": "Real adventure begins where the map ends.", "zh": "真正的冒险从地图尽头开始。", "g": 2, "cz": [["真正的冒险", 1], ["从地图尽头开始", 5]]},
+   {"t": "Our greatest adventure began the day we found the hidden path behind the waterfall.", "zh": "我们最棒的冒险，始于发现瀑布后那条隐秘小路的那天。", "g": 3, "cz": [["我们最棒的冒险", 2], ["始于", 3], ["发现", 6], ["瀑布后", 12], ["的那天", 5]]}
+  ]
+ },
+ {
+  "word": "balance",
+  "lv": 5,
+  "sents": [
+   {"t": "The bird keeps its balance.", "zh": "小鸟保持平衡。", "g": 1, "cz": [["小鸟", 1], ["保持", 2], ["平衡", 4]]},
+   {"t": "Balance study with play, and both get better.", "zh": "学习和玩耍平衡，两样都更好。", "g": 2, "cz": [["学习和玩耍", 0], ["平衡", 2], ["两样都更好", 4]]},
+   {"t": "Life is a balance of holding on and letting go.", "zh": "生活是抓住与放开的平衡。", "g": 3, "cz": [["生活", 0], ["是", 1], ["抓住与放开的平衡", 3]]}
+  ]
+ },
+ {
+  "word": "challenge",
+  "lv": 5,
+  "sents": [
+   {"t": "Hard challenges reveal our hidden strength.", "zh": "难的挑战显出我们藏着的力量。", "g": 1, "cz": [["难的挑战", 1], ["显出", 2], ["我们藏着的力量", 4]]},
+   {"t": "See every challenge as a game level.", "zh": "把每个挑战当成游戏关卡。", "g": 2, "cz": [["把每个挑战", 2], ["当成", 3], ["游戏关卡", 5]]},
+   {"t": "The hardest challenge at camp was the tall wall everyone said was impossible.", "zh": "营地里最难的挑战，是那堵大家都说爬不上去的高墙。", "g": 3, "cz": [["营地里", 4], ["最难的挑战", 2], ["大家都说", 9], ["高墙", 8]]}
+  ]
+ },
+ {
+  "word": "curious",
+  "lv": 5,
+  "sents": [
+   {"t": "Curious kids ask a thousand whys.", "zh": "好奇的孩子问一千个为什么。", "g": 1, "cz": [["好奇的孩子", 0], ["问一千个为什么", 2]]},
+   {"t": "Stay curious, and the world stays interesting.", "zh": "保持好奇，世界就有趣。", "g": 2, "cz": [["保持好奇", 1], ["世界就有趣", 4]]},
+   {"t": "The curious fox followed the sound into the forest until it found a cave.", "zh": "好奇的狐狸跟着声音走进森林，直到发现一个山洞。", "g": 3, "cz": [["好奇的狐狸", 1], ["跟着声音", 6], ["走进森林", 7], ["直到", 10], ["发现", 12], ["一个山洞", 13]]}
+  ]
+ }
+]

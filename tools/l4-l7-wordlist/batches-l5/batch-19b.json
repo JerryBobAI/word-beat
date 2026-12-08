@@ -1,0 +1,2337 @@
+[
+ {
+  "word": "mankind",
+  "zh": "人类",
+  "syllables": [
+   "man",
+   "kind"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Mankind lives on the earth.",
+    "zh": "人类生活在地球上。",
+    "g": 1,
+    "cz": [
+     [
+      "人类",
+      0
+     ],
+     [
+      "生活",
+      1
+     ],
+     [
+      "在",
+      2
+     ],
+     [
+      "地球",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mankind has made many wonderful things.",
+    "zh": "人类已经创造了许多美好的东西。",
+    "g": 2,
+    "cz": [
+     [
+      "人类",
+      0
+     ],
+     [
+      "已经",
+      1
+     ],
+     [
+      "创造了",
+      2
+     ],
+     [
+      "许多",
+      3
+     ],
+     [
+      "美好的东西",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "For thousands of years, mankind has worked hard to make life better.",
+    "zh": "几千年来，人类一直努力让生活变得更好。",
+    "g": 3,
+    "cz": [
+     [
+      "几千年来",
+      1
+     ],
+     [
+      "人类",
+      4
+     ],
+     [
+      "一直努力",
+      5
+     ],
+     [
+      "让生活变得更好",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "maple",
+  "zh": "枫树",
+  "syllables": [
+   "ma",
+   "ple"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The maple leaf is red.",
+    "zh": "枫叶是红色的。",
+    "g": 1,
+    "cz": [
+     [
+      "枫",
+      1
+     ],
+     [
+      "叶",
+      2
+     ],
+     [
+      "是红色的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We see tall maple trees in the park.",
+    "zh": "我们在公园里看到高高的枫树。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "在公园里",
+      5
+     ],
+     [
+      "看到",
+      1
+     ],
+     [
+      "高高的",
+      2
+     ],
+     [
+      "枫树",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In autumn, the leaves of the maple turn bright red and gold.",
+    "zh": "秋天，枫树的叶子变成鲜红和金黄色。",
+    "g": 3,
+    "cz": [
+     [
+      "秋天",
+      1
+     ],
+     [
+      "枫树",
+      6
+     ],
+     [
+      "的叶子",
+      3
+     ],
+     [
+      "变成",
+      7
+     ],
+     [
+      "鲜红和金黄色",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "marathon",
+  "zh": "马拉松",
+  "syllables": [
+   "mar",
+   "a",
+   "thon"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad runs in a marathon.",
+    "zh": "爸爸参加马拉松比赛。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "参加",
+      1
+     ],
+     [
+      "马拉松",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The marathon race is forty-two kilometres long.",
+    "zh": "马拉松赛程有四十二公里长。",
+    "g": 2,
+    "cz": [
+     [
+      "马拉松",
+      1
+     ],
+     [
+      "赛程",
+      2
+     ],
+     [
+      "有",
+      3
+     ],
+     [
+      "四十二公里",
+      4
+     ],
+     [
+      "长",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Last Sunday, my uncle finished his first marathon after two years of training.",
+    "zh": "上个星期天，叔叔经过两年训练后跑完了他的第一个马拉松。",
+    "g": 3,
+    "cz": [
+     [
+      "上个星期天",
+      1
+     ],
+     [
+      "叔叔",
+      3
+     ],
+     [
+      "经过两年训练",
+      6
+     ],
+     [
+      "跑完了",
+      11
+     ],
+     [
+      "他的第一个马拉松",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "marble",
+  "zh": "大理石",
+  "syllables": [
+   "mar",
+   "ble"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This table is made of marble.",
+    "zh": "这张桌子是大理石做的。",
+    "g": 1,
+    "cz": [
+     [
+      "这张桌子",
+      1
+     ],
+     [
+      "大理石",
+      5
+     ],
+     [
+      "做的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The floor of the hall is shiny white marble.",
+    "zh": "大厅的地面是光亮的大理石。",
+    "g": 2,
+    "cz": [
+     [
+      "大厅",
+      3
+     ],
+     [
+      "的地面",
+      1
+     ],
+     [
+      "是",
+      5
+     ],
+     [
+      "光亮的",
+      6
+     ],
+     [
+      "大理石",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The old museum has tall stone columns and a wide floor of grey marble.",
+    "zh": "那座古老的博物馆有高高的石柱和宽阔的灰色大理石地面。",
+    "g": 3,
+    "cz": [
+     [
+      "那座古老的博物馆",
+      2
+     ],
+     [
+      "高高的石柱",
+      4
+     ],
+     [
+      "宽阔的",
+      9
+     ],
+     [
+      "灰色大理石",
+      13
+     ],
+     [
+      "地面",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "married",
+  "zh": "已婚的",
+  "syllables": [
+   "mar",
+   "ried"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My aunt got married in May.",
+    "zh": "我姑妈五月结婚了。",
+    "g": 1,
+    "cz": [
+     [
+      "我姑妈",
+      1
+     ],
+     [
+      "五月",
+      4
+     ],
+     [
+      "结婚了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The married couple lives near the sea.",
+    "zh": "这对已婚夫妇住在海边。",
+    "g": 2,
+    "cz": [
+     [
+      "这对",
+      0
+     ],
+     [
+      "已婚夫妇",
+      1
+     ],
+     [
+      "住在",
+      3
+     ],
+     [
+      "海边",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandma and Grandpa have been married for forty years and walk together every evening.",
+    "zh": "爷爷奶奶结婚四十年了，每天傍晚还一起散步。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷奶奶",
+      0
+     ],
+     [
+      "结婚",
+      5
+     ],
+     [
+      "四十年",
+      7
+     ],
+     [
+      "每天傍晚",
+      12
+     ],
+     [
+      "一起散步",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mask",
+  "zh": "口罩",
+  "syllables": [
+   "mask"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Wear your mask at school.",
+    "zh": "在学校要戴口罩。",
+    "g": 1,
+    "cz": [
+     [
+      "在学校",
+      3
+     ],
+     [
+      "要戴",
+      0
+     ],
+     [
+      "口罩",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The doctor wears a blue mask at work.",
+    "zh": "医生上班时戴着蓝色口罩。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "上班时",
+      6
+     ],
+     [
+      "戴着",
+      2
+     ],
+     [
+      "蓝色",
+      4
+     ],
+     [
+      "口罩",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My sick sister wore a mask so her little brother would not get sick.",
+    "zh": "生病的姐姐戴上口罩，这样小弟弟就不会被传染了。",
+    "g": 3,
+    "cz": [
+     [
+      "生病的姐姐",
+      2
+     ],
+     [
+      "戴上",
+      3
+     ],
+     [
+      "口罩",
+      5
+     ],
+     [
+      "小弟弟",
+      9
+     ],
+     [
+      "不会被传染",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mass",
+  "zh": "团，块",
+  "syllables": [
+   "mass"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "There is a mass of cloud.",
+    "zh": "有一大团云。",
+    "g": 1,
+    "cz": [
+     [
+      "有",
+      1
+     ],
+     [
+      "一大团",
+      3
+     ],
+     [
+      "云",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A dark mass of birds flew over the lake.",
+    "zh": "一大群黑色的鸟飞过湖面。",
+    "g": 2,
+    "cz": [
+     [
+      "一大群",
+      2
+     ],
+     [
+      "黑色的鸟",
+      4
+     ],
+     [
+      "飞过",
+      5
+     ],
+     [
+      "湖面",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "From the top of the hill, we saw a mass of trees far away.",
+    "zh": "从山顶上，我们看到远处有一大片树林。",
+    "g": 3,
+    "cz": [
+     [
+      "从山顶上",
+      4
+     ],
+     [
+      "我们看到",
+      6
+     ],
+     [
+      "远处",
+      11
+     ],
+     [
+      "一大片树林",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mat",
+  "zh": "垫子",
+  "syllables": [
+   "mat"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Wipe your feet on the mat.",
+    "zh": "在垫子上擦擦脚。",
+    "g": 1,
+    "cz": [
+     [
+      "在",
+      3
+     ],
+     [
+      "垫子",
+      5
+     ],
+     [
+      "上",
+      3
+     ],
+     [
+      "擦擦脚",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "A cat is sleeping on the soft mat.",
+    "zh": "一只猫正睡在软垫子上。",
+    "g": 2,
+    "cz": [
+     [
+      "一只猫",
+      0
+     ],
+     [
+      "正睡在",
+      3
+     ],
+     [
+      "软",
+      6
+     ],
+     [
+      "垫子",
+      7
+     ],
+     [
+      "上",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every morning, Grandpa does exercise on a thin mat in the garden before breakfast.",
+    "zh": "每天早晨，爷爷早饭前在花园的薄垫子上做操。",
+    "g": 3,
+    "cz": [
+     [
+      "每天早晨",
+      1
+     ],
+     [
+      "爷爷",
+      2
+     ],
+     [
+      "早饭前",
+      12
+     ],
+     [
+      "在花园",
+      9
+     ],
+     [
+      "薄",
+      7
+     ],
+     [
+      "垫子",
+      8
+     ],
+     [
+      "上",
+      5
+     ],
+     [
+      "做操",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mature",
+  "zh": "成熟的",
+  "syllables": [
+   "ma",
+   "ture"
+  ],
+  "tones": [
+   5,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This tree is old and mature.",
+    "zh": "这棵树又老又成熟。",
+    "g": 1,
+    "cz": [
+     [
+      "这棵树",
+      0
+     ],
+     [
+      "又老",
+      3
+     ],
+     [
+      "又",
+      4
+     ],
+     [
+      "成熟",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A mature elephant can carry heavy logs.",
+    "zh": "一头成年大象能搬运重木头。",
+    "g": 2,
+    "cz": [
+     [
+      "一头",
+      0
+     ],
+     [
+      "成年",
+      1
+     ],
+     [
+      "大象",
+      2
+     ],
+     [
+      "能搬运",
+      3
+     ],
+     [
+      "重木头",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "When the fruit is mature, it changes colour and becomes sweet enough to eat.",
+    "zh": "果实成熟时，会变色并且变得足够甜，可以吃了。",
+    "g": 3,
+    "cz": [
+     [
+      "果实",
+      1
+     ],
+     [
+      "成熟时",
+      4
+     ],
+     [
+      "会变色",
+      5
+     ],
+     [
+      "并且",
+      8
+     ],
+     [
+      "变得足够甜",
+      9
+     ],
+     [
+      "可以吃了",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "maximum",
+  "zh": "最大值",
+  "syllables": [
+   "max",
+   "i",
+   "mum"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Ten is the maximum here.",
+    "zh": "这里最多是十。",
+    "g": 1,
+    "cz": [
+     [
+      "这里",
+      3
+     ],
+     [
+      "最多是",
+      0
+     ],
+     [
+      "十",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The maximum number of players is eleven.",
+    "zh": "队员人数最多是十一人。",
+    "g": 2,
+    "cz": [
+     [
+      "队员人数",
+      4
+     ],
+     [
+      "最多",
+      1
+     ],
+     [
+      "是",
+      5
+     ],
+     [
+      "十一人",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The lift can hold twelve people, so that is the maximum for one trip.",
+    "zh": "电梯能载十二人，所以这是一次的最大量。",
+    "g": 3,
+    "cz": [
+     [
+      "电梯",
+      1
+     ],
+     [
+      "能载",
+      2
+     ],
+     [
+      "十二人",
+      3
+     ],
+     [
+      "所以",
+      6
+     ],
+     [
+      "一次的",
+      11
+     ],
+     [
+      "最大量",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "means",
+  "zh": "方式",
+  "syllables": [
+   "means"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Bikes are a means of travel.",
+    "zh": "自行车是一种出行方式。",
+    "g": 1,
+    "cz": [
+     [
+      "自行车",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "一种",
+      2
+     ],
+     [
+      "出行方式",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Email is a fast means of keeping in touch.",
+    "zh": "电子邮件是保持联系的一种快捷方式。",
+    "g": 2,
+    "cz": [
+     [
+      "电子邮件",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "保持联系",
+      6
+     ],
+     [
+      "的一种",
+      2
+     ],
+     [
+      "快捷",
+      3
+     ],
+     [
+      "方式",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "For children in the mountains, walking is their only means of getting to school.",
+    "zh": "对山里的孩子来说，走路是他们上学的唯一方式。",
+    "g": 3,
+    "cz": [
+     [
+      "对山里的孩子来说",
+      1
+     ],
+     [
+      "走路",
+      5
+     ],
+     [
+      "是",
+      6
+     ],
+     [
+      "他们",
+      7
+     ],
+     [
+      "上学的",
+      12
+     ],
+     [
+      "唯一",
+      8
+     ],
+     [
+      "方式",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "meanwhile",
+  "zh": "与此同时",
+  "syllables": [
+   "mean",
+   "while"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Dad cooked; meanwhile, I washed rice.",
+    "zh": "爸爸做饭，同时我洗米。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸做饭",
+      0
+     ],
+     [
+      "同时",
+      1
+     ],
+     [
+      "我",
+      2
+     ],
+     [
+      "洗米",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The children played outside; meanwhile, Mum made dinner.",
+    "zh": "孩子们在外面玩，同时妈妈做晚饭。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "在外面玩",
+      2
+     ],
+     [
+      "同时",
+      4
+     ],
+     [
+      "妈妈",
+      5
+     ],
+     [
+      "做晚饭",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "My brother was doing homework upstairs; meanwhile, our parents were cleaning the kitchen downstairs.",
+    "zh": "哥哥在楼上写作业，与此同时，爸妈在楼下打扫厨房。",
+    "g": 3,
+    "cz": [
+     [
+      "哥哥",
+      1
+     ],
+     [
+      "在楼上写作业",
+      4
+     ],
+     [
+      "与此同时",
+      6
+     ],
+     [
+      "爸妈",
+      8
+     ],
+     [
+      "在楼下打扫厨房",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "medal",
+  "zh": "奖牌",
+  "syllables": [
+   "med",
+   "al"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She won a gold medal.",
+    "zh": "她赢得了一枚金牌。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "赢得了",
+      1
+     ],
+     [
+      "一枚",
+      2
+     ],
+     [
+      "金牌",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young swimmer got a silver medal last week.",
+    "zh": "这位年轻的游泳运动员上星期获得了一枚银牌。",
+    "g": 2,
+    "cz": [
+     [
+      "这位年轻的游泳运动员",
+      2
+     ],
+     [
+      "上星期",
+      7
+     ],
+     [
+      "获得了",
+      3
+     ],
+     [
+      "一枚",
+      4
+     ],
+     [
+      "银牌",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "After years of training, the runner finally won a medal at big national games.",
+    "zh": "经过多年训练，这名赛跑选手终于在全国大赛上赢得了一枚奖牌。",
+    "g": 3,
+    "cz": [
+     [
+      "经过多年训练",
+      1
+     ],
+     [
+      "这名赛跑选手",
+      4
+     ],
+     [
+      "终于",
+      6
+     ],
+     [
+      "赢得了",
+      7
+     ],
+     [
+      "一枚奖牌",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "media",
+  "zh": "媒体",
+  "syllables": [
+   "me",
+   "di",
+   "a"
+  ],
+  "tones": [
+   1,
+   5,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The news media told the story.",
+    "zh": "新闻媒体讲了这个故事。",
+    "g": 1,
+    "cz": [
+     [
+      "新闻",
+      1
+     ],
+     [
+      "媒体",
+      2
+     ],
+     [
+      "讲了",
+      3
+     ],
+     [
+      "这个故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Reporters from the media came to our school.",
+    "zh": "来自媒体的记者到了我们学校。",
+    "g": 2,
+    "cz": [
+     [
+      "来自",
+      1
+     ],
+     [
+      "媒体",
+      3
+     ],
+     [
+      "的记者",
+      0
+     ],
+     [
+      "到了我们学校",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The media can share news with millions of people in just a few minutes.",
+    "zh": "媒体能在几分钟内把新闻分享给数百万人。",
+    "g": 3,
+    "cz": [
+     [
+      "媒体",
+      1
+     ],
+     [
+      "能在",
+      2
+     ],
+     [
+      "几分钟内",
+      9
+     ],
+     [
+      "把新闻",
+      4
+     ],
+     [
+      "分享给",
+      3
+     ],
+     [
+      "数百万人",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "melon",
+  "zh": "瓜",
+  "syllables": [
+   "mel",
+   "on"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This melon is big and sweet.",
+    "zh": "这个瓜又大又甜。",
+    "g": 1,
+    "cz": [
+     [
+      "这个瓜",
+      1
+     ],
+     [
+      "又大",
+      3
+     ],
+     [
+      "又甜",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma grows melons on her farm every summer.",
+    "zh": "奶奶每年夏天在农场种瓜。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "每年夏天",
+      6
+     ],
+     [
+      "在农场",
+      4
+     ],
+     [
+      "种",
+      1
+     ],
+     [
+      "瓜",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "On hot days, a cold slice of melon tastes better than most fruit.",
+    "zh": "热天里，一块冰凉的瓜比大多数水果都好吃。",
+    "g": 3,
+    "cz": [
+     [
+      "热天里",
+      1
+     ],
+     [
+      "一块",
+      3
+     ],
+     [
+      "冰凉的瓜",
+      7
+     ],
+     [
+      "比大多数水果",
+      10
+     ],
+     [
+      "都好吃",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "memorial",
+  "zh": "纪念碑",
+  "syllables": [
+   "me",
+   "mo",
+   "ri",
+   "al"
+  ],
+  "tones": [
+   5,
+   1,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We visited the war memorial today.",
+    "zh": "我们今天参观了战争纪念碑。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "今天",
+      5
+     ],
+     [
+      "参观了",
+      1
+     ],
+     [
+      "战争",
+      3
+     ],
+     [
+      "纪念碑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A stone memorial stands in the square.",
+    "zh": "广场中央立着一座石纪念碑。",
+    "g": 2,
+    "cz": [
+     [
+      "广场中央",
+      5
+     ],
+     [
+      "立着",
+      3
+     ],
+     [
+      "一座",
+      2
+     ],
+     [
+      "石纪念碑",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "People put flowers at the memorial every year to remember the brave soldiers.",
+    "zh": "人们每年在纪念碑前献花，缅怀勇敢的战士。",
+    "g": 3,
+    "cz": [
+     [
+      "人们",
+      0
+     ],
+     [
+      "每年",
+      6
+     ],
+     [
+      "在纪念碑前",
+      5
+     ],
+     [
+      "献花",
+      1
+     ],
+     [
+      "缅怀",
+      8
+     ],
+     [
+      "勇敢的战士",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "memorize",
+  "zh": "背诵",
+  "syllables": [
+   "mem",
+   "o",
+   "rize"
+  ],
+  "tones": [
+   5,
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I can memorize this poem.",
+    "zh": "我能背诵这首诗。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "能背诵",
+      2
+     ],
+     [
+      "这首诗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We must memorize twenty new words tonight.",
+    "zh": "今晚我们必须背诵二十个新单词。",
+    "g": 2,
+    "cz": [
+     [
+      "今晚",
+      6
+     ],
+     [
+      "我们必须",
+      0
+     ],
+     [
+      "背诵",
+      2
+     ],
+     [
+      "二十个新单词",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My teacher says it is easier to memorize a song than a long list.",
+    "zh": "老师说记住一首歌比记住一张长长的单子更容易。",
+    "g": 3,
+    "cz": [
+     [
+      "老师说",
+      1
+     ],
+     [
+      "记住",
+      7
+     ],
+     [
+      "一首歌",
+      9
+     ],
+     [
+      "比记住",
+      6
+     ],
+     [
+      "一张长长的单子",
+      11
+     ],
+     [
+      "更容易",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mentally",
+  "zh": "精神上",
+  "syllables": [
+   "men",
+   "tal",
+   "ly"
+  ],
+  "tones": [
+   1,
+   5,
+   2
+  ],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Reading keeps you strong mentally.",
+    "zh": "阅读让你精神上强大。",
+    "g": 1,
+    "cz": [
+     [
+      "阅读",
+      0
+     ],
+     [
+      "让你",
+      1
+     ],
+     [
+      "精神上",
+      4
+     ],
+     [
+      "强大",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He is tired, both physically and mentally.",
+    "zh": "他既累坏了身体，也累坏了精神。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "既累坏了身体",
+      3
+     ],
+     [
+      "也累坏了",
+      6
+     ],
+     [
+      "精神",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Doctors say good sleep helps you stay healthy both in your body and mentally.",
+    "zh": "医生说好的睡眠让你身体和精神上都保持健康。",
+    "g": 3,
+    "cz": [
+     [
+      "医生说",
+      1
+     ],
+     [
+      "好的睡眠",
+      2
+     ],
+     [
+      "让你",
+      5
+     ],
+     [
+      "身体",
+      10
+     ],
+     [
+      "和",
+      12
+     ],
+     [
+      "精神上",
+      13
+     ],
+     [
+      "都保持健康",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "merchant",
+  "zh": "商人",
+  "syllables": [
+   "mer",
+   "chant"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The merchant sells fruit and eggs.",
+    "zh": "这个商人卖水果和鸡蛋。",
+    "g": 1,
+    "cz": [
+     [
+      "这个商人",
+      1
+     ],
+     [
+      "卖",
+      2
+     ],
+     [
+      "水果",
+      3
+     ],
+     [
+      "和鸡蛋",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A rich merchant traveled to far markets by sea.",
+    "zh": "一位富有的商人坐船去很远的市场。",
+    "g": 2,
+    "cz": [
+     [
+      "一位",
+      0
+     ],
+     [
+      "富有的",
+      1
+     ],
+     [
+      "商人",
+      2
+     ],
+     [
+      "坐船去",
+      7
+     ],
+     [
+      "很远的市场",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, a merchant carried tea and silk along the road to other countries.",
+    "zh": "很久以前，一位商人沿着大路把茶叶和丝绸运往其他国家。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "一位商人",
+      3
+     ],
+     [
+      "沿着大路",
+      8
+     ],
+     [
+      "把茶叶和丝绸",
+      5
+     ],
+     [
+      "运往",
+      11
+     ],
+     [
+      "其他国家",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "merciful",
+  "zh": "仁慈的",
+  "syllables": [
+   "mer",
+   "ci",
+   "ful"
+  ],
+  "tones": [
+   1,
+   5,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The king was kind and merciful.",
+    "zh": "国王善良又仁慈。",
+    "g": 1,
+    "cz": [
+     [
+      "国王",
+      1
+     ],
+     [
+      "善良",
+      3
+     ],
+     [
+      "又仁慈",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A merciful farmer let the little bird go free.",
+    "zh": "一位仁慈的农夫放走了小鸟。",
+    "g": 2,
+    "cz": [
+     [
+      "一位",
+      0
+     ],
+     [
+      "仁慈的",
+      1
+     ],
+     [
+      "农夫",
+      2
+     ],
+     [
+      "放走了",
+      3
+     ],
+     [
+      "小鸟",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The old woman was merciful to the lost cat and gave it warm milk.",
+    "zh": "老奶奶对迷路的猫很仁慈，给了它温热的牛奶。",
+    "g": 3,
+    "cz": [
+     [
+      "老奶奶",
+      1
+     ],
+     [
+      "对迷路的猫",
+      6
+     ],
+     [
+      "很仁慈",
+      4
+     ],
+     [
+      "给了它",
+      10
+     ],
+     [
+      "温热的牛奶",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mercy",
+  "zh": "仁慈",
+  "syllables": [
+   "mer",
+   "cy"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The giant showed the boy mercy.",
+    "zh": "巨人向男孩显示了仁慈。",
+    "g": 1,
+    "cz": [
+     [
+      "巨人",
+      1
+     ],
+     [
+      "向男孩",
+      4
+     ],
+     [
+      "显示了",
+      2
+     ],
+     [
+      "仁慈",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mum had mercy and let me watch TV.",
+    "zh": "妈妈心存仁慈，让我看了电视。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "心存",
+      1
+     ],
+     [
+      "仁慈",
+      2
+     ],
+     [
+      "让我",
+      4
+     ],
+     [
+      "看了电视",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The tiger caught the rabbit, but felt mercy and let the animal run away.",
+    "zh": "老虎抓住了兔子，但心生仁慈，放那只动物跑了。",
+    "g": 3,
+    "cz": [
+     [
+      "老虎",
+      1
+     ],
+     [
+      "抓住了",
+      2
+     ],
+     [
+      "兔子",
+      4
+     ],
+     [
+      "但心生",
+      6
+     ],
+     [
+      "仁慈",
+      7
+     ],
+     [
+      "放那只动物跑了",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "merely",
+  "zh": "仅仅",
+  "syllables": [
+   "mere",
+   "ly"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "He is merely a little boy.",
+    "zh": "他仅仅是个小男孩。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "仅仅是",
+      2
+     ],
+     [
+      "个小男孩",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This game is not merely fun; it teaches maths.",
+    "zh": "这个游戏不仅仅有趣，还教数学。",
+    "g": 2,
+    "cz": [
+     [
+      "这个游戏",
+      1
+     ],
+     [
+      "不仅仅",
+      4
+     ],
+     [
+      "有趣",
+      5
+     ],
+     [
+      "还教数学",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa walks daily not merely for exercise, but because he loves the fresh air.",
+    "zh": "爷爷每天走路不只是为了锻炼，还因为他喜欢新鲜空气。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "每天走路",
+      1
+     ],
+     [
+      "不只是",
+      4
+     ],
+     [
+      "为了锻炼",
+      6
+     ],
+     [
+      "还因为",
+      8
+     ],
+     [
+      "他喜欢新鲜空气",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "merry",
+  "zh": "欢乐的",
+  "syllables": [
+   "mer",
+   "ry"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We sang merry songs together.",
+    "zh": "我们一起唱欢乐的歌。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "一起",
+      4
+     ],
+     [
+      "唱",
+      1
+     ],
+     [
+      "欢乐",
+      2
+     ],
+     [
+      "的歌",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The children danced in a merry circle at school.",
+    "zh": "孩子们在学校跳着欢乐的圆圈舞。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "在学校",
+      7
+     ],
+     [
+      "跳着",
+      2
+     ],
+     [
+      "欢乐的",
+      5
+     ],
+     [
+      "圆圈舞",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "During spring festival, our family had a merry time eating dumplings and watching fireworks.",
+    "zh": "春节期间，我们全家吃着饺子看烟花，过得非常欢乐。",
+    "g": 3,
+    "cz": [
+     [
+      "春节期间",
+      2
+     ],
+     [
+      "我们全家",
+      3
+     ],
+     [
+      "吃着饺子",
+      10
+     ],
+     [
+      "看烟花",
+      12
+     ],
+     [
+      "过得",
+      5
+     ],
+     [
+      "非常",
+      6
+     ],
+     [
+      "欢乐",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "messy",
+  "zh": "凌乱的",
+  "syllables": [
+   "mes",
+   "sy"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My desk is always messy.",
+    "zh": "我的书桌总是很凌乱。",
+    "g": 1,
+    "cz": [
+     [
+      "我的书桌",
+      1
+     ],
+     [
+      "总是",
+      3
+     ],
+     [
+      "很凌乱",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After the art class, the room became very messy.",
+    "zh": "美术课后，教室变得非常凌乱。",
+    "g": 2,
+    "cz": [
+     [
+      "美术课后",
+      3
+     ],
+     [
+      "教室",
+      5
+     ],
+     [
+      "变得",
+      6
+     ],
+     [
+      "非常",
+      7
+     ],
+     [
+      "凌乱",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Little Timmy's hair was messy, his shoes were dirty, and his bag was open.",
+    "zh": "小蒂米的头发乱糟糟的，鞋子脏，书包也开着。",
+    "g": 3,
+    "cz": [
+     [
+      "小蒂米",
+      1
+     ],
+     [
+      "的头发",
+      2
+     ],
+     [
+      "乱糟糟的",
+      4
+     ],
+     [
+      "鞋子",
+      6
+     ],
+     [
+      "脏",
+      7
+     ],
+     [
+      "书包",
+      11
+     ],
+     [
+      "也开着",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "mexican",
+  "zh": "墨西哥的",
+  "syllables": [
+   "mex",
+   "i",
+   "can"
+  ],
+  "tones": [
+   1,
+   5,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "I love tasty Mexican food.",
+    "zh": "我喜欢好吃的墨西哥菜。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "好吃的",
+      2
+     ],
+     [
+      "墨西哥菜",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My friend Pedro is a Mexican boy.",
+    "zh": "我的朋友佩德罗是个墨西哥男孩。",
+    "g": 2,
+    "cz": [
+     [
+      "我的朋友",
+      1
+     ],
+     [
+      "佩德罗",
+      2
+     ],
+     [
+      "是",
+      3
+     ],
+     [
+      "个",
+      5
+     ],
+     [
+      "墨西哥男孩",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Last summer, we ate spicy corn cakes at a Mexican restaurant near our home.",
+    "zh": "去年夏天，我们在家附近的一家墨西哥餐厅吃了辣玉米饼。",
+    "g": 3,
+    "cz": [
+     [
+      "去年夏天",
+      1
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "在家附近的",
+      11
+     ],
+     [
+      "一家墨西哥餐厅",
+      9
+     ],
+     [
+      "吃了辣玉米饼",
+      4
+     ]
+    ]
+   }
+  ]
+ }
+]

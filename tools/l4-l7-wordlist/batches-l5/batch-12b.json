@@ -1,0 +1,1853 @@
+[
+ {
+  "word": "elegant",
+  "zh": "优雅的",
+  "syllables": [
+   "el",
+   "e",
+   "gant"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The dancer looks elegant.",
+    "zh": "这位舞者看起来很优雅。",
+    "g": 1,
+    "cz": [
+     [
+      "舞者",
+      1
+     ],
+     [
+      "优雅",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She wore an elegant red dress to the party.",
+    "zh": "她穿了一条优雅的红裙子去参加聚会。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "优雅",
+      3
+     ],
+     [
+      "红裙子",
+      4
+     ],
+     [
+      "聚会",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The old hotel had elegant chairs and soft lights in every room.",
+    "zh": "那家老饭店每个房间都有优雅的椅子和柔和的灯光。",
+    "g": 3,
+    "cz": [
+     [
+      "那家老饭店",
+      2
+     ],
+     [
+      "优雅",
+      4
+     ],
+     [
+      "椅子",
+      5
+     ],
+     [
+      "灯光",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "embarrass",
+  "zh": "使尴尬",
+  "syllables": [
+   "em",
+   "bar",
+   "rass"
+  ],
+  "tones": [
+   3,
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't embarrass your sister.",
+    "zh": "不要让你的妹妹尴尬。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "妹妹",
+      3
+     ],
+     [
+      "尴尬",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "I did not want to embarrass my friend.",
+    "zh": "我不想让我的朋友尴尬。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "朋友",
+      7
+     ],
+     [
+      "尴尬",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Tom told a funny joke, but it made the new student feel embarrassed.",
+    "zh": "汤姆讲了个笑话，可是让新同学感到很尴尬。",
+    "g": 3,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "笑话",
+      4
+     ],
+     [
+      "新同学",
+      9
+     ],
+     [
+      "尴尬",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "embassy",
+  "zh": "大使馆",
+  "syllables": [
+   "em",
+   "bas",
+   "sy"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The embassy is very big.",
+    "zh": "这座大使馆非常大。",
+    "g": 1,
+    "cz": [
+     [
+      "大使馆",
+      1
+     ],
+     [
+      "非常",
+      3
+     ],
+     [
+      "大",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We saw the Chinese embassy near the park.",
+    "zh": "我们在公园附近看到了中国大使馆。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "公园",
+      7
+     ],
+     [
+      "中国大使馆",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My uncle works in the big embassy building in the capital city.",
+    "zh": "我叔叔在首都城市的大使馆大楼里工作。",
+    "g": 3,
+    "cz": [
+     [
+      "我叔叔",
+      0
+     ],
+     [
+      "首都",
+      10
+     ],
+     [
+      "大使馆",
+      6
+     ],
+     [
+      "大楼",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "emperor",
+  "zh": "皇帝",
+  "syllables": [
+   "em",
+   "per",
+   "or"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The emperor wore gold clothes.",
+    "zh": "皇帝穿着金色的衣服。",
+    "g": 1,
+    "cz": [
+     [
+      "皇帝",
+      1
+     ],
+     [
+      "金色",
+      3
+     ],
+     [
+      "衣服",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "People bowed to the old emperor in the palace.",
+    "zh": "人们向宫殿里的老皇帝鞠躬。",
+    "g": 2,
+    "cz": [
+     [
+      "人们",
+      0
+     ],
+     [
+      "宫殿",
+      8
+     ],
+     [
+      "皇帝",
+      5
+     ],
+     [
+      "鞠躬",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, a young emperor built a beautiful garden for his people.",
+    "zh": "很久以前，一位年轻的皇帝为他的人民建了一座美丽的花园。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      0
+     ],
+     [
+      "皇帝",
+      4
+     ],
+     [
+      "人民",
+      11
+     ],
+     [
+      "花园",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "empire",
+  "zh": "帝国",
+  "syllables": [
+   "em",
+   "pire"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The Roman empire was huge.",
+    "zh": "罗马帝国非常庞大。",
+    "g": 1,
+    "cz": [
+     [
+      "罗马帝国",
+      2
+     ],
+     [
+      "庞大",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The king ruled a large empire many years ago.",
+    "zh": "很多年前，国王统治着一个大帝国。",
+    "g": 2,
+    "cz": [
+     [
+      "很多年前",
+      7
+     ],
+     [
+      "国王",
+      1
+     ],
+     [
+      "帝国",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old story tells how the empire grew bigger every single year.",
+    "zh": "这个古老的故事讲述了帝国如何一年年变大。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "帝国",
+      6
+     ],
+     [
+      "变大",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "employ",
+  "zh": "雇用",
+  "syllables": [
+   "em",
+   "ploy"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The boss will employ more workers.",
+    "zh": "老板会雇用更多工人。",
+    "g": 1,
+    "cz": [
+     [
+      "老板",
+      1
+     ],
+     [
+      "雇用",
+      3
+     ],
+     [
+      "工人",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The big shop employs ten people in our town.",
+    "zh": "这家大商店在我们镇雇用了十个人。",
+    "g": 2,
+    "cz": [
+     [
+      "商店",
+      2
+     ],
+     [
+      "雇用",
+      3
+     ],
+     [
+      "十个人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The factory will employ two hundred new workers next spring.",
+    "zh": "这家工厂明年春天会雇用两百名新工人。",
+    "g": 3,
+    "cz": [
+     [
+      "工厂",
+      1
+     ],
+     [
+      "雇用",
+      3
+     ],
+     [
+      "新工人",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "encouragement",
+  "zh": "鼓励",
+  "syllables": [
+   "en",
+   "cour",
+   "age",
+   "ment"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Thanks for your encouragement.",
+    "zh": "谢谢你的鼓励。",
+    "g": 1,
+    "cz": [
+     [
+      "谢谢",
+      0
+     ],
+     [
+      "鼓励",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Her teacher's encouragement helped her win the race.",
+    "zh": "老师的鼓励帮助她赢得了比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "鼓励",
+      2
+     ],
+     [
+      "比赛",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "With a lot of encouragement from his family, he tried again.",
+    "zh": "在家人的很多鼓励下，他又试了一次。",
+    "g": 3,
+    "cz": [
+     [
+      "家人",
+      7
+     ],
+     [
+      "鼓励",
+      4
+     ],
+     [
+      "又试",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ending",
+  "zh": "结局",
+  "syllables": [
+   "end",
+   "ing"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like the happy ending.",
+    "zh": "我喜欢这个圆满的结局。",
+    "g": 1,
+    "cz": [
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "结局",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "That story has a very sad ending.",
+    "zh": "那个故事有一个非常悲伤的结局。",
+    "g": 2,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "悲伤",
+      5
+     ],
+     [
+      "结局",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "We were happy that the book had such a warm ending.",
+    "zh": "我们很高兴这本书有一个温暖的结局。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "书",
+      5
+     ],
+     [
+      "温暖",
+      9
+     ],
+     [
+      "结局",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "endless",
+  "zh": "无尽的",
+  "syllables": [
+   "end",
+   "less"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The desert seems endless.",
+    "zh": "这片沙漠好像是无尽的。",
+    "g": 1,
+    "cz": [
+     [
+      "沙漠",
+      1
+     ],
+     [
+      "无尽",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The kids laughed on the endless grass all day.",
+    "zh": "孩子们在一望无尽的草地上笑了一整天。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "无尽",
+      5
+     ],
+     [
+      "草地",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "During the long trip, the road ahead looked endless and empty.",
+    "zh": "在漫长的旅途中，前方的路看起来无尽又空旷。",
+    "g": 3,
+    "cz": [
+     [
+      "漫长",
+      2
+     ],
+     [
+      "路",
+      5
+     ],
+     [
+      "无尽",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "energetic",
+  "zh": "精力充沛的",
+  "syllables": [
+   "en",
+   "er",
+   "get",
+   "ic"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My puppy is very energetic.",
+    "zh": "我的小狗精力非常充沛。",
+    "g": 1,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "充沛",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The energetic boy runs and jumps all morning.",
+    "zh": "这个精力充沛的男孩整个上午又跑又跳。",
+    "g": 2,
+    "cz": [
+     [
+      "精力充沛",
+      1
+     ],
+     [
+      "男孩",
+      2
+     ],
+     [
+      "跑",
+      3
+     ],
+     [
+      "跳",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Even after the long game, the energetic dog wanted to play more.",
+    "zh": "即使经过长长的比赛，精力充沛的狗还想再玩。",
+    "g": 3,
+    "cz": [
+     [
+      "比赛",
+      4
+     ],
+     [
+      "精力充沛",
+      6
+     ],
+     [
+      "玩",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "enjoyable",
+  "zh": "令人愉快的",
+  "syllables": [
+   "en",
+   "joy",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The picnic was enjoyable.",
+    "zh": "这次野餐很愉快。",
+    "g": 1,
+    "cz": [
+     [
+      "野餐",
+      1
+     ],
+     [
+      "愉快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We had an enjoyable day at the beach.",
+    "zh": "我们在海滩度过了愉快的一天。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "海滩",
+      7
+     ],
+     [
+      "愉快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Everyone said the school trip was enjoyable from start to finish.",
+    "zh": "每个人都说这次学校旅行从头到尾都很愉快。",
+    "g": 3,
+    "cz": [
+     [
+      "每个人",
+      0
+     ],
+     [
+      "学校旅行",
+      3
+     ],
+     [
+      "愉快",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "enlarge",
+  "zh": "扩大",
+  "syllables": [
+   "en",
+   "large"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please enlarge this photo.",
+    "zh": "请放大这张照片。",
+    "g": 1,
+    "cz": [
+     [
+      "放大",
+      1
+     ],
+     [
+      "照片",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The shop wants to enlarge its small car park.",
+    "zh": "这家商店想扩大它的小停车场。",
+    "g": 2,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "扩大",
+      4
+     ],
+     [
+      "停车场",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "They will enlarge the school playground so more children can play.",
+    "zh": "他们将扩大学校的操场，让更多孩子能玩耍。",
+    "g": 3,
+    "cz": [
+     [
+      "扩大",
+      2
+     ],
+     [
+      "学校",
+      4
+     ],
+     [
+      "操场",
+      5
+     ],
+     [
+      "孩子",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "enquiry",
+  "zh": "询问",
+  "syllables": [
+   "en",
+   "quir",
+   "y"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I made an enquiry today.",
+    "zh": "我今天做了一次询问。",
+    "g": 1,
+    "cz": [
+     [
+      "今天",
+      4
+     ],
+     [
+      "询问",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The police made an enquiry about the lost dog.",
+    "zh": "警察对走失的狗进行了询问。",
+    "g": 2,
+    "cz": [
+     [
+      "警察",
+      1
+     ],
+     [
+      "狗",
+      8
+     ],
+     [
+      "询问",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After a long enquiry, the school found out who broke the window.",
+    "zh": "经过长时间的询问，学校查出了是谁打碎了窗户。",
+    "g": 3,
+    "cz": [
+     [
+      "询问",
+      3
+     ],
+     [
+      "学校",
+      5
+     ],
+     [
+      "窗户",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "enterprise",
+  "zh": "企业",
+  "syllables": [
+   "en",
+   "ter",
+   "prise"
+  ],
+  "tones": [
+   3,
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad runs a small enterprise.",
+    "zh": "爸爸经营一家小企业。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "小",
+      3
+     ],
+     [
+      "企业",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her new enterprise sells fruit to many schools.",
+    "zh": "她的新企业把水果卖给许多学校。",
+    "g": 2,
+    "cz": [
+     [
+      "企业",
+      2
+     ],
+     [
+      "水果",
+      4
+     ],
+     [
+      "学校",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "With hard work, his tiny enterprise grew into a big company.",
+    "zh": "经过努力，他的小企业成长成了大公司。",
+    "g": 3,
+    "cz": [
+     [
+      "努力",
+      2
+     ],
+     [
+      "企业",
+      5
+     ],
+     [
+      "公司",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "entertainment",
+  "zh": "娱乐",
+  "syllables": [
+   "en",
+   "ter",
+   "tain",
+   "ment"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The show is pure entertainment.",
+    "zh": "这个节目纯粹是娱乐。",
+    "g": 1,
+    "cz": [
+     [
+      "节目",
+      1
+     ],
+     [
+      "娱乐",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The city park offers free entertainment for families.",
+    "zh": "城市公园为家庭提供免费娱乐。",
+    "g": 2,
+    "cz": [
+     [
+      "城市公园",
+      1
+     ],
+     [
+      "家庭",
+      7
+     ],
+     [
+      "娱乐",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old theater still gives people hours of entertainment every week.",
+    "zh": "这座老剧院每周仍给人们数小时的娱乐。",
+    "g": 3,
+    "cz": [
+     [
+      "剧院",
+      2
+     ],
+     [
+      "人们",
+      5
+     ],
+     [
+      "娱乐",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "enthusiastic",
+  "zh": "热情的",
+  "syllables": [
+   "en",
+   "thu",
+   "si",
+   "as",
+   "tic"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   4,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The fans were very enthusiastic.",
+    "zh": "粉丝们非常热情。",
+    "g": 1,
+    "cz": [
+     [
+      "粉丝",
+      1
+     ],
+     [
+      "热情",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The crowd was enthusiastic about the new football team.",
+    "zh": "人群对新的足球队非常热情。",
+    "g": 2,
+    "cz": [
+     [
+      "人群",
+      1
+     ],
+     [
+      "足球队",
+      7
+     ],
+     [
+      "热情",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The young singer gave an enthusiastic show under the bright lights.",
+    "zh": "年轻的歌手在明亮的灯光下献上了一场热情的演出。",
+    "g": 3,
+    "cz": [
+     [
+      "歌手",
+      2
+     ],
+     [
+      "灯光",
+      10
+     ],
+     [
+      "热情",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "entire",
+  "zh": "整个的",
+  "syllables": [
+   "en",
+   "tire"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The entire class was quiet.",
+    "zh": "整个班级都很安静。",
+    "g": 1,
+    "cz": [
+     [
+      "整个",
+      1
+     ],
+     [
+      "班级",
+      2
+     ],
+     [
+      "安静",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The cat took up my entire bed all afternoon.",
+    "zh": "那只猫整个下午占了我整张床。",
+    "g": 2,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "下午",
+      8
+     ],
+     [
+      "整张",
+      5
+     ],
+     [
+      "床",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The rain filled the entire street, so the children stayed at home.",
+    "zh": "雨水淹没了整条街道，所以孩子们待在家里。",
+    "g": 3,
+    "cz": [
+     [
+      "整条",
+      4
+     ],
+     [
+      "街道",
+      5
+     ],
+     [
+      "孩子",
+      8
+     ],
+     [
+      "家",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "entrance",
+  "zh": "入口",
+  "syllables": [
+   "en",
+   "trance"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Wait for me at the entrance.",
+    "zh": "在入口处等我。",
+    "g": 1,
+    "cz": [
+     [
+      "入口",
+      5
+     ],
+     [
+      "等",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "The main entrance of the school faces the street.",
+    "zh": "学校的主入口面向街道。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      5
+     ],
+     [
+      "入口",
+      2
+     ],
+     [
+      "街道",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "There is a new entrance to the zoo near the big car park.",
+    "zh": "在大停车场附近有一个通往动物园的新入口。",
+    "g": 3,
+    "cz": [
+     [
+      "停车场",
+      10
+     ],
+     [
+      "动物园",
+      7
+     ],
+     [
+      "新入口",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "entry",
+  "zh": "进入",
+  "syllables": [
+   "en",
+   "try"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Entry to the pool is free.",
+    "zh": "进入泳池是免费的。",
+    "g": 1,
+    "cz": [
+     [
+      "进入",
+      0
+     ],
+     [
+      "泳池",
+      3
+     ],
+     [
+      "免费",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "No entry without a ticket, please.",
+    "zh": "没有票请勿进入。",
+    "g": 2,
+    "cz": [
+     [
+      "票",
+      4
+     ],
+     [
+      "进入",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The museum gives children free entry on the first Sunday of each month.",
+    "zh": "博物馆在每月的第一个星期天让孩子免费进入。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "星期天",
+      9
+     ],
+     [
+      "孩子",
+      3
+     ],
+     [
+      "免费进入",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "envy",
+  "zh": "羡慕",
+  "syllables": [
+   "en",
+   "vy"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I envy your new bike.",
+    "zh": "我羡慕你的新自行车。",
+    "g": 1,
+    "cz": [
+     [
+      "羡慕",
+      1
+     ],
+     [
+      "自行车",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My sister envies my cool red sneakers.",
+    "zh": "我的妹妹羡慕我的红色球鞋。",
+    "g": 2,
+    "cz": [
+     [
+      "妹妹",
+      1
+     ],
+     [
+      "羡慕",
+      2
+     ],
+     [
+      "球鞋",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "All the other players envy her because she runs faster than anyone.",
+    "zh": "所有其他球员都羡慕她，因为她跑得比任何人都快。",
+    "g": 3,
+    "cz": [
+     [
+      "球员",
+      3
+     ],
+     [
+      "羡慕",
+      4
+     ],
+     [
+      "跑",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "equality",
+  "zh": "平等",
+  "syllables": [
+   "e",
+   "qual",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Equality is important for everyone.",
+    "zh": "平等对每个人都很重要。",
+    "g": 1,
+    "cz": [
+     [
+      "平等",
+      0
+     ],
+     [
+      "重要",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The new law gives equality to all workers.",
+    "zh": "新法律给所有工人平等。",
+    "g": 2,
+    "cz": [
+     [
+      "法律",
+      2
+     ],
+     [
+      "工人",
+      7
+     ],
+     [
+      "平等",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher said equality means every student gets the same chance.",
+    "zh": "老师说平等意味着每个学生都得到同样的机会。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "平等",
+      3
+     ],
+     [
+      "学生",
+      6
+     ],
+     [
+      "机会",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "equip",
+  "zh": "装备",
+  "syllables": [
+   "e",
+   "quip"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They will equip the new lab.",
+    "zh": "他们将装备新实验室。",
+    "g": 1,
+    "cz": [
+     [
+      "装备",
+      2
+     ],
+     [
+      "实验室",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The school will equip every room with computers.",
+    "zh": "学校将给每个房间配备电脑。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "配备",
+      3
+     ],
+     [
+      "电脑",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The team bought new bags to equip the young players before the season.",
+    "zh": "球队买了新包，在赛季前装备年轻球员。",
+    "g": 3,
+    "cz": [
+     [
+      "球队",
+      1
+     ],
+     [
+      "包",
+      4
+     ],
+     [
+      "装备",
+      6
+     ],
+     [
+      "球员",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "error",
+  "zh": "错误",
+  "syllables": [
+   "er",
+   "ror"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I found a small error.",
+    "zh": "我发现了一个小错误。",
+    "g": 1,
+    "cz": [
+     [
+      "发现",
+      1
+     ],
+     [
+      "错误",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "One little error made the robot stop working.",
+    "zh": "一个小错误让机器人停止工作。",
+    "g": 2,
+    "cz": [
+     [
+      "错误",
+      2
+     ],
+     [
+      "机器人",
+      5
+     ],
+     [
+      "停止",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The teacher showed me how to find the error in my maths homework.",
+    "zh": "老师教我如何在数学作业里找出错误。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "数学作业",
+      11
+     ],
+     [
+      "错误",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "erupt",
+  "zh": "喷发",
+  "syllables": [
+   "e",
+   "rupt"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The volcano can erupt again.",
+    "zh": "火山可能再次喷发。",
+    "g": 1,
+    "cz": [
+     [
+      "火山",
+      1
+     ],
+     [
+      "喷发",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Smoke filled the sky before the mountain could erupt.",
+    "zh": "在山喷发之前，烟充满了天空。",
+    "g": 2,
+    "cz": [
+     [
+      "喷发",
+      8
+     ],
+     [
+      "烟",
+      0
+     ],
+     [
+      "天空",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old volcano might erupt again after being quiet for many years.",
+    "zh": "沉寂多年之后，这座老火山可能会再次喷发。",
+    "g": 3,
+    "cz": [
+     [
+      "多年",
+      10
+     ],
+     [
+      "火山",
+      2
+     ],
+     [
+      "喷发",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "escape",
+  "zh": "逃跑",
+  "syllables": [
+   "es",
+   "cape"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The rabbit tried to escape.",
+    "zh": "兔子试图逃跑。",
+    "g": 1,
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "逃跑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Two monkeys escaped from the zoo last night.",
+    "zh": "昨晚两只猴子从动物园逃走了。",
+    "g": 2,
+    "cz": [
+     [
+      "昨晚",
+      7
+     ],
+     [
+      "猴子",
+      1
+     ],
+     [
+      "动物园",
+      5
+     ],
+     [
+      "逃走",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The clever fox made a plan to escape from the hunters' net.",
+    "zh": "聪明的狐狸制定了一个从猎人网里逃跑的计划。",
+    "g": 3,
+    "cz": [
+     [
+      "狐狸",
+      2
+     ],
+     [
+      "猎人",
+      10
+     ],
+     [
+      "逃跑",
+      7
+     ],
+     [
+      "计划",
+      5
+     ]
+    ]
+   }
+  ]
+ }
+]

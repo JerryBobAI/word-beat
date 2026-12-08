@@ -1,0 +1,2209 @@
+[
+ {
+  "word": "scramble",
+  "zh": "攀爬，争抢",
+  "syllables": [
+   "scram",
+   "ble"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The kids scramble up rocks.",
+    "zh": "孩子们攀爬上岩石。",
+    "g": 1,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "攀爬",
+      2
+     ],
+     [
+      "岩石",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Players scramble for the loose ball during the match.",
+    "zh": "比赛中球员争抢松散的球。",
+    "g": 2,
+    "cz": [
+     [
+      "比赛",
+      8
+     ],
+     [
+      "球员",
+      0
+     ],
+     [
+      "争抢",
+      1
+     ],
+     [
+      "球",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "When the bell rang, the students scrambled toward the playground as fast as possible.",
+    "zh": "铃一响，学生们都抢先跑向操场。",
+    "g": 3,
+    "cz": [
+     [
+      "铃",
+      2
+     ],
+     [
+      "学生",
+      5
+     ],
+     [
+      "抢先",
+      6
+     ],
+     [
+      "操场",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scrap",
+  "zh": "碎片，废料",
+  "syllables": [
+   "scrap"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The scrap of paper fell.",
+    "zh": "那张纸片掉了。",
+    "g": 1,
+    "cz": [
+     [
+      "纸片",
+      1
+     ],
+     [
+      "掉",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa keeps every scrap of metal in his garage.",
+    "zh": "爷爷把每块金属废料都留在车库里。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "废料",
+      3
+     ],
+     [
+      "车库",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The factory recycles scrap metal from old cars and turns it into new products.",
+    "zh": "工厂回收旧汽车的废金属，把它变成新产品。",
+    "g": 3,
+    "cz": [
+     [
+      "工厂",
+      1
+     ],
+     [
+      "回收",
+      2
+     ],
+     [
+      "汽车",
+      7
+     ],
+     [
+      "废金属",
+      3
+     ],
+     [
+      "产品",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "script",
+  "zh": "剧本，脚本",
+  "syllables": [
+   "script"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The actor forgot his script.",
+    "zh": "演员忘了他的剧本。",
+    "g": 1,
+    "cz": [
+     [
+      "演员",
+      1
+     ],
+     [
+      "忘",
+      2
+     ],
+     [
+      "剧本",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She read the movie script before signing the contract.",
+    "zh": "签合同之前她先读了电影剧本。",
+    "g": 2,
+    "cz": [
+     [
+      "签合同",
+      8
+     ],
+     [
+      "电影",
+      3
+     ],
+     [
+      "剧本",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The director changed the script several times before the first performance of the play.",
+    "zh": "在这部戏首演之前，导演把剧本改了好几次。",
+    "g": 3,
+    "cz": [
+     [
+      "戏",
+      13
+     ],
+     [
+      "首演",
+      10
+     ],
+     [
+      "导演",
+      1
+     ],
+     [
+      "剧本",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scripture",
+  "zh": "经文",
+  "syllables": [
+   "scrip",
+   "ture"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He reads scripture every morning.",
+    "zh": "他每天早晨诵读经文。",
+    "g": 1,
+    "cz": [
+     [
+      "早晨",
+      4
+     ],
+     [
+      "诵读",
+      1
+     ],
+     [
+      "经文",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The monk copied each scripture page by hand.",
+    "zh": "僧侣用手抄写每一页经文。",
+    "g": 2,
+    "cz": [
+     [
+      "僧侣",
+      1
+     ],
+     [
+      "抄写",
+      2
+     ],
+     [
+      "经文",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In ancient times, students memorized long scripture passages and recited them aloud each day.",
+    "zh": "古时候，学生背诵大段经文，每天大声诵读。",
+    "g": 3,
+    "cz": [
+     [
+      "古时候",
+      1
+     ],
+     [
+      "学生",
+      3
+     ],
+     [
+      "经文",
+      6
+     ],
+     [
+      "诵读",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scrub",
+  "zh": "擦洗",
+  "syllables": [
+   "scrub"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please scrub the dirty pot.",
+    "zh": "请擦洗这个脏锅子。",
+    "g": 1,
+    "cz": [
+     [
+      "擦洗",
+      1
+     ],
+     [
+      "锅子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She scrubbed the floor until every corner shone.",
+    "zh": "她把地板擦洗得每个角落都发亮。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "地板",
+      3
+     ],
+     [
+      "擦洗",
+      1
+     ],
+     [
+      "角落",
+      6
+     ],
+     [
+      "发亮",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Every Saturday we scrub the kitchen walls with soapy water and a brush.",
+    "zh": "每周六我们用肥皂水擦洗厨房的墙壁。",
+    "g": 3,
+    "cz": [
+     [
+      "每周六",
+      1
+     ],
+     [
+      "我们",
+      2
+     ],
+     [
+      "肥皂水",
+      8
+     ],
+     [
+      "擦洗",
+      3
+     ],
+     [
+      "墙壁",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "scrutiny",
+  "zh": "仔细审查",
+  "syllables": [
+   "scru",
+   "ti",
+   "ny"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The plan needs close scrutiny.",
+    "zh": "这个计划需要仔细审查。",
+    "g": 1,
+    "cz": [
+     [
+      "计划",
+      1
+     ],
+     [
+      "需要",
+      2
+     ],
+     [
+      "仔细审查",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "New safety rules must pass close expert scrutiny.",
+    "zh": "新的安全规则必须经过专家仔细审查。",
+    "g": 2,
+    "cz": [
+     [
+      "安全",
+      1
+     ],
+     [
+      "规则",
+      2
+     ],
+     [
+      "专家",
+      6
+     ],
+     [
+      "仔细审查",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Scientists placed the strange rock under close scrutiny to learn where it came from.",
+    "zh": "科学家们仔细审查这块奇怪的岩石，想弄清它的来历。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "仔细审查",
+      7
+     ],
+     [
+      "岩石",
+      4
+     ],
+     [
+      "来历",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "seam",
+  "zh": "接缝",
+  "syllables": [
+   "seam"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The seam of my sleeve tore.",
+    "zh": "我袖子的接缝裂开了。",
+    "g": 1,
+    "cz": [
+     [
+      "袖子",
+      4
+     ],
+     [
+      "接缝",
+      1
+     ],
+     [
+      "裂开",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Stitch the two pieces together along the seam.",
+    "zh": "沿着接缝把两块布缝在一起。",
+    "g": 2,
+    "cz": [
+     [
+      "接缝",
+      7
+     ],
+     [
+      "两块",
+      2
+     ],
+     [
+      "缝",
+      0
+     ],
+     [
+      "一起",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A skilled tailor hides each seam so the finished jacket looks smooth.",
+    "zh": "手艺好的裁缝把接缝藏起来，成品外套看起来很平滑。",
+    "g": 3,
+    "cz": [
+     [
+      "裁缝",
+      2
+     ],
+     [
+      "接缝",
+      5
+     ],
+     [
+      "藏起来",
+      3
+     ],
+     [
+      "外套",
+      9
+     ],
+     [
+      "平滑",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sector",
+  "zh": "部门",
+  "syllables": [
+   "sec",
+   "tor"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad works in the banking sector.",
+    "zh": "爸爸在银行部门工作。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "银行",
+      4
+     ],
+     [
+      "部门",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The technology sector creates many jobs for young people.",
+    "zh": "科技部门为年轻人创造许多就业机会。",
+    "g": 2,
+    "cz": [
+     [
+      "科技",
+      1
+     ],
+     [
+      "部门",
+      2
+     ],
+     [
+      "年轻人",
+      7
+     ],
+     [
+      "创造",
+      3
+     ],
+     [
+      "就业机会",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The farming sector employs fewer workers now because modern machines do most field work.",
+    "zh": "如今农业部门雇用的工人越来越少，因为现代机器包办了大部分田间工作。",
+    "g": 3,
+    "cz": [
+     [
+      "如今",
+      6
+     ],
+     [
+      "农业",
+      1
+     ],
+     [
+      "部门",
+      2
+     ],
+     [
+      "工人",
+      5
+     ],
+     [
+      "机器",
+      9
+     ],
+     [
+      "田间",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sedentary",
+  "zh": "久坐的",
+  "syllables": [
+   "sed",
+   "en",
+   "ta",
+   "ry"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Sedentary kids should play outside more.",
+    "zh": "久坐的孩子应该多去外面玩。",
+    "g": 1,
+    "cz": [
+     [
+      "久坐",
+      0
+     ],
+     [
+      "孩子",
+      1
+     ],
+     [
+      "外面",
+      4
+     ],
+     [
+      "玩",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Office workers with sedentary jobs need to stretch often.",
+    "zh": "从事久坐工作的上班族需要常伸展。",
+    "g": 2,
+    "cz": [
+     [
+      "久坐",
+      3
+     ],
+     [
+      "工作",
+      4
+     ],
+     [
+      "上班族",
+      1
+     ],
+     [
+      "伸展",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Doctors warn that a sedentary lifestyle harms the heart, so they advise short walks.",
+    "zh": "医生提醒久坐的生活方式伤心脏，建议常短距离散步。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "提醒",
+      1
+     ],
+     [
+      "久坐",
+      4
+     ],
+     [
+      "生活方式",
+      5
+     ],
+     [
+      "心脏",
+      8
+     ],
+     [
+      "散步",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "seemingly",
+  "zh": "表面上",
+  "syllables": [
+   "seem",
+   "ing",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The seemingly easy test surprised everyone.",
+    "zh": "这场看似容易的测试让大家都吃惊。",
+    "g": 1,
+    "cz": [
+     [
+      "看似",
+      1
+     ],
+     [
+      "容易",
+      2
+     ],
+     [
+      "测试",
+      3
+     ],
+     [
+      "大家",
+      5
+     ],
+     [
+      "吃惊",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The seemingly quiet dog barked loudly at strangers.",
+    "zh": "那只看似安静的狗对着陌生人大声叫。",
+    "g": 2,
+    "cz": [
+     [
+      "看似",
+      1
+     ],
+     [
+      "安静",
+      2
+     ],
+     [
+      "狗",
+      3
+     ],
+     [
+      "陌生人",
+      7
+     ],
+     [
+      "大声",
+      5
+     ],
+     [
+      "叫",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The seemingly simple puzzle took the whole family hours to finish on Sunday.",
+    "zh": "这个看似简单的拼图周日花了全家好几个小时才完成。",
+    "g": 3,
+    "cz": [
+     [
+      "看似",
+      1
+     ],
+     [
+      "简单",
+      2
+     ],
+     [
+      "拼图",
+      3
+     ],
+     [
+      "全家",
+      7
+     ],
+     [
+      "完成",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "segregate",
+  "zh": "分开，隔离",
+  "syllables": [
+   "se",
+   "gre",
+   "gate"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please segregate paper from plastic bottles.",
+    "zh": "请把纸张和塑料瓶分开。",
+    "g": 1,
+    "cz": [
+     [
+      "纸张",
+      2
+     ],
+     [
+      "塑料瓶",
+      5
+     ],
+     [
+      "分开",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Residents segregate their waste into different colored bins.",
+    "zh": "居民把垃圾分类放进不同颜色的桶里。",
+    "g": 2,
+    "cz": [
+     [
+      "居民",
+      0
+     ],
+     [
+      "垃圾",
+      3
+     ],
+     [
+      "分类",
+      1
+     ],
+     [
+      "颜色",
+      6
+     ],
+     [
+      "桶",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The recycling plant segregates glass, paper, and metal so nothing gets wasted.",
+    "zh": "回收厂把玻璃、纸张和金属分开，这样就不浪费。",
+    "g": 3,
+    "cz": [
+     [
+      "回收厂",
+      2
+     ],
+     [
+      "玻璃",
+      4
+     ],
+     [
+      "纸张",
+      5
+     ],
+     [
+      "金属",
+      7
+     ],
+     [
+      "分开",
+      3
+     ],
+     [
+      "浪费",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "seminate",
+  "zh": "播种，传播",
+  "syllables": [
+   "sem",
+   "i",
+   "nate"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Farmers seminate fields in spring.",
+    "zh": "农夫春天在田里播种。",
+    "g": 1,
+    "cz": [
+     [
+      "农夫",
+      0
+     ],
+     [
+      "春天",
+      4
+     ],
+     [
+      "田",
+      2
+     ],
+     [
+      "播种",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Winds seminate the seeds of many wild plants.",
+    "zh": "风把许多野生植物的种子传播出去。",
+    "g": 2,
+    "cz": [
+     [
+      "风",
+      0
+     ],
+     [
+      "野生",
+      6
+     ],
+     [
+      "植物",
+      7
+     ],
+     [
+      "种子",
+      3
+     ],
+     [
+      "传播",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Ancient farmers would seminate the grain with care, trusting the rains to ripen it.",
+    "zh": "古时农夫小心翼翼地播种谷物，盼雨水将它催熟。",
+    "g": 3,
+    "cz": [
+     [
+      "古时",
+      0
+     ],
+     [
+      "农夫",
+      1
+     ],
+     [
+      "播种",
+      3
+     ],
+     [
+      "谷物",
+      5
+     ],
+     [
+      "雨水",
+      10
+     ],
+     [
+      "催熟",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "senator",
+  "zh": "参议员",
+  "syllables": [
+   "sen",
+   "a",
+   "tor"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The senator visited our school today.",
+    "zh": "参议员今天参观了我们的学校。",
+    "g": 1,
+    "cz": [
+     [
+      "参议员",
+      1
+     ],
+     [
+      "今天",
+      5
+     ],
+     [
+      "参观",
+      2
+     ],
+     [
+      "学校",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Voters elected a new senator for their state.",
+    "zh": "选民为自己的州选出了一位新参议员。",
+    "g": 2,
+    "cz": [
+     [
+      "选民",
+      0
+     ],
+     [
+      "州",
+      7
+     ],
+     [
+      "参议员",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "During the debate, the senator explained why the new law would help small businesses.",
+    "zh": "在辩论中，参议员解释了新法律为何能帮助小企业。",
+    "g": 3,
+    "cz": [
+     [
+      "辩论",
+      2
+     ],
+     [
+      "参议员",
+      4
+     ],
+     [
+      "解释",
+      5
+     ],
+     [
+      "法律",
+      9
+     ],
+     [
+      "小企业",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sensation",
+  "zh": "感觉，轰动",
+  "syllables": [
+   "sen",
+   "sa",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Cold water gives a strange sensation.",
+    "zh": "冷水给人一种奇怪的感觉。",
+    "g": 1,
+    "cz": [
+     [
+      "冷水",
+      1
+     ],
+     [
+      "奇怪",
+      4
+     ],
+     [
+      "感觉",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The young singer's first show caused a sensation.",
+    "zh": "这位年轻歌手的首演引起了轰动。",
+    "g": 2,
+    "cz": [
+     [
+      "年轻",
+      1
+     ],
+     [
+      "歌手",
+      2
+     ],
+     [
+      "首演",
+      3
+     ],
+     [
+      "轰动",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "News of the rescue spread fast, and the brave lifeguard became a sensation.",
+    "zh": "营救的消息传得很快，勇敢的救生员成了轰动人物。",
+    "g": 3,
+    "cz": [
+     [
+      "营救",
+      3
+     ],
+     [
+      "消息",
+      0
+     ],
+     [
+      "很快",
+      5
+     ],
+     [
+      "勇敢",
+      8
+     ],
+     [
+      "救生员",
+      9
+     ],
+     [
+      "轰动",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "senseless",
+  "zh": "无意义的",
+  "syllables": [
+   "sense",
+   "less"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That argument was completely senseless.",
+    "zh": "那场争论完全没有意义。",
+    "g": 1,
+    "cz": [
+     [
+      "争论",
+      1
+     ],
+     [
+      "完全",
+      3
+     ],
+     [
+      "意义",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The senseless argument wasted everyone's time at the meeting.",
+    "zh": "会上无意义的争论浪费了大家的时间。",
+    "g": 2,
+    "cz": [
+     [
+      "会上",
+      8
+     ],
+     [
+      "无意义",
+      1
+     ],
+     [
+      "争论",
+      2
+     ],
+     [
+      "浪费",
+      3
+     ],
+     [
+      "时间",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Everyone agreed that the endless senseless debate at the meeting had helped no one.",
+    "zh": "大家都认为会上没完没了的无意义争论毫无帮助。",
+    "g": 3,
+    "cz": [
+     [
+      "大家",
+      0
+     ],
+     [
+      "认为",
+      1
+     ],
+     [
+      "无意义",
+      5
+     ],
+     [
+      "争论",
+      6
+     ],
+     [
+      "帮助",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sensitivity",
+  "zh": "敏感性",
+  "syllables": [
+   "sen",
+   "si",
+   "tiv",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This device shows great sensitivity.",
+    "zh": "这个装置的敏感度很高。",
+    "g": 1,
+    "cz": [
+     [
+      "装置",
+      1
+     ],
+     [
+      "敏感度",
+      4
+     ],
+     [
+      "很高",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The microphone has great sensitivity and catches quiet sounds.",
+    "zh": "麦克风的敏感度很高，能捕捉轻的声音。",
+    "g": 2,
+    "cz": [
+     [
+      "麦克风",
+      1
+     ],
+     [
+      "敏感度",
+      4
+     ],
+     [
+      "捕捉",
+      6
+     ],
+     [
+      "声音",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The dentist praised her sensitivity because she spoke up when a tooth hurt.",
+    "zh": "牙医称赞她很敏感，牙一疼就马上说。",
+    "g": 3,
+    "cz": [
+     [
+      "牙医",
+      1
+     ],
+     [
+      "称赞",
+      2
+     ],
+     [
+      "敏感",
+      4
+     ],
+     [
+      "牙",
+      11
+     ],
+     [
+      "马上",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sensor",
+  "zh": "传感器",
+  "syllables": [
+   "sen",
+   "sor"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The sensor turns on the lights.",
+    "zh": "传感器把灯打开。",
+    "g": 1,
+    "cz": [
+     [
+      "传感器",
+      1
+     ],
+     [
+      "灯",
+      5
+     ],
+     [
+      "打开",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A small sensor checks air quality in every room.",
+    "zh": "一个小传感器检查每个房间的空气质量。",
+    "g": 2,
+    "cz": [
+     [
+      "小",
+      1
+     ],
+     [
+      "传感器",
+      2
+     ],
+     [
+      "检查",
+      3
+     ],
+     [
+      "房间",
+      8
+     ],
+     [
+      "空气质量",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Modern cars carry sensors that warn the driver when another car gets too close.",
+    "zh": "现代汽车装有传感器，当别的车靠得太近时会提醒司机。",
+    "g": 3,
+    "cz": [
+     [
+      "现代",
+      0
+     ],
+     [
+      "汽车",
+      1
+     ],
+     [
+      "传感器",
+      3
+     ],
+     [
+      "提醒",
+      5
+     ],
+     [
+      "司机",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sentiment",
+  "zh": "情绪，观点",
+  "syllables": [
+   "sen",
+   "ti",
+   "ment"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The card expressed warm sentiment.",
+    "zh": "贺卡表达了温暖的情感。",
+    "g": 1,
+    "cz": [
+     [
+      "贺卡",
+      1
+     ],
+     [
+      "表达",
+      2
+     ],
+     [
+      "温暖",
+      3
+     ],
+     [
+      "情感",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Public sentiment supported the plan for a new library.",
+    "zh": "公众舆论支持建新图书馆的计划。",
+    "g": 2,
+    "cz": [
+     [
+      "公众",
+      0
+     ],
+     [
+      "舆论",
+      1
+     ],
+     [
+      "支持",
+      2
+     ],
+     [
+      "图书馆",
+      8
+     ],
+     [
+      "计划",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "During the festival the joyful sentiment was clear as strangers smiled at each other.",
+    "zh": "节日期间欢乐的情绪很明显，陌生人彼此微笑。",
+    "g": 3,
+    "cz": [
+     [
+      "节日",
+      2
+     ],
+     [
+      "期间",
+      0
+     ],
+     [
+      "情绪",
+      5
+     ],
+     [
+      "明显",
+      7
+     ],
+     [
+      "陌生人",
+      9
+     ],
+     [
+      "微笑",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sermon",
+  "zh": "布道，说教",
+  "syllables": [
+   "ser",
+   "mon"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The priest gave a kind sermon.",
+    "zh": "牧师做了一次和善的布道。",
+    "g": 1,
+    "cz": [
+     [
+      "牧师",
+      1
+     ],
+     [
+      "和善",
+      4
+     ],
+     [
+      "布道",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma's long sermon about bedtime finally ended.",
+    "zh": "奶奶关于睡觉时间的长篇说教总算结束了。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "睡觉",
+      4
+     ],
+     [
+      "说教",
+      2
+     ],
+     [
+      "结束",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The Sunday sermon about helping neighbors inspired the town to collect food donations.",
+    "zh": "周日关于帮助邻居的布道激励全镇募集食品捐赠。",
+    "g": 3,
+    "cz": [
+     [
+      "周日",
+      1
+     ],
+     [
+      "邻居",
+      5
+     ],
+     [
+      "布道",
+      2
+     ],
+     [
+      "激励",
+      6
+     ],
+     [
+      "全镇",
+      8
+     ],
+     [
+      "捐赠",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "serpent",
+  "zh": "大蛇",
+  "syllables": [
+   "ser",
+   "pent"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A serpent slid across the path.",
+    "zh": "一条大蛇滑过小路。",
+    "g": 1,
+    "cz": [
+     [
+      "大蛇",
+      1
+     ],
+     [
+      "滑过",
+      2
+     ],
+     [
+      "小路",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old story tells of a serpent guarding treasure.",
+    "zh": "老故事讲一条大蛇看守宝藏。",
+    "g": 2,
+    "cz": [
+     [
+      "老故事",
+      2
+     ],
+     [
+      "大蛇",
+      6
+     ],
+     [
+      "看守",
+      7
+     ],
+     [
+      "宝藏",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In many old myths a wise serpent guards sacred places and tests brave travelers.",
+    "zh": "在许多古老神话里，智慧的大蛇守护圣地，考验勇敢的旅人。",
+    "g": 3,
+    "cz": [
+     [
+      "古老",
+      2
+     ],
+     [
+      "神话",
+      3
+     ],
+     [
+      "大蛇",
+      6
+     ],
+     [
+      "守护",
+      7
+     ],
+     [
+      "圣地",
+      8
+     ],
+     [
+      "旅人",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "setback",
+  "zh": "挫折",
+  "syllables": [
+   "set",
+   "back"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The first loss was a setback.",
+    "zh": "第一次失败是个挫折。",
+    "g": 1,
+    "cz": [
+     [
+      "失败",
+      2
+     ],
+     [
+      "挫折",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The team treated each setback as a useful lesson.",
+    "zh": "球队把每次挫折当作有益的教训。",
+    "g": 2,
+    "cz": [
+     [
+      "球队",
+      1
+     ],
+     [
+      "挫折",
+      4
+     ],
+     [
+      "教训",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After losing their funding, the young scientists faced a setback but kept working.",
+    "zh": "失去经费后，年轻科学家们遭遇挫折，但坚持工作。",
+    "g": 3,
+    "cz": [
+     [
+      "失去",
+      1
+     ],
+     [
+      "经费",
+      3
+     ],
+     [
+      "年轻",
+      5
+     ],
+     [
+      "科学家",
+      6
+     ],
+     [
+      "挫折",
+      9
+     ],
+     [
+      "坚持",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "shadowy",
+  "zh": "昏暗的，朦胧的",
+  "syllables": [
+   "shad",
+   "ow",
+   "y"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Owls hide in shadowy woods.",
+    "zh": "猫头鹰藏在昏暗的树林里。",
+    "g": 1,
+    "cz": [
+     [
+      "猫头鹰",
+      0
+     ],
+     [
+      "昏暗",
+      3
+     ],
+     [
+      "树林",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A shadowy figure stood at the hallway's end.",
+    "zh": "一个朦胧的身影站在走廊尽头。",
+    "g": 2,
+    "cz": [
+     [
+      "朦胧",
+      1
+     ],
+     [
+      "身影",
+      2
+     ],
+     [
+      "走廊",
+      6
+     ],
+     [
+      "尽头",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Through shadowy streets the detective followed the quiet stranger to the old harbor.",
+    "zh": "侦探穿过昏暗的街道，悄悄跟踪陌生人到旧港口。",
+    "g": 3,
+    "cz": [
+     [
+      "侦探",
+      4
+     ],
+     [
+      "穿过",
+      0
+     ],
+     [
+      "昏暗",
+      1
+     ],
+     [
+      "街道",
+      2
+     ],
+     [
+      "跟踪",
+      5
+     ],
+     [
+      "陌生人",
+      8
+     ],
+     [
+      "港口",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "shaft",
+  "zh": "光束，竖井",
+  "syllables": [
+   "shaft"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A shaft of light came in.",
+    "zh": "一道光束照了进来。",
+    "g": 1,
+    "cz": [
+     [
+      "一道",
+      0
+     ],
+     [
+      "光束",
+      1
+     ],
+     [
+      "照",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Sunlight poured down the mine shaft like golden rain.",
+    "zh": "阳光像金色的雨泻下矿井。",
+    "g": 2,
+    "cz": [
+     [
+      "阳光",
+      0
+     ],
+     [
+      "金色的",
+      7
+     ],
+     [
+      "泻下",
+      1
+     ],
+     [
+      "矿井",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Engineers lowered a camera into the shaft to check whether the old cable broke.",
+    "zh": "工程师把摄像头放进竖井，检查旧缆绳是否断了。",
+    "g": 3,
+    "cz": [
+     [
+      "工程师",
+      0
+     ],
+     [
+      "摄像头",
+      3
+     ],
+     [
+      "放进",
+      4
+     ],
+     [
+      "竖井",
+      6
+     ],
+     [
+      "检查",
+      8
+     ],
+     [
+      "缆绳",
+      12
+     ],
+     [
+      "断",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "shaky",
+  "zh": "摇晃的",
+  "syllables": [
+   "shak",
+   "y"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The old ladder feels shaky.",
+    "zh": "这架旧梯子很摇晃。",
+    "g": 1,
+    "cz": [
+     [
+      "旧",
+      1
+     ],
+     [
+      "梯子",
+      2
+     ],
+     [
+      "摇晃",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her voice sounded shaky when she sang on stage.",
+    "zh": "她上台唱歌时声音发颤。",
+    "g": 2,
+    "cz": [
+     [
+      "上台",
+      8
+     ],
+     [
+      "唱歌",
+      6
+     ],
+     [
+      "声音",
+      1
+     ],
+     [
+      "发颤",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The tower swayed in strong wind, so engineers tested its shaky frame for days.",
+    "zh": "塔在大风里晃动，工程师们连日检测摇晃的构架。",
+    "g": 3,
+    "cz": [
+     [
+      "大风",
+      5
+     ],
+     [
+      "晃动",
+      2
+     ],
+     [
+      "工程师",
+      7
+     ],
+     [
+      "检测",
+      8
+     ],
+     [
+      "摇晃",
+      10
+     ],
+     [
+      "构架",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sham",
+  "zh": "赝品，虚假",
+  "syllables": [
+   "sham"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old painting was a sham.",
+    "zh": "那幅旧画是个赝品。",
+    "g": 1,
+    "cz": [
+     [
+      "旧画",
+      2
+     ],
+     [
+      "赝品",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "His friendly smile was a sham to win trust.",
+    "zh": "他友善的微笑只是骗取信任的假象。",
+    "g": 2,
+    "cz": [
+     [
+      "友善",
+      1
+     ],
+     [
+      "微笑",
+      2
+     ],
+     [
+      "信任",
+      8
+     ],
+     [
+      "假象",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Museum experts proved the famous diamond was a sham and recovered the real stone.",
+    "zh": "博物馆专家证明那颗著名钻石是赝品，并找回了真钻石。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      0
+     ],
+     [
+      "专家",
+      1
+     ],
+     [
+      "证明",
+      2
+     ],
+     [
+      "钻石",
+      5
+     ],
+     [
+      "赝品",
+      8
+     ],
+     [
+      "找回",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]

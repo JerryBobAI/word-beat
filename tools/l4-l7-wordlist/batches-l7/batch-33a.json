@@ -1,0 +1,2119 @@
+[
+ {
+  "word": "unreliable",
+  "zh": "不可靠的",
+  "syllables": [
+   "un",
+   "re",
+   "li",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3,
+   1
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "That old bridge looks unreliable.",
+    "zh": "那座旧桥看起来不可靠。",
+    "cz": [
+     [
+      "那",
+      0
+     ],
+     [
+      "桥",
+      2
+     ],
+     [
+      "不可靠",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The old ladder is unreliable and very dangerous.",
+    "zh": "这架旧梯子不牢靠，特别危险。",
+    "cz": [
+     [
+      "梯子",
+      2
+     ],
+     [
+      "不牢靠",
+      4
+     ],
+     [
+      "危险",
+      7
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The old car was unreliable in cold weather, so we took the train.",
+    "zh": "那辆旧车在天冷时总出毛病，太不可靠了，于是我们坐火车。",
+    "cz": [
+     [
+      "旧车",
+      2
+     ],
+     [
+      "天冷",
+      7
+     ],
+     [
+      "不可靠",
+      4
+     ],
+     [
+      "火车",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "untie",
+  "zh": "解开",
+  "syllables": [
+   "un",
+   "tie"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "Can you untie this knot?",
+    "zh": "你能解开这个结吗？",
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "解开",
+      2
+     ],
+     [
+      "结",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "He stopped to untie the rope from the boat.",
+    "zh": "他停下来，把船上的绳子解开了。",
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "停下",
+      1
+     ],
+     [
+      "船",
+      8
+     ],
+     [
+      "绳子",
+      5
+     ],
+     [
+      "解开",
+      3
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The puppy was tied to the tree, so Mia knelt to untie the rope.",
+    "zh": "小狗被拴在树下，米娅蹲下来解开了绳子。",
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "拴",
+      3
+     ],
+     [
+      "树",
+      6
+     ],
+     [
+      "米娅",
+      8
+     ],
+     [
+      "解开",
+      11
+     ],
+     [
+      "绳子",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "upgrade",
+  "zh": "升级",
+  "syllables": [
+   "up",
+   "grade"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "Dad will upgrade my computer.",
+    "zh": "爸爸要升级我的电脑。",
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "升级",
+      2
+     ],
+     [
+      "电脑",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "She saved coins to upgrade her old bike.",
+    "zh": "她攒下硬币，用来升级自己的旧自行车。",
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "攒",
+      1
+     ],
+     [
+      "硬币",
+      2
+     ],
+     [
+      "升级",
+      4
+     ],
+     [
+      "自行车",
+      7
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "In the game, you can upgrade your armor after you collect enough gold coins.",
+    "zh": "在游戏里，攒够金币后你就可以升级自己的盔甲。",
+    "cz": [
+     [
+      "游戏",
+      2
+     ],
+     [
+      "金币",
+      12
+     ],
+     [
+      "升级",
+      5
+     ],
+     [
+      "盔甲",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "uphold",
+  "zh": "维护",
+  "syllables": [
+   "up",
+   "hold"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "Judges uphold the law.",
+    "zh": "法官们维护法律。",
+    "cz": [
+     [
+      "法官",
+      0
+     ],
+     [
+      "维护",
+      1
+     ],
+     [
+      "法律",
+      3
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "All players must uphold the rules of the game.",
+    "zh": "所有球员都必须维护比赛规则。",
+    "cz": [
+     [
+      "所有",
+      0
+     ],
+     [
+      "球员",
+      1
+     ],
+     [
+      "必须",
+      2
+     ],
+     [
+      "维护",
+      3
+     ],
+     [
+      "比赛",
+      8
+     ],
+     [
+      "规则",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The school hopes every student will uphold the value of honesty in daily life.",
+    "zh": "学校希望每个学生都能在日常生活中维护诚实的价值。",
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "希望",
+      2
+     ],
+     [
+      "学生",
+      4
+     ],
+     [
+      "日常",
+      12
+     ],
+     [
+      "生活",
+      13
+     ],
+     [
+      "维护",
+      6
+     ],
+     [
+      "诚实",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "uproar",
+  "zh": "喧闹",
+  "syllables": [
+   "up",
+   "roar"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "The joke caused an uproar.",
+    "zh": "这个笑话引起一片喧闹。",
+    "cz": [
+     [
+      "笑话",
+      1
+     ],
+     [
+      "引起",
+      2
+     ],
+     [
+      "喧闹",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The classroom was in uproar after the funny joke.",
+    "zh": "好笑的笑话过后，教室里一片喧闹。",
+    "cz": [
+     [
+      "好笑",
+      7
+     ],
+     [
+      "笑话",
+      8
+     ],
+     [
+      "教室",
+      1
+     ],
+     [
+      "喧闹",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "When the clown dropped his hat, the whole tent was in uproar with laughter.",
+    "zh": "小丑的帽子掉下来后，整个帐篷里爆发出喧闹的笑声。",
+    "cz": [
+     [
+      "小丑",
+      2
+     ],
+     [
+      "帽子",
+      5
+     ],
+     [
+      "帐篷",
+      8
+     ],
+     [
+      "喧闹",
+      11
+     ],
+     [
+      "笑声",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "uranium",
+  "zh": "铀",
+  "syllables": [
+   "u",
+   "ra",
+   "ni",
+   "um"
+  ],
+  "tones": [
+   2,
+   4,
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "Uranium is a heavy metal.",
+    "zh": "铀是一种沉重的金属。",
+    "cz": [
+     [
+      "铀",
+      0
+     ],
+     [
+      "沉重",
+      3
+     ],
+     [
+      "金属",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Power plants use uranium to make electricity for cities.",
+    "zh": "发电厂利用铀为城市发电。",
+    "cz": [
+     [
+      "发电厂",
+      0
+     ],
+     [
+      "铀",
+      3
+     ],
+     [
+      "城市",
+      8
+     ],
+     [
+      "发电",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "A small piece of uranium can give a power station energy for many years.",
+    "zh": "一小块铀就能给发电站提供多年的能量。",
+    "cz": [
+     [
+      "小",
+      1
+     ],
+     [
+      "块",
+      2
+     ],
+     [
+      "铀",
+      4
+     ],
+     [
+      "发电",
+      8
+     ],
+     [
+      "站",
+      9
+     ],
+     [
+      "能量",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "utensil",
+  "zh": "餐具",
+  "syllables": [
+   "u",
+   "ten",
+   "sil"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "Wash every utensil after dinner.",
+    "zh": "晚饭后要清洗餐具。",
+    "cz": [
+     [
+      "晚饭",
+      4
+     ],
+     [
+      "清洗",
+      0
+     ],
+     [
+      "餐具",
+      2
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Every utensil in this drawer has its own place.",
+    "zh": "抽屉里的每件餐具都有自己的位置。",
+    "cz": [
+     [
+      "抽屉",
+      4
+     ],
+     [
+      "餐具",
+      1
+     ],
+     [
+      "位置",
+      8
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Before the picnic, Mom packed a utensil for each of us in the basket.",
+    "zh": "野餐前，妈妈为每个人在篮子里放了一件餐具。",
+    "cz": [
+     [
+      "野餐",
+      2
+     ],
+     [
+      "妈妈",
+      3
+     ],
+     [
+      "篮子",
+      13
+     ],
+     [
+      "放",
+      4
+     ],
+     [
+      "餐具",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "utilization",
+  "zh": "利用",
+  "syllables": [
+   "u",
+   "til",
+   "i",
+   "za",
+   "tion"
+  ],
+  "tones": [
+   1,
+   2,
+   1,
+   3,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "The utilization of solar power grows.",
+    "zh": "太阳能的利用一直在增长。",
+    "cz": [
+     [
+      "太阳能",
+      3
+     ],
+     [
+      "利用",
+      1
+     ],
+     [
+      "增长",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The factory improved the utilization of its old machines.",
+    "zh": "工厂提高了旧机器的利用率。",
+    "cz": [
+     [
+      "工厂",
+      1
+     ],
+     [
+      "提高",
+      2
+     ],
+     [
+      "机器",
+      8
+     ],
+     [
+      "利用",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Scientists study the utilization of wind energy so that fewer resources are wasted.",
+    "zh": "科学家研究风能的利用，让资源少被浪费。",
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "研究",
+      1
+     ],
+     [
+      "风能",
+      5
+     ],
+     [
+      "利用",
+      3
+     ],
+     [
+      "资源",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vaccinate",
+  "zh": "接种疫苗",
+  "syllables": [
+   "vac",
+   "ci",
+   "nate"
+  ],
+  "tones": [
+   3,
+   2,
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "The doctor will vaccinate you.",
+    "zh": "医生会给你接种疫苗。",
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "你",
+      4
+     ],
+     [
+      "接种",
+      3
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Nurses vaccinate children at school every autumn.",
+    "zh": "护士们每年秋天来学校给孩子接种疫苗。",
+    "cz": [
+     [
+      "护士",
+      0
+     ],
+     [
+      "秋天",
+      6
+     ],
+     [
+      "学校",
+      4
+     ],
+     [
+      "孩子",
+      2
+     ],
+     [
+      "接种",
+      1
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Doctors vaccinate people so their bodies can fight the sickness before it starts.",
+    "zh": "医生给人们接种疫苗，让身体提前具备抵抗疾病的能力。",
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "人们",
+      2
+     ],
+     [
+      "接种",
+      1
+     ],
+     [
+      "身体",
+      5
+     ],
+     [
+      "疾病",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "validity",
+  "zh": "有效期",
+  "syllables": [
+   "va",
+   "li",
+   "di",
+   "ty"
+  ],
+  "tones": [
+   3,
+   2,
+   1,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "Check the validity of your ticket.",
+    "zh": "查一下你车票的有效期。",
+    "cz": [
+     [
+      "查",
+      0
+     ],
+     [
+      "车票",
+      5
+     ],
+     [
+      "有效期",
+      2
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The validity of this bus pass ends on Friday.",
+    "zh": "这张公交卡的有效期到周五截止。",
+    "cz": [
+     [
+      "公交",
+      4
+     ],
+     [
+      "有效期",
+      1
+     ],
+     [
+      "周五",
+      8
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The guard explained that the validity of the museum ticket lasts the whole day.",
+    "zh": "保安解释说，博物馆门票的有效期持续一整天。",
+    "cz": [
+     [
+      "保安",
+      1
+     ],
+     [
+      "解释",
+      2
+     ],
+     [
+      "博物馆",
+      8
+     ],
+     [
+      "门票",
+      9
+     ],
+     [
+      "有效期",
+      5
+     ],
+     [
+      "整天",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "valve",
+  "zh": "阀门",
+  "syllables": [
+   "valve"
+  ],
+  "tones": [
+   3
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "Turn the valve to stop water.",
+    "zh": "转动阀门就能把水关住。",
+    "cz": [
+     [
+      "转动",
+      0
+     ],
+     [
+      "阀门",
+      2
+     ],
+     [
+      "水",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The plumber fixed the broken valve under the sink.",
+    "zh": "水管工修好了水槽下面坏掉的阀门。",
+    "cz": [
+     [
+      "水管工",
+      1
+     ],
+     [
+      "修好",
+      2
+     ],
+     [
+      "水槽",
+      8
+     ],
+     [
+      "阀门",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Dad showed me how the valve controls the water that flows into the garden.",
+    "zh": "爸爸给我看阀门怎样控制流进花园的水。",
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "阀门",
+      5
+     ],
+     [
+      "控制",
+      6
+     ],
+     [
+      "花园",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vault",
+  "zh": "金库",
+  "syllables": [
+   "vault"
+  ],
+  "tones": [
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "The museum vault door is huge.",
+    "zh": "博物馆金库的大门很大。",
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "金库",
+      2
+     ],
+     [
+      "大门",
+      3
+     ],
+     [
+      "很大",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Gold coins were stored safely inside the vault.",
+    "zh": "金币被安全地存放在金库里。",
+    "cz": [
+     [
+      "金币",
+      0
+     ],
+     [
+      "存放",
+      3
+     ],
+     [
+      "金库",
+      7
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The steel door of the vault opens only when two guards turn their keys.",
+    "zh": "金库的钢门只在两名警卫转动钥匙时才打开。",
+    "cz": [
+     [
+      "金库",
+      5
+     ],
+     [
+      "钢门",
+      1
+     ],
+     [
+      "警卫",
+      10
+     ],
+     [
+      "钥匙",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vector",
+  "zh": "向量",
+  "syllables": [
+   "vec",
+   "tor"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "The vector shows the direction.",
+    "zh": "向量表示方向。",
+    "cz": [
+     [
+      "向量",
+      1
+     ],
+     [
+      "表示",
+      2
+     ],
+     [
+      "方向",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "An arrow on the map is a vector.",
+    "zh": "地图上的箭头就是一个向量。",
+    "cz": [
+     [
+      "地图",
+      4
+     ],
+     [
+      "箭头",
+      1
+     ],
+     [
+      "向量",
+      7
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "In science class, a vector uses an arrow to show both size and direction.",
+    "zh": "在科学课上，向量用箭头来表示大小和方向。",
+    "cz": [
+     [
+      "科学",
+      1
+     ],
+     [
+      "课",
+      2
+     ],
+     [
+      "向量",
+      4
+     ],
+     [
+      "箭头",
+      7
+     ],
+     [
+      "方向",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vegetation",
+  "zh": "植被",
+  "syllables": [
+   "veg",
+   "e",
+   "ta",
+   "tion"
+  ],
+  "tones": [
+   1,
+   3,
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "The island has thick vegetation.",
+    "zh": "那座岛上有茂密的植被。",
+    "cz": [
+     [
+      "岛",
+      1
+     ],
+     [
+      "茂密",
+      3
+     ],
+     [
+      "植被",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Dense vegetation covers the ground near the river.",
+    "zh": "茂密的植被覆盖着河边的地面。",
+    "cz": [
+     [
+      "茂密",
+      0
+     ],
+     [
+      "植被",
+      1
+     ],
+     [
+      "覆盖",
+      2
+     ],
+     [
+      "地面",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The rainforest is warm and wet, so vegetation grows quickly there all year.",
+    "zh": "雨林又暖又湿，所以那里的植被全年都长得很快。",
+    "cz": [
+     [
+      "雨林",
+      1
+     ],
+     [
+      "植被",
+      7
+     ],
+     [
+      "长",
+      8
+     ],
+     [
+      "很快",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vein",
+  "zh": "叶脉",
+  "syllables": [
+   "vein"
+  ],
+  "tones": [
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "This leaf has thin veins.",
+    "zh": "这片叶子有细细的叶脉。",
+    "cz": [
+     [
+      "叶子",
+      1
+     ],
+     [
+      "细细",
+      3
+     ],
+     [
+      "叶脉",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Water moves through the veins of a leaf.",
+    "zh": "水沿着叶脉流过叶片。",
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "叶脉",
+      4
+     ],
+     [
+      "叶片",
+      7
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Each vein carries water and food to every part of the big green leaf.",
+    "zh": "每条叶脉都把水分和养分送到大绿叶的每个部分。",
+    "cz": [
+     [
+      "叶脉",
+      1
+     ],
+     [
+      "水分",
+      3
+     ],
+     [
+      "养分",
+      5
+     ],
+     [
+      "绿叶",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vengeance",
+  "zh": "复仇",
+  "syllables": [
+   "ven",
+   "geance"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "She gave up her vengeance.",
+    "zh": "她放下了复仇。",
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "放下",
+      1
+     ],
+     [
+      "复仇",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The kind king chose forgiveness over vengeance.",
+    "zh": "善良的国王选择了原谅，而不是复仇。",
+    "cz": [
+     [
+      "善良",
+      1
+     ],
+     [
+      "国王",
+      2
+     ],
+     [
+      "原谅",
+      4
+     ],
+     [
+      "复仇",
+      6
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "At the end of the tale, the knight gives up vengeance and rides home.",
+    "zh": "故事结尾，骑士放弃了复仇，骑马回家。",
+    "cz": [
+     [
+      "结尾",
+      5
+     ],
+     [
+      "骑士",
+      7
+     ],
+     [
+      "放弃",
+      8
+     ],
+     [
+      "复仇",
+      10
+     ],
+     [
+      "骑马",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "vent",
+  "zh": "通风口",
+  "syllables": [
+   "vent"
+  ],
+  "tones": [
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "Hot air leaves through the vent.",
+    "zh": "热空气从通风口排出去。",
+    "cz": [
+     [
+      "热",
+      0
+     ],
+     [
+      "空气",
+      1
+     ],
+     [
+      "通风口",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The dryer pushes warm air out through a vent.",
+    "zh": "烘干机把暖空气从一个通风口吹出去。",
+    "cz": [
+     [
+      "烘干机",
+      1
+     ],
+     [
+      "暖",
+      3
+     ],
+     [
+      "空气",
+      4
+     ],
+     [
+      "通风口",
+      8
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Fresh air comes into the room through a small vent near the window.",
+    "zh": "新鲜空气从窗边的小通风口进入房间。",
+    "cz": [
+     [
+      "新鲜",
+      0
+     ],
+     [
+      "空气",
+      1
+     ],
+     [
+      "窗边",
+      12
+     ],
+     [
+      "通风口",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ventilate",
+  "zh": "通风",
+  "syllables": [
+   "ven",
+   "ti",
+   "late"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "We ventilate the room daily.",
+    "zh": "我们每天给房间通风。",
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "每天",
+      4
+     ],
+     [
+      "房间",
+      3
+     ],
+     [
+      "通风",
+      1
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Please ventilate the kitchen after you cook dinner.",
+    "zh": "做完晚饭后，请让厨房通风。",
+    "cz": [
+     [
+      "晚饭",
+      7
+     ],
+     [
+      "请",
+      0
+     ],
+     [
+      "厨房",
+      3
+     ],
+     [
+      "通风",
+      1
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The new classroom has big windows that ventilate the space while students paint.",
+    "zh": "新教室的大窗户能在学生画画时给空间通风。",
+    "cz": [
+     [
+      "教室",
+      2
+     ],
+     [
+      "窗户",
+      5
+     ],
+     [
+      "学生",
+      11
+     ],
+     [
+      "画画",
+      12
+     ],
+     [
+      "通风",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "venus",
+  "zh": "金星",
+  "syllables": [
+   "ve",
+   "nus"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "Venus is a bright planet.",
+    "zh": "金星是一颗明亮的行星。",
+    "cz": [
+     [
+      "金星",
+      0
+     ],
+     [
+      "明亮",
+      3
+     ],
+     [
+      "行星",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "You can see Venus shining in the evening sky.",
+    "zh": "你能在傍晚的天空看到闪亮的金星。",
+    "cz": [
+     [
+      "傍晚",
+      7
+     ],
+     [
+      "天空",
+      8
+     ],
+     [
+      "金星",
+      3
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Venus is so bright that people once mistook it for two different stars.",
+    "zh": "金星太亮了，古人一度以为它是两颗不同的星星。",
+    "cz": [
+     [
+      "金星",
+      0
+     ],
+     [
+      "亮",
+      3
+     ],
+     [
+      "古人",
+      5
+     ],
+     [
+      "以为",
+      7
+     ],
+     [
+      "星星",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "verbal",
+  "zh": "口头的",
+  "syllables": [
+   "ver",
+   "bal"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "She gave a verbal answer.",
+    "zh": "她给了一个口头的回答。",
+    "cz": [
+     [
+      "口头",
+      3
+     ],
+     [
+      "回答",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The teacher gave every student verbal praise today.",
+    "zh": "老师今天给了每个学生口头表扬。",
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "今天",
+      7
+     ],
+     [
+      "口头",
+      5
+     ],
+     [
+      "表扬",
+      6
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Instead of a written test, the students took a verbal quiz about the story.",
+    "zh": "代替笔试，学生们参加了一场关于故事的口头测验。",
+    "cz": [
+     [
+      "笔试",
+      4
+     ],
+     [
+      "学生",
+      6
+     ],
+     [
+      "故事",
+      13
+     ],
+     [
+      "口头",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "verdict",
+  "zh": "裁决",
+  "syllables": [
+   "ver",
+   "dict"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "The judge read the verdict.",
+    "zh": "法官宣读了裁决。",
+    "cz": [
+     [
+      "法官",
+      1
+     ],
+     [
+      "宣读",
+      2
+     ],
+     [
+      "裁决",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The referee announced his verdict after the race.",
+    "zh": "裁判在赛后宣布了他的裁决。",
+    "cz": [
+     [
+      "裁判",
+      1
+     ],
+     [
+      "赛后",
+      7
+     ],
+     [
+      "宣布",
+      2
+     ],
+     [
+      "裁决",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "After checking the photo finish, the judges finally gave their verdict in the race.",
+    "zh": "查看照片判定后，裁判们终于给出了这场比赛的裁决。",
+    "cz": [
+     [
+      "照片",
+      3
+     ],
+     [
+      "判定",
+      4
+     ],
+     [
+      "裁判",
+      6
+     ],
+     [
+      "比赛",
+      13
+     ],
+     [
+      "裁决",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "verge",
+  "zh": "边缘",
+  "syllables": [
+   "verge"
+  ],
+  "tones": [
+   3
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "The path ends at the verge.",
+    "zh": "小路一直延伸到边缘。",
+    "cz": [
+     [
+      "小路",
+      1
+     ],
+     [
+      "边缘",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "The old tree is on the verge of falling.",
+    "zh": "那棵老树正处于倒下的边缘。",
+    "cz": [
+     [
+      "老树",
+      2
+     ],
+     [
+      "倒下",
+      8
+     ],
+     [
+      "边缘",
+      6
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The team trained hard and is now on the verge of winning the cup.",
+    "zh": "球队刻苦训练，现在已处于捧杯的边缘。",
+    "cz": [
+     [
+      "球队",
+      1
+     ],
+     [
+      "训练",
+      2
+     ],
+     [
+      "捧杯",
+      13
+     ],
+     [
+      "边缘",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "versatile",
+  "zh": "多才多艺的",
+  "syllables": [
+   "ver",
+   "sa",
+   "tile"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "He is a versatile player.",
+    "zh": "他是一名多才多艺的球员。",
+    "cz": [
+     [
+      "多才多艺",
+      3
+     ],
+     [
+      "球员",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "This versatile knife can cut bread, fruit, and cheese.",
+    "zh": "这把多用途的刀能切面包、水果和奶酪。",
+    "cz": [
+     [
+      "多用途",
+      1
+     ],
+     [
+      "刀",
+      2
+     ],
+     [
+      "面包",
+      5
+     ],
+     [
+      "水果",
+      6
+     ],
+     [
+      "奶酪",
+      8
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "Maya is a versatile musician who plays the piano, the violin, and the drums.",
+    "zh": "玛雅是一位多才多艺的音乐人，会弹钢琴、拉小提琴、打架子鼓。",
+    "cz": [
+     [
+      "玛雅",
+      0
+     ],
+     [
+      "多才多艺",
+      3
+     ],
+     [
+      "音乐",
+      4
+     ],
+     [
+      "钢琴",
+      8
+     ],
+     [
+      "小提琴",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "verse",
+  "zh": "诗句",
+  "syllables": [
+   "verse"
+  ],
+  "tones": [
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "Please read this verse aloud.",
+    "zh": "请大声朗读这一诗句。",
+    "cz": [
+     [
+      "大声",
+      4
+     ],
+     [
+      "朗读",
+      1
+     ],
+     [
+      "诗句",
+      3
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "She wrote a short verse about the autumn leaves.",
+    "zh": "她为秋日的落叶写了一小段诗句。",
+    "cz": [
+     [
+      "秋日",
+      7
+     ],
+     [
+      "落叶",
+      8
+     ],
+     [
+      "诗句",
+      4
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The class memorized every verse of the poem before the school show.",
+    "zh": "全班同学在学校演出前背熟了这首诗的每段诗句。",
+    "cz": [
+     [
+      "全班",
+      1
+     ],
+     [
+      "学校",
+      10
+     ],
+     [
+      "演出",
+      11
+     ],
+     [
+      "诗句",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "versus",
+  "zh": "对抗",
+  "syllables": [
+   "ver",
+   "sus"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "pos": "prep",
+  "lv": 7,
+  "sents": [
+   {
+    "g": 1,
+    "t": "Today it is red versus blue.",
+    "zh": "今天是红队对抗蓝队。",
+    "cz": [
+     [
+      "今天",
+      0
+     ],
+     [
+      "红队",
+      3
+     ],
+     [
+      "对抗",
+      4
+     ],
+     [
+      "蓝队",
+      5
+     ]
+    ]
+   },
+   {
+    "g": 2,
+    "t": "Saturday's game is the Lions versus the Tigers.",
+    "zh": "周六的比赛是狮队对抗虎队。",
+    "cz": [
+     [
+      "周六",
+      0
+     ],
+     [
+      "比赛",
+      1
+     ],
+     [
+      "狮队",
+      4
+     ],
+     [
+      "对抗",
+      5
+     ],
+     [
+      "虎队",
+      7
+     ]
+    ]
+   },
+   {
+    "g": 3,
+    "t": "The final match is the Eagles versus the Wolves under the bright lights.",
+    "zh": "决赛是鹰队对抗狼队，灯光十分明亮。",
+    "cz": [
+     [
+      "决赛",
+      1
+     ],
+     [
+      "鹰队",
+      5
+     ],
+     [
+      "对抗",
+      6
+     ],
+     [
+      "狼队",
+      8
+     ],
+     [
+      "明亮",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

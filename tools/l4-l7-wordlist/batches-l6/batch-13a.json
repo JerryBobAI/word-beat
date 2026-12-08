@@ -1,0 +1,327 @@
+[
+ {
+  "word": "insight",
+  "zh": "洞察力",
+  "syllables": ["in", "sight"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The book gave me insight.", "zh": "这本书给了我洞察力。", "g": 1, "cz": [["这本书", 1], ["给了", 2], ["洞察力", 4]]},
+   {"t": "Her insight helped the team solve the problem.", "zh": "她的洞察力帮助团队解决了问题。", "g": 2, "cz": [["她的洞察力", 1], ["帮助", 2], ["团队", 4], ["解决", 5], ["问题", 7]]},
+   {"t": "Talking to Grandpa gives me new insight into how things work in the world.", "zh": "和爷爷聊天让我对事物的运作有了新的洞察。", "g": 3, "cz": [["和爷爷聊天", 2], ["事物", 9], ["运作", 10], ["新的洞察", 6]]}
+  ]
+ },
+ {
+  "word": "insignificant",
+  "zh": "微不足道",
+  "syllables": ["in", "sig", "nif", "i", "cant"],
+  "tones": [2, 4, 3, 1, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "A tiny bug looks insignificant.", "zh": "一只小虫子看起来微不足道。", "g": 1, "cz": [["小虫子", 2], ["看起来", 3], ["微不足道", 4]]},
+   {"t": "One drop seems insignificant in the big ocean.", "zh": "一滴水在大海里显得微不足道。", "g": 2, "cz": [["一滴水", 0], ["大海", 6], ["显得", 2], ["微不足道", 3]]},
+   {"t": "Even an insignificant mistake can change the final result of the science experiment.", "zh": "即使一个微不足道的错误也能改变科学实验的最终结果。", "g": 3, "cz": [["即使一个微不足道的错误", 2], ["改变", 5], ["科学实验", 11], ["最终结果", 8]]}
+  ]
+ },
+ {
+  "word": "inspection",
+  "zh": "检查",
+  "syllables": ["in", "spec", "tion"],
+  "tones": [2, 1, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The doctor made a careful inspection.", "zh": "医生做了仔细的检查。", "g": 1, "cz": [["医生", 1], ["做了", 2], ["仔细的检查", 5]]},
+   {"t": "Every toy passes a safety inspection first.", "zh": "每个玩具都要先通过安全检查。", "g": 2, "cz": [["每个玩具", 0], ["先通过", 2], ["安全检查", 5]]},
+   {"t": "During the inspection, the teacher found that our classroom was clean and tidy.", "zh": "在检查过程中，老师发现我们的教室干净又整洁。", "g": 3, "cz": [["检查", 2], ["老师", 4], ["发现", 5], ["教室", 8], ["干净又整洁", 10]]}
+  ]
+ },
+ {
+  "word": "install",
+  "zh": "安装",
+  "syllables": ["in", "stall"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Dad will install a new light.", "zh": "爸爸要安装一盏新灯。", "g": 1, "cz": [["爸爸", 0], ["安装", 2], ["新灯", 4]]},
+   {"t": "Please install this fun game on the computer.", "zh": "请把这个有趣的游戏安装到电脑上。", "g": 2, "cz": [["请", 0], ["有趣的游戏", 4], ["安装", 1], ["电脑", 6]]},
+   {"t": "The workers will install new windows in our school library next Monday morning.", "zh": "工人们下周一早上要在我们学校图书馆安装新窗户。", "g": 3, "cz": [["工人们", 1], ["下周一早上", 10], ["学校图书馆", 8], ["安装", 3], ["新窗户", 5]]}
+  ]
+ },
+ {
+  "word": "installation",
+  "zh": "安装，装置",
+  "syllables": ["in", "stal", "la", "tion"],
+  "tones": [2, 5, 1, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The installation took two hours.", "zh": "安装花了两个小时。", "g": 1, "cz": [["安装", 1], ["花了", 2], ["两个小时", 3]]},
+   {"t": "The installation of the new swing was quick.", "zh": "新秋千的安装很快。", "g": 2, "cz": [["新秋千", 5], ["安装", 1], ["很快", 6]]},
+   {"t": "The installation of the new playground equipment made all the children jump with joy.", "zh": "新游乐场设施的安装让所有孩子高兴得跳了起来。", "g": 3, "cz": [["游乐场设施", 5], ["安装", 1], ["孩子", 10], ["跳了起来", 11]]}
+  ]
+ },
+ {
+  "word": "instance",
+  "zh": "例子，实例",
+  "syllables": ["in", "stance"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Give me an instance, please.", "zh": "请给我举一个例子。", "g": 1, "cz": [["请", 4], ["给我", 1], ["一个例子", 3]]},
+   {"t": "For instance, cats can sleep for many hours.", "zh": "比如说，猫能睡上好几个小时。", "g": 2, "cz": [["比如说", 1], ["猫", 2], ["睡", 4], ["好几个小时", 6]]},
+   {"t": "In some instances, young birds leave their nest before they can really fly well.", "zh": "在一些实例中，小鸟还不会很好飞时就离开了巢。", "g": 3, "cz": [["一些实例", 2], ["小鸟", 4], ["离开", 5], ["巢", 7]]}
+  ]
+ },
+ {
+  "word": "instantly",
+  "zh": "立刻",
+  "syllables": ["in", "stant", "ly"],
+  "tones": [2, 4, 1],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "The light turned on instantly.", "zh": "灯立刻就亮了。", "g": 1, "cz": [["灯", 1], ["立刻", 4], ["亮", 2]]},
+   {"t": "When I pressed the button, the door opened instantly.", "zh": "我一按按钮，门立刻就开了。", "g": 2, "cz": [["按钮", 4], ["门", 6], ["立刻", 8], ["开", 7]]},
+   {"t": "The little dog ran to the door instantly when it heard its owner.", "zh": "小狗一听到主人的声音，立刻跑向门口。", "g": 3, "cz": [["小狗", 2], ["主人", 11], ["立刻", 7], ["门口", 6]]}
+  ]
+ },
+ {
+  "word": "instinct",
+  "zh": "本能",
+  "syllables": ["in", "stinct"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Birds build nests by instinct.", "zh": "鸟凭本能筑巢。", "g": 1, "cz": [["鸟", 0], ["本能", 4], ["筑巢", 1]]},
+   {"t": "Little babies drink milk by instinct, not by learning.", "zh": "小婴儿喝奶靠本能，不是靠学习。", "g": 2, "cz": [["小婴儿", 1], ["喝", 2], ["奶", 3], ["本能", 5], ["学习", 8]]},
+   {"t": "When danger comes, animals run away because their instinct keeps them safe from harm.", "zh": "危险来临时，动物会逃跑，因为本能保护它们远离伤害。", "g": 3, "cz": [["危险", 1], ["动物", 3], ["逃跑", 4], ["本能", 8], ["保护", 9], ["伤害", 13]]}
+  ]
+ },
+ {
+  "word": "insufficient",
+  "zh": "不足的",
+  "syllables": ["in", "suf", "fi", "cient"],
+  "tones": [2, 4, 1, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Our water supply is insufficient.", "zh": "我们的水供应不足。", "g": 1, "cz": [["我们的水供应", 2], ["不足", 4]]},
+   {"t": "The team lost because their time was insufficient.", "zh": "队伍输了，因为他们的时间不足。", "g": 2, "cz": [["队伍", 1], ["输了", 2], ["时间", 5], ["不足", 7]]},
+   {"t": "The plant turned yellow because the sunlight in that corner was insufficient for it.", "zh": "因为角落里的阳光对它来说不足，那株植物变黄了。", "g": 3, "cz": [["阳光", 6], ["不足", 11], ["植物", 1], ["变黄", 2]]}
+  ]
+ },
+ {
+  "word": "insult",
+  "zh": "侮辱",
+  "syllables": ["in", "sult"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "That word is an insult.", "zh": "那个词是一种侮辱。", "g": 1, "cz": [["那个词", 1], ["侮辱", 4]]},
+   {"t": "He felt sad because the words were an insult.", "zh": "他很难过，因为那些话是一种侮辱。", "g": 2, "cz": [["难过", 1], ["那些话", 5], ["侮辱", 8]]},
+   {"t": "A friend never uses an insult to hurt others, even during an angry game.", "zh": "即使是生气时打游戏，朋友也从不侮辱别人。", "g": 3, "cz": [["生气", 12], ["朋友", 1], ["侮辱", 5], ["别人", 8]]}
+  ]
+ },
+ {
+  "word": "integrate",
+  "zh": "融合",
+  "syllables": ["in", "te", "grate"],
+  "tones": [2, 1, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "We integrate art into math class.", "zh": "我们把艺术融入数学课。", "g": 1, "cz": [["我们", 0], ["融入", 1], ["数学课", 4]]},
+   {"t": "The school will integrate music into science lessons.", "zh": "学校要把音乐融入科学课。", "g": 2, "cz": [["学校", 1], ["音乐", 4], ["融入", 3], ["科学课", 6]]},
+   {"t": "The student tried hard to integrate into our class and soon made many friends.", "zh": "那个学生努力融入我们班，很快交到了许多朋友。", "g": 3, "cz": [["学生", 1], ["融入", 5], ["我们班", 8], ["朋友", 13]]}
+  ]
+ },
+ {
+  "word": "intellectual",
+  "zh": "智力的",
+  "syllables": ["in", "tel", "lec", "tual"],
+  "tones": [2, 3, 1, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Chess is an intellectual game.", "zh": "国际象棋是智力游戏。", "g": 1, "cz": [["国际象棋", 0], ["智力游戏", 3]]},
+   {"t": "Reading hard books gives your intellectual side exercise.", "zh": "读书能锻炼你的智力。", "g": 2, "cz": [["读书", 0], ["锻炼", 3], ["智力", 5]]},
+   {"t": "My intellectual uncle loves asking questions about science, history and how everything works.", "zh": "爱动脑的舅舅喜欢问关于科学、历史和万物运作的问题。", "g": 3, "cz": [["爱动脑", 1], ["舅舅", 2], ["喜欢问", 3], ["科学", 7], ["历史", 8]]}
+  ]
+ },
+ {
+  "word": "intelligent",
+  "zh": "聪明的",
+  "syllables": ["in", "tel", "li", "gent"],
+  "tones": [2, 3, 1, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Dolphins are very intelligent animals.", "zh": "海豚是非常聪明的动物。", "g": 1, "cz": [["海豚", 0], ["聪明", 3], ["动物", 4]]},
+   {"t": "My parrot is so intelligent that it can count.", "zh": "我的鹦鹉聪明极了，还会数数。", "g": 2, "cz": [["鹦鹉", 1], ["聪明", 4], ["数数", 8]]},
+   {"t": "Scientists say crows are intelligent birds that can use small sticks to get food.", "zh": "科学家说乌鸦是聪明的鸟，会用小树枝弄到食物。", "g": 3, "cz": [["科学家", 0], ["乌鸦", 2], ["聪明", 4], ["树枝", 9], ["食物", 12]]}
+  ]
+ },
+ {
+  "word": "intense",
+  "zh": "强烈的",
+  "syllables": ["in", "tense"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The sun is intense today.", "zh": "今天阳光很强烈。", "g": 1, "cz": [["今天", 4], ["阳光", 1], ["强烈", 3]]},
+   {"t": "The football game was intense until the last minute.", "zh": "足球比赛直到最后一分钟都很激烈。", "g": 2, "cz": [["足球比赛", 1], ["最后一分钟", 7], ["激烈", 4]]},
+   {"t": "The heat became so intense that we decided to stay inside and drink juice.", "zh": "太阳太强烈了，我们决定待在屋里喝果汁。", "g": 3, "cz": [["强烈", 4], ["待在屋里", 9], ["果汁", 13]]}
+  ]
+ },
+ {
+  "word": "intensity",
+  "zh": "强度",
+  "syllables": ["in", "ten", "si", "ty"],
+  "tones": [2, 4, 1, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Turn down the light's intensity.", "zh": "把灯的强度调低。", "g": 1, "cz": [["灯", 3], ["强度", 4], ["调低", 0]]},
+   {"t": "The storm grew in intensity during the night.", "zh": "风暴在夜里强度越来越大。", "g": 2, "cz": [["风暴", 1], ["夜里", 6], ["强度", 4], ["越来越大", 2]]},
+   {"t": "The coach asked us to train with more intensity to win the game.", "zh": "教练要我们加大训练强度，才能赢得比赛。", "g": 3, "cz": [["教练", 1], ["训练", 5], ["强度", 8], ["赢得", 10], ["比赛", 12]]}
+  ]
+ },
+ {
+  "word": "intensive",
+  "zh": "强化的",
+  "syllables": ["in", "ten", "sive"],
+  "tones": [2, 4, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "She took an intensive swimming course.", "zh": "她上强化游泳课。", "g": 1, "cz": [["她", 0], ["强化", 3], ["游泳课", 4]]},
+   {"t": "We did intensive practice before the big exam.", "zh": "大考前我们做了强化练习。", "g": 2, "cz": [["大考前", 4], ["我们", 0], ["强化练习", 2]]},
+   {"t": "Grandma needed intensive care at the hospital, so we visited her every day.", "zh": "奶奶在医院需要精心照料，我们每天都去看她。", "g": 3, "cz": [["奶奶", 0], ["医院", 6], ["精心照料", 2], ["每天都去", 9]]}
+  ]
+ },
+ {
+  "word": "intentional",
+  "zh": "故意的",
+  "syllables": ["in", "ten", "tion", "al"],
+  "tones": [2, 4, 3, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Was that mistake intentional or not?", "zh": "那个错误是故意的吗？", "g": 1, "cz": [["错误", 2], ["故意", 3]]},
+   {"t": "Breaking my kite was intentional, not an accident.", "zh": "弄坏我的风筝是故意的，不是意外。", "g": 2, "cz": [["弄坏", 0], ["风筝", 2], ["故意", 4], ["意外", 7]]},
+   {"t": "The referee saw the foul was intentional and gave a red card.", "zh": "裁判看到犯规是故意的，就出示了红牌。", "g": 3, "cz": [["裁判", 1], ["犯规", 4], ["故意", 6], ["红牌", 10]]}
+  ]
+ },
+ {
+  "word": "interaction",
+  "zh": "互动",
+  "syllables": ["in", "ter", "ac", "tion"],
+  "tones": [2, 1, 4, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Our game needs more interaction.", "zh": "我们的游戏需要更多互动。", "g": 1, "cz": [["我们的游戏", 1], ["更多", 3], ["互动", 4]]},
+   {"t": "The teacher encouraged interaction between students during group work.", "zh": "老师鼓励学生在小组活动中互动。", "g": 2, "cz": [["老师", 1], ["鼓励", 2], ["学生", 5], ["互动", 3]]},
+   {"t": "Playing team sports gives children healthy interaction with friends and helps them learn.", "zh": "团体运动让孩子与朋友健康互动，帮助他们学习。", "g": 3, "cz": [["团体运动", 2], ["孩子", 4], ["朋友", 8], ["互动", 6], ["学习", 12]]}
+  ]
+ },
+ {
+  "word": "interfere",
+  "zh": "干扰，干涉",
+  "syllables": ["in", "ter", "fere"],
+  "tones": [2, 1, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Please don't interfere with my game.", "zh": "请不要干扰我的游戏。", "g": 1, "cz": [["请", 0], ["不要", 1], ["干扰", 2], ["游戏", 5]]},
+   {"t": "Loud noise can interfere with your sleep at night.", "zh": "巨大的噪音会在夜里干扰你的睡眠。", "g": 2, "cz": [["噪音", 1], ["夜里", 8], ["干扰", 3], ["睡眠", 6]]},
+   {"t": "Moms and dads should not interfere when children can solve their small problems themselves.", "zh": "当孩子能自己解决小问题时，父母不该干涉。", "g": 3, "cz": [["孩子", 7], ["小问题", 11], ["父母", 0], ["干涉", 5]]}
+  ]
+ },
+ {
+  "word": "interference",
+  "zh": "干扰",
+  "syllables": ["in", "ter", "fer", "ence"],
+  "tones": [2, 1, 4, 3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "There is interference on the TV.", "zh": "电视上有干扰。", "g": 1, "cz": [["电视", 4], ["上有", 1], ["干扰", 2]]},
+   {"t": "The radio failed because of interference from the storm.", "zh": "因为风暴的干扰，收音机坏了。", "g": 2, "cz": [["风暴", 8], ["干扰", 5], ["收音机", 1]]},
+   {"t": "Too much interference from people can stop a child from finishing homework on time.", "zh": "别人的干扰太多会让孩子无法按时完成作业。", "g": 3, "cz": [["别人的干扰", 2], ["孩子", 8], ["按时", 12], ["作业", 11]]}
+  ]
+ },
+ {
+  "word": "interior",
+  "zh": "内部",
+  "syllables": ["in", "te", "ri", "or"],
+  "tones": [2, 1, 3, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The car's interior is clean.", "zh": "汽车内部很干净。", "g": 1, "cz": [["汽车", 1], ["内部", 2], ["干净", 4]]},
+   {"t": "The interior of the tent was warm and dry.", "zh": "帐篷里面又暖和又干燥。", "g": 2, "cz": [["帐篷", 4], ["里面", 1], ["暖和", 6], ["干燥", 8]]},
+   {"t": "The interior walls of our classroom were painted bright yellow over the summer holiday.", "zh": "暑假期间，我们教室的内部墙壁被刷成了明亮的黄色。", "g": 3, "cz": [["暑假", 12], ["教室", 5], ["内部", 1], ["黄色", 9]]}
+  ]
+ },
+ {
+  "word": "intermediate",
+  "zh": "中级的",
+  "syllables": ["in", "ter", "me", "di", "ate"],
+  "tones": [2, 1, 3, 4, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "This is an intermediate level.", "zh": "这是中级水平。", "g": 1, "cz": [["这是", 0], ["中级", 3], ["水平", 4]]},
+   {"t": "The intermediate class is harder than the beginner one.", "zh": "中级班比初级班难。", "g": 2, "cz": [["中级班", 1], ["初级班", 7], ["难", 4]]},
+   {"t": "My sister swims at an intermediate level now, so she practices in the pool.", "zh": "我姐姐现在游到了中级水平，所以在泳池练习。", "g": 3, "cz": [["姐姐", 1], ["中级", 5], ["泳池", 13], ["练习", 10]]}
+  ]
+ },
+ {
+  "word": "intern",
+  "zh": "实习生",
+  "syllables": ["in", "tern"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The intern helps the doctor.", "zh": "实习生帮助医生。", "g": 1, "cz": [["实习生", 1], ["帮助", 2], ["医生", 4]]},
+   {"t": "My cousin works as an intern at a hospital.", "zh": "我表哥在一家医院当实习生。", "g": 2, "cz": [["表哥", 1], ["医院", 8], ["实习生", 5]]},
+   {"t": "Last summer, an intern at the zoo taught us how they feed the penguins.", "zh": "去年夏天，动物园的实习生教我们怎么喂企鹅。", "g": 3, "cz": [["夏天", 1], ["动物园", 6], ["实习生", 3], ["喂", 11], ["企鹅", 13]]}
+  ]
+ },
+ {
+  "word": "internal",
+  "zh": "内部的",
+  "syllables": ["in", "ter", "nal"],
+  "tones": [2, 1, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The clock has an internal battery.", "zh": "这个钟有内部电池。", "g": 1, "cz": [["钟", 1], ["内部", 4], ["电池", 5]]},
+   {"t": "Doctors look at your internal organs with special machines.", "zh": "医生用特殊的机器检查你的内脏。", "g": 2, "cz": [["医生", 0], ["机器", 8], ["检查", 1], ["内脏", 4]]},
+   {"t": "The country built internal roads so people in small towns could travel easily.", "zh": "国家修建了内部道路，小镇的人们出行更方便了。", "g": 3, "cz": [["国家", 1], ["内部道路", 3], ["小镇", 9], ["出行", 11]]}
+  ]
+ },
+ {
+  "word": "interpret",
+  "zh": "口译，解释",
+  "syllables": ["in", "ter", "pret"],
+  "tones": [2, 1, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Can you interpret this word?", "zh": "你能解释这个词吗？", "g": 1, "cz": [["你", 1], ["解释", 2], ["这个词", 3]]},
+   {"t": "The robot can interpret simple hand signs.", "zh": "机器人能解读简单的手势。", "g": 2, "cz": [["机器人", 1], ["解读", 3], ["手势", 5]]},
+   {"t": "The guide will interpret the old stories on the temple walls for visiting tourists.", "zh": "导游会为游客讲解寺庙墙上的古老故事。", "g": 3, "cz": [["导游", 1], ["游客", 12], ["讲解", 3], ["故事", 6]]}
+  ]
+ }
+]

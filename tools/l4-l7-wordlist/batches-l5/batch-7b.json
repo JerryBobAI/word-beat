@@ -1,0 +1,1891 @@
+[
+ {
+  "word": "circus",
+  "zh": "马戏团",
+  "syllables": [
+   "cir",
+   "cus"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The circus is fun.",
+    "zh": "马戏团很有趣。",
+    "g": 1,
+    "cz": [
+     [
+      "马戏团",
+      1
+     ],
+     [
+      "有趣",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We watched a funny clown at the circus.",
+    "zh": "我们在马戏团看了一个滑稽的小丑。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "马戏团",
+      7
+     ],
+     [
+      "小丑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My family went to the circus last Saturday and saw tigers jump through rings.",
+    "zh": "上周六，我们全家去看了马戏，看见老虎跳过火圈。",
+    "g": 3,
+    "cz": [
+     [
+      "上周六",
+      6
+     ],
+     [
+      "我们全家",
+      1
+     ],
+     [
+      "马戏",
+      5
+     ],
+     [
+      "老虎",
+      10
+     ],
+     [
+      "火圈",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "citizen",
+  "zh": "公民",
+  "syllables": [
+   "cit",
+   "i",
+   "zen"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Every citizen can vote here.",
+    "zh": "每个公民都可以在这里投票。",
+    "g": 1,
+    "cz": [
+     [
+      "公民",
+      1
+     ],
+     [
+      "投票",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My uncle is a good citizen in our city.",
+    "zh": "我叔叔是我们市里的一个好公民。",
+    "g": 2,
+    "cz": [
+     [
+      "我叔叔",
+      1
+     ],
+     [
+      "市里",
+      8
+     ],
+     [
+      "好公民",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A good citizen keeps the streets clean and helps old people cross the road.",
+    "zh": "好公民会保持街道整洁，还会帮助老人过马路。",
+    "g": 3,
+    "cz": [
+     [
+      "好公民",
+      2
+     ],
+     [
+      "街道",
+      5
+     ],
+     [
+      "帮助",
+      8
+     ],
+     [
+      "老人",
+      10
+     ],
+     [
+      "过马路",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "civil",
+  "zh": "公民的",
+  "syllables": [
+   "ci",
+   "vil"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Civil rights are very important.",
+    "zh": "公民权利非常重要。",
+    "g": 1,
+    "cz": [
+     [
+      "公民权利",
+      0
+     ],
+     [
+      "重要",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We learn about civil rights in history class.",
+    "zh": "我们在历史课上学习公民权利。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "历史课",
+      6
+     ],
+     [
+      "公民权利",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher told us that civil rights help everyone live together in peace.",
+    "zh": "老师告诉我们，公民权利帮助所有人和平地生活在一起。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "我们",
+      2
+     ],
+     [
+      "公民权利",
+      5
+     ],
+     [
+      "所有人",
+      8
+     ],
+     [
+      "和平",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "civilian",
+  "zh": "平民",
+  "syllables": [
+   "ci",
+   "vil",
+   "ian"
+  ],
+  "tones": [
+   5,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The kind civilian helped us.",
+    "zh": "那位善良的平民帮助了我们。",
+    "g": 1,
+    "cz": [
+     [
+      "平民",
+      2
+     ],
+     [
+      "帮助",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Soldiers protect every civilian in the city.",
+    "zh": "士兵保护城里的每一个平民。",
+    "g": 2,
+    "cz": [
+     [
+      "士兵",
+      0
+     ],
+     [
+      "保护",
+      1
+     ],
+     [
+      "城里",
+      5
+     ],
+     [
+      "平民",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "During the flood, many kind civilians gave food and water to the villagers.",
+    "zh": "洪水期间，许多善良的平民给村民们送去了食物和水。",
+    "g": 3,
+    "cz": [
+     [
+      "洪水期间",
+      0
+     ],
+     [
+      "许多",
+      3
+     ],
+     [
+      "平民",
+      5
+     ],
+     [
+      "食物",
+      7
+     ],
+     [
+      "水",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "civilization",
+  "zh": "文明",
+  "syllables": [
+   "ci",
+   "vi",
+   "li",
+   "za",
+   "tion"
+  ],
+  "tones": [
+   5,
+   5,
+   5,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "China has an old civilization.",
+    "zh": "中国有古老的文明。",
+    "g": 1,
+    "cz": [
+     [
+      "中国",
+      0
+     ],
+     [
+      "古老",
+      3
+     ],
+     [
+      "文明",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The museum shows stories of an old civilization.",
+    "zh": "博物馆展示了古老文明的故事。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "古老文明",
+      7
+     ],
+     [
+      "故事",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher says the ancient civilization of Egypt built the great pyramids long ago.",
+    "zh": "老师说，古埃及文明很久以前建造了伟大的金字塔。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "古埃及文明",
+      5
+     ],
+     [
+      "很久以前",
+      12
+     ],
+     [
+      "金字塔",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "clarify",
+  "zh": "澄清",
+  "syllables": [
+   "clar",
+   "i",
+   "fy"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Can you clarify this word?",
+    "zh": "你能澄清这个词吗？",
+    "g": 1,
+    "cz": [
+     [
+      "澄清",
+      2
+     ],
+     [
+      "词",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher will clarify the hard question for us.",
+    "zh": "老师会为我们澄清这个难题。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "澄清",
+      3
+     ],
+     [
+      "难题",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Please clarify your answer so that all the students can understand it easily.",
+    "zh": "请澄清你的答案，让所有学生都能轻松理解。",
+    "g": 3,
+    "cz": [
+     [
+      "澄清",
+      1
+     ],
+     [
+      "答案",
+      2
+     ],
+     [
+      "学生",
+      7
+     ],
+     [
+      "理解",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "classic",
+  "zh": "经典的",
+  "syllables": [
+   "clas",
+   "sic"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is a classic story.",
+    "zh": "这是一个经典的故事。",
+    "g": 1,
+    "cz": [
+     [
+      "经典",
+      3
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa loves reading classic tales about brave heroes.",
+    "zh": "爷爷喜欢读关于勇敢英雄的经典故事。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "英雄",
+      7
+     ],
+     [
+      "经典",
+      3
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "That old song is a classic, and my parents still sing it today.",
+    "zh": "那首老歌是经典，我父母今天还会唱它。",
+    "g": 3,
+    "cz": [
+     [
+      "老歌",
+      2
+     ],
+     [
+      "经典",
+      5
+     ],
+     [
+      "父母",
+      8
+     ],
+     [
+      "唱",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "classical",
+  "zh": "古典的",
+  "syllables": [
+   "clas",
+   "si",
+   "cal"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "I like classical music.",
+    "zh": "我喜欢古典音乐。",
+    "g": 1,
+    "cz": [
+     [
+      "古典音乐",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom plays classical music on the piano every night.",
+    "zh": "妈妈每天晚上用钢琴弹古典音乐。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "每天晚上",
+      7
+     ],
+     [
+      "钢琴",
+      6
+     ],
+     [
+      "古典音乐",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Our school has a classical music club where students listen to Beethoven and Mozart.",
+    "zh": "我们学校有古典音乐社团，学生们在那里听贝多芬和莫扎特。",
+    "g": 3,
+    "cz": [
+     [
+      "我们学校",
+      1
+     ],
+     [
+      "古典音乐",
+      4
+     ],
+     [
+      "学生",
+      8
+     ],
+     [
+      "贝多芬",
+      11
+     ],
+     [
+      "莫扎特",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "classify",
+  "zh": "分类",
+  "syllables": [
+   "clas",
+   "si",
+   "fy"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Let us classify these cards.",
+    "zh": "我们来把这些卡片分类。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "卡片",
+      4
+     ],
+     [
+      "分类",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Please classify your toys and put them away.",
+    "zh": "请把你的玩具分类收好。",
+    "g": 2,
+    "cz": [
+     [
+      "玩具",
+      3
+     ],
+     [
+      "分类",
+      1
+     ],
+     [
+      "收好",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In science class, we classify leaves by their shape, size, and color.",
+    "zh": "在科学课上，我们按形状、大小和颜色给树叶分类。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      1
+     ],
+     [
+      "形状",
+      8
+     ],
+     [
+      "颜色",
+      11
+     ],
+     [
+      "树叶",
+      5
+     ],
+     [
+      "分类",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "claw",
+  "zh": "爪子",
+  "syllables": [
+   "claw"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cat has sharp claws.",
+    "zh": "猫有锋利的爪子。",
+    "g": 1,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "锋利",
+      3
+     ],
+     [
+      "爪子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A crab pinched my toe with its big claw.",
+    "zh": "一只螃蟹用大爪子夹了我的脚趾。",
+    "g": 2,
+    "cz": [
+     [
+      "螃蟹",
+      1
+     ],
+     [
+      "爪子",
+      8
+     ],
+     [
+      "脚趾",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The eagle held the fish with its strong claws while flying over the lake.",
+    "zh": "老鹰在湖面上飞行时，用有力的爪子紧紧抓着鱼。",
+    "g": 3,
+    "cz": [
+     [
+      "老鹰",
+      1
+     ],
+     [
+      "湖",
+      12
+     ],
+     [
+      "爪子",
+      8
+     ],
+     [
+      "鱼",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "clay",
+  "zh": "黏土",
+  "syllables": [
+   "clay"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We make pots with clay.",
+    "zh": "我们用黏土做罐子。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "黏土",
+      4
+     ],
+     [
+      "罐子",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The children shaped little animals out of soft clay.",
+    "zh": "孩子们用软软的黏土捏出了小动物。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "黏土",
+      8
+     ],
+     [
+      "小动物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In art class today, we used wet clay to make bowls for our moms.",
+    "zh": "今天在美术课上，我们用湿黏土给妈妈们做了碗。",
+    "g": 3,
+    "cz": [
+     [
+      "美术课",
+      2
+     ],
+     [
+      "湿黏土",
+      7
+     ],
+     [
+      "妈妈",
+      11
+     ],
+     [
+      "碗",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cleaner",
+  "zh": "清洁工",
+  "syllables": [
+   "clean",
+   "er"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cleaner cleans our school.",
+    "zh": "清洁工打扫我们的学校。",
+    "g": 1,
+    "cz": [
+     [
+      "清洁工",
+      1
+     ],
+     [
+      "打扫",
+      2
+     ],
+     [
+      "学校",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Aunt Lily works as a cleaner in a hotel.",
+    "zh": "莉莉阿姨在一家旅馆当清洁工。",
+    "g": 2,
+    "cz": [
+     [
+      "莉莉阿姨",
+      1
+     ],
+     [
+      "旅馆",
+      8
+     ],
+     [
+      "清洁工",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "This classroom looks much cleaner than before because we tidy it every day.",
+    "zh": "这间教室比以前干净多了，因为我们每天都整理它。",
+    "g": 3,
+    "cz": [
+     [
+      "教室",
+      1
+     ],
+     [
+      "干净多了",
+      4
+     ],
+     [
+      "每天",
+      11
+     ],
+     [
+      "整理",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "clearly",
+  "zh": "清楚地",
+  "syllables": [
+   "clear",
+   "ly"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "I can hear you clearly.",
+    "zh": "我能清楚地听见你说话。",
+    "g": 1,
+    "cz": [
+     [
+      "清楚",
+      4
+     ],
+     [
+      "听见",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The teacher speaks slowly so we understand her clearly.",
+    "zh": "老师说得慢，所以我们清楚地听懂了她。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "慢",
+      3
+     ],
+     [
+      "清楚",
+      8
+     ],
+     [
+      "听懂",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Please write your name clearly on the paper so the doctor can read it.",
+    "zh": "请把你的名字清楚地写在纸上，方便医生看。",
+    "g": 3,
+    "cz": [
+     [
+      "名字",
+      3
+     ],
+     [
+      "清楚",
+      4
+     ],
+     [
+      "医生",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "clerk",
+  "zh": "职员",
+  "syllables": [
+   "clerk"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The clerk gave me a pen.",
+    "zh": "那位职员给了我一支钢笔。",
+    "g": 1,
+    "cz": [
+     [
+      "职员",
+      1
+     ],
+     [
+      "钢笔",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My mother is a clerk at the post office.",
+    "zh": "我妈妈是邮局的职员。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      1
+     ],
+     [
+      "邮局",
+      7
+     ],
+     [
+      "职员",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The kind clerk helped my grandpa send the heavy box to our home yesterday.",
+    "zh": "昨天，那位好心的职员帮爷爷把重箱子寄回了家。",
+    "g": 3,
+    "cz": [
+     [
+      "昨天",
+      13
+     ],
+     [
+      "职员",
+      2
+     ],
+     [
+      "爷爷",
+      5
+     ],
+     [
+      "箱子",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "click",
+  "zh": "点击",
+  "syllables": [
+   "click"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Click the red button now.",
+    "zh": "现在点击红色按钮。",
+    "g": 1,
+    "cz": [
+     [
+      "现在",
+      4
+     ],
+     [
+      "点击",
+      0
+     ],
+     [
+      "按钮",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Click on the picture to hear the animal sound.",
+    "zh": "点击图片就能听到动物的声音。",
+    "g": 2,
+    "cz": [
+     [
+      "点击",
+      0
+     ],
+     [
+      "图片",
+      3
+     ],
+     [
+      "声音",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "When you click the camera icon, the app saves a photo of your drawing.",
+    "zh": "当你点击相机图标时，这个应用会保存你的画。",
+    "g": 3,
+    "cz": [
+     [
+      "点击",
+      2
+     ],
+     [
+      "相机",
+      4
+     ],
+     [
+      "图标",
+      5
+     ],
+     [
+      "画",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "climate",
+  "zh": "气候",
+  "syllables": [
+   "cli",
+   "mate"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Hainan has a warm climate.",
+    "zh": "海南气候温暖。",
+    "g": 1,
+    "cz": [
+     [
+      "海南",
+      0
+     ],
+     [
+      "气候",
+      4
+     ],
+     [
+      "温暖",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Polar bears need a cold climate to live well.",
+    "zh": "北极熊需要寒冷的气候才能生活得好。",
+    "g": 2,
+    "cz": [
+     [
+      "北极熊",
+      0
+     ],
+     [
+      "寒冷",
+      4
+     ],
+     [
+      "气候",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Scientists say the climate is getting warmer and the sea ice is melting fast.",
+    "zh": "科学家说气候正在变暖，海冰融化得很快。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "气候",
+      3
+     ],
+     [
+      "海冰",
+      9
+     ],
+     [
+      "融化",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "clinic",
+  "zh": "诊所",
+  "syllables": [
+   "cli",
+   "nic"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The doctor works in a clinic.",
+    "zh": "医生在诊所里工作。",
+    "g": 1,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "诊所",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa goes to the clinic near our home.",
+    "zh": "爷爷去我们家附近的诊所。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "家",
+      6
+     ],
+     [
+      "诊所",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My little brother had a fever, so Mom took him to the children's clinic.",
+    "zh": "弟弟发烧了，所以妈妈赶紧带他去了儿童诊所。",
+    "g": 3,
+    "cz": [
+     [
+      "弟弟",
+      2
+     ],
+     [
+      "发烧",
+      3
+     ],
+     [
+      "妈妈",
+      7
+     ],
+     [
+      "诊所",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "clothing",
+  "zh": "衣服",
+  "syllables": [
+   "cloth",
+   "ing"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This shop sells winter clothing.",
+    "zh": "这家店卖冬季的衣服。",
+    "g": 1,
+    "cz": [
+     [
+      "店",
+      1
+     ],
+     [
+      "卖",
+      2
+     ],
+     [
+      "衣服",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Please hang your wet clothing on the balcony.",
+    "zh": "请把你的湿衣服挂在阳台上。",
+    "g": 2,
+    "cz": [
+     [
+      "湿衣服",
+      4
+     ],
+     [
+      "挂",
+      1
+     ],
+     [
+      "阳台",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Before winter comes, Mom buys warm clothing for everyone in our big family.",
+    "zh": "冬天来临前，妈妈给我们大家庭里的每个人买暖和的衣服。",
+    "g": 3,
+    "cz": [
+     [
+      "冬天",
+      1
+     ],
+     [
+      "妈妈",
+      3
+     ],
+     [
+      "衣服",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "clumsy",
+  "zh": "笨拙的",
+  "syllables": [
+   "clum",
+   "sy"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The little bear is clumsy.",
+    "zh": "小熊很笨拙。",
+    "g": 1,
+    "cz": [
+     [
+      "小熊",
+      1
+     ],
+     [
+      "笨拙",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My clumsy brother dropped the plates on the floor.",
+    "zh": "我笨手笨脚的弟弟把盘子掉在了地上。",
+    "g": 2,
+    "cz": [
+     [
+      "笨手笨脚",
+      1
+     ],
+     [
+      "弟弟",
+      2
+     ],
+     [
+      "盘子",
+      5
+     ],
+     [
+      "地上",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The clumsy penguin walked on the ice, slipped, and fell into the cold water.",
+    "zh": "笨拙的企鹅在冰上走着，滑了一下，掉进了冰冷的海水里。",
+    "g": 3,
+    "cz": [
+     [
+      "笨拙",
+      1
+     ],
+     [
+      "企鹅",
+      2
+     ],
+     [
+      "冰",
+      6
+     ],
+     [
+      "水",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cock",
+  "zh": "公鸡",
+  "syllables": [
+   "cock"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old cock crows loudly.",
+    "zh": "老公鸡大声打鸣。",
+    "g": 1,
+    "cz": [
+     [
+      "公鸡",
+      2
+     ],
+     [
+      "大声",
+      4
+     ],
+     [
+      "打鸣",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A red cock walks around grandma's farm every morning.",
+    "zh": "一只红公鸡每天早上在奶奶的农场里走来走去。",
+    "g": 2,
+    "cz": [
+     [
+      "公鸡",
+      2
+     ],
+     [
+      "早上",
+      7
+     ],
+     [
+      "农场",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Every morning the big cock crows first, and then all the hens wake up.",
+    "zh": "每天早上大公鸡先打鸣，然后所有的母鸡都醒了。",
+    "g": 3,
+    "cz": [
+     [
+      "早上",
+      1
+     ],
+     [
+      "公鸡",
+      4
+     ],
+     [
+      "打鸣",
+      5
+     ],
+     [
+      "母鸡",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cocoa",
+  "zh": "可可",
+  "syllables": [
+   "co",
+   "coa"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I drink hot cocoa in winter.",
+    "zh": "我冬天喝热可可。",
+    "g": 1,
+    "cz": [
+     [
+      "冬天",
+      5
+     ],
+     [
+      "喝",
+      1
+     ],
+     [
+      "可可",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom made sweet cocoa after we played outside.",
+    "zh": "我们出去玩之后，妈妈做了甜甜的可可。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      1
+     ],
+     [
+      "可可",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Chocolate is made from cocoa beans that grow on tall trees in hot countries.",
+    "zh": "巧克力是用可可豆做的，可可豆长在炎热国家的树上。",
+    "g": 3,
+    "cz": [
+     [
+      "巧克力",
+      0
+     ],
+     [
+      "可可豆",
+      4
+     ],
+     [
+      "树",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "coincidence",
+  "zh": "巧合",
+  "syllables": [
+   "co",
+   "in",
+   "ci",
+   "dence"
+  ],
+  "tones": [
+   5,
+   5,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "What a fun coincidence!",
+    "zh": "多有趣的巧合啊！",
+    "g": 1,
+    "cz": [
+     [
+      "巧合",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "What a coincidence that we wore the same shirt!",
+    "zh": "我们穿了一样的衬衫，真是巧合！",
+    "g": 2,
+    "cz": [
+     [
+      "衬衫",
+      7
+     ],
+     [
+      "巧合",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My cousin and I chose the same book by coincidence at the store.",
+    "zh": "真是巧合，我和表哥在书店选了同一本书。",
+    "g": 3,
+    "cz": [
+     [
+      "巧合",
+      9
+     ],
+     [
+      "表哥",
+      1
+     ],
+     [
+      "书店",
+      11
+     ],
+     [
+      "同一本书",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "collar",
+  "zh": "衣领",
+  "syllables": [
+   "col",
+   "lar"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My shirt has a white collar.",
+    "zh": "我的衬衫有白领子。",
+    "g": 1,
+    "cz": [
+     [
+      "衬衫",
+      1
+     ],
+     [
+      "白领子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The dog's collar is red with a small bell.",
+    "zh": "小狗的项圈是红色的，还挂着一个小铃铛。",
+    "g": 2,
+    "cz": [
+     [
+      "项圈",
+      2
+     ],
+     [
+      "红色",
+      4
+     ],
+     [
+      "铃铛",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Grandma fixed the broken collar on my favorite coat before school this morning.",
+    "zh": "今天早上，奶奶把外套上坏掉的领子修好了。",
+    "g": 3,
+    "cz": [
+     [
+      "早上",
+      12
+     ],
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "外套",
+      8
+     ],
+     [
+      "领子",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "colleague",
+  "zh": "同事",
+  "syllables": [
+   "col",
+   "league"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad works with kind colleagues.",
+    "zh": "爸爸和善良的同事们一起工作。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "同事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom invited her colleagues to our home for dinner.",
+    "zh": "妈妈邀请同事们来我们家吃晚饭。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "同事",
+      3
+     ],
+     [
+      "晚饭",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Dad's colleagues helped him finish the big project before the meeting last week.",
+    "zh": "上周，爸爸的同事们帮他在开会前完成了大项目。",
+    "g": 3,
+    "cz": [
+     [
+      "上周",
+      12
+     ],
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "同事",
+      1
+     ],
+     [
+      "项目",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "collection",
+  "zh": "收藏",
+  "syllables": [
+   "col",
+   "lec",
+   "tion"
+  ],
+  "tones": [
+   5,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My stamp collection is big.",
+    "zh": "我的邮票收藏很多。",
+    "g": 1,
+    "cz": [
+     [
+      "邮票",
+      1
+     ],
+     [
+      "收藏",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My sister keeps a beautiful collection of pretty shells.",
+    "zh": "我姐姐有一套漂亮的贝壳收藏。",
+    "g": 2,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "贝壳",
+      6
+     ],
+     [
+      "收藏",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "His collection of model planes fills two big shelves in his room at home.",
+    "zh": "他的飞机模型收藏摆满了家里房间的两个大架子。",
+    "g": 3,
+    "cz": [
+     [
+      "飞机模型",
+      3
+     ],
+     [
+      "收藏",
+      1
+     ],
+     [
+      "架子",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,227 @@
+[
+ {
+  "word": "explore",
+  "lv": 5,
+  "sents": [
+   {"t": "Curious minds explore the unknown.", "zh": "好奇的心探索未知。", "g": 1, "cz": [["好奇的心", 0], ["探索", 2], ["未知", 3]]},
+   {"t": "We explore the forest with maps and courage.", "zh": "我们带着地图和勇气探索森林。", "g": 2, "cz": [["我们", 0], ["带着地图", 5], ["和勇气", 6], ["探索森林", 1]]},
+   {"t": "When we explored the cave, our flashlights showed paintings that people made long ago.", "zh": "我们探索山洞时，手电筒照出了古人画的壁画。", "g": 3, "cz": [["我们", 1], ["探索山洞时", 2], ["手电筒", 7], ["照出了", 8], ["古人画的壁画", 9]]}
+  ]
+ },
+ {
+  "word": "freedom",
+  "lv": 5,
+  "sents": [
+   {"t": "Freedom always comes with responsibility.", "zh": "自由总伴随着责任。", "g": 1, "cz": [["自由", 0], ["总伴随着责任", 3]]},
+   {"t": "Real freedom is choosing your own habits.", "zh": "真正的自由是选择自己的习惯。", "g": 2, "cz": [["真正的自由", 1], ["是", 2], ["选择自己的习惯", 3]]},
+   {"t": "The young bird left the nest because it wanted the freedom of the sky.", "zh": "小鸟离开鸟巢，因为它想要整片天空的自由。", "g": 3, "cz": [["小鸟离开鸟巢", 2], ["因为", 6], ["它想要", 8], ["整片天空的自由", 10]]}
+  ]
+ },
+ {
+  "word": "generous",
+  "lv": 5,
+  "sents": [
+   {"t": "Grandma is generous with cookies.", "zh": "奶奶分饼干很大方。", "g": 1, "cz": [["奶奶", 0], ["分饼干", 4], ["很大方", 2]]},
+   {"t": "A generous person shares even the last piece.", "zh": "慷慨的人连最后一块也分享。", "g": 2, "cz": [["慷慨的人", 1], ["连最后一块", 6], ["也分享", 3]]},
+   {"t": "Our generous neighbor always shares vegetables from her garden with everyone on the street.", "zh": "我们慷慨的邻居总把菜园的菜分给街上每个人。", "g": 3, "cz": [["我们慷慨的邻居", 1], ["总把", 3], ["菜园的菜", 5], ["分给", 4], ["街上每个人", 10]]}
+  ]
+ },
+ {
+  "word": "harmony",
+  "lv": 5,
+  "sents": [
+   {"t": "Different instruments make harmony together.", "zh": "不同的乐器合奏出和谐。", "g": 1, "cz": [["不同的乐器", 1], ["合奏出", 2], ["和谐", 3]]},
+   {"t": "A family that lives in harmony grows strong together.", "zh": "和睦的家庭一起变得强大。", "g": 2, "cz": [["和睦的家庭", 5], ["一起", 8], ["变得强大", 6]]},
+   {"t": "When the whole class sang in harmony, even the birds outside seemed to listen.", "zh": "全班合唱那么和谐时，连外面的鸟儿都好像在听。", "g": 3, "cz": [["合唱那么和谐时", 6], ["连外面的鸟儿", 9], ["都好像在听", 11]]}
+  ]
+ },
+ {
+  "word": "independence",
+  "lv": 5,
+  "sents": [
+   {"t": "Independence grows from small daily tasks.", "zh": "独立从小事中长大。", "g": 1, "cz": [["独立", 0], ["从小事中", 3], ["长大", 1]]},
+   {"t": "Tying your own shoes is the first independence.", "zh": "自己系鞋带是第一份独立。", "g": 2, "cz": [["自己系鞋带", 3], ["是", 4], ["第一份独立", 7]]},
+   {"t": "Cooking a meal alone gave her a feeling of independence that she still remembers.", "zh": "一个人做饭给她的独立感，她到现在还记得。", "g": 3, "cz": [["一个人做饭", 0], ["给她的独立感", 9], ["到现在还记得", 13]]}
+  ]
+ },
+ {
+  "word": "inspire",
+  "lv": 5,
+  "sents": [
+   {"t": "Let your progress inspire your friends.", "zh": "让你的进步激励朋友们。", "g": 1, "cz": [["让你的进步", 2], ["激励朋友们", 3]]},
+   {"t": "Good teachers inspire questions, not just answers.", "zh": "好老师激励提问，而不只要答案。", "g": 2, "cz": [["好老师", 1], ["激励提问", 2], ["而不只要答案", 4]]},
+   {"t": "My grandfather's stories about the sea inspired me to swim last summer.", "zh": "爷爷讲的海上故事，激励我去年夏天学会了游泳。", "g": 3, "cz": [["海上故事", 2], ["激励", 6], ["去年夏天", 10], ["学会了游泳", 9]]}
+  ]
+ },
+ {
+  "word": "journey",
+  "lv": 5,
+  "sents": [
+   {"t": "The journey starts now.", "zh": "旅程现在开始。", "g": 1, "cz": [["旅程", 1], ["现在", 3], ["开始", 2]]},
+   {"t": "The journey matters more than the end.", "zh": "旅程比终点更重要。", "g": 2, "cz": [["旅程", 1], ["比终点更重要", 2]]},
+   {"t": "Looking at photos from our mountain journey, I remember every laugh and every blister.", "zh": "翻看山间旅程的照片，我记得每一次欢笑和每一个水泡。", "g": 3, "cz": [["山间旅程的照片", 6], ["我记得", 9], ["每一次欢笑", 10], ["水泡", 13]]}
+  ]
+ },
+ {
+  "word": "kindness",
+  "lv": 5,
+  "sents": [
+   {"t": "Kindness costs nothing and means everything.", "zh": "善良不花分文却意味着一切。", "g": 1, "cz": [["善良", 0], ["不花分文", 1], ["却意味着一切", 4]]},
+   {"t": "One small kindness can change a whole day.", "zh": "一个小小的善意能改变一整天。", "g": 2, "cz": [["一个小小的善意", 2], ["能改变", 3], ["一整天", 6]]},
+   {"t": "When a new student forgot his lunch, one small kindness made him smile.", "zh": "新同学忘带午饭时，一个小小的善意让他笑了。", "g": 3, "cz": [["新同学", 2], ["忘带午饭时", 5], ["一个小小的善意", 9], ["让他笑了", 12]]}
+  ]
+ },
+ {
+  "word": "patience",
+  "lv": 5,
+  "sents": [
+   {"t": "Patience turns seeds into forests.", "zh": "耐心把种子变成森林。", "g": 1, "cz": [["耐心", 0], ["把种子", 2], ["变成森林", 3]]},
+   {"t": "Patience is bitter, but its fruit is sweet.", "zh": "耐心是苦的，但果子是甜的。", "g": 2, "cz": [["耐心", 0], ["是苦的", 1], ["但果子是甜的", 4]]},
+   {"t": "Waiting three whole months for the eggs to hatch taught the children real patience.", "zh": "等整整三个月看蛋孵出来，教会了孩子们真正的耐心。", "g": 3, "cz": [["等整整三个月", 3], ["看蛋孵出来", 8], ["教会了", 9], ["孩子们", 11], ["真正的耐心", 13]]}
+  ]
+ },
+ {
+  "word": "possibility",
+  "lv": 5,
+  "sents": [
+   {"t": "Every ending opens a new possibility.", "zh": "每个结束都打开新的可能。", "g": 1, "cz": [["每个结束", 1], ["都打开", 2], ["新的可能", 5]]},
+   {"t": "Kids live in a world full of possibilities.", "zh": "孩子活在一个充满可能的世界里。", "g": 2, "cz": [["孩子", 0], ["活在一个", 3], ["充满", 5], ["可能的世界里", 7]]},
+   {"t": "When the bridge closed, the town saw a new possibility by the river.", "zh": "桥封闭后，小镇在河边看到了新的可能。", "g": 3, "cz": [["桥封闭后", 2], ["小镇", 4], ["在河边看到了新的可能", 9]]}
+  ]
+ },
+ {
+  "word": "potential",
+  "lv": 5,
+  "sents": [
+   {"t": "Every seed carries a tree's potential.", "zh": "每颗种子都带着一棵树的潜力。", "g": 1, "cz": [["每颗种子", 1], ["都带着", 2], ["一棵树的潜力", 5]]},
+   {"t": "Practice every day to unlock the potential inside you.", "zh": "每天练习，打开你身上的潜力。", "g": 2, "cz": [["每天练习", 1], ["打开", 4], ["你身上的潜力", 6]]},
+   {"t": "The coach saw potential in the girl who practiced shots after everyone went home.", "zh": "教练在那个大家回家后还练球的女孩身上看到了潜力。", "g": 3, "cz": [["教练", 1], ["大家回家后", 12], ["女孩", 7], ["看到了潜力", 3]]}
+  ]
+ },
+ {
+  "word": "responsibility",
+  "lv": 5,
+  "sents": [
+   {"t": "With freedom comes responsibility.", "zh": "自由伴随着责任。", "g": 1, "cz": [["自由", 1], ["伴随着", 2], ["责任", 3]]},
+   {"t": "Feeding the dog is my daily responsibility.", "zh": "喂狗是我每天的责任。", "g": 2, "cz": [["喂狗", 0], ["是我每天的责任", 6]]},
+   {"t": "Caring for a little brother taught her that responsibility means staying calm.", "zh": "照顾弟弟教会她，责任意味着保持冷静。", "g": 3, "cz": [["照顾弟弟", 4], ["教会她", 5], ["责任", 8], ["意味着保持冷静", 9]]}
+  ]
+ },
+ {
+  "word": "tradition",
+  "lv": 5,
+  "sents": [
+   {"t": "Red packets are a Chinese tradition.", "zh": "红包是中国的传统。", "g": 1, "cz": [["红包", 0], ["是中国的传统", 5]]},
+   {"t": "Old traditions connect us to the past.", "zh": "老传统把我们和过去连在一起。", "g": 2, "cz": [["老传统", 1], ["把我们和过去连在一起", 2]]},
+   {"t": "Every spring festival, our family keeps the tradition of making dumplings with grandma.", "zh": "每年春节，我们家都保持和奶奶一起包饺子的传统。", "g": 3, "cz": [["每年春节", 1], ["我们家", 3], ["都保持", 5], ["和奶奶", 12], ["包饺子的传统", 7]]}
+  ]
+ },
+ {
+  "word": "universe",
+  "lv": 5,
+  "sents": [
+   {"t": "Stars fill the universe.", "zh": "宇宙满是星星。", "g": 1, "cz": [["宇宙", 3], ["满是", 1], ["星星", 0]]},
+   {"t": "Every star in the universe has a story.", "zh": "宇宙中每颗星都有故事。", "g": 2, "cz": [["宇宙中", 4], ["每颗星", 1], ["都有故事", 7]]},
+   {"t": "The universe is so wide that starlight needs thousands of years to reach us.", "zh": "宇宙太宽了，星光要走上千年才到达我们这里。", "g": 3, "cz": [["宇宙太宽了", 1], ["星光", 6], ["要走上千年", 10], ["才到达我们这里", 12]]}
+  ]
+ },
+ {
+  "word": "wisdom",
+  "lv": 5,
+  "sents": [
+   {"t": "Books give knowledge; living gives wisdom.", "zh": "书给人知识，生活给人智慧。", "g": 1, "cz": [["书给人知识", 2], ["生活给人智慧", 5]]},
+   {"t": "Wisdom is knowing what to leave out.", "zh": "智慧是知道该放下什么。", "g": 2, "cz": [["智慧", 0], ["是知道该放下什么", 4]]},
+   {"t": "The fisherman's wisdom about reading the sky saved the village from the storm.", "zh": "老渔夫看天色的智慧，让村子躲过了那场风暴。", "g": 3, "cz": [["老渔夫", 1], ["看天色的智慧", 2], ["让村子", 8], ["躲过了那场风暴", 7]]}
+  ]
+ },
+ {
+  "word": "color",
+  "lv": 6,
+  "sents": [
+   {"t": "I love every color.", "zh": "每种颜色我都喜欢。", "g": 1, "cz": [["每种颜色", 3], ["我都喜欢", 1]]},
+   {"t": "Four seasons paint the hills in different colors.", "zh": "四季把山染成不同的颜色。", "g": 2, "cz": [["四季", 1], ["把山染成", 3], ["不同的颜色", 7]]},
+   {"t": "The artist mixed blue with yellow to find the color of the evening sky.", "zh": "画家把蓝色和黄色混在一起，调出傍晚天空的颜色。", "g": 3, "cz": [["画家", 1], ["把蓝色", 3], ["和黄色", 5], ["混在一起", 2], ["调出", 7], ["傍晚天空的颜色", 9]]}
+  ]
+ },
+ {
+  "word": "community",
+  "lv": 6,
+  "sents": [
+   {"t": "A strong community helps everyone grow.", "zh": "强大的社区帮每个人成长。", "g": 1, "cz": [["强大的社区", 2], ["帮每个人成长", 3]]},
+   {"t": "Our community plants trees along the river every spring.", "zh": "我们社区每年春天在河边种树。", "g": 2, "cz": [["我们社区", 1], ["每年春天", 8], ["在河边", 7], ["种树", 2]]},
+   {"t": "After the flood damaged the bridge, the community built a new one together.", "zh": "洪水冲坏桥后，社区一起建了一座新桥。", "g": 3, "cz": [["洪水冲坏", 2], ["桥后", 5], ["社区", 7], ["一起建了一座新桥", 8]]}
+  ]
+ },
+ {
+  "word": "confidence",
+  "lv": 6,
+  "sents": [
+   {"t": "Confidence is quiet; doubt is loud.", "zh": "信心是安静的，怀疑是大声的。", "g": 1, "cz": [["信心", 0], ["是安静的", 2], ["怀疑是大声的", 3]]},
+   {"t": "Practice builds confidence better than praise does.", "zh": "练习比夸奖更能建立信心。", "g": 2, "cz": [["练习", 0], ["比夸奖", 5], ["更能建立信心", 2]]},
+   {"t": "Though her hands shook, the young violinist played with confidence that surprised the judges.", "zh": "虽然手在抖，小提琴手却满怀信心地演奏，让评委吃惊。", "g": 3, "cz": [["虽然", 0], ["手在抖", 3], ["小提琴手", 6], ["却满怀信心地演奏", 9], ["让评委吃惊", 11]]}
+  ]
+ },
+ {
+  "word": "curiosity",
+  "lv": 6,
+  "sents": [
+   {"t": "Curiosity is the engine of learning.", "zh": "好奇心是学习的发动机。", "g": 1, "cz": [["好奇心", 0], ["是", 1], ["学习的发动机", 3]]},
+   {"t": "Feed your curiosity with one question a day.", "zh": "每天一个问题，喂饱好奇心。", "g": 2, "cz": [["每天一个问题", 5], ["喂饱好奇心", 2]]},
+   {"t": "Her curiosity about the moon led her to read astronomy books in the library.", "zh": "对月亮的好奇心，让她读遍了图书馆里的天文书籍。", "g": 3, "cz": [["对月亮的好奇心", 1], ["让她", 5], ["读遍了", 8], ["图书馆里的天文书籍", 13]]}
+  ]
+ },
+ {
+  "word": "gratitude",
+  "lv": 6,
+  "sents": [
+   {"t": "Count your blessings to grow gratitude.", "zh": "数数自己的福气，感恩就会长大。", "g": 1, "cz": [["数数自己的福气", 2], ["感恩就会长大", 5]]},
+   {"t": "Gratitude turns what we have into enough.", "zh": "感恩让我们拥有的变成足够。", "g": 2, "cz": [["感恩", 0], ["让我们拥有的", 2], ["变成足够", 5]]},
+   {"t": "Writing gratitude in her diary each night helped her notice good things everywhere.", "zh": "每天晚上在日记里写感恩，帮她注意到处处的好事。", "g": 3, "cz": [["每天晚上", 5], ["在日记里写感恩", 1], ["帮她", 7], ["注意到", 9], ["处处的好事", 10]]}
+  ]
+ },
+ {
+  "word": "imagination",
+  "lv": 6,
+  "sents": [
+   {"t": "Imagination makes play fun.", "zh": "想象力让玩耍有趣。", "g": 1, "cz": [["想象力", 0], ["让", 1], ["玩耍", 2], ["有趣", 3]]},
+   {"t": "Imagination is more important than knowledge, Einstein said.", "zh": "爱因斯坦说，想象力比知识更重要。", "g": 2, "cz": [["爱因斯坦说", 6], ["想象力", 0], ["比知识更重要", 4]]},
+   {"t": "Using a cardboard box and her imagination, she built a city for her toys.", "zh": "靠一个纸箱和想象力，她给玩具搭出了一座城。", "g": 3, "cz": [["靠一个纸箱", 3], ["和想象力", 6], ["她", 7], ["给玩具", 12], ["搭出了一座城", 8]]}
+  ]
+ },
+ {
+  "word": "opportunity",
+  "lv": 6,
+  "sents": [
+   {"t": "An opportunity hides inside every problem.", "zh": "每个问题里都藏着机会。", "g": 1, "cz": [["每个问题里", 4], ["都藏着机会", 1]]},
+   {"t": "Prepare well, and opportunities will find you.", "zh": "准备充分，机会就会找到你。", "g": 2, "cz": [["准备充分", 0], ["机会", 3], ["就会找到你", 5]]},
+   {"t": "When the band needed a drummer, he saw his big opportunity.", "zh": "乐队缺鼓手时，他看到了自己的大机会。", "g": 3, "cz": [["乐队缺鼓手时", 2], ["他", 6], ["看到了自己的大机会", 10]]}
+  ]
+ },
+ {
+  "word": "perspective",
+  "lv": 6,
+  "sents": [
+   {"t": "Climbing higher gives a wider perspective.", "zh": "爬得更高，视野更宽。", "g": 1, "cz": [["爬得更高", 1], ["视野更宽", 5]]},
+   {"t": "Change your perspective, and the problem changes.", "zh": "换个视角，问题就变了。", "g": 2, "cz": [["换个视角", 2], ["问题就变了", 5]]},
+   {"t": "From the mountain top, she saw her town from a whole new perspective.", "zh": "从山顶上，她用全新的视角看到了自己的小镇。", "g": 3, "cz": [["从山顶上", 2], ["她", 4], ["用全新的视角", 12], ["看到了自己的小镇", 7]]}
+  ]
+ },
+ {
+  "word": "generosity",
+  "lv": 7,
+  "sents": [
+   {"t": "Generosity is sharing freely.", "zh": "慷慨就是大方分享。", "g": 1, "cz": [["慷慨", 0], ["就是", 1], ["大方分享", 2]]},
+   {"t": "Small generosity, repeated daily, builds great friendships.", "zh": "小小的慷慨每天重复，堆出深厚的友谊。", "g": 2, "cz": [["小小的慷慨", 1], ["每天重复", 3], ["堆出深厚的友谊", 4]]},
+   {"t": "Generosity is giving what you love, not what you spare.", "zh": "慷慨是给出你爱的，而不是多余的。", "g": 3, "cz": [["慷慨", 0], ["是给出你爱的", 3], ["而不是多余的", 6]]}
+  ]
+ },
+ {
+  "word": "perseverance",
+  "lv": 7,
+  "sents": [
+   {"t": "Perseverance beats talent when talent quits.", "zh": "天才放弃时，坚持就会赢。", "g": 1, "cz": [["天才放弃时", 3], ["坚持就会赢", 0]]},
+   {"t": "Perseverance is courage on the slow, difficult days.", "zh": "坚持就是又慢又难的日子里的勇气。", "g": 2, "cz": [["坚持", 0], ["就是", 1], ["又慢又难的日子里", 5], ["勇气", 2]]},
+   {"t": "Her perseverance paid off when the piano piece that once felt impossible sounded smooth.", "zh": "当那首曾经觉得不可能的钢琴曲终于流畅时，她的坚持有了回报。", "g": 3, "cz": [["当那首曾经觉得不可能的钢琴曲", 7], ["终于流畅", 13], ["她的坚持", 1], ["有了回报", 2]]}
+  ]
+ }
+]

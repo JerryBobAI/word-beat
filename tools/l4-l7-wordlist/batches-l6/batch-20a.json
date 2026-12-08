@@ -1,0 +1,127 @@
+[
+ {"word": "previous", "zh": "以前的", "syllables": ["pre", "vi", "ous"], "tones": [2, 3, 4], "lv": 6, "pos": "adj", "sents": [
+  {"t": "My previous school was small.", "zh": "我以前的学校很小。", "g": 1, "cz": [["我", 0], ["以前的", 1], ["学校", 2], ["很小", 4]]},
+  {"t": "The previous lesson was easier than this one.", "zh": "上一课比这一课容易。", "g": 2, "cz": [["上一课", 1], ["这", 6], ["容易", 4]]},
+  {"t": "Our previous house was small, but our new house has a big garden.", "zh": "我们以前的房子很小，但我们的新房子有一个大花园。", "g": 3, "cz": [["我们", 0], ["以前的", 1], ["房子", 2], ["很小", 4], ["新房子", 7], ["大花园", 11]]}
+ ]},
+ {"word": "previously", "zh": "先前", "syllables": ["pre", "vi", "ous", "ly"], "tones": [2, 3, 4, 5], "lv": 6, "pos": "adv", "sents": [
+  {"t": "I previously lived in Beijing.", "zh": "我以前住在北京。", "g": 1, "cz": [["我", 0], ["以前", 1], ["住在", 2], ["北京", 4]]},
+  {"t": "She had previously visited the zoo with her class.", "zh": "她以前和班级一起参观过动物园。", "g": 2, "cz": [["她", 0], ["以前", 2], ["参观过", 3], ["动物园", 5]]},
+  {"t": "The reporter previously worked at a small radio station in his hometown.", "zh": "这名记者以前在他的家乡一家小广播电台工作。", "g": 3, "cz": [["这名记者", 1], ["以前", 2], ["家乡", 11], ["工作", 3]]}
+ ]},
+ {"word": "priest", "zh": "神父", "syllables": ["priest"], "tones": [2], "lv": 6, "pos": "n", "sents": [
+  {"t": "The priest wears a long robe.", "zh": "神父穿着一件长袍。", "g": 1, "cz": [["神父", 1], ["穿着", 2], ["长袍", 5]]},
+  {"t": "The priest told us a story about kindness.", "zh": "神父给我们讲了一个关于善良的故事。", "g": 2, "cz": [["神父", 1], ["讲了", 2], ["善良", 7], ["故事", 5]]},
+  {"t": "In history class we learned that a priest wrote many books long ago.", "zh": "在历史课上，我们得知很久以前一位神父写了许多书。", "g": 3, "cz": [["历史课", 1], ["得知", 4], ["神父", 7], ["写了", 8], ["许多书", 9]]}
+ ]},
+ {"word": "primarily", "zh": "主要地", "syllables": ["pri", "mar", "i", "ly"], "tones": [3, 1, 2, 5], "lv": 6, "pos": "adv", "sents": [
+  {"t": "Bees primarily eat nectar and pollen.", "zh": "蜜蜂主要吃花蜜和花粉。", "g": 1, "cz": [["蜜蜂", 0], ["主要", 1], ["吃", 2], ["花蜜", 3], ["花粉", 5]]},
+  {"t": "This game is primarily about numbers and shapes.", "zh": "这个游戏主要关于数字和形状。", "g": 2, "cz": [["这个游戏", 0], ["主要", 3], ["数字", 5], ["形状", 7]]},
+  {"t": "The scientist primarily studies ocean fish, but she also writes books for children.", "zh": "这位科学家主要研究海洋鱼类，但她也为孩子们写书。", "g": 3, "cz": [["科学家", 1], ["主要", 2], ["研究", 3], ["海洋鱼类", 4], ["写书", 9]]}
+ ]},
+ {"word": "prime", "zh": "最好的", "syllables": ["prime"], "tones": [1], "lv": 6, "pos": "adj", "sents": [
+  {"t": "This is the prime spot.", "zh": "这是最好的位置。", "g": 1, "cz": [["这", 0], ["最好", 3], ["位置", 4]]},
+  {"t": "Spring is the prime time to plant flowers.", "zh": "春天是种花的最佳时间。", "g": 2, "cz": [["春天", 0], ["种花", 6], ["最佳", 3], ["时间", 4]]},
+  {"t": "The morning is the prime time for studying, so turn off the TV now.", "zh": "早晨是学习的最佳时间，所以现在就关掉电视。", "g": 3, "cz": [["早晨", 1], ["学习", 7], ["最佳", 4], ["时间", 5], ["关掉", 9]]}
+ ]},
+ {"word": "prince", "zh": "王子", "syllables": ["prince"], "tones": [4], "lv": 6, "pos": "n", "sents": [
+  {"t": "The young prince rides a horse.", "zh": "年轻的王子骑马。", "g": 1, "cz": [["年轻", 1], ["王子", 2], ["骑马", 3]]},
+  {"t": "The prince gave a gold coin to the boy.", "zh": "王子给了男孩一枚金币。", "g": 2, "cz": [["王子", 1], ["给了", 2], ["男孩", 8], ["金币", 5]]},
+  {"t": "Long ago a brave prince saved the village from a terrible dragon.", "zh": "很久以前，一位勇敢的王子从一条可怕的龙手里救下了村庄。", "g": 3, "cz": [["很久以前", 0], ["勇敢", 3], ["王子", 4], ["龙", 11], ["救下了村庄", 5]]}
+ ]},
+ {"word": "princess", "zh": "公主", "syllables": ["prin", "cess"], "tones": [2, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "The princess has a kind heart.", "zh": "公主有一颗善良的心。", "g": 1, "cz": [["公主", 1], ["善良", 4], ["心", 5]]},
+  {"t": "The princess smiled and waved at the crowd.", "zh": "公主微笑着向人群挥手。", "g": 2, "cz": [["公主", 1], ["微笑", 2], ["人群", 7], ["挥手", 4]]},
+  {"t": "In the story, the clever princess finds the way out of the dark tower.", "zh": "在故事里，聪明的公主找到了走出黑塔的路。", "g": 3, "cz": [["故事", 2], ["聪明", 4], ["公主", 5], ["找到了", 6], ["黑塔", 12]]}
+ ]},
+ {"word": "principal", "zh": "校长", "syllables": ["prin", "ci", "pal"], "tones": [2, 2, 3], "lv": 6, "pos": "n", "sents": [
+  {"t": "Our principal greets us daily.", "zh": "校长每天迎接我们。", "g": 1, "cz": [["校长", 1], ["每天", 4], ["迎接", 2], ["我们", 3]]},
+  {"t": "The principal announced a holiday on Monday morning.", "zh": "校长在星期一早上宣布放假。", "g": 2, "cz": [["校长", 1], ["星期一早上", 6], ["宣布", 2], ["放假", 4]]},
+  {"t": "Our school principal started reading time, so everyone brings a book on Friday.", "zh": "我们校长启动了阅读时间，所以每个人周五都带一本书。", "g": 3, "cz": [["校长", 2], ["启动了", 3], ["阅读时间", 4], ["每个人", 7], ["带一本书", 8]]}
+ ]},
+ {"word": "prior", "zh": "先前的", "syllables": ["pri", "or"], "tones": [3, 2], "lv": 6, "pos": "adj", "sents": [
+  {"t": "We had no prior warning.", "zh": "我们没有事先的警告。", "g": 1, "cz": [["我们", 0], ["事先", 3], ["警告", 4]]},
+  {"t": "Please tell me if you have a prior plan.", "zh": "如果你已有先前的安排，请告诉我。", "g": 2, "cz": [["如果你", 3], ["已有", 5], ["先前的", 7], ["安排", 8], ["请告诉我", 1]]},
+  {"t": "Because of a prior meeting, Dad could not come to my school show.", "zh": "因为有一个先前的会议，爸爸不能来看我的学校演出。", "g": 3, "cz": [["因为", 0], ["先前的", 3], ["会议", 4], ["爸爸", 5], ["学校演出", 11]]}
+ ]},
+ {"word": "priority", "zh": "优先事项", "syllables": ["pri", "or", "i", "ty"], "tones": [3, 2, 2, 5], "lv": 6, "pos": "n", "sents": [
+  {"t": "Safety is our first priority.", "zh": "安全是我们的第一优先事项。", "g": 1, "cz": [["安全", 0], ["第一", 3], ["优先事项", 4]]},
+  {"t": "Doing homework is my top priority after school.", "zh": "放学后做作业是我的优先事项。", "g": 2, "cz": [["放学后", 6], ["做作业", 0], ["优先事项", 5]]},
+  {"t": "The doctor says rest is the top priority until your leg gets better.", "zh": "医生说，在你的腿好转之前，休息是头等优先事项。", "g": 3, "cz": [["医生", 1], ["好转", 12], ["休息", 3], ["优先事项", 7]]}
+ ]},
+ {"word": "probability", "zh": "可能性", "syllables": ["prob", "a", "bil", "i", "ty"], "tones": [2, 1, 3, 2, 5], "lv": 6, "pos": "n", "sents": [
+  {"t": "The probability of rain is high.", "zh": "下雨的可能性很高。", "g": 1, "cz": [["下雨", 3], ["可能性", 1], ["很高", 5]]},
+  {"t": "There is a low probability of snow in May.", "zh": "五月份下雪的概率很低。", "g": 2, "cz": [["五月", 8], ["概率", 4], ["很低", 3]]},
+  {"t": "The teacher explained that the probability of getting heads is one half each time.", "zh": "老师解释说，每次掷出正面的概率是一半。", "g": 3, "cz": [["老师", 1], ["解释", 2], ["概率", 5], ["一半", 11]]}
+ ]},
+ {"word": "proceed", "zh": "继续；进行", "syllables": ["pro", "ceed"], "tones": [2, 4], "lv": 6, "pos": "v", "sents": [
+  {"t": "Please proceed to the gate.", "zh": "请继续前往大门。", "g": 1, "cz": [["请", 0], ["继续", 1], ["大门", 4]]},
+  {"t": "After the bell, we proceed to the next room.", "zh": "铃声过后，我们继续前往下一个房间。", "g": 2, "cz": [["铃声过后", 2], ["我们", 3], ["继续", 4], ["房间", 8]]},
+  {"t": "Once the rain stops, the game will proceed as planned on the big field.", "zh": "雨一停，比赛就会照计划在大操场上进行。", "g": 3, "cz": [["雨", 2], ["比赛", 5], ["照计划", 8], ["操场", 13], ["进行", 7]]}
+ ]},
+ {"word": "procession", "zh": "游行队伍", "syllables": ["pro", "ces", "sion"], "tones": [2, 3, 5], "lv": 6, "pos": "n", "sents": [
+  {"t": "The procession moves down the street.", "zh": "游行队伍沿街前进。", "g": 1, "cz": [["游行队伍", 1], ["前进", 2]]},
+  {"t": "A long procession of students entered the big hall.", "zh": "一列长长的学生队伍走进大厅。", "g": 2, "cz": [["一列长长的", 1], ["队伍", 2], ["走进", 5], ["大厅", 8]]},
+  {"t": "During the festival, a colorful procession with drums passes through our little town.", "zh": "节日期间，一支有鼓的彩色游行队伍穿过我们的小镇。", "g": 3, "cz": [["节日期间", 2], ["彩色", 4], ["游行队伍", 5], ["穿过", 8], ["小镇", 12]]}
+ ]},
+ {"word": "proclaim", "zh": "宣布", "syllables": ["pro", "claim"], "tones": [2, 4], "lv": 6, "pos": "v", "sents": [
+  {"t": "The king will proclaim a holiday.", "zh": "国王将宣布放假一天。", "g": 1, "cz": [["国王", 1], ["宣布", 3], ["放假", 5]]},
+  {"t": "The mayor will proclaim a clean-up day.", "zh": "市长将宣布一个清洁日。", "g": 2, "cz": [["市长", 1], ["宣布", 3], ["清洁日", 5]]},
+  {"t": "In the old story, the herald proclaims the prince's name to all the people.", "zh": "在古老的故事里，传令官向所有人宣布王子的名字。", "g": 3, "cz": [["古老的故事", 3], ["传令官", 5], ["宣布", 6], ["王子", 8], ["名字", 9]]}
+ ]},
+ {"word": "productive", "zh": "有成效的", "syllables": ["pro", "duc", "tive"], "tones": [2, 1, 5], "lv": 6, "pos": "adj", "sents": [
+  {"t": "Today was a productive day.", "zh": "今天是有成效的一天。", "g": 1, "cz": [["今天", 0], ["有成效", 3], ["一天", 4]]},
+  {"t": "The team had a productive meeting this morning.", "zh": "今天早上团队开了一个有成效的会。", "g": 2, "cz": [["团队", 1], ["开", 2], ["有成效", 4], ["会", 5]]},
+  {"t": "After a productive morning of cleaning, we all went to the park to play.", "zh": "打扫了一个有成效的上午之后，我们都去公园玩了。", "g": 3, "cz": [["打扫", 5], ["有成效", 2], ["上午", 3], ["公园", 11]]}
+ ]},
+ {"word": "profitable", "zh": "赚钱的", "syllables": ["prof", "it", "a", "ble"], "tones": [2, 1, 1, 4], "lv": 6, "pos": "adj", "sents": [
+  {"t": "The lemonade stand was profitable.", "zh": "柠檬水摊是赚钱的。", "g": 1, "cz": [["柠檬水摊", 1], ["赚钱", 4]]},
+  {"t": "Selling cookies turned out to be profitable.", "zh": "卖饼干结果很赚钱。", "g": 2, "cz": [["卖饼干", 0], ["结果", 2], ["很赚钱", 6]]},
+  {"t": "Grandpa's small fruit shop became profitable after he began selling fresh juice too.", "zh": "自从爷爷的小水果店也开始卖鲜榨果汁后，生意变得赚钱了。", "g": 3, "cz": [["爷爷", 0], ["水果店", 3], ["开始卖", 8], ["果汁", 11], ["赚钱", 5]]}
+ ]},
+ {"word": "progressive", "zh": "先进的；渐进的", "syllables": ["pro", "gres", "sive"], "tones": [2, 4, 5], "lv": 6, "pos": "adj", "sents": [
+  {"t": "Their team is young and progressive.", "zh": "他们的团队年轻又先进。", "g": 1, "cz": [["团队", 1], ["年轻", 3], ["先进", 5]]},
+  {"t": "The city made progressive changes to its old buses.", "zh": "这座城市对旧公交车做了渐进的改变。", "g": 2, "cz": [["城市", 1], ["公交车", 8], ["渐进", 3], ["改变", 4]]},
+  {"t": "The swimming teacher used a progressive plan, starting in the shallow pool first.", "zh": "游泳老师用了渐进的计划，先从浅水池开始。", "g": 3, "cz": [["游泳老师", 1], ["渐进", 5], ["计划", 6], ["浅水池", 10], ["开始", 7]]}
+ ]},
+ {"word": "prominent", "zh": "著名的；显眼的", "syllables": ["prom", "i", "nent"], "tones": [2, 1, 3], "lv": 6, "pos": "adj", "sents": [
+  {"t": "The tall tower is very prominent.", "zh": "这座高塔非常显眼。", "g": 1, "cz": [["高塔", 2], ["非常显眼", 5]]},
+  {"t": "A prominent scientist visited our school last week.", "zh": "上星期一位著名科学家参观了我们学校。", "g": 2, "cz": [["上星期", 6], ["著名", 1], ["科学家", 2], ["参观", 3]]},
+  {"t": "The library is the most prominent building, with its big red door.", "zh": "图书馆是最显眼的建筑，有一扇红色大门。", "g": 3, "cz": [["图书馆", 1], ["显眼", 5], ["建筑", 6], ["红色大门", 10]]}
+ ]},
+ {"word": "promising", "zh": "有前途的", "syllables": ["prom", "is", "ing"], "tones": [2, 1, 3], "lv": 6, "pos": "adj", "sents": [
+  {"t": "She is a promising singer.", "zh": "她是一位有前途的歌手。", "g": 1, "cz": [["有前途", 3], ["歌手", 4]]},
+  {"t": "This season, the young player shows promising skills.", "zh": "这个赛季，这位年轻球员展现出有前途的球技。", "g": 2, "cz": [["赛季", 1], ["年轻球员", 4], ["展现", 5], ["有前途", 6], ["球技", 7]]},
+  {"t": "Everyone says the bakery has a promising future because its bread sells out fast.", "zh": "大家都说这家面包店前途光明，因为面包很快卖光。", "g": 3, "cz": [["大家", 0], ["面包店", 3], ["前途光明", 6], ["面包", 10], ["卖光", 11]]}
+ ]},
+ {"word": "prompt", "zh": "迅速的", "syllables": ["prompt"], "tones": [3], "lv": 6, "pos": "adj", "sents": [
+  {"t": "Thanks for your prompt reply.", "zh": "谢谢你的迅速回复。", "g": 1, "cz": [["谢谢", 0], ["迅速", 3], ["回复", 4]]},
+  {"t": "The nurse gave a prompt answer to my question.", "zh": "护士迅速回答了我的问题。", "g": 2, "cz": [["护士", 1], ["迅速回答", 4], ["问题", 8]]},
+  {"t": "When the fire alarm rang, the teacher took prompt action and led us outside.", "zh": "火警响起时，老师迅速采取行动，把我们带到外面。", "g": 3, "cz": [["火警", 2], ["老师", 6], ["迅速采取行动", 8], ["外面", 13]]}
+ ]},
+ {"word": "pronoun", "zh": "代词", "syllables": ["pro", "noun"], "tones": [2, 4], "lv": 6, "pos": "n", "sents": [
+  {"t": "The word she is a pronoun.", "zh": "单词 she 是一个代词。", "g": 1, "cz": [["单词", 1], ["代词", 5]]},
+  {"t": "In English, we and they are pronouns.", "zh": "在英语中，we 和 they 是代词。", "g": 2, "cz": [["英语", 1], ["代词", 6]]},
+  {"t": "The teacher taught us that a pronoun can replace a name in a sentence.", "zh": "老师教我们，代词可以在句子里代替名字。", "g": 3, "cz": [["老师", 1], ["代词", 6], ["句子", 13], ["代替", 8], ["名字", 10]]}
+ ]},
+ {"word": "proof", "zh": "证据", "syllables": ["proof"], "tones": [2], "lv": 6, "pos": "n", "sents": [
+  {"t": "Show me the proof, please.", "zh": "请给我看证据。", "g": 1, "cz": [["请", 4], ["给我看", 1], ["证据", 3]]},
+  {"t": "The photo is clear proof that he was there.", "zh": "这张照片是他当时在那里的清楚证据。", "g": 2, "cz": [["照片", 1], ["那里", 8], ["清楚", 3], ["证据", 4]]},
+  {"t": "The detective found proof that the lost cat slept in the old barn.", "zh": "侦探找到了走失的猫睡在旧谷仓里的证据。", "g": 3, "cz": [["侦探", 1], ["猫", 7], ["谷仓", 12], ["证据", 3]]}
+ ]},
+ {"word": "proportion", "zh": "比例", "syllables": ["pro", "por", "tion"], "tones": [2, 2, 5], "lv": 6, "pos": "n", "sents": [
+  {"t": "The proportion is two to one.", "zh": "比例是二比一。", "g": 1, "cz": [["比例", 1], ["二比一", 3]]},
+  {"t": "This recipe mixes flour and sugar in proportion.", "zh": "这个食谱按比例混合面粉和糖。", "g": 2, "cz": [["食谱", 1], ["按比例", 7], ["面粉", 3], ["糖", 5]]},
+  {"t": "A large proportion of our school students ride bikes to class every day.", "zh": "我们学校大部分学生每天骑自行车上课。", "g": 3, "cz": [["大部分", 2], ["学生", 5], ["骑自行车", 7], ["上课", 10]]}
+ ]},
+ {"word": "proportional", "zh": "成比例的", "syllables": ["pro", "por", "tion", "al"], "tones": [2, 2, 5, 1], "lv": 6, "pos": "adj", "sents": [
+  {"t": "The two numbers are proportional.", "zh": "这两个数是成比例的。", "g": 1, "cz": [["两个数", 1], ["成比例", 4]]},
+  {"t": "Your allowance is proportional to the chores you finish.", "zh": "你的零花钱和你完成的家务成比例。", "g": 2, "cz": [["零花钱", 1], ["家务", 6], ["成比例", 3]]},
+  {"t": "We learned that speed is proportional to distance when time stays the same.", "zh": "我们学到，当时间不变时，速度与距离成比例。", "g": 3, "cz": [["学到", 1], ["时间", 9], ["速度", 3], ["距离", 7], ["成比例", 5]]}
+ ]},
+ {"word": "proposal", "zh": "提议", "syllables": ["pro", "pos", "al"], "tones": [2, 4, 1], "lv": 6, "pos": "n", "sents": [
+  {"t": "I like your proposal very much.", "zh": "我非常喜欢你的提议。", "g": 1, "cz": [["非常喜欢", 1], ["提议", 3]]},
+  {"t": "The class voted yes to Mia's picnic proposal.", "zh": "全班投票同意了米娅的野餐提议。", "g": 2, "cz": [["全班", 1], ["投票同意", 2], ["米娅", 5], ["野餐", 6], ["提议", 7]]},
+  {"t": "The students wrote a proposal asking for more library time after lunch every day.", "zh": "学生们写了一份提议，请求每天午餐后有更多图书馆时间。", "g": 3, "cz": [["学生们", 1], ["提议", 4], ["请求", 5], ["午餐", 11], ["图书馆时间", 8]]}
+ ]}
+]

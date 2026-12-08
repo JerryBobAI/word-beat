@@ -1,0 +1,127 @@
+[
+ {"word": "empirical", "zh": "经验的；实证的", "syllables": ["em", "pir", "i", "cal"], "tones": [2, 3, 1, 4], "lv": 7, "pos": "adj", "sents": [
+  {"t": "We need empirical data.", "zh": "我们需要实证数据。", "g": 1, "cz": [["实证", 2], ["数据", 3]]},
+  {"t": "She used empirical evidence in her report.", "zh": "她在报告里用了实证证据。", "g": 2, "cz": [["实证", 2], ["证据", 3]]},
+  {"t": "The scientist collected empirical evidence during her experiment in the school lab last week.", "zh": "上周科学家在学校实验室的实验中收集了实证证据。", "g": 3, "cz": [["上周", 13], ["科学家", 1], ["实证证据", 3]]}
+ ]},
+ {"word": "enchant", "zh": "使着迷；使陶醉", "syllables": ["en", "chant"], "tones": [3, 1], "lv": 7, "pos": "v", "sents": [
+  {"t": "The story will enchant you.", "zh": "这个故事会让你着迷。", "g": 1, "cz": [["故事", 1], ["着迷", 3]]},
+  {"t": "The magic garden can enchant every visitor.", "zh": "这座魔法花园能让每位游客陶醉。", "g": 2, "cz": [["魔法花园", 2], ["陶醉", 4]]},
+  {"t": "Grandma said the old song could enchant anyone who heard it long ago.", "zh": "奶奶说这首古老的歌很久以前能让听到它的任何人都着迷。", "g": 3, "cz": [["奶奶", 0], ["古老的歌", 4], ["着迷", 6]]}
+ ]},
+ {"word": "enclosure", "zh": "圈地；围栏", "syllables": ["en", "clo", "sure"], "tones": [3, 2, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "The goats live in an enclosure.", "zh": "山羊们住在围栏里。", "g": 1, "cz": [["山羊", 0], ["围栏", 5]]},
+  {"t": "A wooden enclosure keeps the rabbits safe at night.", "zh": "木围栏在夜里保护兔子安全。", "g": 2, "cz": [["木围栏", 2], ["夜里", 8], ["兔子", 5], ["安全", 6]]},
+  {"t": "The zoo built a new enclosure for the baby elephants to play outside safely.", "zh": "动物园为小象们建了新围栏，让它们能安全地在外面玩。", "g": 3, "cz": [["动物园", 0], ["小象", 9], ["新围栏", 5], ["安全", 13]]}
+ ]},
+ {"word": "endanger", "zh": "危及；危害", "syllables": ["en", "dan", "ger"], "tones": [2, 1, 4], "lv": 7, "pos": "v", "sents": [
+  {"t": "Litter can endanger sea animals.", "zh": "乱扔垃圾会危及海洋动物。", "g": 1, "cz": [["乱扔垃圾", 0], ["危及", 2], ["海洋动物", 4]]},
+  {"t": "Cutting down trees endangers many birds in the forest.", "zh": "砍伐树木会危及森林里的许多鸟类。", "g": 2, "cz": [["砍伐树木", 0], ["危及", 3], ["森林", 8], ["鸟类", 5]]},
+  {"t": "Dirty water in the river can endanger the fish and plants living there.", "zh": "河里的脏水会危及生活在那里的鱼类和植物。", "g": 3, "cz": [["河里", 4], ["脏水", 0], ["危及", 6], ["鱼类", 8], ["植物", 10]]}
+ ]},
+ {"word": "endeavor", "zh": "努力；尝试", "syllables": ["en", "deav", "or"], "tones": [2, 4, 1], "lv": 7, "pos": "n", "sents": [
+  {"t": "Learning math needs big endeavor.", "zh": "学数学需要很大努力。", "g": 1, "cz": [["学数学", 0], ["努力", 4]]},
+  {"t": "She made an endeavor to finish the hard puzzle.", "zh": "她努力去完成那个很难的拼图。", "g": 2, "cz": [["她", 0], ["努力", 3], ["完成", 5], ["拼图", 8]]},
+  {"t": "The boy made a new endeavor and finally built his model plane with dad.", "zh": "男孩再次努力，终于和爸爸一起做好了飞机模型。", "g": 3, "cz": [["男孩", 1], ["努力", 5], ["爸爸", 13], ["飞机模型", 11]]}
+ ]},
+ {"word": "endeavour", "zh": "努力（英式）", "syllables": ["en", "deav", "our"], "tones": [2, 4, 1], "lv": 7, "pos": "n", "sents": [
+  {"t": "The climb was a hard endeavour.", "zh": "这次攀登是一次艰苦的努力。", "g": 1, "cz": [["攀登", 1], ["艰苦的努力", 5]]},
+  {"t": "Their endeavour to clean the beach made the news.", "zh": "他们清洁海滩的努力上了新闻。", "g": 2, "cz": [["他们", 0], ["清洁海滩", 4], ["努力", 1], ["新闻", 8]]},
+  {"t": "The whole class made a team endeavour to plant flowers around the school gate.", "zh": "全班同学齐心努力，在学校大门周围种花。", "g": 3, "cz": [["全班", 1], ["努力", 6], ["学校大门", 12], ["种花", 9]]}
+ ]},
+ {"word": "endow", "zh": "赋予；捐赠", "syllables": ["en", "dow"], "tones": [1, 4], "lv": 7, "pos": "v", "sents": [
+  {"t": "Nature endows each animal with gifts.", "zh": "大自然赋予每种动物天赋。", "g": 1, "cz": [["大自然", 0], ["赋予", 1], ["动物", 3], ["天赋", 5]]},
+  {"t": "The forest endows the fox with quick legs.", "zh": "森林赋予狐狸敏捷的双腿。", "g": 2, "cz": [["森林", 0], ["赋予", 2], ["狐狸", 4], ["双腿", 7]]},
+  {"t": "Grandpa says the valley endows visitors with peace and fresh air every morning.", "zh": "爷爷说山谷每天早晨都赋予游客宁静和新鲜空气。", "g": 3, "cz": [["爷爷", 0], ["山谷", 3], ["每天早晨", 12], ["赋予", 4], ["游客", 6], ["宁静", 8], ["新鲜空气", 10]]}
+ ]},
+ {"word": "endurance", "zh": "耐力", "syllables": ["en", "dur", "ance"], "tones": [2, 1, 4], "lv": 7, "pos": "n", "sents": [
+  {"t": "Running builds strong endurance.", "zh": "跑步能练出很强的耐力。", "g": 1, "cz": [["跑步", 0], ["耐力", 3]]},
+  {"t": "The long race tested the endurance of every runner.", "zh": "这场长跑考验了每位选手的耐力。", "g": 2, "cz": [["长跑", 2], ["考验", 3], ["选手", 8], ["耐力", 5]]},
+  {"t": "Swimming across the wide lake took great endurance, but the girl never stopped.", "zh": "游过宽宽的湖很需要耐力，但女孩从没停下。", "g": 3, "cz": [["游过", 0], ["湖", 4], ["耐力", 7], ["女孩", 10], ["停下", 12]]}
+ ]},
+ {"word": "energize", "zh": "使充满活力", "syllables": ["en", "er", "gize"], "tones": [2, 3, 1], "lv": 7, "pos": "v", "sents": [
+  {"t": "Morning songs energize the class.", "zh": "早晨的歌声让全班充满活力。", "g": 1, "cz": [["早晨", 0], ["歌声", 1], ["全班", 4], ["充满活力", 2]]},
+  {"t": "A short rest can energize tired players.", "zh": "短暂休息能让疲惫的选手恢复活力。", "g": 2, "cz": [["短暂休息", 2], ["选手", 6], ["恢复活力", 4]]},
+  {"t": "The coach clapped loudly to energize the team before the final game.", "zh": "决赛前，教练大声鼓掌让队伍充满活力。", "g": 3, "cz": [["决赛", 11], ["教练", 1], ["大声鼓掌", 2], ["队伍", 7], ["充满活力", 5]]}
+ ]},
+ {"word": "enlighten", "zh": "启发；开导", "syllables": ["en", "light", "en"], "tones": [2, 3, 1], "lv": 7, "pos": "v", "sents": [
+  {"t": "Good books can enlighten us.", "zh": "好书能启发我们。", "g": 1, "cz": [["好书", 0], ["启发", 3]]},
+  {"t": "The teacher's story will enlighten the young students.", "zh": "老师的故事会启发年幼的学生们。", "g": 2, "cz": [["老师", 1], ["故事", 2], ["启发", 4], ["学生们", 7]]},
+  {"t": "The museum guide told fun stories to enlighten the children about trains.", "zh": "博物馆讲解员讲有趣的故事来启发孩子们了解火车。", "g": 3, "cz": [["博物馆", 1], ["讲解员", 2], ["故事", 5], ["启发", 7], ["孩子们", 9], ["火车", 11]]}
+ ]},
+ {"word": "enrich", "zh": "使丰富", "syllables": ["en", "rich"], "tones": [2, 1], "lv": 7, "pos": "v", "sents": [
+  {"t": "Reading can enrich your mind.", "zh": "阅读能丰富你的头脑。", "g": 1, "cz": [["阅读", 0], ["丰富", 2], ["头脑", 4]]},
+  {"t": "Music lessons enrich the life of every child.", "zh": "音乐课能丰富每个孩子的生活。", "g": 2, "cz": [["音乐课", 0], ["丰富", 2], ["孩子", 7], ["生活", 5]]},
+  {"t": "Grandma's funny tales enrich our family dinners and make everyone laugh.", "zh": "奶奶有趣的故事丰富了我们的家庭晚餐，让大家都笑了。", "g": 3, "cz": [["奶奶", 0], ["有趣", 1], ["故事", 2], ["丰富", 3], ["家庭晚餐", 6], ["笑", 10]]}
+ ]},
+ {"word": "ensue", "zh": "接着发生", "syllables": ["en", "sue"], "tones": [2, 4], "lv": 7, "pos": "v", "sents": [
+  {"t": "Laughter ensued after the joke.", "zh": "笑话之后笑声随之而来。", "g": 1, "cz": [["笑话", 4], ["笑声", 0], ["随之而来", 1]]},
+  {"t": "A loud cheer ensued when our team scored.", "zh": "我们队得分后响起了大声欢呼。", "g": 2, "cz": [["我们队", 0], ["得分", 7], ["响起", 3], ["欢呼", 2]]},
+  {"t": "The dog stole the cake, and a noisy chase ensued around the table.", "zh": "狗偷吃了蛋糕，接着桌子周围发生了一场吵闹的追逐。", "g": 3, "cz": [["狗", 1], ["偷吃", 2], ["蛋糕", 4], ["发生了", 9], ["吵闹", 7], ["追逐", 8]]}
+ ]},
+ {"word": "entail", "zh": "需要；牵涉", "syllables": ["en", "tail"], "tones": [2, 4], "lv": 7, "pos": "v", "sents": [
+  {"t": "Big jobs entail hard work.", "zh": "大工程需要辛勤努力。", "g": 1, "cz": [["大工程", 0], ["需要", 2], ["辛勤", 3], ["努力", 4]]},
+  {"t": "Growing a garden entails patience and daily care.", "zh": "种花园需要有耐心和每天的照料。", "g": 2, "cz": [["种花园", 0], ["需要", 3], ["耐心", 5], ["照料", 7]]},
+  {"t": "The science project will entail planning, testing, and writing a clear report.", "zh": "科学项目将需要计划、实验和写一份清楚的报告。", "g": 3, "cz": [["科学项目", 2], ["需要", 4], ["计划", 5], ["实验", 6], ["报告", 11]]}
+ ]},
+ {"word": "entity", "zh": "实体", "syllables": ["en", "ti", "ty"], "tones": [2, 3, 1], "lv": 7, "pos": "n", "sents": [
+  {"t": "Each club is its own entity.", "zh": "每个社团都是独立的实体。", "g": 1, "cz": [["每个", 0], ["社团", 1], ["实体", 5]]},
+  {"t": "The small shop became a legal entity last year.", "zh": "这家小店去年成了合法的实体。", "g": 2, "cz": [["小店", 2], ["去年", 8], ["合法", 5], ["实体", 6]]},
+  {"t": "We learned that every living thing is a separate entity with its own needs.", "zh": "我们学到每个生物都是一个有自己需求的独立实体。", "g": 3, "cz": [["我们", 0], ["生物", 4], ["需求", 13], ["独立实体", 9]]}
+ ]},
+ {"word": "entreat", "zh": "恳求", "syllables": ["en", "treat"], "tones": [2, 4], "lv": 7, "pos": "v", "sents": [
+  {"t": "I entreat you to stay.", "zh": "我恳求你留下来。", "g": 1, "cz": [["我", 0], ["恳求", 1], ["留下来", 3]]},
+  {"t": "The puppy entreated Dad with sad little eyes.", "zh": "小狗用忧伤的小眼神恳求爸爸。", "g": 2, "cz": [["小狗", 1], ["眼神", 6], ["恳求", 2], ["爸爸", 3]]},
+  {"t": "She wrote a note to entreat her mom for more swimming lessons.", "zh": "她写了一张纸条恳求妈妈给她更多游泳课。", "g": 3, "cz": [["她", 0], ["纸条", 3], ["恳求", 5], ["妈妈", 7], ["游泳课", 10]]}
+ ]},
+ {"word": "entrepreneur", "zh": "创业者；企业家", "syllables": ["en", "tre", "pre", "neur"], "tones": [2, 3, 1, 4], "lv": 7, "pos": "n", "sents": [
+  {"t": "The young entrepreneur sells fresh juice.", "zh": "这位年轻创业者卖鲜榨果汁。", "g": 1, "cz": [["创业者", 2], ["卖", 3], ["果汁", 5]]},
+  {"t": "My aunt is an entrepreneur who opened a bakery.", "zh": "我姑姑是一位开了面包店的创业者。", "g": 2, "cz": [["姑姑", 1], ["面包店", 8], ["创业者", 4]]},
+  {"t": "The entrepreneur opened a lemonade stand at the park to earn money.", "zh": "创业者在公园开了柠檬水摊来赚钱。", "g": 3, "cz": [["创业者", 1], ["公园", 8], ["柠檬水", 4], ["赚钱", 11]]}
+ ]},
+ {"word": "envious", "zh": "嫉妒的；羡慕的", "syllables": ["en", "vi", "ous"], "tones": [2, 3, 1], "lv": 7, "pos": "adj", "sents": [
+  {"t": "He felt envious of her toy.", "zh": "他嫉妒她的玩具。", "g": 1, "cz": [["他", 0], ["嫉妒", 2], ["玩具", 5]]},
+  {"t": "My little brother was envious of my new bike.", "zh": "我弟弟嫉妒我的新自行车。", "g": 2, "cz": [["弟弟", 2], ["嫉妒", 4], ["自行车", 8]]},
+  {"t": "The cat looked envious while the dog enjoyed the warm spot by the window.", "zh": "狗享受着窗边温暖的位子，猫看起来很嫉妒。", "g": 3, "cz": [["狗", 6], ["窗边", 13], ["温暖", 9], ["猫", 1], ["嫉妒", 3]]}
+ ]},
+ {"word": "environmental", "zh": "环境的", "syllables": ["en", "vi", "ron", "men", "tal"], "tones": [2, 3, 1, 4, 5], "lv": 7, "pos": "adj", "sents": [
+  {"t": "We joined an environmental club.", "zh": "我们加入了环保社团。", "g": 1, "cz": [["我们", 0], ["环保", 3], ["社团", 4]]},
+  {"t": "The school started an environmental project to save water.", "zh": "学校启动了节水环保项目。", "g": 2, "cz": [["学校", 1], ["节水", 7], ["环保", 4], ["项目", 5]]},
+  {"t": "Our city planted many trees as part of a big environmental plan last spring.", "zh": "去年春天，我们市种了很多树，这是一项大型环保计划的一部分。", "g": 3, "cz": [["去年春天", 13], ["种", 2], ["树", 4], ["环保计划", 10]]}
+ ]},
+ {"word": "envisage", "zh": "设想；预见", "syllables": ["en", "vis", "age"], "tones": [2, 3, 1], "lv": 7, "pos": "v", "sents": [
+  {"t": "I envisage a happy ending.", "zh": "我设想一个快乐的结局。", "g": 1, "cz": [["我", 0], ["设想", 1], ["结局", 4]]},
+  {"t": "The coach envisages a big win for our team.", "zh": "教练设想我们队会大胜。", "g": 2, "cz": [["教练", 1], ["设想", 2], ["我们队", 8], ["大胜", 6]]},
+  {"t": "The artist envisages a colorful mural covering the playground wall by next month.", "zh": "艺术家设想下个月用多彩壁画覆盖操场的墙壁。", "g": 3, "cz": [["艺术家", 1], ["设想", 2], ["多彩壁画", 5], ["操场", 8], ["墙壁", 10]]}
+ ]},
+ {"word": "epidemic", "zh": "流行病", "syllables": ["ep", "i", "dem", "ic"], "tones": [2, 3, 1, 4], "lv": 7, "pos": "n", "sents": [
+  {"t": "The flu became an epidemic.", "zh": "流感成了一场流行病。", "g": 1, "cz": [["流感", 1], ["流行病", 4]]},
+  {"t": "Doctors worked day and night during the epidemic.", "zh": "流行病期间医生们日夜工作。", "g": 2, "cz": [["流行病", 7], ["医生", 0], ["日夜", 3], ["工作", 1]]},
+  {"t": "Long ago, a serious epidemic spread through the town before doctors found a medicine.", "zh": "很久以前，医生们找到药物之前，一场严重的流行病传遍了小镇。", "g": 3, "cz": [["很久以前", 1], ["医生", 10], ["药物", 13], ["严重的", 3], ["流行病", 4], ["小镇", 8]]}
+ ]},
+ {"word": "epoch", "zh": "时代；纪元", "syllables": ["ep", "och"], "tones": [2, 4], "lv": 7, "pos": "n", "sents": [
+  {"t": "Computers began a new epoch.", "zh": "电脑开启了一个新纪元。", "g": 1, "cz": [["电脑", 0], ["开启", 1], ["纪元", 4]]},
+  {"t": "The phone changed daily life in that epoch.", "zh": "在那个纪元，电话改变了日常生活。", "g": 2, "cz": [["那个纪元", 7], ["电话", 1], ["改变", 2], ["日常生活", 3]]},
+  {"t": "Grandpa said the moon landing started an exciting epoch of space travel.", "zh": "爷爷说登月开启了一个激动人心的太空旅行纪元。", "g": 3, "cz": [["爷爷", 0], ["登月", 4], ["开启", 6], ["太空旅行", 11], ["纪元", 8]]}
+ ]},
+ {"word": "equate", "zh": "等同；视为相等", "syllables": ["e", "quate"], "tones": [2, 4], "lv": 7, "pos": "v", "sents": [
+  {"t": "Do not equate price with quality.", "zh": "不要把价格和品质等同。", "g": 1, "cz": [["价格", 3], ["品质", 5], ["等同", 2]]},
+  {"t": "Many people equate being rich with being happy.", "zh": "许多人把有钱和快乐等同起来。", "g": 2, "cz": [["许多人", 1], ["有钱", 4], ["快乐", 7], ["等同", 2]]},
+  {"t": "The teacher asked us not to equate high marks with real learning.", "zh": "老师要求我们不要把高分和真正的学习等同。", "g": 3, "cz": [["老师", 1], ["要求", 2], ["高分", 8], ["真正的", 10], ["学习", 11], ["等同", 6]]}
+ ]},
+ {"word": "equator", "zh": "赤道", "syllables": ["e", "qua", "tor"], "tones": [2, 3, 1], "lv": 7, "pos": "n", "sents": [
+  {"t": "It is hot near the equator.", "zh": "赤道附近很热。", "g": 1, "cz": [["赤道", 5], ["热", 2]]},
+  {"t": "The equator divides the Earth into two halves.", "zh": "赤道把地球分成两半。", "g": 2, "cz": [["赤道", 1], ["地球", 4], ["两半", 7]]},
+  {"t": "It is warm all year for animals living near the equator in the rainforest.", "zh": "住在赤道附近雨林里的动物全年都很温暖。", "g": 3, "cz": [["赤道", 10], ["雨林", 13], ["动物", 6], ["全年", 3], ["温暖", 2]]}
+ ]},
+ {"word": "equilibrium", "zh": "平衡；均衡", "syllables": ["e", "qui", "lib", "ri", "um"], "tones": [2, 3, 1, 4, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "Rest keeps the body in equilibrium.", "zh": "休息让身体保持平衡。", "g": 1, "cz": [["休息", 0], ["身体", 3], ["平衡", 5]]},
+  {"t": "The seesaw reached equilibrium when both friends sat down.", "zh": "两个朋友坐下后跷跷板达到了平衡。", "g": 2, "cz": [["两个朋友", 6], ["坐下", 8], ["跷跷板", 1], ["平衡", 3]]},
+  {"t": "The walker held her equilibrium while crossing the rope high above the crowd.", "zh": "走绳人在人群上方的高处过绳时保持着平衡。", "g": 3, "cz": [["走绳人", 1], ["人群", 12], ["上方", 10], ["过绳", 8], ["平衡", 4]]}
+ ]},
+ {"word": "equipe", "zh": "（法语）队伍", "syllables": ["e", "quipe"], "tones": [2, 4], "lv": 7, "pos": "n", "sents": [
+  {"t": "Our cycling equipe won today.", "zh": "我们的自行车队今天获胜了。", "g": 1, "cz": [["自行车队", 2], ["获胜", 3]]},
+  {"t": "The racing equipe trained hard every single morning.", "zh": "这支赛车队伍每天清晨都刻苦训练。", "g": 2, "cz": [["赛车队伍", 2], ["清晨", 6], ["刻苦训练", 4]]},
+  {"t": "The doctor's equipe worked together quickly to help the hurt player.", "zh": "医生的队伍迅速合作，帮助受伤的球员。", "g": 3, "cz": [["医生", 1], ["队伍", 2], ["迅速", 5], ["合作", 4], ["球员", 10]]}
+ ]}
+]

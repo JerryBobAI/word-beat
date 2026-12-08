@@ -1,0 +1,327 @@
+[
+ {
+  "word": "convict",
+  "zh": "囚犯",
+  "syllables": ["con", "vict"],
+  "tones": [3, 1],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "The convict helped clean the park.", "zh": "那个囚犯帮忙打扫公园。", "g": 1, "cz": [["那个", 0], ["囚犯", 1]]},
+   {"t": "The kind convict taught the boys chess on Sunday.", "zh": "那位和善的囚犯星期天教男孩们下棋。", "g": 2, "cz": [["那位", 0], ["囚犯", 2], ["下棋", 6]]},
+   {"t": "The old convict in the story helped the guards plant flowers around the prison.", "zh": "故事里的老囚犯帮狱警在监狱周围种花。", "g": 3, "cz": [["故事里的", 0], ["老囚犯", 2], ["种花", 9]]}
+  ]
+ },
+ {
+  "word": "conviction",
+  "zh": "信念",
+  "syllables": ["con", "vic", "tion"],
+  "tones": [3, 1, 5],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "Her conviction made her keep trying.", "zh": "她的信念让她不断尝试。", "g": 1, "cz": [["她的", 0], ["信念", 1]]},
+   {"t": "She has a strong conviction about saving animals.", "zh": "她对拯救动物有坚定的信念。", "g": 2, "cz": [["她", 0], ["坚定的信念", 4]]},
+   {"t": "Grandma said her strong conviction helped her finish the long race last year.", "zh": "奶奶说她坚定的信念帮助她跑完了去年的长跑。", "g": 3, "cz": [["奶奶", 0], ["坚定的信念", 4], ["长跑", 9]]}
+  ]
+ },
+ {
+  "word": "convincing",
+  "zh": "有说服力的",
+  "syllables": ["con", "vin", "cing"],
+  "tones": [3, 1, 5],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {"t": "The boy gave a convincing answer.", "zh": "男孩给出了有说服力的回答。", "g": 1, "cz": [["男孩", 1], ["有说服力的回答", 4]]},
+   {"t": "Her story about the lost dog was very convincing.", "zh": "她关于走失小狗的故事非常有说服力。", "g": 2, "cz": [["故事", 2], ["有说服力", 8]]},
+   {"t": "The scientist showed us convincing pictures that the little fish can clean the tank.", "zh": "科学家给我们看了有说服力的图片，证明小鱼能清洁鱼缸。", "g": 3, "cz": [["科学家", 1], ["有说服力的图片", 4], ["鱼缸", 13]]}
+  ]
+ },
+ {
+  "word": "cooperative",
+  "zh": "合作的",
+  "syllables": ["co", "op", "er", "a", "tive"],
+  "tones": [3, 1, 3, 2, 5],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {"t": "The cooperative class finished cleaning quickly.", "zh": "配合的班级很快打扫完了。", "g": 1, "cz": [["配合的", 1], ["班级", 2], ["打扫", 4]]},
+   {"t": "Two cooperative teams shared the big tent at camp.", "zh": "两个合作的队伍在营地共用大帐篷。", "g": 2, "cz": [["两个合作的队伍", 1], ["大帐篷", 6]]},
+   {"t": "The cooperative students helped the teacher carry books and clean the board after school.", "zh": "配合的学生们帮老师搬书，放学后擦黑板。", "g": 3, "cz": [["配合的学生们", 1], ["搬书", 7], ["放学后", 12], ["黑板", 11]]}
+  ]
+ },
+ {
+  "word": "corporate",
+  "zh": "公司的",
+  "syllables": ["cor", "po", "rate"],
+  "tones": [3, 1, 5],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {"t": "Dad works in a corporate office.", "zh": "爸爸在一家公司的办公室工作。", "g": 1, "cz": [["爸爸", 0], ["公司的办公室", 4]]},
+   {"t": "My uncle works in a tall corporate building downtown.", "zh": "我叔叔在市中心高高的公司大楼里工作。", "g": 2, "cz": [["叔叔", 1], ["高高的公司大楼", 6]]},
+   {"t": "The corporate office near our school gave free books to children at the library.", "zh": "我们学校附近的公司办公室给图书馆的孩子们送了免费图书。", "g": 3, "cz": [["公司办公室", 1], ["图书馆", 13], ["免费图书", 8]]}
+  ]
+ },
+ {
+  "word": "corps",
+  "zh": "军团；队伍",
+  "syllables": ["corps"],
+  "tones": [4],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "Our drum corps plays loud music.", "zh": "我们的鼓乐队演奏响亮的音乐。", "g": 1, "cz": [["鼓乐队", 2], ["音乐", 5]]},
+   {"t": "The young corps marched with flags at the parade.", "zh": "年轻的队伍在游行中举着旗帜行进。", "g": 2, "cz": [["年轻的队伍", 2], ["游行", 8], ["旗帜", 5]]},
+   {"t": "The rescue corps in our town helped families move things before the storm came.", "zh": "我们镇上的救援队帮各家在大风暴来临前搬东西。", "g": 3, "cz": [["救援队", 2], ["大风暴", 10], ["搬东西", 9]]}
+  ]
+ },
+ {
+  "word": "correctly",
+  "zh": "正确地",
+  "syllables": ["cor", "rect", "ly"],
+  "tones": [3, 1, 5],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {"t": "Please read the word correctly.", "zh": "请正确地读这个单词。", "g": 1, "cz": [["正确地", 4], ["单词", 3]]},
+   {"t": "Answer the math questions correctly to win a prize.", "zh": "正确地回答数学题就能赢得奖品。", "g": 2, "cz": [["正确地回答", 4], ["数学题", 2], ["奖品", 8]]},
+   {"t": "The teacher smiled when everyone spelled the long new words correctly in the test.", "zh": "当大家在测试中把长新单词都拼写正确时，老师笑了。", "g": 3, "cz": [["测试", 13], ["单词", 9], ["拼写正确", 10], ["老师", 1]]}
+  ]
+ },
+ {
+  "word": "correlate",
+  "zh": "相关联",
+  "syllables": ["cor", "re", "late"],
+  "tones": [3, 1, 5],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {"t": "Sunshine and warm days often correlate.", "zh": "阳光和温暖的日子常常相关联。", "g": 1, "cz": [["阳光", 0], ["相关联", 5]]},
+   {"t": "The chart shows how sleep hours correlate with grades.", "zh": "图表显示睡眠时长与成绩相关联。", "g": 2, "cz": [["图表", 1], ["睡眠时长", 4], ["成绩", 8], ["相关联", 6]]},
+   {"t": "The project showed that bird numbers correlate with the size of the quiet garden.", "zh": "项目显示鸟的数量与安静花园的大小相关联。", "g": 3, "cz": [["项目", 1], ["鸟的数量", 4], ["大小", 9], ["相关联", 6]]}
+  ]
+ },
+ {
+  "word": "correlation",
+  "zh": "相关性",
+  "syllables": ["cor", "re", "la", "tion"],
+  "tones": [3, 1, 3, 5],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "The chart shows a clear correlation.", "zh": "图表显示了明显的相关性。", "g": 1, "cz": [["图表", 1], ["相关性", 5]]},
+   {"t": "We found a strong correlation between rain and plants.", "zh": "我们发现降雨和植物之间有很强的相关性。", "g": 2, "cz": [["我们发现", 0], ["降雨", 6], ["植物", 8], ["相关性", 4]]},
+   {"t": "Our project found a correlation between reading every night and better marks in tests.", "zh": "我们的项目发现每晚阅读和测试得高分之间有相关性。", "g": 3, "cz": [["项目", 1], ["阅读", 6], ["高分", 11], ["相关性", 4]]}
+  ]
+ },
+ {
+  "word": "correspondence",
+  "zh": "信件往来",
+  "syllables": ["cor", "re", "spon", "dence"],
+  "tones": [3, 1, 3, 5],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandpa saves all his old correspondence.", "zh": "爷爷保存着他所有的旧信件。", "g": 1, "cz": [["爷爷", 0], ["旧信件", 5]]},
+   {"t": "My aunt loves writing correspondence to friends abroad.", "zh": "我阿姨喜欢与国外朋友的信件往来。", "g": 2, "cz": [["阿姨", 1], ["信件往来", 4]]},
+   {"t": "The museum showed old correspondence between a scientist and children who asked about stars.", "zh": "博物馆展示了科学家与询问星星的孩子们之间的旧信件。", "g": 3, "cz": [["博物馆", 1], ["科学家", 7], ["旧信件", 4]]}
+  ]
+ },
+ {
+  "word": "corrode",
+  "zh": "腐蚀",
+  "syllables": ["cor", "rode"],
+  "tones": [3, 1],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {"t": "Acid can corrode metal fast.", "zh": "酸能很快腐蚀金属。", "g": 1, "cz": [["腐蚀", 2], ["金属", 3]]},
+   {"t": "Salt water can corrode the metal parts of bikes.", "zh": "盐水会腐蚀自行车的金属部件。", "g": 2, "cz": [["盐水", 0], ["腐蚀", 3], ["金属部件", 5]]},
+   {"t": "The iron fence near the sea began to corrode because salty wind hit it.", "zh": "海边的铁栅栏开始被腐蚀，因为咸风天天吹打它。", "g": 3, "cz": [["铁栅栏", 1], ["腐蚀", 8], ["咸风", 10]]}
+  ]
+ },
+ {
+  "word": "corrosion",
+  "zh": "腐蚀",
+  "syllables": ["cor", "ro", "sion"],
+  "tones": [3, 1, 5],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "Rust is a kind of corrosion.", "zh": "锈是一种腐蚀。", "g": 1, "cz": [["锈", 0], ["腐蚀", 5]]},
+   {"t": "The old bridge showed signs of corrosion last spring.", "zh": "这座老桥去年春天显出腐蚀的迹象。", "g": 2, "cz": [["老桥", 1], ["腐蚀", 6], ["迹象", 4]]},
+   {"t": "Dad painted the garden gate to stop corrosion from the rain that falls daily.", "zh": "爸爸给花园大门刷漆，防止天天降雨造成的腐蚀。", "g": 3, "cz": [["爸爸", 0], ["花园大门", 3], ["降雨", 10], ["腐蚀", 7]]}
+  ]
+ },
+ {
+  "word": "cosmic",
+  "zh": "宇宙的",
+  "syllables": ["cos", "mic"],
+  "tones": [3, 1],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {"t": "The book shows cosmic pictures.", "zh": "这本书展示宇宙的图片。", "g": 1, "cz": [["书", 1], ["宇宙的图片", 3]]},
+   {"t": "The telescope lets us see amazing cosmic dust clouds.", "zh": "望远镜让我们看到神奇的宇宙尘埃云。", "g": 2, "cz": [["望远镜", 1], ["宇宙尘埃云", 6]]},
+   {"t": "In science club we learned that cosmic dust falls on Earth from space daily.", "zh": "在科学社我们了解到宇宙尘埃每天从太空落到地球上。", "g": 3, "cz": [["科学社", 1], ["宇宙尘埃", 6], ["太空", 12], ["地球", 10]]}
+  ]
+ },
+ {
+  "word": "cosmos",
+  "zh": "宇宙",
+  "syllables": ["cos", "mos"],
+  "tones": [3, 1],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "The cosmos is full of stars.", "zh": "宇宙满是星星。", "g": 1, "cz": [["宇宙", 1], ["星星", 5]]},
+   {"t": "Scientists use big telescopes to study the vast cosmos.", "zh": "科学家用大望远镜研究浩瀚的宇宙。", "g": 2, "cz": [["科学家", 0], ["望远镜", 3], ["宇宙", 8]]},
+   {"t": "Our teacher said the whole cosmos began long ago and keeps growing bigger.", "zh": "老师说整个宇宙很久以前开始，并持续变大。", "g": 3, "cz": [["老师", 1], ["宇宙", 5], ["变大", 11]]}
+  ]
+ },
+ {
+  "word": "costume",
+  "zh": "服装",
+  "syllables": ["cos", "tume"],
+  "tones": [3, 1],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "My dragon costume is green.", "zh": "我的恐龙服装是绿色的。", "g": 1, "cz": [["我的", 0], ["恐龙服装", 2], ["绿色的", 4]]},
+   {"t": "Everyone wore a fun costume at the school party.", "zh": "大家在学校的派对上都穿着有趣的服装。", "g": 2, "cz": [["大家", 0], ["派对", 8], ["有趣的服装", 4]]},
+   {"t": "Mom made a space costume with silver stars for my brother's school show.", "zh": "妈妈为弟弟的学校演出做了一套缀银星的太空服装。", "g": 3, "cz": [["妈妈", 0], ["演出", 12], ["银星", 6], ["太空服装", 4]]}
+  ]
+ },
+ {
+  "word": "counsel",
+  "zh": "劝告",
+  "syllables": ["coun", "sel"],
+  "tones": [3, 1],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {"t": "Teachers counsel students with kind words.", "zh": "老师用善意的话语劝导学生。", "g": 1, "cz": [["老师", 0], ["劝导", 1], ["学生", 2]]},
+   {"t": "Wise grandparents often counsel young people to stay calm.", "zh": "智慧的长辈常劝告年轻人保持冷静。", "g": 2, "cz": [["长辈", 1], ["劝告", 3], ["年轻人", 5]]},
+   {"t": "The doctor took time to counsel our family about helping Grandpa get stronger.", "zh": "医生抽时间劝导我们全家如何帮助爷爷变得更强壮。", "g": 3, "cz": [["医生", 1], ["劝导", 5], ["全家", 6], ["爷爷", 10]]}
+  ]
+ },
+ {
+  "word": "counseling",
+  "zh": "辅导",
+  "syllables": ["coun", "sel", "ing"],
+  "tones": [3, 1, 5],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "She gives kind counseling at school.", "zh": "她在学校提供贴心的辅导。", "g": 1, "cz": [["她", 0], ["学校", 5], ["辅导", 3]]},
+   {"t": "The new student joined counseling to feel better soon.", "zh": "新来的学生参加辅导来让自己好受些。", "g": 2, "cz": [["新来的学生", 2], ["辅导", 4]]},
+   {"t": "After the storm, families in town received counseling to feel safe and strong again.", "zh": "风暴过后，镇上的家庭接受辅导，重新感到安全而坚强。", "g": 3, "cz": [["风暴过后", 1], ["家庭", 4], ["辅导", 7]]}
+  ]
+ },
+ {
+  "word": "counteract",
+  "zh": "抵消",
+  "syllables": ["coun", "ter", "act"],
+  "tones": [3, 1, 4],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {"t": "Eating well can counteract feeling tired.", "zh": "好好吃饭能抵消疲劳感。", "g": 1, "cz": [["好好吃饭", 0], ["抵消", 3], ["疲劳感", 5]]},
+   {"t": "Wearing sunscreen helps counteract the strong summer sun.", "zh": "涂防晒霜有助于抵消强烈的夏日阳光。", "g": 2, "cz": [["防晒霜", 1], ["抵消", 3], ["夏日阳光", 5]]},
+   {"t": "Planting new trees can counteract the dirty air made by cars in the city.", "zh": "种新树能抵消城市里汽车造成的污浊空气。", "g": 3, "cz": [["种新树", 0], ["抵消", 4], ["城市", 13], ["汽车", 10], ["污浊空气", 6]]}
+  ]
+ },
+ {
+  "word": "counterpart",
+  "zh": "对应者",
+  "syllables": ["coun", "ter", "part"],
+  "tones": [3, 1, 4],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "Tom is my reading counterpart.", "zh": "汤姆是我对应的阅读伙伴。", "g": 1, "cz": [["汤姆", 0], ["对应的阅读伙伴", 4]]},
+   {"t": "Each club leader met their counterpart from another school.", "zh": "每个社团队长都见了来自另一所学校的对应者。", "g": 2, "cz": [["社团队长", 1], ["另一所学校", 7], ["对应者", 5]]},
+   {"t": "Every guide in the project worked with a counterpart from the other school.", "zh": "项目里每个向导都与来自另一所学校的对应者合作。", "g": 3, "cz": [["向导", 1], ["另一所学校", 11], ["对应者", 8]]}
+  ]
+ },
+ {
+  "word": "courageous",
+  "zh": "勇敢的",
+  "syllables": ["cou", "ra", "geous"],
+  "tones": [3, 1, 3],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {"t": "The courageous boy saved the cat.", "zh": "勇敢的男孩救了猫。", "g": 1, "cz": [["勇敢的男孩", 1], ["救", 3], ["猫", 5]]},
+   {"t": "The courageous firefighter carried the puppy from the fire.", "zh": "勇敢的消防员把小狗从火中抱出来。", "g": 2, "cz": [["勇敢的消防员", 1], ["小狗", 5], ["火", 8]]},
+   {"t": "Our courageous classmate told the truth about the broken window though she felt scared.", "zh": "我们勇敢的同学说出了窗户打碎的真相，尽管她很害怕。", "g": 3, "cz": [["勇敢的同学", 1], ["真相", 5], ["害怕", 13]]}
+  ]
+ },
+ {
+  "word": "courteous",
+  "zh": "彬彬有礼的",
+  "syllables": ["cour", "te", "ous"],
+  "tones": [3, 1, 3],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {"t": "The courteous boy held the door.", "zh": "彬彬有礼的男孩扶住了门。", "g": 1, "cz": [["彬彬有礼的男孩", 1], ["门", 5]]},
+   {"t": "The courteous waiter brought our juice with a smile.", "zh": "彬彬有礼的服务员微笑着端来我们的果汁。", "g": 2, "cz": [["彬彬有礼的服务员", 1], ["微笑", 8], ["果汁", 5]]},
+   {"t": "The courteous guide thanked every visitor and answered their questions about the old museum.", "zh": "彬彬有礼的向导感谢每位参观者，并回答他们关于老博物馆的问题。", "g": 3, "cz": [["彬彬有礼的向导", 1], ["参观者", 5], ["老博物馆", 13]]}
+  ]
+ },
+ {
+  "word": "courtesy",
+  "zh": "礼貌",
+  "syllables": ["cour", "te", "sy"],
+  "tones": [3, 1, 2],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "Kind courtesy makes friends feel welcome.", "zh": "礼貌让朋友感到受欢迎。", "g": 1, "cz": [["礼貌", 1], ["朋友", 3]]},
+   {"t": "Saying thank you is a simple courtesy children learn.", "zh": "说谢谢是孩子们能学会的简单礼貌。", "g": 2, "cz": [["谢谢", 1], ["孩子们", 7], ["礼貌", 6]]},
+   {"t": "Showing courtesy on the bus, like giving grandma your seat, makes the ride nicer.", "zh": "在公交车上讲礼貌，比如给奶奶让座，会让乘车更舒心。", "g": 3, "cz": [["公交车", 4], ["礼貌", 1], ["奶奶", 7], ["让座", 9]]}
+  ]
+ },
+ {
+  "word": "cozy",
+  "zh": "温暖舒适的",
+  "syllables": ["co", "zy"],
+  "tones": [1, 2],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {"t": "Our cat loves the cozy bed.", "zh": "我们的猫喜欢这张舒适的床。", "g": 1, "cz": [["我们的猫", 0], ["舒适的床", 4]]},
+   {"t": "We drank hot cocoa in the cozy reading corner.", "zh": "我们喝着热可可，待在舒适的阅读角。", "g": 2, "cz": [["热可可", 3], ["舒适的", 6], ["阅读角", 8]]},
+   {"t": "On a cold night, we sat in the cozy living room telling funny stories.", "zh": "寒冷的夜晚，我们坐在舒适的客厅里讲有趣的故事。", "g": 3, "cz": [["寒冷的夜晚", 3], ["舒适的客厅", 8], ["故事", 13]]}
+  ]
+ },
+ {
+  "word": "crab",
+  "zh": "螃蟹",
+  "syllables": ["crab"],
+  "tones": [2],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "A crab walked across the sand.", "zh": "一只螃蟹走过沙滩。", "g": 1, "cz": [["螃蟹", 1], ["沙滩", 4]]},
+   {"t": "A little crab hid inside a shiny shell.", "zh": "一只小螃蟹躲在闪亮的壳里。", "g": 2, "cz": [["小螃蟹", 2], ["壳", 6]]},
+   {"t": "At low tide, we watched a crab climb over the rocks to catch fish.", "zh": "退潮时，我们看一只螃蟹爬过岩石去捕鱼。", "g": 3, "cz": [["退潮时", 1], ["螃蟹", 6], ["岩石", 10], ["捕鱼", 12]]}
+  ]
+ },
+ {
+  "word": "cradle",
+  "zh": "摇篮",
+  "syllables": ["cra", "dle"],
+  "tones": [1, 3],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {"t": "The baby sleeps in her cradle.", "zh": "婴儿睡在她的摇篮里。", "g": 1, "cz": [["婴儿", 1], ["摇篮", 5]]},
+   {"t": "Mom sang a soft song beside the wooden cradle.", "zh": "妈妈在木摇篮旁唱着轻柔的歌。", "g": 2, "cz": [["妈妈", 0], ["木摇篮", 8], ["轻柔的歌", 4]]},
+   {"t": "Grandma said my father slept in this little cradle when he was a baby.", "zh": "奶奶说爸爸小时候也睡在这个小摇篮里。", "g": 3, "cz": [["奶奶", 0], ["小时候", 4], ["小摇篮", 8]]}
+  ]
+ }
+]
