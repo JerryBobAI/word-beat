@@ -62,6 +62,11 @@ var THEMES = null;                      // { groups:[{id,kind,icon}], conf:[[a,b
     WORDS_ALL = res[0];
     ICON_PATHS = res[1];
     THEMES = res[2];
+    for (var li = 0; li < LEVELS.length; li++) {       // 难度档标签 = 词表实际累计词数（用户裁决 2026-12-08，替换课标里程碑硬编码 500/1000/1368…）
+      var acc = 0;
+      for (var wi = 0; wi < WORDS_ALL.length; wi++) if ((WORDS_ALL[wi].lv || 1) <= li + 1) acc++;
+      LEVELS[li].name = acc + ' 词';
+    }
   }).catch(function (e) {
     document.title = 'ERR ' + (e.message || e);    // same surface as frame errors — any screenshot IS the diagnosis
   });
@@ -964,10 +969,10 @@ function startGame() {
   var coreLock = null;                  // 词族/混淆局的核心词 — sort 后提首、slice 前锁定，两词必同局且相邻
   var pool = !themeSel
     ? WORDS_ALL.filter(function (w) { return (w.lv || 1) === settings.difficulty + 1; })
-    : themeSel.indexOf('fam:') === 0 || themeSel.indexOf('conf:') === 0
-      ? themePairPool(themeSel)          // 词族/混淆局：核心词 + 从核心词所属主题组借词凑局
+    : themeSel.indexOf('fam:') === 0 || themeSel.indexOf('conf:') === 0 || themeSel.indexOf('root:') === 0
+      ? themePairPool(themeSel)          // 词族/混淆/词根局：核心词 + 从核心词所属主题组借词凑局
       : WORDS_ALL.filter(function (w) { return w.th && w.th.indexOf(themeSel) >= 0; });   // 主题模式：组就是池，无视难度档 — 谱面复杂度由音节数天然决定
-  if (themeSel && (themeSel.indexOf('fam:') === 0 || themeSel.indexOf('conf:') === 0)) coreLock = themePairWords(themeSel).map(function (w) { return w.word; });
+  if (themeSel && (themeSel.indexOf('fam:') === 0 || themeSel.indexOf('conf:') === 0 || themeSel.indexOf('root:') === 0)) coreLock = themePairWords(themeSel).map(function (w) { return w.word; });
   var fresh = pool.filter(function (w) { return !KNOWN[w.word]; });   // 已会词不再上桌 — the card book is where they come back
   if (fresh.length) pool = fresh;        // every word retired: deal the full pool again — the kid re-skips at their own pace, never an empty run
   var deck = pool.length ? pool : (themeSel ? themePool(themeSel) : WORDS_ALL);   // the picked tier becomes the deck; tiers without a library yet keep the full deck
@@ -1604,7 +1609,12 @@ function tap(x, y) {
     var bp = bookPill();
     if (WORDS_ALL && x >= bp.x && x <= bp.x + bp.w && y >= bp.y && y <= bp.y + bp.h) { bookFrom = 'start'; state = 'book'; bookScroll = 0; floats = []; return; }   // floats=[] — a payoff float caught mid-flight freezes on the page forever (pause clock stops, update()'s expiry loop gated)
     var tp = THEMES && THEMES.groups && THEMES.groups.length ? themePill() : null;   // 主题背诵入口 — 组元数据就绪才亮
-    if (tp && hitBox(x, y, tp)) { state = 'themes'; bookScroll = 0; floats = []; uiSnd('open'); return; }   // bookScroll=0 — 两页共用偏移，进页清零
+    if (tp && hitBox(x, y, tp)) {          // 主题背诵入口 — 带着当前局进来：tab 落到对应类，选中行滚到首屏可见
+      state = 'themes'; floats = []; uiSnd('open');
+      var tt = themeTabOfSel(themeSel); if (tt) themeTab = tt;
+      bookScroll = themeFocusScroll();
+      return;
+    }   // bookScroll=0 — 两页共用偏移，进页清零
     var osp = otterSpot();               // 獭獭: first tap says hi (cheer), a quick second tap walks into the feeding page — one critter, two depths
     var odx = x - osp.x, ody = y - osp.y;
     if (odx * odx + ody * ody <= osp.r * osp.r) {
@@ -1670,6 +1680,7 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
         else if (tb && tb.indexOf('tab:') === 0) { themeTab = tb.slice(4); bookScroll = 0; uiSnd('move'); }
         else if (tb === 'level') { themeSel = null; saveTheme(); startGame(); }
         else if (tb && tb.indexOf('g:') === 0) { themeSel = tb.slice(2); saveTheme(); startGame(); }
+        else if (tb && tb.indexOf('r:') === 0) { themeSel = 'root:' + tb.slice(2); saveTheme(); startGame(); }   // 词根局 — 同源词全族上桌，词根构件反复见面
         else if (tb && tb.indexOf('f:') === 0) { themeSel = 'fam:' + tb.slice(2); saveTheme(); startGame(); }   // 词族局 — 同根词同屏对照
         else if (tb && tb.indexOf('c:') === 0) { themeSel = 'conf:' + tb.slice(2); saveTheme(); startGame(); }   // 混淆局 — 易混对同屏对照
       }
@@ -1998,6 +2009,12 @@ function draw() {
 
   if (!WORDS || !WORDS[wordIx]) { cx.restore(); drawChrome(t); return; }   // deck not dealt yet (shot staging waits on the async words.json) — chrome only, no ERR frame
   var wd = WORDS[wordIx];               // no countdown — blocks start falling straight away
+  var rth = themeRootOf(themeSel);       // 词根局：顶部中央挂构件提示 — 局里每个词都带这块词根，抬头即见词义线索（左上有计分 chip，2026-12-08 实测避让）
+  if (rth) {
+    cx.textAlign = 'center'; cx.textBaseline = 'alphabetic';
+    cx.fillStyle = 'rgba(255,255,255,0.72)'; cx.font = '600 13px ' + FONT;
+    cx.fillText(rth.id + ' · ' + rth.m, W / 2, 32);
+  }
   // lanes
   var lw = W / LANES;
   // hit zone glow
@@ -3286,9 +3303,9 @@ var knownTapAt = -1e9;                  // arm time of the 已会 card's two-tap
 var bookView = -1;                      // -1 = every level · settings.difficulty = this level only — the two views the parent asked for (2026-12-06)
 function bookCount() {                                    // "owned / total" for the pill label — one truth for draw and width
   if (!WORDS_ALL) return '…';
-  var n = 0;
-  for (var i = 0; i < WORDS_ALL.length; i++) if (ACH.words[WORDS_ALL[i].word]) n++;
-  return n + ' / ' + WORDS_ALL.length;
+  var lv = settings.difficulty + 1, tot = 0, n = 0;      // 跟随当前难度档 — 与设置页「500 词 · STARTER」对齐，册内仍可切全档视图（用户 2026-12-08）
+  for (var i = 0; i < WORDS_ALL.length; i++) if ((WORDS_ALL[i].lv || 1) === lv) { tot++; if (ACH.words[WORDS_ALL[i].word]) n++; }
+  return n + ' / ' + tot;
 }
 function bookPill() {                                     // the card-book door on the start page — drawStart paints it, tap() hits it, one truth
   var S = startScale(), BY = H * 0.52 + 150 * S;
@@ -3521,9 +3538,21 @@ function themePool(gid) {               // 组内词条引用 — 选择页词�
   if (!WORDS_ALL || !gid) return [];
   return WORDS_ALL.filter(function (w) { return w.th && w.th.indexOf(gid) >= 0; });
 }
-function themePairWords(sel) {          // 'fam:<词根>' / 'conf:<a>|<b>' → 局的核心词词条 — 词族局全族上场，混淆局对词两人登场
+function themeRootOf(sel) {             // 'root:<id>' → 词根表行（id/m/w）；非词根局返回 null
+  if (!THEMES || !THEMES.roots || !sel || sel.indexOf('root:') !== 0) return null;
+  var id = sel.slice(5);
+  for (var i = 0; i < THEMES.roots.length; i++) if (THEMES.roots[i].id === id) return THEMES.roots[i];
+  return null;
+}
+function themePairWords(sel) {          // 'fam:<词根>' / 'conf:<a>|<b>' / 'root:<id>' → 局的核心词词条 — 词族局全族上场，混淆局对词两人登场，词根局全族按表序上场
   if (!WORDS_ALL) return [];
   var out = [];
+  if (sel.indexOf('root:') === 0) {
+    var rr = themeRootOf(sel);
+    if (!rr) return [];
+    for (var rj = 0; rj < rr.w.length; rj++) for (var rk = 0; rk < WORDS_ALL.length; rk++) if (WORDS_ALL[rk].word === rr.w[rj] && out.indexOf(WORDS_ALL[rk]) < 0) { out.push(WORDS_ALL[rk]); break; }   // 按词表序 — coreLock 提首后局首就是整族
+    return out;
+  }
   if (sel.indexOf('fam:') === 0) {
     var root = sel.slice(4), fp = null;
     for (var f = 0; f < THEMES.fam.length; f++) if (THEMES.fam[f][0] === root || THEMES.fam[f][1] === root) { fp = THEMES.fam[f]; break; }
@@ -3549,6 +3578,7 @@ function themePairPool(sel) {           // 词族/混淆局发牌池 — 核心�
 }
 function themePairLabel(sel) {          // 开始页 pill 的友好文案 — 'fam:teach' 直接印出来没人看得懂
   if (!sel) return '选组开打';
+  if (sel.indexOf('root:') === 0) { var rt = themeRootOf(sel); return '词根 · ' + sel.slice(5) + (rt ? '（' + rt.m + '）' : ''); }
   if (sel.indexOf('fam:') === 0) return '词族 · ' + sel.slice(4);
   if (sel.indexOf('conf:') === 0) return '混淆 · ' + sel.slice(5).replace('|', '/');
   return sel;
@@ -3560,10 +3590,30 @@ function themePill() {                  // start page 的主题入口 pill — �
   var w = Math.max(200 * S, Math.min(W - 20, cx.measureText(label).width + 44 * S));
   return { x: W / 2 - w / 2, y: BY + 84 * S + 46 * S, w: w, h: 36 * S };
 }
+function themeTabOfSel(sel) {            // themeSel → 应落到的 tab（组名查 kind；fam:/conf: 直取）；null = 保持当前 tab
+  if (!sel || !THEMES) return null;
+  if (sel.indexOf('root:') === 0) return 'root';
+  if (sel.indexOf('fam:') === 0) return 'fam';
+  if (sel.indexOf('conf:') === 0) return 'conf';
+  for (var i = 0; i < THEMES.groups.length; i++) if (THEMES.groups[i].id === sel) return THEMES.groups[i].kind;
+  return null;
+}
+function themeFocusScroll() {            // 选中行滚到 tab 栏下方首屏可见 — 进页即见当前局在哪（用户 2026-12-08）
+  if (!THEMES || !themeSel) return 0;
+  var R = themeRows();
+  for (var i = 0; i < R.rows.length; i++) {
+    var r = R.rows[i];
+    var hit = r.g ? themeSel === r.g.id
+      : r.rt ? themeSel === 'root:' + r.rt.id
+      : r.pair ? themeSel === (r.k === 'fam' ? 'fam:' + r.pair[0] : 'conf:' + r.pair[0] + '|' + r.pair[1]) : false;
+    if (hit) return Math.min(themeScrollMax(), Math.max(0, r.y - 170));   // 170 ≈ tab 栏下留白，行亮在首屏上部
+  }
+  return 0;
+}
 function themeBack() { return { x: 14, y: 24, w: 40, h: 40 }; }   // ← pill — book 同位
 function themeTabs() {                  // 4 tab 栏几何 — 场景/词类/词族/混淆：一屏只放一类，列表不再上下拉到底（用户裁定 2026-12-08）
   var rowW = Math.min(W - 24, 600), x0 = W / 2 - rowW / 2;
-  var names = [['scene', '场景'], ['type', '词类'], ['fam', '词族'], ['conf', '混淆']];
+  var names = [['scene', '场景'], ['type', '词类'], ['root', '词根'], ['fam', '词族'], ['conf', '混淆']];
   return { x0: x0, rowW: rowW, y: 92, h: 36, tw: rowW / names.length, names: names };
 }
 function themeRows() {                  // 行布局 — draw 与命中共享一个真相；tab 定内容，LEVEL 回归行固定每 tab 首行
@@ -3574,6 +3624,9 @@ function themeRows() {                  // 行布局 — draw 与命中共享一
   if (themeTab === 'scene' || themeTab === 'type') {
     var gs = THEMES.groups.filter(function (g) { return g.kind === themeTab; });
     for (var gi = 0; gi < gs.length; gi++) { rows.push({ g: gs[gi], y: y, h: RH }); y += RH + GAP; }
+  } else if (themeTab === 'root') {
+    var rs = THEMES.roots || [];       // 旧缓存 themes.json 无 roots 表 — 空列表兜底，刷新后即满
+    for (var ri = 0; ri < rs.length; ri++) { rows.push({ rt: rs[ri], y: y, h: RH }); y += RH + GAP; }   // 词根行：{rt:{id,m,w}} — 构件大小与已知数画在行内
   } else {
     var pairs = themeTab === 'fam' ? THEMES.fam : THEMES.conf;   // 对行：{pair:[a,b], k:'fam'|'conf'} — 点击开词族局/混淆局
     for (var pi = 0; pi < pairs.length; pi++) { rows.push({ pair: pairs[pi], k: themeTab, y: y, h: RH }); y += RH + GAP; }
@@ -3588,7 +3641,7 @@ function themeRowAt(x, y) {             // 指针下的行（__level / 组行 / 
   var yy = y + bookScroll;
   for (var i = 0; i < R.rows.length; i++) {
     var r = R.rows[i];
-    if (!(r.g || r.pair || r.id === '__level')) continue;
+    if (!(r.g || r.pair || r.rt || r.id === '__level')) continue;
     if (yy >= r.y && yy <= r.y + r.h && x >= x0 && x <= x0 + rowW) return r;
   }
   return null;
@@ -3598,7 +3651,7 @@ function themeButtonAt(x, y) {          // which theme button sits under the poi
   var T = themeTabs();                   // tab 栏在滚动区外 — 永远可点，不参与 bookScroll 补偿
   if (x >= T.x0 && x <= T.x0 + T.rowW && y >= T.y && y <= T.y + T.h) return 'tab:' + T.names[((x - T.x0) / T.tw) | 0][0];
   var r = themeRowAt(x, y);
-  return r ? (r.id === '__level' ? 'level' : r.g ? 'g:' + r.g.id : (r.k === 'fam' ? 'f:' + r.pair[0] : 'c:' + r.pair.join('|'))) : null;
+  return r ? (r.id === '__level' ? 'level' : r.g ? 'g:' + r.g.id : r.rt ? 'r:' + r.rt.id : (r.k === 'fam' ? 'f:' + r.pair[0] : 'c:' + r.pair.join('|'))) : null;
 }
 function drawThemes() {                  // 主题选择页 — book 页的兄弟：back pill、标题、滚动组列表
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
@@ -3642,8 +3695,8 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
     var r = R.rows[i], ry = r.y - bookScroll;
     if (ry + r.h < clipTop || ry > clipBot) continue;   // viewport cull
     var isLvl = r.id === '__level', gid = isLvl ? null : r.g ? r.g.id : null;
-    var bid = isLvl ? 'level' : r.g ? 'g:' + gid : (r.k === 'fam' ? 'f:' : 'c:') + r.pair.join('|');
-    var on = isLvl ? !themeSel : r.g ? themeSel === gid : themeSel === (r.k === 'fam' ? 'fam:' + r.pair[0] : 'conf:' + r.pair[0] + '|' + r.pair[1]);
+    var bid = isLvl ? 'level' : r.g ? 'g:' + gid : r.rt ? 'r:' + r.rt.id : (r.k === 'fam' ? 'f:' : 'c:') + r.pair.join('|');
+    var on = isLvl ? !themeSel : r.g ? themeSel === gid : r.rt ? themeSel === 'root:' + r.rt.id : themeSel === (r.k === 'fam' ? 'fam:' + r.pair[0] : 'conf:' + r.pair[0] + '|' + r.pair[1]);
     var warm = themeHover === bid;
     cx.fillStyle = on ? 'rgba(78,205,196,' + (warm ? 0.28 : 0.20) + ')' : warm ? 'rgba(255,255,255,0.11)' : 'rgba(255,255,255,0.07)';
     roundRect(x0, ry, rowW, r.h, 14); cx.fill();
@@ -3668,6 +3721,19 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       var gp = themePool(gid), kn = 0;
       for (var ki = 0; ki < gp.length; ki++) if (KNOWN[gp[ki].word]) kn++;
       cx.fillText(kn ? gp.length + ' 词 · ' + kn + ' 已会' : gp.length + ' 词', x0 + rowW - 16, cy);   // 已会数=进度条：0 就不挂尾巴，别满屏「· 0 已会」
+    } else if (r.rt) {                   // 词根行 — 构件大字 + 中文义两行居左，右端词数徽标；全族上桌是它的存在理由，不画图标
+      cx.textAlign = 'left';
+      cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.88)';
+      cx.font = '600 18px ' + FONT;
+      cx.fillText(r.rt.id, x0 + 24, cy - 9);
+      cx.fillStyle = 'rgba(138,147,173,' + (on ? 1 : 0.85) + ')'; cx.font = '11px ' + FONT;
+      cx.fillText(r.rt.m, x0 + 24, cy + 14);
+      cx.textAlign = 'right';
+      cx.fillStyle = on ? 'rgba(255,255,255,0.92)' : 'rgba(255,255,255,0.45)';
+      cx.font = '600 12px ' + FONT;
+      var rn = 0;
+      for (var ri2 = 0; ri2 < r.rt.w.length; ri2++) if (KNOWN[r.rt.w[ri2]]) rn++;
+      cx.fillText(rn ? r.rt.w.length + ' 词 · ' + rn + ' 已会' : r.rt.w.length + ' 词', x0 + rowW - 16, cy);
     } else {                             // 对行 — 词族/混淆：两词夹中缝箭头，zh 小注随行；对行天然成对，不画词数徽标
       var pa = r.pair[0], pb = r.pair[1], midX = x0 + rowW / 2;
       cx.strokeStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.45)';
