@@ -54,6 +54,7 @@ var WORDS = null, WORDS_ALL = null;     // the full deck — fetched from words.
 var ICON_PATHS = null;                  // word -> {paths:[...]} — fetched alongside
 var THEMES = null;                      // { groups:[{id,kind,icon}], conf:[[a,b],...] } — 主题背诵模式的组元数据与混淆对表
 var LVMAP = null;                       // word -> lv — 对行/词根行的按档过滤要查词的档位，逐帧全表扫太贵，载入时建一次索引
+var WMAP = null;                        // word -> 词条 — 借词分层的 O(1) 亲戚查找
 (function loadContent() {               // local files: ready in milliseconds, long before a kid can click the start pill
   Promise.all([
     fetch('words.json').then(function (r) { if (!r.ok) throw new Error('words.json ' + r.status); return r.json(); }),
@@ -64,7 +65,8 @@ var LVMAP = null;                       // word -> lv — 对行/词根行的按
     ICON_PATHS = res[1];
     THEMES = res[2];
     LVMAP = {};                                        // 词根行/词族对行/混淆对行的按档过滤与徽标计数都查这张表
-    for (var wi = 0; wi < WORDS_ALL.length; wi++) LVMAP[WORDS_ALL[wi].word] = WORDS_ALL[wi].lv || 1;
+    WMAP = {};                                         // 词根亲戚/派生伙伴的借词查找
+    for (var wi = 0; wi < WORDS_ALL.length; wi++) { LVMAP[WORDS_ALL[wi].word] = WORDS_ALL[wi].lv || 1; WMAP[WORDS_ALL[wi].word] = WORDS_ALL[wi]; }
     for (var li = 0; li < LEVELS.length; li++) {       // 难度档标签 = 词表实际累计词数（用户裁决 2026-12-08，替换课标里程碑硬编码 500/1000/1368…）
       var acc = 0;
       for (var wi = 0; wi < WORDS_ALL.length; wi++) if ((WORDS_ALL[wi].lv || 1) <= li + 1) acc++;
@@ -3586,12 +3588,33 @@ function themePairWords(sel) {          // 'fam:<词根>' / 'conf:<a>|<b>' / 'ro
   }
   return out;
 }
-function themePairPool(sel) {           // 词族/混淆局发牌池 — 核心词 + 从核心词所属主题组借词：光两词太薄，对照要泡在同类词里才有语境
-  var core = themePairWords(sel), pool = core.slice(), groups = {};
-  for (var i = 0; i < core.length; i++) if (core[i].th) for (var g = 0; g < core[i].th.length; g++) groups[core[i].th[g]] = true;
+function themePairPool(sel) {           // 词族/混淆/词根局发牌池 — 关联度分层借词（用户实锤 2026-12-08：invent/invention 局混进 walk/mend，「对不上」）：①核心词所在词根的亲戚（invent 拽 prevent/adventure，共享构件语义真相关）②核心词参与的其它 fam 对伙伴（invention 局顺带 inventor）③核心词主题组兜底只补到局长+4 为止（首版 ① 漏了成员判定 + ③ 整组倒池，invent 局实锤 2288 词池、walk/mend 回归；核心词提首后借词只占局尾，小池局感才纯）— conf 局只用 ③（拼写对照局拽词根亲戚反而跑题）
+  var core = themePairWords(sel), pool = core.slice(), lv = settings.difficulty + 1;
+  var addW = function (e) { if (e && (e.lv || 1) <= lv && pool.indexOf(e) < 0) pool.push(e); };
+  var isPair = sel.indexOf('root:') === 0 || sel.indexOf('fam:') === 0;
+  if (isPair && WMAP) {
+    if (THEMES && THEMES.roots) {        // ① 词根亲戚 — 只借核心词所在根的族词
+      for (var i = 0; i < core.length; i++) for (var r = 0; r < THEMES.roots.length; r++) {
+        var rw = THEMES.roots[r].w;
+        if (rw.indexOf(core[i].word) < 0) continue;
+        for (var k = 0; k < rw.length; k++) if (rw[k] !== core[i].word) addW(WMAP[rw[k]]);
+      }
+    }
+    if (THEMES && THEMES.fam) {          // ② 其它 fam 对伙伴
+      for (var f = 0; f < THEMES.fam.length; f++) {
+        var fp = THEMES.fam[f], hit = false;
+        for (var f2 = 0; f2 < fp.length; f2++) if (core.some(function (c) { return c.word === fp[f2]; })) { hit = true; break; }
+        if (hit) for (var f3 = 0; f3 < fp.length; f3++) addW(WMAP[fp[f3]]);
+      }
+    }
+  }
+  var groups = {};                       // ③ 主题组兜底 — 逐个组按序补词，到局长+4 收手：核心词往往 ①② 就够局长，③ 只伺候「两词小族」（walk 家只有 walk/walked 这类）
+  for (var i2 = 0; i2 < core.length; i2++) if (core[i2].th) for (var g = 0; g < core[i2].th.length; g++) groups[core[i2].th[g]] = true;
+  var fillN = RUN_LENS[settings.runLen].n + 4;
   for (var gid in groups) {
+    if (pool.length >= fillN) break;
     var gp = themePool(gid);
-    for (var p = 0; p < gp.length; p++) if (pool.indexOf(gp[p]) < 0) pool.push(gp[p]);
+    for (var p = 0; p < gp.length && pool.length < fillN; p++) addW(gp[p]);
   }
   return pool;
 }
