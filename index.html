@@ -1661,6 +1661,12 @@ window.addEventListener('pointermove', function (e) {   // card book scroll: poi
     return;
   }
   if (!bookDrag) {                                       // desktop hover feedback: the pill under the pointer lights, cursor turns pointer
+    if (state === 'themes' && themeLvOpen) {             // 档位弹层开着：背景 hover 全熄，指针只点亮弹层内行（用户实锤 2026-12-08：背景列表 item 跟着鼠标滑动高亮，穿透）
+      themeHover = null; bookHover = null;
+      lvHover = themeLvRowAt(e.clientX, e.clientY);
+      if (!IS_TOUCH) cv.style.cursor = lvHover >= 0 ? 'pointer' : 'default';
+      return;
+    }
     if (state === 'themes') { themeHover = themeButtonAt(e.clientX, e.clientY); bookHover = null; }   // 两页各亮各的 hover — 之前 themes 也写 bookHover，themeHover 恒 null，主题页 hover 从没亮过（2026-12-08 实锤）
     else { bookHover = bookButtonAt(e.clientX, e.clientY); themeHover = null; }
     if (!IS_TOUCH) cv.style.cursor = (bookHover || themeHover) ? 'pointer' : 'default';
@@ -1686,7 +1692,7 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
       settings.difficulty = li3; GRADE = li3 + 1; settings.keycaps = li3 >= 2 ? 1 : 0;   // keycaps 联动与设置面板同一规则
       saveSet(); uiSnd('move');
     }
-    themeLvOpen = false;
+    themeLvOpen = false; lvHover = -1;
     return;
   }
   if ((state === 'book' || state === 'themes') && bookDrag) {
@@ -1696,7 +1702,7 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
         var tb = themeButtonAt(bx, by);
         if (tb === 'back') { state = 'start'; uiSnd('close'); }
         else if (tb && tb.indexOf('tab:') === 0) { themeTab = tb.slice(4); bookScroll = 0; uiSnd('move'); }
-        else if (tb === 'level') { themeLvOpen = true; uiSnd('open'); }   // 难度档行 → 弹档位选择器（原为直接开日常局）
+        else if (tb === 'level') { themeLvOpen = true; lvHover = -1; uiSnd('open'); }   // 难度档行 → 弹档位选择器（原为直接开日常局）
         else if (tb && tb.indexOf('g:') === 0) { themeSel = tb.slice(2); saveTheme(); startGame(); }
         else if (tb && tb.indexOf('r:') === 0) { themeSel = 'root:' + tb.slice(2); saveTheme(); startGame(); }   // 词根局 — 同源词全族上桌，词根构件反复见面
         else if (tb && tb.indexOf('f:') === 0) { themeSel = 'fam:' + tb.slice(2); saveTheme(); startGame(); }   // 词族局 — 同根词同屏对照
@@ -3547,6 +3553,7 @@ try { var ths = JSON.parse(localStorage.getItem('wb-theme') || 'null'); if (ths 
 function saveTheme() { try { if (themeSel) localStorage.setItem('wb-theme', JSON.stringify(themeSel)); else localStorage.removeItem('wb-theme'); } catch (e) {} }
 var themeTab = 'scene';                 // 主题页当前 tab — scene/type/fam/conf，会话内记忆不持久化
 var themeLvOpen = false;                // 档位选择弹层 — 难度档行点开，选完留在册里继续浏览（用户裁定 2026-12-08：行是入口不是开局键）
+var lvHover = -1;                       // 弹层内 hover 行下标 — 弹层开着时背景 hover 全熄，只有这里亮（穿透实锤 2026-12-08）
 var themeStartWord = null;              // 词卡册「从这词的组开始」锁定的首词 — startGame 把它提到第一顺位后清空
 var themeHover = null;                  // desktop hover row — the scroll offset itself is bookScroll (两页 never coexist，进页清零)
 var ZH_OF = null;                       // word→中文释义 缓存 — 对行小注每帧要查，线性扫 1595 词会拖累 drawThemes
@@ -3864,10 +3871,10 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
     cx.fillStyle = '#fff'; cx.font = '600 20px ' + FONT;
     cx.fillText('选难度档', W / 2, lb.y + lb.head / 2);
     for (var li2 = 0; li2 < LEVELS.length; li2++) {
-      var ly = lb.y + lb.head + li2 * lb.rh, on = li2 === settings.difficulty;
-      cx.fillStyle = on ? 'rgba(78,205,196,0.22)' : 'rgba(255,255,255,0.06)';
+      var ly = lb.y + lb.head + li2 * lb.rh, on = li2 === settings.difficulty, hot = li2 === lvHover && !on;
+      cx.fillStyle = on ? 'rgba(78,205,196,0.22)' : hot ? 'rgba(255,255,255,0.12)' : 'rgba(255,255,255,0.06)';
       roundRect(lb.x + 12, ly + 4, lb.w - 24, lb.rh - 8, 12); cx.fill();
-      cx.strokeStyle = on ? 'rgba(78,205,196,0.85)' : 'rgba(255,255,255,0.14)'; cx.lineWidth = 1.5;
+      cx.strokeStyle = on ? 'rgba(78,205,196,0.85)' : hot ? 'rgba(255,255,255,0.32)' : 'rgba(255,255,255,0.14)'; cx.lineWidth = 1.5;
       roundRect(lb.x + 12, ly + 4, lb.w - 24, lb.rh - 8, 12); cx.stroke();
       cx.textBaseline = 'middle';
       cx.textAlign = 'left';
