@@ -1,5 +1,5 @@
 // Validate tools/roots-final.json against words.json and inject `roots` into themes.json.
-// Every word must exist in the vocabulary; roots with <3 members are dropped with a warning.
+// Every word must exist in the vocabulary; roots with <2 members are dropped with a warning.
 // Usage: node roots-build.cjs
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');
@@ -15,7 +15,7 @@ const dropped = [];
 for (const [id, [m, ws]] of Object.entries(final)) {
   const ok = ws.filter(w => wset.has(w));
   for (const w of ws) if (!wset.has(w)) unknown.push(id + '/' + w);
-  if (ok.length < 3) { dropped.push(id + '(' + ok.length + ')'); continue; }
+  if (ok.length < 2) { dropped.push(id + '(' + ok.length + ')'); continue; }
   roots.push({ id, m, w: ok });
 }
 roots.sort((a, b) => b.w.length - a.w.length || a.id.localeCompare(b.id));
