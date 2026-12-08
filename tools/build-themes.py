@@ -11,6 +11,8 @@
   4. node tools/roots-build.cjs             （补回 roots 表 —— 本脚本会冲掉它）
   5. node tools/type-split/type-split-build.cjs  （词类 5 大类拆 48 子组 —— 实锤 2026-12-08：
      没跑这步，重跑本脚本就把 48 子组冲回 5 大类，词类 tab 只剩 5 行）
+  6. node tools/conf-build.cjs               （conf 182 对注入 —— 实锤 2026-12-08 同款：
+     本脚本内置 CONF 只有老 26 对，重跑就把 182 对冲回 26）
 """
 import json, sys, os
 
