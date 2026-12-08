@@ -3600,13 +3600,13 @@ function themePairWords(sel) {          // 'fam:<词根>' / 'conf:<a>|<b>' / 'ro
     return out;
   }
   if (sel.indexOf('fam:') === 0) {
-    var root = sel.slice(4), fp = null;
-    for (var f = 0; f < THEMES.fam.length; f++) if (THEMES.fam[f][0] === root || THEMES.fam[f][1] === root) { fp = THEMES.fam[f]; break; }
-    if (fp) {                            // 按对表顺序（词根在前）出词 — 提首后 [teach, teacher] 与行内展示同序
-      for (var p2 = 0; p2 < fp.length; p2++) for (var j2 = 0; j2 < WORDS_ALL.length; j2++) if (WORDS_ALL[j2].word === fp[p2] && (WORDS_ALL[j2].lv || 1) <= lv && out.indexOf(WORDS_ALL[j2]) < 0) { out.push(WORDS_ALL[j2]); break; }
-    } else {                             // 防御：对表没这族就按 fam 属性扫
-      for (var i = 0; i < WORDS_ALL.length; i++) if (WORDS_ALL[i].fam === root && (WORDS_ALL[i].lv || 1) <= lv && out.indexOf(WORDS_ALL[i]) < 0) out.push(WORDS_ALL[i]);
+    var root = sel.slice(4), seen = [root];   // fam 表是一对一存（direct 散在三对里）— 族 = 本词 + 全部伙伴；只取首对时 director/directly 沦为借词，「词族」只剩 2 词（用户实锤 2026-12-08）
+    for (var f = 0; f < THEMES.fam.length; f++) {
+      var fp = THEMES.fam[f];
+      if (fp.indexOf(root) < 0) continue;
+      for (var p2 = 0; p2 < fp.length; p2++) if (seen.indexOf(fp[p2]) < 0) seen.push(fp[p2]);
     }
+    for (var s = 0; s < seen.length; s++) for (var j2 = 0; j2 < WORDS_ALL.length; j2++) if (WORDS_ALL[j2].word === seen[s] && (WORDS_ALL[j2].lv || 1) <= lv && out.indexOf(WORDS_ALL[j2]) < 0) { out.push(WORDS_ALL[j2]); break; }   // 按收集序（本词打头）出词 — 提首后核心区 [direct, direction, directly, director]
   } else {
     var ps = sel.slice(5).split('|');
     for (var p = 0; p < ps.length; p++) for (var j = 0; j < WORDS_ALL.length; j++) if (WORDS_ALL[j].word === ps[p] && (WORDS_ALL[j].lv || 1) <= lv && out.indexOf(WORDS_ALL[j]) < 0) { out.push(WORDS_ALL[j]); break; }   // 按对表顺序出词 — 提首后 [their, there] 与行内展示同序
@@ -3677,7 +3677,7 @@ function themeFocusScroll() {            // 选中行滚到 tab 栏下方首屏�
   for (var i = 0; i < R.rows.length; i++) if (themeRowIsSel(R.rows[i])) return Math.min(themeScrollMax(), Math.max(0, R.rows[i].y - 170));   // 170 ≈ tab 栏下留白，行亮在首屏上部
   return 0;
 }
-function themeBack() { return { x: 14, y: 24, w: 40, h: 40 }; }   // ← pill — book 同位
+function themeBack() { var rowW = Math.min(W - 24, 600); return { x: W / 2 - rowW / 2, y: 24, w: 40, h: 40 }; }   // ← pill — 与列表区左缘对齐，别孤悬屏幕左上角（用户实锤 2026-12-08：返回 icon 和 tab/列表不在一个区域里）
 function themeLvBox() {                  // 档位选择弹层几何 — 居中小面板，draw 与命中共用
   var w = Math.min(360, W - 36), rh = 52, head = 56, h = head + LEVELS.length * rh + 14;
   return { x: W / 2 - w / 2, y: H / 2 - h / 2, w: w, h: h, rh: rh, head: head };
@@ -3688,11 +3688,15 @@ function themeLvRowAt(x, y) {            // 弹层行下标 — 面板外/头区
   var i = Math.floor((y - lb.y - lb.head) / lb.rh);
   return i >= 0 && i < LEVELS.length ? i : -1;
 }
-function previewRows() {                 // 预览页词表 — pair 局显发牌池全量（词根亲戚/fam 伙伴打头在后），组局显组内累计档词；lv 升序 + 字母序，孩子先易后难
+function previewRows() {                 // 预览页词表 — pair 局显发牌池全量，组局显组内累计档词；核心词提首（与发牌 coreLock 同语义）再 lv 升序 + 字母序
   if (!themePreview) return [];
   var isPair = themePreview.indexOf('root:') === 0 || themePreview.indexOf('fam:') === 0 || themePreview.indexOf('conf:') === 0;
   var pool = isPair ? themePairPool(themePreview) : themePool(themePreview);
-  return pool.slice().sort(function (a, b) { return (a.lv || 1) - (b.lv || 1) || a.word.localeCompare(b.word); });
+  var core = isPair ? previewCore() : {};
+  return pool.slice().sort(function (a, b) {
+    var ca = core[a.word] ? 0 : 1, cb = core[b.word] ? 0 : 1;
+    return ca - cb || (a.lv || 1) - (b.lv || 1) || a.word.localeCompare(b.word);
+  });
 }
 function previewCore() {                 // pair 局的核心词（本局必学，行上加 teal 标）— 组局返回空数组
   if (!themePreview) return {};
@@ -3708,22 +3712,48 @@ function previewBox() {                  // 预览页几何 — 列表区（top 
   var rowW = Math.min(W - 24, 600);
   return { top: top, bottom: go.y - 14, go: go, rh: 56, rowW: rowW, x0: W / 2 - rowW / 2 };
 }
-function previewScrollMax() {            // 词表内容超出的高度 — 行数 × 行高，减去可视区
-  var b = previewBox();
-  return Math.max(0, previewRows().length * b.rh + 8 - (b.bottom - b.top));
+function previewLayout() {               // 预览页行布局 — pair 局分两区（核心区头 + 词行 / 借词区头 + 词行），组局平铺；draw 与命中共享，区头行不响应点击
+  var rows = previewRows(), core = previewCore(), b = previewBox();
+  var out = [], y = 0;
+  var isPair = themePreview.indexOf('root:') === 0 || themePreview.indexOf('fam:') === 0 || themePreview.indexOf('conf:') === 0;
+  if (isPair) {
+    var cRows = [], xRows = [];
+    for (var i = 0; i < rows.length; i++) (core[rows[i].word] ? cRows : xRows).push(rows[i]);
+    if (cRows.length) {
+      var headLabel = themePreview.indexOf('conf:') === 0 ? '易混对' : '词族';
+      out.push({ head: headLabel + ' · ' + cRows.length + ' 词', y: y, h: 30 }); y += 30;   // 核心区头 — teal
+      for (var c = 0; c < cRows.length; c++) { out.push({ w: cRows[c], core: true, y: y, h: b.rh }); y += b.rh; }
+    }
+    if (xRows.length) {                  // 借词分区显示来由（用户实锤 2026-12-08：direct 局 10 个「致使因果」组兜底词混在词族里看不出关系）
+      out.push({ head: '一起练 · ' + xRows.length + ' 词', dim: true, y: y, h: 30 }); y += 30;   // 借词区头 — 灰
+      for (var x = 0; x < xRows.length; x++) { out.push({ w: xRows[x], y: y, h: b.rh }); y += b.rh; }
+    }
+    out.total = y;
+    return out;
+  }
+  for (var j = 0; j < rows.length; j++) { out.push({ w: rows[j], y: y, h: b.rh }); y += b.rh; }
+  out.total = y;
+  return out;
 }
-function previewButtonAt(x, y) {         // 预览页命中 — back pill / 开始按钮 / 词行
+function previewScrollMax() {            // 词表内容超出的高度 — 布局总高减可视区
+  var b = previewBox();
+  return Math.max(0, previewLayout().total + 8 - (b.bottom - b.top));
+}
+function previewButtonAt(x, y) {         // 预览页命中 — back pill / 开始按钮 / 词行（区头行返回 null）
   var bk = themeBack();
   if (x >= bk.x && x <= bk.x + bk.w && y >= bk.y && y <= bk.y + bk.h) return 'back';
   var b = previewBox();
   if (x >= b.go.x && x <= b.go.x + b.go.w && y >= b.go.y && y <= b.go.y + b.go.h) return 'go';
   if (x < b.x0 || x > b.x0 + b.rowW || y < b.top || y > b.bottom) return null;
-  var i = Math.floor((y - b.top + previewScroll) / b.rh);
-  var rows = previewRows();
-  return i >= 0 && i < rows.length ? 'w:' + rows[i].word : null;
+  var ly = y - b.top + previewScroll, L = previewLayout();
+  for (var i = 0; i < L.length; i++) {
+    var r = L[i];
+    if (ly >= r.y && ly < r.y + r.h) return r.w ? 'w:' + r.w.word : null;
+  }
+  return null;
 }
-function drawPreview() {                 // 组词表预览页 — 「点了就知道要学什么」：滚动词表 + 底部开局按钮（用户裁定 2026-12-08）
-  var rows = previewRows(), core = previewCore(), b = previewBox();
+function drawPreview() {                 // 组词表预览页 — 「点了就知道要学什么」：分区词表 + 底部开局按钮（用户裁定 2026-12-08）
+  var rows = previewRows(), b = previewBox();
   cx.textAlign = 'center'; cx.textBaseline = 'alphabetic';
   var bk = themeBack();
   cx.fillStyle = prevHover === 'back' ? 'rgba(255,255,255,0.17)' : 'rgba(255,255,255,0.10)';
@@ -3743,17 +3773,31 @@ function drawPreview() {                 // 组词表预览页 — 「点了就�
     var rr = THEMES && THEMES.roots ? THEMES.roots.find(function (r) { return r.id === themePreview.slice(5); }) : null;
     title = themePreview.slice(5) + (rr ? ' · ' + rr.m : '');
   } else if (themePreview && themePreview.indexOf('conf:') === 0) title = themePreview.slice(5).replace('|', ' / ');
-  else if (themePreview && themePreview.indexOf('fam:') === 0) title = themePreview.slice(4).replace('|', ' / ');
+  else if (themePreview && themePreview.indexOf('fam:') === 0) {   // 词族标题也带构件义 — 词在词根表里就拼上（词族局的存在理由是同根，标题把「根」点破）
+    var fw = themePreview.slice(4);
+    var fr = THEMES && THEMES.roots ? THEMES.roots.find(function (r) { return r.id === fw || r.w.indexOf(fw) >= 0; }) : null;
+    title = fw + (fr ? ' · ' + fr.m : '');
+  }
   cx.fillStyle = '#fff'; cx.font = '600 22px ' + FONT;
   cx.fillText(title, W / 2, 44);
   cx.fillStyle = 'rgba(138,147,173,0.75)'; cx.font = (W < 560 ? 10 : 11.5) + 'px ' + FONT;
   cx.fillText(rows.length + ' 个词 · 点单词听发音 · 底部按钮开始学习', W / 2, 76);
   cx.save();                             // 词表裁剪滚动
   cx.beginPath(); cx.rect(0, b.top, W, b.bottom - b.top); cx.clip();
-  for (var i = 0; i < rows.length; i++) {
-    var w = rows[i], y = b.top + i * b.rh - previewScroll;
-    if (y + b.rh < b.top || y > b.bottom) continue;
-    var isCore = core[w.word], known = KNOWN[w.word], hotW = prevHover === 'w:' + w.word;
+  var L = previewLayout();
+  for (var li = 0; li < L.length; li++) {
+    var lr = L[li], y = b.top + lr.y - previewScroll;
+    if (y + lr.h < b.top || y > b.bottom) continue;
+    if (lr.head) {                       // 区头行 — 标明这块词的来由：teal 是本局必学，灰是同组借词
+      cx.textBaseline = 'middle'; cx.textAlign = 'left';
+      cx.fillStyle = lr.dim ? 'rgba(138,147,173,0.65)' : 'rgba(78,205,196,0.75)';
+      cx.font = '600 11px ' + FONT;
+      cx.fillText(lr.head, b.x0 + 18, y + lr.h / 2);
+      cx.textBaseline = 'alphabetic';
+      continue;
+    }
+    var w = lr.w;
+    var isCore = lr.core, known = KNOWN[w.word], hotW = prevHover === 'w:' + w.word;
     cx.fillStyle = hotW ? (isCore ? 'rgba(78,205,196,0.20)' : 'rgba(255,255,255,0.12)') : isCore ? 'rgba(78,205,196,0.10)' : 'rgba(255,255,255,0.05)';
     roundRect(b.x0, y + 4, b.rowW, b.rh - 8, 12); cx.fill();
     if (isCore) { cx.fillStyle = 'rgba(78,205,196,0.9)'; cx.fillRect(b.x0, y + 12, 3.5, b.rh - 24); }
