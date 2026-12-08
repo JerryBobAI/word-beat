@@ -3,6 +3,14 @@
 
 用法：python3 tools/build-themes.py
 纯本地标注，不调任何 API。来源：2026-12-07 会话 r1-r4 勘测定稿（docs/2026-12-07-主题背诵模式-设计.md）。
+
+⚠️ 本脚本会重建 groups（词类回到 5 大类）并重建 fam/conf —— 改词表/词根后必须按全链条顺序跑：
+  1. python3 tools/build-themes.py          （本脚本：重建 groups/fam/conf + th 标注）
+  2. node tools/fam-trim-gen.cjs            （roots 变了才需要：重算同根冗余 trim 表，源头全量）
+  3. python3 tools/build-themes.py          （按新 trim 表过滤 fam）
+  4. node tools/roots-build.cjs             （补回 roots 表 —— 本脚本会冲掉它）
+  5. node tools/type-split/type-split-build.cjs  （词类 5 大类拆 48 子组 —— 实锤 2026-12-08：
+     没跑这步，重跑本脚本就把 48 子组冲回 5 大类，词类 tab 只剩 5 行）
 """
 import json, sys, os
 
