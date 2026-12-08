@@ -2,7 +2,7 @@
 
 给 6-8 岁孩子的单词音游：词的音节结构直接变成下落式谱面——banana 不是七个字母，是三拍。打中音节即朗读，整词完成亮 victory。
 
-线上版本：[onemac.fun/word-beat/](https://onemac.fun/word-beat/)
+在线玩：[onemac.fun/study/word-beat/](https://onemac.fun/study/word-beat/) ｜ 档案页：[onemac.fun/works/word-beat/](https://onemac.fun/works/word-beat/)
 
 Word Beat is a browser rhythm game for 6–8 year olds: the syllables of a word become falling notes. Hit a note and the syllable is spoken; clear the word and it plays back. No signup, no uploads — everything runs in one HTML file.
 
