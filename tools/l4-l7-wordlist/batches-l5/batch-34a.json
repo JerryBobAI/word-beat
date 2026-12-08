@@ -1,0 +1,127 @@
+[
+ {"word": "user", "zh": "用户", "syllables": ["u", "ser"], "tones": [2, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "The user likes this app.", "zh": "用户喜欢这个应用。", "g": 1, "cz": [["用户", 1], ["喜欢", 2], ["这个应用", 3]]},
+  {"t": "Every user needs a name and a password.", "zh": "每个用户都需要一个名字和一个密码。", "g": 2, "cz": [["每个用户", 1], ["都需要", 2], ["一个名字", 3], ["一个密码", 6]]},
+  {"t": "The new user learned to send photos to his friends online yesterday.", "zh": "新用户昨天学会了在网上给朋友们发照片。", "g": 3, "cz": [["新用户", 2], ["昨天", 11], ["学会了", 3], ["在网上", 10], ["发照片", 5]]}
+ ]},
+ {"word": "vacant", "zh": "空的", "syllables": ["va", "cant"], "tones": [2, 5], "lv": 5, "pos": "adj", "sents": [
+  {"t": "The seat is still vacant.", "zh": "座位还空着。", "g": 1, "cz": [["座位", 1], ["还", 3], ["空着", 4]]},
+  {"t": "Two rooms are vacant in that small hotel.", "zh": "那家小旅馆有两个空房间。", "g": 2, "cz": [["那家小旅馆", 5], ["有", 2], ["两个", 0], ["空", 3], ["房间", 1]]},
+  {"t": "When we got to the library, all the window seats were still vacant.", "zh": "我们到图书馆时，靠窗的座位都还空着。", "g": 3, "cz": [["我们", 1], ["到", 2], ["图书馆", 5], ["靠窗的座位", 8], ["都", 6], ["还", 11], ["空着", 12]]}
+ ]},
+ {"word": "vague", "zh": "模糊的", "syllables": ["vague"], "tones": [4], "lv": 5, "pos": "adj", "sents": [
+  {"t": "His answer was very vague.", "zh": "他的回答很模糊。", "g": 1, "cz": [["他的回答", 1], ["很", 3], ["模糊", 4]]},
+  {"t": "The picture is too vague for me to see.", "zh": "这张照片太模糊了，我看不清。", "g": 2, "cz": [["照片", 1], ["太", 3], ["模糊", 4], ["看不清", 8]]},
+  {"t": "My little brother gave a vague answer, so nobody knew what he really wanted.", "zh": "弟弟给了一个模糊的回答，所以没人知道他到底想要什么。", "g": 3, "cz": [["弟弟", 2], ["给了", 3], ["一个", 4], ["模糊的", 5], ["回答", 6], ["所以", 7], ["没人", 8], ["知道", 9], ["想要", 13]]}
+ ]},
+ {"word": "vain", "zh": "虚荣的", "syllables": ["vain"], "tones": [2], "lv": 5, "pos": "adj", "sents": [
+  {"t": "Tom is vain about his hair.", "zh": "汤姆对自己的头发很自负。", "g": 1, "cz": [["汤姆", 0], ["对自己的", 3], ["头发", 5], ["很自负", 2]]},
+  {"t": "The vain peacock shows off its pretty tail.", "zh": "爱虚荣的孔雀炫耀它漂亮的尾巴。", "g": 2, "cz": [["爱虚荣的", 1], ["孔雀", 2], ["炫耀", 3], ["漂亮的", 6], ["尾巴", 7]]},
+  {"t": "Our cat seems vain because it always cleans its fur before guests visit us.", "zh": "我们的猫显得很虚荣，因为它总在客人来之前梳理自己的毛。", "g": 3, "cz": [["我们的猫", 1], ["显得", 2], ["很虚荣", 3], ["因为", 4], ["总", 6], ["在客人来之前", 10], ["梳理自己的毛", 7]]}
+ ]},
+ {"word": "valid", "zh": "有效的", "syllables": ["val", "id"], "tones": [1, 5], "lv": 5, "pos": "adj", "sents": [
+  {"t": "Your ticket is still valid.", "zh": "你的票仍然有效。", "g": 1, "cz": [["你的票", 0], ["仍然", 3], ["有效", 4]]},
+  {"t": "This old card is not valid any more.", "zh": "这张旧卡不再有效了。", "g": 2, "cz": [["这张旧卡", 2], ["不再", 4], ["有效", 5]]},
+  {"t": "Check that your passport is valid before you travel to another country, please.", "zh": "去别的国家旅行前，请确认你的护照有效。", "g": 3, "cz": [["别的国家", 10], ["旅行", 8], ["请", 12], ["确认", 0], ["护照", 3], ["有效", 5]]}
+ ]},
+ {"word": "valley", "zh": "山谷", "syllables": ["val", "ley"], "tones": [1, 2], "lv": 5, "pos": "n", "sents": [
+  {"t": "The valley is very green.", "zh": "山谷非常绿。", "g": 1, "cz": [["山谷", 1], ["非常绿", 3]]},
+  {"t": "A river runs through the quiet valley.", "zh": "一条小河流过安静的山谷。", "g": 2, "cz": [["一条小河", 1], ["流过", 2], ["安静的", 5], ["山谷", 6]]},
+  {"t": "From the mountain top, we could see the whole valley with its small farms.", "zh": "从山顶上，我们能看到整个山谷和它的小农场。", "g": 3, "cz": [["从山顶上", 2], ["我们能看到", 4], ["整个", 8], ["山谷", 9], ["小农场", 12]]}
+ ]},
+ {"word": "valuable", "zh": "贵重的", "syllables": ["val", "ua", "ble"], "tones": [1, 5, 5], "lv": 5, "pos": "adj", "sents": [
+  {"t": "This ring is very valuable.", "zh": "这枚戒指很贵重。", "g": 1, "cz": [["这枚戒指", 1], ["很", 3], ["贵重", 4]]},
+  {"t": "Grandpa gave me a valuable old watch.", "zh": "爷爷给了我一块贵重的旧手表。", "g": 2, "cz": [["爷爷", 0], ["给了我", 1], ["一块", 3], ["贵重的", 4], ["旧手表", 6]]},
+  {"t": "The photo album is valuable to our family because it holds memories of grandma.", "zh": "这本相册对我们家很宝贵，因为它珍藏着关于奶奶的回忆。", "g": 3, "cz": [["相册", 2], ["我们家", 6], ["宝贵", 4], ["因为它珍藏着", 8], ["奶奶", 13]]}
+ ]},
+ {"word": "vanilla", "zh": "香草", "syllables": ["va", "nil", "la"], "tones": [5, 2, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "I love vanilla ice cream.", "zh": "我爱香草冰淇淋。", "g": 1, "cz": [["我", 0], ["爱", 1], ["香草", 2], ["冰淇淋", 3]]},
+  {"t": "Mom put vanilla in the birthday cake.", "zh": "妈妈在生日蛋糕里放了香草。", "g": 2, "cz": [["妈妈", 0], ["生日蛋糕里", 5], ["放了", 1], ["香草", 2]]},
+  {"t": "The shop near my school sells warm bread with sweet vanilla sugar on top.", "zh": "我学校附近的小店卖加了香甜草糖的面包。", "g": 3, "cz": [["学校", 4], ["小店", 1], ["卖", 5], ["香甜草糖", 10], ["面包", 7]]}
+ ]},
+ {"word": "variety", "zh": "多样性", "syllables": ["va", "rie", "ty"], "tones": [5, 4, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "Life here is full of variety.", "zh": "这里的生活丰富多彩。", "g": 1, "cz": [["生活", 0], ["丰富多彩", 5]]},
+  {"t": "The market has a wide variety of fruit.", "zh": "市场里有各种各样的水果。", "g": 2, "cz": [["市场", 1], ["有", 2], ["各种各样的", 5], ["水果", 7]]},
+  {"t": "Our teacher showed us a variety of leaves from the trees in the park.", "zh": "老师给我们看了公园树上的各种各样的叶子。", "g": 3, "cz": [["老师", 1], ["给我们看了", 2], ["公园", 13], ["各种各样的", 5], ["叶子", 7]]}
+ ]},
+ {"word": "various", "zh": "各种各样的", "syllables": ["va", "rious"], "tones": [2, 5], "lv": 5, "pos": "adj", "sents": [
+  {"t": "The box holds various toys.", "zh": "盒子里装着各种玩具。", "g": 1, "cz": [["盒子", 1], ["装着", 2], ["各种", 3], ["玩具", 4]]},
+  {"t": "We talked about various animals in class.", "zh": "我们在课上谈了各种动物。", "g": 2, "cz": [["我们", 0], ["课上", 6], ["谈了", 1], ["各种", 3], ["动物", 4]]},
+  {"t": "The museum shows various old things, from ancient coins to toys children played with.", "zh": "博物馆展出了各种各样的旧物，从古钱币到孩子们以前玩的玩具。", "g": 3, "cz": [["博物馆", 1], ["展出", 2], ["各种各样的", 3], ["旧物", 5], ["古钱币", 8], ["玩具", 10]]}
+ ]},
+ {"word": "vase", "zh": "花瓶", "syllables": ["vase"], "tones": [4], "lv": 5, "pos": "n", "sents": [
+  {"t": "The blue vase is pretty.", "zh": "蓝色的花瓶很好看。", "g": 1, "cz": [["蓝色的", 1], ["花瓶", 2], ["好看", 4]]},
+  {"t": "Grandma keeps fresh flowers in that vase.", "zh": "奶奶把鲜花插在那个花瓶里。", "g": 2, "cz": [["奶奶", 0], ["鲜花", 3], ["插在", 1], ["花瓶里", 6]]},
+  {"t": "My little brother nearly knocked over mom's favorite vase when he chased the cat.", "zh": "弟弟追猫的时候，差点碰倒妈妈最喜欢的花瓶。", "g": 3, "cz": [["弟弟", 2], ["追", 11], ["差点", 3], ["碰倒", 4], ["妈妈", 6], ["最喜欢的", 7], ["花瓶", 8]]}
+ ]},
+ {"word": "vast", "zh": "辽阔的", "syllables": ["vast"], "tones": [1], "lv": 5, "pos": "adj", "sents": [
+  {"t": "The desert is hot and vast.", "zh": "沙漠又热又辽阔。", "g": 1, "cz": [["沙漠", 1], ["又热", 3], ["辽阔", 5]]},
+  {"t": "You can see vast fields from the train.", "zh": "从火车上能看到辽阔的田野。", "g": 2, "cz": [["火车", 7], ["能看到", 1], ["辽阔的", 3], ["田野", 4]]},
+  {"t": "Whales swim across a vast blue ocean to find warm water when winter comes.", "zh": "冬天来临时，鲸鱼游过辽阔的蓝色海洋去寻找温暖的水域。", "g": 3, "cz": [["冬天", 12], ["鲸鱼", 0], ["游过", 1], ["辽阔的", 4], ["蓝色", 5], ["海洋", 6], ["温暖的水域", 10]]}
+ ]},
+ {"word": "veal", "zh": "小牛肉", "syllables": ["veal"], "tones": [1], "lv": 5, "pos": "n", "sents": [
+  {"t": "Mom cooked veal for dinner.", "zh": "妈妈晚饭做了小牛肉。", "g": 1, "cz": [["妈妈", 0], ["晚饭", 4], ["做了", 1], ["小牛肉", 2]]},
+  {"t": "The veal in this soup tastes really soft.", "zh": "这汤里的小牛肉尝起来很嫩。", "g": 2, "cz": [["汤", 4], ["小牛肉", 1], ["尝起来", 5], ["嫩", 7]]},
+  {"t": "People there often eat veal with lemon, so the whole dish tastes slightly sour.", "zh": "那里的人常吃小牛肉配柠檬，所以整道菜尝起来有点酸。", "g": 3, "cz": [["人", 0], ["常吃", 2], ["小牛肉", 4], ["柠檬", 6], ["整道菜", 10], ["有点酸", 13]]}
+ ]},
+ {"word": "version", "zh": "版本", "syllables": ["ver", "sion"], "tones": [1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "I like the new version.", "zh": "我喜欢新版本。", "g": 1, "cz": [["我", 0], ["喜欢", 1], ["新", 3], ["版本", 4]]},
+  {"t": "This app got a better version last week.", "zh": "这个应用上周出了更好的版本。", "g": 2, "cz": [["应用", 1], ["上周", 6], ["出了", 2], ["更好的", 4], ["版本", 5]]},
+  {"t": "This film is a new version of a story our grandparents loved.", "zh": "这部电影是爷爷奶奶喜欢的老故事的新版本。", "g": 3, "cz": [["电影", 1], ["爷爷奶奶", 10], ["喜欢", 11], ["故事", 8], ["新", 4], ["版本", 5]]}
+ ]},
+ {"word": "vertical", "zh": "垂直的", "syllables": ["ver", "ti", "cal"], "tones": [3, 5, 5], "lv": 5, "pos": "adj", "sents": [
+  {"t": "Draw a vertical line here.", "zh": "在这里画一条垂直线。", "g": 1, "cz": [["在这里", 4], ["画", 0], ["垂直线", 2]]},
+  {"t": "The cliff drops in a straight vertical line.", "zh": "悬崖呈一条笔直的垂直线落下。", "g": 2, "cz": [["悬崖", 1], ["呈", 3], ["笔直的", 5], ["垂直线", 6], ["落下", 2]]},
+  {"t": "The climbers moved up a vertical wall of stone, holding tight with both hands.", "zh": "攀登者沿着垂直的石壁向上移动，双手一直抓得很紧。", "g": 3, "cz": [["攀登者", 1], ["沿着", 2], ["垂直的", 5], ["石壁", 6], ["双手", 12], ["抓得很紧", 10]]}
+ ]},
+ {"word": "vest", "zh": "背心", "syllables": ["vest"], "tones": [4], "lv": 5, "pos": "n", "sents": [
+  {"t": "He wears a warm vest.", "zh": "他穿着暖和的背心。", "g": 1, "cz": [["他", 0], ["穿着", 1], ["暖和的", 3], ["背心", 4]]},
+  {"t": "Dad puts on his red vest before running.", "zh": "爸爸跑步前穿上他的红背心。", "g": 2, "cz": [["爸爸", 0], ["跑步", 7], ["穿上", 1], ["红", 4], ["背心", 5]]},
+  {"t": "The lifeguard wears a bright yellow vest so that everyone can see him quickly.", "zh": "救生员穿着亮黄色的背心，这样每个人都能很快看到他。", "g": 3, "cz": [["救生员", 1], ["穿着", 2], ["亮黄色的", 4], ["背心", 6], ["每个人", 9], ["看到他", 11]]}
+ ]},
+ {"word": "via", "zh": "经由", "syllables": ["vi", "a"], "tones": [2, 5], "lv": 5, "pos": "prep", "sents": [
+  {"t": "We send files via email.", "zh": "我们通过电子邮件发文件。", "g": 1, "cz": [["我们", 0], ["通过", 3], ["电子邮件", 4], ["发文件", 1]]},
+  {"t": "You can watch the game live via the app.", "zh": "你可以通过应用看比赛的直播。", "g": 2, "cz": [["你", 0], ["通过", 6], ["应用", 8], ["看", 2], ["直播", 5]]},
+  {"t": "The teacher sent the homework to every student via email so nobody missed it.", "zh": "老师通过电子邮件把作业发给每个学生，这样没人会漏掉。", "g": 3, "cz": [["老师", 1], ["通过电子邮件", 8], ["作业", 4], ["发给", 2], ["每个学生", 6], ["没人", 11]]}
+ ]},
+ {"word": "vice", "zh": "恶习", "syllables": ["vice"], "tones": [4], "lv": 5, "pos": "n", "sents": [
+  {"t": "Lying is a bad vice.", "zh": "说谎是个坏恶习。", "g": 1, "cz": [["说谎", 0], ["坏", 3], ["恶习", 4]]},
+  {"t": "Cheating in games is a vice we must avoid.", "zh": "比赛中作弊是我们必须避免的恶习。", "g": 2, "cz": [["比赛中作弊", 0], ["是", 3], ["必须", 7], ["避免的", 8], ["恶习", 5]]},
+  {"t": "The old story teaches that every vice hurts the person who has it most.", "zh": "老故事告诉我们，每种恶习伤害最深的都是拥有它的人。", "g": 3, "cz": [["老故事", 2], ["告诉我们", 3], ["每种", 5], ["恶习", 6], ["伤害", 7], ["拥有它的人", 11]]}
+ ]},
+ {"word": "victim", "zh": "受害者", "syllables": ["vic", "tim"], "tones": [1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "The kind man helped the victim.", "zh": "好心人帮助了受害者。", "g": 1, "cz": [["好心人", 1], ["帮助了", 3], ["受害者", 5]]},
+  {"t": "The police helped the victim find her lost bag.", "zh": "警察帮受害者找到了她丢失的包。", "g": 2, "cz": [["警察", 1], ["帮", 2], ["受害者", 4], ["找到了", 5], ["丢失的包", 7]]},
+  {"t": "In the play, Tom played a victim, and we learned how to help people.", "zh": "在话剧中，汤姆扮演受害者，我们学会了如何帮助别人。", "g": 3, "cz": [["话剧", 2], ["汤姆", 3], ["扮演", 4], ["受害者", 6], ["我们", 8], ["学会了", 9], ["帮助别人", 12]]}
+ ]},
+ {"word": "videophone", "zh": "可视电话", "syllables": ["vi", "deo", "phone"], "tones": [2, 5, 1], "lv": 5, "pos": "n", "sents": [
+  {"t": "Grandpa calls me by videophone.", "zh": "爷爷用可视电话给我打电话。", "g": 1, "cz": [["爷爷", 0], ["用", 3], ["可视电话", 4], ["给我打电话", 1]]},
+  {"t": "We can see each other on the videophone.", "zh": "我们可以在可视电话上看见彼此。", "g": 2, "cz": [["我们", 0], ["可视电话", 7], ["看见", 2], ["彼此", 4]]},
+  {"t": "My cousin abroad shows me her new puppy on the videophone every single weekend.", "zh": "国外表姐每个周末都用可视电话给我看她的小狗。", "g": 3, "cz": [["表姐", 1], ["每个周末", 11], ["用", 8], ["可视电话", 10], ["给我看", 3], ["小狗", 7]]}
+ ]},
+ {"word": "viewer", "zh": "观众", "syllables": ["view", "er"], "tones": [2, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "Each viewer gets a small flag.", "zh": "每位观众拿一面小旗。", "g": 1, "cz": [["每位", 0], ["观众", 1], ["拿", 2], ["小旗", 4]]},
+  {"t": "The show invited one lucky viewer on stage.", "zh": "节目邀请了一位幸运观众上台。", "g": 2, "cz": [["节目", 1], ["邀请了", 2], ["一位", 3], ["幸运", 4], ["观众", 5], ["上台", 7]]},
+  {"t": "When the player scored, every viewer in the stadium jumped up and cheered loudly.", "zh": "球员进球时，体育馆里的每位观众都跳起来大声欢呼。", "g": 3, "cz": [["球员", 2], ["进球", 3], ["体育馆", 8], ["每位", 4], ["观众", 5], ["跳起来", 9], ["大声欢呼", 12]]}
+ ]},
+ {"word": "villager", "zh": "村民", "syllables": ["vil", "lag", "er"], "tones": [2, 5, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "The kind villager gave us eggs.", "zh": "好心的村民给了我们鸡蛋。", "g": 1, "cz": [["好心的", 1], ["村民", 2], ["给了我们", 3], ["鸡蛋", 5]]},
+  {"t": "Every villager helped to clean the small bridge.", "zh": "每位村民都帮忙清理小桥。", "g": 2, "cz": [["每位村民", 1], ["帮忙", 2], ["清理", 4], ["小桥", 6]]},
+  {"t": "The villagers worked together to build a new road to their quiet mountain village.", "zh": "村民们一起努力，修了一条通往安静山村的新路。", "g": 3, "cz": [["村民们", 1], ["一起努力", 2], ["修了", 5], ["通往", 9], ["安静山村", 12], ["新路", 8]]}
+ ]},
+ {"word": "vinegar", "zh": "醋", "syllables": ["vin", "e", "gar"], "tones": [1, 5, 2], "lv": 5, "pos": "n", "sents": [
+  {"t": "The salad needs a little vinegar.", "zh": "沙拉需要一点醋。", "g": 1, "cz": [["沙拉", 1], ["需要", 2], ["一点", 4], ["醋", 5]]},
+  {"t": "Grandma adds some vinegar to the dumpling sauce.", "zh": "奶奶往饺子蘸料里加一些醋。", "g": 2, "cz": [["奶奶", 0], ["饺子蘸料", 6], ["加", 1], ["一些", 2], ["醋", 3]]},
+  {"t": "If the soup tastes too salty, a little vinegar can make it taste better.", "zh": "如果汤太咸，加一点醋能让味道好很多。", "g": 3, "cz": [["汤", 2], ["太咸", 5], ["加一点", 6], ["醋", 8], ["味道", 12], ["好很多", 13]]}
+ ]},
+ {"word": "violate", "zh": "违反", "syllables": ["vi", "o", "late"], "tones": [2, 5, 1], "lv": 5, "pos": "v", "sents": [
+  {"t": "Don't violate the class rules.", "zh": "不要违反班级规定。", "g": 1, "cz": [["不要", 0], ["违反", 1], ["班级规定", 3]]},
+  {"t": "Nobody may violate the quiet rule in the library.", "zh": "任何人都不可以违反图书馆的安静规定。", "g": 2, "cz": [["任何人", 0], ["不可以", 1], ["违反", 2], ["图书馆", 8], ["安静规定", 4]]},
+  {"t": "The referee stopped the game because a player violated an important rule.", "zh": "裁判中止了比赛，因为一名球员违反了重要规定。", "g": 3, "cz": [["裁判", 1], ["中止了", 2], ["比赛", 4], ["因为", 5], ["球员", 7], ["违反了", 8], ["重要规定", 11]]}
+ ]},
+ {"word": "violence", "zh": "暴力", "syllables": ["vi", "o", "lence"], "tones": [1, 5, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "We say no to violence.", "zh": "我们对暴力说不。", "g": 1, "cz": [["我们", 0], ["对", 3], ["暴力", 4], ["说不", 1]]},
+  {"t": "The cartoon has too much violence for kids.", "zh": "这部动画片对孩子来说暴力太多。", "g": 2, "cz": [["动画片", 1], ["对孩子", 6], ["暴力太多", 5]]},
+  {"t": "The coach told the boys that strength means solving problems with words, not violence.", "zh": "教练告诉孩子们，实力意味着用话语解决问题，而不是用暴力。", "g": 3, "cz": [["教练", 1], ["告诉", 2], ["孩子们", 4], ["实力", 6], ["解决问题", 9], ["而不是", 12], ["暴力", 13]]}
+ ]}
+]

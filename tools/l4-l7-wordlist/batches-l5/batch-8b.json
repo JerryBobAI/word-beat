@@ -1,0 +1,327 @@
+[
+ {
+  "word": "concept",
+  "zh": "概念",
+  "syllables": ["con","cept"],
+  "tones": [1,5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "What a cool concept.", "zh": "多棒的概念啊。", "g": 1, "cz": [["多棒",0],["概念",3]]},
+   {"t": "The teacher explained the concept with a picture.", "zh": "老师用一幅图画解释了这个概念。", "g": 2, "cz": [["老师",1],["图画",7],["解释",2],["概念",4]]},
+   {"t": "This book explains the concept of space with colorful diagrams for young readers.", "zh": "这本书用彩色图表为小读者讲解了空间的概念。", "g": 3, "cz": [["这本书",1],["图表",9],["小读者",8],["空间",12],["概念",4]]}
+  ]
+ },
+ {
+  "word": "concern",
+  "zh": "担心；忧虑",
+  "syllables": ["con","cern"],
+  "tones": [2,4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "That is my concern.", "zh": "那是我的担忧。", "g": 1, "cz": [["那是",0],["我",2],["担忧",3]]},
+   {"t": "The doctor showed great concern for the sick boy.", "zh": "医生对生病男孩表现出极大的关切。", "g": 2, "cz": [["医生",1],["男孩",7],["关切",4]]},
+   {"t": "Our teacher always shows deep concern for students who feel nervous before big tests.", "zh": "我们的老师总是深切关怀那些大考前感到紧张的学生。", "g": 3, "cz": [["我们的老师",1],["深切关怀",5],["大考前",11],["紧张",9],["学生",13]]}
+  ]
+ },
+ {
+  "word": "conclude",
+  "zh": "得出结论",
+  "syllables": ["con","clude"],
+  "tones": [2,4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Let's conclude the meeting.", "zh": "我们结束会议吧。", "g": 1, "cz": [["我们",0],["结束",1],["会议",3]]},
+   {"t": "The two teams concluded their game at noon.", "zh": "两队中午结束了比赛。", "g": 2, "cz": [["两队",0],["结束",3],["比赛",5]]},
+   {"t": "The scientist studied her notes and concluded that the plant grows faster in sunlight.", "zh": "科学家研究了笔记，最后得出植物在阳光下长得更快的结论。", "g": 3, "cz": [["科学家",1],["笔记",4],["阳光",13],["更快",11],["结论",6]]}
+  ]
+ },
+ {
+  "word": "conclusion",
+  "zh": "结论",
+  "syllables": ["con","clu","sion"],
+  "tones": [3,5,5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We reached a conclusion.", "zh": "我们得出了结论。", "g": 1, "cz": [["我们",0],["得出",1],["结论",3]]},
+   {"t": "She drew a clear conclusion from the data.", "zh": "她从数据中得出了明确的结论。", "g": 2, "cz": [["她",0],["数据",2],["结论",4]]},
+   {"t": "After testing the bridge model, the students wrote a conclusion for their science report.", "zh": "测试了多次桥梁模型后，学生们在科学报告里写下了结论。", "g": 3, "cz": [["测试",0],["桥梁模型",2],["学生",6],["科学报告",12],["结论",9]]}
+  ]
+ },
+ {
+  "word": "concrete",
+  "zh": "具体的",
+  "syllables": ["con","crete"],
+  "tones": [1,5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Give me a concrete example.", "zh": "给我举一个具体的例子。", "g": 1, "cz": [["给我",0],["具体",3],["例子",4]]},
+   {"t": "The plan needs a concrete goal and clear steps.", "zh": "计划需要一个具体的目标和清晰的步骤。", "g": 2, "cz": [["计划",1],["具体",4],["目标",5],["步骤",8]]},
+   {"t": "To help readers picture it, the writer added concrete details about the wooden house.", "zh": "为了让读者能想象画面，作者给那座木屋加了具体的细节。", "g": 3, "cz": [["读者",2],["作者",6],["木屋",10],["具体",8],["细节",9]]}
+  ]
+ },
+ {
+  "word": "condemn",
+  "zh": "谴责",
+  "syllables": ["con","demn"],
+  "tones": [2,4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "We condemn such bad behavior.", "zh": "我们谴责这种不良行为。", "g": 1, "cz": [["我们",0],["谴责",1],["行为",4]]},
+   {"t": "Many people condemn the cruel man in the story.", "zh": "许多人谴责故事里那个残忍的男人。", "g": 2, "cz": [["许多人",0],["谴责",1],["故事",2],["男人",7]]},
+   {"t": "All the students condemn littering because it makes our beautiful campus dirty and ugly.", "zh": "所有学生都谴责乱扔垃圾，因为它让我们美丽的校园又脏又难看。", "g": 3, "cz": [["所有学生",0],["谴责",3],["乱扔垃圾",4],["美丽",8],["校园",10],["难看",13]]}
+  ]
+ },
+ {
+  "word": "conduct",
+  "zh": "行为；指挥",
+  "syllables": ["con","duct"],
+  "tones": [2,4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "His conduct was very good.", "zh": "他的行为非常好。", "g": 1, "cz": [["他",0],["行为",1],["好",3]]},
+   {"t": "The teacher praised his good conduct at school.", "zh": "老师称赞他在学校的好行为。", "g": 2, "cz": [["老师",0],["称赞",2],["学校",7],["行为",5]]},
+   {"t": "The driver won a prize because his careful conduct saved many people.", "zh": "这位司机得了奖，因为他谨慎的行为救了许多人。", "g": 3, "cz": [["司机",1],["奖",3],["行为",8],["救",9],["许多人",10]]}
+  ]
+ },
+ {
+  "word": "conductor",
+  "zh": "指挥；售票员",
+  "syllables": ["con","duc","tor"],
+  "tones": [3,5,5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The conductor waves his hands.", "zh": "指挥家挥动着双手。", "g": 1, "cz": [["指挥家",1],["挥动",2],["双手",4]]},
+   {"t": "The bus conductor sells tickets to all the people.", "zh": "公交车售票员给所有乘客卖票。", "g": 2, "cz": [["公交车",0],["售票员",2],["乘客",6],["卖票",3]]},
+   {"t": "When the conductor raised his baton, the orchestra began to play the happy song.", "zh": "当指挥家举起指挥棒时，乐团开始合奏那首欢快的歌曲。", "g": 3, "cz": [["指挥家",2],["指挥棒",5],["乐团",7],["歌曲",13]]}
+  ]
+ },
+ {
+  "word": "confidential",
+  "zh": "机密的",
+  "syllables": ["con","fi","den","tial"],
+  "tones": [3,1,5,5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Keep this file confidential.", "zh": "这份文件要保密。", "g": 1, "cz": [["文件",1],["保密",3]]},
+   {"t": "The letters in the box are secret and confidential.", "zh": "盒子里的信件是秘密且机密的。", "g": 2, "cz": [["信件",1],["秘密",6],["机密",8]]},
+   {"t": "Doctors keep your health records confidential so other people cannot read your private information.", "zh": "医生对健康记录保密，别人不能看到你的个人信息。", "g": 3, "cz": [["医生",1],["记录",3],["保密",5],["信息",11]]}
+  ]
+ },
+ {
+  "word": "conflict",
+  "zh": "冲突",
+  "syllables": ["con","flict"],
+  "tones": [2,4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The two boys had a conflict.", "zh": "两个男孩发生了冲突。", "g": 1, "cz": [["两个男孩",0],["冲突",5]]},
+   {"t": "The conflict grew into a big fight at recess.", "zh": "冲突在课间升级成了打架。", "g": 2, "cz": [["冲突",1],["课间",5],["打架",7]]},
+   {"t": "The friends had a conflict about rules, but they said sorry and played again.", "zh": "朋友们因规则起了冲突，但他们道了歉又开心地玩起来。", "g": 3, "cz": [["朋友们",1],["规则",6],["冲突",4],["道了歉",10]]}
+  ]
+ },
+ {
+  "word": "confuse",
+  "zh": "使困惑",
+  "syllables": ["con","fuse"],
+  "tones": [2,4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Don't confuse the twins.", "zh": "别把双胞胎搞混。", "g": 1, "cz": [["双胞胎",2],["搞混",1]]},
+   {"t": "The tricky question may confuse young children in class.", "zh": "这道刁钻的问题可能会让班上的小孩困惑。", "g": 2, "cz": [["问题",2],["小孩",6],["困惑",4]]},
+   {"t": "The two formulas look alike and often confuse students new to the topic.", "zh": "这两个公式看起来很像，常常让刚接触这个主题的学生困惑。", "g": 3, "cz": [["公式",1],["主题",12],["学生",10],["困惑",7]]}
+  ]
+ },
+ {
+  "word": "congratulate",
+  "zh": "祝贺",
+  "syllables": ["con","grat","u","late"],
+  "tones": [3,5,1,5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "I congratulate the winners.", "zh": "我祝贺获胜者们。", "g": 1, "cz": [["我",0],["祝贺",1],["获胜者",2]]},
+   {"t": "We warmly congratulate her on winning the race.", "zh": "我们热烈祝贺她赢得了比赛。", "g": 2, "cz": [["我们",0],["热烈祝贺",2],["比赛",7]]},
+   {"t": "The class stood up to congratulate Ben after he won first place.", "zh": "本在比赛赢得第一名后，全班起立祝贺他。", "g": 3, "cz": [["第一名",6],["全班",1],["起立",2],["祝贺",5]]}
+  ]
+ },
+ {
+  "word": "congratulation",
+  "zh": "恭喜；祝贺",
+  "syllables": ["con","grat","u","la","tion"],
+  "tones": [3,5,1,5,5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Congratulations on your new bike.", "zh": "恭喜你有了新自行车。", "g": 1, "cz": [["恭喜",0],["自行车",4]]},
+   {"t": "Please send my congratulations to your hardworking brother.", "zh": "请把我的祝贺转达给你勤奋的哥哥。", "g": 2, "cz": [["请",0],["祝贺",3],["哥哥",7]]},
+   {"t": "My sister passed the piano exam, so we sent warm congratulations to her teacher.", "zh": "姐姐通过了钢琴考试，所以我们给她的老师送去了祝贺。", "g": 3, "cz": [["姐姐",1],["钢琴",4],["考试",5],["老师",13],["祝贺",10]]}
+  ]
+ },
+ {
+  "word": "connection",
+  "zh": "连接；联系",
+  "syllables": ["con","nec","tion"],
+  "tones": [3,5,5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The internet connection is slow.", "zh": "网络连接很慢。", "g": 1, "cz": [["网络",0],["连接",2],["慢",4]]},
+   {"t": "There is a strong connection between sleep and grades.", "zh": "睡眠和成绩之间有很强的联系。", "g": 2, "cz": [["睡眠",0],["成绩",4],["联系",6]]},
+   {"t": "Scientists found a close connection between eating breakfast and doing well at school.", "zh": "科学家发现吃早餐和在学校表现出色之间联系紧密。", "g": 3, "cz": [["科学家",0],["早餐",7],["学校",12],["联系",4]]}
+  ]
+ },
+ {
+  "word": "conscience",
+  "zh": "良心",
+  "syllables": ["con","science"],
+  "tones": [2,4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My conscience is clear.", "zh": "我的良心是清白的。", "g": 1, "cz": [["良心",1],["清白",3]]},
+   {"t": "His conscience made him tell the truth.", "zh": "良心让他说了实话。", "g": 2, "cz": [["良心",1],["实话",5]]},
+   {"t": "Nobody saw him take the candy, but his conscience kept him awake all night.", "zh": "没人看见他拿了糖果，但良心让他整晚睡不着。", "g": 3, "cz": [["没人",0],["糖果",5],["良心",8],["整晚",13]]}
+  ]
+ },
+ {
+  "word": "consensus",
+  "zh": "共识",
+  "syllables": ["con","sen","sus"],
+  "tones": [3,5,5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We finally reached a consensus.", "zh": "我们终于达成了共识。", "g": 1, "cz": [["我们",0],["达成",2],["共识",4]]},
+   {"t": "The family reached a consensus about where to travel.", "zh": "全家就去哪儿旅行达成了共识。", "g": 2, "cz": [["全家",1],["旅行",8],["共识",4]]},
+   {"t": "After the long talk, our class reached a consensus to plant more trees.", "zh": "长谈过后，我们班就多种树达成了共识。", "g": 3, "cz": [["长谈",0],["我们班",2],["多种树",6],["共识",8]]}
+  ]
+ },
+ {
+  "word": "consequence",
+  "zh": "后果；结果",
+  "syllables": ["con","se","quence"],
+  "tones": [3,5,1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Every choice has a consequence.", "zh": "每个选择都有后果。", "g": 1, "cz": [["选择",1],["后果",4]]},
+   {"t": "As a consequence, the game was canceled today.", "zh": "因此，今天的比赛取消了。", "g": 2, "cz": [["因此",2],["比赛",4],["取消",6]]},
+   {"t": "If you forget to water flowers, the consequence is droopy leaves within days.", "zh": "如果忘记浇花，后果就是几天内叶子耷拉下来。", "g": 3, "cz": [["忘记",1],["浇花",3],["后果",7],["叶子",10]]}
+  ]
+ },
+ {
+  "word": "conservation",
+  "zh": "保护；节约",
+  "syllables": ["con","ser","va","tion"],
+  "tones": [3,1,5,5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We learn about water conservation.", "zh": "我们学习节约用水。", "g": 1, "cz": [["学习",1],["节约用水",4]]},
+   {"t": "The park teaches kids about wildlife conservation every spring.", "zh": "公园每年春天教孩子们野生动物保护知识。", "g": 2, "cz": [["公园",1],["春天",8],["孩子",3],["保护",6]]},
+   {"t": "The old farmer believes energy conservation at home saves money and protects our planet.", "zh": "老农相信在家节约能源既省钱又保护地球。", "g": 3, "cz": [["老农",1],["节约能源",5],["省钱",6],["地球",10]]}
+  ]
+ },
+ {
+  "word": "conservative",
+  "zh": "保守的",
+  "syllables": ["con","ser","va","tive"],
+  "tones": [3,1,5,5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "His estimate was conservative.", "zh": "他的估计很保守。", "g": 1, "cz": [["估计",1],["保守",3]]},
+   {"t": "The team took a conservative plan to stay safe.", "zh": "队伍采取保守方案以保证安全。", "g": 2, "cz": [["队伍",1],["保守",4],["方案",5],["安全",8]]},
+   {"t": "Because the road was icy, the driver chose a conservative speed and arrived late.", "zh": "因为路面结冰，司机选择了保守车速，到得晚了。", "g": 3, "cz": [["路面",2],["结冰",4],["司机",6],["保守",9],["车速",9],["晚",12]]}
+  ]
+ },
+ {
+  "word": "considerate",
+  "zh": "体贴的",
+  "syllables": ["con","side","rate"],
+  "tones": [2,1,5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "What a considerate boy!", "zh": "多么体贴的男孩啊！", "g": 1, "cz": [["体贴",2],["男孩",3]]},
+   {"t": "The considerate girl shared her umbrella with me.", "zh": "体贴的女孩把伞分给了我。", "g": 2, "cz": [["体贴",1],["女孩",2],["伞",4]]},
+   {"t": "My considerate neighbor waters our flowers and feeds the cat when we travel.", "zh": "我们旅行时，体贴的邻居帮我们浇花喂猫。", "g": 3, "cz": [["旅行",2],["体贴",1],["邻居",5],["浇花",6],["喂猫",7]]}
+  ]
+ },
+ {
+  "word": "consideration",
+  "zh": "考虑",
+  "syllables": ["con","side","ra","tion"],
+  "tones": [3,1,5,5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Please give it consideration.", "zh": "请予以考虑。", "g": 1, "cz": [["考虑",3]]},
+   {"t": "The plan is under careful consideration by our teacher.", "zh": "老师正在仔细考虑这个计划。", "g": 2, "cz": [["老师",7],["考虑",5],["计划",1]]},
+   {"t": "Before buying the bike, Tom gave it careful consideration and saved money for months.", "zh": "买自行车之前，汤姆仔细考虑了一番，攒了好几个月的钱。", "g": 3, "cz": [["自行车",2],["汤姆",4],["考虑",6],["攒",8],["钱",11]]}
+  ]
+ },
+ {
+  "word": "consist",
+  "zh": "由……组成",
+  "syllables": ["con","sist"],
+  "tones": [2,4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The team consists of five boys.", "zh": "这支队伍由五个男孩组成。", "g": 1, "cz": [["队伍",1],["五个男孩",3],["组成",2]]},
+   {"t": "A week consists of seven busy or lazy days.", "zh": "一周由七个忙碌或慵懒的日子组成。", "g": 2, "cz": [["一周",1],["日子",7],["组成",2]]},
+   {"t": "The healthy breakfast Mom makes consists of eggs, milk, and fresh fruit.", "zh": "妈妈做的健康早餐由鸡蛋、牛奶和新鲜水果组成。", "g": 3, "cz": [["早餐",1],["鸡蛋",5],["牛奶",6],["水果",8],["组成",9]]}
+  ]
+ },
+ {
+  "word": "consistent",
+  "zh": "一致的",
+  "syllables": ["con","sis","tent"],
+  "tones": [3,5,1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Her practice is very consistent.", "zh": "她的练习非常稳定。", "g": 1, "cz": [["练习",1],["稳定",4]]},
+   {"t": "Good players keep a consistent swing in every game.", "zh": "好球员在每场比赛都保持一致的挥杆。", "g": 2, "cz": [["球员",2],["一致",4],["挥杆",5]]},
+   {"t": "The judge likes our robot because its speed stays consistent in every test.", "zh": "评委喜欢我们的机器人，因为它的速度在每次测试中都很一致。", "g": 3, "cz": [["评委",1],["机器人",4],["速度",7],["测试",12],["一致",9]]}
+  ]
+ },
+ {
+  "word": "constant",
+  "zh": "不断的；恒定的",
+  "syllables": ["con","stant"],
+  "tones": [2,4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The baby needs constant care.", "zh": "婴儿需要不断的照料。", "g": 1, "cz": [["婴儿",1],["不断的",3],["照料",4]]},
+   {"t": "The machine keeps a constant speed on the hill.", "zh": "机器在山上保持恒定的速度。", "g": 2, "cz": [["机器",1],["恒定",4],["速度",5]]},
+   {"t": "With constant practice every morning, Nina turned her shaky handwriting into neat letters.", "zh": "每天坚持不断练习，妮娜把歪扭的字迹练成了工整的字。", "g": 3, "cz": [["不断",1],["练习",2],["妮娜",6],["字迹",9],["工整",12]]}
+  ]
+ },
+ {
+  "word": "constitution",
+  "zh": "宪法",
+  "syllables": ["con","sti","tu","tion"],
+  "tones": [3,5,1,5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The constitution protects all people.", "zh": "宪法保护所有人。", "g": 1, "cz": [["宪法",1],["保护",2],["所有人",4]]},
+   {"t": "Our class wrote a constitution with fair rules together.", "zh": "全班一起写了一份公平规则的宪法。", "g": 2, "cz": [["全班",1],["公平",7],["规则",8],["宪法",4]]},
+   {"t": "The old constitution still guides how that country chooses its leaders today.", "zh": "这部古老的宪法至今指引着那个国家挑选领导人的方式。", "g": 3, "cz": [["古老",3],["宪法",2],["国家",9],["领导人",11]]}
+  ]
+ }
+]

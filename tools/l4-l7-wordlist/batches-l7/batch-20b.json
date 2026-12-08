@@ -1,0 +1,1961 @@
+[
+ {
+  "word": "narrative",
+  "zh": "叙事",
+  "syllables": [
+   "nar",
+   "ra",
+   "tive"
+  ],
+  "tones": [
+   2,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She wrote a short narrative.",
+    "zh": "她写了一篇短小的叙事。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "叙事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The film has a simple narrative structure.",
+    "zh": "这部电影有一个简单的叙事结构。",
+    "g": 2,
+    "cz": [
+     [
+      "电影",
+      1
+     ],
+     [
+      "简单",
+      4
+     ],
+     [
+      "叙事",
+      5
+     ],
+     [
+      "结构",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The novel tells a long narrative about a family moving west in 1850.",
+    "zh": "这部小说讲述了一个关于一家人在1850年西迁的长篇叙事。",
+    "g": 3,
+    "cz": [
+     [
+      "小说",
+      1
+     ],
+     [
+      "一家人",
+      8
+     ],
+     [
+      "西迁",
+      10
+     ],
+     [
+      "叙事",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nave",
+  "zh": "教堂中殿",
+  "syllables": [
+   "nave"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The nave is very quiet.",
+    "zh": "教堂中殿非常安静。",
+    "g": 1,
+    "cz": [
+     [
+      "教堂中殿",
+      1
+     ],
+     [
+      "安静",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Sunlight fills the long nave every morning.",
+    "zh": "每天早晨阳光洒满长长的教堂中殿。",
+    "g": 2,
+    "cz": [
+     [
+      "阳光",
+      0
+     ],
+     [
+      "教堂中殿",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old church has a wide nave where hundreds of people can sit together.",
+    "zh": "这座老教堂有宽阔的教堂中殿，数百人可以一起坐在里面。",
+    "g": 3,
+    "cz": [
+     [
+      "教堂",
+      2
+     ],
+     [
+      "教堂中殿",
+      6
+     ],
+     [
+      "数百人",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "necessitate",
+  "zh": "使成为必要",
+  "syllables": [
+   "ne",
+   "ces",
+   "si",
+   "tate"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Changes necessitate a new plan.",
+    "zh": "变化使成为必要的计划。",
+    "g": 1,
+    "cz": [
+     [
+      "变化",
+      0
+     ],
+     [
+      "使成为必要",
+      1
+     ],
+     [
+      "计划",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The new rules necessitate extra training for staff.",
+    "zh": "新规则使额外的培训成为必要。",
+    "g": 2,
+    "cz": [
+     [
+      "新规则",
+      0
+     ],
+     [
+      "培训",
+      5
+     ],
+     [
+      "成为必要",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The delay will necessitate a full change of schedule for all teams.",
+    "zh": "延误使所有队伍的日程更改成为必要。",
+    "g": 3,
+    "cz": [
+     [
+      "延误",
+      1
+     ],
+     [
+      "所有队伍",
+      10
+     ],
+     [
+      "日程",
+      8
+     ],
+     [
+      "成为必要",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "negligible",
+  "zh": "可忽略的",
+  "syllables": [
+   "neg",
+   "li",
+   "gi",
+   "ble"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The error is small and negligible.",
+    "zh": "这个误差很小，可忽略。",
+    "g": 1,
+    "cz": [
+     [
+      "误差",
+      1
+     ],
+     [
+      "很小",
+      3
+     ],
+     [
+      "可忽略",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The cost of stamps is negligible for most families.",
+    "zh": "对大多数家庭来说邮票的费用可忽略。",
+    "g": 2,
+    "cz": [
+     [
+      "家庭",
+      8
+     ],
+     [
+      "邮票",
+      3
+     ],
+     [
+      "费用",
+      1
+     ],
+     [
+      "可忽略",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The difference between the two groups was negligible, so nobody noticed any change.",
+    "zh": "两组之间的差异可忽略，所以没有人注意到任何变化。",
+    "g": 3,
+    "cz": [
+     [
+      "两组",
+      4
+     ],
+     [
+      "差异",
+      1
+     ],
+     [
+      "可忽略",
+      7
+     ],
+     [
+      "变化",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "negotiation",
+  "zh": "谈判",
+  "syllables": [
+   "ne",
+   "go",
+   "ti",
+   "a",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The two sides began a negotiation.",
+    "zh": "双方开始了谈判。",
+    "g": 1,
+    "cz": [
+     [
+      "双方",
+      0
+     ],
+     [
+      "谈判",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After hours of negotiation, the teams reached a deal.",
+    "zh": "经过数小时谈判，两队达成了协议。",
+    "g": 2,
+    "cz": [
+     [
+      "谈判",
+      3
+     ],
+     [
+      "两队",
+      5
+     ],
+     [
+      "协议",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The union and company signed a fair agreement after three months of careful negotiation.",
+    "zh": "工会与公司经过三个月的谨慎谈判，签订了公平的协议。",
+    "g": 3,
+    "cz": [
+     [
+      "工会",
+      1
+     ],
+     [
+      "公司",
+      3
+     ],
+     [
+      "谈判",
+      13
+     ],
+     [
+      "协议",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "neighbouring",
+  "zh": "邻近的",
+  "syllables": [
+   "neigh",
+   "bour",
+   "ing"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Our neighbouring farm has red cows.",
+    "zh": "我们邻近的农场有红色的牛。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "邻近的",
+      1
+     ],
+     [
+      "农场",
+      2
+     ],
+     [
+      "牛",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Water from our neighbouring village helped us.",
+    "zh": "来自邻近村庄的水帮助了我们。",
+    "g": 2,
+    "cz": [
+     [
+      "邻近",
+      3
+     ],
+     [
+      "村庄",
+      4
+     ],
+     [
+      "水",
+      0
+     ],
+     [
+      "帮助",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our village shares one big tractor with the neighbouring farms down the road.",
+    "zh": "我们村与路上邻近的农场共用一台大拖拉机。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "邻近的",
+      8
+     ],
+     [
+      "农场",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "neuron",
+  "zh": "神经元",
+  "syllables": [
+   "neu",
+   "ron"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Neurons carry signals in the brain.",
+    "zh": "神经元在大脑中传递信号。",
+    "g": 1,
+    "cz": [
+     [
+      "神经元",
+      0
+     ],
+     [
+      "大脑",
+      5
+     ],
+     [
+      "信号",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Each neuron sends messages to other cells nearby.",
+    "zh": "每个神经元向附近的细胞发送信息。",
+    "g": 2,
+    "cz": [
+     [
+      "神经元",
+      1
+     ],
+     [
+      "细胞",
+      6
+     ],
+     [
+      "信息",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Scientists watched one neuron fire and measured how fast the signal traveled.",
+    "zh": "科学家观察一个神经元放电，并测量信号传导的速度。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "神经元",
+      3
+     ],
+     [
+      "信号",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "neutron",
+  "zh": "中子",
+  "syllables": [
+   "neu",
+   "tron"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A neutron has no charge.",
+    "zh": "中子不带电荷。",
+    "g": 1,
+    "cz": [
+     [
+      "中子",
+      1
+     ],
+     [
+      "电荷",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The atom lost one neutron and stayed stable.",
+    "zh": "原子失去一个中子后仍保持稳定。",
+    "g": 2,
+    "cz": [
+     [
+      "原子",
+      1
+     ],
+     [
+      "中子",
+      4
+     ],
+     [
+      "稳定",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "When a neutron splits a heavy atom, the reactor makes power for a city.",
+    "zh": "当中子分裂重原子时，反应堆为一座城市供电。",
+    "g": 3,
+    "cz": [
+     [
+      "中子",
+      2
+     ],
+     [
+      "原子",
+      6
+     ],
+     [
+      "反应堆",
+      8
+     ],
+     [
+      "供电",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nickel",
+  "zh": "五分镍币",
+  "syllables": [
+   "nick",
+   "el"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I found a shiny nickel.",
+    "zh": "我发现了一枚闪亮的五分镍币。",
+    "g": 1,
+    "cz": [
+     [
+      "闪亮的",
+      3
+     ],
+     [
+      "五分镍币",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A nickel is worth five cents in American money.",
+    "zh": "在美国货币中五分镍币值五美分。",
+    "g": 2,
+    "cz": [
+     [
+      "美国",
+      7
+     ],
+     [
+      "货币",
+      8
+     ],
+     [
+      "五分镍币",
+      1
+     ],
+     [
+      "五美分",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Tom slid a nickel into the old machine and it started at once.",
+    "zh": "汤姆把一枚五分镍币投进旧机器，机器立刻启动了。",
+    "g": 3,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "五分镍币",
+      3
+     ],
+     [
+      "旧机器",
+      7
+     ],
+     [
+      "启动",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nickname",
+  "zh": "绰号",
+  "syllables": [
+   "nick",
+   "name"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Everyone calls him by his nickname.",
+    "zh": "大家都用绰号叫他。",
+    "g": 1,
+    "cz": [
+     [
+      "大家",
+      0
+     ],
+     [
+      "绰号",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Her classmates gave her a funny nickname at school.",
+    "zh": "同学们在学校给她起了一个有趣的绰号。",
+    "g": 2,
+    "cz": [
+     [
+      "同学们",
+      1
+     ],
+     [
+      "学校",
+      8
+     ],
+     [
+      "绰号",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The tall boy earned the nickname Tower because he could reach the top shelf.",
+    "zh": "那个高个子男孩得了高塔的绰号，因为他能碰到最高的架子。",
+    "g": 3,
+    "cz": [
+     [
+      "男孩",
+      2
+     ],
+     [
+      "高塔",
+      6
+     ],
+     [
+      "绰号",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nightmare",
+  "zh": "噩梦",
+  "syllables": [
+   "night",
+   "mare"
+  ],
+  "tones": [
+   4,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I had a scary nightmare.",
+    "zh": "我做了一个可怕的噩梦。",
+    "g": 1,
+    "cz": [
+     [
+      "可怕",
+      3
+     ],
+     [
+      "噩梦",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The loud thunder turned my dream into a nightmare.",
+    "zh": "巨大的雷声把我的梦变成了噩梦。",
+    "g": 2,
+    "cz": [
+     [
+      "雷声",
+      2
+     ],
+     [
+      "梦",
+      5
+     ],
+     [
+      "噩梦",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After the scary movie, the girl had a nightmare and could not sleep alone.",
+    "zh": "看完恐怖电影后，女孩做了噩梦，不敢一个人睡觉。",
+    "g": 3,
+    "cz": [
+     [
+      "恐怖",
+      2
+     ],
+     [
+      "电影",
+      3
+     ],
+     [
+      "女孩",
+      5
+     ],
+     [
+      "噩梦",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nominal",
+  "zh": "名义上的",
+  "syllables": [
+   "nom",
+   "i",
+   "nal"
+  ],
+  "tones": [
+   4,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He is the nominal leader.",
+    "zh": "他是名义上的领导人。",
+    "g": 1,
+    "cz": [
+     [
+      "名义上的",
+      3
+     ],
+     [
+      "领导人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The club charges a nominal fee of one dollar.",
+    "zh": "俱乐部只收取一美元的名义费用。",
+    "g": 2,
+    "cz": [
+     [
+      "俱乐部",
+      1
+     ],
+     [
+      "一美元",
+      8
+     ],
+     [
+      "名义",
+      4
+     ],
+     [
+      "费用",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Uncle Ben stayed nominal head of the company, but his daughter made all decisions.",
+    "zh": "本叔叔仍是公司名义上的负责人，但所有决定都由女儿来做。",
+    "g": 3,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "公司",
+      7
+     ],
+     [
+      "名义上的",
+      3
+     ],
+     [
+      "女儿",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nominate",
+  "zh": "提名",
+  "syllables": [
+   "nom",
+   "i",
+   "nate"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The class will nominate a monitor.",
+    "zh": "班级将提名一名班长。",
+    "g": 1,
+    "cz": [
+     [
+      "班级",
+      1
+     ],
+     [
+      "提名",
+      3
+     ],
+     [
+      "班长",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked us to nominate three students today.",
+    "zh": "老师让我们今天提名三名学生。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "今天",
+      8
+     ],
+     [
+      "提名",
+      5
+     ],
+     [
+      "学生",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Each member may nominate one candidate for the school council before Friday.",
+    "zh": "每位成员可在周五前提名一名学生会候选人。",
+    "g": 3,
+    "cz": [
+     [
+      "成员",
+      1
+     ],
+     [
+      "周五",
+      11
+     ],
+     [
+      "提名",
+      3
+     ],
+     [
+      "候选人",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nonetheless",
+  "zh": "尽管如此",
+  "syllables": [
+   "none",
+   "the",
+   "less"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "It rained; we hiked nonetheless.",
+    "zh": "下雨了；尽管如此我们还是徒步了。",
+    "g": 1,
+    "cz": [
+     [
+      "下雨",
+      1
+     ],
+     [
+      "尽管如此",
+      4
+     ],
+     [
+      "徒步",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The plan was risky; the team started it nonetheless.",
+    "zh": "计划有风险；尽管如此团队还是开始了。",
+    "g": 2,
+    "cz": [
+     [
+      "计划",
+      1
+     ],
+     [
+      "风险",
+      3
+     ],
+     [
+      "尽管如此",
+      8
+     ],
+     [
+      "团队",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The exam was harder than expected; nonetheless, all thirty students passed with good grades.",
+    "zh": "考试比预期的更难；尽管如此，三十名学生全部取得好成绩。",
+    "g": 3,
+    "cz": [
+     [
+      "考试",
+      1
+     ],
+     [
+      "更难",
+      3
+     ],
+     [
+      "尽管如此",
+      6
+     ],
+     [
+      "学生",
+      9
+     ],
+     [
+      "成绩",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "norm",
+  "zh": "规范",
+  "syllables": [
+   "norm"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Washing hands is the norm.",
+    "zh": "洗手是日常规范。",
+    "g": 1,
+    "cz": [
+     [
+      "洗手",
+      0
+     ],
+     [
+      "规范",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Wearing helmets became the norm for all riders.",
+    "zh": "戴头盔成为所有骑手的规范。",
+    "g": 2,
+    "cz": [
+     [
+      "头盔",
+      1
+     ],
+     [
+      "骑手",
+      7
+     ],
+     [
+      "规范",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In this office, answering messages within one hour is the norm that everyone follows.",
+    "zh": "在这个办公室，一小时内回消息是人人遵守的规范。",
+    "g": 3,
+    "cz": [
+     [
+      "办公室",
+      2
+     ],
+     [
+      "消息",
+      4
+     ],
+     [
+      "遵守",
+      13
+     ],
+     [
+      "规范",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "normalization",
+  "zh": "规范化",
+  "syllables": [
+   "nor",
+   "mal",
+   "i",
+   "za",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   1,
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Normalization makes the data clean.",
+    "zh": "规范化让数据变干净。",
+    "g": 1,
+    "cz": [
+     [
+      "规范化",
+      0
+     ],
+     [
+      "数据",
+      3
+     ],
+     [
+      "干净",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The database needs normalization before we add more records.",
+    "zh": "在添加更多记录前数据库需要规范化。",
+    "g": 2,
+    "cz": [
+     [
+      "记录",
+      8
+     ],
+     [
+      "数据库",
+      1
+     ],
+     [
+      "规范化",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Careful normalization of the scores lets the teacher compare all classes fairly.",
+    "zh": "对分数进行仔细的规范化，让老师公平地比较所有班级。",
+    "g": 3,
+    "cz": [
+     [
+      "分数",
+      4
+     ],
+     [
+      "规范化",
+      1
+     ],
+     [
+      "老师",
+      7
+     ],
+     [
+      "班级",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "northward",
+  "zh": "向北",
+  "syllables": [
+   "north",
+   "ward"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The birds fly northward in fall.",
+    "zh": "秋天鸟儿向北飞。",
+    "g": 1,
+    "cz": [
+     [
+      "秋天",
+      5
+     ],
+     [
+      "鸟儿",
+      1
+     ],
+     [
+      "向北",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The ship sailed northward toward the cold islands.",
+    "zh": "轮船向北驶向寒冷的岛屿。",
+    "g": 2,
+    "cz": [
+     [
+      "轮船",
+      1
+     ],
+     [
+      "向北",
+      3
+     ],
+     [
+      "岛屿",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The river runs northward through three valleys before reaching the wide plain below.",
+    "zh": "河流向北穿过三条山谷，然后到达下方的宽阔平原。",
+    "g": 3,
+    "cz": [
+     [
+      "河流",
+      1
+     ],
+     [
+      "向北",
+      3
+     ],
+     [
+      "山谷",
+      6
+     ],
+     [
+      "平原",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "notable",
+  "zh": "显著的",
+  "syllables": [
+   "no",
+   "ta",
+   "ble"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The tower is a notable building.",
+    "zh": "这座塔是显著的建筑。",
+    "g": 1,
+    "cz": [
+     [
+      "塔",
+      1
+     ],
+     [
+      "显著",
+      4
+     ],
+     [
+      "建筑",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The concert was a notable success for the band.",
+    "zh": "对乐队来说音乐会是一次显著的成功。",
+    "g": 2,
+    "cz": [
+     [
+      "乐队",
+      8
+     ],
+     [
+      "音乐会",
+      1
+     ],
+     [
+      "显著",
+      4
+     ],
+     [
+      "成功",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The scientist made a notable discovery about ocean fish and shared it widely.",
+    "zh": "这位科学家做出了关于海洋鱼类的显著发现，并广泛分享。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "海洋",
+      7
+     ],
+     [
+      "鱼类",
+      8
+     ],
+     [
+      "显著",
+      4
+     ],
+     [
+      "发现",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "notation",
+  "zh": "记号",
+  "syllables": [
+   "no",
+   "ta",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Music uses a special notation.",
+    "zh": "音乐使用特殊的记号。",
+    "g": 1,
+    "cz": [
+     [
+      "音乐",
+      0
+     ],
+     [
+      "特殊",
+      3
+     ],
+     [
+      "记号",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The pianist read the strange notation with care.",
+    "zh": "钢琴家仔细地读那些奇怪的记号。",
+    "g": 2,
+    "cz": [
+     [
+      "钢琴家",
+      1
+     ],
+     [
+      "读",
+      2
+     ],
+     [
+      "记号",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The composer invented her own notation so players could follow her unusual rhythms.",
+    "zh": "作曲家发明了自己的记号，让乐手轻松跟上她独特的节奏。",
+    "g": 3,
+    "cz": [
+     [
+      "作曲家",
+      1
+     ],
+     [
+      "记号",
+      5
+     ],
+     [
+      "乐手",
+      7
+     ],
+     [
+      "节奏",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "noted",
+  "zh": "著名的",
+  "syllables": [
+   "no",
+   "ted"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She is a noted scientist.",
+    "zh": "她是著名的科学家。",
+    "g": 1,
+    "cz": [
+     [
+      "著名",
+      3
+     ],
+     [
+      "科学家",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The noted author visited our school library last week.",
+    "zh": "那位著名作家上周参观了我们学校的图书馆。",
+    "g": 2,
+    "cz": [
+     [
+      "著名",
+      1
+     ],
+     [
+      "作家",
+      2
+     ],
+     [
+      "参观",
+      3
+     ],
+     [
+      "图书馆",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The noted scientist gave a talk about planets that kept all students interested.",
+    "zh": "那位著名科学家做了一场关于行星的讲座，让所有学生都很感兴趣。",
+    "g": 3,
+    "cz": [
+     [
+      "著名",
+      1
+     ],
+     [
+      "科学家",
+      2
+     ],
+     [
+      "行星",
+      7
+     ],
+     [
+      "讲座",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "notification",
+  "zh": "通知",
+  "syllables": [
+   "no",
+   "ti",
+   "fi",
+   "ca",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   1,
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My phone shows a notification.",
+    "zh": "我的手机显示一条通知。",
+    "g": 1,
+    "cz": [
+     [
+      "手机",
+      1
+     ],
+     [
+      "通知",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "I turned off every notification before the big exam.",
+    "zh": "大考前我关掉了每一条通知。",
+    "g": 2,
+    "cz": [
+     [
+      "大考",
+      7
+     ],
+     [
+      "关掉",
+      1
+     ],
+     [
+      "通知",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The school app sends a notification to parents when the bus leaves late.",
+    "zh": "校车晚点时，学校应用会给家长发送通知。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "应用",
+      2
+     ],
+     [
+      "家长",
+      7
+     ],
+     [
+      "通知",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "notorious",
+  "zh": "臭名昭著的",
+  "syllables": [
+   "no",
+   "to",
+   "ri",
+   "ous"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The pirate was notorious.",
+    "zh": "那个海盗臭名昭著。",
+    "g": 1,
+    "cz": [
+     [
+      "海盗",
+      1
+     ],
+     [
+      "臭名昭著",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The notorious cat keeps stealing fish from our kitchen.",
+    "zh": "那只臭名昭著的猫总偷我们厨房的鱼。",
+    "g": 2,
+    "cz": [
+     [
+      "臭名昭著的",
+      1
+     ],
+     [
+      "猫",
+      2
+     ],
+     [
+      "偷",
+      3
+     ],
+     [
+      "厨房",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The road was notorious for thick fog, so drivers slowed and turned on lights.",
+    "zh": "这条路因浓雾臭名昭著，所以司机减速并打开车灯。",
+    "g": 3,
+    "cz": [
+     [
+      "路",
+      1
+     ],
+     [
+      "浓雾",
+      6
+     ],
+     [
+      "臭名昭著",
+      3
+     ],
+     [
+      "司机",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "notwithstanding",
+  "zh": "尽管",
+  "syllables": [
+   "not",
+   "with",
+   "stand",
+   "ing"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "prep",
+  "sents": [
+   {
+    "t": "Notwithstanding the rain, we played.",
+    "zh": "尽管下雨，我们还是玩了。",
+    "g": 1,
+    "cz": [
+     [
+      "尽管",
+      0
+     ],
+     [
+      "下雨",
+      2
+     ],
+     [
+      "玩了",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Notwithstanding the noise, the baby slept peacefully all night.",
+    "zh": "尽管很吵，婴儿整晚安睡。",
+    "g": 2,
+    "cz": [
+     [
+      "尽管",
+      0
+     ],
+     [
+      "吵",
+      2
+     ],
+     [
+      "安睡",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Notwithstanding the heavy traffic, Grandpa reached the station ten minutes before the train left.",
+    "zh": "尽管交通拥堵，爷爷还是在火车开前十分钟到达车站。",
+    "g": 3,
+    "cz": [
+     [
+      "尽管",
+      0
+     ],
+     [
+      "交通",
+      3
+     ],
+     [
+      "爷爷",
+      4
+     ],
+     [
+      "火车",
+      12
+     ],
+     [
+      "车站",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nought",
+  "zh": "零",
+  "syllables": [
+   "nought"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "num",
+  "sents": [
+   {
+    "t": "Write a nought after the nine.",
+    "zh": "在九后面写一个零。",
+    "g": 1,
+    "cz": [
+     [
+      "九",
+      5
+     ],
+     [
+      "零",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "His chances fell to nought after the storm.",
+    "zh": "风暴过后他的机会化为零。",
+    "g": 2,
+    "cz": [
+     [
+      "风暴",
+      7
+     ],
+     [
+      "机会",
+      1
+     ],
+     [
+      "零",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The final score stood at three goals to nought, so our town cheered.",
+    "zh": "最终比分定格为三比零，全镇都欢呼起来。",
+    "g": 3,
+    "cz": [
+     [
+      "比分",
+      2
+     ],
+     [
+      "零",
+      8
+     ],
+     [
+      "全镇",
+      11
+     ],
+     [
+      "欢呼",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "nourish",
+  "zh": "滋养",
+  "syllables": [
+   "nour",
+   "ish"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Good food nourishes the body.",
+    "zh": "好食物滋养身体。",
+    "g": 1,
+    "cz": [
+     [
+      "食物",
+      1
+     ],
+     [
+      "滋养",
+      2
+     ],
+     [
+      "身体",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Milk and eggs nourish children who are growing fast.",
+    "zh": "牛奶和鸡蛋滋养快速成长的孩子。",
+    "g": 2,
+    "cz": [
+     [
+      "牛奶",
+      0
+     ],
+     [
+      "鸡蛋",
+      2
+     ],
+     [
+      "滋养",
+      3
+     ],
+     [
+      "孩子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Rich soil and gentle rain nourish young trees until their roots grow strong.",
+    "zh": "肥沃的土壤和温柔的雨滋养小树，直到根长得强壮。",
+    "g": 3,
+    "cz": [
+     [
+      "土壤",
+      1
+     ],
+     [
+      "雨",
+      4
+     ],
+     [
+      "滋养",
+      5
+     ],
+     [
+      "小树",
+      7
+     ],
+     [
+      "强壮",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

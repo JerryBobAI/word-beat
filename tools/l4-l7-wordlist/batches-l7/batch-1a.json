@@ -1,0 +1,1945 @@
+[
+ {
+  "word": "analytical",
+  "zh": "善于分析",
+  "syllables": [
+   "an",
+   "a",
+   "lyt",
+   "i",
+   "cal"
+  ],
+  "tones": [
+   3,
+   5,
+   1,
+   5,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She is very analytical.",
+    "zh": "她非常善于分析。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "善于分析",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My analytical sister always solves math problems first.",
+    "zh": "我善于分析的姐姐总是最先解出数学题。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "善于分析的姐姐",
+      1
+     ],
+     [
+      "总是最先解出数学题",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The analytical boy checked every step of his science project very carefully.",
+    "zh": "这个善于分析的男孩非常仔细地检查了科学项目的每一步。",
+    "g": 3,
+    "cz": [
+     [
+      "这个善于分析的男孩",
+      1
+     ],
+     [
+      "非常仔细地检查了",
+      3
+     ],
+     [
+      "科学项目的每一步",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "annually",
+  "zh": "每年",
+  "syllables": [
+   "an",
+   "nu",
+   "al",
+   "ly"
+  ],
+  "tones": [
+   1,
+   5,
+   3,
+   5
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The school fair comes annually.",
+    "zh": "学校游园会每年举行。",
+    "g": 1,
+    "cz": [
+     [
+      "学校游园会",
+      1
+     ],
+     [
+      "每年",
+      4
+     ],
+     [
+      "举行",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our family visits the zoo annually in summer.",
+    "zh": "我们家每年夏天去一次动物园。",
+    "g": 2,
+    "cz": [
+     [
+      "我们家",
+      0
+     ],
+     [
+      "每年",
+      5
+     ],
+     [
+      "夏天",
+      7
+     ],
+     [
+      "动物园",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The town puts on a big flower show annually in spring.",
+    "zh": "镇上每年春天都会举办一场大型花展。",
+    "g": 3,
+    "cz": [
+     [
+      "镇上",
+      0
+     ],
+     [
+      "每年",
+      8
+     ],
+     [
+      "春天",
+      10
+     ],
+     [
+      "举办",
+      2
+     ],
+     [
+      "大型花展",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "anode",
+  "zh": "阳极",
+  "syllables": [
+   "an",
+   "ode"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This battery has an anode.",
+    "zh": "这块电池有一个阳极。",
+    "g": 1,
+    "cz": [
+     [
+      "电池",
+      1
+     ],
+     [
+      "阳极",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We marked the anode with a red sticker.",
+    "zh": "我们用红色贴纸标出了阳极。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "红色贴纸",
+      6
+     ],
+     [
+      "阳极",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher showed us that the anode of a battery is its positive side.",
+    "zh": "老师给我们看，电池的阳极就是它的正极。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "电池",
+      9
+     ],
+     [
+      "阳极",
+      6
+     ],
+     [
+      "正极",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "anonymous",
+  "zh": "匿名的",
+  "syllables": [
+   "a",
+   "non",
+   "y",
+   "mous"
+  ],
+  "tones": [
+   5,
+   1,
+   5,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The kind donor stays anonymous.",
+    "zh": "好心的捐赠者保持匿名。",
+    "g": 1,
+    "cz": [
+     [
+      "捐赠者",
+      2
+     ],
+     [
+      "匿名",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Someone left an anonymous gift card in my locker.",
+    "zh": "有人在我的储物柜里留了一张匿名礼物卡。",
+    "g": 2,
+    "cz": [
+     [
+      "有人",
+      0
+     ],
+     [
+      "储物柜",
+      8
+     ],
+     [
+      "匿名",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "An anonymous student cleaned the whole classroom before anyone arrived this morning.",
+    "zh": "今天早上，一位匿名学生在大家到来之前把整间教室打扫干净了。",
+    "g": 3,
+    "cz": [
+     [
+      "匿名",
+      1
+     ],
+     [
+      "学生",
+      2
+     ],
+     [
+      "教室",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "antenna",
+  "zh": "天线；触角",
+  "syllables": [
+   "an",
+   "ten",
+   "na"
+  ],
+  "tones": [
+   5,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The bug moves its antenna.",
+    "zh": "小虫子动着它的触角。",
+    "g": 1,
+    "cz": [
+     [
+      "小虫子",
+      1
+     ],
+     [
+      "触角",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa fixed the TV antenna on the roof today.",
+    "zh": "爷爷今天修好了屋顶上的电视天线。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "屋顶",
+      7
+     ],
+     [
+      "天线",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A butterfly uses each antenna on its head to smell flowers.",
+    "zh": "蝴蝶用头上的每根触角来闻花朵的气味。",
+    "g": 3,
+    "cz": [
+     [
+      "蝴蝶",
+      1
+     ],
+     [
+      "头",
+      7
+     ],
+     [
+      "触角",
+      4
+     ],
+     [
+      "闻",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "antisocial",
+  "zh": "不合群的",
+  "syllables": [
+   "an",
+   "ti",
+   "so",
+   "cial"
+  ],
+  "tones": [
+   3,
+   5,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Being antisocial means avoiding friends.",
+    "zh": "不合群就是躲避朋友。",
+    "g": 1,
+    "cz": [
+     [
+      "不合群",
+      1
+     ],
+     [
+      "躲避",
+      3
+     ],
+     [
+      "朋友",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "That antisocial cat hides whenever guests visit our house.",
+    "zh": "那只不合群的猫一有客人来我们家就躲起来。",
+    "g": 2,
+    "cz": [
+     [
+      "不合群的猫",
+      1
+     ],
+     [
+      "客人",
+      5
+     ],
+     [
+      "躲",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Teachers helped the antisocial student join group games during recess every day.",
+    "zh": "老师们每天课间帮助那个不合群的学生加入集体游戏。",
+    "g": 3,
+    "cz": [
+     [
+      "老师们",
+      0
+     ],
+     [
+      "课间",
+      9
+     ],
+     [
+      "不合群的学生",
+      3
+     ],
+     [
+      "集体游戏",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "appealing",
+  "zh": "有吸引力的",
+  "syllables": [
+   "ap",
+   "peal",
+   "ing"
+  ],
+  "tones": [
+   5,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The red bike looks appealing.",
+    "zh": "那辆红色自行车看起来很吸引人。",
+    "g": 1,
+    "cz": [
+     [
+      "红色自行车",
+      1
+     ],
+     [
+      "吸引人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom made the vegetables look appealing with funny shapes.",
+    "zh": "妈妈把蔬菜做成有趣的形状，看起来很吸引人。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "蔬菜",
+      3
+     ],
+     [
+      "形状",
+      7
+     ],
+     [
+      "吸引人",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The library put up an appealing poster to invite kids to reading week.",
+    "zh": "图书馆贴出了一张吸引人的海报，邀请孩子们参加阅读周。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "吸引人的海报",
+      5
+     ],
+     [
+      "邀请",
+      8
+     ],
+     [
+      "孩子们",
+      9
+     ],
+     [
+      "阅读周",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "appraisal",
+  "zh": "评估",
+  "syllables": [
+   "ap",
+   "prais",
+   "al"
+  ],
+  "tones": [
+   5,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My art appraisal went well.",
+    "zh": "我的作品评估进行得很顺利。",
+    "g": 1,
+    "cz": [
+     [
+      "评估",
+      2
+     ],
+     [
+      "顺利",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The coach gave each player an honest appraisal.",
+    "zh": "教练给每位球员做了一次诚实的评估。",
+    "g": 2,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "球员",
+      4
+     ],
+     [
+      "诚实的评估",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our science teacher wrote a fair appraisal of everyone's volcano project last week.",
+    "zh": "上周，我们的科学老师给每个人的火山项目写了公正的评估。",
+    "g": 3,
+    "cz": [
+     [
+      "上周",
+      11
+     ],
+     [
+      "科学老师",
+      1
+     ],
+     [
+      "火山项目",
+      9
+     ],
+     [
+      "公正的评估",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "appraise",
+  "zh": "评估；鉴定",
+  "syllables": [
+   "ap",
+   "praise"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Teachers appraise our homework.",
+    "zh": "老师评估我们的作业。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "评估",
+      1
+     ],
+     [
+      "作业",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Judges appraise every cake at the baking contest.",
+    "zh": "评委在烘焙比赛上评估每一个蛋糕。",
+    "g": 2,
+    "cz": [
+     [
+      "评委",
+      0
+     ],
+     [
+      "比赛",
+      6
+     ],
+     [
+      "评估",
+      1
+     ],
+     [
+      "蛋糕",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The kind man asked an expert to appraise his old stamp collection this weekend.",
+    "zh": "那位好心人请专家在周末评估他收藏的旧邮票。",
+    "g": 3,
+    "cz": [
+     [
+      "好心人",
+      1
+     ],
+     [
+      "专家",
+      5
+     ],
+     [
+      "周末",
+      12
+     ],
+     [
+      "评估",
+      7
+     ],
+     [
+      "旧邮票",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "appreciable",
+  "zh": "明显的",
+  "syllables": [
+   "ap",
+   "pre",
+   "ci",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   5,
+   1,
+   3,
+   5,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "There is no appreciable change.",
+    "zh": "没有明显的变化。",
+    "g": 1,
+    "cz": [
+     [
+      "明显",
+      3
+     ],
+     [
+      "变化",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The medicine brought appreciable relief to my sore leg.",
+    "zh": "这种药让我酸痛的腿明显轻松了。",
+    "g": 2,
+    "cz": [
+     [
+      "药",
+      1
+     ],
+     [
+      "酸痛的腿",
+      7
+     ],
+     [
+      "明显",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "After practicing every day, Tim made appreciable progress in swimming class.",
+    "zh": "每天练习之后，蒂姆在游泳课上取得了明显的进步。",
+    "g": 3,
+    "cz": [
+     [
+      "每天练习",
+      1
+     ],
+     [
+      "游泳课",
+      9
+     ],
+     [
+      "明显的进步",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "apt",
+  "zh": "恰当的",
+  "syllables": [
+   "apt"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That is an apt word.",
+    "zh": "那个词用得很恰当。",
+    "g": 1,
+    "cz": [
+     [
+      "词",
+      4
+     ],
+     [
+      "恰当",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher picked an apt song for our graduation.",
+    "zh": "老师为我们的毕业典礼选了一首恰当的歌。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "毕业典礼",
+      7
+     ],
+     [
+      "恰当",
+      4
+     ],
+     [
+      "歌",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My sister is apt at drawing animals, especially cats and pandas.",
+    "zh": "我姐姐擅长画动物，尤其是猫和熊猫。",
+    "g": 3,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "擅长",
+      3
+     ],
+     [
+      "动物",
+      6
+     ],
+     [
+      "猫和熊猫",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "arc",
+  "zh": "弧；弧线",
+  "syllables": [
+   "arc"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The ball flew in an arc.",
+    "zh": "球飞出一道弧线。",
+    "g": 1,
+    "cz": [
+     [
+      "球",
+      1
+     ],
+     [
+      "弧线",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The rainbow formed a bright arc over the hills.",
+    "zh": "彩虹在山丘上空形成一道明亮的弧。",
+    "g": 2,
+    "cz": [
+     [
+      "彩虹",
+      1
+     ],
+     [
+      "山丘",
+      8
+     ],
+     [
+      "明亮",
+      4
+     ],
+     [
+      "弧",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad taught me to shoot the basketball in a high arc toward the hoop.",
+    "zh": "爸爸教我投篮时让球划出一道高高的弧线飞向篮筐。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "投篮",
+      4
+     ],
+     [
+      "弧线",
+      10
+     ],
+     [
+      "篮筐",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "array",
+  "zh": "一系列；排列",
+  "syllables": [
+   "ar",
+   "ray"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The array of colors amazed us.",
+    "zh": "这一系列色彩让我们惊叹。",
+    "g": 1,
+    "cz": [
+     [
+      "一系列",
+      1
+     ],
+     [
+      "色彩",
+      3
+     ],
+     [
+      "惊叹",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The store sells a wide array of tasty snacks.",
+    "zh": "这家店卖各种各样的美味零食。",
+    "g": 2,
+    "cz": [
+     [
+      "店",
+      1
+     ],
+     [
+      "各种各样",
+      5
+     ],
+     [
+      "零食",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The science museum displayed an impressive array of old rockets and satellites.",
+    "zh": "科学博物馆展出了一系列令人惊叹的旧火箭和卫星。",
+    "g": 3,
+    "cz": [
+     [
+      "科学博物馆",
+      1
+     ],
+     [
+      "展出",
+      3
+     ],
+     [
+      "一系列",
+      6
+     ],
+     [
+      "火箭",
+      9
+     ],
+     [
+      "卫星",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "arrogant",
+  "zh": "傲慢的",
+  "syllables": [
+   "ar",
+   "ro",
+   "gant"
+  ],
+  "tones": [
+   1,
+   5,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The arrogant prince never listened.",
+    "zh": "傲慢的王子从不听劝。",
+    "g": 1,
+    "cz": [
+     [
+      "傲慢的王子",
+      1
+     ],
+     [
+      "听劝",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Nobody likes the arrogant boy who never says sorry.",
+    "zh": "没有人喜欢那个从不说对不起的傲慢男孩。",
+    "g": 2,
+    "cz": [
+     [
+      "没有人",
+      0
+     ],
+     [
+      "对不起",
+      7
+     ],
+     [
+      "傲慢男孩",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the arrogant king learned to be humble after losing his crown.",
+    "zh": "故事里，傲慢的国王在失去王冠后学会了谦逊。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "傲慢的国王",
+      4
+     ],
+     [
+      "王冠",
+      13
+     ],
+     [
+      "谦逊",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "articulate",
+  "zh": "口齿清晰的",
+  "syllables": [
+   "ar",
+   "tic",
+   "u",
+   "late"
+  ],
+  "tones": [
+   5,
+   1,
+   3,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She is an articulate speaker.",
+    "zh": "她是一位口齿清晰的演讲者。",
+    "g": 1,
+    "cz": [
+     [
+      "口齿清晰",
+      3
+     ],
+     [
+      "演讲者",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our articulate guide explained the museum clearly.",
+    "zh": "我们口齿清晰的讲解员把博物馆讲解得很清楚。",
+    "g": 2,
+    "cz": [
+     [
+      "口齿清晰的讲解员",
+      1
+     ],
+     [
+      "博物馆",
+      5
+     ],
+     [
+      "清楚",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The articulate young guide answered every visitor question at the museum.",
+    "zh": "那位口齿清晰的年轻讲解员在博物馆回答了游客的每一个问题。",
+    "g": 3,
+    "cz": [
+     [
+      "口齿清晰的年轻讲解员",
+      1
+     ],
+     [
+      "博物馆",
+      10
+     ],
+     [
+      "回答",
+      4
+     ],
+     [
+      "问题",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ascend",
+  "zh": "攀登；上升",
+  "syllables": [
+   "as",
+   "cend"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We ascend the hill slowly.",
+    "zh": "我们慢慢登上小山。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "登上",
+      1
+     ],
+     [
+      "小山",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The hot air balloon will ascend above the clouds.",
+    "zh": "热气球将上升到云层之上。",
+    "g": 2,
+    "cz": [
+     [
+      "热气球",
+      1
+     ],
+     [
+      "上升",
+      5
+     ],
+     [
+      "云层",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The climbers planned to ascend the tall mountain before sunrise on Saturday.",
+    "zh": "登山者们计划在周六日出前登上那座高山。",
+    "g": 3,
+    "cz": [
+     [
+      "登山者",
+      1
+     ],
+     [
+      "周六",
+      11
+     ],
+     [
+      "日出",
+      9
+     ],
+     [
+      "登上",
+      4
+     ],
+     [
+      "高山",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ascertain",
+  "zh": "查明",
+  "syllables": [
+   "as",
+   "cer",
+   "tain"
+  ],
+  "tones": [
+   3,
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please ascertain the answer first.",
+    "zh": "请先查明答案。",
+    "g": 1,
+    "cz": [
+     [
+      "查明",
+      1
+     ],
+     [
+      "答案",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The detective tried to ascertain who ate the cake.",
+    "zh": "侦探试图查明是谁吃了蛋糕。",
+    "g": 2,
+    "cz": [
+     [
+      "侦探",
+      1
+     ],
+     [
+      "查明",
+      4
+     ],
+     [
+      "蛋糕",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The doctor ran two tests to ascertain why my stomach hurt so much.",
+    "zh": "医生做了两项检查，查明我的胃为什么这么疼。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "检查",
+      3
+     ],
+     [
+      "查明",
+      6
+     ],
+     [
+      "胃",
+      9
+     ],
+     [
+      "疼",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ashore",
+  "zh": "向岸；上岸",
+  "syllables": [
+   "a",
+   "shore"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The swimmer swam safely ashore.",
+    "zh": "游泳者安全游上岸。",
+    "g": 1,
+    "cz": [
+     [
+      "游泳者",
+      1
+     ],
+     [
+      "上岸",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The sailors stepped ashore after a long trip.",
+    "zh": "水手们长途航行后踏上岸边。",
+    "g": 2,
+    "cz": [
+     [
+      "水手",
+      1
+     ],
+     [
+      "长途",
+      6
+     ],
+     [
+      "岸边",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "When the boat reached the island, all the tourists hurried ashore to explore.",
+    "zh": "船一到岛上，游客们都急着上岸去探索。",
+    "g": 3,
+    "cz": [
+     [
+      "船",
+      2
+     ],
+     [
+      "岛",
+      5
+     ],
+     [
+      "游客",
+      8
+     ],
+     [
+      "上岸",
+      10
+     ],
+     [
+      "探索",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "aspiration",
+  "zh": "愿望；抱负",
+  "syllables": [
+   "as",
+   "pi",
+   "ra",
+   "tion"
+  ],
+  "tones": [
+   3,
+   5,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her aspiration is becoming a pilot.",
+    "zh": "她的愿望是成为一名飞行员。",
+    "g": 1,
+    "cz": [
+     [
+      "愿望",
+      1
+     ],
+     [
+      "飞行员",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My aspiration is to build robots that help people.",
+    "zh": "我的愿望是造出能帮助人们的机器人。",
+    "g": 2,
+    "cz": [
+     [
+      "愿望",
+      1
+     ],
+     [
+      "帮助",
+      7
+     ],
+     [
+      "机器人",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The coach told the team that hard work turns small aspirations into big dreams.",
+    "zh": "教练告诉全队，努力能把小小的愿望变成大大的梦想。",
+    "g": 3,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "努力",
+      6
+     ],
+     [
+      "愿望",
+      10
+     ],
+     [
+      "梦想",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ass",
+  "zh": "驴",
+  "syllables": [
+   "ass"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The gray ass eats grass.",
+    "zh": "这头灰驴吃草。",
+    "g": 1,
+    "cz": [
+     [
+      "驴",
+      2
+     ],
+     [
+      "草",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A farmer let the children ride his gentle ass.",
+    "zh": "一位农夫让孩子们骑他那头温顺的驴。",
+    "g": 2,
+    "cz": [
+     [
+      "农夫",
+      1
+     ],
+     [
+      "孩子",
+      4
+     ],
+     [
+      "骑",
+      5
+     ],
+     [
+      "驴",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In an old story, a small ass carried heavy flour bags to the market.",
+    "zh": "在一个古老的故事里，一头小驴驮着沉重的面粉袋去市场。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      3
+     ],
+     [
+      "小驴",
+      6
+     ],
+     [
+      "面粉",
+      9
+     ],
+     [
+      "市场",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assassinate",
+  "zh": "刺杀",
+  "syllables": [
+   "as",
+   "sas",
+   "si",
+   "nate"
+  ],
+  "tones": [
+   5,
+   1,
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Old books describe assassinated leaders.",
+    "zh": "古书里记载了被刺杀的领袖。",
+    "g": 1,
+    "cz": [
+     [
+      "古书",
+      1
+     ],
+     [
+      "刺杀",
+      3
+     ],
+     [
+      "领袖",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our history teacher explained why a president was assassinated.",
+    "zh": "我们的历史老师解释了一位总统为何被刺杀。",
+    "g": 2,
+    "cz": [
+     [
+      "历史老师",
+      1
+     ],
+     [
+      "总统",
+      6
+     ],
+     [
+      "刺杀",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The museum exhibit explained how people tried to assassinate an important leader long ago.",
+    "zh": "博物馆的展品讲解了很久以前人们如何试图刺杀一位重要领袖。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "展品",
+      2
+     ],
+     [
+      "刺杀",
+      8
+     ],
+     [
+      "领袖",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assault",
+  "zh": "攻击；袭击",
+  "syllables": [
+   "as",
+   "sault"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The storm's assault knocked down trees.",
+    "zh": "风暴的袭击刮倒了树木。",
+    "g": 1,
+    "cz": [
+     [
+      "风暴",
+      1
+     ],
+     [
+      "袭击",
+      2
+     ],
+     [
+      "树木",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The castle survived the enemy assault many years ago.",
+    "zh": "这座城堡在多年前顶住了敌人的攻击。",
+    "g": 2,
+    "cz": [
+     [
+      "城堡",
+      1
+     ],
+     [
+      "敌人",
+      4
+     ],
+     [
+      "攻击",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the story, brave villagers joined hands against the assault of the flood.",
+    "zh": "故事里，勇敢的村民们齐心协力对抗洪水的袭击。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "村民",
+      4
+     ],
+     [
+      "洪水",
+      12
+     ],
+     [
+      "袭击",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assert",
+  "zh": "坚定陈述",
+  "syllables": [
+   "as",
+   "sert"
+  ],
+  "tones": [
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "He will assert his opinion.",
+    "zh": "他会坚定地表达自己的看法。",
+    "g": 1,
+    "cz": [
+     [
+      "坚定地表达",
+      2
+     ],
+     [
+      "看法",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The scientist will assert her findings at the meeting.",
+    "zh": "科学家将在会议上陈述她的发现。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "会议",
+      8
+     ],
+     [
+      "陈述",
+      3
+     ],
+     [
+      "发现",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "During the debate, each student must assert one main point clearly and calmly.",
+    "zh": "辩论时，每个学生都必须清楚而冷静地陈述一个主要观点。",
+    "g": 3,
+    "cz": [
+     [
+      "辩论",
+      2
+     ],
+     [
+      "学生",
+      4
+     ],
+     [
+      "陈述",
+      6
+     ],
+     [
+      "观点",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assertive",
+  "zh": "自信坚定的",
+  "syllables": [
+   "as",
+   "ser",
+   "tive"
+  ],
+  "tones": [
+   5,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Be assertive when speaking.",
+    "zh": "说话时要自信坚定。",
+    "g": 1,
+    "cz": [
+     [
+      "说话",
+      3
+     ],
+     [
+      "自信坚定",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "An assertive student politely asks the teacher for help.",
+    "zh": "自信坚定的学生会礼貌地向老师求助。",
+    "g": 2,
+    "cz": [
+     [
+      "自信坚定的学生",
+      1
+     ],
+     [
+      "礼貌",
+      3
+     ],
+     [
+      "老师",
+      6
+     ],
+     [
+      "求助",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "My sister became more assertive after joining the school drama club last year.",
+    "zh": "去年参加学校话剧社后，我姐姐变得更自信坚定了。",
+    "g": 3,
+    "cz": [
+     [
+      "去年",
+      11
+     ],
+     [
+      "话剧社",
+      9
+     ],
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "自信坚定",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "asset",
+  "zh": "财富；资产",
+  "syllables": [
+   "as",
+   "set"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Kindness is a real asset.",
+    "zh": "善良是真正的财富。",
+    "g": 1,
+    "cz": [
+     [
+      "善良",
+      0
+     ],
+     [
+      "财富",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our coach says the new goalie is an asset.",
+    "zh": "教练说新守门员是个宝贵的人才。",
+    "g": 2,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "守门员",
+      5
+     ],
+     [
+      "宝贵的人才",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The library's friendly robot helper became a valuable asset for young readers.",
+    "zh": "图书馆友好的机器人助手成了小读者们的宝贵帮手。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "机器人助手",
+      3
+     ],
+     [
+      "小读者",
+      10
+     ],
+     [
+      "宝贵帮手",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

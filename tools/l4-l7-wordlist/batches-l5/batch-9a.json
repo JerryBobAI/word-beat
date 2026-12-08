@@ -1,0 +1,327 @@
+[
+ {
+  "word": "construct",
+  "zh": "建造",
+  "syllables": ["con", "struct"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "They construct small houses.", "zh": "他们建造小房子。", "g": 1, "cz": [["他们", 0], ["建造", 1], ["小房子", 3]]},
+   {"t": "Workers construct a new bridge every year.", "zh": "工人们每年建造一座新桥。", "g": 2, "cz": [["工人", 0], ["每年", 5], ["建造", 1], ["新桥", 4]]},
+   {"t": "The builders will construct a big library near our school next spring.", "zh": "明年春天，建筑工人将在我们学校附近建造一座大图书馆。", "g": 3, "cz": [["明年春天", 11], ["建筑工人", 1], ["附近", 7], ["建造", 3], ["大图书馆", 6]]}
+  ]
+ },
+ {
+  "word": "construction",
+  "zh": "建筑",
+  "syllables": ["con", "struc", "tion"],
+  "tones": [2, 3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The construction starts today.", "zh": "这项建筑今天开始。", "g": 1, "cz": [["建筑", 1], ["今天", 3], ["开始", 2]]},
+   {"t": "The construction of the new park takes two years.", "zh": "新公园的建筑要花两年时间。", "g": 2, "cz": [["新公园", 4], ["建筑", 1], ["要花", 6], ["两年", 7]]},
+   {"t": "Uncle Li got a new job at the construction site last week.", "zh": "李叔叔上周在建筑工地找到了一份新工作。", "g": 3, "cz": [["李叔叔", 1], ["上周", 11], ["建筑工地", 8], ["新工作", 4]]}
+  ]
+ },
+ {
+  "word": "consult",
+  "zh": "咨询",
+  "syllables": ["con", "sult"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Please consult a doctor.", "zh": "请咨询医生。", "g": 1, "cz": [["请", 0], ["咨询", 1], ["医生", 2]]},
+   {"t": "You should consult your teacher about the plan.", "zh": "你应该就这个计划咨询老师。", "g": 2, "cz": [["你", 0], ["应该", 1], ["计划", 7], ["咨询", 2], ["老师", 4]]},
+   {"t": "Before you buy an expensive phone, consult your parents first.", "zh": "买贵的手机之前，先咨询你的父母。", "g": 3, "cz": [["买贵的手机", 5], ["之前", 0], ["先咨询", 6], ["你的", 7], ["父母", 8]]}
+  ]
+ },
+ {
+  "word": "consultant",
+  "zh": "顾问",
+  "syllables": ["con", "sul", "tant"],
+  "tones": [2, 1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "She is a consultant.", "zh": "她是一名顾问。", "g": 1, "cz": [["她", 0], ["顾问", 3]]},
+   {"t": "The company hired a computer consultant yesterday afternoon.", "zh": "公司昨天下午聘请了一位电脑顾问。", "g": 2, "cz": [["公司", 0], ["昨天下午", 6], ["聘请", 2], ["电脑顾问", 5]]},
+   {"t": "Our school asked a safety consultant to check all the old classrooms.", "zh": "我们学校请了一位安全顾问检查所有旧教室。", "g": 3, "cz": [["我们学校", 1], ["请了", 2], ["安全顾问", 5], ["检查", 6], ["旧教室", 11]]}
+  ]
+ },
+ {
+  "word": "consume",
+  "zh": "消耗",
+  "syllables": ["con", "sume"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Cars consume a lot of petrol.", "zh": "汽车消耗很多汽油。", "g": 1, "cz": [["汽车", 0], ["消耗", 1], ["汽油", 5]]},
+   {"t": "The old fridge consumes too much electricity every day.", "zh": "这台旧冰箱每天消耗太多电。", "g": 2, "cz": [["旧冰箱", 2], ["每天", 7], ["消耗", 3], ["电", 6]]},
+   {"t": "Small lights consume less power than the big lamps in our home.", "zh": "小灯比家里的大灯消耗更少的电。", "g": 3, "cz": [["小灯", 1], ["比家里", 9], ["大灯", 8], ["消耗", 2], ["电", 4]]}
+  ]
+ },
+ {
+  "word": "contain",
+  "zh": "包含",
+  "syllables": ["con", "tain"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The box contains ten books.", "zh": "这个盒子包含十本书。", "g": 1, "cz": [["盒子", 1], ["包含", 2], ["十本书", 3]]},
+   {"t": "This juice contains a lot of sugar.", "zh": "这种果汁包含很多糖分。", "g": 2, "cz": [["果汁", 1], ["包含", 2], ["糖分", 6]]},
+   {"t": "Each small bottle of water contains about five hundred millilitres.", "zh": "每一小瓶水大约包含五百毫升。", "g": 3, "cz": [["每一小瓶水", 4], ["大约", 6], ["包含", 5], ["五百毫升", 9]]}
+  ]
+ },
+ {
+  "word": "contemporary",
+  "zh": "当代的",
+  "syllables": ["con", "tem", "po", "rar", "y"],
+  "tones": [2, 1, 3, 4, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I like contemporary art.", "zh": "我喜欢当代艺术。", "g": 1, "cz": [["我", 0], ["喜欢", 1], ["当代艺术", 2]]},
+   {"t": "The museum shows many contemporary paintings from China.", "zh": "博物馆展出许多中国当代绘画。", "g": 2, "cz": [["博物馆", 0], ["展出", 2], ["中国", 7], ["当代绘画", 4]]},
+   {"t": "My art teacher loves contemporary buildings more than old ones.", "zh": "我的美术老师喜欢当代建筑胜过老建筑。", "g": 3, "cz": [["我的美术老师", 2], ["喜欢", 3], ["当代建筑", 4]]}
+  ]
+ },
+ {
+  "word": "content",
+  "zh": "内容",
+  "syllables": ["con", "tent"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The content is very funny.", "zh": "这个内容非常有趣。", "g": 1, "cz": [["内容", 1], ["非常", 3], ["有趣", 4]]},
+   {"t": "This book has good content for young readers.", "zh": "这本书有适合年轻读者的好内容。", "g": 2, "cz": [["这本书", 0], ["年轻读者", 6], ["好内容", 4]]},
+   {"t": "The teacher said the content of my story was interesting and exciting.", "zh": "老师说我故事的内容有趣又精彩。", "g": 3, "cz": [["老师说", 1], ["内容", 4], ["有趣", 9], ["精彩", 11]]}
+  ]
+ },
+ {
+  "word": "continent",
+  "zh": "大洲",
+  "syllables": ["con", "ti", "nent"],
+  "tones": [2, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Asia is a big continent.", "zh": "亚洲是一个大洲。", "g": 1, "cz": [["亚洲", 0], ["大洲", 4]]},
+   {"t": "Africa is the second largest continent in the world.", "zh": "非洲是世界第二大洲。", "g": 2, "cz": [["非洲", 0], ["世界", 2], ["第二大洲", 5]]},
+   {"t": "People can travel from one continent to another by plane today.", "zh": "如今人们可以坐飞机从一个大洲去另一个大洲。", "g": 3, "cz": [["如今", 10], ["人们", 0], ["坐飞机", 9], ["大洲", 5]]}
+  ]
+ },
+ {
+  "word": "contradict",
+  "zh": "反驳",
+  "syllables": ["con", "tra", "dict"],
+  "tones": [2, 1, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Don't contradict your grandma.", "zh": "不要反驳你的奶奶。", "g": 1, "cz": [["不要", 0], ["反驳", 1], ["你的奶奶", 2]]},
+   {"t": "The two reports contradict each other about the numbers.", "zh": "这两份报告的数字互相矛盾。", "g": 2, "cz": [["两份报告", 2], ["数字", 8], ["互相矛盾", 3]]},
+   {"t": "If you contradict your teacher in class, you should do it politely.", "zh": "如果你在课堂上反驳老师，应该有礼貌。", "g": 3, "cz": [["如果你", 1], ["在课堂上", 6], ["反驳", 2], ["老师", 4], ["应该", 8], ["有礼貌", 11]]}
+  ]
+ },
+ {
+  "word": "contradictory",
+  "zh": "矛盾的",
+  "syllables": ["con", "tra", "dic", "to", "ry"],
+  "tones": [2, 1, 3, 1, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Their answers are contradictory.", "zh": "他们的答案是矛盾的。", "g": 1, "cz": [["他们的", 0], ["答案", 2], ["矛盾的", 3]]},
+   {"t": "The two witnesses gave contradictory stories about the accident.", "zh": "两位目击者对事故给出了矛盾的说法。", "g": 2, "cz": [["两位目击者", 2], ["事故", 8], ["矛盾的说法", 4]]},
+   {"t": "The police found contradictory clues, so the case was hard to solve.", "zh": "警方发现了相互矛盾的线索，所以案子很难破。", "g": 3, "cz": [["警方", 1], ["发现", 2], ["矛盾的线索", 3], ["案子", 7], ["很难", 9]]}
+  ]
+ },
+ {
+  "word": "contrary",
+  "zh": "相反",
+  "syllables": ["con", "trar", "y"],
+  "tones": [2, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "On the contrary, I agree.", "zh": "相反，我同意。", "g": 1, "cz": [["相反", 2], ["我", 3], ["同意", 4]]},
+   {"t": "Tom isn't slow; on the contrary, he runs fast.", "zh": "汤姆不慢，相反，他跑得很快。", "g": 2, "cz": [["汤姆", 0], ["相反", 5], ["跑得很快", 6]]},
+   {"t": "People think cats are cold, but on the contrary, my cat is very warm.", "zh": "人们觉得猫很高冷，但相反，我的猫非常热情。", "g": 3, "cz": [["人们", 0], ["觉得", 1], ["很高冷", 2], ["相反", 8], ["我的猫", 10], ["非常热情", 13]]}
+  ]
+ },
+ {
+  "word": "contribute",
+  "zh": "贡献",
+  "syllables": ["con", "tribute"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "We all contribute ideas.", "zh": "我们都贡献想法。", "g": 1, "cz": [["我们", 0], ["贡献", 2], ["想法", 3]]},
+   {"t": "Everyone can contribute something good to the class party.", "zh": "每个人都能为班级聚会贡献好点子。", "g": 2, "cz": [["每个人", 0], ["班级聚会", 7], ["贡献", 2], ["好点子", 3]]},
+   {"t": "Many volunteers contribute their free time to help old people in our city.", "zh": "许多志愿者贡献自己的空闲时间，帮助城里的老人。", "g": 3, "cz": [["许多志愿者", 1], ["贡献", 2], ["空闲时间", 5], ["帮助", 7], ["老人", 9]]}
+  ]
+ },
+ {
+  "word": "contribution",
+  "zh": "贡献",
+  "syllables": ["con", "tri", "bu", "tion"],
+  "tones": [2, 3, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Her contribution was very big.", "zh": "她的贡献非常大。", "g": 1, "cz": [["她的", 0], ["贡献", 1], ["非常大", 3]]},
+   {"t": "Grandpa made a great contribution to our village school.", "zh": "爷爷对我们的乡村学校做出了巨大贡献。", "g": 2, "cz": [["爷爷", 0], ["乡村学校", 7], ["巨大贡献", 4]]},
+   {"t": "Every small contribution helps the school buy more books for children.", "zh": "每一份小贡献都能帮助学校为孩子们买更多书。", "g": 3, "cz": [["每一份小贡献", 2], ["帮助", 3], ["学校", 5], ["买", 6], ["更多书", 8]]}
+  ]
+ },
+ {
+  "word": "controversial",
+  "zh": "有争议的",
+  "syllables": ["con", "tro", "ver", "sial"],
+  "tones": [2, 1, 4, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The topic is controversial.", "zh": "这个话题有争议。", "g": 1, "cz": [["话题", 1], ["有争议", 3]]},
+   {"t": "The new rule is controversial among the students.", "zh": "这条新规定在学生中有争议。", "g": 2, "cz": [["新规定", 1], ["学生", 7], ["有争议", 4]]},
+   {"t": "Building a new road through the park is a controversial plan in our town.", "zh": "穿过公园修新路是我们镇上有争议的计划。", "g": 3, "cz": [["穿过公园", 6], ["修新路", 2], ["我们镇", 12], ["有争议的计划", 9]]}
+  ]
+ },
+ {
+  "word": "convenience",
+  "zh": "便利",
+  "syllables": ["con", "ven", "ience"],
+  "tones": [2, 1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Mobile pay brings convenience.", "zh": "手机支付带来便利。", "g": 1, "cz": [["手机支付", 1], ["带来", 2], ["便利", 3]]},
+   {"t": "People love the convenience of shopping online at home.", "zh": "人们喜欢在家网购的便利。", "g": 2, "cz": [["人们", 0], ["喜欢", 1], ["在家网购的便利", 3]]},
+   {"t": "The new supermarket brings great convenience to families living near our school.", "zh": "新超市给我们学校附近的家庭带来极大便利。", "g": 3, "cz": [["新超市", 2], ["学校附近", 10], ["家庭", 7], ["带来", 3], ["极大便利", 5]]}
+  ]
+ },
+ {
+  "word": "convenient",
+  "zh": "方便的",
+  "syllables": ["con", "ven", "ient"],
+  "tones": [2, 1, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The bus is convenient.", "zh": "这路公交很方便。", "g": 1, "cz": [["公交", 1], ["很方便", 3]]},
+   {"t": "It is convenient to buy food near our home.", "zh": "在家附近买食物很方便。", "g": 2, "cz": [["在家附近", 7], ["买食物", 4], ["很方便", 2]]},
+   {"t": "The new library has long hours, so it is convenient for students after class.", "zh": "新图书馆开放时间长，学生课后去很方便。", "g": 3, "cz": [["新图书馆", 2], ["开放时间长", 4], ["学生", 11], ["课后", 12], ["很方便", 9]]}
+  ]
+ },
+ {
+  "word": "conventional",
+  "zh": "传统的",
+  "syllables": ["con", "ven", "tion", "al"],
+  "tones": [2, 1, 3, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I don't like conventional games.", "zh": "我不喜欢传统的游戏。", "g": 1, "cz": [["我不喜欢", 0], ["传统的", 3], ["游戏", 4]]},
+   {"t": "Grandma cooks conventional food for the New Year festival.", "zh": "奶奶为新年节日做传统食物。", "g": 2, "cz": [["奶奶", 0], ["新年", 6], ["传统食物", 2]]},
+   {"t": "His ideas were not conventional, but they changed how we learn music.", "zh": "他的想法不传统，但改变了我们学音乐的方式。", "g": 3, "cz": [["他的想法", 1], ["不传统", 4], ["改变了", 7], ["学音乐", 10]]}
+  ]
+ },
+ {
+  "word": "convey",
+  "zh": "传达",
+  "syllables": ["con", "vey"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Pictures can convey feelings.", "zh": "图画能传达感情。", "g": 1, "cz": [["图画", 0], ["传达", 2], ["感情", 3]]},
+   {"t": "A smile can convey joy without any words.", "zh": "微笑不用言语就能传达快乐。", "g": 2, "cz": [["微笑", 1], ["传达", 3], ["快乐", 4]]},
+   {"t": "The old song conveys a warm message about family love to listeners.", "zh": "这首老歌向听众传达家人之爱的温暖讯息。", "g": 3, "cz": [["老歌", 2], ["听众", 11], ["传达", 3], ["家人之爱", 8], ["温暖讯息", 5]]}
+  ]
+ },
+ {
+  "word": "convince",
+  "zh": "说服",
+  "syllables": ["con", "vince"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "I can't convince him.", "zh": "我说服不了他。", "g": 1, "cz": [["我", 0], ["说服不了", 2], ["他", 3]]},
+   {"t": "Try to convince your dad to come.", "zh": "试着说服你爸爸来。", "g": 2, "cz": [["试着", 0], ["说服", 2], ["你爸爸", 3], ["来", 4]]},
+   {"t": "The doctor convinced grandpa to do more exercise every single morning.", "zh": "医生说服爷爷每天早上都多锻炼。", "g": 3, "cz": [["医生", 1], ["说服", 2], ["爷爷", 3], ["每天早上", 10], ["锻炼", 7]]}
+  ]
+ },
+ {
+  "word": "cookie",
+  "zh": "饼干",
+  "syllables": ["cook", "ie"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I want a cookie.", "zh": "我想要一块饼干。", "g": 1, "cz": [["我", 0], ["想要", 1], ["饼干", 3]]},
+   {"t": "Mom baked a chocolate cookie for my snack.", "zh": "妈妈为我的点心烤了一块巧克力饼干。", "g": 2, "cz": [["妈妈", 0], ["为我的点心", 7], ["烤了", 1], ["巧克力饼干", 4]]},
+   {"t": "Grandma gives me a warm cookie and milk after homework.", "zh": "写完作业后，奶奶给我热饼干和牛奶。", "g": 3, "cz": [["写完作业后", 9], ["奶奶", 0], ["给我", 2], ["热饼干", 5], ["牛奶", 7]]}
+  ]
+ },
+ {
+  "word": "coral",
+  "zh": "珊瑚",
+  "syllables": ["cor", "al"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The coral is colorful.", "zh": "这珊瑚色彩缤纷。", "g": 1, "cz": [["珊瑚", 1], ["色彩缤纷", 3]]},
+   {"t": "Many small fish hide inside the coral reef.", "zh": "许多小鱼藏在珊瑚礁里。", "g": 2, "cz": [["许多小鱼", 2], ["藏在", 3], ["珊瑚礁", 6]]},
+   {"t": "The divers took photos of the bright coral near the warm island last summer.", "zh": "去年夏天，潜水员在温暖的海岛附近拍了亮珊瑚的照片。", "g": 3, "cz": [["去年夏天", 13], ["潜水员", 1], ["温暖的海岛", 11], ["拍了", 2], ["珊瑚", 7]]}
+  ]
+ },
+ {
+  "word": "cordless",
+  "zh": "无绳的",
+  "syllables": ["cord", "less"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Dad uses a cordless phone.", "zh": "爸爸用无绳电话。", "g": 1, "cz": [["爸爸", 0], ["用", 1], ["无绳电话", 3]]},
+   {"t": "She talks on a cordless phone in the garden.", "zh": "她在花园里用无绳电话聊天。", "g": 2, "cz": [["她", 0], ["在花园里", 8], ["无绳电话", 4]]},
+   {"t": "The cordless kettle lets us make tea anywhere in the bright kitchen.", "zh": "无绳电水壶让我们在明亮厨房的任何地方泡茶。", "g": 3, "cz": [["无绳电水壶", 1], ["让我们", 4], ["明亮厨房", 11], ["任何地方", 7], ["泡茶", 5]]}
+  ]
+ },
+ {
+  "word": "corn",
+  "zh": "玉米",
+  "syllables": ["corn"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We eat sweet corn.", "zh": "我们吃甜玉米。", "g": 1, "cz": [["我们", 0], ["吃", 1], ["甜玉米", 3]]},
+   {"t": "The farmer grows corn and beans every summer.", "zh": "农民每年夏天种玉米和豆子。", "g": 2, "cz": [["农民", 1], ["每年夏天", 7], ["种", 2], ["玉米", 3], ["豆子", 5]]},
+   {"t": "At the market, grandma bought fresh corn, tomatoes, and eggs for dinner.", "zh": "在市场上，奶奶为晚饭买了新鲜玉米、西红柿和鸡蛋。", "g": 3, "cz": [["在市场上", 2], ["奶奶", 3], ["晚饭", 11], ["新鲜玉米", 6], ["西红柿", 7], ["鸡蛋", 9]]}
+  ]
+ },
+ {
+  "word": "corporation",
+  "zh": "公司",
+  "syllables": ["cor", "po", "ra", "tion"],
+  "tones": [2, 1, 3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "He works for a corporation.", "zh": "他在一家公司工作。", "g": 1, "cz": [["他", 0], ["公司", 4], ["工作", 1]]},
+   {"t": "The big corporation opened a new office in Beijing.", "zh": "这家大公司在北京开了新办公室。", "g": 2, "cz": [["大公司", 2], ["北京", 8], ["新办公室", 6]]},
+   {"t": "My father says his corporation gives workers a holiday every autumn.", "zh": "爸爸说他的公司每年秋天给员工放假。", "g": 3, "cz": [["爸爸", 1], ["说", 2], ["他的公司", 4], ["每年秋天", 10], ["员工放假", 6]]}
+  ]
+ }
+]

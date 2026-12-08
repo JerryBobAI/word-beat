@@ -1,0 +1,1931 @@
+[
+ {
+  "word": "blood",
+  "zh": "血；血液",
+  "syllables": [
+   "blood"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Blood helps our body work.",
+    "zh": "血液帮助我们的身体运转。",
+    "g": 1,
+    "cz": [
+     [
+      "血液",
+      0
+     ],
+     [
+      "帮助",
+      1
+     ],
+     [
+      "身体",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The nurse took a drop of blood gently.",
+    "zh": "护士轻轻地取了一滴血。",
+    "g": 2,
+    "cz": [
+     [
+      "护士",
+      0
+     ],
+     [
+      "轻轻",
+      7
+     ],
+     [
+      "一滴血",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Doctors checked his blood before the big football game last Friday.",
+    "zh": "上周五比赛前，医生给他做了血液检查。",
+    "g": 3,
+    "cz": [
+     [
+      "上周五",
+      10
+     ],
+     [
+      "比赛",
+      8
+     ],
+     [
+      "医生",
+      0
+     ],
+     [
+      "血液",
+      3
+     ],
+     [
+      "检查",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "boring",
+  "zh": "无聊的",
+  "syllables": [
+   "bor",
+   "ing"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The film was boring.",
+    "zh": "这部电影很无聊。",
+    "g": 1,
+    "cz": [
+     [
+      "这部",
+      0
+     ],
+     [
+      "电影",
+      1
+     ],
+     [
+      "无聊",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Rainy days can be boring without any games.",
+    "zh": "没有游戏玩，下雨天会变得很无聊。",
+    "g": 2,
+    "cz": [
+     [
+      "游戏",
+      7
+     ],
+     [
+      "下雨天",
+      3
+     ],
+     [
+      "无聊",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He thought the long speech was boring, so he drew pictures quietly.",
+    "zh": "他觉得那个冗长的演讲很无聊，所以悄悄地画起了画。",
+    "g": 3,
+    "cz": [
+     [
+      "演讲",
+      4
+     ],
+     [
+      "无聊",
+      6
+     ],
+     [
+      "画",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "breath",
+  "zh": "呼吸",
+  "syllables": [
+   "breath"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Take a deep breath.",
+    "zh": "做一次深呼吸。",
+    "g": 1,
+    "cz": [
+     [
+      "做",
+      0
+     ],
+     [
+      "一次",
+      1
+     ],
+     [
+      "深呼吸",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The swimmer held her breath under the water.",
+    "zh": "游泳运动员在水下屏住了呼吸。",
+    "g": 2,
+    "cz": [
+     [
+      "游泳运动员",
+      1
+     ],
+     [
+      "水下",
+      5
+     ],
+     [
+      "呼吸",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After running so fast, he stopped to catch his breath under a tree.",
+    "zh": "跑得那么快之后，他停在树下喘口气。",
+    "g": 3,
+    "cz": [
+     [
+      "跑",
+      1
+     ],
+     [
+      "树",
+      12
+     ],
+     [
+      "喘口气",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cabbage",
+  "zh": "卷心菜",
+  "syllables": [
+   "cab",
+   "bage"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like cabbage soup.",
+    "zh": "我喜欢卷心菜汤。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "卷心菜",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa grows fresh cabbage in his garden.",
+    "zh": "爷爷在他的花园里种新鲜的卷心菜。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "种",
+      1
+     ],
+     [
+      "新鲜",
+      2
+     ],
+     [
+      "卷心菜",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The rabbit in the story found a big cabbage behind the farmer's house.",
+    "zh": "故事里的兔子在农夫的房子后面找到了一棵大卷心菜。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      4
+     ],
+     [
+      "兔子",
+      1
+     ],
+     [
+      "农夫",
+      11
+     ],
+     [
+      "卷心菜",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "camel",
+  "zh": "骆驼",
+  "syllables": [
+   "cam",
+   "el"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The camel lives in the desert.",
+    "zh": "骆驼生活在沙漠里。",
+    "g": 1,
+    "cz": [
+     [
+      "骆驼",
+      1
+     ],
+     [
+      "生活",
+      2
+     ],
+     [
+      "沙漠",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A camel can walk for days without water.",
+    "zh": "骆驼能好多天不喝水走路。",
+    "g": 2,
+    "cz": [
+     [
+      "骆驼",
+      1
+     ],
+     [
+      "水",
+      7
+     ],
+     [
+      "走路",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "During the trip, we rode a friendly camel across the hot sandy desert.",
+    "zh": "旅途中我们骑着一匹友好的骆驼穿过炎热的沙漠。",
+    "g": 3,
+    "cz": [
+     [
+      "旅途",
+      1
+     ],
+     [
+      "骑",
+      4
+     ],
+     [
+      "骆驼",
+      7
+     ],
+     [
+      "沙漠",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "camp",
+  "zh": "营地；野营",
+  "syllables": [
+   "camp"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our camp is near the lake.",
+    "zh": "我们的营地离湖很近。",
+    "g": 1,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "营地",
+      1
+     ],
+     [
+      "湖",
+      5
+     ],
+     [
+      "很近",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The children sang songs around the camp fire.",
+    "zh": "孩子们围着营火唱歌。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子",
+      1
+     ],
+     [
+      "营火",
+      6
+     ],
+     [
+      "唱歌",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "On the last night of summer camp, everyone shared stories under the stars.",
+    "zh": "在夏令营的最后一晚，大家在星空下分享故事。",
+    "g": 3,
+    "cz": [
+     [
+      "夏令营",
+      6
+     ],
+     [
+      "最后一晚",
+      3
+     ],
+     [
+      "星空",
+      12
+     ],
+     [
+      "故事",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "candle",
+  "zh": "蜡烛",
+  "syllables": [
+   "can",
+   "dle"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Light a candle, please.",
+    "zh": "请点一支蜡烛。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      3
+     ],
+     [
+      "点",
+      0
+     ],
+     [
+      "蜡烛",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The birthday cake had twelve colourful candles on it.",
+    "zh": "生日蛋糕上有十二支彩色蜡烛。",
+    "g": 2,
+    "cz": [
+     [
+      "生日",
+      1
+     ],
+     [
+      "蛋糕",
+      2
+     ],
+     [
+      "十二支",
+      4
+     ],
+     [
+      "蜡烛",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "When the lights went out, Mum found a candle so we could finish dinner.",
+    "zh": "灯灭的时候，妈妈找到一支蜡烛，让我们能吃完晚饭。",
+    "g": 3,
+    "cz": [
+     [
+      "灯",
+      2
+     ],
+     [
+      "妈妈",
+      5
+     ],
+     [
+      "蜡烛",
+      8
+     ],
+     [
+      "晚饭",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "capital",
+  "zh": "首都",
+  "syllables": [
+   "cap",
+   "i",
+   "tal"
+  ],
+  "tones": [
+   3,
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Beijing is our capital.",
+    "zh": "北京是我们的首都。",
+    "g": 1,
+    "cz": [
+     [
+      "北京",
+      0
+     ],
+     [
+      "我们的",
+      2
+     ],
+     [
+      "首都",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "They took the train to the capital last Monday.",
+    "zh": "上周一他们坐火车去了首都。",
+    "g": 2,
+    "cz": [
+     [
+      "上周一",
+      8
+     ],
+     [
+      "火车",
+      2
+     ],
+     [
+      "首都",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher showed us pictures of the famous buildings in the capital of France.",
+    "zh": "老师给我们看了法国首都著名建筑的照片。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "法国",
+      13
+     ],
+     [
+      "首都",
+      11
+     ],
+     [
+      "建筑",
+      8
+     ],
+     [
+      "照片",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "captain",
+  "zh": "队长；船长",
+  "syllables": [
+   "cap",
+   "tain"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our captain is very kind.",
+    "zh": "我们的队长很友善。",
+    "g": 1,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "队长",
+      1
+     ],
+     [
+      "友善",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The captain thanked the team after the big win.",
+    "zh": "队长在大胜之后感谢了全队。",
+    "g": 2,
+    "cz": [
+     [
+      "队长",
+      1
+     ],
+     [
+      "大胜",
+      8
+     ],
+     [
+      "感谢",
+      2
+     ],
+     [
+      "全队",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The ship captain told everyone to stay calm during the storm at sea.",
+    "zh": "船长告诉大家在海上风暴期间保持冷静。",
+    "g": 3,
+    "cz": [
+     [
+      "船长",
+      2
+     ],
+     [
+      "海上",
+      12
+     ],
+     [
+      "风暴",
+      10
+     ],
+     [
+      "冷静",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "careful",
+  "zh": "小心的",
+  "syllables": [
+   "care",
+   "ful"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Be careful on the stairs.",
+    "zh": "走楼梯时要小心。",
+    "g": 1,
+    "cz": [
+     [
+      "楼梯",
+      4
+     ],
+     [
+      "小心",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Please be careful when you cross the busy road.",
+    "zh": "过繁忙的马路时请小心。",
+    "g": 2,
+    "cz": [
+     [
+      "过繁忙的马路",
+      5
+     ],
+     [
+      "请",
+      0
+     ],
+     [
+      "小心",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My grandmother is always careful with her medicine, so she reads the label twice.",
+    "zh": "奶奶对她的药总是很小心，所以会把标签读两遍。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "药",
+      7
+     ],
+     [
+      "小心",
+      4
+     ],
+     [
+      "标签",
+      12
+     ],
+     [
+      "读两遍",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "careless",
+  "zh": "粗心的",
+  "syllables": [
+   "care",
+   "less"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Careless mistakes are easy to fix.",
+    "zh": "粗心的错误很容易改正。",
+    "g": 1,
+    "cz": [
+     [
+      "粗心的错误",
+      0
+     ],
+     [
+      "容易",
+      3
+     ],
+     [
+      "改正",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A careless player can lose the ball quickly.",
+    "zh": "粗心的球员会很快丢掉球。",
+    "g": 2,
+    "cz": [
+     [
+      "粗心的球员",
+      1
+     ],
+     [
+      "丢掉",
+      4
+     ],
+     [
+      "球",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Because he was careless with his homework, he had to redo it on Sunday.",
+    "zh": "因为他做作业很粗心，所以星期天不得不重做。",
+    "g": 3,
+    "cz": [
+     [
+      "作业",
+      6
+     ],
+     [
+      "粗心",
+      3
+     ],
+     [
+      "星期天",
+      13
+     ],
+     [
+      "重做",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "catch",
+  "zh": "接住；抓住",
+  "syllables": [
+   "catch"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Can you catch the ball?",
+    "zh": "你能接住球吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你能",
+      0
+     ],
+     [
+      "接住",
+      2
+     ],
+     [
+      "球",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The dog tried to catch the flying disc.",
+    "zh": "小狗想抓住飞盘。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "抓住",
+      4
+     ],
+     [
+      "飞盘",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "She raised her hands quickly to catch the apple before it touched the ground.",
+    "zh": "她迅速举起双手，想在苹果落地前接住它。",
+    "g": 3,
+    "cz": [
+     [
+      "迅速",
+      4
+     ],
+     [
+      "苹果",
+      8
+     ],
+     [
+      "接住",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cd",
+  "zh": "光盘",
+  "syllables": [
+   "cd"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This CD has ten songs.",
+    "zh": "这张光盘有十首歌。",
+    "g": 1,
+    "cz": [
+     [
+      "光盘",
+      1
+     ],
+     [
+      "十首",
+      3
+     ],
+     [
+      "歌",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad plays his old CDs on Sunday morning.",
+    "zh": "爸爸星期天早上播放他的旧光盘。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "星期天早上",
+      6
+     ],
+     [
+      "播放",
+      1
+     ],
+     [
+      "旧光盘",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She borrowed a music CD from the library and returned it the next week.",
+    "zh": "她从图书馆借了一张音乐光盘，第二周就归还了。",
+    "g": 3,
+    "cz": [
+     [
+      "图书馆",
+      7
+     ],
+     [
+      "音乐光盘",
+      4
+     ],
+     [
+      "第二周",
+      13
+     ],
+     [
+      "归还",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ceiling",
+  "zh": "天花板",
+  "syllables": [
+   "cei",
+   "ling"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The ceiling is white.",
+    "zh": "天花板是白色的。",
+    "g": 1,
+    "cz": [
+     [
+      "天花板",
+      0
+     ],
+     [
+      "是",
+      1
+     ],
+     [
+      "白色",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A big light hangs from our classroom ceiling.",
+    "zh": "一盏大吊灯挂在我们教室的天花板上。",
+    "g": 2,
+    "cz": [
+     [
+      "吊灯",
+      2
+     ],
+     [
+      "教室",
+      6
+     ],
+     [
+      "天花板",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "At night, we count the paper stars glued on my bedroom ceiling.",
+    "zh": "晚上，我们数贴在卧室天花板上的纸星星。",
+    "g": 3,
+    "cz": [
+     [
+      "晚上",
+      3
+     ],
+     [
+      "数",
+      2
+     ],
+     [
+      "天花板",
+      11
+     ],
+     [
+      "纸星星",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cent",
+  "zh": "分",
+  "syllables": [
+   "cent"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This pen costs one cent.",
+    "zh": "这支笔价值一分钱。",
+    "g": 1,
+    "cz": [
+     [
+      "这支",
+      0
+     ],
+     [
+      "笔",
+      1
+     ],
+     [
+      "一分钱",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Every cent in the box helps zoo animals.",
+    "zh": "盒子里的每一分钱都能帮助动物园的动物。",
+    "g": 2,
+    "cz": [
+     [
+      "每一分钱",
+      1
+     ],
+     [
+      "帮助",
+      5
+     ],
+     [
+      "动物",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandma paid the last two cents for the apples and smiled at the seller.",
+    "zh": "奶奶为买苹果付了最后的两分钱，对卖家笑了笑。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "苹果",
+      8
+     ],
+     [
+      "两分钱",
+      5
+     ],
+     [
+      "卖家",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "centre",
+  "zh": "中心",
+  "syllables": [
+   "cen",
+   "tre"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The shop is in the centre.",
+    "zh": "那家商店在市中心。",
+    "g": 1,
+    "cz": [
+     [
+      "那家",
+      0
+     ],
+     [
+      "商店",
+      1
+     ],
+     [
+      "市中心",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "There is a sports centre near our school.",
+    "zh": "我们学校附近有一个体育中心。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      7
+     ],
+     [
+      "附近",
+      5
+     ],
+     [
+      "体育中心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The new shopping centre in our city has a cinema and a big bookshop.",
+    "zh": "我们城市的新购物中心有一家电影院和一个大书店。",
+    "g": 3,
+    "cz": [
+     [
+      "城市",
+      6
+     ],
+     [
+      "购物中心",
+      3
+     ],
+     [
+      "电影院",
+      9
+     ],
+     [
+      "书店",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "century",
+  "zh": "世纪",
+  "syllables": [
+   "cen",
+   "tu",
+   "ry"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The bridge is a century old.",
+    "zh": "这座桥已经有一百年的历史了。",
+    "g": 1,
+    "cz": [
+     [
+      "这座桥",
+      1
+     ],
+     [
+      "一百年",
+      5
+     ],
+     [
+      "历史",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "People built this church in the last century.",
+    "zh": "人们在上个世纪建造了这座教堂。",
+    "g": 2,
+    "cz": [
+     [
+      "上个世纪",
+      7
+     ],
+     [
+      "建造",
+      1
+     ],
+     [
+      "教堂",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Computers changed daily life more than anything else in the last century.",
+    "zh": "在上个世纪，计算机对日常生活的影响比任何其他事物都大。",
+    "g": 3,
+    "cz": [
+     [
+      "上个世纪",
+      11
+     ],
+     [
+      "计算机",
+      0
+     ],
+     [
+      "日常生活",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "certain",
+  "zh": "确定的",
+  "syllables": [
+   "cer",
+   "tain"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Are you certain, Tom?",
+    "zh": "你确定吗，汤姆？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "确定",
+      2
+     ],
+     [
+      "汤姆",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She felt certain that her team would win.",
+    "zh": "她确信她的队会赢。",
+    "g": 2,
+    "cz": [
+     [
+      "确信",
+      2
+     ],
+     [
+      "队",
+      5
+     ],
+     [
+      "赢",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "There are certain flowers that only open their petals when the sun is bright.",
+    "zh": "有些花只有在阳光灿烂时才张开花瓣。",
+    "g": 3,
+    "cz": [
+     [
+      "有些花",
+      2
+     ],
+     [
+      "阳光",
+      11
+     ],
+     [
+      "张开",
+      6
+     ],
+     [
+      "花瓣",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "chairman",
+  "zh": "主席",
+  "syllables": [
+   "chair",
+   "man"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The chairman opened the meeting.",
+    "zh": "主席开始了会议。",
+    "g": 1,
+    "cz": [
+     [
+      "主席",
+      1
+     ],
+     [
+      "开始",
+      2
+     ],
+     [
+      "会议",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our club chose a new chairman last week.",
+    "zh": "我们俱乐部上周选出了新主席。",
+    "g": 2,
+    "cz": [
+     [
+      "俱乐部",
+      1
+     ],
+     [
+      "上周",
+      7
+     ],
+     [
+      "新主席",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The chairman thanked every member who helped clean the park on Saturday morning.",
+    "zh": "主席感谢了每位在星期六早上帮忙打扫公园的成员。",
+    "g": 3,
+    "cz": [
+     [
+      "主席",
+      1
+     ],
+     [
+      "星期六早上",
+      11
+     ],
+     [
+      "打扫公园",
+      9
+     ],
+     [
+      "成员",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "chalk",
+  "zh": "粉笔",
+  "syllables": [
+   "chalk"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Teachers write with chalk.",
+    "zh": "老师们用粉笔写字。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "粉笔",
+      2
+     ],
+     [
+      "写字",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She drew a happy sun with white chalk.",
+    "zh": "她用白粉笔画了一个快乐的太阳。",
+    "g": 2,
+    "cz": [
+     [
+      "白粉笔",
+      7
+     ],
+     [
+      "画",
+      1
+     ],
+     [
+      "太阳",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The students cleaned every piece of chalk before the art lesson began.",
+    "zh": "在美术课开始前，学生们把每支粉笔都擦干净了。",
+    "g": 3,
+    "cz": [
+     [
+      "美术课",
+      9
+     ],
+     [
+      "学生",
+      1
+     ],
+     [
+      "粉笔",
+      6
+     ],
+     [
+      "擦干净",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "chant",
+  "zh": "咏唱；口号",
+  "syllables": [
+   "chant"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Fans chant for their team.",
+    "zh": "球迷们为自己的球队呼喊口号。",
+    "g": 1,
+    "cz": [
+     [
+      "球迷",
+      0
+     ],
+     [
+      "球队",
+      4
+     ],
+     [
+      "呼喊口号",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The children learned a cheerful chant in music class.",
+    "zh": "孩子们在音乐课上学会了一支欢快的歌谣。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子",
+      1
+     ],
+     [
+      "音乐课",
+      7
+     ],
+     [
+      "歌谣",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "During the sports day, each class created its own chant to cheer the runners.",
+    "zh": "运动会期间，每个班都创作了自己的口号为跑步选手加油。",
+    "g": 3,
+    "cz": [
+     [
+      "运动会",
+      2
+     ],
+     [
+      "每个班",
+      5
+     ],
+     [
+      "口号",
+      9
+     ],
+     [
+      "加油",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cheer",
+  "zh": "欢呼；加油",
+  "syllables": [
+   "cheer"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We cheer for our team.",
+    "zh": "我们为自己的队伍欢呼。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "队伍",
+      4
+     ],
+     [
+      "欢呼",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Friends cheer loudly when the runner crosses the line.",
+    "zh": "朋友们在选手冲过终点线时大声欢呼。",
+    "g": 2,
+    "cz": [
+     [
+      "朋友们",
+      0
+     ],
+     [
+      "终点线",
+      8
+     ],
+     [
+      "欢呼",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Even when the game was hard, our fans cheered until the final whistle.",
+    "zh": "即使比赛很艰难，我们的球迷也一直欢呼到终场哨响。",
+    "g": 3,
+    "cz": [
+     [
+      "比赛",
+      3
+     ],
+     [
+      "艰难",
+      4
+     ],
+     [
+      "球迷",
+      7
+     ],
+     [
+      "欢呼",
+      8
+     ],
+     [
+      "终场哨",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "cheese",
+  "zh": "奶酪",
+  "syllables": [
+   "cheese"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The mouse loves cheese.",
+    "zh": "老鼠爱吃奶酪。",
+    "g": 1,
+    "cz": [
+     [
+      "老鼠",
+      1
+     ],
+     [
+      "爱吃",
+      2
+     ],
+     [
+      "奶酪",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mum put some cheese on the warm pizza.",
+    "zh": "妈妈在热比萨上放了一些奶酪。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "比萨",
+      7
+     ],
+     [
+      "奶酪",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "At the picnic, we shared bread and cheese under a big tree.",
+    "zh": "野餐时，我们在一棵大树下分享面包和奶酪。",
+    "g": 3,
+    "cz": [
+     [
+      "野餐",
+      2
+     ],
+     [
+      "大树",
+      11
+     ],
+     [
+      "面包",
+      5
+     ],
+     [
+      "奶酪",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "chemistry",
+  "zh": "化学",
+  "syllables": [
+   "che",
+   "mis",
+   "try"
+  ],
+  "tones": [
+   3,
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Chemistry is my favourite subject.",
+    "zh": "化学是我最喜欢的科目。",
+    "g": 1,
+    "cz": [
+     [
+      "化学",
+      0
+     ],
+     [
+      "最喜欢的",
+      3
+     ],
+     [
+      "科目",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In chemistry class, we watched water turn into ice.",
+    "zh": "在化学课上，我们观察了水变成冰的过程。",
+    "g": 2,
+    "cz": [
+     [
+      "化学课",
+      1
+     ],
+     [
+      "观察",
+      4
+     ],
+     [
+      "水",
+      5
+     ],
+     [
+      "冰",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "My sister chose chemistry because she wants to make new medicine for sick people.",
+    "zh": "我姐姐选了化学，因为她想为生病的人制造新药。",
+    "g": 3,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "化学",
+      3
+     ],
+     [
+      "生病的人",
+      12
+     ],
+     [
+      "药",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "chess",
+  "zh": "国际象棋",
+  "syllables": [
+   "chess"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandpa teaches me chess.",
+    "zh": "爷爷教我下国际象棋。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "教我下",
+      2
+     ],
+     [
+      "国际象棋",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Playing chess helps children think more carefully.",
+    "zh": "下国际象棋帮助孩子更认真地思考。",
+    "g": 2,
+    "cz": [
+     [
+      "下国际象棋",
+      1
+     ],
+     [
+      "孩子",
+      3
+     ],
+     [
+      "思考",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After dinner, Dad and I play chess before I go to bed.",
+    "zh": "晚饭后，爸爸和我会在睡觉前下一盘国际象棋。",
+    "g": 3,
+    "cz": [
+     [
+      "晚饭后",
+      1
+     ],
+     [
+      "爸爸",
+      2
+     ],
+     [
+      "睡觉前",
+      11
+     ],
+     [
+      "国际象棋",
+      6
+     ]
+    ]
+   }
+  ]
+ }
+]

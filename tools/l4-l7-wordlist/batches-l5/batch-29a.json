@@ -1,0 +1,127 @@
+[
+ {"word": "skilled", "zh": "熟练的", "syllables": ["skilled"], "tones": [3], "lv": 5, "pos": "adj", "sents": [
+  {"t": "My mother is a skilled cook.", "zh": "我妈妈是熟练的厨师。", "g": 1, "cz": [["我妈妈", 0], ["是", 1], ["熟练的", 3], ["厨师", 4]]},
+  {"t": "The skilled driver stopped the bus safely.", "zh": "熟练的司机安全地停下了公交车。", "g": 2, "cz": [["熟练的", 1], ["司机", 2], ["安全地", 4], ["停下了", 5], ["公交车", 6]]},
+  {"t": "After years of practice, my sister became a skilled piano player last year.", "zh": "经过多年练习，我姐姐去年成了熟练的钢琴演奏者。", "g": 3, "cz": [["经过多年练习", 0], ["我姐姐", 4], ["去年", 11], ["成了", 6], ["熟练的", 8], ["钢琴演奏者", 9]]}
+ ]},
+ {"word": "skillful", "zh": "灵巧的", "syllables": ["skill", "ful"], "tones": [2, 3], "lv": 5, "pos": "adj", "sents": [
+  {"t": "The skillful boy can mend kites.", "zh": "灵巧的男孩会修风筝。", "g": 1, "cz": [["灵巧的", 1], ["男孩", 2], ["会修", 3], ["风筝", 4]]},
+  {"t": "A skillful girl made this paper boat herself.", "zh": "一个灵巧的女孩自己做了这只纸船。", "g": 2, "cz": [["一个", 0], ["灵巧的", 1], ["女孩", 2], ["自己", 7], ["做了", 3], ["纸船", 6]]},
+  {"t": "My grandfather is very skillful and can fix almost everything at home.", "zh": "我爷爷非常灵巧，家里几乎什么都会修。", "g": 3, "cz": [["我爷爷", 1], ["非常", 3], ["灵巧", 4], ["家里", 10], ["什么都会修", 7]]}
+ ]},
+ {"word": "skillfully", "zh": "熟练地", "syllables": ["skill", "ful", "ly"], "tones": [2, 3, 1], "lv": 5, "pos": "adv", "sents": [
+  {"t": "She skillfully paints little birds.", "zh": "她熟练地画小鸟。", "g": 1, "cz": [["她", 0], ["熟练地", 1], ["画", 2], ["小鸟", 3]]},
+  {"t": "The waiter skillfully carried six plates at once.", "zh": "服务员熟练地一次端起六个盘子。", "g": 2, "cz": [["服务员", 1], ["熟练地", 2], ["一次", 6], ["端起", 3], ["六个盘子", 5]]},
+  {"t": "The girl skillfully moved the ball past three players and scored a goal.", "zh": "那个女孩熟练地带球过了三名队员，进了一球。", "g": 3, "cz": [["那个女孩", 1], ["熟练地", 2], ["带球", 5], ["过了", 6], ["三名队员", 8], ["进了", 10], ["一球", 12]]}
+ ]},
+ {"word": "skipping", "zh": "跳绳", "syllables": ["skip", "ping"], "tones": [1, 2], "lv": 5, "pos": "v", "sents": [
+  {"t": "The girls love skipping rope.", "zh": "女孩们喜欢跳绳。", "g": 1, "cz": [["女孩们", 1], ["喜欢", 2], ["跳绳", 3]]},
+  {"t": "Look, the little kids are skipping in the park.", "zh": "看，小孩们正在公园里跳绳。", "g": 2, "cz": [["看", 0], ["小孩们", 3], ["正在", 4], ["公园里", 7], ["跳绳", 5]]},
+  {"t": "Every morning my grandmother goes to the square and enjoys skipping with her friends.", "zh": "每天早晨我奶奶去广场，和朋友们一起跳绳。", "g": 3, "cz": [["每天早晨", 1], ["我奶奶", 2], ["去", 4], ["广场", 7], ["朋友们", 12], ["跳绳", 10]]}
+ ]},
+ {"word": "skyscraper", "zh": "摩天大楼", "syllables": ["sky", "scra", "per"], "tones": [1, 3, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "We saw a tall skyscraper.", "zh": "我们看见一座高高的摩天大楼。", "g": 1, "cz": [["我们", 0], ["看见", 1], ["一座", 3], ["摩天大楼", 4]]},
+  {"t": "The new skyscraper has eighty floors.", "zh": "这座新摩天大楼有八十层。", "g": 2, "cz": [["这座", 0], ["新", 1], ["摩天大楼", 2], ["有", 3], ["八十层", 4]]},
+  {"t": "From the top of the skyscraper, the cars below look like tiny ants.", "zh": "从摩天大楼顶上往下看，下面的汽车像小小的蚂蚁。", "g": 3, "cz": [["从", 0], ["摩天大楼", 5], ["顶上", 2], ["往下看", 9], ["下面的", 8], ["汽车", 7], ["像", 10], ["小小的蚂蚁", 11]]}
+ ]},
+ {"word": "slave", "zh": "奴隶", "syllables": ["slave"], "tones": [4], "lv": 5, "pos": "n", "sents": [
+  {"t": "Long ago, many people were slaves.", "zh": "很久以前，许多人都是奴隶。", "g": 1, "cz": [["很久以前", 1], ["许多人", 3], ["都是", 4], ["奴隶", 5]]},
+  {"t": "The story tells about a slave who ran away.", "zh": "这个故事讲的是一个逃跑的奴隶。", "g": 2, "cz": [["这个故事", 1], ["讲的是", 2], ["一个", 4], ["逃跑的", 7], ["奴隶", 5]]},
+  {"t": "In history class we learned that slaves in old times had very hard lives.", "zh": "历史课上我们学到，古时候的奴隶过着非常艰苦的生活。", "g": 3, "cz": [["历史课", 1], ["我们", 3], ["学到", 4], ["古时候的", 8], ["奴隶", 6], ["过着", 10], ["非常艰苦的生活", 11]]}
+ ]},
+ {"word": "slavery", "zh": "奴隶制", "syllables": ["sla", "very"], "tones": [4, 2], "lv": 5, "pos": "n", "sents": [
+  {"t": "This book tells about slavery.", "zh": "这本书讲奴隶制。", "g": 1, "cz": [["这本书", 1], ["讲", 2], ["奴隶制", 4]]},
+  {"t": "President Lincoln helped to end slavery long ago.", "zh": "林肯总统很久以前帮助终结了奴隶制。", "g": 2, "cz": [["林肯", 0], ["总统", 1], ["很久以前", 6], ["帮助", 2], ["终结了", 4], ["奴隶制", 5]]},
+  {"t": "We read a story about how people fought against slavery many years ago.", "zh": "我们读了一个关于人们很多年前如何反抗奴隶制的故事。", "g": 3, "cz": [["我们", 0], ["读了", 1], ["一个", 2], ["关于", 4], ["人们", 6], ["很多年前", 10], ["反抗", 8], ["奴隶制", 9], ["的故事", 3]]}
+ ]},
+ {"word": "sleeve", "zh": "袖子", "syllables": ["sleeve"], "tones": [3], "lv": 5, "pos": "n", "sents": [
+  {"t": "My sleeve is all wet.", "zh": "我的袖子全湿了。", "g": 1, "cz": [["我的", 1], ["袖子", 1], ["全湿了", 4]]},
+  {"t": "There is a hole in your sleeve.", "zh": "你的袖子上有个洞。", "g": 2, "cz": [["你的", 5], ["袖子", 6], ["上有个洞", 3]]},
+  {"t": "He rolled up his sleeves to help his mother wash the dishes.", "zh": "他挽起袖子帮妈妈洗碗。", "g": 3, "cz": [["他", 0], ["挽起", 1], ["袖子", 4], ["帮", 6], ["妈妈", 8], ["洗碗", 9]]}
+ ]},
+ {"word": "slice", "zh": "一片", "syllables": ["slice"], "tones": [4], "lv": 5, "pos": "n", "sents": [
+  {"t": "May I have a slice?", "zh": "我可以吃一片吗？", "g": 1, "cz": [["我", 0], ["可以吃", 1], ["一片", 4]]},
+  {"t": "Mom cut a slice of cake for me.", "zh": "妈妈给我切了一块蛋糕。", "g": 2, "cz": [["妈妈", 1], ["给", 6], ["我", 7], ["切了", 1], ["一块蛋糕", 3]]},
+  {"t": "Grandma sliced the big watermelon and gave everyone a sweet red slice.", "zh": "奶奶把大西瓜切开，给每人一片甜红的瓜。", "g": 3, "cz": [["奶奶", 1], ["把大西瓜", 4], ["切开", 2], ["给", 6], ["每人", 7], ["一片", 9], ["甜红的瓜", 11]]}
+ ]},
+ {"word": "slide", "zh": "滑梯", "syllables": ["slide"], "tones": [4], "lv": 5, "pos": "n", "sents": [
+  {"t": "Let's go down the slide.", "zh": "我们去玩滑梯吧。", "g": 1, "cz": [["我们", 0], ["去玩", 1], ["滑梯", 4]]},
+  {"t": "The boy slides down the hill very fast.", "zh": "男孩飞快地从山上滑下来。", "g": 2, "cz": [["男孩", 1], ["飞快地", 6], ["从山上", 4], ["滑下来", 2]]},
+  {"t": "Be careful when you slide on the wet floor, or you may fall down.", "zh": "在湿地板上滑行时要小心，不然你可能会摔倒。", "g": 3, "cz": [["在湿地板上", 5], ["滑行", 4], ["时", 2], ["要小心", 1], ["不然", 9], ["可能会", 11], ["摔倒", 12]]}
+ ]},
+ {"word": "slip", "zh": "滑倒", "syllables": ["slip"], "tones": [2], "lv": 5, "pos": "v", "sents": [
+  {"t": "Don't slip on the ice.", "zh": "别在冰上滑倒。", "g": 1, "cz": [["别", 0], ["在冰上", 3], ["滑倒", 1]]},
+  {"t": "I slipped on the wet floor yesterday.", "zh": "昨天我在湿地板上滑倒了。", "g": 2, "cz": [["昨天", 6], ["我", 0], ["在湿地板上", 4], ["滑倒了", 1]]},
+  {"t": "Someone might slip on the oil and get hurt in the busy kitchen.", "zh": "在忙碌的厨房里，有人可能踩到油滑倒受伤。", "g": 3, "cz": [["在忙碌的厨房里", 12], ["有人", 0], ["可能", 1], ["踩到油", 5], ["滑倒", 2], ["受伤", 7]]}
+ ]},
+ {"word": "smelly", "zh": "臭的", "syllables": ["smell", "y"], "tones": [1, 4], "lv": 5, "pos": "adj", "sents": [
+  {"t": "What smelly socks these are!", "zh": "这些袜子真臭！", "g": 1, "cz": [["这些", 3], ["袜子", 2], ["真臭", 1]]},
+  {"t": "Please wash the smelly clothes today.", "zh": "今天请把这些臭衣服洗了。", "g": 2, "cz": [["今天", 5], ["请", 0], ["把这些", 2], ["臭衣服", 3], ["洗了", 1]]},
+  {"t": "After the football game, Tom's shoes were so smelly that everyone laughed.", "zh": "足球比赛后，汤姆的鞋太臭了，大家都笑了。", "g": 3, "cz": [["足球比赛后", 3], ["汤姆的鞋", 4], ["太", 7], ["臭了", 8], ["大家都笑了", 10]]}
+ ]},
+ {"word": "smog", "zh": "雾霾", "syllables": ["smog"], "tones": [1], "lv": 5, "pos": "n", "sents": [
+  {"t": "The smog is very thick today.", "zh": "今天雾霾很浓。", "g": 1, "cz": [["今天", 5], ["雾霾", 1], ["很浓", 3]]},
+  {"t": "We stayed inside because of the heavy smog.", "zh": "因为雾霾很重，我们待在室内。", "g": 2, "cz": [["因为", 6], ["雾霾", 7], ["很重", 3], ["我们", 0], ["待在室内", 2]]},
+  {"t": "When the smog covers the city, we cannot see the blue sky clearly.", "zh": "当雾霾笼罩城市时，我们看不清蓝蓝的天空。", "g": 3, "cz": [["当", 0], ["雾霾", 2], ["笼罩", 3], ["城市时", 5], ["我们", 6], ["看不清", 8], ["蓝蓝的天空", 10]]}
+ ]},
+ {"word": "smoker", "zh": "吸烟者", "syllables": ["smo", "ker"], "tones": [3, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "My uncle is not a smoker.", "zh": "我叔叔不是吸烟者。", "g": 1, "cz": [["我叔叔", 1], ["不是", 2], ["吸烟者", 5]]},
+  {"t": "Smokers must smoke in special areas only.", "zh": "吸烟者只能在特定区域吸烟。", "g": 2, "cz": [["吸烟者", 0], ["只能在", 1], ["特定区域", 4], ["吸烟", 2]]},
+  {"t": "The doctor told the old smoker that smoking hurts the heart and lungs.", "zh": "医生告诉那位老烟民，吸烟伤心脏和肺。", "g": 3, "cz": [["医生", 1], ["告诉", 2], ["那位", 3], ["老烟民", 5], ["吸烟", 7], ["伤", 8], ["心脏", 10], ["和", 11], ["肺", 12]]}
+ ]},
+ {"word": "smoking", "zh": "吸烟", "syllables": ["smo", "king"], "tones": [3, 1], "lv": 5, "pos": "n", "sents": [
+  {"t": "No smoking here, please.", "zh": "这里请勿吸烟。", "g": 1, "cz": [["这里", 2], ["请勿", 0], ["吸烟", 1]]},
+  {"t": "Dad gave up smoking last year.", "zh": "爸爸去年戒烟了。", "g": 2, "cz": [["爸爸", 0], ["去年", 4], ["戒烟", 3], ["了", 5]]},
+  {"t": "My grandfather stopped smoking many years ago and now he is much healthier.", "zh": "我爷爷很多年前戒了烟，现在他健康多了。", "g": 3, "cz": [["我爷爷", 1], ["很多年前", 4], ["戒了", 2], ["烟", 3], ["现在", 8], ["他", 9], ["健康多了", 11]]}
+ ]},
+ {"word": "snack", "zh": "零食", "syllables": ["snack"], "tones": [1], "lv": 5, "pos": "n", "sents": [
+  {"t": "I want a yummy snack.", "zh": "我想要好吃的零食。", "g": 1, "cz": [["我", 0], ["想要", 1], ["好吃的", 3], ["零食", 4]]},
+  {"t": "She eats a snack after school every day.", "zh": "她每天放学后吃一份零食。", "g": 2, "cz": [["她", 1], ["每天放学后", 4], ["吃一份", 1], ["零食", 3]]},
+  {"t": "Grandma always keeps some tasty snacks in a small box for us.", "zh": "奶奶总是在小盒子里给我们留一些好吃的零食。", "g": 3, "cz": [["奶奶", 1], ["总是", 2], ["在小盒子里", 6], ["给我们", 10], ["留一些", 3], ["好吃的", 4], ["零食", 5]]}
+ ]},
+ {"word": "snatch", "zh": "夺走", "syllables": ["snatch"], "tones": [1], "lv": 5, "pos": "v", "sents": [
+  {"t": "The cat will snatch the fish.", "zh": "猫会抢走那条鱼。", "g": 1, "cz": [["猫", 1], ["会", 2], ["抢走", 3], ["那条鱼", 4]]},
+  {"t": "A big bird snatched my sandwich and flew away.", "zh": "一只大鸟抢走我的三明治飞走了。", "g": 2, "cz": [["一只", 0], ["大鸟", 2], ["抢走", 3], ["我的三明治", 4], ["飞走了", 7]]},
+  {"t": "The monkey snatched the banana from the boy and quickly climbed up the tree.", "zh": "猴子从小男孩手里夺走香蕉，飞快地爬上了树。", "g": 3, "cz": [["猴子", 1], ["从", 5], ["小男孩", 7], ["手里", 7], ["夺走", 2], ["香蕉", 4], ["飞快地", 9], ["爬上了", 10], ["树", 13]]}
+ ]},
+ {"word": "sneaker", "zh": "运动鞋", "syllables": ["sneak", "er"], "tones": [3, 2], "lv": 5, "pos": "n", "sents": [
+  {"t": "These blue sneakers are new.", "zh": "这双蓝色运动鞋是新的。", "g": 1, "cz": [["这双", 0], ["蓝色", 1], ["运动鞋", 2], ["是新的", 3]]},
+  {"t": "I put on my sneakers and ran to school.", "zh": "我穿上运动鞋跑去学校。", "g": 2, "cz": [["我", 0], ["穿上", 1], ["运动鞋", 4], ["跑去", 6], ["学校", 8]]},
+  {"t": "Mom bought me a pair of white sneakers for the sports meeting next week.", "zh": "妈妈为下周的运动会给我买了一双白色运动鞋。", "g": 3, "cz": [["妈妈", 1], ["为下周的", 8], ["运动会", 10], ["给我", 2], ["买了一双白色", 3], ["运动鞋", 7]]}
+ ]},
+ {"word": "sneeze", "zh": "打喷嚏", "syllables": ["sneeze"], "tones": [4], "lv": 5, "pos": "v", "sents": [
+  {"t": "Dust makes me sneeze.", "zh": "灰尘让我打喷嚏。", "g": 1, "cz": [["灰尘", 1], ["让我", 2], ["打喷嚏", 3]]},
+  {"t": "He sneezed three times in a row.", "zh": "他一连打了三个喷嚏。", "g": 2, "cz": [["他", 0], ["一连", 6], ["打了", 1], ["三个", 2], ["喷嚏", 4]]},
+  {"t": "Flowers make my cousin sneeze, so she stays away from the garden in spring.", "zh": "花会让表妹打喷嚏，所以春天她远离花园。", "g": 3, "cz": [["花", 1], ["会让", 2], ["表妹", 3], ["打喷嚏", 4], ["所以", 5], ["春天", 12], ["她", 6], ["远离", 7], ["花园", 11]]}
+ ]},
+ {"word": "sniff", "zh": "闻", "syllables": ["sniff"], "tones": [2], "lv": 5, "pos": "v", "sents": [
+  {"t": "Dogs sniff everything outside.", "zh": "狗在外面到处闻。", "g": 1, "cz": [["狗", 0], ["在外面", 3], ["到处闻", 1]]},
+  {"t": "The dog sniffed the bag and found the apple.", "zh": "狗闻了闻包，找到了苹果。", "g": 2, "cz": [["狗", 0], ["闻了闻", 2], ["包", 4], ["找到了", 6], ["苹果", 8]]},
+  {"t": "The rabbit sniffed the food for a long time before it began to eat.", "zh": "兔子把食物闻了好久才开始吃。", "g": 3, "cz": [["兔子", 1], ["把食物", 4], ["闻了", 2], ["好久", 7], ["才开始吃", 11]]}
+ ]},
+ {"word": "snowball", "zh": "雪球", "syllables": ["snow", "ball"], "tones": [1, 2], "lv": 5, "pos": "n", "sents": [
+  {"t": "Let's throw a snowball!", "zh": "我们来扔雪球吧！", "g": 1, "cz": [["我们", 0], ["来扔", 1], ["雪球", 3]]},
+  {"t": "The kids made a big snowball together.", "zh": "孩子们一起做了个大雪球。", "g": 2, "cz": [["孩子们", 1], ["一起", 6], ["做了个", 2], ["大", 4], ["雪球", 5]]},
+  {"t": "After the heavy snow, all my friends went outside and played snowball fights happily.", "zh": "大雪过后，我所有的朋友都出门开心地打了雪仗。", "g": 3, "cz": [["大雪过后", 3], ["我", 5], ["所有的朋友", 6], ["都出门", 7], ["开心地", 13], ["打了", 10], ["雪仗", 11]]}
+ ]},
+ {"word": "sob", "zh": "抽泣", "syllables": ["sob"], "tones": [1], "lv": 5, "pos": "v", "sents": [
+  {"t": "Why is the baby sobbing?", "zh": "宝宝为什么在抽泣？", "g": 1, "cz": [["宝宝", 2], ["为什么", 0], ["在抽泣", 4]]},
+  {"t": "She sobbed quietly after losing her toy.", "zh": "丢了玩具后，她小声抽泣。", "g": 2, "cz": [["丢了玩具后", 3], ["她", 0], ["小声", 2], ["抽泣", 1]]},
+  {"t": "The little girl sobbed until her mother came and gave her a warm hug.", "zh": "小女孩一直抽泣，直到妈妈走来给她一个温暖的拥抱。", "g": 3, "cz": [["小女孩", 2], ["一直抽泣", 3], ["直到", 4], ["妈妈", 6], ["走来", 7], ["给她", 9], ["一个温暖的拥抱", 11]]}
+ ]},
+ {"word": "socialism", "zh": "社会主义", "syllables": ["so", "cial", "ism"], "tones": [4, 1, 3], "lv": 5, "pos": "n", "sents": [
+  {"t": "We learned about socialism today.", "zh": "今天我们学了社会主义。", "g": 1, "cz": [["今天", 4], ["我们", 0], ["学了", 1], ["社会主义", 3]]},
+  {"t": "Socialism is an idea about sharing things fairly.", "zh": "社会主义是一种公平分享的想法。", "g": 2, "cz": [["社会主义", 0], ["是一种", 1], ["公平分享", 5], ["的想法", 3]]},
+  {"t": "Our teacher said socialism tries to help everyone live a better life together.", "zh": "老师说，社会主义努力让大家一起过上更好的生活。", "g": 3, "cz": [["老师", 1], ["说", 2], ["社会主义", 3], ["努力", 4], ["让大家", 6], ["一起过上更好的生活", 7]]}
+ ]},
+ {"word": "socialist", "zh": "社会主义者", "syllables": ["so", "cial", "ist"], "tones": [4, 1, 3], "lv": 5, "pos": "n", "sents": [
+  {"t": "He is a young socialist.", "zh": "他是一位年轻的社会主义者。", "g": 1, "cz": [["他", 1], ["是一位", 2], ["年轻的", 3], ["社会主义者", 4]]},
+  {"t": "The old socialist gave us a talk last week.", "zh": "上周那位老社会主义者给我们做了讲座。", "g": 2, "cz": [["上周", 7], ["那位", 1], ["老", 2], ["社会主义者", 3], ["给我们", 4], ["做了讲座", 3]]},
+  {"t": "The kind socialist in the story helped poor workers find jobs with fair pay.", "zh": "故事里那位善良的社会主义者帮助穷苦工人找到报酬公平的工作。", "g": 3, "cz": [["故事里", 5], ["那位", 1], ["善良的", 2], ["社会主义者", 3], ["帮助", 6], ["穷苦工人", 8], ["找到", 9], ["报酬公平的工作", 10]]}
+ ]},
+ {"word": "socket", "zh": "插座", "syllables": ["sock", "et"], "tones": [3, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "The plug goes in the socket.", "zh": "插头插进插座里。", "g": 1, "cz": [["插头", 1], ["插进", 2], ["插座里", 5]]},
+  {"t": "Be careful! Never touch the socket with wet hands.", "zh": "小心！别用湿手碰插座。", "g": 2, "cz": [["小心", 1], ["别用湿手", 6], ["碰", 3], ["插座", 5]]},
+  {"t": "Dad fixed the broken socket in the living room before we watched the film.", "zh": "在我们看电影之前，爸爸修好了客厅里坏掉的插座。", "g": 3, "cz": [["在我们看电影之前", 9], ["爸爸", 0], ["修好了", 1], ["客厅里", 5], ["坏掉的", 3], ["插座", 4]]}
+ ]}
+]

@@ -1,0 +1,2091 @@
+[
+ {
+  "word": "greengrocer",
+  "zh": "蔬果商贩",
+  "syllables": [
+   "green",
+   "gro",
+   "cer"
+  ],
+  "tones": [
+   2,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We buy apples at the greengrocer's.",
+    "zh": "我们在蔬果店买苹果。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "蔬果店",
+      5
+     ],
+     [
+      "苹果",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The greengrocer sells fresh fruit every morning.",
+    "zh": "蔬果商贩每天早上卖新鲜水果。",
+    "g": 2,
+    "cz": [
+     [
+      "蔬果商贩",
+      1
+     ],
+     [
+      "每天早上",
+      5
+     ],
+     [
+      "卖",
+      2
+     ],
+     [
+      "新鲜水果",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My uncle is a greengrocer and he sells sweet oranges near our school.",
+    "zh": "我叔叔是蔬果商贩，他在我们学校附近卖甜橙子。",
+    "g": 3,
+    "cz": [
+     [
+      "我叔叔",
+      1
+     ],
+     [
+      "蔬果商贩",
+      4
+     ],
+     [
+      "卖",
+      7
+     ],
+     [
+      "甜橙子",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "greet",
+  "zh": "问候",
+  "syllables": [
+   "greet"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "She greets me with a smile.",
+    "zh": "她微笑着问候我。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "微笑着",
+      5
+     ],
+     [
+      "问候",
+      1
+     ],
+     [
+      "我",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "My friends greet me at the school gate.",
+    "zh": "朋友们在校门口问候我。",
+    "g": 2,
+    "cz": [
+     [
+      "朋友们",
+      1
+     ],
+     [
+      "校门口",
+      7
+     ],
+     [
+      "问候",
+      2
+     ],
+     [
+      "我",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The students stand up and greet their teacher when she walks into the classroom.",
+    "zh": "老师走进教室时，学生们起立向老师问候。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      7
+     ],
+     [
+      "学生们",
+      1
+     ],
+     [
+      "起立",
+      2
+     ],
+     [
+      "问候",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "grill",
+  "zh": "烧烤",
+  "syllables": [
+   "grill"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Dad grills meat in the yard.",
+    "zh": "爸爸在院子里烤肉。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "院子",
+      5
+     ],
+     [
+      "烤肉",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "We grill corn and fish by the river.",
+    "zh": "我们在河边烤玉米和鱼。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "河边",
+      7
+     ],
+     [
+      "烤",
+      1
+     ],
+     [
+      "玉米",
+      2
+     ],
+     [
+      "鱼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa taught me how to grill chicken wings when we camped in the mountains.",
+    "zh": "在山里露营时，爷爷教我怎样烤鸡翅。",
+    "g": 3,
+    "cz": [
+     [
+      "露营",
+      10
+     ],
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "教",
+      1
+     ],
+     [
+      "我",
+      2
+     ],
+     [
+      "烤",
+      5
+     ],
+     [
+      "鸡翅",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "grocer",
+  "zh": "食品杂货商",
+  "syllables": [
+   "gro",
+   "cer"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The grocer sells rice and eggs.",
+    "zh": "杂货商卖大米和鸡蛋。",
+    "g": 1,
+    "cz": [
+     [
+      "杂货商",
+      1
+     ],
+     [
+      "卖",
+      2
+     ],
+     [
+      "大米",
+      3
+     ],
+     [
+      "鸡蛋",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mom buys tea from the grocer near our home.",
+    "zh": "妈妈在我们家附近的杂货商那里买茶叶。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "杂货商",
+      5
+     ],
+     [
+      "买",
+      1
+     ],
+     [
+      "茶叶",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The old grocer knows every family in our street and always gives children candy.",
+    "zh": "老杂货商认识街上的每户人家，总给孩子们糖果。",
+    "g": 3,
+    "cz": [
+     [
+      "老杂货商",
+      2
+     ],
+     [
+      "认识",
+      3
+     ],
+     [
+      "街上",
+      8
+     ],
+     [
+      "总给",
+      10
+     ],
+     [
+      "孩子们",
+      12
+     ],
+     [
+      "糖果",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "growth",
+  "zh": "生长",
+  "syllables": [
+   "growth"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Water helps the growth of plants.",
+    "zh": "水帮助植物生长。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "帮助",
+      1
+     ],
+     [
+      "植物",
+      5
+     ],
+     [
+      "生长",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Sunshine is good for the growth of flowers.",
+    "zh": "阳光有利于花的生长。",
+    "g": 2,
+    "cz": [
+     [
+      "阳光",
+      0
+     ],
+     [
+      "有利于",
+      2
+     ],
+     [
+      "花",
+      7
+     ],
+     [
+      "生长",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The little tree shows strong growth after we water it every morning this month.",
+    "zh": "这个月我们每天早上浇水后，小树生长得很快。",
+    "g": 3,
+    "cz": [
+     [
+      "这个月",
+      13
+     ],
+     [
+      "我们",
+      7
+     ],
+     [
+      "每天早上",
+      10
+     ],
+     [
+      "浇水",
+      8
+     ],
+     [
+      "小树",
+      2
+     ],
+     [
+      "生长",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gruel",
+  "zh": "稀粥",
+  "syllables": [
+   "gruel"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The sick boy eats gruel.",
+    "zh": "生病的男孩喝稀粥。",
+    "g": 1,
+    "cz": [
+     [
+      "生病的",
+      1
+     ],
+     [
+      "男孩",
+      2
+     ],
+     [
+      "喝",
+      3
+     ],
+     [
+      "稀粥",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma makes warm gruel when I am ill.",
+    "zh": "我生病时奶奶煮热稀粥。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      5
+     ],
+     [
+      "生病",
+      7
+     ],
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "煮",
+      1
+     ],
+     [
+      "热稀粥",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In the old story, the poor girl had only thin gruel for dinner.",
+    "zh": "在老故事里，可怜的女孩晚饭只有稀粥。",
+    "g": 3,
+    "cz": [
+     [
+      "老故事",
+      3
+     ],
+     [
+      "女孩",
+      6
+     ],
+     [
+      "晚饭",
+      12
+     ],
+     [
+      "只有",
+      8
+     ],
+     [
+      "稀粥",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "guarantee",
+  "zh": "保证",
+  "syllables": [
+   "guar",
+   "an",
+   "tee"
+  ],
+  "tones": [
+   2,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I guarantee this cake is sweet.",
+    "zh": "我保证这蛋糕是甜的。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "保证",
+      1
+     ],
+     [
+      "蛋糕",
+      3
+     ],
+     [
+      "甜",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The shop guarantees to fix my bike today.",
+    "zh": "商店保证今天修好我的自行车。",
+    "g": 2,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "保证",
+      2
+     ],
+     [
+      "今天",
+      7
+     ],
+     [
+      "修好",
+      4
+     ],
+     [
+      "自行车",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The company guarantees that the little robot toy will work well for three years.",
+    "zh": "公司保证这个小机器人玩具能用三年。",
+    "g": 3,
+    "cz": [
+     [
+      "公司",
+      1
+     ],
+     [
+      "保证",
+      2
+     ],
+     [
+      "机器人玩具",
+      6
+     ],
+     [
+      "三年",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "guidance",
+  "zh": "指导",
+  "syllables": [
+   "guid",
+   "ance"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I need your guidance in math.",
+    "zh": "我需要你的数学指导。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "需要",
+      1
+     ],
+     [
+      "数学",
+      5
+     ],
+     [
+      "指导",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "With the teacher's guidance, I finished the hard puzzle.",
+    "zh": "在老师的指导下，我完成了难题。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      2
+     ],
+     [
+      "指导",
+      3
+     ],
+     [
+      "完成",
+      5
+     ],
+     [
+      "难题",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Under grandpa's guidance, my little sister learned to ride a bike in one week.",
+    "zh": "在爷爷的指导下，妹妹一周就学会了骑自行车。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      1
+     ],
+     [
+      "指导",
+      2
+     ],
+     [
+      "妹妹",
+      5
+     ],
+     [
+      "一周",
+      13
+     ],
+     [
+      "骑自行车",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "guide",
+  "zh": "导游",
+  "syllables": [
+   "guide"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our guide knows the city.",
+    "zh": "我们的导游熟悉这个城市。",
+    "g": 1,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "导游",
+      1
+     ],
+     [
+      "城市",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The guide showed us many old temples today.",
+    "zh": "导游今天带我们看了许多古庙。",
+    "g": 2,
+    "cz": [
+     [
+      "导游",
+      1
+     ],
+     [
+      "今天",
+      7
+     ],
+     [
+      "古庙",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "A kind guide helped the lost children find their way back to the hotel.",
+    "zh": "一位好心的导游帮走失的孩子们找到了回旅馆的路。",
+    "g": 3,
+    "cz": [
+     [
+      "导游",
+      2
+     ],
+     [
+      "帮",
+      3
+     ],
+     [
+      "走失的",
+      5
+     ],
+     [
+      "孩子们",
+      6
+     ],
+     [
+      "旅馆",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gymnastics",
+  "zh": "体操",
+  "syllables": [
+   "gym",
+   "nas",
+   "tics"
+  ],
+  "tones": [
+   2,
+   5,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My sister does gymnastics after school.",
+    "zh": "我妹妹放学后练体操。",
+    "g": 1,
+    "cz": [
+     [
+      "妹妹",
+      1
+     ],
+     [
+      "放学后",
+      4
+     ],
+     [
+      "练",
+      2
+     ],
+     [
+      "体操",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Gymnastics makes her body strong and quick.",
+    "zh": "体操使她的身体又强壮又灵活。",
+    "g": 2,
+    "cz": [
+     [
+      "体操",
+      0
+     ],
+     [
+      "身体",
+      3
+     ],
+     [
+      "强壮",
+      4
+     ],
+     [
+      "灵活",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The girls won first place in the gymnastics competition at their school last Friday.",
+    "zh": "上周五女孩们在学校体操比赛中得了第一名。",
+    "g": 3,
+    "cz": [
+     [
+      "女孩们",
+      1
+     ],
+     [
+      "学校",
+      11
+     ],
+     [
+      "体操",
+      7
+     ],
+     [
+      "比赛",
+      8
+     ],
+     [
+      "第一名",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ha",
+  "zh": "哈（笑声）",
+  "syllables": [
+   "ha"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "int",
+  "sents": [
+   {
+    "t": "Ha! That monkey wears a hat.",
+    "zh": "哈！那只猴子戴着帽子。",
+    "g": 1,
+    "cz": [
+     [
+      "哈",
+      0
+     ],
+     [
+      "猴子",
+      2
+     ],
+     [
+      "帽子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Ha! The little dog can jump over the box.",
+    "zh": "哈！小狗能跳过箱子。",
+    "g": 2,
+    "cz": [
+     [
+      "哈",
+      0
+     ],
+     [
+      "小狗",
+      3
+     ],
+     [
+      "跳过",
+      5
+     ],
+     [
+      "箱子",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Ha! Look at my cat sleeping in the tiny box like a fat ball.",
+    "zh": "哈！看我家的猫睡在小箱子里，像个胖球。",
+    "g": 3,
+    "cz": [
+     [
+      "哈",
+      0
+     ],
+     [
+      "猫",
+      4
+     ],
+     [
+      "睡",
+      5
+     ],
+     [
+      "箱子",
+      9
+     ],
+     [
+      "胖球",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "haircut",
+  "zh": "理发",
+  "syllables": [
+   "hair",
+   "cut"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My haircut looks very short.",
+    "zh": "我的发型很短。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "发型",
+      1
+     ],
+     [
+      "短",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad gets a haircut at the shop every month.",
+    "zh": "爸爸每月在店里理发。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "每月",
+      7
+     ],
+     [
+      "理发",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom took my little brother to get a haircut before the family photo.",
+    "zh": "拍全家福前，妈妈带弟弟去理发。",
+    "g": 3,
+    "cz": [
+     [
+      "拍全家福",
+      12
+     ],
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "弟弟",
+      4
+     ],
+     [
+      "理发",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hammer",
+  "zh": "锤子",
+  "syllables": [
+   "ham",
+   "mer"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad uses a big hammer.",
+    "zh": "爸爸用大锤子干活。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "锤子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The worker hits nails with a heavy hammer.",
+    "zh": "工人用重锤子敲钉子。",
+    "g": 2,
+    "cz": [
+     [
+      "工人",
+      1
+     ],
+     [
+      "锤子",
+      7
+     ],
+     [
+      "敲",
+      2
+     ],
+     [
+      "钉子",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa keeps his old hammer in the red toolbox under the work table downstairs.",
+    "zh": "爷爷把旧锤子放在楼下工作台下面的红色工具箱里。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "锤子",
+      4
+     ],
+     [
+      "工作台",
+      12
+     ],
+     [
+      "工具箱",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "handful",
+  "zh": "一把，少数",
+  "syllables": [
+   "hand",
+   "ful"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She ate a handful of nuts.",
+    "zh": "她吃了一把坚果。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "吃了",
+      1
+     ],
+     [
+      "一把",
+      3
+     ],
+     [
+      "坚果",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The boy grabbed a handful of snow outside.",
+    "zh": "男孩在外面抓了一把雪。",
+    "g": 2,
+    "cz": [
+     [
+      "男孩",
+      1
+     ],
+     [
+      "抓了",
+      2
+     ],
+     [
+      "一把",
+      4
+     ],
+     [
+      "雪",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Only a handful of students finished the long race, but everyone cheered for them.",
+    "zh": "只有少数学生跑完了长跑，但大家都为他们欢呼。",
+    "g": 3,
+    "cz": [
+     [
+      "只有",
+      0
+     ],
+     [
+      "少数",
+      2
+     ],
+     [
+      "学生",
+      4
+     ],
+     [
+      "长跑",
+      8
+     ],
+     [
+      "欢呼",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "handkerchief",
+  "zh": "手帕",
+  "syllables": [
+   "hand",
+   "ker",
+   "chief"
+  ],
+  "tones": [
+   2,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She wipes tears with a handkerchief.",
+    "zh": "她用手帕擦眼泪。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "手帕",
+      5
+     ],
+     [
+      "擦",
+      1
+     ],
+     [
+      "眼泪",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandma keeps a white handkerchief in her bag.",
+    "zh": "奶奶包里放着一块白手帕。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "白手帕",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The magician pulled a red handkerchief out of the empty hat and everyone clapped.",
+    "zh": "魔术师从空帽子里抽出红手帕，大家都鼓掌。",
+    "g": 3,
+    "cz": [
+     [
+      "魔术师",
+      1
+     ],
+     [
+      "红手帕",
+      5
+     ],
+     [
+      "鼓掌",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "handtruck",
+  "zh": "手推车",
+  "syllables": [
+   "hand",
+   "truck"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He pushes the handtruck slowly.",
+    "zh": "他慢慢推着手推车。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "推着",
+      1
+     ],
+     [
+      "手推车",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Dad loads heavy bags onto the handtruck quickly.",
+    "zh": "爸爸快速把重袋子装上手推车。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "重袋子",
+      3
+     ],
+     [
+      "手推车",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The delivery man pulled his handtruck up the stairs because the elevator was broken.",
+    "zh": "因为电梯坏了，送货员拉着手推车上楼梯。",
+    "g": 3,
+    "cz": [
+     [
+      "电梯",
+      11
+     ],
+     [
+      "送货员",
+      2
+     ],
+     [
+      "手推车",
+      5
+     ],
+     [
+      "楼梯",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "handy",
+  "zh": "好用的",
+  "syllables": [
+   "hand",
+   "y"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This small tool is very handy.",
+    "zh": "这个小工具很好用。",
+    "g": 1,
+    "cz": [
+     [
+      "工具",
+      2
+     ],
+     [
+      "好用",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A flashlight is handy when the lights go out.",
+    "zh": "灯灭了手电筒很好用。",
+    "g": 2,
+    "cz": [
+     [
+      "灯灭",
+      6
+     ],
+     [
+      "手电筒",
+      1
+     ],
+     [
+      "好用",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa is handy with tools, so he repaired our broken chair in ten minutes.",
+    "zh": "爷爷手巧会用工具，十分钟就修好了坏椅子。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "手巧",
+      2
+     ],
+     [
+      "工具",
+      4
+     ],
+     [
+      "修好",
+      7
+     ],
+     [
+      "椅子",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "happily",
+  "zh": "快乐地",
+  "syllables": [
+   "hap",
+   "pi",
+   "ly"
+  ],
+  "tones": [
+   2,
+   5,
+   5
+  ],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The birds sing happily in trees.",
+    "zh": "鸟儿在树上快乐地唱歌。",
+    "g": 1,
+    "cz": [
+     [
+      "鸟儿",
+      1
+     ],
+     [
+      "快乐地",
+      3
+     ],
+     [
+      "唱歌",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The children played happily in the park all afternoon.",
+    "zh": "孩子们整个下午在公园玩得很快乐。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "整个下午",
+      8
+     ],
+     [
+      "公园",
+      6
+     ],
+     [
+      "快乐",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "After the dinner, the family sat happily around the fire and told funny stories.",
+    "zh": "晚饭后，一家人快乐地围着火讲有趣的故事。",
+    "g": 3,
+    "cz": [
+     [
+      "晚饭后",
+      2
+     ],
+     [
+      "一家人",
+      4
+     ],
+     [
+      "快乐地",
+      6
+     ],
+     [
+      "火",
+      9
+     ],
+     [
+      "故事",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "happiness",
+  "zh": "幸福",
+  "syllables": [
+   "hap",
+   "pi",
+   "ness"
+  ],
+  "tones": [
+   2,
+   5,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A warm home brings happiness.",
+    "zh": "温暖的家带来幸福。",
+    "g": 1,
+    "cz": [
+     [
+      "温暖",
+      1
+     ],
+     [
+      "家",
+      2
+     ],
+     [
+      "带来",
+      3
+     ],
+     [
+      "幸福",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma finds happiness in her garden every spring.",
+    "zh": "每年春天奶奶在花园里找到幸福。",
+    "g": 2,
+    "cz": [
+     [
+      "春天",
+      7
+     ],
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "花园",
+      5
+     ],
+     [
+      "幸福",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Real happiness comes from helping others, not from buying expensive toys or games.",
+    "zh": "真正的幸福来自帮助别人，而不是买贵的玩具或游戏。",
+    "g": 3,
+    "cz": [
+     [
+      "幸福",
+      1
+     ],
+     [
+      "帮助",
+      4
+     ],
+     [
+      "别人",
+      5
+     ],
+     [
+      "玩具",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "harbour",
+  "zh": "港口",
+  "syllables": [
+   "har",
+   "bour"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Big ships sleep in the harbour.",
+    "zh": "大船停在港口里。",
+    "g": 1,
+    "cz": [
+     [
+      "大船",
+      1
+     ],
+     [
+      "停在",
+      2
+     ],
+     [
+      "港口",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We watched the fishing boats leave the harbour.",
+    "zh": "我们看渔船离开港口。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "渔船",
+      4
+     ],
+     [
+      "离开",
+      5
+     ],
+     [
+      "港口",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The little harbour was full of boats when we visited the town in May.",
+    "zh": "五月我们游览那座城时，小港口停满了船。",
+    "g": 3,
+    "cz": [
+     [
+      "五月",
+      13
+     ],
+     [
+      "港口",
+      2
+     ],
+     [
+      "船",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hardship",
+  "zh": "困苦",
+  "syllables": [
+   "hard",
+   "ship"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The family lived through great hardship.",
+    "zh": "这家人经历了极大的困苦。",
+    "g": 1,
+    "cz": [
+     [
+      "这家人",
+      1
+     ],
+     [
+      "经历了",
+      2
+     ],
+     [
+      "困苦",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa faced hardship when he was a young boy.",
+    "zh": "爷爷小时候经历了困苦。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "小时候",
+      8
+     ],
+     [
+      "困苦",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "After the storm, people worked together with courage and hope despite many hardships.",
+    "zh": "风暴过后，人们鼓起勇气，满怀希望地面对许多艰难。",
+    "g": 3,
+    "cz": [
+     [
+      "风暴过后",
+      2
+     ],
+     [
+      "人们",
+      3
+     ],
+     [
+      "勇气",
+      7
+     ],
+     [
+      "希望",
+      9
+     ],
+     [
+      "艰难",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "hardworking",
+  "zh": "勤劳的",
+  "syllables": [
+   "hard",
+   "work",
+   "ing"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Bees are small but hardworking.",
+    "zh": "蜜蜂虽小却勤劳。",
+    "g": 1,
+    "cz": [
+     [
+      "蜜蜂",
+      0
+     ],
+     [
+      "勤劳",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My hardworking mother cooks and works every day.",
+    "zh": "我勤劳的妈妈每天做饭又上班。",
+    "g": 2,
+    "cz": [
+     [
+      "勤劳的",
+      1
+     ],
+     [
+      "妈妈",
+      2
+     ],
+     [
+      "每天",
+      6
+     ],
+     [
+      "做饭",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The hardworking farmer gets up before the sun and works in fields until dark.",
+    "zh": "勤劳的农夫天不亮就起床，在地里干活到天黑。",
+    "g": 3,
+    "cz": [
+     [
+      "勤劳的",
+      1
+     ],
+     [
+      "农夫",
+      2
+     ],
+     [
+      "起床",
+      3
+     ],
+     [
+      "干活",
+      9
+     ],
+     [
+      "天黑",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "harm",
+  "zh": "伤害",
+  "syllables": [
+   "harm"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Smoking harms your body badly.",
+    "zh": "吸烟严重伤害身体。",
+    "g": 1,
+    "cz": [
+     [
+      "吸烟",
+      0
+     ],
+     [
+      "伤害",
+      1
+     ],
+     [
+      "身体",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Too much candy does harm to your teeth.",
+    "zh": "太多糖果对你的牙齿有害。",
+    "g": 2,
+    "cz": [
+     [
+      "糖果",
+      2
+     ],
+     [
+      "牙齿",
+      7
+     ],
+     [
+      "害",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Doctors say staying up late at night can harm your eyes and mind.",
+    "zh": "医生说每晚熬夜太晚会伤害眼睛和大脑。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "熬夜",
+      4
+     ],
+     [
+      "伤害",
+      8
+     ],
+     [
+      "眼睛",
+      10
+     ],
+     [
+      "大脑",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "harmful",
+  "zh": "有害的",
+  "syllables": [
+   "harm",
+   "ful"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Dirty water is harmful to fish.",
+    "zh": "脏水对鱼有害。",
+    "g": 1,
+    "cz": [
+     [
+      "脏水",
+      1
+     ],
+     [
+      "鱼",
+      5
+     ],
+     [
+      "有害",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Some cleaning sprays are harmful to small pets.",
+    "zh": "有些清洁喷剂对小宠物有害。",
+    "g": 2,
+    "cz": [
+     [
+      "清洁喷剂",
+      2
+     ],
+     [
+      "小宠物",
+      7
+     ],
+     [
+      "有害",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher told us that smoke is harmful to people and animals nearby.",
+    "zh": "老师告诉我们，烟对附近的人和动物有害。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "告诉",
+      2
+     ],
+     [
+      "烟",
+      5
+     ],
+     [
+      "动物",
+      11
+     ],
+     [
+      "有害",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "harmless",
+  "zh": "无害的",
+  "syllables": [
+   "harm",
+   "less"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This little snake is harmless.",
+    "zh": "这条小蛇是无害的。",
+    "g": 1,
+    "cz": [
+     [
+      "小蛇",
+      2
+     ],
+     [
+      "无害",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Don't worry; the big dog is quite harmless.",
+    "zh": "别担心，这只大狗完全无害。",
+    "g": 2,
+    "cz": [
+     [
+      "担心",
+      1
+     ],
+     [
+      "大狗",
+      4
+     ],
+     [
+      "无害",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa showed us that most garden spiders are harmless and even catch flies.",
+    "zh": "爷爷告诉我们，园子里的蜘蛛大多无害，还会帮我们捉苍蝇。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "园子",
+      5
+     ],
+     [
+      "蜘蛛",
+      6
+     ],
+     [
+      "无害",
+      8
+     ],
+     [
+      "苍蝇",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,127 @@
+[
+ {"word": "abbreviation", "zh": "缩写", "syllables": ["ab", "bre", "vi", "a", "tion"], "tones": [3, 4, 2, 3, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "This abbreviation means United Nations.", "zh": "这个缩写的意思是联合国。", "g": 1, "cz": [["这个", 0], ["缩写", 1], ["意思是", 2], ["联合国", 4]]},
+  {"t": "Please write the abbreviation for the United States here.", "zh": "请在这里写上美国的缩写。", "g": 2, "cz": [["请在这里写上", 0], ["美国的", 6], ["缩写", 3]]},
+  {"t": "Our teacher told us that DNA is a common abbreviation used in science books.", "zh": "老师告诉我们，DNA 是科学书里常用的一个缩写。", "g": 3, "cz": [["老师告诉我们", 0], ["是科学书里常用的一个", 6], ["缩写", 9]]}
+ ]},
+ {"word": "abide", "zh": "遵守", "syllables": ["a", "bide"], "tones": [2, 5], "lv": 7, "pos": "v", "sents": [
+  {"t": "Everyone must abide by the rules.", "zh": "每个人都必须遵守规则。", "g": 1, "cz": [["每个人都必须", 0], ["遵守", 2], ["规则", 4]]},
+  {"t": "We should abide by the school rules every day.", "zh": "我们应该每天遵守学校规则。", "g": 2, "cz": [["我们应该", 0], ["每天", 4], ["遵守", 2], ["学校规则", 5]]},
+  {"t": "Our family must abide by the same rules so our home stays happy.", "zh": "我们全家必须遵守同样的规则，这样家里才快乐。", "g": 3, "cz": [["我们全家", 0], ["必须", 2], ["遵守", 3], ["同样的规则", 5], ["家里才快乐", 9]]}
+ ]},
+ {"word": "absorption", "zh": "吸收", "syllables": ["ab", "sor", "p", "tion"], "tones": [3, 4, 2, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "Roots help with water absorption.", "zh": "根帮助吸收水分。", "g": 1, "cz": [["根", 0], ["帮助", 1], ["吸收", 4], ["水分", 3]]},
+  {"t": "The sponge shows quick absorption of the spilled milk.", "zh": "海绵能快速吸收洒出的牛奶。", "g": 2, "cz": [["海绵", 0], ["快速", 3], ["吸收", 4], ["洒出的牛奶", 7]]},
+  {"t": "Our teacher said slow absorption of water keeps plant roots strong.", "zh": "老师说水的缓慢吸收能让植物根保持强壮。", "g": 3, "cz": [["老师说", 0], ["水的", 5], ["缓慢", 3], ["吸收", 4], ["能让植物根保持强壮", 7]]}
+ ]},
+ {"word": "abundance", "zh": "丰富", "syllables": ["a", "bun", "dance"], "tones": [2, 4, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "There is an abundance of food.", "zh": "食物非常充足。", "g": 1, "cz": [["食物", 0], ["非常充足", 3]]},
+  {"t": "The orchard gives us an abundance of sweet apples.", "zh": "果园给我们提供大量甜苹果。", "g": 2, "cz": [["果园", 0], ["给我们提供", 2], ["大量", 5], ["甜苹果", 7]]},
+  {"t": "Grandma grows many vegetables so we enjoy an abundance of fresh food all summer.", "zh": "奶奶种了许多蔬菜，所以我们整个夏天都有充足的新鲜食物。", "g": 3, "cz": [["奶奶", 0], ["种了许多蔬菜", 2], ["所以", 7], ["整个夏天", 12], ["充足的", 8], ["新鲜食物", 10]]}
+ ]},
+ {"word": "accessary", "zh": "配件", "syllables": ["ac", "ces", "sa", "ry"], "tones": [3, 4, 3, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "This cable is an accessary.", "zh": "这根线是一个配件。", "g": 1, "cz": [["这根线", 0], ["是一个", 2], ["配件", 4]]},
+  {"t": "Each new phone comes with an accessary for charging.", "zh": "每部新手机都带一个充电配件。", "g": 2, "cz": [["每部新手机", 0], ["都带", 3], ["一个", 5], ["充电配件", 6]]},
+  {"t": "My brother keeps every bike accessary in one small red box under his bed.", "zh": "我哥哥把每个自行车配件都放在床下的一个小红盒里。", "g": 3, "cz": [["我哥哥", 0], ["把每个自行车配件", 5], ["都放在", 6], ["床下的", 11], ["一个小红盒里", 7]]}
+ ]},
+ {"word": "accomplishment", "zh": "成就", "syllables": ["ac", "com", "plish", "ment"], "tones": [3, 2, 4, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "Cleaning the park was our accomplishment.", "zh": "打扫公园是我们的成就。", "g": 1, "cz": [["打扫公园", 0], ["是", 2], ["我们的", 3], ["成就", 5]]},
+  {"t": "Winning the spelling contest felt like a real accomplishment.", "zh": "赢得拼写比赛感觉像真正的成就。", "g": 2, "cz": [["赢得拼写比赛", 0], ["感觉像", 4], ["真正的", 6], ["成就", 8]]},
+  {"t": "After weeks of practice, riding her bike alone was my sister's proudest accomplishment.", "zh": "练习几周后，独自骑车是妹妹最自豪的成就。", "g": 3, "cz": [["练习几周后", 3], ["独自骑车", 4], ["是", 8], ["妹妹", 9], ["最自豪的", 11], ["成就", 12]]}
+ ]},
+ {"word": "acquaint", "zh": "使熟悉", "syllables": ["ac", "quaint"], "tones": [3, 5], "lv": 7, "pos": "v", "sents": [
+  {"t": "Please acquaint me with the rules.", "zh": "请让我熟悉这些规则。", "g": 1, "cz": [["请让我", 0], ["熟悉", 1], ["这些规则", 3]]},
+  {"t": "Our guide will acquaint us with the zoo map.", "zh": "导游会带我们熟悉动物园地图。", "g": 2, "cz": [["导游", 1], ["会带我们", 2], ["熟悉", 3], ["动物园地图", 7]]},
+  {"t": "The student spent the morning reading every poster to acquaint herself with the school.", "zh": "这名学生花了一上午看海报来熟悉学校。", "g": 3, "cz": [["这名学生", 0], ["花了", 2], ["一上午", 4], ["看海报", 5], ["来熟悉", 9], ["学校", 13]]}
+ ]},
+ {"word": "acquisitive", "zh": "贪求的", "syllables": ["ac", "qui", "si", "tive"], "tones": [3, 4, 2, 5], "lv": 7, "pos": "adj", "sents": [
+  {"t": "Squirrels are acquisitive little animals.", "zh": "松鼠是贪求的小动物。", "g": 1, "cz": [["松鼠", 0], ["是", 1], ["贪求的", 2], ["小动物", 3]]},
+  {"t": "My acquisitive little brother wants every toy he sees.", "zh": "我贪心的弟弟想要每个看到的玩具。", "g": 2, "cz": [["我", 0], ["贪心的", 1], ["弟弟", 2], ["想要", 4], ["每个", 5], ["看到的玩具", 6]]},
+  {"t": "The acquisitive dragon keeps every shiny coin inside its dark mountain cave.", "zh": "贪心的龙把每枚亮晶晶的硬币藏在黑暗的山洞里。", "g": 3, "cz": [["贪心的", 1], ["龙", 2], ["把每枚", 3], ["亮晶晶的硬币", 5], ["藏在", 7], ["黑暗的山洞里", 9]]}
+ ]},
+ {"word": "addict", "zh": "上瘾者", "syllables": ["ad", "dict"], "tones": [2, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "My uncle is a coffee addict.", "zh": "我叔叔是个咖啡上瘾者。", "g": 1, "cz": [["我叔叔", 0], ["是个", 3], ["咖啡上瘾者", 5]]},
+  {"t": "A book addict reads every night before sleeping.", "zh": "书瘾很大的人每晚睡前读书。", "g": 2, "cz": [["书瘾很大的人", 2], ["每晚", 4], ["睡前读书", 6]]},
+  {"t": "Grandpa was a fishing addict and sat by the lake every weekend.", "zh": "爷爷是个钓鱼上瘾的人，每个周末都坐在湖边。", "g": 3, "cz": [["爷爷", 0], ["是个", 2], ["钓鱼上瘾的人", 4], ["每个周末", 10], ["都坐在湖边", 6]]}
+ ]},
+ {"word": "adjacent", "zh": "邻近的", "syllables": ["ad", "ja", "cent"], "tones": [2, 4, 5], "lv": 7, "pos": "adj", "sents": [
+  {"t": "My room is adjacent to yours.", "zh": "我的房间挨着你的房间。", "g": 1, "cz": [["我的房间", 0], ["挨着", 3], ["你的房间", 5]]},
+  {"t": "The music room is adjacent to our art room.", "zh": "音乐室与我们的美术室相邻。", "g": 2, "cz": [["音乐室", 1], ["与", 2], ["我们的", 6], ["美术室", 7], ["相邻", 4]]},
+  {"t": "We planted sunflowers in the field adjacent to grandma's house.", "zh": "我们在挨着奶奶家的地里种了向日葵。", "g": 3, "cz": [["我们", 0], ["在", 3], ["挨着", 6], ["奶奶家的", 8], ["地里", 5], ["种了向日葵", 1]]}
+ ]},
+ {"word": "adjoin", "zh": "毗邻", "syllables": ["ad", "join"], "tones": [2, 5], "lv": 7, "pos": "v", "sents": [
+  {"t": "Our garden adjoins the school wall.", "zh": "我们的花园紧挨学校围墙。", "g": 1, "cz": [["我们的花园", 0], ["紧挨", 2], ["学校围墙", 4]]},
+  {"t": "Our new kitchen adjoins a big dining room.", "zh": "我们的新厨房与一个大餐厅相连。", "g": 2, "cz": [["我们的新厨房", 0], ["与", 4], ["一个大餐厅", 4], ["相连", 3]]},
+  {"t": "The hotel pool adjoins a small garden where children can play safely after swimming.", "zh": "酒店泳池紧连一个小花园，孩子们游泳后能在那里安全玩耍。", "g": 3, "cz": [["酒店泳池", 2], ["紧连", 3], ["一个小花园", 6], ["孩子们", 8], ["游泳后", 12], ["能在那里安全玩耍", 9]]}
+ ]},
+ {"word": "adjustable", "zh": "可调节的", "syllables": ["ad", "just", "a", "ble"], "tones": [3, 4, 2, 5], "lv": 7, "pos": "adj", "sents": [
+  {"t": "My new chair is adjustable.", "zh": "我的新椅子可以调节。", "g": 1, "cz": [["我的新椅子", 0], ["可以调节", 4]]},
+  {"t": "Dad bought me an adjustable desk for reading.", "zh": "爸爸给我买了一张可调节的读书桌。", "g": 2, "cz": [["爸爸", 0], ["给我买了", 1], ["一张", 3], ["可调节的", 4], ["读书桌", 5]]},
+  {"t": "The straps on my backpack are adjustable, so it fits me well.", "zh": "我书包的背带可以调节，所以很合身。", "g": 3, "cz": [["我书包的", 0], ["背带", 1], ["可以调节", 6], ["所以", 7], ["很合身", 9]]}
+ ]},
+ {"word": "admiration", "zh": "钦佩", "syllables": ["ad", "mi", "ra", "tion"], "tones": [3, 3, 2, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "I feel admiration for brave firefighters.", "zh": "我很钦佩勇敢的消防员。", "g": 1, "cz": [["我", 0], ["很钦佩", 2], ["勇敢的", 4], ["消防员", 5]]},
+  {"t": "The class clapped with admiration after her piano performance.", "zh": "听完她的钢琴演奏，全班钦佩地鼓掌。", "g": 2, "cz": [["听完她的钢琴演奏", 6], ["全班", 1], ["钦佩地", 4], ["鼓掌", 2]]},
+  {"t": "Everyone showed quiet admiration when the young girl finished her difficult violin piece.", "zh": "小女孩拉完那首难的曲子时，所有人静静地表示钦佩。", "g": 3, "cz": [["小女孩", 5], ["拉完", 8], ["那首难的曲子", 10], ["时", 8], ["所有人", 0], ["静静地", 2], ["表示钦佩", 3]]}
+ ]},
+ {"word": "adoption", "zh": "收养", "syllables": ["a", "dop", "tion"], "tones": [2, 4, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "Pet adoption helps homeless animals.", "zh": "宠物收养帮助无家可归的动物。", "g": 1, "cz": [["宠物收养", 1], ["帮助", 2], ["无家可归的动物", 3]]},
+  {"t": "The shelter celebrates each adoption with a happy photo.", "zh": "救助站为每次收养拍一张快乐的照片。", "g": 2, "cz": [["救助站", 1], ["为每次收养", 4], ["拍", 5], ["一张", 6], ["快乐的照片", 7]]},
+  {"t": "Our neighbors visited the shelter, and the adoption of two kittens made them smile.", "zh": "邻居们去了救助站，收养两只小猫让他们笑了。", "g": 3, "cz": [["邻居们", 1], ["去了救助站", 4], ["收养", 7], ["两只小猫", 9], ["让他们笑了", 11]]}
+ ]},
+ {"word": "advantageous", "zh": "有利的", "syllables": ["ad", "van", "ta", "geous"], "tones": [3, 4, 2, 5], "lv": 7, "pos": "adj", "sents": [
+  {"t": "Early practice is advantageous for players.", "zh": "提前练习对球员有利。", "g": 1, "cz": [["提前练习", 0], ["对", 2], ["球员", 5], ["有利", 3]]},
+  {"t": "Wearing helmets is advantageous when we ride bikes downhill.", "zh": "我们骑自行车下山时，戴头盔是有利的。", "g": 2, "cz": [["我们骑自行车下山时", 0], ["戴头盔", 1], ["是有利的", 3]]},
+  {"t": "It is advantageous to water the garden before the hot sun comes out.", "zh": "在烈日出来之前浇花园是有利的。", "g": 3, "cz": [["在烈日出来之前", 7], ["浇花园", 4], ["是有利的", 2]]}
+ ]},
+ {"word": "adverse", "zh": "不利的", "syllables": ["ad", "verse"], "tones": [2, 5], "lv": 7, "pos": "adj", "sents": [
+  {"t": "Adverse weather stopped our picnic.", "zh": "不利的天气取消了我们的野餐。", "g": 1, "cz": [["不利的天气", 0], ["取消了", 2], ["我们的野餐", 3]]},
+  {"t": "The team kept playing despite adverse weather conditions.", "zh": "尽管天气条件不利，球队继续比赛。", "g": 2, "cz": [["尽管", 0], ["天气条件", 2], ["不利", 5], ["球队", 1], ["继续比赛", 2]]},
+  {"t": "The little plant survived adverse conditions near the cold window last winter.", "zh": "去年冬天，这棵小植物在冷窗边挺过了不利条件。", "g": 3, "cz": [["去年冬天", 10], ["这棵小植物", 1], ["在冷窗边", 6], ["挺过了", 3], ["不利条件", 4]]}
+ ]},
+ {"word": "aerial", "zh": "空中的", "syllables": ["aer", "i", "al"], "tones": [4, 2, 5], "lv": 7, "pos": "adj", "sents": [
+  {"t": "Aerial acrobats thrilled the crowd.", "zh": "空中飞人让观众惊叹。", "g": 1, "cz": [["空中飞人", 0], ["让观众", 2], ["惊叹", 4]]},
+  {"t": "The drone took amazing aerial photos of our school.", "zh": "无人机从空中给我们学校拍了惊人照片。", "g": 2, "cz": [["无人机", 1], ["从空中", 4], ["给我们学校拍了", 6], ["惊人照片", 5]]},
+  {"t": "We watched swallows make quick aerial turns over the golden rice fields.", "zh": "我们看燕子在金色稻田上空做快速空中转弯。", "g": 3, "cz": [["我们", 0], ["看燕子", 2], ["在金色稻田上空", 7], ["做快速空中转弯", 5]]}
+ ]},
+ {"word": "aerospace", "zh": "航空航天", "syllables": ["aer", "o", "space"], "tones": [4, 2, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "My uncle works in aerospace.", "zh": "我叔叔在航空航天领域工作。", "g": 1, "cz": [["我叔叔", 0], ["在", 3], ["航空航天", 4], ["领域工作", 2]]},
+  {"t": "The aerospace museum shows a real rocket to visitors.", "zh": "航空航天博物馆给参观者展示真火箭。", "g": 2, "cz": [["航空航天", 1], ["博物馆", 2], ["给参观者展示", 7], ["真火箭", 6]]},
+  {"t": "On our trip we learned that aerospace engineers design fast planes and rockets.", "zh": "参观时我们了解到，航空航天工程师设计高速飞机和火箭。", "g": 3, "cz": [["参观时", 2], ["我们了解到", 3], ["航空航天", 6], ["工程师", 7], ["设计", 8], ["高速飞机和火箭", 9]]}
+ ]},
+ {"word": "aesthetic", "zh": "美观的", "syllables": ["aes", "thet", "ic"], "tones": [4, 3, 5], "lv": 7, "pos": "adj", "sents": [
+  {"t": "Her drawing shows great aesthetic sense.", "zh": "她的画很有美感。", "g": 1, "cz": [["她的", 0], ["画", 1], ["很有", 2], ["美感", 4]]},
+  {"t": "Our teacher taught us aesthetic rules for nice posters.", "zh": "老师教我们做漂亮海报的审美规则。", "g": 2, "cz": [["老师", 0], ["教我们", 2], ["做漂亮海报的", 8], ["审美规则", 4]]},
+  {"t": "Mom says choosing colors with aesthetic care makes our classroom board look bright.", "zh": "妈妈说带着审美用心选颜色，教室板报会很亮丽。", "g": 3, "cz": [["妈妈说", 0], ["带着审美用心选颜色", 5], ["教室板报", 9], ["会很亮丽", 11]]}
+ ]},
+ {"word": "affective", "zh": "情感的", "syllables": ["af", "fec", "tive"], "tones": [3, 4, 5], "lv": 7, "pos": "adj", "sents": [
+  {"t": "Affective development helps children express feelings.", "zh": "情感发展帮助孩子表达感受。", "g": 1, "cz": [["情感", 0], ["发展", 1], ["帮助", 2], ["孩子", 3], ["表达感受", 4]]},
+  {"t": "Songs help young children grow affective skills early.", "zh": "歌曲帮助幼儿早早培养情感技能。", "g": 2, "cz": [["歌曲", 0], ["帮助", 1], ["幼儿", 2], ["早早培养", 3], ["情感技能", 5]]},
+  {"t": "Reading stories about friendship supports the affective growth of little kids every term.", "zh": "读友谊故事每学期都促进小孩的情感成长。", "g": 3, "cz": [["读友谊故事", 0], ["每学期", 11], ["都促进", 4], ["小孩的", 9], ["情感成长", 6]]}
+ ]},
+ {"word": "affiliate", "zh": "附属机构", "syllables": ["af", "fil", "i", "ate"], "tones": [3, 4, 2, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "This shop is our affiliate store.", "zh": "这家店是我们的附属商店。", "g": 1, "cz": [["这家店", 0], ["是我们的", 2], ["附属商店", 4]]},
+  {"t": "The library invites an affiliate group to donate storybooks.", "zh": "图书馆邀请附属小组来捐赠故事书。", "g": 2, "cz": [["图书馆", 1], ["邀请", 2], ["附属小组", 4], ["来捐赠", 6], ["故事书", 8]]},
+  {"t": "Every animal shelter in our city is an affiliate of the rescue center downtown.", "zh": "城里每个动物救助站都是市中心救援中心的附属机构。", "g": 3, "cz": [["城里", 0], ["每个动物救助站", 1], ["都是", 6], ["市中心救援中心的", 10], ["附属机构", 8]]}
+ ]},
+ {"word": "affirm", "zh": "肯定", "syllables": ["af", "firm"], "tones": [3, 5], "lv": 7, "pos": "v", "sents": [
+  {"t": "Teachers affirm our good ideas.", "zh": "老师肯定我们的好想法。", "g": 1, "cz": [["老师", 0], ["肯定", 1], ["我们的", 2], ["好想法", 4]]},
+  {"t": "The coach will affirm each player who tries hard.", "zh": "教练会肯定每个努力训练的球员。", "g": 2, "cz": [["教练", 1], ["会肯定", 3], ["每个", 4], ["努力", 7], ["的球员", 5]]},
+  {"t": "My parents affirm my choice of books, so I feel safe picking new stories.", "zh": "父母肯定我选的书，所以我敢于挑新书。", "g": 3, "cz": [["父母", 1], ["肯定", 2], ["我选的书", 4], ["所以", 7], ["我敢于挑新书", 8]]}
+ ]},
+ {"word": "afflict", "zh": "折磨", "syllables": ["af", "flict"], "tones": [3, 5], "lv": 7, "pos": "v", "sents": [
+  {"t": "Hiccups afflicted Dad at dinner.", "zh": "打嗝在晚饭时折磨着爸爸。", "g": 1, "cz": [["打嗝", 0], ["在晚饭时", 3], ["折磨着", 1], ["爸爸", 2]]},
+  {"t": "A rash afflicted the boy after the camping trip.", "zh": "露营回来后，皮疹折磨着男孩。", "g": 2, "cz": [["露营回来后", 4], ["皮疹", 1], ["折磨着", 2], ["男孩", 4]]},
+  {"t": "Long ago a cough afflicted the whole village until the doctor found good medicine.", "zh": "很久以前，咳嗽折磨着全村人，直到医生找到了好药。", "g": 3, "cz": [["很久以前", 1], ["咳嗽", 3], ["折磨着", 4], ["全村人", 6], ["直到医生找到了好药", 10]]}
+ ]},
+ {"word": "affluence", "zh": "富裕", "syllables": ["af", "flu", "ence"], "tones": [3, 4, 5], "lv": 7, "pos": "n", "sents": [
+  {"t": "Their family lives in affluence.", "zh": "他们家生活富裕。", "g": 1, "cz": [["他们家", 0], ["生活", 2], ["富裕", 4]]},
+  {"t": "Affluence came to the town after the harbor opened.", "zh": "港口开放后，小镇富裕起来。", "g": 2, "cz": [["港口开放后", 5], ["小镇", 4], ["富裕起来", 0]]},
+  {"t": "Grandpa remembered hard years before, but affluence never changed his kind and simple ways.", "zh": "爷爷记得以前的苦日子，但富裕从没改变他的善良。", "g": 3, "cz": [["爷爷", 0], ["记得以前的苦日子", 1], ["但", 5], ["富裕", 6], ["从没改变", 7], ["他的善良", 10]]}
+ ]},
+ {"word": "aggravate", "zh": "加重", "syllables": ["ag", "gra", "vate"], "tones": [2, 4, 5], "lv": 7, "pos": "v", "sents": [
+  {"t": "Scratching will aggravate the rash.", "zh": "抓挠会加重皮疹。", "g": 1, "cz": [["抓挠", 0], ["会", 1], ["加重", 2], ["皮疹", 4]]},
+  {"t": "Loud music can aggravate a headache after school.", "zh": "放学后大声音乐会加重头痛。", "g": 2, "cz": [["放学后", 0], ["大声音乐", 2], ["会加重", 3], ["头痛", 5]]},
+  {"t": "The doctor said staying up late will aggravate my cold and slow recovery.", "zh": "医生说熬夜会加重感冒，减慢恢复。", "g": 3, "cz": [["医生说", 1], ["熬夜", 3], ["会加重", 7], ["感冒", 9], ["减慢恢复", 11]]}
+ ]}
+]

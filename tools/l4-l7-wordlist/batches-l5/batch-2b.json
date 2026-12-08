@@ -1,0 +1,127 @@
+[
+{"word":"appointment","zh":"预约","syllables":["ap","point","ment"],"tones":[5,4,5],"lv":5,"pos":"n","sents":[
+ {"t":"I have an appointment today.","zh":"我今天有个预约。","g":1,"cz":[["今天",4],["预约",3]]},
+ {"t":"She made an appointment with the doctor yesterday morning.","zh":"她昨天上午预约了医生。","g":2,"cz":[["她",0],["昨天",1],["预约了",3],["医生",5]]},
+ {"t":"My mother made an appointment at the hospital for grandpa next Monday afternoon.","zh":"下周一的下午，我妈妈给爷爷在医院约了个号。","g":3,"cz":[["下周一的下午",12],["我妈妈",1],["爷爷",9],["医院",7],["约了个号",4]]}
+]},
+{"word":"appreciation","zh":"感激","syllables":["ap","pre","ci","a","tion"],"tones":[4,2,5,5,5],"lv":5,"pos":"n","sents":[
+ {"t":"She showed her appreciation kindly.","zh":"她友善地表达了感激。","g":1,"cz":[["她",0],["友善地",4],["感激",3]]},
+ {"t":"The teacher expressed appreciation for our hard work today.","zh":"老师对我们今天的努力表示感谢。","g":2,"cz":[["老师",1],["今天的",5],["努力",6],["感谢",3]]},
+ {"t":"We wrote a card to show appreciation to the firemen who helped us.","zh":"我们写了卡片，感谢帮助过我们的消防员。","g":3,"cz":[["我们",0],["写了卡片",3],["感谢",6],["消防员",9]]}
+]},
+{"word":"approach","zh":"靠近","syllables":["ap","proach"],"tones":[5,2],"lv":5,"pos":"v","sents":[
+ {"t":"Don't approach the dog.","zh":"别靠近那只狗。","g":1,"cz":[["别靠近",1],["狗",3]]},
+ {"t":"The cat approached the food slowly and carefully.","zh":"那只猫慢慢地、小心地靠近了食物。","g":2,"cz":[["那只猫",1],["慢慢地",5],["小心地",7],["靠近了",2]]},
+ {"t":"Winter is approaching, so the birds are flying south to warmer places every day.","zh":"冬天快到了，鸟儿们每天都飞往更温暖的南方。","g":3,"cz":[["冬天",0],["快到了",2],["鸟儿们",5],["每天都",12],["南方",8]]}
+]},
+{"word":"appropriate","zh":"合适的","syllables":["ap","pro","pri","ate"],"tones":[5,4,3,5],"lv":5,"pos":"adj","sents":[
+ {"t":"Wear appropriate shoes for running.","zh":"穿合适的鞋跑步。","g":1,"cz":[["穿",0],["合适的",1],["鞋",2],["跑步",4]]},
+ {"t":"Jeans are not appropriate clothes for a wedding party.","zh":"牛仔裤不适合在婚礼上穿。","g":2,"cz":[["牛仔裤",0],["不适合",3],["婚礼",7]]},
+ {"t":"Please choose an appropriate gift for your teacher before Teachers' Day next month.","zh":"下个月教师节前，请给老师选一份合适的礼物。","g":3,"cz":[["下个月",12],["教师节",10],["老师",7],["合适的",3],["礼物",4]]}
+]},
+{"word":"approve","zh":"批准","syllables":["ap","prove"],"tones":[5,3],"lv":5,"pos":"v","sents":[
+ {"t":"Dad will approve my plan.","zh":"爸爸会批准我的计划。","g":1,"cz":[["爸爸",0],["批准",2],["计划",4]]},
+ {"t":"Our trip to the zoo was not approved.","zh":"我们去动物园的行程没有被批准。","g":2,"cz":[["我们",0],["动物园",4],["没有",6],["被批准",7]]},
+ {"t":"My parents finally approved of the new bike that I bought with my money.","zh":"我父母终于同意了我用自己的钱买的新自行车。","g":3,"cz":[["我父母",1],["终于",2],["同意了",3],["新自行车",7]]}
+]},
+{"word":"approximately","zh":"大约","syllables":["ap","prox","i","mate","ly"],"tones":[5,4,5,3,5],"lv":5,"pos":"adv","sents":[
+ {"t":"It costs approximately ten dollars.","zh":"它大约花费十美元。","g":1,"cz":[["大约",2],["花费",1],["十美元",3]]},
+ {"t":"The bus ride takes approximately twenty minutes every morning.","zh":"每天早上坐公交车大约要二十分钟。","g":2,"cz":[["每天早上",8],["坐公交车",1],["大约",4],["二十分钟",5]]},
+ {"t":"There are approximately three hundred students in our school, and they all love reading.","zh":"我们学校大约有三百名学生，他们都爱阅读。","g":3,"cz":[["我们学校",8],["大约有",2],["三百名",3],["学生",5]]}
+]},
+{"word":"apron","zh":"围裙","syllables":["a","pron"],"tones":[1,5],"lv":5,"pos":"n","sents":[
+ {"t":"Mom wears an apron.","zh":"妈妈穿着围裙。","g":1,"cz":[["妈妈",0],["穿着",1],["围裙",3]]},
+ {"t":"Grandma put on her apron before cooking dinner.","zh":"奶奶做饭前穿上了围裙。","g":2,"cz":[["奶奶",0],["做饭前",5],["穿上了",1],["围裙",4]]},
+ {"t":"The girl wore a dirty apron after helping her mother bake cookies.","zh":"帮妈妈烤完饼干后，女孩的围裙脏了。","g":3,"cz":[["帮妈妈",8],["烤完饼干后",6],["女孩",1],["围裙",5],["脏了",4]]}
+]},
+{"word":"arab","zh":"阿拉伯人","syllables":["ar","ab"],"tones":[1,2],"lv":5,"pos":"n","sents":[
+ {"t":"He is a kind Arab.","zh":"他是一位善良的阿拉伯人。","g":1,"cz":[["他",0],["善良的",3],["阿拉伯人",4]]},
+ {"t":"Many Arab people ride camels across the hot desert.","zh":"许多阿拉伯人骑骆驼穿过炎热的沙漠。","g":2,"cz":[["许多",0],["阿拉伯人",1],["骑骆驼",3],["沙漠",8]]},
+ {"t":"Our new friend is an Arab who speaks both Arabic and English very well.","zh":"我们的新朋友是一位阿拉伯人，阿拉伯语和英语都说得很好。","g":3,"cz":[["我们的新朋友",2],["阿拉伯人",5],["阿拉伯语",9],["英语",11]]}
+]},
+{"word":"arabic","zh":"阿拉伯语","syllables":["ar","a","bic"],"tones":[1,5,2],"lv":5,"pos":"n","sents":[
+ {"t":"I can read some Arabic.","zh":"我会读一点阿拉伯语。","g":1,"cz":[["我会读",0],["一点",3],["阿拉伯语",4]]},
+ {"t":"She is learning Arabic at school this year.","zh":"她今年在学校学阿拉伯语。","g":2,"cz":[["她",0],["今年",6],["在学校",4],["学",2],["阿拉伯语",3]]},
+ {"t":"My uncle lived in Egypt for two years, so he speaks Arabic well now.","zh":"我叔叔在埃及住了两年，所以现在阿拉伯语说得不错。","g":3,"cz":[["我叔叔",1],["埃及",4],["两年",6],["现在",13],["阿拉伯语",11],["不错",12]]}
+]},
+{"word":"arbitrary","zh":"任意的","syllables":["ar","bi","trar","y"],"tones":[1,2,4,5],"lv":5,"pos":"adj","sents":[
+ {"t":"That is an arbitrary choice.","zh":"那是一个任意的决定。","g":1,"cz":[["那是",0],["任意的",3],["决定",4]]},
+ {"t":"Picking a random number is an arbitrary decision.","zh":"随便挑数字就是一种任意的做法。","g":2,"cz":[["随便挑",0],["任意的",6],["做法",7]]},
+ {"t":"The teacher said our choices cannot be arbitrary; we must think carefully before deciding.","zh":"老师说我们的选择不能太随意，决定前必须认真思考。","g":3,"cz":[["老师说",1],["我们的选择",4],["不能太随意",7],["决定前",12],["认真思考",11]]}
+]},
+{"word":"arch","zh":"拱门","syllables":["arch"],"tones":[3],"lv":5,"pos":"n","sents":[
+ {"t":"Look at that stone arch.","zh":"看那座石头拱门。","g":1,"cz":[["看",0],["石头",3],["拱门",4]]},
+ {"t":"We walked under the old arch into the park.","zh":"我们从古老的拱门下走进了公园。","g":2,"cz":[["我们",0],["拱门",5],["公园",8]]},
+ {"t":"The garden gate has a beautiful arch with red flowers growing all over it.","zh":"花园门上有一座漂亮的拱门，上面开满了红花。","g":3,"cz":[["花园门上",1],["漂亮的拱门",6],["开满了红花",9]]}
+]},
+{"word":"architect","zh":"建筑师","syllables":["ar","chi","tect"],"tones":[1,5,2],"lv":5,"pos":"n","sents":[
+ {"t":"She is a great architect.","zh":"她是一位了不起的建筑师。","g":1,"cz":[["她",0],["了不起的",3],["建筑师",4]]},
+ {"t":"The architect drew plans for our new library.","zh":"建筑师为我们新的图书馆画了图纸。","g":2,"cz":[["建筑师",1],["图书馆",7],["图纸",2]]},
+ {"t":"My uncle is an architect who designs tall buildings in big cities like Shanghai.","zh":"我叔叔是一名建筑师，在上海这样的大城市设计高楼。","g":3,"cz":[["我叔叔",1],["建筑师",4],["上海",13],["大城市",11],["设计高楼",6]]}
+]},
+{"word":"architecture","zh":"建筑学","syllables":["ar","chi","tec","ture"],"tones":[1,5,3,5],"lv":5,"pos":"n","sents":[
+ {"t":"I love Chinese architecture.","zh":"我喜欢中国建筑。","g":1,"cz":[["我",0],["中国",2],["建筑",3]]},
+ {"t":"This temple shows old Chinese architecture from long ago.","zh":"这座寺庙展示了很久以前的中国古建筑。","g":2,"cz":[["寺庙",1],["很久以前",7],["古建筑",5]]},
+ {"t":"My sister studies architecture at university because she wants to design beautiful houses.","zh":"我姐姐在大学学建筑学，因为她想设计漂亮的房子。","g":3,"cz":[["我姐姐",1],["大学",5],["建筑学",3],["设计漂亮的房子",10]]}
+]},
+{"word":"arctic","zh":"北极的","syllables":["arc","tic"],"tones":[1,2],"lv":5,"pos":"adj","sents":[
+ {"t":"Polar bears live in Arctic places.","zh":"北极熊生活在北极地区。","g":1,"cz":[["北极熊",0],["生活在",1],["北极",4],["地区",5]]},
+ {"t":"The Arctic wind is too strong for boats.","zh":"北极的风对船只来说太猛了。","g":2,"cz":[["北极的",1],["风",2],["船只",6],["太猛了",5]]},
+ {"t":"Many animals cannot survive the long, freezing Arctic winter without thick fur or fat.","zh":"没有厚厚的毛或脂肪，许多动物熬不过漫长寒冷的北极冬天。","g":3,"cz":[["许多动物",1],["熬不过",2],["北极冬天",7]]}
+]},
+{"word":"are","zh":"是","syllables":["are"],"tones":[2],"lv":5,"pos":"v","sents":[
+ {"t":"You are my best friend.","zh":"你是我最好的朋友。","g":1,"cz":[["你",0],["是",1],["朋友",4]]},
+ {"t":"These apples are red and sweet.","zh":"这些苹果是又红又甜的。","g":2,"cz":[["这些苹果",0],["是",2],["又红又甜",3]]},
+ {"t":"The stars in the sky are very bright and beautiful tonight.","zh":"今晚天上的星星是非常明亮又美丽的。","g":3,"cz":[["今晚",10],["天上的星星",1],["是",5],["明亮",7],["美丽",9]]}
+]},
+{"word":"argument","zh":"争论","syllables":["ar","gu","ment"],"tones":[1,2,5],"lv":5,"pos":"n","sents":[
+ {"t":"They had an argument again.","zh":"他们又争吵了。","g":1,"cz":[["他们",0],["争吵了",3]]},
+ {"t":"The two brothers had an argument over the toy.","zh":"两兄弟为那个玩具吵了一架。","g":2,"cz":[["两兄弟",2],["玩具",8],["吵了一架",5]]},
+ {"t":"After a long argument, the family agreed to spend the holiday at grandma's.","zh":"经过长时间的争论，全家人同意去奶奶家度假。","g":3,"cz":[["长时间的争论",3],["全家人",5],["同意",6],["奶奶家",12]]}
+]},
+{"word":"arise","zh":"出现","syllables":["a","rise"],"tones":[5,1],"lv":5,"pos":"v","sents":[
+ {"t":"Problems can arise anywhere.","zh":"问题随处可能出现。","g":1,"cz":[["问题",0],["可能",1],["出现",2]]},
+ {"t":"New questions arise when we read science books.","zh":"读科学书时会出现新的问题。","g":2,"cz":[["读科学书时",5],["出现",2],["新的问题",1]]},
+ {"t":"If any trouble arises during the trip, please call your teacher right away.","zh":"旅途中如果出现任何麻烦，请马上给你的老师打电话。","g":3,"cz":[["旅途中",6],["出现",3],["任何麻烦",2],["老师",10]]}
+]},
+{"word":"arithmetic","zh":"算术","syllables":["ar","ith","me","tic"],"tones":[1,5,3,2],"lv":5,"pos":"n","sents":[
+ {"t":"I am good at arithmetic.","zh":"我擅长算术。","g":1,"cz":[["我",0],["擅长",1],["算术",4]]},
+ {"t":"We learn arithmetic in math class every week.","zh":"我们每周在数学课上学算术。","g":2,"cz":[["我们",0],["每周",6],["数学课上",4],["学",1],["算术",2]]},
+ {"t":"Grandpa uses old arithmetic tricks to add numbers faster than a calculator.","zh":"爷爷用老算术技巧加数字，比计算器还快。","g":3,"cz":[["爷爷",0],["算术",3],["加数字",6],["比计算器还快",10]]}
+]},
+{"word":"armchair","zh":"扶手椅","syllables":["arm","chair"],"tones":[1,4],"lv":5,"pos":"n","sents":[
+ {"t":"Grandpa sits in his armchair.","zh":"爷爷坐在他的扶手椅上。","g":1,"cz":[["爷爷",0],["坐在",1],["扶手椅",4]]},
+ {"t":"The old armchair by the window is very comfortable.","zh":"窗边那把旧扶手椅非常舒服。","g":2,"cz":[["窗边",5],["旧扶手椅",2],["舒服",7]]},
+ {"t":"After dinner, Dad reads the newspaper quietly in his favorite armchair near the fire.","zh":"晚饭后，爸爸在火炉边他最喜欢的扶手椅里安静地看报。","g":3,"cz":[["晚饭后",1],["爸爸",2],["火炉边",13],["最喜欢的",9],["扶手椅",10],["安静地",6],["看报",5]]}
+]},
+{"word":"arrange","zh":"安排","syllables":["ar","range"],"tones":[5,4],"lv":5,"pos":"v","sents":[
+ {"t":"Mom will arrange the trip.","zh":"妈妈会安排这次旅行。","g":1,"cz":[["妈妈",0],["安排",2],["旅行",4]]},
+ {"t":"Please arrange the chairs before the meeting starts.","zh":"开会前请把椅子安排好。","g":2,"cz":[["开会前",4],["请把椅子",3],["安排好",1]]},
+ {"t":"The school arranged a bus to take the students to the museum on Friday.","zh":"学校安排了一辆公交车，周五送学生们去博物馆。","g":3,"cz":[["学校",1],["安排了",2],["公交车",4],["周五",13],["博物馆",12]]}
+]},
+{"word":"arrest","zh":"逮捕","syllables":["ar","rest"],"tones":[5,3],"lv":5,"pos":"v","sents":[
+ {"t":"The police can arrest thieves.","zh":"警察可以逮捕小偷。","g":1,"cz":[["警察",0],["逮捕",3],["小偷",4]]},
+ {"t":"The policeman arrested the man who took the money.","zh":"警察逮捕了那个拿走钱的男人。","g":2,"cz":[["警察",1],["逮捕了",2],["钱",7],["男人",4]]},
+ {"t":"The police arrested two men who were stealing eggs from the farm last night.","zh":"昨晚警察逮捕了两个从农场偷鸡蛋的男人。","g":3,"cz":[["昨晚",13],["警察",1],["逮捕了",2],["农场",11],["偷鸡蛋",8],["男人",4]]}
+]},
+{"word":"arrival","zh":"到达","syllables":["ar","ri","val"],"tones":[5,3,4],"lv":5,"pos":"n","sents":[
+ {"t":"We cheered at his arrival.","zh":"他到达时我们欢呼了。","g":1,"cz":[["到达",3],["我们",4],["欢呼",2]]},
+ {"t":"Grandma's arrival made everyone in the house smile.","zh":"奶奶的到来让全家人都笑了。","g":2,"cz":[["奶奶",0],["的到来",1],["全家人",3],["笑",7]]},
+ {"t":"Since its arrival in China, this new sport has become very popular.","zh":"自从这项新运动来到中国，它已经变得非常流行。","g":3,"cz":[["这项新运动",7],["来到",2],["中国",4],["流行",11]]}
+]},
+{"word":"arrow","zh":"箭","syllables":["ar","row"],"tones":[1,5],"lv":5,"pos":"n","sents":[
+ {"t":"The arrow hit the target.","zh":"箭射中了靶子。","g":1,"cz":[["箭",0],["射中了",1],["靶子",4]]},
+ {"t":"Follow the red arrow to find the exit.","zh":"跟着红色箭头就能找到出口。","g":2,"cz":[["跟着",0],["红色箭头",3],["出口",7]]},
+ {"t":"Robin Hood shot an arrow straight into the middle of the wooden target.","zh":"罗宾汉一箭直直射中木靶正中间。","g":3,"cz":[["罗宾汉",1],["一箭",4],["射中",2],["木靶正中间",12]]}
+]},
+{"word":"artificial","zh":"人造的","syllables":["ar","ti","fi","cial"],"tones":[1,5,4,5],"lv":5,"pos":"adj","sents":[
+ {"t":"These flowers are artificial.","zh":"这些花是人造的。","g":1,"cz":[["这些花",0],["人造的",3]]},
+ {"t":"The lake has an artificial beach for swimmers.","zh":"这个湖有供游泳者使用的人工沙滩。","g":2,"cz":[["这个湖",1],["游泳者",7],["人工",4],["沙滩",5]]},
+ {"t":"Scientists made an artificial heart that can help sick people live much longer.","zh":"科学家造出了能帮病人活得更久的人造心脏。","g":3,"cz":[["科学家",0],["帮病人",7],["活得更久",10],["人造心脏",3]]}
+]},
+{"word":"artist","zh":"艺术家","syllables":["art","ist"],"tones":[1,5],"lv":5,"pos":"n","sents":[
+ {"t":"My aunt is an artist.","zh":"我姑姑是一名艺术家。","g":1,"cz":[["我姑姑",1],["艺术家",4]]},
+ {"t":"The young artist paints pictures of animals and birds.","zh":"这位年轻艺术家画动物和鸟的图画。","g":2,"cz":[["年轻艺术家",2],["画",3],["鸟",8],["图画",4]]},
+ {"t":"The famous artist drew a picture of the sea for our school.","zh":"这位著名艺术家为我们的学校画了一幅大海的画。","g":3,"cz":[["著名艺术家",2],["学校",11],["大海的画",8]]}
+]}
+]

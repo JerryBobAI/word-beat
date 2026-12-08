@@ -1,0 +1,327 @@
+[
+ {
+  "word": "flag",
+  "zh": "旗帜",
+  "syllables": ["flag"],
+  "tones": [3],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "The flag is red.", "zh": "这面旗帜是红色的。", "g": 1, "cz": [["这",0],["旗帜",1],["红色",3]]},
+   {"t": "Our school raised the national flag this morning.", "zh": "我们学校今天早上升起了国旗。", "g": 2, "cz": [["我们学校",0],["早上",6],["升起了",2],["国旗",5]]},
+   {"t": "When the flag went up, all the students sang the school song.", "zh": "当旗帜升起时，全体学生都唱起了校歌。", "g": 3, "cz": [["旗帜",2],["升起",3],["学生",7],["唱",8],["校歌",11]]}
+  ]
+ },
+ {
+  "word": "foreign",
+  "zh": "外国的",
+  "syllables": ["for","eign"],
+  "tones": [5,3],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {"t": "I love foreign stories.", "zh": "我喜欢外国的故事。", "g": 1, "cz": [["我",0],["喜欢",1],["外国的",2],["故事",3]]},
+   {"t": "He can speak three foreign languages very well.", "zh": "他能很好地说三门外语。", "g": 2, "cz": [["他",0],["说",2],["三门",3],["外语",4]]},
+   {"t": "Many foreign visitors came to our city and said the food was wonderful.", "zh": "许多外国游客来到我们的城市，说这里的食物非常美味。", "g": 3, "cz": [["外国",1],["游客",2],["城市",6],["食物",10],["美味",12]]}
+  ]
+ },
+ {
+  "word": "foreigner",
+  "zh": "外国人",
+  "syllables": ["for","eign","er"],
+  "tones": [5,3,2],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "The foreigner is friendly.", "zh": "这个外国人很友好。", "g": 1, "cz": [["这个",0],["外国人",1],["友好",3]]},
+   {"t": "A kind foreigner asked me the way to school.", "zh": "一位友善的外国人问我去学校的路。", "g": 2, "cz": [["一位",0],["外国人",2],["问",3],["路",6]]},
+   {"t": "My uncle works at the airport, so he often helps foreigners find their flights.", "zh": "我叔叔在机场工作，所以他经常帮助外国人找到他们的航班。", "g": 3, "cz": [["叔叔",1],["机场",5],["帮助",9],["外国人",10],["航班",13]]}
+  ]
+ },
+ {
+  "word": "forward",
+  "zh": "向前",
+  "syllables": ["for","ward"],
+  "tones": [2,4],
+  "lv": 4,
+  "pos": "adv",
+  "sents": [
+   {"t": "Please step forward now.", "zh": "请现在向前走。", "g": 1, "cz": [["请",0],["现在",1],["向前",2],["走",1]]},
+   {"t": "The coach told us to move forward quickly.", "zh": "教练叫我们快速向前移动。", "g": 2, "cz": [["教练",0],["叫",2],["我们",3],["向前",6],["移动",5]]},
+   {"t": "After the short break, the whole class moved forward to see the new books.", "zh": "短暂休息后，全班都向前移动去看新书。", "g": 3, "cz": [["休息",3],["全班",6],["向前",8],["移动",7],["新书",13]]}
+  ]
+ },
+ {
+  "word": "freeze",
+  "zh": "结冰；冻结",
+  "syllables": ["freeze"],
+  "tones": [4],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {"t": "The water will freeze.", "zh": "水会结冰。", "g": 1, "cz": [["水",0],["会",2],["结冰",3]]},
+   {"t": "The lake will freeze in the cold winter.", "zh": "湖水在寒冷的冬天会结冰。", "g": 2, "cz": [["湖水",1],["寒冷",6],["冬天",7],["结冰",3]]},
+   {"t": "In the north, rivers often freeze so people can skate on them.", "zh": "在北方，河流常常结冰，所以人们可以在上面滑冰。", "g": 3, "cz": [["北方",2],["河流",3],["结冰",5],["人们",7],["滑冰",9]]}
+  ]
+ },
+ {
+  "word": "gate",
+  "zh": "大门",
+  "syllables": ["gate"],
+  "tones": [2],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "Close the gate, please.", "zh": "请关上大门。", "g": 1, "cz": [["请",0],["关上",0],["大门",2]]},
+   {"t": "The old man opened the garden gate for us.", "zh": "老人为我们打开了花园的大门。", "g": 2, "cz": [["老人",0],["为我们",7],["打开了",3],["花园",5],["大门",6]]},
+   {"t": "We waited near the school gate because dad said he would meet us there.", "zh": "我们在学校大门附近等着，因为爸爸说他会在那里接我们。", "g": 3, "cz": [["学校",4],["大门",5],["等着",1],["爸爸",7],["接",11]]}
+  ]
+ },
+ {
+  "word": "geography",
+  "zh": "地理",
+  "syllables": ["ge","og","ra","phy"],
+  "tones": [3,1,2,4],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "I like geography class.", "zh": "我喜欢地理课。", "g": 1, "cz": [["我",0],["喜欢",1],["地理",2],["课",3]]},
+   {"t": "Our geography teacher showed us a map of China.", "zh": "我们的地理老师给我们看了一张中国地图。", "g": 2, "cz": [["地理",1],["老师",2],["看",3],["中国",8],["地图",6]]},
+   {"t": "In geography class today, we learned why rivers are important to big cities.", "zh": "在今天的地理课上，我们学习了河流为什么对大城市很重要。", "g": 3, "cz": [["今天",3],["地理",1],["课",2],["学习",5],["河流",7],["城市",12]]}
+  ]
+ },
+ {
+  "word": "gesture",
+  "zh": "手势",
+  "syllables": ["ges","ture"],
+  "tones": [4,2],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "She made a kind gesture.", "zh": "她做了一个友善的手势。", "g": 1, "cz": [["她",0],["做了",1],["友善",3],["手势",4]]},
+   {"t": "A thumbs up is a friendly gesture everywhere.", "zh": "竖起大拇指在哪儿都是友好的手势。", "g": 2, "cz": [["竖起大拇指",1],["友好",5],["手势",6]]},
+   {"t": "Although we speak different languages, a warm smile is a gesture that everyone understands.", "zh": "虽然我们说不同的语言，但温暖的微笑是每个人都懂的手势。", "g": 3, "cz": [["语言",4],["温暖",6],["微笑",7],["每个人",12],["手势",10]]}
+  ]
+ },
+ {
+  "word": "god",
+  "zh": "神；上帝",
+  "syllables": ["god"],
+  "tones": [3],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "People built temples for gods.", "zh": "人们为神建造了庙宇。", "g": 1, "cz": [["人们",0],["为",3],["神",4],["建造了",1],["庙宇",2]]},
+   {"t": "In old stories, gods live high in the clouds.", "zh": "在古老的故事里，神住在高高的云上。", "g": 2, "cz": [["古老",1],["故事",2],["神",3],["住在",4],["云上",8]]},
+   {"t": "Grandma said the god of the sea protects all the fishermen.", "zh": "奶奶说海神会保护所有的渔民。", "g": 3, "cz": [["奶奶",0],["说",1],["海神",3],["保护",7],["渔民",10]]}
+  ]
+ },
+ {
+  "word": "golden",
+  "zh": "金色的",
+  "syllables": ["gold","en"],
+  "tones": [3,5],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {"t": "I see a golden fish.", "zh": "我看见一条金色的鱼。", "g": 1, "cz": [["我",0],["看见",1],["金色",3],["鱼",4]]},
+   {"t": "The leaves turn golden when autumn comes.", "zh": "秋天来临时，树叶变成金色。", "g": 2, "cz": [["秋天",0],["来临时",5],["树叶",1],["金色",3]]},
+   {"t": "At sunset, the golden light covered the fields and everything looked warm.", "zh": "日落时分，金色的阳光洒满田野，一切都显得温暖。", "g": 3, "cz": [["日落",1],["金色",3],["阳光",4],["田野",7],["温暖",11]]}
+  ]
+ },
+ {
+  "word": "goodbye",
+  "zh": "再见",
+  "syllables": ["good","bye"],
+  "tones": [4,2],
+  "lv": 4,
+  "pos": "int",
+  "sents": [
+   {"t": "She waved goodbye to mom.", "zh": "她向妈妈挥手再见。", "g": 1, "cz": [["她",0],["妈妈",4],["挥手",1],["再见",2]]},
+   {"t": "We said goodbye to our teacher after class.", "zh": "下课后我们向老师说了再见。", "g": 2, "cz": [["下课",5],["我们",0],["老师",4],["再见",2]]},
+   {"t": "At the end of camp, everyone hugged and said goodbye happily.", "zh": "夏令营结束时，大家开心地拥抱并互相道了再见。", "g": 3, "cz": [["夏令营",0],["结束时",2],["大家",5],["拥抱",6],["再见",9]]}
+  ]
+ },
+ {
+  "word": "goose",
+  "zh": "鹅",
+  "syllables": ["goose"],
+  "tones": [5],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "The white goose is swimming.", "zh": "那只白鹅在游泳。", "g": 1, "cz": [["那",0],["白鹅",2],["游泳",4]]},
+   {"t": "A noisy goose chased the ducks around the pond.", "zh": "一只吵闹的鹅追着鸭子绕池塘跑。", "g": 2, "cz": [["一只",0],["吵闹",1],["鹅",2],["鸭子",5],["池塘",8]]},
+   {"t": "The old goose returns to the same lake every spring with her babies.", "zh": "那只老鹅每年春天都带着她的宝宝回到同一个湖。", "g": 3, "cz": [["老鹅",2],["每年",8],["春天",9],["回到",3],["湖",7]]}
+  ]
+ },
+ {
+  "word": "grandchild",
+  "zh": "孙儿；孙女",
+  "syllables": ["grand","child"],
+  "tones": [4,2],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandma loves her grandchild.", "zh": "奶奶爱她的孙儿。", "g": 1, "cz": [["奶奶",0],["爱",1],["孙儿",3]]},
+   {"t": "The grandchild drew a picture for his grandfather.", "zh": "孙儿给爷爷画了一幅画。", "g": 2, "cz": [["孙儿",1],["给",5],["爷爷",7],["画了",2]]},
+   {"t": "During the holiday, every grandchild visits grandma and helps in the garden.", "zh": "假期里，家里的每个孙儿都去看望奶奶并在花园里帮忙。", "g": 3, "cz": [["假期",0],["孙儿",4],["看望",5],["奶奶",6],["花园",11],["帮忙",8]]}
+  ]
+ },
+ {
+  "word": "granddaughter",
+  "zh": "孙女",
+  "syllables": ["grand","daugh","ter"],
+  "tones": [4,2,5],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "Her granddaughter is six.", "zh": "她的孙女六岁。", "g": 1, "cz": [["她",0],["孙女",1],["六岁",3]]},
+   {"t": "My granddaughter helps me water the flowers every day.", "zh": "我的孙女每天帮我浇花。", "g": 2, "cz": [["我",0],["孙女",1],["每天",7],["帮我",3],["浇花",4]]},
+   {"t": "The old woman smiled when her granddaughter brought her a cup of hot tea.", "zh": "当孙女端来一杯热茶时，老奶奶笑了。", "g": 3, "cz": [["孙女",6],["端来",7],["热茶",13],["老奶奶",2],["笑了",3]]}
+  ]
+ },
+ {
+  "word": "grandson",
+  "zh": "孙子",
+  "syllables": ["grand","son"],
+  "tones": [4,2],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "His grandson is tall.", "zh": "他的孙子很高。", "g": 1, "cz": [["他",0],["孙子",1],["很高",3]]},
+   {"t": "The grandson carried the heavy bag for his granny.", "zh": "孙子替奶奶提着沉重的包。", "g": 2, "cz": [["孙子",1],["替",6],["奶奶",8],["提着",2],["包",5]]},
+   {"t": "Every weekend, the grandson rides to grandpa's house to play chess.", "zh": "每个周末，孙子都骑车去爷爷家下棋。", "g": 3, "cz": [["周末",1],["孙子",3],["骑车",4],["爷爷",6],["下棋",10]]}
+  ]
+ },
+ {
+  "word": "granny",
+  "zh": "奶奶；外婆",
+  "syllables": ["granny"],
+  "tones": [4],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "Granny makes good soup.", "zh": "奶奶做的汤很好喝。", "g": 1, "cz": [["奶奶",0],["做的",0],["汤",3],["好喝",2]]},
+   {"t": "We visit our granny every Sunday afternoon.", "zh": "我们每个星期天下午都去看望奶奶。", "g": 2, "cz": [["我们",0],["星期天",5],["看望",1],["奶奶",3]]},
+   {"t": "When granny tells stories at night, all the children listen quietly.", "zh": "当奶奶在晚上讲故事时，所有孩子都安静地听着。", "g": 3, "cz": [["奶奶",1],["晚上",4],["讲故事",2],["孩子",8],["安静",10]]}
+  ]
+ },
+ {
+  "word": "greeting",
+  "zh": "问候",
+  "syllables": ["greet","ing"],
+  "tones": [3,4],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "He gave me a warm greeting.", "zh": "他向我热情地问候。", "g": 1, "cz": [["他",0],["向我",2],["热情地",4],["问候",5]]},
+   {"t": "The card had a friendly greeting written inside.", "zh": "卡片里面写着友好的问候语。", "g": 2, "cz": [["卡片",0],["写着",6],["友好",4],["问候语",5]]},
+   {"t": "In China, a common greeting between friends is asking whether they have eaten yet.", "zh": "在中国，朋友之间常见的问候是问对方吃过饭没有。", "g": 3, "cz": [["中国",1],["朋友",6],["问候",4],["吃过饭",12]]}
+  ]
+ },
+ {
+  "word": "guest",
+  "zh": "客人",
+  "syllables": ["guest"],
+  "tones": [2],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "Our guest arrived early.", "zh": "我们的客人早到了。", "g": 1, "cz": [["我们",0],["客人",1],["早",3],["到了",2]]},
+   {"t": "Mom cooked a big dinner for our special guest.", "zh": "妈妈为特别的客人做了一顿丰盛的晚餐。", "g": 2, "cz": [["妈妈",0],["为",5],["客人",8],["做了",2],["晚餐",4]]},
+   {"t": "When the guests finished their tea, grandma showed them around the beautiful old garden.", "zh": "客人们喝完茶后，奶奶带他们参观了那座美丽的古老花园。", "g": 3, "cz": [["客人们",2],["喝完",3],["茶",5],["奶奶",6],["花园",13]]}
+  ]
+ },
+ {
+  "word": "guitar",
+  "zh": "吉他",
+  "syllables": ["gui","tar"],
+  "tones": [3,5],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "He plays the guitar well.", "zh": "他吉他弹得很好。", "g": 1, "cz": [["他",0],["吉他",3],["弹",1],["很好",4]]},
+   {"t": "My brother practices the guitar every evening.", "zh": "我哥哥每天晚上都练习吉他。", "g": 2, "cz": [["我",0],["哥哥",1],["每天",5],["晚上",6],["练习",2],["吉他",4]]},
+   {"t": "Around the campfire, dad played the guitar and everyone sang their favorite songs together.", "zh": "在篝火旁，爸爸弹起了吉他，大家一起唱着最喜欢的歌。", "g": 3, "cz": [["篝火",2],["爸爸",3],["弹起了",4],["吉他",6],["唱",9]]}
+  ]
+ },
+ {
+  "word": "gun",
+  "zh": "枪",
+  "syllables": ["gun"],
+  "tones": [1],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "That old gun is heavy.", "zh": "那把旧枪很重。", "g": 1, "cz": [["那把",0],["旧枪",2],["很重",4]]},
+   {"t": "The museum keeps an old gun from long ago.", "zh": "博物馆保存着一把很久以前的旧枪。", "g": 2, "cz": [["博物馆",1],["保存着",2],["旧枪",5]]},
+   {"t": "In history class, we saw how soldiers carried a gun long ago.", "zh": "在历史课上，我们了解到很久以前的士兵是怎样带枪的。", "g": 3, "cz": [["历史课",1],["了解到",3],["士兵",6],["带枪",9]]}
+  ]
+ },
+ {
+  "word": "gym",
+  "zh": "体育馆",
+  "syllables": ["gym"],
+  "tones": [2],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "We play in the gym.", "zh": "我们在体育馆里玩。", "g": 1, "cz": [["我们",0],["体育馆",4],["玩",1]]},
+   {"t": "The whole class has PE lessons in the gym.", "zh": "全班都在体育馆上体育课。", "g": 2, "cz": [["全班",0],["体育馆",8],["体育课",4]]},
+   {"t": "Because it was raining outside, the basketball game was moved into the school gym.", "zh": "因为外面下雨，篮球比赛被移到了学校的体育馆里举行。", "g": 3, "cz": [["下雨",3],["篮球比赛",6],["学校",12],["体育馆",13]]}
+  ]
+ },
+ {
+  "word": "gymnasium",
+  "zh": "体育馆",
+  "syllables": ["gym","na","si","um"],
+  "tones": [3,1,2,5],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "The gymnasium is very big.", "zh": "那个体育馆很大。", "g": 1, "cz": [["那个",0],["体育馆",1],["很大",4]]},
+   {"t": "Our school built a new gymnasium last year.", "zh": "我们学校去年建了一座新体育馆。", "g": 2, "cz": [["我们学校",1],["去年",6],["建了",2],["新",4],["体育馆",5]]},
+   {"t": "On rainy days, the students exercise in the gymnasium instead of outside.", "zh": "下雨天，学生们在体育馆里锻炼，而不是在外面。", "g": 3, "cz": [["下雨天",2],["学生们",4],["体育馆",8],["锻炼",5],["外面",11]]}
+  ]
+ },
+ {
+  "word": "hall",
+  "zh": "大厅；礼堂",
+  "syllables": ["hall"],
+  "tones": [4],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "The hall is bright.", "zh": "大厅很明亮。", "g": 1, "cz": [["大厅",0],["很",1],["明亮",3]]},
+   {"t": "Many people filled the school hall for the show.", "zh": "许多人为了看演出挤满了学校礼堂。", "g": 2, "cz": [["许多人",0],["演出",8],["挤满了",2],["学校礼堂",5]]},
+   {"t": "Before the concert began, the whole hall went quiet and dark.", "zh": "音乐会开始前，整个大厅安静下来并暗了下来。", "g": 3, "cz": [["音乐会",2],["开始前",3],["大厅",6],["安静",8]]}
+  ]
+ },
+ {
+  "word": "ham",
+  "zh": "火腿",
+  "syllables": ["ham"],
+  "tones": [3],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "I like ham sandwiches.", "zh": "我喜欢火腿三明治。", "g": 1, "cz": [["我",0],["喜欢",1],["火腿",2],["三明治",3]]},
+   {"t": "Mom added some ham to the fried rice.", "zh": "妈妈在炒饭里加了一些火腿。", "g": 2, "cz": [["妈妈",0],["炒饭",6],["加了",1],["火腿",3]]},
+   {"t": "At the picnic, everyone shared bread, ham and fresh fruit under the tall trees.", "zh": "野餐时，大家在高高的树下分享面包、火腿和新鲜水果。", "g": 3, "cz": [["野餐",2],["大家",3],["树下",12],["面包",5],["火腿",6]]}
+  ]
+ },
+ {
+  "word": "handbag",
+  "zh": "手提包",
+  "syllables": ["hand","bag"],
+  "tones": [2,4],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {"t": "Her handbag is pink.", "zh": "她的手提包是粉色的。", "g": 1, "cz": [["她",0],["手提包",1],["粉色",3]]},
+   {"t": "Grandma put the tickets inside her old handbag.", "zh": "奶奶把票放进她的旧手提包里。", "g": 2, "cz": [["奶奶",0],["票",3],["放进",1],["旧",6],["手提包",7]]},
+   {"t": "On the bus, auntie noticed that her handbag was not there.", "zh": "在公交车上，阿姨发现她的手提包不在那里了。", "g": 3, "cz": [["公交车",1],["阿姨",3],["发现",4],["手提包",7]]}
+  ]
+ }
+]

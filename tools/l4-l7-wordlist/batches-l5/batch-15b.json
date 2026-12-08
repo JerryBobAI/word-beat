@@ -1,0 +1,1931 @@
+[
+ {
+  "word": "germany",
+  "zh": "德国",
+  "syllables": [
+   "ger",
+   "ma",
+   "ny"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Berlin is in Germany.",
+    "zh": "柏林在德国。",
+    "g": 1,
+    "cz": [
+     [
+      "柏林",
+      0
+     ],
+     [
+      "德国",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My uncle traveled to Germany last summer.",
+    "zh": "我叔叔去年夏天去了德国。",
+    "g": 2,
+    "cz": [
+     [
+      "我叔叔",
+      0
+     ],
+     [
+      "去年夏天",
+      5
+     ],
+     [
+      "德国",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Germany is a country in Europe with many old castles and big factories.",
+    "zh": "德国是欧洲的一个国家，有许多古老的城堡和大工厂。",
+    "g": 3,
+    "cz": [
+     [
+      "德国",
+      0
+     ],
+     [
+      "欧洲",
+      5
+     ],
+     [
+      "国家",
+      3
+     ],
+     [
+      "城堡",
+      9
+     ],
+     [
+      "工厂",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gifted",
+  "zh": "有天赋的",
+  "syllables": [
+   "gift",
+   "ed"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She is a gifted singer.",
+    "zh": "她是一位有天赋的歌手。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "有天赋的",
+      3
+     ],
+     [
+      "歌手",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The gifted boy can play the piano very well.",
+    "zh": "这个有天赋的男孩钢琴弹得很好。",
+    "g": 2,
+    "cz": [
+     [
+      "这个",
+      0
+     ],
+     [
+      "有天赋的",
+      1
+     ],
+     [
+      "男孩",
+      2
+     ],
+     [
+      "钢琴",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "My gifted classmate won first place in the national math contest last month.",
+    "zh": "我那位有天赋的同学上个月在全国数学竞赛中得了第一名。",
+    "g": 3,
+    "cz": [
+     [
+      "我那位",
+      0
+     ],
+     [
+      "有天赋的",
+      1
+     ],
+     [
+      "同学",
+      3
+     ],
+     [
+      "上个月",
+      11
+     ],
+     [
+      "竞赛",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "glance",
+  "zh": "匆匆一看",
+  "syllables": [
+   "glance"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "She gave me a quick glance.",
+    "zh": "她很快地看了我一眼。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "很快",
+      4
+     ],
+     [
+      "看了我一眼",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "He took a glance at the clock and ran.",
+    "zh": "他看了一眼钟就跑了。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "看了一眼",
+      3
+     ],
+     [
+      "钟",
+      6
+     ],
+     [
+      "跑了",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Tom took a quick glance at the wall clock near the door.",
+    "zh": "汤姆快速看了一眼门边墙上的挂钟。",
+    "g": 3,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "快速",
+      2
+     ],
+     [
+      "看了一眼",
+      4
+     ],
+     [
+      "挂钟",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "glare",
+  "zh": "怒视；强光",
+  "syllables": [
+   "glare"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The teacher glared at us angrily.",
+    "zh": "老师生气地瞪着我们。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "生气地",
+      5
+     ],
+     [
+      "瞪着",
+      2
+     ],
+     [
+      "我们",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The cat gave the dog an angry glare.",
+    "zh": "那只猫愤怒地瞪了狗一眼。",
+    "g": 2,
+    "cz": [
+     [
+      "那只猫",
+      1
+     ],
+     [
+      "愤怒地",
+      6
+     ],
+     [
+      "瞪了",
+      7
+     ],
+     [
+      "狗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Under the bright glare of the sun, the little turtle hid inside its shell.",
+    "zh": "在太阳刺眼的强光下，小乌龟躲进了它的壳里。",
+    "g": 3,
+    "cz": [
+     [
+      "在",
+      0
+     ],
+     [
+      "太阳",
+      1
+     ],
+     [
+      "强光",
+      3
+     ],
+     [
+      "小乌龟",
+      9
+     ],
+     [
+      "壳里",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "glasshouse",
+  "zh": "温室；玻璃房",
+  "syllables": [
+   "glass",
+   "house"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Tomatoes grow well in a glasshouse.",
+    "zh": "西红柿在温室里长得很好。",
+    "g": 1,
+    "cz": [
+     [
+      "西红柿",
+      0
+     ],
+     [
+      "温室",
+      5
+     ],
+     [
+      "长得很好",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa grows flowers in his big glasshouse.",
+    "zh": "爷爷在他的大温室里种花。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "大",
+      4
+     ],
+     [
+      "温室",
+      5
+     ],
+     [
+      "种花",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The school built a new glasshouse so students can grow vegetables in cold winter.",
+    "zh": "学校建了一个新温室，这样学生可以在寒冷的冬天种蔬菜。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "建了",
+      2
+     ],
+     [
+      "新温室",
+      5
+     ],
+     [
+      "学生",
+      7
+     ],
+     [
+      "种蔬菜",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "globe",
+  "zh": "地球；球体",
+  "syllables": [
+   "globe"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The globe shows all the countries.",
+    "zh": "地球仪上展示了所有国家。",
+    "g": 1,
+    "cz": [
+     [
+      "地球仪",
+      1
+     ],
+     [
+      "展示了",
+      2
+     ],
+     [
+      "国家",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "People around the globe love watching the World Cup.",
+    "zh": "全世界的人都爱看世界杯。",
+    "g": 2,
+    "cz": [
+     [
+      "全世界的人",
+      3
+     ],
+     [
+      "爱看",
+      5
+     ],
+     [
+      "世界杯",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "If you spin the globe, you can find China, Canada, and many faraway islands.",
+    "zh": "如果你转动地球仪，就能找到中国、加拿大和许多遥远的岛屿。",
+    "g": 3,
+    "cz": [
+     [
+      "如果你",
+      0
+     ],
+     [
+      "转动",
+      2
+     ],
+     [
+      "地球仪",
+      4
+     ],
+     [
+      "中国",
+      8
+     ],
+     [
+      "岛屿",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "glory",
+  "zh": "荣耀；荣誉",
+  "syllables": [
+   "glo",
+   "ry"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The team played hard for glory.",
+    "zh": "那支球队为荣耀而努力比赛。",
+    "g": 1,
+    "cz": [
+     [
+      "那支球队",
+      1
+     ],
+     [
+      "荣耀",
+      5
+     ],
+     [
+      "努力比赛",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The gold medal brought great glory to our school.",
+    "zh": "金牌给学校带来了巨大的荣耀。",
+    "g": 2,
+    "cz": [
+     [
+      "金牌",
+      1
+     ],
+     [
+      "学校",
+      8
+     ],
+     [
+      "荣耀",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old soldier said the real glory belongs to all the brave soldiers.",
+    "zh": "这位老兵说，真正的荣耀属于所有一起奋勇作战的士兵。",
+    "g": 3,
+    "cz": [
+     [
+      "老兵",
+      1
+     ],
+     [
+      "真正的",
+      5
+     ],
+     [
+      "荣耀",
+      6
+     ],
+     [
+      "士兵",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "glue",
+  "zh": "胶水；粘贴",
+  "syllables": [
+   "glue"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I need glue for my model.",
+    "zh": "我做模型需要胶水。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "做模型",
+      5
+     ],
+     [
+      "需要",
+      1
+     ],
+     [
+      "胶水",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Glue the two pieces of paper together, please.",
+    "zh": "请把两张纸粘在一起。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      7
+     ],
+     [
+      "两张纸",
+      3
+     ],
+     [
+      "粘在一起",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Amy used a little glue to stick the broken toy pieces back together.",
+    "zh": "艾米用了一点胶水，把她坏掉的玩具碎片重新粘好。",
+    "g": 3,
+    "cz": [
+     [
+      "艾米",
+      0
+     ],
+     [
+      "一点",
+      3
+     ],
+     [
+      "胶水",
+      4
+     ],
+     [
+      "粘好",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "goldfish",
+  "zh": "金鱼",
+  "syllables": [
+   "gold",
+   "fish"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My goldfish swims round and round.",
+    "zh": "我的金鱼游来游去。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "金鱼",
+      1
+     ],
+     [
+      "游来游去",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The orange goldfish hides behind the green water plant.",
+    "zh": "那条橙色的金鱼躲在绿色水草后面。",
+    "g": 2,
+    "cz": [
+     [
+      "橙色的",
+      1
+     ],
+     [
+      "金鱼",
+      2
+     ],
+     [
+      "水草",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Lily feeds her goldfish twice a day and cleans the tank every weekend.",
+    "zh": "莉莉每天喂金鱼两次，每个周末都清洗鱼缸。",
+    "g": 3,
+    "cz": [
+     [
+      "莉莉",
+      0
+     ],
+     [
+      "喂",
+      1
+     ],
+     [
+      "金鱼",
+      3
+     ],
+     [
+      "鱼缸",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "goodness",
+  "zh": "善良；美德",
+  "syllables": [
+   "good",
+   "ness"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her goodness makes everyone feel warm.",
+    "zh": "她的善良让每个人都感到温暖。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "善良",
+      1
+     ],
+     [
+      "温暖",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Thank goodness you brought your umbrella with you today.",
+    "zh": "谢天谢地你今天带了伞。",
+    "g": 2,
+    "cz": [
+     [
+      "谢天谢地",
+      1
+     ],
+     [
+      "带了伞",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The story teaches children that goodness is more important than money or fame.",
+    "zh": "这个故事教孩子们善良比金钱和名声更重要。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "善良",
+      5
+     ],
+     [
+      "金钱",
+      10
+     ],
+     [
+      "名声",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "goods",
+  "zh": "商品；货物",
+  "syllables": [
+   "goods"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This shop sells cheap sports goods.",
+    "zh": "这家店卖便宜的运动商品。",
+    "g": 1,
+    "cz": [
+     [
+      "这家店",
+      1
+     ],
+     [
+      "卖",
+      2
+     ],
+     [
+      "运动商品",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The train carries goods from the farm to town.",
+    "zh": "火车把货物从农场运到镇上。",
+    "g": 2,
+    "cz": [
+     [
+      "火车",
+      0
+     ],
+     [
+      "货物",
+      3
+     ],
+     [
+      "农场",
+      6
+     ],
+     [
+      "镇上",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "On market day, farmers bring fresh goods like eggs, honey, and vegetables to sell.",
+    "zh": "集市那天，农民们带来鸡蛋、蜂蜜和蔬菜等新鲜货物来卖。",
+    "g": 3,
+    "cz": [
+     [
+      "集市",
+      1
+     ],
+     [
+      "农民们",
+      3
+     ],
+     [
+      "新鲜货物",
+      6
+     ],
+     [
+      "卖",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "govern",
+  "zh": "统治；管理",
+  "syllables": [
+   "gov",
+   "ern"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Mayors help govern the busy city.",
+    "zh": "市长们协助管理繁忙的城市。",
+    "g": 1,
+    "cz": [
+     [
+      "市长们",
+      0
+     ],
+     [
+      "管理",
+      2
+     ],
+     [
+      "城市",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Laws govern how people drive on the roads.",
+    "zh": "法律管理人们在路上怎么开车。",
+    "g": 2,
+    "cz": [
+     [
+      "法律",
+      1
+     ],
+     [
+      "人们",
+      3
+     ],
+     [
+      "开车",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In many countries, elected leaders govern the country and make important rules for everyone.",
+    "zh": "在许多国家，民选领导人管理国家，并为每个人制定重要规则。",
+    "g": 3,
+    "cz": [
+     [
+      "国家",
+      2
+     ],
+     [
+      "领导人",
+      4
+     ],
+     [
+      "管理",
+      5
+     ],
+     [
+      "规则",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gown",
+  "zh": "长袍；礼服",
+  "syllables": [
+   "gown"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The bride wore a white gown.",
+    "zh": "新娘穿了一件白色礼服。",
+    "g": 1,
+    "cz": [
+     [
+      "新娘",
+      1
+     ],
+     [
+      "白色礼服",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The doctor put on a blue gown before surgery.",
+    "zh": "医生手术前穿上了蓝色罩衣。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "穿上了",
+      2
+     ],
+     [
+      "蓝色罩衣",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "At the ceremony, every student wore a long black gown and a square hat.",
+    "zh": "在毕业典礼上，每个学生都穿黑色长袍、戴方帽。",
+    "g": 3,
+    "cz": [
+     [
+      "毕业典礼",
+      2
+     ],
+     [
+      "每个学生",
+      7
+     ],
+     [
+      "黑色长袍",
+      9
+     ],
+     [
+      "方帽",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "graduate",
+  "zh": "毕业；毕业生",
+  "syllables": [
+   "grad",
+   "u",
+   "ate"
+  ],
+  "tones": [
+   3,
+   4,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "My cousin will graduate next June.",
+    "zh": "我表哥明年六月毕业。",
+    "g": 1,
+    "cz": [
+     [
+      "表哥",
+      1
+     ],
+     [
+      "明年",
+      4
+     ],
+     [
+      "毕业",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Her sister will graduate from a top university.",
+    "zh": "她姐姐将从一所名牌大学毕业。",
+    "g": 2,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "大学",
+      7
+     ],
+     [
+      "毕业",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He worked in a bookshop to pay fees before he could graduate.",
+    "zh": "他在书店打工挣学费，这样他才能毕业。",
+    "g": 3,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "书店",
+      3
+     ],
+     [
+      "学费",
+      7
+     ],
+     [
+      "毕业",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "graduation",
+  "zh": "毕业典礼",
+  "syllables": [
+   "grad",
+   "u",
+   "a",
+   "tion"
+  ],
+  "tones": [
+   3,
+   4,
+   4,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our graduation party was really fun.",
+    "zh": "我们的毕业派对非常好玩。",
+    "g": 1,
+    "cz": [
+     [
+      "毕业派对",
+      1
+     ],
+     [
+      "非常好玩",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma flew here to watch my graduation ceremony.",
+    "zh": "奶奶坐飞机来看我的毕业典礼。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "来看",
+      2
+     ],
+     [
+      "毕业典礼",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "At the graduation ceremony, the headmaster gave each student a warm handshake.",
+    "zh": "在毕业典礼上，校长和每位学生热情地握手。",
+    "g": 3,
+    "cz": [
+     [
+      "毕业典礼",
+      2
+     ],
+     [
+      "校长",
+      5
+     ],
+     [
+      "握手",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "grain",
+  "zh": "谷物；颗粒",
+  "syllables": [
+   "grain"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Rice is an important grain.",
+    "zh": "稻米是重要的谷物。",
+    "g": 1,
+    "cz": [
+     [
+      "稻米",
+      0
+     ],
+     [
+      "重要的",
+      3
+     ],
+     [
+      "谷物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The farmer stores his grain in tall silver silos.",
+    "zh": "农民把谷物存放在高高的银色粮仓里。",
+    "g": 2,
+    "cz": [
+     [
+      "农民",
+      1
+     ],
+     [
+      "谷物",
+      4
+     ],
+     [
+      "粮仓",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Birds picked up every fallen grain in the field after the harvest.",
+    "zh": "收割结束后，鸟儿把田里每一粒掉落的谷粒都捡起来吃了。",
+    "g": 3,
+    "cz": [
+     [
+      "收割",
+      10
+     ],
+     [
+      "鸟儿",
+      0
+     ],
+     [
+      "谷粒",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "grand",
+  "zh": "宏伟的；盛大",
+  "syllables": [
+   "grand"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "What a grand palace this is!",
+    "zh": "这座宫殿多么宏伟啊！",
+    "g": 1,
+    "cz": [
+     [
+      "宫殿",
+      3
+     ],
+     [
+      "宏伟",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The king held a grand dinner at his castle.",
+    "zh": "国王在城堡里举办了盛大的晚宴。",
+    "g": 2,
+    "cz": [
+     [
+      "国王",
+      0
+     ],
+     [
+      "举办了",
+      2
+     ],
+     [
+      "盛大的",
+      4
+     ],
+     [
+      "晚宴",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The new bridge is so grand that people come just to look at it.",
+    "zh": "这座新桥如此宏伟，人们专门来看它。",
+    "g": 3,
+    "cz": [
+     [
+      "新桥",
+      1
+     ],
+     [
+      "宏伟",
+      5
+     ],
+     [
+      "人们",
+      7
+     ],
+     [
+      "看",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "grandparents",
+  "zh": "祖父母；外祖父母",
+  "syllables": [
+   "grand",
+   "par",
+   "ents"
+  ],
+  "tones": [
+   1,
+   4,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My grandparents live on a farm.",
+    "zh": "我的祖父母住在农场里。",
+    "g": 1,
+    "cz": [
+     [
+      "我的",
+      0
+     ],
+     [
+      "祖父母",
+      1
+     ],
+     [
+      "农场",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Every summer we visit our grandparents in the countryside.",
+    "zh": "每年夏天我们都去乡下看望祖父母。",
+    "g": 2,
+    "cz": [
+     [
+      "夏天",
+      1
+     ],
+     [
+      "看望",
+      5
+     ],
+     [
+      "祖父母",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My grandparents tell wonderful stories about their childhood whenever we have dinner together.",
+    "zh": "每当一起吃晚饭时，我的祖父母都会讲他们童年的精彩故事。",
+    "g": 3,
+    "cz": [
+     [
+      "祖父母",
+      1
+     ],
+     [
+      "童年",
+      7
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "graph",
+  "zh": "图表；曲线图",
+  "syllables": [
+   "graph"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Draw a graph of the results.",
+    "zh": "把结果画成图表。",
+    "g": 1,
+    "cz": [
+     [
+      "画成",
+      0
+     ],
+     [
+      "图表",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The line graph shows how fast the plants grew.",
+    "zh": "折线图显示了植物长得有多快。",
+    "g": 2,
+    "cz": [
+     [
+      "折线图",
+      2
+     ],
+     [
+      "显示了",
+      3
+     ],
+     [
+      "植物",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Ben made a bar graph to compare the heights of five different plants.",
+    "zh": "本画了一张条形图，比较五种不同植物的高度。",
+    "g": 3,
+    "cz": [
+     [
+      "本",
+      0
+     ],
+     [
+      "条形图",
+      4
+     ],
+     [
+      "比较",
+      7
+     ],
+     [
+      "植物",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "grasp",
+  "zh": "抓紧；领会",
+  "syllables": [
+   "grasp"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Grasp the rope with both hands.",
+    "zh": "用双手抓紧绳子。",
+    "g": 1,
+    "cz": [
+     [
+      "用",
+      3
+     ],
+     [
+      "抓紧",
+      0
+     ],
+     [
+      "绳子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "It took time to grasp the new math idea.",
+    "zh": "理解这个新的数学概念需要时间。",
+    "g": 2,
+    "cz": [
+     [
+      "理解",
+      4
+     ],
+     [
+      "新的",
+      6
+     ],
+     [
+      "数学概念",
+      7
+     ],
+     [
+      "时间",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The coach showed us how to grasp the rock safely with both hands.",
+    "zh": "教练向我们示范如何用双手安全地抓住岩石。",
+    "g": 3,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "示范",
+      2
+     ],
+     [
+      "抓住",
+      6
+     ],
+     [
+      "岩石",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "grateful",
+  "zh": "感激的；感谢的",
+  "syllables": [
+   "grate",
+   "ful"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "I am grateful for your help.",
+    "zh": "我很感谢你的帮助。",
+    "g": 1,
+    "cz": [
+     [
+      "我很",
+      0
+     ],
+     [
+      "感谢",
+      2
+     ],
+     [
+      "帮助",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We are grateful to the brave firefighters.",
+    "zh": "我们对勇敢的消防员深表感激。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "消防员",
+      6
+     ],
+     [
+      "感激",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "He wrote a card because he was grateful for the nurse's kind care.",
+    "zh": "他写了一张卡片，因为他对护士的悉心照顾心怀感激。",
+    "g": 3,
+    "cz": [
+     [
+      "卡片",
+      3
+     ],
+     [
+      "护士",
+      10
+     ],
+     [
+      "感激",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "gravity",
+  "zh": "重力；引力",
+  "syllables": [
+   "grav",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Gravity pulls falling apples down.",
+    "zh": "重力让下落的苹果往下掉。",
+    "g": 1,
+    "cz": [
+     [
+      "重力",
+      0
+     ],
+     [
+      "苹果",
+      3
+     ],
+     [
+      "往下掉",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "On the moon, gravity is much weaker than here.",
+    "zh": "在月球上，重力比在这里弱得多。",
+    "g": 2,
+    "cz": [
+     [
+      "月球上",
+      2
+     ],
+     [
+      "重力",
+      3
+     ],
+     [
+      "弱得多",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Without gravity, the rain would never fall down and the rivers would stop flowing.",
+    "zh": "如果没有重力，雨水永远不会落下，河流也会停止流动。",
+    "g": 3,
+    "cz": [
+     [
+      "重力",
+      1
+     ],
+     [
+      "雨水",
+      3
+     ],
+     [
+      "河流",
+      10
+     ],
+     [
+      "流动",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "greece",
+  "zh": "希腊",
+  "syllables": [
+   "greece"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My aunt studies history in Greece.",
+    "zh": "我姑姑在希腊学历史。",
+    "g": 1,
+    "cz": [
+     [
+      "姑姑",
+      1
+     ],
+     [
+      "希腊",
+      5
+     ],
+     [
+      "历史",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Many old stories about gods come from ancient Greece.",
+    "zh": "许多关于神的古老故事来自古希腊。",
+    "g": 2,
+    "cz": [
+     [
+      "神",
+      4
+     ],
+     [
+      "故事",
+      2
+     ],
+     [
+      "古希腊",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Our family sailed around the islands of Greece and ate fresh fish every day.",
+    "zh": "我们全家乘船游览了希腊的岛屿，每天都吃新鲜的鱼。",
+    "g": 3,
+    "cz": [
+     [
+      "全家",
+      1
+     ],
+     [
+      "希腊",
+      7
+     ],
+     [
+      "岛屿",
+      5
+     ],
+     [
+      "鱼",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "greedy",
+  "zh": "贪婪的；贪心",
+  "syllables": [
+   "gree",
+   "dy"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The greedy king wanted more gold.",
+    "zh": "贪婪的国王想要更多金子。",
+    "g": 1,
+    "cz": [
+     [
+      "贪婪的",
+      1
+     ],
+     [
+      "国王",
+      2
+     ],
+     [
+      "更多金子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Do not be greedy and eat all the cakes.",
+    "zh": "别太贪心，把蛋糕全吃了。",
+    "g": 2,
+    "cz": [
+     [
+      "别太",
+      0
+     ],
+     [
+      "贪心",
+      3
+     ],
+     [
+      "蛋糕",
+      5
+     ],
+     [
+      "全吃了",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the greedy fisherman wished for a bigger house each time.",
+    "zh": "故事里，贪心的渔夫每次都许愿要更大的房子。",
+    "g": 3,
+    "cz": [
+     [
+      "故事里",
+      1
+     ],
+     [
+      "贪心的",
+      4
+     ],
+     [
+      "渔夫",
+      5
+     ],
+     [
+      "许愿",
+      6
+     ],
+     [
+      "房子",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "greek",
+  "zh": "希腊的；希腊语",
+  "syllables": [
+   "greek"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We learned a Greek dance today.",
+    "zh": "我们今天学了一支希腊舞蹈。",
+    "g": 1,
+    "cz": [
+     [
+      "希腊舞蹈",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The museum shows old Greek statues of white marble.",
+    "zh": "博物馆展示古老的白色大理石希腊雕像。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "大理石",
+      8
+     ],
+     [
+      "希腊雕像",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My pen friend from Athens wrote to me in Greek last week.",
+    "zh": "我雅典的笔友上周用希腊语给我写了信。",
+    "g": 3,
+    "cz": [
+     [
+      "雅典",
+      4
+     ],
+     [
+      "笔友",
+      2
+     ],
+     [
+      "上周",
+      10
+     ],
+     [
+      "希腊语",
+      9
+     ]
+    ]
+   }
+  ]
+ }
+]

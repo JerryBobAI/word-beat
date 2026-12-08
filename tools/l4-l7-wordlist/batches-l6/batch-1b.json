@@ -1,0 +1,2077 @@
+[
+ {
+  "word": "bind",
+  "zh": "捆，绑",
+  "syllables": [
+   "bind"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Ropes bind the box.",
+    "zh": "绳子捆住箱子。",
+    "g": 1,
+    "cz": [
+     [
+      "绳子",
+      0
+     ],
+     [
+      "捆住",
+      1
+     ],
+     [
+      "箱子",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "These bands bind the books together.",
+    "zh": "这些带子把这些书捆在一起。",
+    "g": 2,
+    "cz": [
+     [
+      "这些带子",
+      0
+     ],
+     [
+      "这些书",
+      4
+     ],
+     [
+      "捆",
+      2
+     ],
+     [
+      "在一起",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The magician will bind the box with a magic rope tonight.",
+    "zh": "魔术师今晚将用魔法绳把箱子绑起来。",
+    "g": 3,
+    "cz": [
+     [
+      "魔术师",
+      1
+     ],
+     [
+      "今晚",
+      10
+     ],
+     [
+      "魔法绳",
+      9
+     ],
+     [
+      "箱子",
+      5
+     ],
+     [
+      "绑",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bitterly",
+  "zh": "伤心地",
+  "syllables": [
+   "bit",
+   "ter",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "She cried bitterly all night.",
+    "zh": "她整夜伤心地哭着。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "整夜",
+      3
+     ],
+     [
+      "伤心地",
+      2
+     ],
+     [
+      "哭着",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The little boy complained bitterly about the cold soup.",
+    "zh": "小男孩苦苦抱怨汤太凉了。",
+    "g": 2,
+    "cz": [
+     [
+      "小男孩",
+      2
+     ],
+     [
+      "苦苦",
+      4
+     ],
+     [
+      "抱怨",
+      3
+     ],
+     [
+      "汤",
+      8
+     ],
+     [
+      "太凉",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandma shook her head bitterly when she saw the broken old photo.",
+    "zh": "奶奶看到那张破旧的老照片时，伤心地摇了摇头。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "看到",
+      7
+     ],
+     [
+      "破旧的老照片",
+      9
+     ],
+     [
+      "伤心地",
+      4
+     ],
+     [
+      "摇了摇头",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "blade",
+  "zh": "刀刃，叶片",
+  "syllables": [
+   "blade"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The knife has a sharp blade.",
+    "zh": "这把刀有锋利的刀刃。",
+    "g": 1,
+    "cz": [
+     [
+      "这把刀",
+      1
+     ],
+     [
+      "有",
+      2
+     ],
+     [
+      "锋利",
+      4
+     ],
+     [
+      "刀刃",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Green blades of grass grew in the yard.",
+    "zh": "绿色的草叶长在院子里。",
+    "g": 2,
+    "cz": [
+     [
+      "绿色",
+      0
+     ],
+     [
+      "草叶",
+      1
+     ],
+     [
+      "长",
+      4
+     ],
+     [
+      "院子里",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Dad cut his finger on the sharp blade of the new knife.",
+    "zh": "爸爸被新刀的锋利刀刃割到了手指。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "新刀",
+      10
+     ],
+     [
+      "锋利",
+      6
+     ],
+     [
+      "刀刃",
+      7
+     ],
+     [
+      "割到了",
+      1
+     ],
+     [
+      "手指",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "blast",
+  "zh": "爆炸",
+  "syllables": [
+   "blast"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We heard a loud blast.",
+    "zh": "我们听到一声巨大的爆炸。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "听到",
+      1
+     ],
+     [
+      "爆炸",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A cold blast of wind blew the door open.",
+    "zh": "一阵寒风吹开了门。",
+    "g": 2,
+    "cz": [
+     [
+      "一阵",
+      0
+     ],
+     [
+      "寒风",
+      2
+     ],
+     [
+      "吹开了",
+      5
+     ],
+     [
+      "门",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The workers set off a safe blast to break the big rocks.",
+    "zh": "工人们放了一次安全的爆破，来炸开那些大石头。",
+    "g": 3,
+    "cz": [
+     [
+      "工人们",
+      1
+     ],
+     [
+      "放了",
+      2
+     ],
+     [
+      "安全的爆破",
+      6
+     ],
+     [
+      "炸开",
+      8
+     ],
+     [
+      "大石头",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "blaze",
+  "zh": "火焰；大火",
+  "syllables": [
+   "blaze"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The campfire was a big blaze.",
+    "zh": "营火是一片大火焰。",
+    "g": 1,
+    "cz": [
+     [
+      "营火",
+      1
+     ],
+     [
+      "大火焰",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The small fire soon grew into a hot blaze.",
+    "zh": "小火很快变成了炽热的大火。",
+    "g": 2,
+    "cz": [
+     [
+      "小火",
+      1
+     ],
+     [
+      "很快",
+      3
+     ],
+     [
+      "变成了",
+      4
+     ],
+     [
+      "炽热",
+      7
+     ],
+     [
+      "大火",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The firefighters put out the dangerous blaze before it reached the houses.",
+    "zh": "消防员在大火蔓延到房子之前扑灭了它。",
+    "g": 3,
+    "cz": [
+     [
+      "消防员",
+      1
+     ],
+     [
+      "大火",
+      6
+     ],
+     [
+      "蔓延",
+      9
+     ],
+     [
+      "房子",
+      11
+     ],
+     [
+      "扑灭了",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "blend",
+  "zh": "混合",
+  "syllables": [
+   "blend"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Blend the milk and juice.",
+    "zh": "把牛奶和果汁混合。",
+    "g": 1,
+    "cz": [
+     [
+      "牛奶",
+      2
+     ],
+     [
+      "果汁",
+      4
+     ],
+     [
+      "混合",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Blue and yellow blend into a nice green.",
+    "zh": "蓝色和黄色混合成漂亮的绿色。",
+    "g": 2,
+    "cz": [
+     [
+      "蓝色",
+      0
+     ],
+     [
+      "黄色",
+      2
+     ],
+     [
+      "混合",
+      3
+     ],
+     [
+      "绿色",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Mom will blend the fruit and yogurt into a sweet smoothie for us.",
+    "zh": "妈妈会把水果和酸奶打成好喝的奶昔给我们。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "水果",
+      4
+     ],
+     [
+      "酸奶",
+      6
+     ],
+     [
+      "打成",
+      2
+     ],
+     [
+      "奶昔",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bloom",
+  "zh": "开花",
+  "syllables": [
+   "bloom"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The roses bloom in May.",
+    "zh": "玫瑰在五月开花。",
+    "g": 1,
+    "cz": [
+     [
+      "玫瑰",
+      1
+     ],
+     [
+      "五月",
+      4
+     ],
+     [
+      "开花",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Pink flowers bloom all over the garden now.",
+    "zh": "粉色的花现在开满了花园。",
+    "g": 2,
+    "cz": [
+     [
+      "粉色",
+      0
+     ],
+     [
+      "花",
+      1
+     ],
+     [
+      "开满",
+      2
+     ],
+     [
+      "花园",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "When spring comes, the cherry trees bloom and look like pink clouds.",
+    "zh": "春天来了，樱花树开花了，看起来像粉色的云。",
+    "g": 3,
+    "cz": [
+     [
+      "春天",
+      1
+     ],
+     [
+      "樱花树",
+      4
+     ],
+     [
+      "开花",
+      6
+     ],
+     [
+      "像",
+      8
+     ],
+     [
+      "粉色的云",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "blossom",
+  "zh": "花朵，开花",
+  "syllables": [
+   "blos",
+   "som"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The apple tree has white blossom.",
+    "zh": "苹果树开了白色的花。",
+    "g": 1,
+    "cz": [
+     [
+      "苹果树",
+      1
+     ],
+     [
+      "白色",
+      4
+     ],
+     [
+      "花",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Cherry blossoms fall like soft snow in April.",
+    "zh": "樱花花瓣在四月像软软的雪一样落下。",
+    "g": 2,
+    "cz": [
+     [
+      "樱花花瓣",
+      1
+     ],
+     [
+      "四月",
+      7
+     ],
+     [
+      "像",
+      3
+     ],
+     [
+      "雪",
+      5
+     ],
+     [
+      "落下",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The peach trees near our school are covered in sweet pink blossom today.",
+    "zh": "我们学校附近的桃树今天开满了甜甜的粉花。",
+    "g": 3,
+    "cz": [
+     [
+      "我们学校",
+      5
+     ],
+     [
+      "桃树",
+      2
+     ],
+     [
+      "今天",
+      12
+     ],
+     [
+      "开满",
+      7
+     ],
+     [
+      "粉花",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "boast",
+  "zh": "吹嘘，夸口",
+  "syllables": [
+   "boast"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't boast about your toys.",
+    "zh": "不要吹嘘你的玩具。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "吹嘘",
+      1
+     ],
+     [
+      "玩具",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He likes to boast about his high scores.",
+    "zh": "他喜欢吹嘘自己的高分。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "吹嘘",
+      3
+     ],
+     [
+      "高分",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The proud peacock will boast about its beautiful tail to all the birds.",
+    "zh": "骄傲的孔雀会向所有鸟儿吹嘘自己漂亮的尾巴。",
+    "g": 3,
+    "cz": [
+     [
+      "骄傲",
+      1
+     ],
+     [
+      "孔雀",
+      2
+     ],
+     [
+      "鸟儿",
+      12
+     ],
+     [
+      "吹嘘",
+      4
+     ],
+     [
+      "漂亮的尾巴",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bold",
+  "zh": "大胆的",
+  "syllables": [
+   "bold"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The bold boy spoke first.",
+    "zh": "大胆的男孩先发言。",
+    "g": 1,
+    "cz": [
+     [
+      "大胆",
+      1
+     ],
+     [
+      "男孩",
+      2
+     ],
+     [
+      "先",
+      4
+     ],
+     [
+      "发言",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Be bold and ask the teacher your question.",
+    "zh": "大胆一点，去问老师你的问题。",
+    "g": 2,
+    "cz": [
+     [
+      "大胆",
+      1
+     ],
+     [
+      "问",
+      3
+     ],
+     [
+      "老师",
+      5
+     ],
+     [
+      "问题",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "My bold little sister asked the famous writer a question after his talk.",
+    "zh": "我大胆的小妹妹在那位著名作家演讲后问了他一个问题。",
+    "g": 3,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "大胆",
+      1
+     ],
+     [
+      "小妹妹",
+      3
+     ],
+     [
+      "著名作家",
+      7
+     ],
+     [
+      "问",
+      4
+     ],
+     [
+      "问题",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bolt",
+  "zh": "螺钉；闪电",
+  "syllables": [
+   "bolt"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The bolt hit the tree.",
+    "zh": "闪电击中了那棵树。",
+    "g": 1,
+    "cz": [
+     [
+      "闪电",
+      1
+     ],
+     [
+      "击中",
+      2
+     ],
+     [
+      "树",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A bolt of lightning lit up the dark sky.",
+    "zh": "一道闪电照亮了黑暗的天空。",
+    "g": 2,
+    "cz": [
+     [
+      "一道",
+      0
+     ],
+     [
+      "闪电",
+      1
+     ],
+     [
+      "照亮",
+      4
+     ],
+     [
+      "黑暗",
+      7
+     ],
+     [
+      "天空",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "During the storm, a huge bolt hit the old tower with a loud crash.",
+    "zh": "暴风雨中，一道巨大的闪电击中旧塔，发出很大的响声。",
+    "g": 3,
+    "cz": [
+     [
+      "暴风雨中",
+      2
+     ],
+     [
+      "巨大的闪电",
+      5
+     ],
+     [
+      "击中",
+      6
+     ],
+     [
+      "旧塔",
+      9
+     ],
+     [
+      "响声",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "boost",
+  "zh": "提升，增强",
+  "syllables": [
+   "boost"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "This drink will boost my energy.",
+    "zh": "这种饮料会提升我的精力。",
+    "g": 1,
+    "cz": [
+     [
+      "饮料",
+      1
+     ],
+     [
+      "提升",
+      3
+     ],
+     [
+      "精力",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Eating breakfast helps boost your brain power.",
+    "zh": "吃早餐有助于增强你的脑力。",
+    "g": 2,
+    "cz": [
+     [
+      "吃早餐",
+      1
+     ],
+     [
+      "有助于",
+      2
+     ],
+     [
+      "增强",
+      3
+     ],
+     [
+      "脑力",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our team won the game, and the win gave us a big boost.",
+    "zh": "我们队赢了比赛，这场胜利给了我们很大的鼓舞。",
+    "g": 3,
+    "cz": [
+     [
+      "我们队",
+      1
+     ],
+     [
+      "赢了",
+      2
+     ],
+     [
+      "比赛",
+      4
+     ],
+     [
+      "鼓舞",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bore",
+  "zh": "使厌烦",
+  "syllables": [
+   "bore"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Long talks often bore Tom.",
+    "zh": "冗长的讲话常让汤姆厌烦。",
+    "g": 1,
+    "cz": [
+     [
+      "讲话",
+      1
+     ],
+     [
+      "汤姆",
+      4
+     ],
+     [
+      "厌烦",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The long movie bore the sleepy children a lot.",
+    "zh": "这部电影让困倦的孩子们很厌烦。",
+    "g": 2,
+    "cz": [
+     [
+      "电影",
+      2
+     ],
+     [
+      "孩子们",
+      6
+     ],
+     [
+      "厌烦",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa's very long story about fish bored me until I fell asleep.",
+    "zh": "爷爷那段很长的钓鱼故事让我无聊到睡着了。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "很长的",
+      2
+     ],
+     [
+      "钓鱼",
+      5
+     ],
+     [
+      "故事",
+      3
+     ],
+     [
+      "无聊",
+      6
+     ],
+     [
+      "睡着了",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bosom",
+  "zh": "怀；胸",
+  "syllables": [
+   "bos",
+   "om"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Hold the chick to your bosom.",
+    "zh": "把小鸡抱在你怀里。",
+    "g": 1,
+    "cz": [
+     [
+      "小鸡",
+      2
+     ],
+     [
+      "抱",
+      0
+     ],
+     [
+      "怀里",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mom held the tiny kitten against her warm bosom.",
+    "zh": "妈妈把小猫咪抱在温暖的怀里。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "小猫咪",
+      4
+     ],
+     [
+      "抱",
+      1
+     ],
+     [
+      "怀里",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The tired baby fell asleep in its mother's soft and warm bosom.",
+    "zh": "疲倦的宝宝在妈妈柔软温暖的怀里睡着了。",
+    "g": 3,
+    "cz": [
+     [
+      "疲倦",
+      1
+     ],
+     [
+      "宝宝",
+      2
+     ],
+     [
+      "妈妈",
+      7
+     ],
+     [
+      "怀里",
+      11
+     ],
+     [
+      "睡着了",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bough",
+  "zh": "大树枝",
+  "syllables": [
+   "bough"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A bird sat on the bough.",
+    "zh": "一只鸟坐在大树枝上。",
+    "g": 1,
+    "cz": [
+     [
+      "一只",
+      0
+     ],
+     [
+      "鸟",
+      1
+     ],
+     [
+      "坐",
+      2
+     ],
+     [
+      "大树枝",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The cat climbed along the thick bough.",
+    "zh": "猫沿着粗壮的大树枝爬。",
+    "g": 2,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "粗壮",
+      5
+     ],
+     [
+      "大树枝",
+      6
+     ],
+     [
+      "爬",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The wind broke a heavy bough off the old pine tree last night.",
+    "zh": "昨晚大风把老松树的一根粗大树枝刮断了。",
+    "g": 3,
+    "cz": [
+     [
+      "昨晚",
+      12
+     ],
+     [
+      "大风",
+      1
+     ],
+     [
+      "老松树",
+      8
+     ],
+     [
+      "粗大树枝",
+      5
+     ],
+     [
+      "刮断",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brandy",
+  "zh": "白兰地酒",
+  "syllables": [
+   "bran",
+   "dy"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandpa keeps a bottle of brandy.",
+    "zh": "爷爷存着一瓶白兰地。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "一瓶",
+      2
+     ],
+     [
+      "白兰地",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mom uses brandy to make the fruit cake.",
+    "zh": "妈妈用白兰地做水果蛋糕。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "白兰地",
+      2
+     ],
+     [
+      "水果蛋糕",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The chef poured some sweet brandy over the warm pears before serving them.",
+    "zh": "厨师在上桌前往温热的梨上倒了些甜白兰地。",
+    "g": 3,
+    "cz": [
+     [
+      "厨师",
+      1
+     ],
+     [
+      "上桌前",
+      10
+     ],
+     [
+      "梨",
+      9
+     ],
+     [
+      "倒了",
+      2
+     ],
+     [
+      "甜白兰地",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brass",
+  "zh": "黄铜",
+  "syllables": [
+   "brass"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This bell is made of brass.",
+    "zh": "这口钟是黄铜做的。",
+    "g": 1,
+    "cz": [
+     [
+      "钟",
+      1
+     ],
+     [
+      "黄铜",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad polished the brass lamp until it shone.",
+    "zh": "爸爸把黄铜灯擦得发亮。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "黄铜灯",
+      3
+     ],
+     [
+      "擦",
+      1
+     ],
+     [
+      "发亮",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The door handle of our classroom is made of yellow brass and feels cold.",
+    "zh": "我们教室的门把手是黄铜做的，摸起来很凉。",
+    "g": 3,
+    "cz": [
+     [
+      "我们教室",
+      5
+     ],
+     [
+      "门把手",
+      2
+     ],
+     [
+      "黄铜",
+      10
+     ],
+     [
+      "摸起来",
+      12
+     ],
+     [
+      "凉",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "breadth",
+  "zh": "宽度",
+  "syllables": [
+   "breadth"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Measure the breadth of the desk.",
+    "zh": "量一量桌子的宽度。",
+    "g": 1,
+    "cz": [
+     [
+      "量",
+      0
+     ],
+     [
+      "桌子",
+      5
+     ],
+     [
+      "宽度",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The breadth of the river surprised the young visitors.",
+    "zh": "河的宽度让年轻的游客们吃惊。",
+    "g": 2,
+    "cz": [
+     [
+      "河",
+      4
+     ],
+     [
+      "宽度",
+      1
+     ],
+     [
+      "游客",
+      8
+     ],
+     [
+      "吃惊",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We used a long ruler to find the breadth of the big window.",
+    "zh": "我们用长尺子量出了大窗户的宽度。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "长尺子",
+      4
+     ],
+     [
+      "量出",
+      6
+     ],
+     [
+      "大窗户",
+      12
+     ],
+     [
+      "宽度",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "breed",
+  "zh": "繁殖；品种",
+  "syllables": [
+   "breed"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Frogs breed in the pond.",
+    "zh": "青蛙在池塘里繁殖。",
+    "g": 1,
+    "cz": [
+     [
+      "青蛙",
+      0
+     ],
+     [
+      "池塘",
+      4
+     ],
+     [
+      "繁殖",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Pandas breed very slowly, so they are rare.",
+    "zh": "熊猫繁殖得很慢，所以很稀少。",
+    "g": 2,
+    "cz": [
+     [
+      "熊猫",
+      0
+     ],
+     [
+      "繁殖",
+      1
+     ],
+     [
+      "很慢",
+      3
+     ],
+     [
+      "稀少",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The farmer keeps a gentle breed of sheep with soft white wool.",
+    "zh": "农夫养着一种温顺的绵羊品种，毛又软又白。",
+    "g": 3,
+    "cz": [
+     [
+      "农夫",
+      1
+     ],
+     [
+      "养",
+      2
+     ],
+     [
+      "温顺",
+      4
+     ],
+     [
+      "绵羊品种",
+      5
+     ],
+     [
+      "又软又白",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "breeze",
+  "zh": "微风",
+  "syllables": [
+   "breeze"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A cool breeze touched my face.",
+    "zh": "一阵凉风拂过我的脸。",
+    "g": 1,
+    "cz": [
+     [
+      "一阵",
+      0
+     ],
+     [
+      "凉风",
+      2
+     ],
+     [
+      "拂过",
+      3
+     ],
+     [
+      "脸",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The soft breeze made the leaves dance happily.",
+    "zh": "微风让树叶快乐地跳舞。",
+    "g": 2,
+    "cz": [
+     [
+      "微风",
+      2
+     ],
+     [
+      "树叶",
+      5
+     ],
+     [
+      "跳舞",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "We flew our kite in the park when a warm breeze came by.",
+    "zh": "当一阵暖风吹来时，我们在公园里放风筝。",
+    "g": 3,
+    "cz": [
+     [
+      "暖风",
+      10
+     ],
+     [
+      "我们",
+      0
+     ],
+     [
+      "公园",
+      6
+     ],
+     [
+      "放风筝",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brighten",
+  "zh": "使明亮",
+  "syllables": [
+   "bright",
+   "en"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Lamps brighten the dark room.",
+    "zh": "灯把黑暗的房间照亮了。",
+    "g": 1,
+    "cz": [
+     [
+      "灯",
+      0
+     ],
+     [
+      "房间",
+      4
+     ],
+     [
+      "照亮",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Yellow paint will brighten this old wall.",
+    "zh": "黄色油漆会让这面旧墙变亮。",
+    "g": 2,
+    "cz": [
+     [
+      "黄色油漆",
+      1
+     ],
+     [
+      "旧墙",
+      5
+     ],
+     [
+      "变亮",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The morning sun always brightens our kitchen with warm golden light.",
+    "zh": "早晨的阳光总是用温暖的金光照亮我们的厨房。",
+    "g": 3,
+    "cz": [
+     [
+      "早晨的阳光",
+      2
+     ],
+     [
+      "金光",
+      9
+     ],
+     [
+      "照亮",
+      4
+     ],
+     [
+      "厨房",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brim",
+  "zh": "帽檐；边缘",
+  "syllables": [
+   "brim"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Fill my cup to the brim.",
+    "zh": "把我的杯子满到杯口。",
+    "g": 1,
+    "cz": [
+     [
+      "杯子",
+      2
+     ],
+     [
+      "杯口",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Rain drops were falling from the hat's wide brim.",
+    "zh": "雨滴从宽宽的帽檐上滴落下来。",
+    "g": 2,
+    "cz": [
+     [
+      "雨滴",
+      0
+     ],
+     [
+      "帽檐",
+      8
+     ],
+     [
+      "滴落下来",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The little teacup was filled to the brim with hot sweet tea.",
+    "zh": "小茶杯里盛满了滚烫的甜茶，一直满到杯口。",
+    "g": 3,
+    "cz": [
+     [
+      "小茶杯",
+      2
+     ],
+     [
+      "甜茶",
+      11
+     ],
+     [
+      "满到杯口",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brisk",
+  "zh": "轻快的",
+  "syllables": [
+   "brisk"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We took a brisk walk.",
+    "zh": "我们进行了一次轻快的散步。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "一次",
+      2
+     ],
+     [
+      "轻快",
+      3
+     ],
+     [
+      "散步",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The fresh morning air made everyone feel brisk.",
+    "zh": "清新的晨间空气让每个人都很精神。",
+    "g": 2,
+    "cz": [
+     [
+      "晨间空气",
+      2
+     ],
+     [
+      "每个人",
+      5
+     ],
+     [
+      "精神",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa enjoys a brisk walk around the lake every sunny morning.",
+    "zh": "爷爷喜欢在每个晴朗的早晨绕着湖轻快地散步。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "晴朗",
+      9
+     ],
+     [
+      "轻快",
+      3
+     ],
+     [
+      "散步",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bristle",
+  "zh": "竖起；刚毛",
+  "syllables": [
+   "bris",
+   "tle"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The angry cat's fur bristled.",
+    "zh": "发怒的猫毛都竖了起来。",
+    "g": 1,
+    "cz": [
+     [
+      "发怒",
+      1
+     ],
+     [
+      "猫毛",
+      3
+     ],
+     [
+      "竖",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The hedgehog's sharp hairs bristle when it feels danger.",
+    "zh": "刺猬感到危险时硬毛会竖起。",
+    "g": 2,
+    "cz": [
+     [
+      "刺猬",
+      1
+     ],
+     [
+      "危险",
+      8
+     ],
+     [
+      "硬毛",
+      3
+     ],
+     [
+      "竖起",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little porcupine raised its back and its sharp quills bristled in the sun.",
+    "zh": "小豪猪弓起背，身上的尖刺在阳光下根根竖立。",
+    "g": 3,
+    "cz": [
+     [
+      "小豪猪",
+      2
+     ],
+     [
+      "尖刺",
+      9
+     ],
+     [
+      "阳光",
+      13
+     ],
+     [
+      "竖立",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "brittle",
+  "zh": "易碎的",
+  "syllables": [
+   "brit",
+   "tle"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Dry leaves are thin and brittle.",
+    "zh": "干树叶又薄又脆。",
+    "g": 1,
+    "cz": [
+     [
+      "干树叶",
+      1
+     ],
+     [
+      "又薄又脆",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Be careful with the brittle old paper book.",
+    "zh": "这本书的旧纸很脆，要小心。",
+    "g": 2,
+    "cz": [
+     [
+      "旧纸",
+      5
+     ],
+     [
+      "脆",
+      4
+     ],
+     [
+      "小心",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The frozen cookie looked fine but broke into small brittle pieces at once.",
+    "zh": "那块冻饼干看起来没事，却一下子脆裂成了小块。",
+    "g": 3,
+    "cz": [
+     [
+      "冻饼干",
+      2
+     ],
+     [
+      "一下子",
+      12
+     ],
+     [
+      "脆",
+      9
+     ],
+     [
+      "裂",
+      6
+     ],
+     [
+      "小块",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]

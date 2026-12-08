@@ -1,0 +1,1813 @@
+[
+ {
+  "word": "submerge",
+  "zh": "淹没；浸没",
+  "syllables": [
+   "sub",
+   "merge"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Heavy rain can submerge this road.",
+    "zh": "大雨能淹没这条路。",
+    "g": 1,
+    "cz": [
+     [
+      "大雨",
+      1
+     ],
+     [
+      "淹没",
+      3
+     ],
+     [
+      "路",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The flood could submerge the fields near our school.",
+    "zh": "洪水可能会淹没我们学校附近的田地。",
+    "g": 2,
+    "cz": [
+     [
+      "洪水",
+      1
+     ],
+     [
+      "淹没",
+      3
+     ],
+     [
+      "田地",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The flood was deep enough to submerge the first floor of that house.",
+    "zh": "洪水很深，足以淹没那座房子的一楼。",
+    "g": 3,
+    "cz": [
+     [
+      "洪水",
+      1
+     ],
+     [
+      "淹没",
+      6
+     ],
+     [
+      "一楼",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "subsequent",
+  "zh": "随后的",
+  "syllables": [
+   "sub",
+   "se",
+   "quent"
+  ],
+  "tones": [
+   5,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The subsequent days were sunny.",
+    "zh": "随后的几天都是晴天。",
+    "g": 1,
+    "cz": [
+     [
+      "随后的几天",
+      1
+     ],
+     [
+      "晴天",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The bus left, and the subsequent wait was long.",
+    "zh": "公交车开走了，随后的等待很漫长。",
+    "g": 2,
+    "cz": [
+     [
+      "公交车",
+      1
+     ],
+     [
+      "随后的等待",
+      5
+     ],
+     [
+      "漫长",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "On Monday it rained, but the subsequent days were warm and full of sunshine.",
+    "zh": "周一下了雨，但随后几天都很温暖，阳光充足。",
+    "g": 3,
+    "cz": [
+     [
+      "周一",
+      1
+     ],
+     [
+      "随后几天",
+      6
+     ],
+     [
+      "温暖",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "subsidy",
+  "zh": "补贴",
+  "syllables": [
+   "sub",
+   "si",
+   "dy"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The farm gets a subsidy.",
+    "zh": "这家农场领取补贴。",
+    "g": 1,
+    "cz": [
+     [
+      "农场",
+      1
+     ],
+     [
+      "补贴",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The government gives farmers a subsidy every spring.",
+    "zh": "政府每年春天给农民发放补贴。",
+    "g": 2,
+    "cz": [
+     [
+      "政府",
+      1
+     ],
+     [
+      "农民",
+      3
+     ],
+     [
+      "补贴",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My uncle keeps bees, and a state subsidy helps him buy new hives.",
+    "zh": "我叔叔养蜂，一笔国家补贴帮他买了新蜂箱。",
+    "g": 3,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "补贴",
+      7
+     ],
+     [
+      "蜂箱",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "substance",
+  "zh": "物质",
+  "syllables": [
+   "sub",
+   "stance"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Salt is a white substance.",
+    "zh": "盐是一种白色物质。",
+    "g": 1,
+    "cz": [
+     [
+      "盐",
+      0
+     ],
+     [
+      "物质",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Water is the substance we need most for life.",
+    "zh": "水是我们生存最需要的物质。",
+    "g": 2,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "物质",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher showed us a strange substance that changes color in warm water.",
+    "zh": "老师给我们看了一种在温水中会变色的奇特物质。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "温水",
+      11
+     ],
+     [
+      "物质",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "substantial",
+  "zh": "大量的",
+  "syllables": [
+   "sub",
+   "stan",
+   "tial"
+  ],
+  "tones": [
+   5,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We made substantial progress today.",
+    "zh": "我们今天取得了很大的进步。",
+    "g": 1,
+    "cz": [
+     [
+      "很大的",
+      2
+     ],
+     [
+      "进步",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The library bought a substantial number of new books.",
+    "zh": "图书馆购买了大量的新书。",
+    "g": 2,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "大量的",
+      4
+     ],
+     [
+      "新书",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After the storm, the town needed a substantial amount of help to repair roofs.",
+    "zh": "风暴过后，镇上需要大量援助来修屋顶。",
+    "g": 3,
+    "cz": [
+     [
+      "风暴",
+      2
+     ],
+     [
+      "镇上",
+      4
+     ],
+     [
+      "大量",
+      7
+     ],
+     [
+      "修屋顶",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "subtract",
+  "zh": "减去",
+  "syllables": [
+   "sub",
+   "tract"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Now subtract five from nine.",
+    "zh": "现在从九里减去五。",
+    "g": 1,
+    "cz": [
+     [
+      "现在",
+      0
+     ],
+     [
+      "减去",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Add six, then subtract two to get the answer.",
+    "zh": "先加六，再减去二，就得到答案。",
+    "g": 2,
+    "cz": [
+     [
+      "加",
+      1
+     ],
+     [
+      "减去",
+      3
+     ],
+     [
+      "答案",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In math class today, we learned how to subtract big numbers on the blackboard.",
+    "zh": "今天数学课上，我们学习了如何在黑板上减去大数字。",
+    "g": 3,
+    "cz": [
+     [
+      "数学课",
+      1
+     ],
+     [
+      "黑板上",
+      13
+     ],
+     [
+      "减去",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "suburb",
+  "zh": "郊区",
+  "syllables": [
+   "sub",
+   "urb"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My grandma lives in a suburb.",
+    "zh": "我奶奶住在郊区。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      1
+     ],
+     [
+      "郊区",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Their new house is in a quiet, green suburb.",
+    "zh": "他们的新房子在一个安静、绿化好的郊区。",
+    "g": 2,
+    "cz": [
+     [
+      "新房子",
+      2
+     ],
+     [
+      "郊区",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Dad takes the train from our suburb to his office in the city.",
+    "zh": "爸爸乘火车从郊区赶去市里的办公室。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "火车",
+      3
+     ],
+     [
+      "郊区",
+      6
+     ],
+     [
+      "办公室",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "successfully",
+  "zh": "成功地",
+  "syllables": [
+   "suc",
+   "cess",
+   "ful",
+   "ly"
+  ],
+  "tones": [
+   5,
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "He successfully opened the big box.",
+    "zh": "他成功地打开了那个大箱子。",
+    "g": 1,
+    "cz": [
+     [
+      "成功地",
+      1
+     ],
+     [
+      "箱子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our team successfully finished the hard puzzle before dinner.",
+    "zh": "我们队在晚饭前成功地完成了很难的拼图。",
+    "g": 2,
+    "cz": [
+     [
+      "队",
+      1
+     ],
+     [
+      "晚饭",
+      8
+     ],
+     [
+      "成功地",
+      2
+     ],
+     [
+      "拼图",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The young skater fell twice, but successfully landed her first jump in the end.",
+    "zh": "小滑冰手摔了两次，但最后还是成功地完成了第一个跳跃动作。",
+    "g": 3,
+    "cz": [
+     [
+      "滑冰手",
+      2
+     ],
+     [
+      "两次",
+      4
+     ],
+     [
+      "成功地",
+      6
+     ],
+     [
+      "跳跃",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "succession",
+  "zh": "连续",
+  "syllables": [
+   "suc",
+   "ces",
+   "sion"
+  ],
+  "tones": [
+   5,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He won three games in succession.",
+    "zh": "他连续赢了三场比赛。",
+    "g": 1,
+    "cz": [
+     [
+      "连续",
+      5
+     ],
+     [
+      "三场比赛",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "It rained for five days in succession this week.",
+    "zh": "这周雨连续下了五天。",
+    "g": 2,
+    "cz": [
+     [
+      "这周",
+      8
+     ],
+     [
+      "连续",
+      6
+     ],
+     [
+      "五天",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our school choir sang three songs in succession and got warm claps from everyone.",
+    "zh": "我们学校合唱队连续唱了三首歌，赢得了大家热烈的掌声。",
+    "g": 3,
+    "cz": [
+     [
+      "合唱队",
+      2
+     ],
+     [
+      "连续",
+      7
+     ],
+     [
+      "三首歌",
+      5
+     ],
+     [
+      "掌声",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "successive",
+  "zh": "连续的",
+  "syllables": [
+   "suc",
+   "ces",
+   "sive"
+  ],
+  "tones": [
+   5,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Successive rainy days kept us home.",
+    "zh": "连续的雨天让我们待在家里。",
+    "g": 1,
+    "cz": [
+     [
+      "连续的",
+      0
+     ],
+     [
+      "在家",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The team won five successive games this season.",
+    "zh": "这个队这赛季连续赢了五场比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "队",
+      1
+     ],
+     [
+      "连续",
+      4
+     ],
+     [
+      "五场比赛",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After three successive cold nights, the little lake finally froze hard enough for skating.",
+    "zh": "连续三个寒冷的夜晚之后，小湖终于冻得够硬，可以滑冰了。",
+    "g": 3,
+    "cz": [
+     [
+      "连续",
+      2
+     ],
+     [
+      "湖",
+      7
+     ],
+     [
+      "滑冰",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sufficient",
+  "zh": "足够的",
+  "syllables": [
+   "suf",
+   "fi",
+   "cient"
+  ],
+  "tones": [
+   5,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We have sufficient food for everyone.",
+    "zh": "我们有足够大家吃的食物。",
+    "g": 1,
+    "cz": [
+     [
+      "足够",
+      2
+     ],
+     [
+      "食物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A thin coat is not sufficient on cold days.",
+    "zh": "这么冷的天，一件薄外套是不够的。",
+    "g": 2,
+    "cz": [
+     [
+      "薄外套",
+      2
+     ],
+     [
+      "不够的",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The guide checked that everyone had sufficient water before the long mountain walk.",
+    "zh": "走长长的山路前，向导检查大家带的水是否足够。",
+    "g": 3,
+    "cz": [
+     [
+      "向导",
+      1
+     ],
+     [
+      "水",
+      7
+     ],
+     [
+      "足够",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sufficiently",
+  "zh": "足够地",
+  "syllables": [
+   "suf",
+   "fi",
+   "cient",
+   "ly"
+  ],
+  "tones": [
+   5,
+   3,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The soup is sufficiently cool now.",
+    "zh": "汤现在已经足够凉了。",
+    "g": 1,
+    "cz": [
+     [
+      "汤",
+      1
+     ],
+     [
+      "足够",
+      3
+     ],
+     [
+      "凉",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Wait until the glue is sufficiently dry, then paint.",
+    "zh": "等胶水足够干了再上色。",
+    "g": 2,
+    "cz": [
+     [
+      "胶水",
+      3
+     ],
+     [
+      "足够",
+      5
+     ],
+     [
+      "干了",
+      6
+     ],
+     [
+      "上色",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The cake was sufficiently baked when the kitchen smelled sweet.",
+    "zh": "厨房里飘出甜香时，蛋糕就烤得足够了。",
+    "g": 3,
+    "cz": [
+     [
+      "厨房",
+      7
+     ],
+     [
+      "蛋糕",
+      1
+     ],
+     [
+      "烤",
+      4
+     ],
+     [
+      "足够",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sulphur",
+  "zh": "硫磺",
+  "syllables": [
+   "sul",
+   "phur"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Sulphur is a yellow powder.",
+    "zh": "硫磺是一种黄色粉末。",
+    "g": 1,
+    "cz": [
+     [
+      "硫磺",
+      0
+     ],
+     [
+      "黄色",
+      3
+     ],
+     [
+      "粉末",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In science class we saw yellow sulphur powder.",
+    "zh": "科学课上我们看到了黄色的硫磺粉。",
+    "g": 2,
+    "cz": [
+     [
+      "科学课",
+      1
+     ],
+     [
+      "硫磺粉",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The hot spring smelled strange because the rocks there contain lots of sulphur.",
+    "zh": "温泉闻起来怪怪的，因为那里的岩石含有很多硫磺。",
+    "g": 3,
+    "cz": [
+     [
+      "温泉",
+      2
+     ],
+     [
+      "岩石",
+      7
+     ],
+     [
+      "硫磺",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sum",
+  "zh": "总数",
+  "syllables": [
+   "sum"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The sum is ten now.",
+    "zh": "现在总数是十。",
+    "g": 1,
+    "cz": [
+     [
+      "总数",
+      1
+     ],
+     [
+      "十",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Add these three numbers and tell me the sum.",
+    "zh": "把这三个数加起来，告诉我总数。",
+    "g": 2,
+    "cz": [
+     [
+      "三个数",
+      3
+     ],
+     [
+      "总数",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "We added our scores from three games, and the sum was twenty in total.",
+    "zh": "我们把三局比赛的得分加起来，总数是二十。",
+    "g": 3,
+    "cz": [
+     [
+      "三局",
+      5
+     ],
+     [
+      "得分",
+      3
+     ],
+     [
+      "总数",
+      9
+     ],
+     [
+      "二十",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "summarize",
+  "zh": "总结",
+  "syllables": [
+   "sum",
+   "ma",
+   "rize"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please summarize this short story.",
+    "zh": "请总结一下这个短篇故事。",
+    "g": 1,
+    "cz": [
+     [
+      "总结",
+      1
+     ],
+     [
+      "故事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After reading, Lily can summarize the story quickly.",
+    "zh": "读完书后，莉莉能很快总结出故事内容。",
+    "g": 2,
+    "cz": [
+     [
+      "莉莉",
+      2
+     ],
+     [
+      "总结",
+      4
+     ],
+     [
+      "故事",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to summarize the main ideas of the lesson.",
+    "zh": "老师让我们总结这节课的要点。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "总结",
+      5
+     ],
+     [
+      "要点",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "summit",
+  "zh": "山顶；峰会",
+  "syllables": [
+   "sum",
+   "mit"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We reached the summit at noon.",
+    "zh": "我们中午到达了山顶。",
+    "g": 1,
+    "cz": [
+     [
+      "中午",
+      5
+     ],
+     [
+      "山顶",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The climb to the summit was long and steep.",
+    "zh": "通往山顶的攀登又长又陡。",
+    "g": 2,
+    "cz": [
+     [
+      "山顶",
+      4
+     ],
+     [
+      "攀登",
+      1
+     ],
+     [
+      "陡",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "From the snowy summit, the green valley and the river looked tiny below us.",
+    "zh": "从白雪盖着的山顶往下看，绿色的山谷和河流都显得很小。",
+    "g": 3,
+    "cz": [
+     [
+      "山顶",
+      3
+     ],
+     [
+      "山谷",
+      6
+     ],
+     [
+      "河流",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "superficial",
+  "zh": "表面的",
+  "syllables": [
+   "su",
+   "per",
+   "fi",
+   "cial"
+  ],
+  "tones": [
+   5,
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The cut was only superficial.",
+    "zh": "这道伤口只是表面的。",
+    "g": 1,
+    "cz": [
+     [
+      "伤口",
+      1
+     ],
+     [
+      "表面的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The doctor said the scrape was superficial, not deep.",
+    "zh": "医生说擦伤只是表面上的，不深。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "擦伤",
+      4
+     ],
+     [
+      "表面上的",
+      6
+     ],
+     [
+      "不深",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The nurse cleaned my superficial scrape and put a small bandage on it.",
+    "zh": "护士清洗了我表面的擦伤，还贴上一块小创可贴。",
+    "g": 3,
+    "cz": [
+     [
+      "护士",
+      1
+     ],
+     [
+      "表面的",
+      4
+     ],
+     [
+      "擦伤",
+      5
+     ],
+     [
+      "创可贴",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "supplement",
+  "zh": "补充剂",
+  "syllables": [
+   "sup",
+   "ple",
+   "ment"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I take a vitamin supplement daily.",
+    "zh": "我每天都吃维生素补充剂。",
+    "g": 1,
+    "cz": [
+     [
+      "每天",
+      5
+     ],
+     [
+      "维生素补充剂",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This drink is a calcium supplement for kids.",
+    "zh": "这种饮品是给孩子的钙补充剂。",
+    "g": 2,
+    "cz": [
+     [
+      "饮品",
+      1
+     ],
+     [
+      "孩子",
+      7
+     ],
+     [
+      "钙补充剂",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa takes a fish oil supplement every morning to stay strong and healthy.",
+    "zh": "爷爷每天早上吃鱼油补充剂，保持身体强壮健康。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "早上",
+      7
+     ],
+     [
+      "鱼油补充剂",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surely",
+  "zh": "肯定；想必",
+  "syllables": [
+   "sure",
+   "ly"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "He will surely like this kite.",
+    "zh": "他肯定会喜欢这个风筝。",
+    "g": 1,
+    "cz": [
+     [
+      "肯定",
+      2
+     ],
+     [
+      "风筝",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The lost cat will surely find its way home.",
+    "zh": "走丢的猫肯定能找到回家的路。",
+    "g": 2,
+    "cz": [
+     [
+      "猫",
+      2
+     ],
+     [
+      "肯定",
+      4
+     ],
+     [
+      "回家",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "If we practice every day, our class will surely win the singing contest.",
+    "zh": "如果我们每天练习，我们班肯定能赢下歌咏比赛。",
+    "g": 3,
+    "cz": [
+     [
+      "练习",
+      2
+     ],
+     [
+      "班",
+      6
+     ],
+     [
+      "肯定",
+      8
+     ],
+     [
+      "歌咏比赛",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surgery",
+  "zh": "手术",
+  "syllables": [
+   "sur",
+   "ger",
+   "y"
+  ],
+  "tones": [
+   3,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandma had surgery on her knee.",
+    "zh": "奶奶膝盖做了手术。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "膝盖",
+      5
+     ],
+     [
+      "手术",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The doctor said the small surgery takes one hour.",
+    "zh": "医生说这个小手术要一个小时。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "手术",
+      5
+     ],
+     [
+      "一个小时",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After surgery on his arm, my cousin learned to write with his left hand.",
+    "zh": "手臂做完手术后，我表哥学着用左手写字。",
+    "g": 3,
+    "cz": [
+     [
+      "手臂",
+      4
+     ],
+     [
+      "手术",
+      1
+     ],
+     [
+      "表哥",
+      6
+     ],
+     [
+      "写字",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surname",
+  "zh": "姓",
+  "syllables": [
+   "sur",
+   "name"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Wang is a common surname.",
+    "zh": "王是一个常见的姓。",
+    "g": 1,
+    "cz": [
+     [
+      "王",
+      0
+     ],
+     [
+      "姓",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In China, children usually take their father's surname.",
+    "zh": "在中国，孩子通常随父亲的姓。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子",
+      2
+     ],
+     [
+      "姓",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher wrote every student's surname on the board for the new helper.",
+    "zh": "老师把每个学生的姓都写在黑板上给新同学看。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "姓",
+      5
+     ],
+     [
+      "黑板",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surprising",
+  "zh": "令人惊讶的",
+  "syllables": [
+   "sur",
+   "pris",
+   "ing"
+  ],
+  "tones": [
+   5,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "What a surprising magic trick!",
+    "zh": "多么令人惊讶的魔术啊！",
+    "g": 1,
+    "cz": [
+     [
+      "令人惊讶的",
+      2
+     ],
+     [
+      "魔术",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "It was surprising to see snow in May.",
+    "zh": "五月看到雪真令人惊讶。",
+    "g": 2,
+    "cz": [
+     [
+      "五月",
+      7
+     ],
+     [
+      "令人惊讶",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The quiet new student gave a surprising answer that made the whole class laugh.",
+    "zh": "安静的新同学给出了令人惊讶的回答，逗得全班大笑。",
+    "g": 3,
+    "cz": [
+     [
+      "新同学",
+      3
+     ],
+     [
+      "令人惊讶的",
+      6
+     ],
+     [
+      "全班",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surprisingly",
+  "zh": "出人意料地",
+  "syllables": [
+   "sur",
+   "pris",
+   "ing",
+   "ly"
+  ],
+  "tones": [
+   5,
+   3,
+   5,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Surprisingly, the little bird can talk.",
+    "zh": "出人意料的是，这只小鸟会说话。",
+    "g": 1,
+    "cz": [
+     [
+      "出人意料的是",
+      0
+     ],
+     [
+      "小鸟",
+      3
+     ],
+     [
+      "会说话",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Surprisingly, our team won the relay race this time.",
+    "zh": "出人意料的是，这次我们队赢了接力赛。",
+    "g": 2,
+    "cz": [
+     [
+      "出人意料的是",
+      0
+     ],
+     [
+      "我们队",
+      2
+     ],
+     [
+      "接力赛",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Surprisingly, the shy boy sang the loudest at the school music night.",
+    "zh": "出人意料的是，害羞的男孩在学校音乐之夜唱得最大声。",
+    "g": 3,
+    "cz": [
+     [
+      "出人意料的是",
+      0
+     ],
+     [
+      "男孩",
+      3
+     ],
+     [
+      "音乐之夜",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surrender",
+  "zh": "投降",
+  "syllables": [
+   "sur",
+   "ren",
+   "der"
+  ],
+  "tones": [
+   5,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The tired team had to surrender.",
+    "zh": "疲惫的队伍只好投降。",
+    "g": 1,
+    "cz": [
+     [
+      "队伍",
+      2
+     ],
+     [
+      "投降",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the game, Dad chose to surrender and laughed.",
+    "zh": "游戏里，爸爸选择投降，还大笑起来。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      3
+     ],
+     [
+      "投降",
+      6
+     ],
+     [
+      "大笑",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The small army was surrounded, so the general decided to surrender the next morning.",
+    "zh": "小部队被团团围住，将军决定第二天早上投降。",
+    "g": 3,
+    "cz": [
+     [
+      "部队",
+      2
+     ],
+     [
+      "将军",
+      7
+     ],
+     [
+      "早上",
+      13
+     ],
+     [
+      "投降",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surroundings",
+  "zh": "周围环境",
+  "syllables": [
+   "sur",
+   "round",
+   "ings"
+  ],
+  "tones": [
+   5,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The panda likes its quiet surroundings.",
+    "zh": "熊猫喜欢周围安静的环境。",
+    "g": 1,
+    "cz": [
+     [
+      "熊猫",
+      1
+     ],
+     [
+      "环境",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The rabbit stopped to check its surroundings for danger.",
+    "zh": "兔子停下来观察自己周围的环境有没有危险。",
+    "g": 2,
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "环境",
+      6
+     ],
+     [
+      "危险",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The old turtle moves slowly but always knows its surroundings in the pond.",
+    "zh": "老乌龟爬得很慢，却总是熟悉池塘周围的环境。",
+    "g": 3,
+    "cz": [
+     [
+      "乌龟",
+      2
+     ],
+     [
+      "熟悉",
+      7
+     ],
+     [
+      "池塘",
+      12
+     ],
+     [
+      "环境",
+      9
+     ]
+    ]
+   }
+  ]
+ }
+]

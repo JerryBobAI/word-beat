@@ -1,0 +1,327 @@
+[
+ {
+  "word": "airspace",
+  "zh": "领空",
+  "syllables": ["air", "space"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Planes fly through our airspace.", "zh": "飞机飞过我们的领空。", "g": 1, "cz": [["飞机", 0], ["飞过", 1], ["我们的", 3], ["领空", 4]]},
+   {"t": "The country closed its airspace during the big storm.", "zh": "那个国家在大风暴期间关闭了它的领空。", "g": 2, "cz": [["那个国家", 0], ["大风暴", 8], ["关闭了", 2], ["领空", 4]]},
+   {"t": "The airport must check every plane that wants to enter its busy airspace.", "zh": "机场必须检查每一架想要进入这片繁忙领空的飞机。", "g": 3, "cz": [["机场", 0], ["必须", 2], ["检查", 4], ["每一架", 6], ["进入", 11], ["领空", 12]]}
+  ]
+ },
+ {
+  "word": "alcoholic",
+  "zh": "含酒精的",
+  "syllables": ["al", "co", "hol", "ic"],
+  "tones": [3, 1, 4, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Beer is an alcoholic drink.", "zh": "啤酒是一种含酒精的饮料。", "g": 1, "cz": [["啤酒", 0], ["含酒精的", 3], ["饮料", 4]]},
+   {"t": "This sweet juice has no alcoholic taste at all.", "zh": "这种甜果汁完全没有酒精的味道。", "g": 2, "cz": [["这种甜果汁", 0], ["没有", 3], ["酒精", 5], ["味道", 6]]},
+   {"t": "Doctors say that children should never drink anything with an alcoholic label.", "zh": "医生说孩子们绝不应该喝任何带酒精标签的东西。", "g": 3, "cz": [["医生说", 0], ["孩子们", 3], ["绝不应该", 4], ["喝", 6], ["酒精", 10], ["标签", 11]]}
+  ]
+ },
+ {
+  "word": "algebra",
+  "zh": "代数",
+  "syllables": ["al", "ge", "bra"],
+  "tones": [1, 3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We learn algebra in school.", "zh": "我们在学校学代数。", "g": 1, "cz": [["我们", 0], ["学", 1], ["代数", 2]]},
+   {"t": "My sister uses algebra to solve hard math problems.", "zh": "我姐姐用代数解很难的数学题。", "g": 2, "cz": [["我姐姐", 0], ["用", 2], ["代数", 3], ["解", 4], ["很难的", 6], ["数学题", 7]]},
+   {"t": "The teacher showed us how algebra helps us find unknown numbers quickly.", "zh": "老师向我们展示代数如何帮助我们快速找到未知数。", "g": 3, "cz": [["老师", 0], ["向我们展示", 2], ["代数", 5], ["如何帮助", 6], ["快速找到", 8], ["未知数", 9]]}
+  ]
+ },
+ {
+  "word": "alike",
+  "zh": "相似的",
+  "syllables": ["a", "like"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The twin sisters look alike.", "zh": "这对双胞胎姐妹长得很像。", "g": 1, "cz": [["双胞胎姐妹", 1], ["很像", 4]]},
+   {"t": "Those two red jackets look almost exactly alike.", "zh": "那两件红夹克看起来几乎一模一样。", "g": 2, "cz": [["那两件", 0], ["红夹克", 2], ["几乎", 5], ["一模一样", 7]]},
+   {"t": "The two drawings by the same young artist look very much alike.", "zh": "同一位小画家画的两幅画看起来非常像。", "g": 3, "cz": [["同一位", 4], ["小画家", 7], ["画的两幅画", 2], ["非常像", 11]]}
+  ]
+ },
+ {
+  "word": "allergic",
+  "zh": "过敏的",
+  "syllables": ["al", "ler", "gic"],
+  "tones": [1, 3, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "My cousin is allergic to cats.", "zh": "我表哥对猫过敏。", "g": 1, "cz": [["我表哥", 0], ["对猫", 2], ["过敏", 3]]},
+   {"t": "She cannot eat the food she is allergic to.", "zh": "她不能吃让她过敏的食物。", "g": 2, "cz": [["她", 0], ["不能吃", 1], ["过敏", 7], ["食物", 4]]},
+   {"t": "Tom is allergic to peanuts, so his mom always checks snack bags carefully.", "zh": "汤姆对花生过敏，所以妈妈总是仔细检查零食袋。", "g": 3, "cz": [["汤姆", 0], ["花生", 4], ["过敏", 2], ["所以", 5], ["妈妈", 7], ["总是", 8], ["仔细检查", 9], ["零食袋", 10]]}
+  ]
+ },
+ {
+  "word": "alley",
+  "zh": "小巷",
+  "syllables": ["al", "ley"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The cat ran into the alley.", "zh": "猫跑进了小巷。", "g": 1, "cz": [["猫", 1], ["跑进了", 2], ["小巷", 5]]},
+   {"t": "Our ball rolled into the dark alley nearby.", "zh": "我们的球滚进了附近的黑暗小巷。", "g": 2, "cz": [["我们的", 0], ["球", 1], ["滚进了", 2], ["黑暗小巷", 6]]},
+   {"t": "The old lamplighter walks down the narrow alley every evening with his long stick.", "zh": "老点灯人每天晚上拿着长棍走过狭窄的小巷。", "g": 3, "cz": [["老点灯人", 1], ["每天晚上", 8], ["拿着", 10], ["长棍", 12], ["走过", 3], ["狭窄的", 6], ["小巷", 7]]}
+  ]
+ },
+ {
+  "word": "allocate",
+  "zh": "分配",
+  "syllables": ["al", "lo", "cate"],
+  "tones": [1, 3, 4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Please allocate one hour for reading.", "zh": "请分配一小时读书。", "g": 1, "cz": [["请", 0], ["分配", 1], ["一小时", 2], ["读书", 4]]},
+   {"t": "The teacher will allocate new seats to our class.", "zh": "老师将给我们班分配新座位。", "g": 2, "cz": [["老师", 1], ["将", 2], ["给", 6], ["分配", 3], ["新座位", 5]]},
+   {"t": "The school will allocate more money to the music room this new term.", "zh": "这学期学校将给音乐教室分配更多的钱。", "g": 3, "cz": [["这学期", 10], ["学校", 1], ["将给", 6], ["音乐教室", 8], ["分配", 3], ["更多的钱", 4]]}
+  ]
+ },
+ {
+  "word": "allowance",
+  "zh": "零花钱",
+  "syllables": ["al", "low", "ance"],
+  "tones": [3, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I save my allowance every week.", "zh": "我每周都存零花钱。", "g": 1, "cz": [["我", 0], ["每周", 3], ["存", 1], ["零花钱", 2]]},
+   {"t": "Dad gives me my allowance on Sunday morning.", "zh": "爸爸在周日早上给我零花钱。", "g": 2, "cz": [["爸爸", 0], ["周日早上", 5], ["给我", 2], ["零花钱", 4]]},
+   {"t": "My little brother spends all his allowance on comic books every single month.", "zh": "我弟弟每个月都把零花钱全花在漫画书上。", "g": 3, "cz": [["我弟弟", 2], ["每个月", 10], ["零花钱", 6], ["全花在", 7], ["漫画书", 8], ["上", 9]]}
+  ]
+ },
+ {
+  "word": "alongside",
+  "zh": "在旁边",
+  "syllables": ["a", "long", "side"],
+  "tones": [3, 1, 4],
+  "lv": 5,
+  "pos": "prep",
+  "sents": [
+   {"t": "The small boat sailed alongside us.", "zh": "小船在我们旁边航行。", "g": 1, "cz": [["小船", 1], ["在", 3], ["旁边航行", 4]]},
+   {"t": "Mom walked alongside me on the way to school.", "zh": "妈妈在上学的路上走在我旁边。", "g": 2, "cz": [["妈妈", 0], ["在上学的路上", 6], ["走", 1], ["在我旁边", 2]]},
+   {"t": "A friendly dog ran alongside our bikes all the way to the river park.", "zh": "一只友好的狗一路跑在我们自行车旁边，陪我们跑到河滨公园。", "g": 3, "cz": [["一只友好的狗", 2], ["一路", 7], ["跑", 3], ["在我们自行车旁边", 4], ["河滨公园", 12]]}
+  ]
+ },
+ {
+  "word": "alphabet",
+  "zh": "字母表",
+  "syllables": ["al", "pha", "bet"],
+  "tones": [1, 3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I can sing the alphabet.", "zh": "我会唱字母表。", "g": 1, "cz": [["我", 0], ["会唱", 2], ["字母表", 4]]},
+   {"t": "The alphabet has twenty six letters in English.", "zh": "英语的字母表有二十六个字母。", "g": 2, "cz": [["英语", 7], ["字母表", 1], ["有", 2], ["二十六个字母", 3]]},
+   {"t": "Learning the alphabet helps children read new words all by themselves.", "zh": "学字母表能帮助孩子们自己认读新单词。", "g": 3, "cz": [["学字母表", 2], ["能帮助", 3], ["孩子们", 4], ["自己认读", 8], ["新单词", 6]]}
+  ]
+ },
+ {
+  "word": "alternative",
+  "zh": "替代方案",
+  "syllables": ["al", "ter", "na", "tive"],
+  "tones": [3, 1, 4, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Juice is a healthy alternative.", "zh": "果汁是健康的替代品。", "g": 1, "cz": [["果汁", 0], ["健康的", 3], ["替代品", 4]]},
+   {"t": "We need an alternative plan for the trip.", "zh": "我们需要这次旅行的替代方案。", "g": 2, "cz": [["我们", 0], ["需要", 1], ["这次旅行", 6], ["替代方案", 3]]},
+   {"t": "If the bus is full, walking home is a good alternative for us.", "zh": "如果公交车满了，走路回家对我们来说是个不错的替代方案。", "g": 3, "cz": [["如果公交车满了", 2], ["走路回家", 5], ["对我们来说", 7], ["不错的", 9], ["替代方案", 10]]}
+  ]
+ },
+ {
+  "word": "altitude",
+  "zh": "高度",
+  "syllables": ["al", "ti", "tude"],
+  "tones": [1, 3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The plane flies at high altitude.", "zh": "飞机在很高的高度飞行。", "g": 1, "cz": [["飞机", 1], ["在", 3], ["很高的", 4], ["高度飞行", 5]]},
+   {"t": "The climbers stopped at a high altitude.", "zh": "登山者在高海拔处停了下来。", "g": 2, "cz": [["登山者", 1], ["在高海拔处", 6], ["停了下来", 2]]},
+   {"t": "Birds must breathe harder when they fly at a very high altitude.", "zh": "鸟在很高的高度飞行时必须更用力呼吸。", "g": 3, "cz": [["鸟", 0], ["在", 1], ["很高的", 3], ["高度", 11], ["飞行", 6], ["时", 4], ["必须更用力呼吸", 2]]}
+  ]
+ },
+ {
+  "word": "altogether",
+  "zh": "总共",
+  "syllables": ["al", "to", "geth", "er"],
+  "tones": [3, 4, 1, 3],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "We have five cats altogether.", "zh": "我们总共有五只猫。", "g": 1, "cz": [["我们", 0], ["总共有", 4], ["五只猫", 2]]},
+   {"t": "There are twelve apples altogether in the big basket.", "zh": "大篮子里总共有十二个苹果。", "g": 2, "cz": [["大篮子里", 5], ["总共有", 4], ["十二个苹果", 3]]},
+   {"t": "If you count the red, blue and white marbles, there are twenty altogether.", "zh": "如果把红色、蓝色和白色的弹珠都数一数，总共有二十颗。", "g": 3, "cz": [["如果", 0], ["红色", 4], ["蓝色", 5], ["白色", 7], ["弹珠", 12], ["数一数", 2], ["总共有", 10], ["二十颗", 12]]}
+  ]
+ },
+ {
+  "word": "aluminium",
+  "zh": "铝",
+  "syllables": ["al", "u", "min", "i", "um"],
+  "tones": [4, 5, 1, 3, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This can is made of aluminium.", "zh": "这个罐子是铝做的。", "g": 1, "cz": [["这个罐子", 0], ["铝做的", 5]]},
+   {"t": "Aluminium foil keeps our food fresh for longer.", "zh": "铝箔能让食物保鲜更久。", "g": 2, "cz": [["铝箔", 0], ["能让", 1], ["食物", 3], ["保鲜更久", 5]]},
+   {"t": "Bikes made from aluminium are light, so children can ride them easily.", "zh": "铝做的自行车很轻，孩子们能轻松骑行。", "g": 3, "cz": [["铝", 3], ["做的", 1], ["自行车", 0], ["很轻", 4], ["孩子们", 7], ["轻松骑行", 9]]}
+  ]
+ },
+ {
+  "word": "am",
+  "zh": "是",
+  "syllables": ["am"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "I am seven years old.", "zh": "我今年七岁了。", "g": 1, "cz": [["我", 0], ["今年", 2], ["七岁", 1]]},
+   {"t": "I am the tallest boy in our whole class.", "zh": "我是我们全班最高的男孩。", "g": 2, "cz": [["我", 0], ["是", 1], ["全班最高的", 6], ["男孩", 4]]},
+   {"t": "I am not afraid of the dark because my night light keeps me safe.", "zh": "我不怕黑，因为我的小夜灯让我很安心。", "g": 3, "cz": [["我", 0], ["不怕黑", 1], ["因为", 5], ["小夜灯", 8], ["让我", 11], ["很安心", 12]]}
+  ]
+ },
+ {
+  "word": "amateur",
+  "zh": "业余爱好者",
+  "syllables": ["am", "a", "teur"],
+  "tones": [1, 3, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Uncle Li is an amateur singer.", "zh": "李叔叔是一名业余歌手。", "g": 1, "cz": [["李叔叔", 0], ["业余", 4], ["歌手", 5]]},
+   {"t": "These amateur painters paint beautiful pictures every weekend.", "zh": "这些业余画家每个周末都画出漂亮的画。", "g": 2, "cz": [["这些", 0], ["业余画家", 1], ["每个周末", 6], ["画出", 3], ["漂亮的画", 4]]},
+   {"t": "The amateur football team trained hard all summer and won their first big game.", "zh": "这支业余足球队整个夏天刻苦训练，赢了第一场大赛。", "g": 3, "cz": [["这支业余足球队", 3], ["整个夏天", 6], ["刻苦训练", 1], ["赢了", 4], ["第一场大赛", 10]]}
+  ]
+ },
+ {
+  "word": "amaze",
+  "zh": "使惊叹",
+  "syllables": ["a", "maze"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Magic tricks never fail to amaze.", "zh": "魔术总能让人惊叹。", "g": 1, "cz": [["魔术", 0], ["总能", 1], ["让人惊叹", 5]]},
+   {"t": "Her amazing drawings always amaze the whole art class.", "zh": "她令人惊叹的画总是让全班惊叹。", "g": 2, "cz": [["她", 0], ["令人惊叹的", 1], ["画", 2], ["总是", 3], ["让全班惊叹", 4]]},
+   {"t": "The young magician did card tricks that continue to amaze people of all ages.", "zh": "年轻的魔术师表演的纸牌戏法让男女老少都惊叹不已。", "g": 3, "cz": [["年轻的", 1], ["魔术师", 2], ["表演的", 3], ["纸牌戏法", 5], ["让", 6], ["男女老少", 10], ["惊叹不已", 9]]}
+  ]
+ },
+ {
+  "word": "ambassador",
+  "zh": "大使",
+  "syllables": ["am", "bas", "sa", "dor"],
+  "tones": [1, 3, 4, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The ambassador visited our school.", "zh": "大使参观了我们学校。", "g": 1, "cz": [["大使", 1], ["参观了", 2], ["我们学校", 3]]},
+   {"t": "A kind ambassador from France spoke to the students.", "zh": "一位来自法国的友好大使对学生讲话。", "g": 2, "cz": [["一位", 0], ["来自法国的", 3], ["友好", 1], ["大使", 2], ["对学生讲话", 5]]},
+   {"t": "The ambassador said that young people can help countries become good friends.", "zh": "大使说年轻人能帮助各国成为好朋友。", "g": 3, "cz": [["大使说", 1], ["年轻人", 4], ["能帮助", 6], ["各国", 8], ["成为好朋友", 9]]}
+  ]
+ },
+ {
+  "word": "ambiguous",
+  "zh": "模糊不清的",
+  "syllables": ["am", "big", "u", "ous"],
+  "tones": [2, 1, 4, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "His answer was too ambiguous.", "zh": "他的回答太模糊不清了。", "g": 1, "cz": [["他的回答", 1], ["太", 3], ["模糊不清了", 4]]},
+   {"t": "The map gave us ambiguous directions to the park.", "zh": "这张地图给了我们模糊不清的公园方向。", "g": 2, "cz": [["这张地图", 1], ["给了我们", 2], ["模糊不清的", 4], ["公园方向", 6]]},
+   {"t": "Because the treasure map was ambiguous, the two teams dug in different places.", "zh": "因为藏宝图模糊不清，两个队挖了不同的地方。", "g": 3, "cz": [["因为", 0], ["藏宝图", 1], ["模糊不清", 5], ["两个队", 6], ["挖了", 10], ["不同的地方", 11]]}
+  ]
+ },
+ {
+  "word": "ambition",
+  "zh": "志向",
+  "syllables": ["am", "bi", "tion"],
+  "tones": [2, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Her ambition is to fly.", "zh": "她的志向是飞行。", "g": 1, "cz": [["她的", 0], ["志向", 1], ["是飞行", 3]]},
+   {"t": "His ambition is to become a pilot someday.", "zh": "他的志向是有一天成为飞行员。", "g": 2, "cz": [["他的", 0], ["志向", 1], ["有一天", 2], ["成为飞行员", 3]]},
+   {"t": "Mei worked hard with real ambition and passed every test this year.", "zh": "小美怀着真正的志向刻苦努力，今年通过了每一场考试。", "g": 3, "cz": [["小美", 0], ["怀着", 2], ["真正的", 4], ["志向", 5], ["刻苦努力", 1], ["今年", 10], ["通过了", 7], ["每一场考试", 8]]}
+  ]
+ },
+ {
+  "word": "ambulance",
+  "zh": "救护车",
+  "syllables": ["am", "bu", "lance"],
+  "tones": [1, 3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The fast ambulance rushed past.", "zh": "飞快的救护车冲了过去。", "g": 1, "cz": [["飞快的", 1], ["救护车", 2], ["冲了过去", 3]]},
+   {"t": "Someone called an ambulance when the boy fell down.", "zh": "男孩摔倒时，有人叫了救护车。", "g": 2, "cz": [["男孩摔倒时", 6], ["有人", 0], ["叫了", 1], ["救护车", 3]]},
+   {"t": "The green truck moved aside quickly so the loud ambulance could get through.", "zh": "绿色卡车迅速让开，好让响着笛的救护车通过。", "g": 3, "cz": [["绿色卡车", 2], ["迅速让开", 3], ["好让", 5], ["响着笛的", 7], ["救护车", 9], ["通过", 11]]}
+  ]
+ },
+ {
+  "word": "ample",
+  "zh": "充足的",
+  "syllables": ["am", "ple"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The bowl has ample rice.", "zh": "碗里有充足的米饭。", "g": 1, "cz": [["碗里有", 1], ["充足的", 3], ["米饭", 4]]},
+   {"t": "The big tent gave us ample room to sleep.", "zh": "大帐篷给了我们充足的睡觉空间。", "g": 2, "cz": [["大帐篷", 1], ["给了我们", 2], ["充足的", 5], ["睡觉空间", 6]]},
+   {"t": "Grandma cooked ample food for everyone, so no guest left feeling hungry.", "zh": "奶奶为每个人做了充足的食物，没有客人饿着离开。", "g": 3, "cz": [["奶奶", 0], ["为每个人做了", 1], ["充足的食物", 2], ["没有", 5], ["客人", 7], ["饿着离开", 8]]}
+  ]
+ },
+ {
+  "word": "amuse",
+  "zh": "逗乐",
+  "syllables": ["a", "muse"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "These jokes always amuse Grandpa.", "zh": "这些笑话总能逗乐爷爷。", "g": 1, "cz": [["这些笑话", 0], ["总能", 1], ["逗乐", 3], ["爷爷", 4]]},
+   {"t": "The clown's funny acts amuse all the children.", "zh": "小丑的滑稽表演逗乐了所有孩子。", "g": 2, "cz": [["小丑的", 0], ["滑稽表演", 2], ["逗乐了", 4], ["所有孩子", 5]]},
+   {"t": "Grandma tells silly stories about her cat to amuse us on long car rides.", "zh": "奶奶在长途车上讲她猫咪的傻故事逗我们开心。", "g": 3, "cz": [["奶奶", 0], ["在长途车上", 10], ["讲", 7], ["她猫咪的", 5], ["傻故事", 3], ["逗", 8], ["我们开心", 9]]}
+  ]
+ },
+ {
+  "word": "amusement",
+  "zh": "娱乐",
+  "syllables": ["a", "muse", "ment"],
+  "tones": [3, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We visited the amusement park.", "zh": "我们参观了游乐园。", "g": 1, "cz": [["我们", 0], ["参观了", 1], ["游乐园", 3]]},
+   {"t": "The children shouted with amusement at the puppy's tricks.", "zh": "孩子们带着笑意看小狗玩把戏。", "g": 2, "cz": [["孩子们", 1], ["带着笑意", 4], ["看", 2], ["小狗玩把戏", 7]]},
+   {"t": "Grandpa keeps funny toys in his shop for the amusement of waiting kids.", "zh": "爷爷在店里留着好玩的玩具，给等待的孩子们带来乐趣。", "g": 3, "cz": [["爷爷", 0], ["在店里留着", 4], ["好玩的玩具", 2], ["给", 7], ["等待的", 11], ["孩子们", 12], ["带来乐趣", 9]]}
+  ]
+ },
+ {
+  "word": "analysis",
+  "zh": "分析",
+  "syllables": ["a", "na", "ly", "sis"],
+  "tones": [2, 1, 4, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our careful analysis found the answer.", "zh": "我们仔细的分析找到了答案。", "g": 1, "cz": [["我们仔细的", 0], ["分析", 2], ["找到了", 3], ["答案", 4]]},
+   {"t": "The science fair judges praised her clear analysis.", "zh": "科学展的评委称赞了她清晰的分析。", "g": 2, "cz": [["科学展的", 1], ["评委", 2], ["称赞了", 4], ["她", 5], ["清晰的", 6], ["分析", 7]]},
+   {"t": "After weeks of patient analysis, the young detective finally knew who took the cookies.", "zh": "经过几周耐心的分析，小侦探终于知道了谁拿走了饼干。", "g": 3, "cz": [["经过几周", 0], ["耐心的", 4], ["分析", 4], ["小侦探", 5], ["终于", 8], ["知道了", 9], ["谁拿走了", 10], ["饼干", 12]]}
+  ]
+ }
+]

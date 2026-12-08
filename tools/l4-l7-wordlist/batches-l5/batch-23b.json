@@ -1,0 +1,127 @@
+[
+ {"word": "pine", "zh": "松树", "syllables": ["pine"], "tones": [2], "lv": 5, "pos": "n", "sents": [
+  {"t": "The pine is tall.", "zh": "这棵松树很高。", "g": 1, "cz": [["松树", 1], ["很高", 3]]},
+  {"t": "A little pine grows behind our house.", "zh": "一棵小松树长在我们家房子后面。", "g": 2, "cz": [["一棵小松树", 2], ["长在", 3], ["房子后面", 6]]},
+  {"t": "The wind sang softly in the big pine trees all night long.", "zh": "风整夜都在高大的松树里轻轻地唱歌。", "g": 3, "cz": [["风", 1], ["整夜", 10], ["高大的松树", 7], ["轻轻地唱歌", 2]]}
+ ]},
+ {"word": "pineapple", "zh": "菠萝", "syllables": ["pine", "ap", "ple"], "tones": [2, 1, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "I love sweet pineapple.", "zh": "我爱甜甜的菠萝。", "g": 1, "cz": [["我", 0], ["甜甜的", 2], ["菠萝", 3]]},
+  {"t": "Mom cut the pineapple into small pieces for us.", "zh": "妈妈把菠萝切成小块给我们。", "g": 2, "cz": [["妈妈", 0], ["菠萝", 3], ["小块", 5], ["给我们", 7]]},
+  {"t": "This big pineapple came from a warm island far across the sea.", "zh": "这个大菠萝来自大海那边的炎热小岛。", "g": 3, "cz": [["这个大菠萝", 2], ["来自", 3], ["大海那边", 9], ["炎热小岛", 6]]}
+ ]},
+ {"word": "pint", "zh": "品脱", "syllables": ["pint"], "tones": [4], "lv": 5, "pos": "n", "sents": [
+  {"t": "Add a pint of milk.", "zh": "加一品脱牛奶。", "g": 1, "cz": [["加", 0], ["一品脱", 2], ["牛奶", 4]]},
+  {"t": "The recipe needs a pint of fresh cream.", "zh": "食谱需要一品脱新鲜奶油。", "g": 2, "cz": [["食谱", 0], ["需要", 2], ["一品脱", 4], ["新鲜奶油", 6]]},
+  {"t": "Grandma bought a pint of blueberries at the little market today.", "zh": "奶奶今天在小市场买了一品脱蓝莓。", "g": 3, "cz": [["奶奶", 0], ["今天", 10], ["一品脱", 3], ["蓝莓", 5]]}
+ ]},
+ {"word": "platform", "zh": "站台；平台", "syllables": ["plat", "form"], "tones": [1, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "Our train waits at platform two.", "zh": "我们的火车在二号站台等。", "g": 1, "cz": [["我们的火车", 1], ["二号站台", 4], ["等", 2]]},
+  {"t": "Please stand back from the edge of the platform.", "zh": "请站得离站台边缘远一点。", "g": 2, "cz": [["请", 0], ["站台", 8], ["边缘", 5]]},
+  {"t": "The old station has a long platform where people wait for the morning train.", "zh": "这座老车站有一个长站台，人们在那里等早班火车。", "g": 3, "cz": [["老车站", 2], ["长站台", 6], ["人们", 8], ["等", 9], ["早班火车", 12]]}
+ ]},
+ {"word": "player", "zh": "选手；播放器", "syllables": ["play", "er"], "tones": [1, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "That player runs very fast.", "zh": "那个选手跑得非常快。", "g": 1, "cz": [["那个选手", 1], ["跑得", 2], ["非常快", 4]]},
+  {"t": "The best player on our team scored three goals.", "zh": "我们队里最好的选手进了三个球。", "g": 2, "cz": [["我们队", 5], ["最好的选手", 2], ["进了三个球", 6]]},
+  {"t": "Every player in the band uses a small music player for practice.", "zh": "乐队里的每个队员都用一个小音乐播放器练习。", "g": 3, "cz": [["队员", 1], ["音乐播放器", 9], ["练习", 11]]}
+ ]},
+ {"word": "playmate", "zh": "玩伴", "syllables": ["play", "mate"], "tones": [1, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "My playmate lives next door.", "zh": "我的玩伴住在隔壁。", "g": 1, "cz": [["我的玩伴", 1], ["住在", 2], ["隔壁", 4]]},
+  {"t": "Tom is my best playmate at school.", "zh": "汤姆是我在学校最好的玩伴。", "g": 2, "cz": [["汤姆", 0], ["学校", 6], ["最好的玩伴", 4]]},
+  {"t": "Every summer my little playmate comes to our town to swim with me.", "zh": "每年夏天我的小玩伴都来我们镇上和我一起游泳。", "g": 3, "cz": [["每年夏天", 1], ["小玩伴", 4], ["镇上", 8], ["游泳", 10]]}
+ ]},
+ {"word": "playroom", "zh": "游戏室", "syllables": ["play", "room"], "tones": [1, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "The toys are in the playroom.", "zh": "玩具在游戏室里。", "g": 1, "cz": [["玩具", 1], ["游戏室", 5]]},
+  {"t": "The twins keep their playroom clean every day.", "zh": "双胞胎每天把游戏室保持干净。", "g": 2, "cz": [["双胞胎", 1], ["每天", 6], ["游戏室", 4], ["干净", 5]]},
+  {"t": "When it rains, the children read books and draw pictures in the warm playroom.", "zh": "下雨的时候，孩子们在温暖的游戏室里看书和画画。", "g": 3, "cz": [["下雨的时候", 2], ["孩子们", 4], ["温暖的游戏室", 13], ["看书和画画", 5]]}
+ ]},
+ {"word": "pleased", "zh": "高兴的", "syllables": ["pleased"], "tones": [2], "lv": 5, "pos": "adj", "sents": [
+  {"t": "She looked very pleased.", "zh": "她看起来很高兴。", "g": 1, "cz": [["她", 0], ["看起来", 1], ["很高兴", 3]]},
+  {"t": "Dad was pleased with my drawing of a cat.", "zh": "爸爸对我画的猫很满意。", "g": 2, "cz": [["爸爸", 0], ["画的猫", 5], ["很满意", 2]]},
+  {"t": "The teacher was really pleased when all the children finished their homework on time.", "zh": "当所有孩子都按时完成作业时，老师真的非常高兴。", "g": 3, "cz": [["所有孩子", 8], ["按时", 12], ["作业", 11], ["老师", 1], ["非常高兴", 4]]}
+ ]},
+ {"word": "plot", "zh": "情节；地块", "syllables": ["plot"], "tones": [4], "lv": 5, "pos": "n", "sents": [
+  {"t": "This story has a funny plot.", "zh": "这个故事情节很有趣。", "g": 1, "cz": [["故事", 1], ["情节", 5], ["有趣", 4]]},
+  {"t": "The plot of the movie surprised everyone.", "zh": "电影的情节让大家都吃了一惊。", "g": 2, "cz": [["电影", 4], ["情节", 1], ["吃了一惊", 5]]},
+  {"t": "Grandpa grows tomatoes and beans in a small plot behind his house.", "zh": "爷爷在他房子后面的一小块地里种西红柿和豆子。", "g": 3, "cz": [["爷爷", 0], ["房子后面", 9], ["小块地", 8], ["西红柿", 2], ["豆子", 4]]}
+ ]},
+ {"word": "plug", "zh": "插头", "syllables": ["plug"], "tones": [3], "lv": 5, "pos": "n", "sents": [
+  {"t": "Put the plug in here.", "zh": "把插头插在这里。", "g": 1, "cz": [["插头", 2], ["这里", 4]]},
+  {"t": "The plug for the lamp is behind the desk.", "zh": "台灯的插头在桌子后面。", "g": 2, "cz": [["台灯", 4], ["插头", 1], ["桌子后面", 8]]},
+  {"t": "Never touch a plug with wet hands, because water and electricity are dangerous.", "zh": "永远不要用湿手碰插头，因为水和电很危险。", "g": 3, "cz": [["湿手", 6], ["碰", 1], ["插头", 3], ["水", 8], ["电", 10], ["危险", 12]]}
+ ]},
+ {"word": "plus", "zh": "加；加上", "syllables": ["plus"], "tones": [3], "lv": 5, "pos": "prep", "sents": [
+  {"t": "Two plus three is five.", "zh": "二加三等于五。", "g": 1, "cz": [["二", 0], ["加", 1], ["三", 2], ["等于五", 3]]},
+  {"t": "One apple plus one apple makes two apples.", "zh": "一个苹果加一个苹果等于两个苹果。", "g": 2, "cz": [["一个苹果", 1], ["加", 2], ["两个苹果", 7]]},
+  {"t": "The bus ticket is two yuan, plus one more yuan for the big bag.", "zh": "公交车票是两元，加上大包还要再加一元。", "g": 3, "cz": [["公交车票", 2], ["两元", 4], ["加上", 6], ["一元", 7]]}
+ ]},
+ {"word": "poet", "zh": "诗人", "syllables": ["po", "et"], "tones": [1, 2], "lv": 5, "pos": "n", "sents": [
+  {"t": "Grandpa is a great poet.", "zh": "爷爷是一位了不起的诗人。", "g": 1, "cz": [["爷爷", 0], ["了不起的诗人", 4]]},
+  {"t": "The old poet writes poems about the sea.", "zh": "这位老诗人写关于大海的诗。", "g": 2, "cz": [["老诗人", 2], ["写", 3], ["大海", 7]]},
+  {"t": "Li Ming wants to become a poet and write poems for children.", "zh": "李明想成为一名诗人，为孩子们写诗。", "g": 3, "cz": [["李明", 0], ["诗人", 6], ["为孩子们", 11], ["写诗", 8]]}
+ ]},
+ {"word": "poison", "zh": "毒药；毒液", "syllables": ["poi", "son"], "tones": [1, 3], "lv": 5, "pos": "n", "sents": [
+  {"t": "Some snakes have poison.", "zh": "有些蛇有毒液。", "g": 1, "cz": [["有些蛇", 1], ["有毒液", 3]]},
+  {"t": "This bottle has a poison sign on it.", "zh": "这个瓶子上贴着毒药标志。", "g": 2, "cz": [["瓶子", 1], ["贴着", 2], ["毒药标志", 4]]},
+  {"t": "Farmers once used poison to kill rats, but now they keep cats instead.", "zh": "农民曾经用毒药灭老鼠，但现在他们改养猫了。", "g": 3, "cz": [["农民", 0], ["毒药", 3], ["老鼠", 6], ["养猫", 11]]}
+ ]},
+ {"word": "poisonous", "zh": "有毒的", "syllables": ["poi", "son", "ous"], "tones": [1, 3, 2], "lv": 5, "pos": "adj", "sents": [
+  {"t": "Do not touch that poisonous snake.", "zh": "别碰那条有毒的蛇。", "g": 1, "cz": [["别碰", 2], ["有毒的蛇", 4]]},
+  {"t": "Some pretty mushrooms in the forest are poisonous.", "zh": "森林里一些漂亮的蘑菇有毒。", "g": 2, "cz": [["森林", 5], ["蘑菇", 2], ["有毒", 7]]},
+  {"t": "Some berries look sweet but are poisonous, so never eat wild ones.", "zh": "有些浆果看起来甜，但其实有毒，所以千万别吃野果。", "g": 3, "cz": [["浆果", 1], ["看起来甜", 3], ["有毒", 6], ["野果", 10]]}
+ ]},
+ {"word": "pole", "zh": "杆子；极", "syllables": ["pole"], "tones": [1], "lv": 5, "pos": "n", "sents": [
+  {"t": "The flag is on a pole.", "zh": "旗帜挂在一根杆子上。", "g": 1, "cz": [["旗帜", 1], ["挂在", 2], ["杆子", 5]]},
+  {"t": "Penguins live near the South Pole.", "zh": "企鹅住在南极附近。", "g": 2, "cz": [["企鹅", 0], ["住在", 1], ["南极", 5]]},
+  {"t": "Explorers walked for many weeks across the ice to reach the North Pole.", "zh": "探险队员们走了好几个星期穿过冰面才到达北极。", "g": 3, "cz": [["探险队员", 0], ["几个星期", 4], ["冰面", 7], ["北极", 12]]}
+ ]},
+ {"word": "polish", "zh": "擦亮", "syllables": ["pol", "ish"], "tones": [1, 2], "lv": 5, "pos": "v", "sents": [
+  {"t": "Please polish your shoes.", "zh": "请把你的鞋子擦亮。", "g": 1, "cz": [["鞋子", 3], ["擦亮", 1]]},
+  {"t": "He will polish the old silver cup.", "zh": "他会把这个旧银杯擦亮。", "g": 2, "cz": [["旧银杯", 6], ["擦亮", 2]]},
+  {"t": "Every Sunday morning, Mom polishes the windows until the whole room looks bright.", "zh": "每周日早上，妈妈都把窗户擦得整间屋子看起来很亮堂。", "g": 3, "cz": [["每周日早上", 1], ["妈妈", 3], ["窗户", 6], ["擦", 4], ["亮堂", 12]]}
+ ]},
+ {"word": "political", "zh": "政治的", "syllables": ["po", "lit", "i", "cal"], "tones": [2, 1, 3, 4], "lv": 5, "pos": "adj", "sents": [
+  {"t": "This is a political map.", "zh": "这是一张政治地图。", "g": 1, "cz": [["一张", 2], ["政治地图", 3]]},
+  {"t": "A political map shows many different countries.", "zh": "政治地图上标着许多不同的国家。", "g": 2, "cz": [["政治地图", 1], ["许多", 4], ["不同的国家", 6]]},
+  {"t": "In geography class, the teacher showed us a political map of Asia.", "zh": "地理课上，老师给我们看了一张亚洲的政治地图。", "g": 3, "cz": [["地理课", 1], ["老师", 4], ["亚洲", 11], ["政治地图", 8]]}
+ ]},
+ {"word": "politician", "zh": "政治家", "syllables": ["pol", "i", "ti", "cian"], "tones": [2, 1, 3, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "The politician spoke to us.", "zh": "那位政治家对我们讲话。", "g": 1, "cz": [["政治家", 1], ["讲话", 2]]},
+  {"t": "A wise politician listens to the people first.", "zh": "明智的政治家首先倾听人民的声音。", "g": 2, "cz": [["明智的", 1], ["政治家", 2], ["首先", 7], ["倾听", 3], ["人民", 6]]},
+  {"t": "The visitor was a young politician who grew up in a small village.", "zh": "那位访客是一位在小村庄长大的年轻政治家。", "g": 3, "cz": [["访客", 1], ["小村庄", 12], ["年轻政治家", 5]]}
+ ]},
+ {"word": "pollute", "zh": "污染", "syllables": ["pol", "lute"], "tones": [2, 4], "lv": 5, "pos": "v", "sents": [
+  {"t": "Rubbish can pollute rivers.", "zh": "垃圾会污染河流。", "g": 1, "cz": [["垃圾", 0], ["污染", 2], ["河流", 3]]},
+  {"t": "Factories must not pollute the clean air.", "zh": "工厂不得污染清洁的空气。", "g": 2, "cz": [["工厂", 0], ["不得", 1], ["污染", 3], ["空气", 6]]},
+  {"t": "If we throw plastic into the sea, we will pollute the home of fish.", "zh": "如果我们往海里扔塑料，就会污染鱼儿的家园。", "g": 3, "cz": [["海里", 6], ["扔塑料", 2], ["污染", 9], ["鱼儿的家园", 12]]}
+ ]},
+ {"word": "pollution", "zh": "污染", "syllables": ["pol", "lu", "tion"], "tones": [1, 2, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "Air pollution hurts birds.", "zh": "空气污染伤害鸟类。", "g": 1, "cz": [["空气污染", 1], ["鸟类", 3]]},
+  {"t": "The city is trying hard to reduce pollution.", "zh": "这座城市正在努力减少污染。", "g": 2, "cz": [["城市", 1], ["努力", 4], ["减少", 6], ["污染", 7]]},
+  {"t": "Planting trees is a good way to make pollution less.", "zh": "种树是减少污染的好办法。", "g": 3, "cz": [["种树", 1], ["减少", 6], ["污染", 8], ["好办法", 5]]}
+ ]},
+ {"word": "popcorn", "zh": "爆米花", "syllables": ["pop", "corn"], "tones": [1, 2], "lv": 5, "pos": "n", "sents": [
+  {"t": "We eat popcorn at the movies.", "zh": "我们看电影时吃爆米花。", "g": 1, "cz": [["看电影", 5], ["吃", 1], ["爆米花", 2]]},
+  {"t": "The popcorn smells wonderful in the warm kitchen.", "zh": "温暖的厨房里爆米花闻起来香极了。", "g": 2, "cz": [["厨房", 7], ["爆米花", 1], ["闻起来", 2], ["香极了", 3]]},
+  {"t": "Dad made a big bowl of popcorn for movie night at home.", "zh": "爸爸做了一大碗爆米花，准备在家过电影之夜。", "g": 3, "cz": [["爸爸", 0], ["一大碗", 3], ["爆米花", 6], ["电影之夜", 8]]}
+ ]},
+ {"word": "porridge", "zh": "粥", "syllables": ["por", "ridge"], "tones": [1, 2], "lv": 5, "pos": "n", "sents": [
+  {"t": "I eat porridge for breakfast.", "zh": "我早餐吃粥。", "g": 1, "cz": [["早餐", 4], ["吃", 1], ["粥", 2]]},
+  {"t": "Mom cooks warm porridge on cold winter mornings.", "zh": "寒冷的冬日早晨，妈妈煮热粥。", "g": 2, "cz": [["寒冷的冬日早晨", 7], ["妈妈", 0], ["煮", 1], ["热粥", 3]]},
+  {"t": "Someone has eaten all the porridge in the little bowl!", "zh": "有人把小碗里的粥全喝掉了！", "g": 3, "cz": [["有人", 0], ["小碗", 9], ["粥", 5], ["全喝掉", 2]]}
+ ]},
+ {"word": "port", "zh": "港口", "syllables": ["port"], "tones": [4], "lv": 5, "pos": "n", "sents": [
+  {"t": "The ship came into port.", "zh": "轮船驶进了港口。", "g": 1, "cz": [["轮船", 1], ["驶进", 2], ["港口", 4]]},
+  {"t": "Fishing boats rest in the quiet port.", "zh": "渔船停在安静的港口里。", "g": 2, "cz": [["渔船", 1], ["停在", 2], ["安静的港口", 6]]},
+  {"t": "My uncle works at the busy port near our city.", "zh": "我叔叔在我们城市附近的繁忙港口工作。", "g": 3, "cz": [["叔叔", 2], ["城市", 9], ["繁忙港口", 6]]}
+ ]},
+ {"word": "portable", "zh": "便携的", "syllables": ["port", "a", "ble"], "tones": [1, 2, 4], "lv": 5, "pos": "adj", "sents": [
+  {"t": "This little fan is portable.", "zh": "这台小风扇是便携的。", "g": 1, "cz": [["小风扇", 2], ["便携的", 4]]},
+  {"t": "Grandpa takes his portable radio to the park.", "zh": "爷爷带着便携收音机去公园。", "g": 2, "cz": [["爷爷", 0], ["便携收音机", 3], ["公园", 7]]},
+  {"t": "My sister carries her portable speaker to the beach every summer.", "zh": "每年夏天我姐姐都带着便携音箱去海边。", "g": 3, "cz": [["每年夏天", 10], ["姐姐", 2], ["便携音箱", 4], ["海边", 8]]}
+ ]},
+ {"word": "porter", "zh": "搬运工", "syllables": ["port", "er"], "tones": [1, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "The porter helps with bags.", "zh": "搬运工帮忙搬行李。", "g": 1, "cz": [["搬运工", 1], ["帮忙", 2], ["行李", 4]]},
+  {"t": "The kind porter carried our heavy bags.", "zh": "那位好心的搬运工搬了我们沉重的行李。", "g": 2, "cz": [["好心的", 1], ["搬运工", 2], ["沉重的行李", 6]]},
+  {"t": "At the station, a friendly porter showed us the way to the waiting room.", "zh": "在车站，一位友好的搬运工给我们指了去候车室的路。", "g": 3, "cz": [["车站", 2], ["友好的", 4], ["搬运工", 5], ["候车室", 13]]}
+ ]}
+]

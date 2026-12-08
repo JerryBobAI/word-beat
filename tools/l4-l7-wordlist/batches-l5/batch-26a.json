@@ -1,0 +1,2059 @@
+[
+ {
+  "word": "regulation",
+  "zh": "规章",
+  "syllables": [
+   "re",
+   "gu",
+   "la",
+   "tion"
+  ],
+  "tones": [
+   3,
+   5,
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This is a safety regulation.",
+    "zh": "这是一条安全规章。",
+    "g": 1,
+    "cz": [
+     [
+      "这",
+      0
+     ],
+     [
+      "安全",
+      3
+     ],
+     [
+      "规章",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The school has a new regulation about phones.",
+    "zh": "学校有一条关于手机的新规章。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      0
+     ],
+     [
+      "关于手机",
+      6
+     ],
+     [
+      "新规章",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My dad reads every traffic regulation before he drives in a new city.",
+    "zh": "在一个新城市开车前，我爸爸会读每一条交通规章。",
+    "g": 3,
+    "cz": [
+     [
+      "新城市",
+      11
+     ],
+     [
+      "开车",
+      8
+     ],
+     [
+      "我爸爸",
+      1
+     ],
+     [
+      "每一条",
+      3
+     ],
+     [
+      "交通规章",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reject",
+  "zh": "拒绝",
+  "syllables": [
+   "re",
+   "ject"
+  ],
+  "tones": [
+   5,
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "He will reject my gift.",
+    "zh": "他会拒绝我的礼物。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "拒绝",
+      2
+     ],
+     [
+      "礼物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our team will not reject a new player.",
+    "zh": "我们队不会拒绝一名新队员。",
+    "g": 2,
+    "cz": [
+     [
+      "我们队",
+      1
+     ],
+     [
+      "拒绝",
+      4
+     ],
+     [
+      "新队员",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The manager had to reject my old computer because it was too slow.",
+    "zh": "经理只好拒绝了我的旧电脑，因为它太慢了。",
+    "g": 3,
+    "cz": [
+     [
+      "经理",
+      1
+     ],
+     [
+      "拒绝",
+      4
+     ],
+     [
+      "旧电脑",
+      9
+     ],
+     [
+      "因为",
+      8
+     ],
+     [
+      "太慢",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "relate",
+  "zh": "联系",
+  "syllables": [
+   "re",
+   "late"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I can relate to that.",
+    "zh": "我能理解那件事。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "理解",
+      2
+     ],
+     [
+      "那件事",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Can you relate this picture to our lesson?",
+    "zh": "你能把这张图和我们的课联系起来吗？",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "这张图",
+      4
+     ],
+     [
+      "我们的课",
+      7
+     ],
+     [
+      "联系起来",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandma likes to relate funny stories about her childhood after dinner every day.",
+    "zh": "奶奶喜欢每天晚饭后讲一些她童年的趣事。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "每天",
+      11
+     ],
+     [
+      "晚饭后",
+      10
+     ],
+     [
+      "讲",
+      3
+     ],
+     [
+      "童年",
+      8
+     ],
+     [
+      "趣事",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "relationship",
+  "zh": "关系",
+  "syllables": [
+   "re",
+   "la",
+   "tion",
+   "ship"
+  ],
+  "tones": [
+   5,
+   3,
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Trust makes a good relationship.",
+    "zh": "信任造就良好的关系。",
+    "g": 1,
+    "cz": [
+     [
+      "信任",
+      0
+     ],
+     [
+      "良好",
+      3
+     ],
+     [
+      "关系",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A close relationship between friends grows slowly.",
+    "zh": "朋友之间的亲密关系发展得很慢。",
+    "g": 2,
+    "cz": [
+     [
+      "朋友",
+      4
+     ],
+     [
+      "亲密关系",
+      2
+     ],
+     [
+      "很慢",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The old man has a warm relationship with his little dog in the park.",
+    "zh": "老人和他的小狗在公园里有着温暖的关系。",
+    "g": 3,
+    "cz": [
+     [
+      "老人",
+      2
+     ],
+     [
+      "小狗",
+      10
+     ],
+     [
+      "公园",
+      13
+     ],
+     [
+      "温暖的关系",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "relay",
+  "zh": "接力",
+  "syllables": [
+   "re",
+   "lay"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our class won the relay.",
+    "zh": "我们班赢了接力赛。",
+    "g": 1,
+    "cz": [
+     [
+      "我们班",
+      1
+     ],
+     [
+      "赢了",
+      2
+     ],
+     [
+      "接力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Run fast in the relay race today.",
+    "zh": "今天接力赛要跑快一点。",
+    "g": 2,
+    "cz": [
+     [
+      "今天",
+      6
+     ],
+     [
+      "接力赛",
+      4
+     ],
+     [
+      "跑快",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "In a relay, each runner passes the baton to the next one very quickly.",
+    "zh": "在接力赛中，每个选手要很快把接力棒交给下一位。",
+    "g": 3,
+    "cz": [
+     [
+      "接力赛",
+      2
+     ],
+     [
+      "每个选手",
+      4
+     ],
+     [
+      "很快",
+      13
+     ],
+     [
+      "接力棒",
+      7
+     ],
+     [
+      "下一位",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "relevant",
+  "zh": "相关的",
+  "syllables": [
+   "rel",
+   "e",
+   "vant"
+  ],
+  "tones": [
+   2,
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Your idea is relevant.",
+    "zh": "你的想法很切题。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "想法",
+      1
+     ],
+     [
+      "切题",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Please ask relevant questions about the story.",
+    "zh": "请就这个故事问相关的问题。",
+    "g": 2,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "这个故事",
+      6
+     ],
+     [
+      "问",
+      1
+     ],
+     [
+      "相关的",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A good report uses facts relevant to the topic you write about.",
+    "zh": "好的报告只用和你写的主题相关的事实。",
+    "g": 3,
+    "cz": [
+     [
+      "报告",
+      2
+     ],
+     [
+      "你写",
+      10
+     ],
+     [
+      "主题",
+      8
+     ],
+     [
+      "相关",
+      5
+     ],
+     [
+      "事实",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reliable",
+  "zh": "可靠的",
+  "syllables": [
+   "re",
+   "li",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   5,
+   3,
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My bike is really reliable.",
+    "zh": "我的自行车很可靠。",
+    "g": 1,
+    "cz": [
+     [
+      "我的自行车",
+      0
+     ],
+     [
+      "可靠",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A reliable friend always keeps your secrets.",
+    "zh": "可靠的朋友总能守住你的秘密。",
+    "g": 2,
+    "cz": [
+     [
+      "可靠",
+      1
+     ],
+     [
+      "朋友",
+      2
+     ],
+     [
+      "秘密",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "We take a reliable old map when we hike in the mountains.",
+    "zh": "去山里徒步时，我们会带上一张可靠的旧地图。",
+    "g": 3,
+    "cz": [
+     [
+      "山里徒步",
+      8
+     ],
+     [
+      "我们",
+      7
+     ],
+     [
+      "可靠的",
+      3
+     ],
+     [
+      "旧地图",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "relief",
+  "zh": "宽慰",
+  "syllables": [
+   "re",
+   "lief"
+  ],
+  "tones": [
+   5,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The rain stopped. What a relief!",
+    "zh": "雨停了，真是松了一口气。",
+    "g": 1,
+    "cz": [
+     [
+      "雨停了",
+      1
+     ],
+     [
+      "松了一口气",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "It was a relief to find my lost cat.",
+    "zh": "找到丢失的猫，真是松了口气。",
+    "g": 2,
+    "cz": [
+     [
+      "找到",
+      0
+     ],
+     [
+      "丢失的猫",
+      2
+     ],
+     [
+      "松了口气",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom felt great relief when the doctor said it was nothing serious.",
+    "zh": "医生说没什么大事，妈妈如释重负。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      6
+     ],
+     [
+      "说",
+      7
+     ],
+     [
+      "没什么大事",
+      10
+     ],
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "如释重负",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "religious",
+  "zh": "宗教的",
+  "syllables": [
+   "re",
+   "li",
+   "gious"
+  ],
+  "tones": [
+   5,
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is an old religious song.",
+    "zh": "这是一首古老的宗教歌曲。",
+    "g": 1,
+    "cz": [
+     [
+      "这",
+      0
+     ],
+     [
+      "古老的",
+      4
+     ],
+     [
+      "宗教歌曲",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The town has many old religious buildings.",
+    "zh": "这座小镇有许多古老的宗教建筑。",
+    "g": 2,
+    "cz": [
+     [
+      "这座小镇",
+      1
+     ],
+     [
+      "许多",
+      3
+     ],
+     [
+      "宗教建筑",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My uncle studies religious history at a university near our city.",
+    "zh": "我叔叔在我们城市附近的一所大学研究宗教历史。",
+    "g": 3,
+    "cz": [
+     [
+      "我叔叔",
+      1
+     ],
+     [
+      "我们城市附近",
+      9
+     ],
+     [
+      "大学",
+      7
+     ],
+     [
+      "宗教历史",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rely",
+  "zh": "依赖",
+  "syllables": [
+   "re",
+   "ly"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Babies rely on their moms.",
+    "zh": "婴儿依赖他们的妈妈。",
+    "g": 1,
+    "cz": [
+     [
+      "婴儿",
+      0
+     ],
+     [
+      "依赖",
+      1
+     ],
+     [
+      "妈妈",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "You can rely on me for help.",
+    "zh": "你可以依靠我来帮忙。",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "依靠",
+      2
+     ],
+     [
+      "帮忙",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Plants rely on sunlight and water to grow big and strong in the garden.",
+    "zh": "植物依靠阳光和水，才能在花园里长得又大又壮。",
+    "g": 3,
+    "cz": [
+     [
+      "植物",
+      0
+     ],
+     [
+      "依靠",
+      1
+     ],
+     [
+      "阳光",
+      3
+     ],
+     [
+      "水",
+      5
+     ],
+     [
+      "花园",
+      13
+     ],
+     [
+      "长得又大又壮",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "remark",
+  "zh": "评论",
+  "syllables": [
+   "re",
+   "mark"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He made a funny remark.",
+    "zh": "他发表了一句有趣的评论。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "有趣的评论",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher made a kind remark about my work.",
+    "zh": "老师对我的作业说了一句暖心的话。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "我的作业",
+      3
+     ],
+     [
+      "暖心的话",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa often makes remarks about the weather before we start our long bike ride.",
+    "zh": "在我们开始长长的骑行前，爷爷常常对天气发表看法。",
+    "g": 3,
+    "cz": [
+     [
+      "我们",
+      8
+     ],
+     [
+      "开始",
+      9
+     ],
+     [
+      "骑行",
+      13
+     ],
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "天气",
+      6
+     ],
+     [
+      "发表看法",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "remind",
+  "zh": "提醒",
+  "syllables": [
+   "re",
+   "mind"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please remind me later.",
+    "zh": "请稍后提醒我。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "提醒",
+      1
+     ],
+     [
+      "我",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom will remind me to feed the dog.",
+    "zh": "妈妈会提醒我去喂狗。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "提醒",
+      2
+     ],
+     [
+      "喂狗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "This photo reminds me of the happy week we spent at the beach.",
+    "zh": "这张照片让我想起我们在海边度过的快乐一周。",
+    "g": 3,
+    "cz": [
+     [
+      "照片",
+      1
+     ],
+     [
+      "让我想起",
+      2
+     ],
+     [
+      "我们",
+      8
+     ],
+     [
+      "海边",
+      12
+     ],
+     [
+      "快乐一周",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "remote",
+  "zh": "遥远的",
+  "syllables": [
+   "re",
+   "mote"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Grandma lives in a remote village.",
+    "zh": "奶奶住在一个偏远的村庄。",
+    "g": 1,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "偏远",
+      4
+     ],
+     [
+      "村庄",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The remote island has no roads or shops.",
+    "zh": "那座遥远的岛上没有公路和商店。",
+    "g": 2,
+    "cz": [
+     [
+      "遥远的岛",
+      1
+     ],
+     [
+      "公路",
+      5
+     ],
+     [
+      "商店",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, people in remote areas waited weeks for a letter.",
+    "zh": "很久以前，偏远地区的人要等几个星期才能收到信。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "偏远地区",
+      4
+     ],
+     [
+      "人",
+      2
+     ],
+     [
+      "等几个星期",
+      6
+     ],
+     [
+      "收到信",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "remove",
+  "zh": "移除",
+  "syllables": [
+   "re",
+   "move"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please remove your shoes.",
+    "zh": "请把你的鞋脱掉。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "鞋",
+      3
+     ],
+     [
+      "脱掉",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Can you remove the stain from my shirt?",
+    "zh": "你能去掉我衬衫上的污渍吗？",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "去掉",
+      2
+     ],
+     [
+      "衬衫",
+      7
+     ],
+     [
+      "污渍",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The wind slowly removes the sand from the path every single night.",
+    "zh": "风每天夜里慢慢吹走小路上的沙子。",
+    "g": 3,
+    "cz": [
+     [
+      "风",
+      1
+     ],
+     [
+      "每天夜里",
+      11
+     ],
+     [
+      "慢慢",
+      2
+     ],
+     [
+      "吹走",
+      3
+     ],
+     [
+      "小路",
+      8
+     ],
+     [
+      "沙子",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "repairs",
+  "zh": "修理",
+  "syllables": [
+   "re",
+   "pairs"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My bike needs repairs.",
+    "zh": "我的自行车需要修理。",
+    "g": 1,
+    "cz": [
+     [
+      "我的自行车",
+      0
+     ],
+     [
+      "需要",
+      2
+     ],
+     [
+      "修理",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old bridge needs repairs every spring.",
+    "zh": "那座旧桥每年春天都要修补。",
+    "g": 2,
+    "cz": [
+     [
+      "旧桥",
+      2
+     ],
+     [
+      "每年春天",
+      5
+     ],
+     [
+      "修补",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Uncle Wang does car repairs at his small shop near the train station.",
+    "zh": "王叔叔在火车站附近的小店里做汽车修理。",
+    "g": 3,
+    "cz": [
+     [
+      "王叔叔",
+      1
+     ],
+     [
+      "火车站附近",
+      11
+     ],
+     [
+      "小店",
+      8
+     ],
+     [
+      "汽车修理",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "replace",
+  "zh": "替换",
+  "syllables": [
+   "re",
+   "place"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Let's replace the old flag.",
+    "zh": "我们把旧旗子换掉吧。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "旧旗子",
+      4
+     ],
+     [
+      "换掉",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Dad will replace the broken wheel today.",
+    "zh": "爸爸今天会换掉坏掉的轮子。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "换掉",
+      2
+     ],
+     [
+      "轮子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The zoo wants to replace the old wooden fence with a strong new one.",
+    "zh": "动物园想用结实的新栏杆换掉旧木栏杆。",
+    "g": 3,
+    "cz": [
+     [
+      "动物园",
+      1
+     ],
+     [
+      "结实的",
+      11
+     ],
+     [
+      "新栏杆",
+      13
+     ],
+     [
+      "换掉",
+      4
+     ],
+     [
+      "旧木栏杆",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reporter",
+  "zh": "记者",
+  "syllables": [
+   "re",
+   "por",
+   "ter"
+  ],
+  "tones": [
+   5,
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The reporter asked me a question.",
+    "zh": "记者问了我一个问题。",
+    "g": 1,
+    "cz": [
+     [
+      "记者",
+      1
+     ],
+     [
+      "问",
+      2
+     ],
+     [
+      "问题",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A sports reporter watches every big game.",
+    "zh": "体育记者观看每场大型比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "体育记者",
+      2
+     ],
+     [
+      "观看",
+      3
+     ],
+     [
+      "比赛",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The brave reporter went far to share news about the flood.",
+    "zh": "勇敢的记者远行去报道洪水灾情。",
+    "g": 3,
+    "cz": [
+     [
+      "勇敢的",
+      1
+     ],
+     [
+      "记者",
+      2
+     ],
+     [
+      "远行",
+      4
+     ],
+     [
+      "报道",
+      7
+     ],
+     [
+      "洪水",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "represent",
+  "zh": "代表",
+  "syllables": [
+   "rep",
+   "re",
+   "sent"
+  ],
+  "tones": [
+   3,
+   5,
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Stars represent our dreams.",
+    "zh": "星星代表我们的梦想。",
+    "g": 1,
+    "cz": [
+     [
+      "星星",
+      0
+     ],
+     [
+      "代表",
+      1
+     ],
+     [
+      "梦想",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Five students will represent our school this Friday.",
+    "zh": "五名学生将在本周五代表我们学校。",
+    "g": 2,
+    "cz": [
+     [
+      "五名学生",
+      1
+     ],
+     [
+      "代表",
+      3
+     ],
+     [
+      "学校",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "These tall trees represent the hope our town plants for the future.",
+    "zh": "这些高高的树代表着小镇为未来种下的希望。",
+    "g": 3,
+    "cz": [
+     [
+      "这些",
+      0
+     ],
+     [
+      "高高的树",
+      2
+     ],
+     [
+      "代表着",
+      3
+     ],
+     [
+      "小镇",
+      7
+     ],
+     [
+      "未来",
+      11
+     ],
+     [
+      "希望",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "representative",
+  "zh": "代表",
+  "syllables": [
+   "rep",
+   "re",
+   "sen",
+   "ta",
+   "tive"
+  ],
+  "tones": [
+   3,
+   5,
+   2,
+   5,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She is our class representative.",
+    "zh": "她是我们班的代表。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "我们班",
+      2
+     ],
+     [
+      "代表",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Each class sends one representative to the meeting.",
+    "zh": "每个班派一名代表去开会。",
+    "g": 2,
+    "cz": [
+     [
+      "每个班",
+      1
+     ],
+     [
+      "一名代表",
+      4
+     ],
+     [
+      "开会",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The student representative collects ideas from everyone before the big school meeting starts.",
+    "zh": "学生代表在学校大会开始前收集大家的想法。",
+    "g": 3,
+    "cz": [
+     [
+      "学生代表",
+      2
+     ],
+     [
+      "学校大会",
+      10
+     ],
+     [
+      "开始",
+      12
+     ],
+     [
+      "收集",
+      3
+     ],
+     [
+      "大家的想法",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "republic",
+  "zh": "共和国",
+  "syllables": [
+   "re",
+   "pub",
+   "lic"
+  ],
+  "tones": [
+   5,
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "France is a republic.",
+    "zh": "法国是一个共和国。",
+    "g": 1,
+    "cz": [
+     [
+      "法国",
+      0
+     ],
+     [
+      "共和国",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The young republic built its first school.",
+    "zh": "这个年轻的共和国建起了第一所学校。",
+    "g": 2,
+    "cz": [
+     [
+      "年轻的共和国",
+      2
+     ],
+     [
+      "第一所学校",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "People in the republic celebrate their national day with songs every October.",
+    "zh": "每年十月，共和国的人们用歌声庆祝国庆日。",
+    "g": 3,
+    "cz": [
+     [
+      "每年十月",
+      11
+     ],
+     [
+      "共和国",
+      3
+     ],
+     [
+      "人们",
+      0
+     ],
+     [
+      "歌声",
+      9
+     ],
+     [
+      "庆祝",
+      4
+     ],
+     [
+      "国庆日",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reputation",
+  "zh": "名声",
+  "syllables": [
+   "rep",
+   "u",
+   "ta",
+   "tion"
+  ],
+  "tones": [
+   3,
+   5,
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The school has a good reputation.",
+    "zh": "这所学校名声很好。",
+    "g": 1,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "名声",
+      5
+     ],
+     [
+      "很好",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My honest friend has a fine reputation.",
+    "zh": "我诚实的朋友名声很好。",
+    "g": 2,
+    "cz": [
+     [
+      "我诚实的朋友",
+      0
+     ],
+     [
+      "名声很好",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The little shop earned its fine reputation by selling fresh bread every morning.",
+    "zh": "这家小店每天早晨卖新鲜面包，赢得了好名声。",
+    "g": 3,
+    "cz": [
+     [
+      "小店",
+      2
+     ],
+     [
+      "每天早晨",
+      11
+     ],
+     [
+      "新鲜面包",
+      10
+     ],
+     [
+      "赢得了",
+      3
+     ],
+     [
+      "好名声",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "request",
+  "zh": "请求",
+  "syllables": [
+   "re",
+   "quest"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He sent a polite request.",
+    "zh": "他发了一个礼貌的请求。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "礼貌的请求",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The kids made a request for more playtime.",
+    "zh": "孩子们请求多玩一会儿。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "请求",
+      4
+     ],
+     [
+      "多玩一会儿",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The coach accepted our request to practise in the park on Saturday morning.",
+    "zh": "教练答应了我们在周六上午去公园练习的请求。",
+    "g": 3,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "答应了",
+      2
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "周六上午",
+      11
+     ],
+     [
+      "公园",
+      9
+     ],
+     [
+      "练习",
+      6
+     ],
+     [
+      "请求",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "requirement",
+  "zh": "要求",
+  "syllables": [
+   "re",
+   "quire",
+   "ment"
+  ],
+  "tones": [
+   5,
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "That is the main requirement.",
+    "zh": "那是主要的要求。",
+    "g": 1,
+    "cz": [
+     [
+      "主要",
+      3
+     ],
+     [
+      "要求",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A water bottle is a basic requirement for sports.",
+    "zh": "水壶是上体育课的基本要求。",
+    "g": 2,
+    "cz": [
+     [
+      "水壶",
+      1
+     ],
+     [
+      "体育课",
+      8
+     ],
+     [
+      "基本要求",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Every player meets the age requirement before joining the school team.",
+    "zh": "每名球员都达到年龄要求后才能加入校队。",
+    "g": 3,
+    "cz": [
+     [
+      "每名球员",
+      1
+     ],
+     [
+      "年龄要求",
+      5
+     ],
+     [
+      "加入",
+      7
+     ],
+     [
+      "校队",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rescue",
+  "zh": "营救",
+  "syllables": [
+   "res",
+   "cue"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Firemen rescue people from fires.",
+    "zh": "消防员从火中救人。",
+    "g": 1,
+    "cz": [
+     [
+      "消防员",
+      0
+     ],
+     [
+      "火中",
+      4
+     ],
+     [
+      "救",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "A helicopter came to rescue the climbers.",
+    "zh": "一架直升机赶来营救登山者。",
+    "g": 2,
+    "cz": [
+     [
+      "直升机",
+      1
+     ],
+     [
+      "赶来",
+      2
+     ],
+     [
+      "营救",
+      4
+     ],
+     [
+      "登山者",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The lifeguard jumped into the pool to rescue the small boy very quickly.",
+    "zh": "救生员跳进泳池，飞快地救起了小男孩。",
+    "g": 3,
+    "cz": [
+     [
+      "救生员",
+      1
+     ],
+     [
+      "跳进",
+      2
+     ],
+     [
+      "泳池",
+      5
+     ],
+     [
+      "飞快地",
+      12
+     ],
+     [
+      "救起",
+      7
+     ],
+     [
+      "小男孩",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "resemble",
+  "zh": "相似",
+  "syllables": [
+   "re",
+   "sem",
+   "ble"
+  ],
+  "tones": [
+   5,
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "You resemble your father.",
+    "zh": "你长得很像你爸爸。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "像",
+      1
+     ],
+     [
+      "爸爸",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The twin sisters resemble each other a lot.",
+    "zh": "这对双胞胎姐妹长得很像。",
+    "g": 2,
+    "cz": [
+     [
+      "双胞胎姐妹",
+      2
+     ],
+     [
+      "长得很像",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Most robots resemble humans in movies, but real ones still look quite different.",
+    "zh": "电影里的机器人大多很像人类，但真机器人看起来还是很不一样。",
+    "g": 3,
+    "cz": [
+     [
+      "电影",
+      0
+     ],
+     [
+      "机器人",
+      1
+     ],
+     [
+      "很像",
+      2
+     ],
+     [
+      "人类",
+      3
+     ],
+     [
+      "很不一样",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

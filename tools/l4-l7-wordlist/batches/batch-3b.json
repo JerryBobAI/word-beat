@@ -1,0 +1,1871 @@
+[
+ {
+  "word": "increase",
+  "zh": "增加；增长",
+  "syllables": [
+   "in",
+   "crease"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Prices increase every year.",
+    "zh": "价格每年都在增加。",
+    "g": 1,
+    "cz": [
+     [
+      "价格",
+      0
+     ],
+     [
+      "每年",
+      2
+     ],
+     [
+      "增加",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The number of visitors will increase next month.",
+    "zh": "游客数量下个月将会增加。",
+    "g": 2,
+    "cz": [
+     [
+      "游客数量",
+      3
+     ],
+     [
+      "下个月",
+      6
+     ],
+     [
+      "增加",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Regular practice helped him increase his reading speed from slow to quite fast.",
+    "zh": "坚持练习帮助他增加了阅读速度，从慢到快。",
+    "g": 3,
+    "cz": [
+     [
+      "练习",
+      1
+     ],
+     [
+      "他",
+      3
+     ],
+     [
+      "增加",
+      4
+     ],
+     [
+      "阅读速度",
+      6
+     ],
+     [
+      "快",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "india",
+  "zh": "印度",
+  "syllables": [
+   "in",
+   "di",
+   "a"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "India is a big country.",
+    "zh": "印度是一个大国。",
+    "g": 1,
+    "cz": [
+     [
+      "印度",
+      0
+     ],
+     [
+      "大国",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her uncle traveled to India last summer.",
+    "zh": "她叔叔去年夏天去了印度。",
+    "g": 2,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "夏天",
+      6
+     ],
+     [
+      "印度",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "During geography class, we learned that India has many different languages and colourful festivals.",
+    "zh": "在地理课上，我们了解到印度有许多不同的语言和多彩的节日。",
+    "g": 3,
+    "cz": [
+     [
+      "地理课",
+      1
+     ],
+     [
+      "印度",
+      6
+     ],
+     [
+      "语言",
+      10
+     ],
+     [
+      "节日",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "indian",
+  "zh": "印度的",
+  "syllables": [
+   "in",
+   "di",
+   "an"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "I like Indian food.",
+    "zh": "我喜欢印度食物。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "印度",
+      2
+     ],
+     [
+      "食物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We watched an Indian dance show at school.",
+    "zh": "我们在学校看了一场印度舞蹈表演。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      7
+     ],
+     [
+      "印度",
+      3
+     ],
+     [
+      "舞蹈",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The Indian student told us interesting stories about the colourful festivals in her country.",
+    "zh": "这位印度学生给我们讲了关于她国家多彩节日的有趣故事。",
+    "g": 3,
+    "cz": [
+     [
+      "印度",
+      1
+     ],
+     [
+      "学生",
+      2
+     ],
+     [
+      "节日",
+      10
+     ],
+     [
+      "有趣",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "influence",
+  "zh": "影响",
+  "syllables": [
+   "in",
+   "flu",
+   "ence"
+  ],
+  "tones": [
+   3,
+   5,
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Teachers have a big influence.",
+    "zh": "老师有很大的影响。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "影响",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Good books have a lasting influence on children.",
+    "zh": "好书对孩子有持久的影响。",
+    "g": 2,
+    "cz": [
+     [
+      "好书",
+      0
+     ],
+     [
+      "孩子",
+      7
+     ],
+     [
+      "持久",
+      4
+     ],
+     [
+      "影响",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa's love of music had a deep influence on how he plays the piano.",
+    "zh": "爷爷对音乐的热爱对他弹钢琴的方式有深远的影响。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "音乐",
+      3
+     ],
+     [
+      "钢琴",
+      13
+     ],
+     [
+      "影响",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ink",
+  "zh": "墨水",
+  "syllables": [
+   "ink"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My pen has no ink.",
+    "zh": "我的钢笔没有墨水了。",
+    "g": 1,
+    "cz": [
+     [
+      "钢笔",
+      1
+     ],
+     [
+      "墨水",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The artist drew a picture with black ink.",
+    "zh": "画家用黑色墨水画了一幅画。",
+    "g": 2,
+    "cz": [
+     [
+      "画家",
+      1
+     ],
+     [
+      "黑色",
+      6
+     ],
+     [
+      "墨水",
+      7
+     ],
+     [
+      "画了",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa showed me how people long ago wrote with brushes and ink.",
+    "zh": "爷爷给我展示了很久以前人们如何用毛笔和墨水书写。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "展示",
+      1
+     ],
+     [
+      "毛笔",
+      9
+     ],
+     [
+      "墨水",
+      11
+     ],
+     [
+      "书写",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "intention",
+  "zh": "意图；打算",
+  "syllables": [
+   "in",
+   "ten",
+   "tion"
+  ],
+  "tones": [
+   2,
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her intention is good.",
+    "zh": "她的意图是好的。",
+    "g": 1,
+    "cz": [
+     [
+      "意图",
+      1
+     ],
+     [
+      "好",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She had no intention of hurting his feelings.",
+    "zh": "她没有伤害他感情的意图。",
+    "g": 2,
+    "cz": [
+     [
+      "伤害",
+      5
+     ],
+     [
+      "感情",
+      7
+     ],
+     [
+      "意图",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Although his joke was funny, nobody understood his real intention at the beginning.",
+    "zh": "虽然他的笑话很有趣，但一开始没人明白他的真实意图。",
+    "g": 3,
+    "cz": [
+     [
+      "笑话",
+      2
+     ],
+     [
+      "有趣",
+      4
+     ],
+     [
+      "意图",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "interest",
+  "zh": "兴趣",
+  "syllables": [
+   "in",
+   "ter",
+   "est"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Music is my main interest.",
+    "zh": "音乐是我的主要兴趣。",
+    "g": 1,
+    "cz": [
+     [
+      "音乐",
+      0
+     ],
+     [
+      "兴趣",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He lost interest in that computer game.",
+    "zh": "他对那个电脑游戏失去了兴趣。",
+    "g": 2,
+    "cz": [
+     [
+      "电脑游戏",
+      5
+     ],
+     [
+      "失去",
+      1
+     ],
+     [
+      "兴趣",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The science museum visit quickly awakened a strong interest in stars among young students.",
+    "zh": "科学博物馆之旅很快在小学生中唤起了对星星的浓厚兴趣。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      2
+     ],
+     [
+      "学生",
+      13
+     ],
+     [
+      "兴趣",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "interesting",
+  "zh": "有趣的",
+  "syllables": [
+   "in",
+   "ter",
+   "est",
+   "ing"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This book is very interesting.",
+    "zh": "这本书非常有趣。",
+    "g": 1,
+    "cz": [
+     [
+      "这本书",
+      0
+     ],
+     [
+      "有趣",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The guide told us interesting stories about the castle.",
+    "zh": "导游给我们讲了关于城堡的有趣故事。",
+    "g": 2,
+    "cz": [
+     [
+      "导游",
+      1
+     ],
+     [
+      "城堡",
+      8
+     ],
+     [
+      "有趣",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The trip to the aquarium was so interesting that we planned to visit again.",
+    "zh": "水族馆之旅如此有趣，以至于我们计划再去参观一次。",
+    "g": 3,
+    "cz": [
+     [
+      "水族馆",
+      4
+     ],
+     [
+      "有趣",
+      7
+     ],
+     [
+      "参观",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "into",
+  "zh": "进入；到里面",
+  "syllables": [
+   "in",
+   "to"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "prep",
+  "sents": [
+   {
+    "t": "The cat jumped into the box.",
+    "zh": "猫跳进了箱子里。",
+    "g": 1,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "跳",
+      2
+     ],
+     [
+      "进",
+      3
+     ],
+     [
+      "箱子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She poured the juice into a tall glass.",
+    "zh": "她把果汁倒进一个高杯子里。",
+    "g": 2,
+    "cz": [
+     [
+      "果汁",
+      3
+     ],
+     [
+      "倒进",
+      4
+     ],
+     [
+      "杯子",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The moment the doors opened, excited children rushed into the bright new library.",
+    "zh": "门一打开，兴奋的孩子们就冲进了明亮的新图书馆。",
+    "g": 3,
+    "cz": [
+     [
+      "门",
+      3
+     ],
+     [
+      "孩子们",
+      6
+     ],
+     [
+      "冲进",
+      8
+     ],
+     [
+      "图书馆",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "introduction",
+  "zh": "介绍；引言",
+  "syllables": [
+   "in",
+   "tro",
+   "duc",
+   "tion"
+  ],
+  "tones": [
+   2,
+   5,
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Please write a short introduction.",
+    "zh": "请写一个简短的介绍。",
+    "g": 1,
+    "cz": [
+     [
+      "简短",
+      3
+     ],
+     [
+      "介绍",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The new student gave a brief introduction to us.",
+    "zh": "新学生给我们做了一个简短的介绍。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      2
+     ],
+     [
+      "简短",
+      5
+     ],
+     [
+      "介绍",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked everyone to write a friendly introduction before the first club meeting.",
+    "zh": "老师要求每个人在第一次社团会议前写一段友好的介绍。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "社团",
+      12
+     ],
+     [
+      "介绍",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "iron",
+  "zh": "铁；熨烫",
+  "syllables": [
+   "i",
+   "ron"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This gate is made of iron.",
+    "zh": "这扇大门是铁做的。",
+    "g": 1,
+    "cz": [
+     [
+      "大门",
+      1
+     ],
+     [
+      "铁",
+      5
+     ],
+     [
+      "做的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mum used the hot iron to press my shirt.",
+    "zh": "妈妈用热熨斗熨平了我的衬衫。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "熨斗",
+      4
+     ],
+     [
+      "衬衫",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The iron bridge built a century ago still carries trains across the river.",
+    "zh": "一个世纪前建造的铁桥仍在承载火车过河。",
+    "g": 3,
+    "cz": [
+     [
+      "一个世纪",
+      4
+     ],
+     [
+      "铁桥",
+      1
+     ],
+     [
+      "火车",
+      9
+     ],
+     [
+      "过河",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "itself",
+  "zh": "它自己",
+  "syllables": [
+   "it",
+   "self"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "pron",
+  "sents": [
+   {
+    "t": "The cat washed itself.",
+    "zh": "那只猫自己给自己洗澡。",
+    "g": 1,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "自己",
+      3
+     ],
+     [
+      "洗澡",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The little robot turns itself off automatically.",
+    "zh": "小机器人会自动把自己关掉。",
+    "g": 2,
+    "cz": [
+     [
+      "机器人",
+      2
+     ],
+     [
+      "自动",
+      6
+     ],
+     [
+      "自己",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This garden waters itself every morning and stays green even in the hottest summer.",
+    "zh": "这个花园每天早上自己浇水，即使在最热的夏天也保持翠绿。",
+    "g": 3,
+    "cz": [
+     [
+      "花园",
+      1
+     ],
+     [
+      "自己",
+      4
+     ],
+     [
+      "浇水",
+      3
+     ],
+     [
+      "夏天",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "japan",
+  "zh": "日本",
+  "syllables": [
+   "ja",
+   "pan"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Japan is far from here.",
+    "zh": "日本离这里很远。",
+    "g": 1,
+    "cz": [
+     [
+      "日本",
+      0
+     ],
+     [
+      "这里",
+      4
+     ],
+     [
+      "远",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Her dream is to visit Japan someday.",
+    "zh": "她的梦想是有一天去日本。",
+    "g": 2,
+    "cz": [
+     [
+      "梦想",
+      2
+     ],
+     [
+      "日本",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The exchange students from Japan taught us how to fold beautiful paper cranes.",
+    "zh": "来自日本的交换生教我们折漂亮的纸鹤。",
+    "g": 3,
+    "cz": [
+     [
+      "日本",
+      4
+     ],
+     [
+      "交换生",
+      2
+     ],
+     [
+      "折",
+      9
+     ],
+     [
+      "纸鹤",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "japanese",
+  "zh": "日语；日本的",
+  "syllables": [
+   "jap",
+   "a",
+   "nese"
+  ],
+  "tones": [
+   4,
+   2,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My cousin speaks Japanese.",
+    "zh": "我的表姐会说日语。",
+    "g": 1,
+    "cz": [
+     [
+      "表姐",
+      1
+     ],
+     [
+      "日语",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Learning Japanese takes practice every single day.",
+    "zh": "学习日语需要每天练习。",
+    "g": 2,
+    "cz": [
+     [
+      "学习",
+      0
+     ],
+     [
+      "日语",
+      1
+     ],
+     [
+      "练习",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The Japanese visitor wrote her name in two languages for everyone.",
+    "zh": "这位日本访客用两种语言写下自己的名字，方便大家阅读。",
+    "g": 3,
+    "cz": [
+     [
+      "日本访客",
+      1
+     ],
+     [
+      "两种语言",
+      8
+     ],
+     [
+      "名字",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "joy",
+  "zh": "欢乐；喜悦",
+  "syllables": [
+   "joy"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The children shouted with joy.",
+    "zh": "孩子们高兴地欢呼起来。",
+    "g": 1,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "高兴",
+      4
+     ],
+     [
+      "欢呼",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Her face was full of joy at the news.",
+    "zh": "听到消息，她满脸喜悦。",
+    "g": 2,
+    "cz": [
+     [
+      "消息",
+      8
+     ],
+     [
+      "她",
+      0
+     ],
+     [
+      "喜悦",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Nothing brings the family more joy than gathering around the table at New Year.",
+    "zh": "没有什么比新年时全家围坐在餐桌旁更让家人欢乐的了。",
+    "g": 3,
+    "cz": [
+     [
+      "新年",
+      12
+     ],
+     [
+      "家人",
+      3
+     ],
+     [
+      "欢乐",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "keyboard",
+  "zh": "键盘",
+  "syllables": [
+   "key",
+   "board"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The keyboard is new.",
+    "zh": "这个键盘是新的。",
+    "g": 1,
+    "cz": [
+     [
+      "键盘",
+      1
+     ],
+     [
+      "新的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She types very fast on her new keyboard.",
+    "zh": "她在新键盘上打字非常快。",
+    "g": 2,
+    "cz": [
+     [
+      "键盘",
+      7
+     ],
+     [
+      "打字",
+      1
+     ],
+     [
+      "快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He practiced on the piano keyboard until he could play the whole song smoothly.",
+    "zh": "他每天晚上在钢琴键盘上练习，直到能流畅地弹完整首歌。",
+    "g": 3,
+    "cz": [
+     [
+      "钢琴键盘",
+      5
+     ],
+     [
+      "练习",
+      1
+     ],
+     [
+      "弹",
+      9
+     ],
+     [
+      "整首歌",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "kill",
+  "zh": "杀死",
+  "syllables": [
+   "kill"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Frost can kill flowers.",
+    "zh": "霜冻能杀死花朵。",
+    "g": 1,
+    "cz": [
+     [
+      "霜冻",
+      0
+     ],
+     [
+      "杀死",
+      2
+     ],
+     [
+      "花朵",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We should protect animals and never kill them.",
+    "zh": "我们应该保护动物，从不杀死它们。",
+    "g": 2,
+    "cz": [
+     [
+      "保护",
+      2
+     ],
+     [
+      "动物",
+      3
+     ],
+     [
+      "杀死",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Cold nights can kill young plants, so the farmer covers them carefully.",
+    "zh": "寒冷的夜晚会杀死幼苗，所以农民细心地给它们盖上覆盖物。",
+    "g": 3,
+    "cz": [
+     [
+      "夜晚",
+      1
+     ],
+     [
+      "杀死",
+      3
+     ],
+     [
+      "幼苗",
+      5
+     ],
+     [
+      "农民",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "kilo",
+  "zh": "千克；公斤",
+  "syllables": [
+   "ki",
+   "lo"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This bag weighs one kilo.",
+    "zh": "这个包重一公斤。",
+    "g": 1,
+    "cz": [
+     [
+      "包",
+      1
+     ],
+     [
+      "一公斤",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She bought half a kilo of fresh strawberries.",
+    "zh": "她买了半公斤新鲜草莓。",
+    "g": 2,
+    "cz": [
+     [
+      "买",
+      1
+     ],
+     [
+      "半公斤",
+      4
+     ],
+     [
+      "草莓",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The seller weighed the apples and gave us exactly one kilo.",
+    "zh": "摊主称了苹果，给了我们正好一公斤。",
+    "g": 3,
+    "cz": [
+     [
+      "摊主",
+      1
+     ],
+     [
+      "称",
+      2
+     ],
+     [
+      "苹果",
+      4
+     ],
+     [
+      "一公斤",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "kilogram",
+  "zh": "千克；公斤",
+  "syllables": [
+   "ki",
+   "lo",
+   "gram"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This melon weighs one kilogram.",
+    "zh": "这个西瓜重一公斤。",
+    "g": 1,
+    "cz": [
+     [
+      "西瓜",
+      1
+     ],
+     [
+      "一公斤",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Rice is sold by the kilogram in that shop.",
+    "zh": "那家店的大米按公斤出售。",
+    "g": 2,
+    "cz": [
+     [
+      "大米",
+      0
+     ],
+     [
+      "公斤",
+      5
+     ],
+     [
+      "出售",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Each kilogram of apples costs five yuan, so two kilograms will cost ten yuan.",
+    "zh": "每公斤苹果五元，所以两公斤要花十元。",
+    "g": 3,
+    "cz": [
+     [
+      "每公斤",
+      1
+     ],
+     [
+      "苹果",
+      3
+     ],
+     [
+      "两公斤",
+      9
+     ],
+     [
+      "十元",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "kilometre",
+  "zh": "千米；公里",
+  "syllables": [
+   "ki",
+   "lo",
+   "me",
+   "tre"
+  ],
+  "tones": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My school is one kilometre away.",
+    "zh": "我的学校在一公里外。",
+    "g": 1,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "一公里",
+      4
+     ],
+     [
+      "外",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The park is about two kilometres from our home.",
+    "zh": "公园离我们家大约两公里。",
+    "g": 2,
+    "cz": [
+     [
+      "公园",
+      1
+     ],
+     [
+      "家",
+      8
+     ],
+     [
+      "两公里",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The runners trained hard because the race was ten kilometres long through the hills.",
+    "zh": "跑者们刻苦训练，因为这场穿越山丘的比赛长达十公里。",
+    "g": 3,
+    "cz": [
+     [
+      "跑者",
+      1
+     ],
+     [
+      "训练",
+      2
+     ],
+     [
+      "比赛",
+      6
+     ],
+     [
+      "十公里",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "king",
+  "zh": "国王",
+  "syllables": [
+   "king"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The king lives in a palace.",
+    "zh": "国王住在宫殿里。",
+    "g": 1,
+    "cz": [
+     [
+      "国王",
+      1
+     ],
+     [
+      "宫殿",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The wise king listened to his people carefully.",
+    "zh": "智慧的国王细心倾听他的人民。",
+    "g": 2,
+    "cz": [
+     [
+      "智慧的",
+      1
+     ],
+     [
+      "国王",
+      2
+     ],
+     [
+      "倾听",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Long ago a kind king built schools so poor children could learn to read.",
+    "zh": "很久以前，一位善良的国王建学校，让穷孩子也能读书识字。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      0
+     ],
+     [
+      "国王",
+      4
+     ],
+     [
+      "学校",
+      6
+     ],
+     [
+      "孩子",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lab",
+  "zh": "实验室",
+  "syllables": [
+   "lab"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our lab is very clean.",
+    "zh": "我们的实验室非常干净。",
+    "g": 1,
+    "cz": [
+     [
+      "实验室",
+      1
+     ],
+     [
+      "干净",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The students wear goggles inside the science lab.",
+    "zh": "学生们在科学实验室里戴护目镜。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      1
+     ],
+     [
+      "实验室",
+      7
+     ],
+     [
+      "护目镜",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Every Friday afternoon, the young scientists run fun experiments together in the school lab.",
+    "zh": "每周五下午，小科学家们在学校实验室里一起做有趣的实验。",
+    "g": 3,
+    "cz": [
+     [
+      "周五",
+      1
+     ],
+     [
+      "实验室",
+      13
+     ],
+     [
+      "有趣的实验",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "laboratory",
+  "zh": "实验室",
+  "syllables": [
+   "la",
+   "bo",
+   "ra",
+   "to",
+   "ry"
+  ],
+  "tones": [
+   2,
+   4,
+   1,
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The laboratory is upstairs.",
+    "zh": "实验室在楼上。",
+    "g": 1,
+    "cz": [
+     [
+      "实验室",
+      1
+     ],
+     [
+      "楼上",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The new laboratory opened at our school last week.",
+    "zh": "我们学校的新实验室上周开放了。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      6
+     ],
+     [
+      "实验室",
+      2
+     ],
+     [
+      "开放",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In the bright laboratory, the team studied why some leaves change colour in autumn.",
+    "zh": "在明亮的实验室里，团队研究为什么有些叶子在秋天变色。",
+    "g": 3,
+    "cz": [
+     [
+      "实验室",
+      3
+     ],
+     [
+      "团队",
+      5
+     ],
+     [
+      "叶子",
+      9
+     ],
+     [
+      "秋天",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "labour",
+  "zh": "劳动",
+  "syllables": [
+   "la",
+   "bour"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Farm work needs hard labour.",
+    "zh": "农活需要辛苦的劳动。",
+    "g": 1,
+    "cz": [
+     [
+      "农活",
+      0
+     ],
+     [
+      "劳动",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We honour the value of honest labour.",
+    "zh": "我们尊重诚实劳动的价值。",
+    "g": 2,
+    "cz": [
+     [
+      "尊重",
+      1
+     ],
+     [
+      "劳动",
+      3
+     ],
+     [
+      "价值",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "On Labour Day the whole class cleaned the park together to celebrate workers.",
+    "zh": "劳动节那天，全班一起打扫公园来庆祝劳动者。",
+    "g": 3,
+    "cz": [
+     [
+      "劳动节",
+      1
+     ],
+     [
+      "全班",
+      5
+     ],
+     [
+      "打扫",
+      6
+     ],
+     [
+      "公园",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "lamb",
+  "zh": "羔羊；小羊",
+  "syllables": [
+   "lamb"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The little lamb follows its mother.",
+    "zh": "小羊羔跟着它的妈妈。",
+    "g": 1,
+    "cz": [
+     [
+      "羊羔",
+      2
+     ],
+     [
+      "妈妈",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The lamb stood beside its mother on the farm.",
+    "zh": "羊羔站在农场里妈妈的身边。",
+    "g": 2,
+    "cz": [
+     [
+      "羊羔",
+      1
+     ],
+     [
+      "农场",
+      8
+     ],
+     [
+      "妈妈",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the meadow, the children fed fresh grass to a newborn lamb.",
+    "zh": "在草地上，孩子们给刚出生的羊羔喂新鲜的草。",
+    "g": 3,
+    "cz": [
+     [
+      "草地",
+      2
+     ],
+     [
+      "孩子们",
+      4
+     ],
+     [
+      "羊羔",
+      11
+     ],
+     [
+      "新鲜的草",
+      7
+     ]
+    ]
+   }
+  ]
+ }
+]

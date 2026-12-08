@@ -1,0 +1,2041 @@
+[
+ {
+  "word": "sunset",
+  "zh": "日落",
+  "syllables": [
+   "sun",
+   "set"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We watch the sunset together.",
+    "zh": "我们一起看日落。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "一起",
+      1
+     ],
+     [
+      "看",
+      2
+     ],
+     [
+      "日落",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The sunset turns the sky red.",
+    "zh": "日落把天空染红了。",
+    "g": 2,
+    "cz": [
+     [
+      "日落",
+      1
+     ],
+     [
+      "天空",
+      4
+     ],
+     [
+      "红了",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We took many photos of the beautiful sunset by the sea yesterday.",
+    "zh": "昨天我们在海边给美丽的日落拍了很多照片。",
+    "g": 3,
+    "cz": [
+     [
+      "昨天",
+      11
+     ],
+     [
+      "海边",
+      9
+     ],
+     [
+      "美丽的",
+      6
+     ],
+     [
+      "日落",
+      7
+     ],
+     [
+      "照片",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sunshine",
+  "zh": "阳光",
+  "syllables": [
+   "sun",
+   "shine"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I love the warm sunshine.",
+    "zh": "我爱温暖的阳光。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "温暖",
+      3
+     ],
+     [
+      "阳光",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Sunshine comes through the window every morning.",
+    "zh": "每天早上阳光透过窗户照进来。",
+    "g": 2,
+    "cz": [
+     [
+      "每天早上",
+      6
+     ],
+     [
+      "阳光",
+      0
+     ],
+     [
+      "窗户",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The plants grow fast in the warm sunshine of spring.",
+    "zh": "春天温暖的阳光下植物长得很快。",
+    "g": 3,
+    "cz": [
+     [
+      "春天",
+      9
+     ],
+     [
+      "温暖",
+      6
+     ],
+     [
+      "阳光",
+      7
+     ],
+     [
+      "植物",
+      1
+     ],
+     [
+      "很快",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "super",
+  "zh": "超级的",
+  "syllables": [
+   "su",
+   "per"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That is a super idea.",
+    "zh": "那是一个超级棒的主意。",
+    "g": 1,
+    "cz": [
+     [
+      "超级",
+      3
+     ],
+     [
+      "主意",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My dad is a super cook in our family.",
+    "zh": "我爸爸是我们家超级棒的厨师。",
+    "g": 2,
+    "cz": [
+     [
+      "我爸爸",
+      1
+     ],
+     [
+      "我们家",
+      8
+     ],
+     [
+      "超级",
+      4
+     ],
+     [
+      "厨师",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The super hero in the story saves the small town at night.",
+    "zh": "故事里的超级英雄在晚上拯救了小镇。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      5
+     ],
+     [
+      "超级",
+      1
+     ],
+     [
+      "英雄",
+      2
+     ],
+     [
+      "晚上",
+      11
+     ],
+     [
+      "小镇",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "superb",
+  "zh": "极好的",
+  "syllables": [
+   "su",
+   "perb"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The cake tastes superb.",
+    "zh": "这蛋糕好吃极了。",
+    "g": 1,
+    "cz": [
+     [
+      "蛋糕",
+      1
+     ],
+     [
+      "好吃极了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We had a superb time at the zoo today.",
+    "zh": "今天我们在动物园度过了极好的时光。",
+    "g": 2,
+    "cz": [
+     [
+      "今天",
+      8
+     ],
+     [
+      "动物园",
+      7
+     ],
+     [
+      "极好的",
+      3
+     ],
+     [
+      "时光",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The food at that new restaurant is superb but a little expensive.",
+    "zh": "那家新餐馆的菜极好但是有点贵。",
+    "g": 3,
+    "cz": [
+     [
+      "餐馆",
+      5
+     ],
+     [
+      "菜",
+      1
+     ],
+     [
+      "极好",
+      7
+     ],
+     [
+      "贵",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "superior",
+  "zh": "更好的",
+  "syllables": [
+   "su",
+   "pe",
+   "ri",
+   "or"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This one is superior.",
+    "zh": "这个更好。",
+    "g": 1,
+    "cz": [
+     [
+      "这个",
+      0
+     ],
+     [
+      "更好",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Her work is superior to mine this time.",
+    "zh": "这次她的工作比我的更好。",
+    "g": 2,
+    "cz": [
+     [
+      "这次",
+      6
+     ],
+     [
+      "她的",
+      0
+     ],
+     [
+      "工作",
+      1
+     ],
+     [
+      "更好",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The quality of this bag is superior to that of the cheap one.",
+    "zh": "这个包的质量比那个便宜的更好。",
+    "g": 3,
+    "cz": [
+     [
+      "包",
+      4
+     ],
+     [
+      "质量",
+      1
+     ],
+     [
+      "便宜",
+      11
+     ],
+     [
+      "更好",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "superman",
+  "zh": "超人",
+  "syllables": [
+   "su",
+   "per",
+   "man"
+  ],
+  "tones": [
+   3,
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Superman can fly very fast.",
+    "zh": "超人能飞得很快。",
+    "g": 1,
+    "cz": [
+     [
+      "超人",
+      0
+     ],
+     [
+      "飞",
+      2
+     ],
+     [
+      "很快",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My little brother likes the Superman movie very much.",
+    "zh": "我弟弟非常喜欢超人电影。",
+    "g": 2,
+    "cz": [
+     [
+      "我弟弟",
+      2
+     ],
+     [
+      "喜欢",
+      3
+     ],
+     [
+      "超人",
+      5
+     ],
+     [
+      "电影",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In the story the strong Superman saves the city from danger again.",
+    "zh": "故事里强大的超人又一次拯救城市脱离危险。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "强大",
+      4
+     ],
+     [
+      "超人",
+      5
+     ],
+     [
+      "城市",
+      8
+     ],
+     [
+      "危险",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "supreme",
+  "zh": "最高的",
+  "syllables": [
+   "su",
+   "preme"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The king has supreme power.",
+    "zh": "国王拥有至高无上的权力。",
+    "g": 1,
+    "cz": [
+     [
+      "国王",
+      1
+     ],
+     [
+      "至高无上",
+      3
+     ],
+     [
+      "权力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The supreme court makes the most important decisions.",
+    "zh": "最高法院做最重要的决定。",
+    "g": 2,
+    "cz": [
+     [
+      "最高",
+      1
+     ],
+     [
+      "法院",
+      2
+     ],
+     [
+      "重要",
+      6
+     ],
+     [
+      "决定",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The general had supreme command of all the soldiers in the city.",
+    "zh": "这位将军对城里所有士兵拥有最高指挥权。",
+    "g": 3,
+    "cz": [
+     [
+      "将军",
+      1
+     ],
+     [
+      "士兵",
+      8
+     ],
+     [
+      "最高",
+      3
+     ],
+     [
+      "指挥",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surgeon",
+  "zh": "外科医生",
+  "syllables": [
+   "sur",
+   "geon"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The surgeon works in the hospital.",
+    "zh": "外科医生在医院工作。",
+    "g": 1,
+    "cz": [
+     [
+      "外科医生",
+      1
+     ],
+     [
+      "医院",
+      5
+     ],
+     [
+      "工作",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "A kind surgeon helped my grandpa last week.",
+    "zh": "上周一位好心的外科医生帮助了我爷爷。",
+    "g": 2,
+    "cz": [
+     [
+      "上周",
+      7
+     ],
+     [
+      "好心",
+      1
+     ],
+     [
+      "外科医生",
+      2
+     ],
+     [
+      "爷爷",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The young surgeon studied for many years before doing his first operation.",
+    "zh": "这位年轻的外科医生学习多年才做第一台手术。",
+    "g": 3,
+    "cz": [
+     [
+      "年轻",
+      1
+     ],
+     [
+      "外科医生",
+      2
+     ],
+     [
+      "多年",
+      6
+     ],
+     [
+      "手术",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surplus",
+  "zh": "剩余",
+  "syllables": [
+   "sur",
+   "plus"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We have a surplus of apples.",
+    "zh": "我们的苹果有剩余。",
+    "g": 1,
+    "cz": [
+     [
+      "苹果",
+      5
+     ],
+     [
+      "剩余",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The farm sold its surplus milk to the town.",
+    "zh": "农场把剩余的牛奶卖给了镇上。",
+    "g": 2,
+    "cz": [
+     [
+      "农场",
+      1
+     ],
+     [
+      "剩余",
+      4
+     ],
+     [
+      "牛奶",
+      5
+     ],
+     [
+      "镇上",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "After the big harvest the farmers had a surplus of grain to sell.",
+    "zh": "大丰收之后农民们有剩余的粮食可以卖。",
+    "g": 3,
+    "cz": [
+     [
+      "丰收",
+      3
+     ],
+     [
+      "农民",
+      5
+     ],
+     [
+      "剩余",
+      8
+     ],
+     [
+      "粮食",
+      10
+     ],
+     [
+      "卖",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surround",
+  "zh": "围绕",
+  "syllables": [
+   "sur",
+   "round"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Trees surround our school.",
+    "zh": "树围绕着我们学校。",
+    "g": 1,
+    "cz": [
+     [
+      "树",
+      0
+     ],
+     [
+      "围绕",
+      1
+     ],
+     [
+      "学校",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "High walls surround the old castle completely.",
+    "zh": "高墙把旧城堡完全围绕住了。",
+    "g": 2,
+    "cz": [
+     [
+      "高墙",
+      1
+     ],
+     [
+      "城堡",
+      5
+     ],
+     [
+      "围绕",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Thousands of small fish surround the big whale in the deep blue sea.",
+    "zh": "深蓝的大海里成千上万的小鱼围绕着大鲸鱼。",
+    "g": 3,
+    "cz": [
+     [
+      "大海",
+      12
+     ],
+     [
+      "小鱼",
+      3
+     ],
+     [
+      "围绕",
+      4
+     ],
+     [
+      "鲸鱼",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "surrounding",
+  "zh": "周围的",
+  "syllables": [
+   "sur",
+   "roun",
+   "ding"
+  ],
+  "tones": [
+   1,
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The surrounding hills are green.",
+    "zh": "周围的山丘是绿色的。",
+    "g": 1,
+    "cz": [
+     [
+      "周围",
+      1
+     ],
+     [
+      "山丘",
+      2
+     ],
+     [
+      "绿色",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The children drew pictures of the surrounding mountains.",
+    "zh": "孩子们画了周围群山的图画。",
+    "g": 2,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "画",
+      2
+     ],
+     [
+      "周围",
+      6
+     ],
+     [
+      "群山",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The hotel has a wonderful view of the surrounding countryside and rivers.",
+    "zh": "这家酒店能欣赏周围乡村和河流的美景。",
+    "g": 3,
+    "cz": [
+     [
+      "酒店",
+      1
+     ],
+     [
+      "周围",
+      8
+     ],
+     [
+      "乡村",
+      9
+     ],
+     [
+      "河流",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "survival",
+  "zh": "生存",
+  "syllables": [
+   "sur",
+   "vi",
+   "val"
+  ],
+  "tones": [
+   1,
+   2,
+   5
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Water is important for survival.",
+    "zh": "水对生存很重要。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "生存",
+      4
+     ],
+     [
+      "重要",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "In the desert finding water is a survival skill.",
+    "zh": "在沙漠里找水是一种生存技能。",
+    "g": 2,
+    "cz": [
+     [
+      "沙漠",
+      2
+     ],
+     [
+      "找水",
+      3
+     ],
+     [
+      "生存",
+      7
+     ],
+     [
+      "技能",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The old man taught the boys some survival skills for living in the forest.",
+    "zh": "老人教了男孩们一些森林生存技能。",
+    "g": 3,
+    "cz": [
+     [
+      "老人",
+      2
+     ],
+     [
+      "男孩",
+      5
+     ],
+     [
+      "森林",
+      13
+     ],
+     [
+      "生存",
+      7
+     ],
+     [
+      "技能",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "survive",
+  "zh": "幸存",
+  "syllables": [
+   "sur",
+   "vive"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Camels can survive without water.",
+    "zh": "骆驼没有水也能幸存。",
+    "g": 1,
+    "cz": [
+     [
+      "骆驼",
+      0
+     ],
+     [
+      "水",
+      4
+     ],
+     [
+      "幸存",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Few plants survive the cold winter here.",
+    "zh": "这里很少有植物能熬过寒冬。",
+    "g": 2,
+    "cz": [
+     [
+      "植物",
+      1
+     ],
+     [
+      "熬过",
+      2
+     ],
+     [
+      "寒冬",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Many animals survive the long winter by sleeping in warm holes under the ground.",
+    "zh": "许多动物睡在地下温暖的洞里来熬过漫长的冬天。",
+    "g": 3,
+    "cz": [
+     [
+      "动物",
+      1
+     ],
+     [
+      "地下",
+      11
+     ],
+     [
+      "洞",
+      10
+     ],
+     [
+      "熬过",
+      2
+     ],
+     [
+      "冬天",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "suspension",
+  "zh": "暂停",
+  "syllables": [
+   "sus",
+   "pen",
+   "sion"
+  ],
+  "tones": [
+   1,
+   2,
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The suspension of class surprised us.",
+    "zh": "课程暂停让大家很惊讶。",
+    "g": 1,
+    "cz": [
+     [
+      "暂停",
+      1
+     ],
+     [
+      "惊讶",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Rain caused the suspension of the football match.",
+    "zh": "下雨导致足球比赛暂停。",
+    "g": 2,
+    "cz": [
+     [
+      "下雨",
+      0
+     ],
+     [
+      "足球",
+      6
+     ],
+     [
+      "比赛",
+      7
+     ],
+     [
+      "暂停",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The school announced the suspension of all outdoor activities because of the storm.",
+    "zh": "因为暴风雨学校宣布暂停所有户外活动。",
+    "g": 3,
+    "cz": [
+     [
+      "暴风雨",
+      12
+     ],
+     [
+      "学校",
+      1
+     ],
+     [
+      "暂停",
+      4
+     ],
+     [
+      "户外",
+      7
+     ],
+     [
+      "活动",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "swallow",
+  "zh": "吞下",
+  "syllables": [
+   "swal",
+   "low"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I swallow the pill with water.",
+    "zh": "我用水把药丸吞下去。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "水",
+      5
+     ],
+     [
+      "药丸",
+      3
+     ],
+     [
+      "吞",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The big snake swallowed the egg in one gulp.",
+    "zh": "大蛇一口吞下了鸡蛋。",
+    "g": 2,
+    "cz": [
+     [
+      "大蛇",
+      2
+     ],
+     [
+      "一口",
+      7
+     ],
+     [
+      "吞",
+      3
+     ],
+     [
+      "鸡蛋",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The hungry little fish swam over and swallowed the worm very quickly.",
+    "zh": "饥饿的小鱼游过来很快就把虫子吞了。",
+    "g": 3,
+    "cz": [
+     [
+      "饥饿",
+      1
+     ],
+     [
+      "小鱼",
+      3
+     ],
+     [
+      "很快",
+      10
+     ],
+     [
+      "虫子",
+      9
+     ],
+     [
+      "吞",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "swap",
+  "zh": "交换",
+  "syllables": [
+   "swap"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Let's swap seats today.",
+    "zh": "今天我们交换座位吧。",
+    "g": 1,
+    "cz": [
+     [
+      "今天",
+      3
+     ],
+     [
+      "交换",
+      1
+     ],
+     [
+      "座位",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Can I swap my pen for yours?",
+    "zh": "我能拿我的笔换你的吗？",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      1
+     ],
+     [
+      "笔",
+      4
+     ],
+     [
+      "换",
+      2
+     ],
+     [
+      "你的",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The two friends decided to swap their lunches at school every Friday.",
+    "zh": "两个朋友决定每周五在学校交换午餐。",
+    "g": 3,
+    "cz": [
+     [
+      "朋友",
+      2
+     ],
+     [
+      "决定",
+      3
+     ],
+     [
+      "每周五",
+      10
+     ],
+     [
+      "学校",
+      9
+     ],
+     [
+      "交换",
+      5
+     ],
+     [
+      "午餐",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "swear",
+  "zh": "发誓",
+  "syllables": [
+   "swear"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I swear I am right.",
+    "zh": "我发誓我是对的。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "发誓",
+      1
+     ],
+     [
+      "对的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He will swear to tell the truth.",
+    "zh": "他将发誓说出真相。",
+    "g": 2,
+    "cz": [
+     [
+      "发誓",
+      2
+     ],
+     [
+      "说出",
+      4
+     ],
+     [
+      "真相",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Every new member must swear to follow the club rules here.",
+    "zh": "每个新成员都必须发誓遵守这里的俱乐部规则。",
+    "g": 3,
+    "cz": [
+     [
+      "成员",
+      2
+     ],
+     [
+      "发誓",
+      4
+     ],
+     [
+      "遵守",
+      6
+     ],
+     [
+      "规则",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "swell",
+  "zh": "肿胀",
+  "syllables": [
+   "swell"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "My ankle began to swell.",
+    "zh": "我的脚踝开始肿胀。",
+    "g": 1,
+    "cz": [
+     [
+      "脚踝",
+      1
+     ],
+     [
+      "开始",
+      2
+     ],
+     [
+      "肿胀",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The cut made his finger swell up badly.",
+    "zh": "伤口让他的手指肿得很厉害。",
+    "g": 2,
+    "cz": [
+     [
+      "伤口",
+      1
+     ],
+     [
+      "手指",
+      4
+     ],
+     [
+      "肿",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After the mosquito bite my leg started to swell and itch all afternoon.",
+    "zh": "被蚊子咬后，我的腿开始肿胀，整个下午都在痒。",
+    "g": 3,
+    "cz": [
+     [
+      "蚊子",
+      2
+     ],
+     [
+      "咬",
+      3
+     ],
+     [
+      "腿",
+      5
+     ],
+     [
+      "肿胀",
+      8
+     ],
+     [
+      "下午",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "swift",
+  "zh": "迅速的",
+  "syllables": [
+   "swift"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The swift fox runs away.",
+    "zh": "迅速的狐狸跑开了。",
+    "g": 1,
+    "cz": [
+     [
+      "迅速",
+      1
+     ],
+     [
+      "狐狸",
+      2
+     ],
+     [
+      "跑开",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The swift river carries the boat to the sea.",
+    "zh": "湍急的河水把小船带向大海。",
+    "g": 2,
+    "cz": [
+     [
+      "湍急",
+      1
+     ],
+     [
+      "河水",
+      2
+     ],
+     [
+      "小船",
+      5
+     ],
+     [
+      "大海",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The swift little rabbit dashed into its hole before the fox could catch it.",
+    "zh": "敏捷的小兔子在狐狸抓住它之前飞快地钻进了洞里。",
+    "g": 3,
+    "cz": [
+     [
+      "敏捷",
+      1
+     ],
+     [
+      "小兔子",
+      3
+     ],
+     [
+      "狐狸",
+      10
+     ],
+     [
+      "抓住",
+      12
+     ],
+     [
+      "洞",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "swiss",
+  "zh": "瑞士的",
+  "syllables": [
+   "swiss"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "I like Swiss cheese a lot.",
+    "zh": "我非常喜欢瑞士奶酪。",
+    "g": 1,
+    "cz": [
+     [
+      "瑞士",
+      2
+     ],
+     [
+      "奶酪",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "That Swiss watch looks very beautiful.",
+    "zh": "那块瑞士手表看起来很漂亮。",
+    "g": 2,
+    "cz": [
+     [
+      "瑞士",
+      1
+     ],
+     [
+      "手表",
+      2
+     ],
+     [
+      "漂亮",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My uncle bought a real Swiss knife when he traveled in Europe last summer.",
+    "zh": "叔叔去年夏天在欧洲旅行时买了一把真正的瑞士军刀。",
+    "g": 3,
+    "cz": [
+     [
+      "叔叔",
+      1
+     ],
+     [
+      "去年夏天",
+      13
+     ],
+     [
+      "欧洲",
+      11
+     ],
+     [
+      "瑞士",
+      5
+     ],
+     [
+      "军刀",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "switzerland",
+  "zh": "瑞士",
+  "syllables": [
+   "swi",
+   "tzer",
+   "land"
+  ],
+  "tones": [
+   1,
+   2,
+   3
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Switzerland is a beautiful country.",
+    "zh": "瑞士是一个美丽的国家。",
+    "g": 1,
+    "cz": [
+     [
+      "瑞士",
+      0
+     ],
+     [
+      "美丽",
+      3
+     ],
+     [
+      "国家",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My aunt lives in Switzerland near a big lake.",
+    "zh": "我姑姑住在瑞士一个大湖附近。",
+    "g": 2,
+    "cz": [
+     [
+      "姑姑",
+      1
+     ],
+     [
+      "住在",
+      2
+     ],
+     [
+      "瑞士",
+      4
+     ],
+     [
+      "湖",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The mountains in Switzerland are covered with snow for most of the year.",
+    "zh": "瑞士的山一年中大部分时间都被雪覆盖。",
+    "g": 3,
+    "cz": [
+     [
+      "瑞士",
+      3
+     ],
+     [
+      "山",
+      1
+     ],
+     [
+      "一年",
+      12
+     ],
+     [
+      "雪",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sword",
+  "zh": "剑",
+  "syllables": [
+   "sword"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The knight holds a sword.",
+    "zh": "骑士拿着一把剑。",
+    "g": 1,
+    "cz": [
+     [
+      "骑士",
+      1
+     ],
+     [
+      "拿",
+      2
+     ],
+     [
+      "剑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old sword on the wall looks sharp.",
+    "zh": "墙上的旧剑看起来很锋利。",
+    "g": 2,
+    "cz": [
+     [
+      "墙上",
+      5
+     ],
+     [
+      "旧",
+      1
+     ],
+     [
+      "剑",
+      2
+     ],
+     [
+      "锋利",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In the museum we saw an ancient sword used by soldiers long ago.",
+    "zh": "在博物馆我们看到了很久以前士兵用过的一把古剑。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      2
+     ],
+     [
+      "士兵",
+      10
+     ],
+     [
+      "古剑",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sympathy",
+  "zh": "同情",
+  "syllables": [
+   "sym",
+   "pa",
+   "thy"
+  ],
+  "tones": [
+   1,
+   2,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We feel sympathy for her.",
+    "zh": "我们对她感到同情。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "她",
+      4
+     ],
+     [
+      "同情",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Everyone showed deep sympathy for the sick boy.",
+    "zh": "大家对生病的男孩深表同情。",
+    "g": 2,
+    "cz": [
+     [
+      "大家",
+      0
+     ],
+     [
+      "生病",
+      6
+     ],
+     [
+      "男孩",
+      7
+     ],
+     [
+      "同情",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The kind teacher gave the crying girl a hug full of warmth and sympathy.",
+    "zh": "好心的老师给了哭泣的女孩一个充满温暖和同情的拥抱。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      2
+     ],
+     [
+      "女孩",
+      6
+     ],
+     [
+      "温暖",
+      11
+     ],
+     [
+      "同情",
+      13
+     ],
+     [
+      "拥抱",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "symphony",
+  "zh": "交响乐",
+  "syllables": [
+   "sym",
+   "pho",
+   "ny"
+  ],
+  "tones": [
+   1,
+   2,
+   1
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We heard a symphony last night.",
+    "zh": "我们昨晚听了一场交响乐。",
+    "g": 1,
+    "cz": [
+     [
+      "昨晚",
+      4
+     ],
+     [
+      "听",
+      1
+     ],
+     [
+      "交响乐",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our school orchestra will play a famous symphony.",
+    "zh": "我们学校乐团将演奏一首著名交响乐。",
+    "g": 2,
+    "cz": [
+     [
+      "乐团",
+      2
+     ],
+     [
+      "演奏",
+      4
+     ],
+     [
+      "著名",
+      6
+     ],
+     [
+      "交响乐",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The hall was quiet while the long symphony moved from soft to loud.",
+    "zh": "悠长的交响乐从轻柔渐到响亮时大厅里一片安静。",
+    "g": 3,
+    "cz": [
+     [
+      "交响乐",
+      7
+     ],
+     [
+      "轻柔",
+      10
+     ],
+     [
+      "响亮",
+      12
+     ],
+     [
+      "大厅",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "symptom",
+  "zh": "症状",
+  "syllables": [
+   "symp",
+   "tom"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A fever is a symptom.",
+    "zh": "发烧是一种症状。",
+    "g": 1,
+    "cz": [
+     [
+      "发烧",
+      1
+     ],
+     [
+      "症状",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A cough is a common symptom of a cold.",
+    "zh": "咳嗽是感冒的常见症状。",
+    "g": 2,
+    "cz": [
+     [
+      "咳嗽",
+      1
+     ],
+     [
+      "感冒",
+      8
+     ],
+     [
+      "常见",
+      4
+     ],
+     [
+      "症状",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The doctor asked about every symptom before deciding what medicine the girl needed.",
+    "zh": "医生在决定女孩需要什么药之前询问了每一种症状。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "药",
+      9
+     ],
+     [
+      "询问",
+      2
+     ],
+     [
+      "症状",
+      5
+     ]
+    ]
+   }
+  ]
+ }
+]

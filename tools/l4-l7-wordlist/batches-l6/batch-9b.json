@@ -1,0 +1,327 @@
+[
+ {
+  "word": "flush",
+  "zh": "冲洗",
+  "syllables": ["flush"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t":"Please flush the toilet.","zh":"请冲厕所。","g":1,"cz":[["请",0],["冲厕所",1]]},
+   {"t":"Mom flushed the toilet and washed her hands.","zh":"妈妈冲了厕所，然后洗了手。","g":2,"cz":[["妈妈",0],["冲了厕所",1],["洗了手",5]]},
+   {"t":"After he flushed the toilet, he washed his hands with soap carefully.","zh":"他冲完厕所后，用肥皂仔细地洗了手。","g":3,"cz":[["他",1],["冲完厕所",2],["洗了手",6]]}
+  ]
+ },
+ {
+  "word": "footstep",
+  "zh": "脚步声",
+  "syllables": ["foot","step"],
+  "tones": [2,5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"I heard quiet footsteps.","zh":"我听到了轻轻的脚步声。","g":1,"cz":[["我",0],["脚步声",3]]},
+   {"t":"We heard footsteps behind the door.","zh":"我们听到门后有脚步声。","g":2,"cz":[["我们",0],["听到",1],["脚步声",2]]},
+   {"t":"She counted her footsteps as she walked home in the evening.","zh":"晚上走路回家时，她数着自己的脚步。","g":3,"cz":[["她",0],["数着",1],["脚步",3]]}
+  ]
+ },
+ {
+  "word": "foremost",
+  "zh": "首要的",
+  "syllables": ["fore","most"],
+  "tones": [1,2],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"Safety comes first and foremost.","zh":"首先，安全最重要。","g":1,"cz":[["首先",4],["安全",0]]},
+   {"t":"He is the foremost expert on pandas here.","zh":"他是这里最著名的熊猫专家。","g":2,"cz":[["他",0],["最著名的",3],["熊猫专家",4]]},
+   {"t":"As a scientist, she is one of the foremost minds in the whole country.","zh":"作为科学家，她是全国最顶尖的人才之一。","g":3,"cz":[["作为科学家",0],["她",3],["最顶尖的",8]]}
+  ]
+ },
+ {
+  "word": "formation",
+  "zh": "形成；队形",
+  "syllables": ["for","ma","tion"],
+  "tones": [2,5,1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"The team changed its formation.","zh":"球队改变了阵形。","g":1,"cz":[["球队",1],["改变了",2],["阵形",4]]},
+   {"t":"Geese fly south in a V formation.","zh":"大雁排成 V 队形往南飞。","g":2,"cz":[["大雁",0],["队形",6],["往南飞",1]]},
+   {"t":"The formation of a rainbow needs both rain and bright sunshine.","zh":"彩虹的形成需要雨水和明亮的阳光。","g":3,"cz":[["彩虹",4],["的形成",1],["需要",5],["阳光",10]]}
+  ]
+ },
+ {
+  "word": "formula",
+  "zh": "公式",
+  "syllables": ["for","mu","la"],
+  "tones": [1,5,2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"This math formula is easy.","zh":"这个数学公式很简单。","g":1,"cz":[["这个",0],["数学公式",2],["很简单",4]]},
+   {"t":"The teacher wrote a formula on the board.","zh":"老师在黑板上写了一个公式。","g":2,"cz":[["老师",1],["写了一个",2],["公式",4]]},
+   {"t":"My sister uses a secret formula to make her lemonade taste sweet and fresh.","zh":"我姐姐用一个秘制配方让柠檬水喝起来又甜又清爽。","g":3,"cz":[["我姐姐",1],["配方",5],["柠檬水",9]]}
+  ]
+ },
+ {
+  "word": "fortunately",
+  "zh": "幸好",
+  "syllables": ["for","tu","nate","ly"],
+  "tones": [1,5,2,5],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t":"Fortunately, I found my key.","zh":"幸好，我找到了钥匙。","g":1,"cz":[["幸好",0],["我",1],["找到了",2],["钥匙",4]]},
+   {"t":"Fortunately, the bus was early this morning.","zh":"幸好今天早上公交车来得很早。","g":2,"cz":[["幸好",0],["公交车",2],["很早",4]]},
+   {"t":"It started to rain, but fortunately Dad had already brought an umbrella for us.","zh":"开始下雨了，但幸好爸爸已经为我们带了伞。","g":3,"cz":[["下雨",3],["幸好",5],["爸爸",6],["带了伞",9]]}
+  ]
+ },
+ {
+  "word": "foundation",
+  "zh": "地基；基础",
+  "syllables": ["foun","da","tion"],
+  "tones": [2,5,1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"The house needs a strong foundation.","zh":"房子需要牢固的地基。","g":1,"cz":[["房子",1],["需要",2],["牢固的",4],["地基",5]]},
+   {"t":"Reading is the foundation of learning.","zh":"阅读是学习的基础。","g":2,"cz":[["阅读",0],["学习",5],["基础",3]]},
+   {"t":"Workers poured concrete to build a solid foundation for the new school building.","zh":"工人们浇筑混凝土，为新教学楼打下坚固的地基。","g":3,"cz":[["工人们",0],["浇筑混凝土",1],["打下",4],["地基",7]]}
+  ]
+ },
+ {
+  "word": "fraction",
+  "zh": "分数；小部分",
+  "syllables": ["frac","tion"],
+  "tones": [1,2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"I love fractions in math class.","zh":"我喜欢数学课上的分数。","g":1,"cz":[["我",0],["喜欢",1],["数学课",4],["分数",2]]},
+   {"t":"Please add these two fractions together now.","zh":"请现在把这两个分数加在一起。","g":2,"cz":[["请",0],["分数",4],["加",1],["在一起",5]]},
+   {"t":"My brother spent only a fraction of his pocket money on comic books.","zh":"我哥哥只花了一小部分零花钱买漫画书。","g":3,"cz":[["我哥哥",1],["一小部分",5],["漫画书",12]]}
+  ]
+ },
+ {
+  "word": "fragment",
+  "zh": "碎片",
+  "syllables": ["frag","ment"],
+  "tones": [1,2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"The vase broke into fragments.","zh":"花瓶摔成了碎片。","g":1,"cz":[["花瓶",1],["碎片",4]]},
+   {"t":"She found a fragment of glass.","zh":"她发现了一块玻璃碎片。","g":2,"cz":[["她",0],["发现了一块",1],["玻璃碎片",3]]},
+   {"t":"Grandpa glued each broken fragment of the plate back together very carefully.","zh":"爷爷小心翼翼地把盘子的每一块碎片粘了回去。","g":3,"cz":[["爷爷",0],["盘子",7],["碎片",4],["粘",1]]}
+  ]
+ },
+ {
+  "word": "frame",
+  "zh": "边框；相框",
+  "syllables": ["frame"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"I broke my glasses frame.","zh":"我把眼镜框弄坏了。","g":1,"cz":[["我",0],["眼镜框",4]]},
+   {"t":"Mom put a new frame around the photo.","zh":"妈妈给照片装了一个新相框。","g":2,"cz":[["妈妈",0],["照片",7],["相框",4]]},
+   {"t":"Dad helped me build a wooden frame for my poster.","zh":"爸爸帮我给海报做了一个木框。","g":3,"cz":[["爸爸",0],["海报",9],["木框",6]]}
+  ]
+ },
+ {
+  "word": "france",
+  "zh": "法国",
+  "syllables": ["france"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"We visited France last summer.","zh":"去年夏天我们游览了法国。","g":1,"cz":[["去年夏天",4],["我们",0],["法国",2]]},
+   {"t":"France is famous for its delicious bread.","zh":"法国以美味的面包而闻名。","g":2,"cz":[["法国",0],["美味的",5],["面包",6],["闻名",2]]},
+   {"t":"My cousin flew to France to see the tall Eiffel Tower during the holidays.","zh":"假期里，我表哥飞去法国看高高的埃菲尔铁塔。","g":3,"cz":[["假期里",13],["我表哥",1],["法国",4],["埃菲尔铁塔",10]]}
+  ]
+ },
+ {
+  "word": "frank",
+  "zh": "坦率的",
+  "syllables": ["frank"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"Please be frank with me.","zh":"请对我坦率些。","g":1,"cz":[["请",0],["坦率",2]]},
+   {"t":"My teacher gave me some frank advice.","zh":"老师给了我一些坦率的建议。","g":2,"cz":[["老师",1],["坦率的",5],["建议",6]]},
+   {"t":"To be frank, the soup was too salty, so Grandma added more water.","zh":"说实话，汤太咸了，所以奶奶又加了些水。","g":3,"cz":[["说实话",2],["汤",4],["太咸了",7],["奶奶",9],["加了",10]]}
+  ]
+ },
+ {
+  "word": "freely",
+  "zh": "自由地",
+  "syllables": ["free","ly"],
+  "tones": [1,5],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t":"Birds fly freely in the sky.","zh":"鸟儿在天空中自由飞翔。","g":1,"cz":[["鸟儿",0],["自由",2],["飞翔",1]]},
+   {"t":"The rabbits run freely around the big field.","zh":"兔子们在宽阔的田野上自由地奔跑。","g":2,"cz":[["兔子们",1],["自由地",3],["奔跑",2]]},
+   {"t":"In the summer holidays, we can play freely in the park all day long.","zh":"暑假里，我们可以整天在公园里自由自在地玩。","g":3,"cz":[["暑假里",3],["自由自在地",7],["玩",6]]}
+  ]
+ },
+ {
+  "word": "freight",
+  "zh": "货运",
+  "syllables": ["freight"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"The freight train is long.","zh":"货运火车很长。","g":1,"cz":[["货运",1],["火车",2],["很长",4]]},
+   {"t":"This heavy freight train carries coal to the city.","zh":"这列重型货运火车把煤运到城市。","g":2,"cz":[["重型",1],["货运火车",2],["煤",5],["运到",4],["城市",8]]},
+   {"t":"Grandpa watched the freight cars pass by while we waited at the station together.","zh":"我们在车站一起等车时，爷爷看着一节节货车车厢驶过。","g":3,"cz":[["车站",12],["爷爷",0],["货车车厢",3],["驶过",5]]}
+  ]
+ },
+ {
+  "word": "frequency",
+  "zh": "频率",
+  "syllables": ["fre","quen","cy"],
+  "tones": [1,2,5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"This wave has high frequency.","zh":"这个波的频率很高。","g":1,"cz":[["这个",0],["波的",1],["频率",4],["很高",3]]},
+   {"t":"The frequency of the buses increased on Monday.","zh":"周一公交车的班次变多了。","g":2,"cz":[["周一",7],["公交车",4],["班次",1],["变多了",5]]},
+   {"t":"The frequency of a sound tells us how high or low it sounds.","zh":"声音的频率告诉我们它的音调是高还是低。","g":3,"cz":[["声音",4],["频率",1],["告诉我们",5],["音调",8]]}
+  ]
+ },
+ {
+  "word": "frequently",
+  "zh": "经常",
+  "syllables": ["fre","quent","ly"],
+  "tones": [1,2,5],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t":"I frequently visit my grandma.","zh":"我经常去看望奶奶。","g":1,"cz":[["我",0],["经常",1],["奶奶",4]]},
+   {"t":"He frequently forgets to close the door.","zh":"他经常忘记关门。","g":2,"cz":[["他",0],["经常",1],["忘记",2],["关门",4]]},
+   {"t":"Our library is frequently visited by students who love reading after class.","zh":"课后，爱读书的学生们经常来图书馆。","g":3,"cz":[["课后",11],["学生们",6],["经常",3],["图书馆",1]]}
+  ]
+ },
+ {
+  "word": "frown",
+  "zh": "皱眉",
+  "syllables": ["frown"],
+  "tones": [3],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t":"Why do you frown, Tom?","zh":"汤姆，你为什么皱眉？","g":1,"cz":[["汤姆",4],["皱眉",3]]},
+   {"t":"She frowned when she saw the mess.","zh":"看到一团乱时，她皱起了眉。","g":2,"cz":[["看到",4],["她",0],["皱起了眉",1]]},
+   {"t":"The strict teacher frowned at the noisy students who kept talking during the lesson.","zh":"上课时，严厉的老师对一直讲话的吵闹学生皱起了眉头。","g":3,"cz":[["严厉的",1],["老师",2],["学生",7],["皱起了眉头",3]]}
+  ]
+ },
+ {
+  "word": "fruitful",
+  "zh": "富有成效的",
+  "syllables": ["fruit","ful"],
+  "tones": [1,2],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"Our talk was very fruitful.","zh":"我们的谈话很有成效。","g":1,"cz":[["谈话",1],["很有成效",4]]},
+   {"t":"The scientists had a fruitful year of research.","zh":"科学家们这一年的研究硕果累累。","g":2,"cz":[["科学家们",1],["研究",7],["硕果累累",4]]},
+   {"t":"Working together every weekend turned out fruitful, and our robot finally moved and spoke.","zh":"每个周末一起努力很有成效，我们的机器人终于会动也会说话了。","g":3,"cz":[["每个周末",3],["很有成效",6],["机器人",9],["终于",10]]}
+  ]
+ },
+ {
+  "word": "frustrate",
+  "zh": "使受挫",
+  "syllables": ["frus","trate"],
+  "tones": [1,2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t":"Hard puzzles often frustrate me.","zh":"难题常常让我受挫。","g":1,"cz":[["难题",1],["让我",4],["受挫",3]]},
+   {"t":"The difficult question frustrated the whole class.","zh":"这道难题让全班都很受挫。","g":2,"cz":[["难题",2],["全班",6],["受挫",3]]},
+   {"t":"It frustrated Tim that his paper plane kept falling before it flew far.","zh":"纸飞机总是飞不远就掉下来，这让蒂姆很受挫。","g":3,"cz":[["纸飞机",6],["蒂姆",2],["受挫",1]]}
+  ]
+ },
+ {
+  "word": "fulfil",
+  "zh": "履行；实现",
+  "syllables": ["ful","fil"],
+  "tones": [5,2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t":"I will fulfil my promise.","zh":"我会履行我的承诺。","g":1,"cz":[["我",0],["履行",2],["承诺",4]]},
+   {"t":"She worked hard to fulfil her dream.","zh":"她努力实现自己的梦想。","g":2,"cz":[["她",0],["实现",4],["梦想",6]]},
+   {"t":"The team finally fulfilled its big promise to build a treehouse before summer ended.","zh":"暑假结束前，队伍终于实现了建树屋的大承诺。","g":3,"cz":[["暑假结束前",13],["队伍",1],["实现了",3],["承诺",6]]}
+  ]
+ },
+ {
+  "word": "fund",
+  "zh": "资金",
+  "syllables": ["fund"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"Our school needs more funds.","zh":"我们学校需要更多资金。","g":1,"cz":[["我们学校",1],["需要",2],["资金",4]]},
+   {"t":"The class raised funds for new books.","zh":"班级为买新书筹集了资金。","g":2,"cz":[["班级",1],["筹集",2],["资金",3]]},
+   {"t":"The animal shelter spent its funds on warm beds for the rescued puppies.","zh":"动物收容所把资金花在给获救小狗买温暖的窝上。","g":3,"cz":[["动物收容所",2],["资金",5],["小狗",12],["窝",8]]}
+  ]
+ },
+ {
+  "word": "furious",
+  "zh": "狂怒的",
+  "syllables": ["fu","ri","ous"],
+  "tones": [1,3,5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"Why is the coach furious?","zh":"教练为什么大发脾气？","g":1,"cz":[["教练",3],["大发脾气",4]]},
+   {"t":"Mom was furious about the broken window.","zh":"妈妈因为窗户碎了而大发雷霆。","g":2,"cz":[["妈妈",0],["窗户",6],["大发雷霆",2]]},
+   {"t":"The wet dog shook water everywhere, and its furious owner grabbed a towel.","zh":"湿漉漉的狗把水甩得到处都是，它怒气冲冲的主人赶紧拿起毛巾。","g":3,"cz":[["湿漉漉的",1],["狗",2],["怒气冲冲的",8],["主人",9],["毛巾",12]]}
+  ]
+ },
+ {
+  "word": "furnace",
+  "zh": "锅炉；火炉",
+  "syllables": ["fur","nace"],
+  "tones": [1,2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"The old furnace keeps us warm.","zh":"旧锅炉让我们很暖和。","g":1,"cz":[["旧",1],["锅炉",2],["暖和",5]]},
+   {"t":"Dad fixed the noisy furnace in our basement.","zh":"爸爸修好了地下室里吵闹的锅炉。","g":2,"cz":[["爸爸",0],["修好了",1],["锅炉",4]]},
+   {"t":"In winter, the big furnace downstairs heats our house and keeps our toes cozy.","zh":"冬天，楼下的大锅炉给全家供暖，让我们的脚趾暖暖的。","g":3,"cz":[["冬天",1],["大锅炉",4],["供暖",6],["脚趾",12]]}
+  ]
+ },
+ {
+  "word": "furnish",
+  "zh": "布置家具",
+  "syllables": ["fur","nish"],
+  "tones": [1,2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t":"They will furnish the new room.","zh":"他们将给新房间配家具。","g":1,"cz":[["新房间",4],["配家具",2]]},
+   {"t":"The hotel room was furnished with two soft beds.","zh":"酒店房间配有两张软软的床。","g":2,"cz":[["酒店房间",2],["配有",4],["床",8]]},
+   {"t":"Grandma furnished her sunny balcony with small chairs so we could read there together.","zh":"奶奶用小椅子布置了阳光阳台，好让我们能一起在那里看书。","g":3,"cz":[["奶奶",0],["小椅子",7],["布置了",1],["阳台",4]]}
+  ]
+ },
+ {
+  "word": "further",
+  "zh": "更远的",
+  "syllables": ["fur","ther"],
+  "tones": [1,5],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t":"Tom ran further than Ben.","zh":"汤姆跑得比本远。","g":1,"cz":[["汤姆",0],["跑得",1],["远",2]]},
+   {"t":"We walked further than we did yesterday.","zh":"我们走得比昨天更远了。","g":2,"cz":[["我们",0],["昨天",6],["更远",2]]},
+   {"t":"The rocket traveled much further than any bird before it disappeared into the clouds.","zh":"火箭比任何鸟飞得都远，最后消失在云层里。","g":3,"cz":[["火箭",1],["鸟",7],["远",4],["云层",13]]}
+  ]
+ }
+]

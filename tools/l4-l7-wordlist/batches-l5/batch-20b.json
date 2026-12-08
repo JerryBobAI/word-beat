@@ -1,0 +1,327 @@
+[
+ {
+  "word": "mop",
+  "zh": "拖把",
+  "syllables": ["mop"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The mop is dirty.", "zh": "拖把很脏。", "g": 1, "cz": [["拖把", 1], ["脏", 3]]},
+   {"t": "Dad cleans the floor with a mop every week.", "zh": "爸爸每周用拖把擦地。", "g": 2, "cz": [["爸爸", 0], ["每周", 7], ["用拖把", 6], ["擦地", 3]]},
+   {"t": "After the rain, Mum used a mop to dry the wet kitchen floor quickly.", "zh": "雨后，妈妈用拖把很快擦干了湿湿的厨房地板。", "g": 3, "cz": [["雨后", 2], ["妈妈", 3], ["用拖把", 6], ["很快", 13], ["擦干", 8], ["厨房地板", 11]]}
+  ]
+ },
+ {
+  "word": "moral",
+  "zh": "道德的",
+  "syllables": ["mo", "ral"],
+  "tones": [3, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "That is a moral story.", "zh": "那是一个道德故事。", "g": 1, "cz": [["那", 0], ["道德", 3], ["故事", 4]]},
+   {"t": "We learn moral lessons from old stories at school.", "zh": "我们在学校从古老故事中学到道德教诲。", "g": 2, "cz": [["我们", 0], ["在学校", 7], ["从古老故事", 4], ["学到", 1], ["道德教诲", 2]]},
+   {"t": "Grandma often tells us moral stories that teach children to be kind and honest.", "zh": "奶奶经常给我们讲道德故事，教孩子们善良诚实。", "g": 3, "cz": [["奶奶", 0], ["经常", 1], ["给我们讲", 2], ["道德故事", 4], ["教孩子们", 7], ["善良诚实", 11]]}
+  ]
+ },
+ {
+  "word": "moscow",
+  "zh": "莫斯科",
+  "syllables": ["mos", "cow"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Moscow is very cold in winter.", "zh": "莫斯科冬天很冷。", "g": 1, "cz": [["莫斯科", 0], ["冬天", 4], ["很冷", 3]]},
+   {"t": "My pen friend lives in Moscow with her family.", "zh": "我的笔友和家人住在莫斯科。", "g": 2, "cz": [["我的笔友", 0], ["和家人", 6], ["住在莫斯科", 5]]},
+   {"t": "Last summer, my family visited Moscow and saw the famous old buildings there.", "zh": "去年夏天，我们全家参观了莫斯科，看到了那里著名的老建筑。", "g": 3, "cz": [["去年夏天", 0], ["我们全家", 2], ["参观了莫斯科", 5], ["看到了", 7], ["著名的老建筑", 9]]}
+  ]
+ },
+ {
+  "word": "moslem",
+  "zh": "穆斯林",
+  "syllables": ["mos", "lem"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My Moslem friend prays quietly.", "zh": "我的穆斯林朋友安静地祈祷。", "g": 1, "cz": [["我的", 0], ["穆斯林", 1], ["朋友", 2], ["安静地祈祷", 3]]},
+   {"t": "The Moslem family cooks delicious food for the festival.", "zh": "这个穆斯林家庭为节日做美味的食物。", "g": 2, "cz": [["这个", 0], ["穆斯林家庭", 1], ["为节日", 6], ["做美味的食物", 3]]},
+   {"t": "Our neighbour is a kind Moslem who always shares sweet dates with us.", "zh": "我们的邻居是一位善良的穆斯林，总是和我们分享甜枣。", "g": 3, "cz": [["我们的邻居", 0], ["是一位", 2], ["善良的穆斯林", 5], ["总是", 7], ["和我们分享", 11], ["甜枣", 9]]}
+  ]
+ },
+ {
+  "word": "mosquito",
+  "zh": "蚊子",
+  "syllables": ["mos", "qui", "to"],
+  "tones": [2, 3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "A mosquito bit my arm.", "zh": "一只蚊子咬了我的胳膊。", "g": 1, "cz": [["一只", 0], ["蚊子", 1], ["咬了", 2], ["我的胳膊", 3]]},
+   {"t": "Mosquitoes fly around the pond in summer evenings.", "zh": "夏天傍晚，蚊子在池塘边飞来飞去。", "g": 2, "cz": [["夏天傍晚", 5], ["蚊子", 0], ["在池塘边", 4], ["飞来飞去", 1]]},
+   {"t": "On hot summer nights, a mosquito may fly into your room and bite you.", "zh": "在炎热的夏夜，蚊子可能飞进你的房间咬你。", "g": 3, "cz": [["在炎热的夏夜", 2], ["蚊子", 5], ["可能", 6], ["飞进你的房间", 8], ["咬", 12]]}
+  ]
+ },
+ {
+  "word": "motherland",
+  "zh": "祖国",
+  "syllables": ["mo", "ther", "land"],
+  "tones": [2, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We love our motherland deeply.", "zh": "我们深深热爱我们的祖国。", "g": 1, "cz": [["我们", 0], ["深深", 4], ["热爱", 1], ["我们的祖国", 3]]},
+   {"t": "The students sang a song for their motherland.", "zh": "学生们为祖国唱了一首歌。", "g": 2, "cz": [["学生们", 1], ["为祖国唱了一首歌", 7]]},
+   {"t": "Our teacher says we should study hard and do good things for our motherland.", "zh": "老师说我们应该努力学习，为祖国做好事。", "g": 3, "cz": [["老师说", 0], ["我们应该努力学习", 3], ["为祖国", 13], ["做好事", 8]]}
+  ]
+ },
+ {
+  "word": "motivation",
+  "zh": "动力",
+  "syllables": ["mo", "ti", "va", "tion"],
+  "tones": [2, 1, 4, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Music gives me motivation.", "zh": "音乐给我动力。", "g": 1, "cz": [["音乐", 0], ["给", 1], ["我", 2], ["动力", 3]]},
+   {"t": "Her strong motivation helps her practise the piano daily.", "zh": "她强大的动力帮助她每天练钢琴。", "g": 2, "cz": [["她", 0], ["强大的动力", 2], ["帮助", 3], ["她每天", 4], ["练钢琴", 6]]},
+   {"t": "With clear goals, you will find motivation to finish homework quickly every day.", "zh": "有了清晰的目标，你会找到每天快速完成作业的动力。", "g": 3, "cz": [["有了清晰的目标", 1], ["你会找到", 3], ["每天", 11], ["快速完成作业", 8], ["的动力", 6]]}
+  ]
+ },
+ {
+  "word": "motor",
+  "zh": "发动机",
+  "syllables": ["mo", "tor"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The motor sounds very loud.", "zh": "发动机听起来很响。", "g": 1, "cz": [["发动机", 2], ["听起来", 1], ["很响", 3]]},
+   {"t": "Dad repaired the motor of our old boat.", "zh": "爸爸修好了我们旧船的发动机。", "g": 2, "cz": [["爸爸", 0], ["修好了", 1], ["我们旧船的", 4], ["发动机", 3]]},
+   {"t": "The toy car has a small motor inside, so it runs very fast.", "zh": "这个玩具车里面有一个小发动机，所以跑得很快。", "g": 3, "cz": [["这个玩具车", 0], ["里面", 3], ["有", 4], ["小发动机", 6], ["所以", 8], ["跑得很快", 9]]}
+  ]
+ },
+ {
+  "word": "motorbike",
+  "zh": "摩托车",
+  "syllables": ["mo", "tor", "bike"],
+  "tones": [2, 1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "His red motorbike is fast.", "zh": "他的红色摩托车很快。", "g": 1, "cz": [["他的", 0], ["红色摩托车", 2], ["很快", 4]]},
+   {"t": "Uncle Li rides his motorbike to work every morning.", "zh": "李叔叔每天早上骑摩托车上班。", "g": 2, "cz": [["李叔叔", 0], ["每天早上", 7], ["骑摩托车", 4], ["上班", 5]]},
+   {"t": "Father bought a new motorbike last month, and he rides it to work now.", "zh": "爸爸上个月买了一辆新摩托车，现在他骑它去上班。", "g": 3, "cz": [["爸爸", 0], ["上个月", 5], ["买了一辆新摩托车", 4], ["现在", 8], ["骑它去上班", 9]]}
+  ]
+ },
+ {
+  "word": "motto",
+  "zh": "座右铭",
+  "syllables": ["mot", "to"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our class motto is simple.", "zh": "我们班的座右铭很简单。", "g": 1, "cz": [["我们班的", 0], ["座右铭", 2], ["很简单", 3]]},
+   {"t": "The school motto tells us to work hard.", "zh": "校训告诉我们要努力学习。", "g": 2, "cz": [["校训", 2], ["告诉我们", 3], ["要努力学习", 5]]},
+   {"t": "Grandpa wrote his favourite motto on the wall to remind us to keep trying.", "zh": "爷爷把他最喜欢的座右铭写在墙上，提醒我们要不断尝试。", "g": 3, "cz": [["爷爷", 0], ["把他最喜欢的座右铭", 4], ["写在墙上", 5], ["提醒我们", 9], ["不断尝试", 11]]}
+  ]
+ },
+ {
+  "word": "mountainous",
+  "zh": "多山的",
+  "syllables": ["moun", "tain", "ous"],
+  "tones": [2, 1, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This mountainous area is beautiful.", "zh": "这个多山的地区很美。", "g": 1, "cz": [["这个", 0], ["多山的地区", 1], ["很美", 4]]},
+   {"t": "They built the road through wild mountainous land.", "zh": "他们在荒凉的多山地带修了路。", "g": 2, "cz": [["他们", 0], ["在荒凉的多山地带", 6], ["修了路", 3]]},
+   {"t": "The village sits in a quiet mountainous region where people grow tea on hillsides.", "zh": "这个村庄坐落在宁静的多山地区，人们在山坡上种茶。", "g": 3, "cz": [["这个村庄", 0], ["坐落在", 2], ["宁静的多山地区", 6], ["人们", 9], ["在山坡上种茶", 11]]}
+  ]
+ },
+ {
+  "word": "mourn",
+  "zh": "哀悼",
+  "syllables": ["mourn"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "We mourn our old dog.", "zh": "我们哀悼我们的老狗。", "g": 1, "cz": [["我们", 0], ["哀悼", 1], ["我们的老狗", 2]]},
+   {"t": "The family will mourn their grandpa this week.", "zh": "这家人这周将哀悼他们的爷爷。", "g": 2, "cz": [["这家人", 1], ["这周", 6], ["将哀悼", 3], ["他们的爷爷", 4]]},
+   {"t": "People all over the country mourned the great writer who wrote many famous books.", "zh": "全国人们都哀悼这位写过许多名著的伟大作家。", "g": 3, "cz": [["全国人们", 0], ["都", 4], ["哀悼", 5], ["这位", 6], ["写过许多名著的", 9], ["伟大作家", 8]]}
+  ]
+ },
+ {
+  "word": "moustache",
+  "zh": "小胡子",
+  "syllables": ["mous", "tache"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The old man has a moustache.", "zh": "老人留着小胡子。", "g": 1, "cz": [["老人", 2], ["留着", 3], ["小胡子", 5]]},
+   {"t": "My uncle grew a thick black moustache.", "zh": "我叔叔留了浓浓的黑胡子。", "g": 2, "cz": [["我叔叔", 0], ["留了", 2], ["浓浓的黑胡子", 6]]},
+   {"t": "The funny actor drew a big moustache on his face to make us laugh.", "zh": "滑稽的演员在脸上画了浓密的大胡子，逗我们笑。", "g": 3, "cz": [["滑稽的演员", 1], ["在脸上画了", 7], ["浓密的大胡子", 6], ["逗我们笑", 11]]}
+  ]
+ },
+ {
+  "word": "mouthful",
+  "zh": "一口",
+  "syllables": ["mouth", "ful"],
+  "tones": [3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "He ate a big mouthful.", "zh": "他吃了一大口。", "g": 1, "cz": [["他", 0], ["吃了", 1], ["一大口", 4]]},
+   {"t": "The little girl took a small mouthful of rice.", "zh": "小女孩吃了一小口米饭。", "g": 2, "cz": [["小女孩", 1], ["吃了", 3], ["一小口", 6], ["米饭", 7]]},
+   {"t": "After the race, Tom drank a cool mouthful of water and felt much better.", "zh": "赛跑结束后，汤姆喝了一大口凉水，感觉好多了。", "g": 3, "cz": [["赛跑结束后", 2], ["汤姆", 4], ["喝了", 5], ["一大口凉水", 7], ["感觉好多了", 11]]}
+  ]
+ },
+ {
+  "word": "movement",
+  "zh": "动作",
+  "syllables": ["move", "ment"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The dancer's movements are smooth.", "zh": "舞者的动作很流畅。", "g": 1, "cz": [["舞者的", 1], ["动作", 2], ["很流畅", 3]]},
+   {"t": "Every movement of the panda makes us laugh.", "zh": "熊猫的每个动作都让我们发笑。", "g": 2, "cz": [["熊猫的每个动作", 1], ["让我们", 5], ["发笑", 6]]},
+   {"t": "The coach watched every movement of the young players during the whole training match.", "zh": "教练观看了年轻队员在整场训练赛中的每一个动作。", "g": 3, "cz": [["教练", 1], ["观看了", 2], ["年轻队员", 7], ["在整场训练赛中的", 10], ["每一个动作", 4]]}
+  ]
+ },
+ {
+  "word": "mud",
+  "zh": "泥巴",
+  "syllables": ["mud"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My boots are in mud.", "zh": "我的靴子陷进泥里。", "g": 1, "cz": [["我的", 0], ["靴子", 1], ["陷进泥里", 4]]},
+   {"t": "The pigs love playing in the cool mud.", "zh": "小猪喜欢在凉快的泥巴里玩。", "g": 2, "cz": [["小猪", 1], ["喜欢", 2], ["在凉快的泥巴里", 7], ["玩", 3]]},
+   {"t": "After the rain, the field was full of thick mud, so we wore boots.", "zh": "雨后，田里全是厚厚的泥巴，所以我们穿着靴子。", "g": 3, "cz": [["雨后", 2], ["田里", 3], ["全是", 5], ["厚厚的泥巴", 9], ["所以", 10], ["我们穿着靴子", 11]]}
+  ]
+ },
+ {
+  "word": "muddy",
+  "zh": "泥泞的",
+  "syllables": ["mud", "dy"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The path is very muddy.", "zh": "小路非常泥泞。", "g": 1, "cz": [["小路", 1], ["非常", 3], ["泥泞", 4]]},
+   {"t": "Our shoes got dirty on the muddy road.", "zh": "我们的鞋子在泥泞的路上弄脏了。", "g": 2, "cz": [["我们的鞋子", 0], ["在泥泞的路上", 6], ["弄脏了", 3]]},
+   {"t": "The football field became muddy after the storm, but the children still played on.", "zh": "暴风雨后球场变得泥泞，但孩子们仍在玩耍。", "g": 3, "cz": [["暴风雨后", 6], ["球场", 1], ["变得泥泞", 4], ["但孩子们", 10], ["仍在玩耍", 12]]}
+  ]
+ },
+ {
+  "word": "multiply",
+  "zh": "乘",
+  "syllables": ["mul", "ti", "ply"],
+  "tones": [1, 3, 2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Multiply two by three.", "zh": "把二乘以三。", "g": 1, "cz": [["把", 0], ["二", 1], ["乘以", 2], ["三", 3]]},
+   {"t": "If you multiply six by seven, you get forty-two.", "zh": "如果你把六乘以七，就得到四十二。", "g": 2, "cz": [["如果你", 1], ["把六乘以七", 2], ["就得到", 6], ["四十二", 8]]},
+   {"t": "Our maths teacher taught us how to multiply numbers quickly with a simple trick.", "zh": "数学老师教我们如何用一个简单的技巧快速相乘。", "g": 3, "cz": [["数学老师", 1], ["教我们", 3], ["如何", 5], ["用一个简单的技巧", 10], ["快速相乘", 7]]}
+  ]
+ },
+ {
+  "word": "mushroom",
+  "zh": "蘑菇",
+  "syllables": ["mush", "room"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I like eating mushrooms a lot.", "zh": "我很喜欢吃蘑菇。", "g": 1, "cz": [["我", 0], ["很喜欢吃", 2], ["蘑菇", 3]]},
+   {"t": "The mushrooms in the forest grow after rain.", "zh": "森林里的蘑菇在雨后长出来。", "g": 2, "cz": [["森林里的", 2], ["蘑菇", 1], ["在雨后长出来", 5]]},
+   {"t": "Grandma picked some mushrooms in the woods and cooked them with eggs for lunch.", "zh": "奶奶在树林里采了些蘑菇，午餐用鸡蛋炒着吃。", "g": 3, "cz": [["奶奶", 0], ["在树林里采了些蘑菇", 3], ["午餐", 12], ["用鸡蛋炒着吃", 10]]}
+  ]
+ },
+ {
+  "word": "musical",
+  "zh": "音乐的",
+  "syllables": ["mu", "si", "cal"],
+  "tones": [1, 3, 2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "She has a musical toy.", "zh": "她有一个音乐玩具。", "g": 1, "cz": [["她", 0], ["有一个", 1], ["音乐玩具", 3]]},
+   {"t": "The children played musical games in the music room.", "zh": "孩子们在音乐室玩音乐游戏。", "g": 2, "cz": [["孩子们", 1], ["在音乐室", 6], ["玩音乐游戏", 3]]},
+   {"t": "My sister joined a musical group because she loves singing and dancing very much.", "zh": "我妹妹加入了一个音乐社团，因为她非常喜欢唱歌跳舞。", "g": 3, "cz": [["我妹妹", 1], ["加入了", 2], ["一个音乐社团", 4], ["因为", 6], ["她非常喜欢唱歌跳舞", 8]]}
+  ]
+ },
+ {
+  "word": "musician",
+  "zh": "音乐家",
+  "syllables": ["mu", "si", "cian"],
+  "tones": [1, 3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "That musician plays the violin.", "zh": "那位音乐家拉小提琴。", "g": 1, "cz": [["那位", 0], ["音乐家", 1], ["拉小提琴", 3]]},
+   {"t": "The young musician wrote a song for children.", "zh": "这位年轻音乐家为孩子们写了一首歌。", "g": 2, "cz": [["这位年轻音乐家", 2], ["为孩子们", 6], ["写了一首歌", 3]]},
+   {"t": "The famous musician visited our school and taught us how to read music notes.", "zh": "这位著名音乐家来我们学校，教我们怎么看音符。", "g": 3, "cz": [["这位著名音乐家", 2], ["来我们学校", 4], ["教我们", 7], ["怎么看音符", 10]]}
+  ]
+ },
+ {
+  "word": "mustard",
+  "zh": "芥末",
+  "syllables": ["mus", "tard"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I don't like mustard.", "zh": "我不喜欢芥末。", "g": 1, "cz": [["我", 0], ["不喜欢", 2], ["芥末", 3]]},
+   {"t": "Dad puts mustard on his hot dog.", "zh": "爸爸在热狗上涂芥末。", "g": 2, "cz": [["爸爸", 0], ["在热狗上", 4], ["涂", 1], ["芥末", 2]]},
+   {"t": "Mum made a sandwich with cheese, mustard and lettuce for my school lunch box.", "zh": "妈妈为我的上学午餐盒做了芥末生菜三明治。", "g": 3, "cz": [["妈妈", 0], ["为我的", 10], ["上学午餐盒", 12], ["做了", 1], ["芥末", 6], ["生菜三明治", 7]]}
+  ]
+ },
+ {
+  "word": "mutton",
+  "zh": "羊肉",
+  "syllables": ["mut", "ton"],
+  "tones": [3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The mutton soup smells good.", "zh": "羊肉汤闻起来很香。", "g": 1, "cz": [["羊肉汤", 1], ["闻起来", 3], ["很香", 4]]},
+   {"t": "We ate mutton dumplings at the restaurant.", "zh": "我们在餐馆吃了羊肉饺子。", "g": 2, "cz": [["我们", 0], ["在餐馆", 4], ["吃了羊肉饺子", 2]]},
+   {"t": "In winter, my family cooks mutton soup because it keeps everyone warm and strong.", "zh": "冬天，我家常煮羊肉汤，因为它让每个人都暖和有力气。", "g": 3, "cz": [["冬天", 1], ["我家", 2], ["常煮羊肉汤", 5], ["因为它", 8], ["让每个人都", 10], ["暖和有力气", 11]]}
+  ]
+ },
+ {
+  "word": "nation",
+  "zh": "国家",
+  "syllables": ["na", "tion"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "China is a great nation.", "zh": "中国是一个伟大的国家。", "g": 1, "cz": [["中国", 0], ["是一个伟大的", 1], ["国家", 4]]},
+   {"t": "Every nation has its own special festivals.", "zh": "每个国家都有自己特别的节日。", "g": 2, "cz": [["每个国家", 1], ["都有", 2], ["自己特别的节日", 3]]},
+   {"t": "People from every nation came to the sports game and cheered for their teams.", "zh": "来自每个国家的人们都来观看体育比赛，为自己的队伍加油。", "g": 3, "cz": [["来自", 1], ["每个国家的人们", 3], ["来观看体育比赛", 6], ["为自己的队伍", 11], ["加油", 10]]}
+  ]
+ },
+ {
+  "word": "nationality",
+  "zh": "国籍",
+  "syllables": ["na", "tion", "al", "i", "ty"],
+  "tones": [2, 5, 3, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "What is her nationality?", "zh": "她的国籍是什么？", "g": 1, "cz": [["她的", 2], ["国籍", 3], ["是什么", 1]]},
+   {"t": "The form asks for your name and nationality.", "zh": "表格要求填写姓名和国籍。", "g": 2, "cz": [["表格", 1], ["要求填写", 3], ["姓名", 5], ["国籍", 7]]},
+   {"t": "The student from another country wrote her nationality on the form.", "zh": "来自另一个国家的学生把国籍写在表格上。", "g": 3, "cz": [["来自另一个国家的学生", 2], ["把国籍", 7], ["写在表格上", 8]]}
+  ]
+ }
+]

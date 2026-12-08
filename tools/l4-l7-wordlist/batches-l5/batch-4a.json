@@ -1,0 +1,327 @@
+[
+ {
+  "word": "ban",
+  "zh": "禁止",
+  "syllables": ["ban"],
+  "tones": [4],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "They ban smoking here.", "zh": "他们在这里禁止吸烟。", "g": 1, "cz": [["他们", 0], ["禁止", 1], ["吸烟", 3]]},
+   {"t": "The school will ban phones in class next week.", "zh": "学校下周将禁止手机进入课堂。", "g": 2, "cz": [["学校", 1], ["下周", 7], ["禁止", 3], ["手机", 4], ["课堂", 6]]},
+   {"t": "The city may ban cars from the old streets to keep the air clean.", "zh": "这座城市可能会禁止汽车进入老街道，让空气保持干净。", "g": 3, "cz": [["城市", 1], ["会", 2], ["禁止", 3], ["汽车", 4], ["街道", 8], ["空气", 11], ["干净", 12]]}
+  ]
+ },
+ {
+  "word": "band",
+  "zh": "乐队",
+  "syllables": ["band"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our band plays rock music.", "zh": "我们的乐队演奏摇滚乐。", "g": 1, "cz": [["我们的", 0], ["乐队", 1], ["演奏", 2], ["摇滚乐", 4]]},
+   {"t": "The band played my favourite song at the show.", "zh": "乐队在演出上演奏了我最喜欢的歌。", "g": 2, "cz": [["乐队", 1], ["演出", 8], ["演奏了", 2], ["歌", 5]]},
+   {"t": "My cousin plays the drums in a band and practices every weekend.", "zh": "我表哥在乐队里打架子鼓，每个周末都练习。", "g": 3, "cz": [["表哥", 1], ["乐队", 7], ["架子鼓", 4], ["每个周末", 10], ["练习", 9]]}
+  ]
+ },
+ {
+  "word": "bandage",
+  "zh": "绷带",
+  "syllables": ["ban", "dage"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The nurse needs a bandage.", "zh": "护士需要一条绷带。", "g": 1, "cz": [["护士", 1], ["需要", 2], ["绷带", 4]]},
+   {"t": "Mum put a soft bandage on my cut knee.", "zh": "妈妈在我划伤的膝盖上缠了软绷带。", "g": 2, "cz": [["妈妈", 0], ["划伤的", 7], ["膝盖", 8], ["缠了", 1], ["软", 3], ["绷带", 4]]},
+   {"t": "The doctor showed me how to tie a bandage around my finger.", "zh": "医生教我怎么把绷带缠在手指上。", "g": 3, "cz": [["医生", 1], ["教我", 2], ["怎么", 4], ["绷带", 8], ["缠", 6], ["手指", 11]]}
+  ]
+ },
+ {
+  "word": "bang",
+  "zh": "砰",
+  "syllables": ["bang"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I heard a loud bang.", "zh": "我听到一声巨响。", "g": 1, "cz": [["我", 0], ["听到", 1], ["巨响", 4]]},
+   {"t": "The door closed with a loud bang.", "zh": "门砰的一声关上了。", "g": 2, "cz": [["门", 1], ["砰", 6], ["关上了", 2]]},
+   {"t": "We heard a big bang outside, so we ran to the door quickly.", "zh": "我们听到外面一声巨响，就赶紧跑到门口。", "g": 3, "cz": [["我们", 0], ["听到", 1], ["外面", 5], ["巨响", 4], ["赶紧", 12], ["跑到", 8], ["门口", 11]]}
+  ]
+ },
+ {
+  "word": "barber",
+  "zh": "理发师",
+  "syllables": ["bar", "ber"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The barber cut my hair.", "zh": "理发师剪了我的头发。", "g": 1, "cz": [["理发师", 1], ["剪了", 2], ["头发", 4]]},
+   {"t": "Our old barber knows the haircut Dad likes best.", "zh": "我们的老理发师知道爸爸最喜欢的发型。", "g": 2, "cz": [["我们", 0], ["老", 1], ["理发师", 2], ["知道", 3], ["爸爸", 6], ["最喜欢", 7], ["发型", 5]]},
+   {"t": "The kind barber gave me a free haircut when I forgot my wallet.", "zh": "我忘带钱包时，好心的理发师免费给我剪了头发。", "g": 3, "cz": [["我", 9], ["忘", 10], ["钱包", 11], ["好心的", 1], ["理发师", 2], ["免费", 6], ["剪了头发", 7]]}
+  ]
+ },
+ {
+  "word": "barbershop",
+  "zh": "理发店",
+  "syllables": ["bar", "ber", "shop"],
+  "tones": [2, 4, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad walks to the barbershop.", "zh": "爸爸走着去理发店。", "g": 1, "cz": [["爸爸", 0], ["走着", 1], ["理发店", 4]]},
+   {"t": "A small barbershop stands next to the fruit store.", "zh": "水果店旁边有一家小理发店。", "g": 2, "cz": [["水果店", 7], ["旁边", 4], ["有", 3], ["一家", 0], ["小", 1], ["理发店", 2]]},
+   {"t": "Every month Grandpa visits the same barbershop near the park.", "zh": "爷爷每个月都去公园附近那家理发店。", "g": 3, "cz": [["爷爷", 2], ["每个月", 0], ["都去", 3], ["公园", 9], ["附近", 7], ["那家", 4], ["理发店", 6]]}
+  ]
+ },
+ {
+  "word": "bargain",
+  "zh": "讨价还价",
+  "syllables": ["bar", "gain"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Mum likes to bargain there.", "zh": "妈妈喜欢在那里讨价还价。", "g": 1, "cz": [["妈妈", 0], ["喜欢", 1], ["在那里", 4], ["讨价还价", 3]]},
+   {"t": "My aunt can bargain with the seller in Chinese.", "zh": "姑姑能用中文和卖家讨价还价。", "g": 2, "cz": [["姑姑", 1], ["能", 2], ["中文", 8], ["和", 4], ["卖家", 6], ["讨价还价", 3]]},
+   {"t": "Grandma taught me how to bargain so I could buy two toys cheaply.", "zh": "奶奶教我怎么讨价还价，好便宜地买到两个玩具。", "g": 3, "cz": [["奶奶", 0], ["教我", 1], ["怎么", 3], ["讨价还价", 5], ["便宜地", 12], ["买到", 9], ["两个玩具", 10]]}
+  ]
+ },
+ {
+  "word": "bark",
+  "zh": "吠叫",
+  "syllables": ["bark"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Big dogs often bark loudly.", "zh": "大狗经常大声吠叫。", "g": 1, "cz": [["大狗", 1], ["经常", 2], ["大声", 4], ["吠叫", 3]]},
+   {"t": "Our dog will bark at the postman every morning.", "zh": "我们的狗每天早上都会对邮递员吠叫。", "g": 2, "cz": [["我们", 0], ["狗", 1], ["每天早上", 7], ["都会", 2], ["对", 4], ["邮递员", 6], ["吠叫", 3]]},
+   {"t": "The little dog began to bark when someone knocked on the door.", "zh": "有人敲门时，小狗开始吠叫。", "g": 3, "cz": [["有人", 7], ["敲门", 8], ["时", 6], ["小狗", 2], ["开始", 3], ["吠叫", 5]]}
+  ]
+ },
+ {
+  "word": "barrier",
+  "zh": "障碍",
+  "syllables": ["bar", "ri", "er"],
+  "tones": [2, 4, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "A big barrier blocks the road.", "zh": "一个大障碍挡住了路。", "g": 1, "cz": [["一个", 0], ["大", 1], ["障碍", 2], ["挡住了", 3], ["路", 5]]},
+   {"t": "Workers put a wooden barrier across the hole.", "zh": "工人们在洞口架起木头障碍。", "g": 2, "cz": [["工人们", 0], ["洞口", 7], ["架起", 1], ["木头", 3], ["障碍", 4]]},
+   {"t": "Fear can be the strongest barrier between us and our dreams.", "zh": "恐惧可能是我们和梦想之间最强的障碍。", "g": 3, "cz": [["恐惧", 0], ["可能", 1], ["是", 2], ["我们", 7], ["和", 8], ["梦想", 10], ["之间", 6], ["最强的", 4], ["障碍", 5]]}
+  ]
+ },
+ {
+  "word": "basement",
+  "zh": "地下室",
+  "syllables": ["base", "ment"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The cat sleeps in the basement.", "zh": "猫睡在地下室里。", "g": 1, "cz": [["猫", 1], ["睡", 2], ["地下室", 5]]},
+   {"t": "We keep our old toys in the basement.", "zh": "我们把旧玩具放在地下室里。", "g": 2, "cz": [["我们", 0], ["旧", 3], ["玩具", 4], ["放在", 1], ["地下室", 7]]},
+   {"t": "When the rain came, we moved the boxes upstairs from the basement.", "zh": "下雨时，我们把箱子从地下室搬上楼。", "g": 3, "cz": [["下雨", 2], ["时", 3], ["我们", 4], ["箱子", 7], ["从", 9], ["地下室", 11], ["搬", 5], ["上楼", 8]]}
+  ]
+ },
+ {
+  "word": "basin",
+  "zh": "盆",
+  "syllables": ["ba", "sin"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Water fills the red basin.", "zh": "水装满了红色的盆。", "g": 1, "cz": [["水", 0], ["装满", 1], ["红色", 3], ["盆", 4]]},
+   {"t": "Please wash your hands in the basin before dinner.", "zh": "晚饭前请在盆里洗手。", "g": 2, "cz": [["晚饭前", 7], ["请", 0], ["在", 4], ["盆", 6], ["洗手", 1]]},
+   {"t": "Grandma carries a big plastic basin to the garden every summer.", "zh": "每年夏天奶奶都把大塑料盆搬到花园。", "g": 3, "cz": [["每年", 9], ["夏天", 10], ["奶奶", 0], ["大", 3], ["塑料", 4], ["盆", 5], ["搬到", 1], ["花园", 8]]}
+  ]
+ },
+ {
+  "word": "basis",
+  "zh": "基础",
+  "syllables": ["ba", "sis"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Reading gives a good basis.", "zh": "阅读打下好基础。", "g": 1, "cz": [["阅读", 0], ["打下", 1], ["好", 3], ["基础", 4]]},
+   {"t": "Daily practice is the basis of good learning.", "zh": "每天练习是好好学习的基础。", "g": 2, "cz": [["每天", 0], ["练习", 1], ["是", 2], ["好好", 6], ["学习", 7], ["的", 5], ["基础", 4]]},
+   {"t": "A strong basis in maths helps children solve harder problems later.", "zh": "扎实的数学基础帮孩子以后解决更难的问题。", "g": 3, "cz": [["扎实的", 1], ["数学", 4], ["基础", 2], ["帮", 5], ["孩子", 6], ["以后", 10], ["解决", 7], ["更难的", 8], ["问题", 9]]}
+  ]
+ },
+ {
+  "word": "bat",
+  "zh": "蝙蝠",
+  "syllables": ["bat"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "A small bat flies at night.", "zh": "一只小蝙蝠在夜里飞。", "g": 1, "cz": [["一只", 0], ["小", 1], ["蝙蝠", 2], ["夜里", 5], ["飞", 3]]},
+   {"t": "The bat sleeps in the cave all day.", "zh": "蝙蝠整天睡在洞里。", "g": 2, "cz": [["蝙蝠", 1], ["整天", 6], ["睡", 2], ["洞", 5]]},
+   {"t": "A tiny black bat flew into our garden and hid under the leaves.", "zh": "一只黑色小蝙蝠飞进我们花园，躲在树叶下。", "g": 3, "cz": [["一只", 0], ["黑色", 2], ["小", 1], ["蝙蝠", 3], ["飞进", 4], ["我们", 6], ["花园", 7], ["躲", 9], ["树叶", 11]]}
+  ]
+ },
+ {
+  "word": "bathe",
+  "zh": "洗澡",
+  "syllables": ["bathe"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The baby must bathe tonight.", "zh": "宝宝今晚必须洗澡。", "g": 1, "cz": [["宝宝", 1], ["今晚", 4], ["必须", 2], ["洗澡", 3]]},
+   {"t": "You should bathe the dog once a week.", "zh": "你应该每周给狗洗一次澡。", "g": 2, "cz": [["你", 0], ["应该", 1], ["每周", 5], ["给", 3], ["狗", 4], ["洗一次澡", 2]]},
+   {"t": "After playing football in the mud, the boys had to bathe quickly.", "zh": "在泥地里踢完球，男孩们必须赶紧洗澡。", "g": 3, "cz": [["在", 3], ["泥地", 5], ["踢完球", 1], ["男孩们", 7], ["必须", 8], ["赶紧", 11], ["洗澡", 10]]}
+  ]
+ },
+ {
+  "word": "bathrobe",
+  "zh": "浴袍",
+  "syllables": ["bath", "robe"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandpa wears a warm bathrobe.", "zh": "爷爷穿着温暖的浴袍。", "g": 1, "cz": [["爷爷", 0], ["穿着", 1], ["温暖", 3], ["浴袍", 4]]},
+   {"t": "Put on your soft blue bathrobe after the shower.", "zh": "洗完澡穿上你的软软蓝浴袍。", "g": 2, "cz": [["洗完澡", 8], ["穿上", 0], ["你", 2], ["软软", 3], ["蓝", 4], ["浴袍", 5]]},
+   {"t": "My father drinks hot tea in the kitchen, wearing his long grey bathrobe.", "zh": "爸爸穿着长长的灰浴袍在厨房喝热茶。", "g": 3, "cz": [["爸爸", 1], ["穿着", 8], ["长长的", 10], ["灰", 11], ["浴袍", 12], ["在", 5], ["厨房", 7], ["喝", 2], ["热茶", 3]]}
+  ]
+ },
+ {
+  "word": "bathtub",
+  "zh": "浴缸",
+  "syllables": ["bath", "tub"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The duck swims in the bathtub.", "zh": "鸭子在浴缸里游泳。", "g": 1, "cz": [["鸭子", 1], ["浴缸", 5], ["游泳", 2]]},
+   {"t": "Fill the bathtub with warm water for the baby.", "zh": "给宝宝在浴缸里放满温水。", "g": 2, "cz": [["给", 6], ["宝宝", 8], ["浴缸", 2], ["放满", 0], ["温水", 4]]},
+   {"t": "My little brother loves to play with plastic boats in the bathtub every evening.", "zh": "弟弟每天晚上都爱在浴缸里玩塑料船。", "g": 3, "cz": [["弟弟", 2], ["每天晚上", 12], ["都爱", 3], ["浴缸", 11], ["玩", 5], ["塑料", 7], ["船", 8]]}
+  ]
+ },
+ {
+  "word": "battery",
+  "zh": "电池",
+  "syllables": ["bat", "ter", "y"],
+  "tones": [1, 4, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "This toy needs a battery.", "zh": "这个玩具需要电池。", "g": 1, "cz": [["玩具", 1], ["需要", 2], ["电池", 4]]},
+   {"t": "The torch stopped working because its battery was empty.", "zh": "手电不亮了，因为电池没电了。", "g": 2, "cz": [["手电", 1], ["不亮了", 2], ["因为", 4], ["电池", 6], ["没电了", 7]]},
+   {"t": "Dad bought four new batteries for the radio before the trip.", "zh": "出发前，爸爸给收音机买了四节新电池。", "g": 3, "cz": [["出发前", 10], ["爸爸", 0], ["给", 5], ["收音机", 7], ["买了", 1], ["四节", 2], ["新", 3], ["电池", 4]]}
+  ]
+ },
+ {
+  "word": "battle",
+  "zh": "战斗",
+  "syllables": ["bat", "tle"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The old book tells a battle.", "zh": "这本旧书讲了一场战斗。", "g": 1, "cz": [["旧书", 2], ["讲", 3], ["战斗", 5]]},
+   {"t": "Two armies fight a great battle in the story.", "zh": "故事里两支军队打了一场大战。", "g": 2, "cz": [["故事", 8], ["里", 6], ["两支", 0], ["军队", 1], ["打了", 2], ["一场", 3], ["大战", 5]]},
+   {"t": "Grandpa told us how the soldiers won an important battle many years ago.", "zh": "爷爷给我们讲士兵们多年前打赢一场重要战斗的故事。", "g": 3, "cz": [["爷爷", 0], ["给我们", 2], ["讲", 1], ["士兵们", 5], ["多年前", 10], ["打赢", 6], ["一场", 7], ["重要", 8], ["战斗", 9]]}
+  ]
+ },
+ {
+  "word": "battleground",
+  "zh": "战场",
+  "syllables": ["bat", "tle", "ground"],
+  "tones": [1, 4, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The old field was a battleground.", "zh": "这片旧地曾是战场。", "g": 1, "cz": [["旧地", 2], ["曾是", 3], ["战场", 5]]},
+   {"t": "This quiet hill became a famous battleground long ago.", "zh": "这座安静的小山很久以前变成了著名战场。", "g": 2, "cz": [["这座", 0], ["安静的", 1], ["小山", 2], ["很久以前", 7], ["变成了", 3], ["著名", 5], ["战场", 6]]},
+   {"t": "Our history teacher showed us a map of the old battleground.", "zh": "历史老师给我们看了旧战场的地图。", "g": 3, "cz": [["历史老师", 1], ["给我们", 4], ["看了", 3], ["旧", 9], ["战场", 10], ["地图", 6]]}
+  ]
+ },
+ {
+  "word": "bay",
+  "zh": "海湾",
+  "syllables": ["bay"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Fishing boats sail in the bay.", "zh": "渔船在海湾里航行。", "g": 1, "cz": [["渔船", 0], ["海湾", 5], ["航行", 2]]},
+   {"t": "We watched white birds fly over the calm bay.", "zh": "我们看白鸟飞过平静的海湾。", "g": 2, "cz": [["我们", 0], ["看", 1], ["白鸟", 2], ["飞过", 4], ["平静的", 7], ["海湾", 8]]},
+   {"t": "Every summer we drive to a quiet bay and swim in the warm sea.", "zh": "每年夏天我们都开车去安静的海湾，在温暖的海里游泳。", "g": 3, "cz": [["每年夏天", 0], ["我们", 2], ["开车去", 3], ["安静的", 6], ["海湾", 7], ["在", 10], ["温暖的", 12], ["海里", 13], ["游泳", 9]]}
+  ]
+ },
+ {
+  "word": "beam",
+  "zh": "光束",
+  "syllables": ["beam"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "A bright beam lights the room.", "zh": "一道亮光照亮房间。", "g": 1, "cz": [["亮光", 2], ["照亮", 3], ["房间", 5]]},
+   {"t": "Sunlight fell in a long beam through the window.", "zh": "阳光透过窗户照成一道长光束。", "g": 2, "cz": [["阳光", 0], ["透过", 6], ["窗户", 8], ["照成", 1], ["一道", 3], ["长", 4], ["光束", 5]]},
+   {"t": "The lighthouse sends a strong beam over the sea every night.", "zh": "灯塔每晚向大海射出强光束。", "g": 3, "cz": [["灯塔", 1], ["每晚", 9], ["向", 6], ["大海", 8], ["射出", 2], ["强", 4], ["光束", 5]]}
+  ]
+ },
+ {
+  "word": "beancurd",
+  "zh": "豆腐",
+  "syllables": ["bean", "curd"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "I like soft beancurd soup.", "zh": "我爱喝嫩豆腐汤。", "g": 1, "cz": [["嫩", 2], ["豆腐", 3], ["汤", 4]]},
+   {"t": "Mum cooked beancurd with eggs for breakfast.", "zh": "妈妈用鸡蛋做了豆腐当早餐。", "g": 2, "cz": [["妈妈", 0], ["用", 3], ["鸡蛋", 4], ["做了", 1], ["豆腐", 2], ["当", 5], ["早餐", 6]]},
+   {"t": "The cook at our school restaurant makes fried beancurd that all students love.", "zh": "学校餐馆的厨师做的煎豆腐，所有学生都爱吃。", "g": 3, "cz": [["学校餐馆", 4], ["厨师", 1], ["做的", 6], ["煎", 7], ["豆腐", 8], ["所有", 10], ["学生", 11], ["都爱吃", 12]]}
+  ]
+ },
+ {
+  "word": "beard",
+  "zh": "胡须",
+  "syllables": ["beard"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "That old man has a beard.", "zh": "那位老人有胡须。", "g": 1, "cz": [["老人", 2], ["有", 3], ["胡须", 5]]},
+   {"t": "The painter with a long beard smiled at us.", "zh": "留着长胡须的画家朝我们笑了。", "g": 2, "cz": [["留着", 2], ["长", 4], ["胡须", 5], ["画家", 1], ["朝", 7], ["我们", 8], ["笑了", 6]]},
+   {"t": "My uncle shaved off his black beard and nobody knew him at first.", "zh": "叔叔剃掉黑胡须，起初没人认出他。", "g": 3, "cz": [["叔叔", 1], ["剃掉", 2], ["黑", 5], ["胡须", 6], ["起初", 11], ["没人", 8], ["认出", 9], ["他", 10]]}
+  ]
+ },
+ {
+  "word": "beast",
+  "zh": "野兽",
+  "syllables": ["beast"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "A wild beast lives there.", "zh": "一只野兽住在那里。", "g": 1, "cz": [["一只", 0], ["野兽", 2], ["住", 3], ["那里", 4]]},
+   {"t": "A kind girl helps the big beast.", "zh": "善良的女孩帮助大野兽。", "g": 2, "cz": [["善良", 1], ["女孩", 2], ["帮助", 3], ["大", 5], ["野兽", 6]]},
+   {"t": "The hunters walked through the dark forest to find the big beast.", "zh": "猎人穿过黑暗的森林去寻找大野兽。", "g": 3, "cz": [["猎人", 1], ["穿过", 3], ["黑暗的", 5], ["森林", 6], ["寻找", 8], ["大", 10], ["野兽", 11]]}
+  ]
+ },
+ {
+  "word": "beauty",
+  "zh": "美丽",
+  "syllables": ["beau", "ty"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We saw the beauty of nature.", "zh": "我们看到了自然之美。", "g": 1, "cz": [["我们", 0], ["看到", 1], ["自然", 5], ["之美", 3]]},
+   {"t": "Everyone stopped to enjoy the beauty of the sunset.", "zh": "大家都停下来欣赏日落的美。", "g": 2, "cz": [["大家", 0], ["都停下来", 1], ["欣赏", 3], ["日落", 8], ["的", 6], ["美", 5]]},
+   {"t": "The old garden shows its true beauty when the pink flowers open in spring.", "zh": "春天粉花盛开时，老花园展现出真正的美。", "g": 3, "cz": [["春天", 13], ["粉花", 9], ["盛开", 11], ["时", 7], ["老花园", 1], ["展现出", 3], ["真正的", 5], ["美", 6]]}
+  ]
+ }
+]

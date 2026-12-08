@@ -1,0 +1,2125 @@
+[
+ {
+  "word": "recall",
+  "zh": "回想起；召回",
+  "syllables": [
+   "re",
+   "call"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I can recall that day.",
+    "zh": "我能回想起那一天。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "回想起",
+      2
+     ],
+     [
+      "那一天",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She can recall every word of the song.",
+    "zh": "她能回想起这首歌的每一个词。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "回想起",
+      2
+     ],
+     [
+      "这首歌",
+      7
+     ],
+     [
+      "每一个词",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma can still recall the funny stories her teacher told long ago.",
+    "zh": "奶奶还能回想起老师很久以前讲的有趣故事。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "还能回想起",
+      3
+     ],
+     [
+      "老师",
+      8
+     ],
+     [
+      "很久以前",
+      10
+     ],
+     [
+      "有趣故事",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "recognition",
+  "zh": "认可；认出",
+  "syllables": [
+   "rec",
+   "og",
+   "ni",
+   "tion"
+  ],
+  "tones": [
+   3,
+   4,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dogs get recognition when they help.",
+    "zh": "狗帮忙时会得到认可。",
+    "g": 1,
+    "cz": [
+     [
+      "狗",
+      0
+     ],
+     [
+      "帮忙",
+      5
+     ],
+     [
+      "认可",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Her kind act won recognition from the whole school.",
+    "zh": "她的善举赢得了全校的认可。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "善举",
+      2
+     ],
+     [
+      "赢得",
+      3
+     ],
+     [
+      "全校",
+      8
+     ],
+     [
+      "认可",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young scientist finally won recognition for her hard work after many long years.",
+    "zh": "这位年轻科学家经过许多漫长的年头，终于因努力工作赢得了认可。",
+    "g": 3,
+    "cz": [
+     [
+      "这位年轻科学家",
+      2
+     ],
+     [
+      "许多漫长的年头",
+      13
+     ],
+     [
+      "终于",
+      3
+     ],
+     [
+      "努力工作",
+      8
+     ],
+     [
+      "赢得",
+      4
+     ],
+     [
+      "认可",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "recognize",
+  "zh": "认出；承认",
+  "syllables": [
+   "rec",
+   "og",
+   "nize"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I recognize my old friend.",
+    "zh": "我认出了我的老朋友。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "认出",
+      1
+     ],
+     [
+      "老朋友",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Did you recognize the singer on TV last night?",
+    "zh": "你认出昨晚电视上的那位歌手了吗？",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "认出",
+      2
+     ],
+     [
+      "昨晚",
+      8
+     ],
+     [
+      "电视",
+      6
+     ],
+     [
+      "歌手",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After ten years, Tom could recognize his first teacher in the busy train station.",
+    "zh": "十年后，汤姆能在繁忙的火车站认出他的第一位老师。",
+    "g": 3,
+    "cz": [
+     [
+      "十年后",
+      2
+     ],
+     [
+      "汤姆",
+      3
+     ],
+     [
+      "繁忙",
+      11
+     ],
+     [
+      "火车站",
+      12
+     ],
+     [
+      "认出",
+      5
+     ],
+     [
+      "老师",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "recollect",
+  "zh": "回忆起",
+  "syllables": [
+   "rec",
+   "ol",
+   "lect"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I recollect his funny face.",
+    "zh": "我回想起他滑稽的脸。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "回想起",
+      1
+     ],
+     [
+      "滑稽",
+      3
+     ],
+     [
+      "脸",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Try to recollect where you put your new pen.",
+    "zh": "试着回忆你把新钢笔放在哪里了。",
+    "g": 2,
+    "cz": [
+     [
+      "试着",
+      0
+     ],
+     [
+      "回忆",
+      2
+     ],
+     [
+      "新钢笔",
+      7
+     ],
+     [
+      "放在哪里",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old man tried to recollect the name of his first countryside school.",
+    "zh": "老人努力回忆他第一所乡村学校的名字。",
+    "g": 3,
+    "cz": [
+     [
+      "老人",
+      2
+     ],
+     [
+      "努力",
+      3
+     ],
+     [
+      "回忆",
+      5
+     ],
+     [
+      "第一所",
+      10
+     ],
+     [
+      "乡村学校",
+      11
+     ],
+     [
+      "名字",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "recommendation",
+  "zh": "建议",
+  "syllables": [
+   "rec",
+   "om",
+   "men",
+   "da",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   3,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The doctor gave a good recommendation.",
+    "zh": "医生给出了一个好的建议。",
+    "g": 1,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "给出",
+      2
+     ],
+     [
+      "好的",
+      4
+     ],
+     [
+      "建议",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Follow the teacher's recommendation and read more books.",
+    "zh": "听从老师的建议，多读书。",
+    "g": 2,
+    "cz": [
+     [
+      "听从",
+      0
+     ],
+     [
+      "老师",
+      2
+     ],
+     [
+      "建议",
+      3
+     ],
+     [
+      "多读书",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My mom made a big dinner following the doctor's recommendation about healthy food.",
+    "zh": "妈妈听了医生关于健康饮食的建议，做了一顿丰盛的晚餐。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "医生",
+      8
+     ],
+     [
+      "关于",
+      10
+     ],
+     [
+      "健康饮食",
+      11
+     ],
+     [
+      "建议",
+      9
+     ],
+     [
+      "晚餐",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "recovery",
+  "zh": "恢复；痊愈",
+  "syllables": [
+   "re",
+   "cov",
+   "er",
+   "y"
+  ],
+  "tones": [
+   2,
+   3,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Rest helps a quick recovery.",
+    "zh": "休息有助于快速恢复。",
+    "g": 1,
+    "cz": [
+     [
+      "休息",
+      0
+     ],
+     [
+      "快速",
+      3
+     ],
+     [
+      "恢复",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The bird is making a slow recovery now.",
+    "zh": "这只小鸟现在恢复得很慢。",
+    "g": 2,
+    "cz": [
+     [
+      "小鸟",
+      1
+     ],
+     [
+      "现在",
+      7
+     ],
+     [
+      "恢复",
+      6
+     ],
+     [
+      "慢",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After three weeks, the little cat made a full recovery from its illness.",
+    "zh": "三周后，小猫从疾病中完全恢复了。",
+    "g": 3,
+    "cz": [
+     [
+      "三周后",
+      1
+     ],
+     [
+      "小猫",
+      5
+     ],
+     [
+      "疾病",
+      11
+     ],
+     [
+      "完全恢复",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "recruit",
+  "zh": "招募",
+  "syllables": [
+   "re",
+   "cruit"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The coach will recruit new players.",
+    "zh": "教练将招募新队员。",
+    "g": 1,
+    "cz": [
+     [
+      "教练",
+      0
+     ],
+     [
+      "招募",
+      3
+     ],
+     [
+      "新队员",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our school wants to recruit kids for the choir.",
+    "zh": "我们学校想为合唱团招募孩子。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "合唱团",
+      8
+     ],
+     [
+      "招募",
+      4
+     ],
+     [
+      "孩子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The basketball team hopes to recruit two tall boys from that school this fall.",
+    "zh": "篮球队希望今年秋天从那所学校招募两个高个子男孩。",
+    "g": 3,
+    "cz": [
+     [
+      "篮球队",
+      2
+     ],
+     [
+      "希望",
+      3
+     ],
+     [
+      "今年秋天",
+      13
+     ],
+     [
+      "学校",
+      11
+     ],
+     [
+      "招募",
+      5
+     ],
+     [
+      "男孩",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reduction",
+  "zh": "减少；降低",
+  "syllables": [
+   "re",
+   "duc",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "There is a reduction in price.",
+    "zh": "价格有了很大的降低。",
+    "g": 1,
+    "cz": [
+     [
+      "价格",
+      5
+     ],
+     [
+      "降低",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The shop announced a reduction on all winter coats.",
+    "zh": "商店宣布所有冬衣价格降低。",
+    "g": 2,
+    "cz": [
+     [
+      "商店",
+      1
+     ],
+     [
+      "宣布",
+      2
+     ],
+     [
+      "冬衣",
+      7
+     ],
+     [
+      "降低",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The factory reported a big reduction in dirty smoke after the new machine arrived.",
+    "zh": "新机器到来后，工厂报告废气大大减少了。",
+    "g": 3,
+    "cz": [
+     [
+      "新机器",
+      11
+     ],
+     [
+      "工厂",
+      1
+     ],
+     [
+      "报告",
+      2
+     ],
+     [
+      "废气",
+      8
+     ],
+     [
+      "大大减少",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reed",
+  "zh": "芦苇",
+  "syllables": [
+   "reed"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A reed bends in the wind.",
+    "zh": "芦苇在风中弯下腰。",
+    "g": 1,
+    "cz": [
+     [
+      "芦苇",
+      1
+     ],
+     [
+      "风",
+      5
+     ],
+     [
+      "弯下腰",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The wind makes every tall reed bend low.",
+    "zh": "风吹得每根高高的芦苇都弯得很低。",
+    "g": 2,
+    "cz": [
+     [
+      "风吹得",
+      1
+     ],
+     [
+      "每根",
+      3
+     ],
+     [
+      "芦苇",
+      5
+     ],
+     [
+      "弯得很低",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Little birds like to hide between the tall reeds beside the quiet pond.",
+    "zh": "小鸟喜欢躲在安静池塘边高高的芦苇丛里。",
+    "g": 3,
+    "cz": [
+     [
+      "小鸟",
+      1
+     ],
+     [
+      "池塘",
+      12
+     ],
+     [
+      "芦苇",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reel",
+  "zh": "卷轴；线轴",
+  "syllables": [
+   "reel"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The reel holds the fishing line.",
+    "zh": "卷轴绕着钓鱼线。",
+    "g": 1,
+    "cz": [
+     [
+      "卷轴",
+      1
+     ],
+     [
+      "钓鱼线",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad lets me hold the reel when we fish.",
+    "zh": "我们钓鱼时，爸爸让我拿卷轴。",
+    "g": 2,
+    "cz": [
+     [
+      "我们钓鱼时",
+      8
+     ],
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "卷轴",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa taught me how to put the line onto the reel by the river.",
+    "zh": "爷爷教我怎样把线绕到河边的卷轴上。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "线",
+      7
+     ],
+     [
+      "河边的",
+      13
+     ],
+     [
+      "卷轴",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "refine",
+  "zh": "提炼；改进",
+  "syllables": [
+   "re",
+   "fine"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I refine my drawing every day.",
+    "zh": "我每天改进我的画。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "改进",
+      1
+     ],
+     [
+      "画",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The chef will refine his soup recipe this weekend.",
+    "zh": "这个周末厨师要改进他的汤配方。",
+    "g": 2,
+    "cz": [
+     [
+      "周末",
+      8
+     ],
+     [
+      "厨师",
+      1
+     ],
+     [
+      "改进",
+      3
+     ],
+     [
+      "汤",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The writer plans to refine her story before sending it to the magazine.",
+    "zh": "这位作家打算在把故事寄给杂志社之前先改进它。",
+    "g": 3,
+    "cz": [
+     [
+      "作家",
+      1
+     ],
+     [
+      "故事",
+      6
+     ],
+     [
+      "杂志",
+      11
+     ],
+     [
+      "改进",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reflection",
+  "zh": "倒影；反思",
+  "syllables": [
+   "re",
+   "flec",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I see my reflection in water.",
+    "zh": "我在水中看见我的倒影。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "水",
+      5
+     ],
+     [
+      "倒影",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The moon shows a bright reflection on the river.",
+    "zh": "月亮在河面上映出明亮的倒影。",
+    "g": 2,
+    "cz": [
+     [
+      "月亮",
+      1
+     ],
+     [
+      "河面",
+      8
+     ],
+     [
+      "明亮",
+      4
+     ],
+     [
+      "倒影",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The quiet mountain lake gives a perfect reflection of the white clouds above.",
+    "zh": "平静的高山湖泊映出天上白云的完美倒影。",
+    "g": 3,
+    "cz": [
+     [
+      "平静",
+      1
+     ],
+     [
+      "高山湖泊",
+      3
+     ],
+     [
+      "白云",
+      11
+     ],
+     [
+      "完美倒影",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reflexion",
+  "zh": "反射；沉思",
+  "syllables": [
+   "re",
+   "flex",
+   "ion"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Mirrors show your own reflexion.",
+    "zh": "镜子会映出你自己的影像。",
+    "g": 1,
+    "cz": [
+     [
+      "镜子",
+      0
+     ],
+     [
+      "影像",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She sat in quiet reflexion after the test.",
+    "zh": "考试后，她静静地坐着沉思。",
+    "g": 2,
+    "cz": [
+     [
+      "考试后",
+      6
+     ],
+     [
+      "她",
+      0
+     ],
+     [
+      "沉思",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After the hiking trip, Tom wrote his reflexion about the mountain in his diary.",
+    "zh": "远足结束后，汤姆在日记里写下对大山的反思。",
+    "g": 3,
+    "cz": [
+     [
+      "远足",
+      2
+     ],
+     [
+      "汤姆",
+      4
+     ],
+     [
+      "日记",
+      13
+     ],
+     [
+      "写下",
+      5
+     ],
+     [
+      "大山",
+      10
+     ],
+     [
+      "反思",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "refreshment",
+  "zh": "点心；提神",
+  "syllables": [
+   "re",
+   "fresh",
+   "ment"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We stopped for some refreshment.",
+    "zh": "我们停下来吃了些点心。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "点心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom bought cold drinks as refreshment for the trip.",
+    "zh": "妈妈买了冷饮，作为路上的点心。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "冷饮",
+      3
+     ],
+     [
+      "路上",
+      7
+     ],
+     [
+      "点心",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The runners enjoyed some light refreshment at the finish line after the long race.",
+    "zh": "长跑结束后，选手们在终点线享用了一些简单的点心。",
+    "g": 3,
+    "cz": [
+     [
+      "长跑",
+      13
+     ],
+     [
+      "选手们",
+      1
+     ],
+     [
+      "终点线",
+      8
+     ],
+     [
+      "点心",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "refuge",
+  "zh": "避难所",
+  "syllables": [
+   "re",
+   "fuge"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The cave was a safe refuge.",
+    "zh": "山洞是一个安全的避难所。",
+    "g": 1,
+    "cz": [
+     [
+      "山洞",
+      1
+     ],
+     [
+      "安全",
+      4
+     ],
+     [
+      "避难所",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Birds often find refuge in trees during storms.",
+    "zh": "暴风雨来时，鸟儿常在树上避难。",
+    "g": 2,
+    "cz": [
+     [
+      "暴风雨",
+      7
+     ],
+     [
+      "鸟儿",
+      0
+     ],
+     [
+      "避难",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "When the heavy rain started, the family took refuge inside the small wooden house.",
+    "zh": "大雨开始下时，一家人到小木屋里避难。",
+    "g": 3,
+    "cz": [
+     [
+      "大雨",
+      3
+     ],
+     [
+      "一家人",
+      6
+     ],
+     [
+      "木屋",
+      12
+     ],
+     [
+      "避难",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "refute",
+  "zh": "驳斥",
+  "syllables": [
+   "re",
+   "fute"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Tom can refute that wrong idea.",
+    "zh": "汤姆能驳斥那个错误观点。",
+    "g": 1,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "驳斥",
+      2
+     ],
+     [
+      "错误观点",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The student used facts to refute the wrong answer.",
+    "zh": "这名学生用事实驳斥了错误的答案。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      1
+     ],
+     [
+      "事实",
+      3
+     ],
+     [
+      "驳斥",
+      5
+     ],
+     [
+      "答案",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In the science class, Lily gave three facts to refute the old story.",
+    "zh": "在科学课上，莉莉用三个事实驳斥了这个古老的说法。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      3
+     ],
+     [
+      "莉莉",
+      4
+     ],
+     [
+      "事实",
+      7
+     ],
+     [
+      "驳斥",
+      9
+     ],
+     [
+      "说法",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "regarding",
+  "zh": "关于",
+  "syllables": [
+   "re",
+   "gar",
+   "ding"
+  ],
+  "tones": [
+   2,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "prep",
+  "sents": [
+   {
+    "t": "The teacher spoke regarding our plans.",
+    "zh": "老师谈了关于我们计划的事。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "关于",
+      3
+     ],
+     [
+      "计划",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Dad gave us news regarding the school trip.",
+    "zh": "爸爸告诉了我们关于学校旅行的消息。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "关于",
+      4
+     ],
+     [
+      "学校旅行",
+      6
+     ],
+     [
+      "消息",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The principal sent a letter to parents regarding the new sports field next spring.",
+    "zh": "校长给家长们写了一封关于明年春天新运动场的信。",
+    "g": 3,
+    "cz": [
+     [
+      "校长",
+      1
+     ],
+     [
+      "家长",
+      7
+     ],
+     [
+      "明年春天",
+      13
+     ],
+     [
+      "新运动场",
+      11
+     ],
+     [
+      "信",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "region",
+  "zh": "地区",
+  "syllables": [
+   "re",
+   "gion"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Pandas live in that region.",
+    "zh": "熊猫生活在那个地区。",
+    "g": 1,
+    "cz": [
+     [
+      "熊猫",
+      0
+     ],
+     [
+      "生活",
+      1
+     ],
+     [
+      "地区",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This mountain region gets lots of snow in winter.",
+    "zh": "这个山区冬季降雪很多。",
+    "g": 2,
+    "cz": [
+     [
+      "山区",
+      2
+     ],
+     [
+      "冬季",
+      8
+     ],
+     [
+      "雪",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Farmers in the southern region grow watermelons every summer for the big city market.",
+    "zh": "南部地区的农民每年夏天为大城市市场种西瓜。",
+    "g": 3,
+    "cz": [
+     [
+      "南部地区",
+      4
+     ],
+     [
+      "农民",
+      0
+     ],
+     [
+      "每年夏天",
+      9
+     ],
+     [
+      "城市市场",
+      13
+     ],
+     [
+      "西瓜",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "regularly",
+  "zh": "定期地",
+  "syllables": [
+   "reg",
+   "u",
+   "lar",
+   "ly"
+  ],
+  "tones": [
+   2,
+   3,
+   4,
+   3
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "I water the flowers regularly.",
+    "zh": "我定期给花浇水。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "定期",
+      4
+     ],
+     [
+      "浇水",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "He brushes his teeth regularly to keep them clean.",
+    "zh": "他定期刷牙，保持牙齿清洁。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "定期",
+      4
+     ],
+     [
+      "刷牙",
+      1
+     ],
+     [
+      "牙齿",
+      3
+     ],
+     [
+      "清洁",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Grandma exercises regularly in the park near her home to stay healthy and strong.",
+    "zh": "奶奶定期在她家附近的公园锻炼，以保持健康强壮。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "定期",
+      2
+     ],
+     [
+      "公园",
+      5
+     ],
+     [
+      "锻炼",
+      1
+     ],
+     [
+      "健康",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "regulate",
+  "zh": "调节",
+  "syllables": [
+   "reg",
+   "u",
+   "late"
+  ],
+  "tones": [
+   2,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Sweat helps regulate body heat.",
+    "zh": "出汗帮助调节身体的热量。",
+    "g": 1,
+    "cz": [
+     [
+      "出汗",
+      0
+     ],
+     [
+      "调节",
+      2
+     ],
+     [
+      "热量",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This button can regulate the heat in our house.",
+    "zh": "这个按钮能调节我们房间的暖气。",
+    "g": 2,
+    "cz": [
+     [
+      "按钮",
+      1
+     ],
+     [
+      "调节",
+      3
+     ],
+     [
+      "房间",
+      7
+     ],
+     [
+      "暖气",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our bodies regulate their temperature by sweating when we run on hot days.",
+    "zh": "天热跑步时，我们的身体靠出汗来调节体温。",
+    "g": 3,
+    "cz": [
+     [
+      "天热",
+      12
+     ],
+     [
+      "跑步",
+      9
+     ],
+     [
+      "身体",
+      1
+     ],
+     [
+      "出汗",
+      6
+     ],
+     [
+      "调节",
+      2
+     ],
+     [
+      "体温",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rehearsal",
+  "zh": "排练",
+  "syllables": [
+   "re",
+   "hear",
+   "sal"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our class rehearsal starts at noon.",
+    "zh": "我们班的排练中午开始。",
+    "g": 1,
+    "cz": [
+     [
+      "我们班",
+      0
+     ],
+     [
+      "排练",
+      2
+     ],
+     [
+      "中午",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The choir has one more rehearsal before the show.",
+    "zh": "演出前，合唱团还要再排练一次。",
+    "g": 2,
+    "cz": [
+     [
+      "演出",
+      8
+     ],
+     [
+      "合唱团",
+      1
+     ],
+     [
+      "排练",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "During the final rehearsal, the young dancers practiced their new steps again and again.",
+    "zh": "在最后一次排练中，小舞者们一遍又一遍地练习新舞步。",
+    "g": 3,
+    "cz": [
+     [
+      "排练",
+      3
+     ],
+     [
+      "舞者们",
+      6
+     ],
+     [
+      "一遍又一遍",
+      11
+     ],
+     [
+      "练习",
+      7
+     ],
+     [
+      "舞步",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reign",
+  "zh": "统治",
+  "syllables": [
+   "reign"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old king's reign ended.",
+    "zh": "老国王的统治结束了。",
+    "g": 1,
+    "cz": [
+     [
+      "老国王",
+      1
+     ],
+     [
+      "统治",
+      2
+     ],
+     [
+      "结束",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "His reign lasted for twenty long years.",
+    "zh": "他的统治持续了漫长的二十年。",
+    "g": 2,
+    "cz": [
+     [
+      "统治",
+      1
+     ],
+     [
+      "持续",
+      2
+     ],
+     [
+      "二十年",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "During the queen's long reign, the small country built many schools and new roads.",
+    "zh": "在女王漫长的统治期间，这个小国修建了许多学校和新道路。",
+    "g": 3,
+    "cz": [
+     [
+      "女王",
+      2
+     ],
+     [
+      "统治",
+      4
+     ],
+     [
+      "小国",
+      7
+     ],
+     [
+      "修建",
+      8
+     ],
+     [
+      "学校",
+      10
+     ],
+     [
+      "道路",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rein",
+  "zh": "缰绳",
+  "syllables": [
+   "rein"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Hold the rein gently, please.",
+    "zh": "请轻轻地握住缰绳。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      4
+     ],
+     [
+      "握住",
+      0
+     ],
+     [
+      "缰绳",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The rider pulls the left rein and turns.",
+    "zh": "骑手拉动左边的缰绳，让马转弯。",
+    "g": 2,
+    "cz": [
+     [
+      "骑手",
+      1
+     ],
+     [
+      "拉动",
+      2
+     ],
+     [
+      "缰绳",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Before the pony ride, the teacher showed us how to hold the reins safely.",
+    "zh": "骑小马之前，老师教我们怎样安全地握住缰绳。",
+    "g": 3,
+    "cz": [
+     [
+      "小马",
+      2
+     ],
+     [
+      "老师",
+      5
+     ],
+     [
+      "安全",
+      13
+     ],
+     [
+      "握住",
+      10
+     ],
+     [
+      "缰绳",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reinforce",
+  "zh": "加固；增强",
+  "syllables": [
+   "re",
+   "in",
+   "force"
+  ],
+  "tones": [
+   2,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Steel bars reinforce the old bridge.",
+    "zh": "钢筋加固了这座旧桥。",
+    "g": 1,
+    "cz": [
+     [
+      "钢筋",
+      0
+     ],
+     [
+      "加固",
+      2
+     ],
+     [
+      "旧桥",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Workers will reinforce the dam before the rainy season.",
+    "zh": "工人们会在雨季前加固大坝。",
+    "g": 2,
+    "cz": [
+     [
+      "工人",
+      0
+     ],
+     [
+      "雨季",
+      7
+     ],
+     [
+      "加固",
+      2
+     ],
+     [
+      "大坝",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The coach used fun games to reinforce the basic skills of the football team.",
+    "zh": "教练用有趣的游戏来巩固足球队的基本技能。",
+    "g": 3,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "游戏",
+      4
+     ],
+     [
+      "巩固",
+      6
+     ],
+     [
+      "足球队",
+      13
+     ],
+     [
+      "技能",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rejoice",
+  "zh": "欢欣；欣喜",
+  "syllables": [
+   "re",
+   "joice"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We rejoice on happy days.",
+    "zh": "我们在快乐的日子里欢欣鼓舞。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "日子",
+      4
+     ],
+     [
+      "欢欣鼓舞",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The whole village rejoiced when the harvest came in.",
+    "zh": "丰收到来时，全村人都欢欣鼓舞。",
+    "g": 2,
+    "cz": [
+     [
+      "丰收",
+      6
+     ],
+     [
+      "全村人",
+      2
+     ],
+     [
+      "欢欣鼓舞",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The students rejoiced loudly when they heard the school trip was still on.",
+    "zh": "听说学校旅行照常进行，学生们高兴得欢呼起来。",
+    "g": 3,
+    "cz": [
+     [
+      "听说",
+      6
+     ],
+     [
+      "学校旅行",
+      8
+     ],
+     [
+      "学生们",
+      1
+     ],
+     [
+      "欢呼",
+      2
+     ]
+    ]
+   }
+  ]
+ }
+]

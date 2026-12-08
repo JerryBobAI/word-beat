@@ -1,0 +1,2121 @@
+[
+ {
+  "word": "relatively",
+  "zh": "相对地",
+  "syllables": [
+   "rel",
+   "a",
+   "tive",
+   "ly"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "This box is relatively light.",
+    "zh": "这个箱子比较轻。",
+    "g": 1,
+    "cz": [
+     [
+      "这个箱子",
+      0
+     ],
+     [
+      "比较",
+      3
+     ],
+     [
+      "轻",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The math test was relatively easy today.",
+    "zh": "今天的数学考试比较容易。",
+    "g": 2,
+    "cz": [
+     [
+      "今天",
+      6
+     ],
+     [
+      "数学考试",
+      2
+     ],
+     [
+      "比较",
+      4
+     ],
+     [
+      "容易",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our new apartment is relatively small, but it is close to my school.",
+    "zh": "我们的新公寓比较小，但离我的学校很近。",
+    "g": 3,
+    "cz": [
+     [
+      "我们的新公寓",
+      0
+     ],
+     [
+      "比较",
+      4
+     ],
+     [
+      "小",
+      5
+     ],
+     [
+      "学校",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "relativity",
+  "zh": "相对论",
+  "syllables": [
+   "rel",
+   "a",
+   "tiv",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad told me about relativity.",
+    "zh": "爸爸给我讲了相对论。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "讲",
+      1
+     ],
+     [
+      "相对论",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Einstein is famous for his theory of relativity.",
+    "zh": "爱因斯坦因相对论而闻名。",
+    "g": 2,
+    "cz": [
+     [
+      "爱因斯坦",
+      0
+     ],
+     [
+      "相对论",
+      7
+     ],
+     [
+      "闻名",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In science class, we learned that Einstein's theory of relativity changed physics forever.",
+    "zh": "在科学课上，我们学到爱因斯坦的相对论永远改变了物理学。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      1
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "学到",
+      4
+     ],
+     [
+      "爱因斯坦",
+      6
+     ],
+     [
+      "相对论",
+      9
+     ],
+     [
+      "物理学",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "release",
+  "zh": "释放；发行",
+  "syllables": [
+   "re",
+   "lease"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please release the little bird.",
+    "zh": "请放飞这只小鸟。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "放飞",
+      1
+     ],
+     [
+      "小鸟",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "They will release a new game next month.",
+    "zh": "他们下个月将发布一款新游戏。",
+    "g": 2,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "下个月",
+      6
+     ],
+     [
+      "发布",
+      2
+     ],
+     [
+      "新游戏",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The zoo workers carefully release the panda back into the forest every spring.",
+    "zh": "每年春天，动物园的工作人员都小心地把熊猫放归森林。",
+    "g": 3,
+    "cz": [
+     [
+      "每年春天",
+      11
+     ],
+     [
+      "工作人员",
+      2
+     ],
+     [
+      "小心地",
+      3
+     ],
+     [
+      "放归",
+      4
+     ],
+     [
+      "森林",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reliability",
+  "zh": "可靠性",
+  "syllables": [
+   "re",
+   "li",
+   "a",
+   "bil",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   2,
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We checked the bridge's reliability.",
+    "zh": "我们检查了这座桥的可靠性。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "检查",
+      1
+     ],
+     [
+      "桥",
+      3
+     ],
+     [
+      "可靠性",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Good reliability makes this bike safe for you.",
+    "zh": "良好的可靠性让这辆自行车对你很安全。",
+    "g": 2,
+    "cz": [
+     [
+      "良好",
+      0
+     ],
+     [
+      "可靠性",
+      1
+     ],
+     [
+      "自行车",
+      4
+     ],
+     [
+      "安全",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The engineers tested the new plane many times to make sure of its reliability.",
+    "zh": "工程师们多次测试这架新飞机，以确保它的可靠性。",
+    "g": 3,
+    "cz": [
+     [
+      "工程师",
+      1
+     ],
+     [
+      "测试",
+      2
+     ],
+     [
+      "新飞机",
+      5
+     ],
+     [
+      "可靠性",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reliance",
+  "zh": "依赖；信赖",
+  "syllables": [
+   "re",
+   "li",
+   "ance"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Too much reliance is bad.",
+    "zh": "过度依赖是不好的。",
+    "g": 1,
+    "cz": [
+     [
+      "过度",
+      0
+     ],
+     [
+      "依赖",
+      2
+     ],
+     [
+      "不好",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The town shows its reliance on fishing.",
+    "zh": "这座小镇显示出对捕鱼的依赖。",
+    "g": 2,
+    "cz": [
+     [
+      "小镇",
+      1
+     ],
+     [
+      "捕鱼",
+      6
+     ],
+     [
+      "依赖",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The village's reliance on the river for water has lasted hundreds of years.",
+    "zh": "这个村庄对这条河的用水依赖已持续了数百年。",
+    "g": 3,
+    "cz": [
+     [
+      "村庄",
+      1
+     ],
+     [
+      "河",
+      5
+     ],
+     [
+      "水",
+      8
+     ],
+     [
+      "依赖",
+      2
+     ],
+     [
+      "持续",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "relieve",
+  "zh": "减轻；缓解",
+  "syllables": [
+   "re",
+   "lieve"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "This medicine relieves pain fast.",
+    "zh": "这种药很快减轻疼痛。",
+    "g": 1,
+    "cz": [
+     [
+      "这种药",
+      0
+     ],
+     [
+      "很快",
+      4
+     ],
+     [
+      "减轻",
+      2
+     ],
+     [
+      "疼痛",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The nurse gave me medicine to relieve the pain.",
+    "zh": "护士给我药来缓解疼痛。",
+    "g": 2,
+    "cz": [
+     [
+      "护士",
+      1
+     ],
+     [
+      "药",
+      4
+     ],
+     [
+      "缓解",
+      6
+     ],
+     [
+      "疼痛",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "A warm cup of milk before bed can relieve stress and help you sleep.",
+    "zh": "睡前一杯温牛奶可以缓解压力，帮助你睡个好觉。",
+    "g": 3,
+    "cz": [
+     [
+      "睡前",
+      5
+     ],
+     [
+      "温牛奶",
+      4
+     ],
+     [
+      "缓解",
+      8
+     ],
+     [
+      "压力",
+      9
+     ],
+     [
+      "帮助",
+      11
+     ],
+     [
+      "睡",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reluctant",
+  "zh": "不情愿的",
+  "syllables": [
+   "re",
+   "luc",
+   "tant"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Tom was reluctant to dance.",
+    "zh": "汤姆不情愿跳舞。",
+    "g": 1,
+    "cz": [
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "不情愿",
+      2
+     ],
+     [
+      "跳舞",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The shy boy felt reluctant to sing in class.",
+    "zh": "害羞的男孩不情愿在班里唱歌。",
+    "g": 2,
+    "cz": [
+     [
+      "害羞",
+      1
+     ],
+     [
+      "男孩",
+      2
+     ],
+     [
+      "不情愿",
+      4
+     ],
+     [
+      "唱歌",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "My sister was reluctant to swim at first, but now she loves the pool.",
+    "zh": "我姐姐起初不情愿游泳，但现在她很喜欢泳池。",
+    "g": 3,
+    "cz": [
+     [
+      "我姐姐",
+      1
+     ],
+     [
+      "起初",
+      7
+     ],
+     [
+      "不情愿",
+      3
+     ],
+     [
+      "游泳",
+      5
+     ],
+     [
+      "现在",
+      9
+     ],
+     [
+      "泳池",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "remains",
+  "zh": "遗迹；残余",
+  "syllables": [
+   "re",
+   "mains"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We saw the dinosaur remains.",
+    "zh": "我们看到了恐龙遗迹。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "恐龙",
+      3
+     ],
+     [
+      "遗迹",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Scientists studied the remains of an old ship.",
+    "zh": "科学家研究了一艘旧船的残骸。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "研究",
+      1
+     ],
+     [
+      "旧船",
+      7
+     ],
+     [
+      "残骸",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The museum keeps the remains of ancient animals and shows them to visitors.",
+    "zh": "博物馆保存着古代动物的遗骸，并向游客展示。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "古代",
+      6
+     ],
+     [
+      "动物",
+      7
+     ],
+     [
+      "遗骸",
+      4
+     ],
+     [
+      "游客",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "remarkable",
+  "zh": "非凡的；惊人的",
+  "syllables": [
+   "re",
+   "mark",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "What a remarkable girl!",
+    "zh": "多么了不起的女孩啊！",
+    "g": 1,
+    "cz": [
+     [
+      "了不起",
+      2
+     ],
+     [
+      "女孩",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The panda showed remarkable skill in climbing trees.",
+    "zh": "这只熊猫展现了非凡的爬树本领。",
+    "g": 2,
+    "cz": [
+     [
+      "熊猫",
+      1
+     ],
+     [
+      "展现",
+      2
+     ],
+     [
+      "非凡",
+      3
+     ],
+     [
+      "本领",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma made a remarkable recovery after her fall and walked again in one month.",
+    "zh": "奶奶摔倒后恢复得惊人，一个月内又能走路了。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "恢复",
+      3
+     ],
+     [
+      "惊人",
+      2
+     ],
+     [
+      "一个月",
+      12
+     ],
+     [
+      "走路",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "remedy",
+  "zh": "疗法；补救办法",
+  "syllables": [
+   "rem",
+   "e",
+   "dy"
+  ],
+  "tones": [
+   1,
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Warm water is a simple remedy.",
+    "zh": "温水是一种简单的疗法。",
+    "g": 1,
+    "cz": [
+     [
+      "温水",
+      0
+     ],
+     [
+      "简单",
+      4
+     ],
+     [
+      "疗法",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma knows an old remedy for a cough.",
+    "zh": "奶奶知道一个治咳嗽的老偏方。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "咳嗽",
+      7
+     ],
+     [
+      "偏方",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The doctor found a new remedy that helped the sick children feel better soon.",
+    "zh": "医生找到了新疗法，很快让生病的孩子感觉好起来。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "新疗法",
+      5
+     ],
+     [
+      "很快",
+      13
+     ],
+     [
+      "孩子",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "removal",
+  "zh": "去除；搬迁",
+  "syllables": [
+   "re",
+   "mov",
+   "al"
+  ],
+  "tones": [
+   2,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The removal took all day.",
+    "zh": "搬迁花了整整一天。",
+    "g": 1,
+    "cz": [
+     [
+      "搬迁",
+      1
+     ],
+     [
+      "一天",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The removal of the old tree surprised everyone.",
+    "zh": "老树被移走让大家都吃了一惊。",
+    "g": 2,
+    "cz": [
+     [
+      "老树",
+      5
+     ],
+     [
+      "移走",
+      1
+     ],
+     [
+      "吃了一惊",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The removal of the broken slide made the playground safer for all the children.",
+    "zh": "拆除破损的滑梯让操场对孩子们更安全。",
+    "g": 3,
+    "cz": [
+     [
+      "拆除",
+      1
+     ],
+     [
+      "滑梯",
+      5
+     ],
+     [
+      "操场",
+      8
+     ],
+     [
+      "孩子",
+      13
+     ],
+     [
+      "安全",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "render",
+  "zh": "绘制；使成为",
+  "syllables": [
+   "ren",
+   "der"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Artists render pictures on computers.",
+    "zh": "画家们在电脑上绘制图画。",
+    "g": 1,
+    "cz": [
+     [
+      "画家",
+      0
+     ],
+     [
+      "绘制",
+      1
+     ],
+     [
+      "图画",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "He can render a lion with just a pencil.",
+    "zh": "他只用一支铅笔就能画出一头狮子。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "铅笔",
+      8
+     ],
+     [
+      "画出",
+      2
+     ],
+     [
+      "狮子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The computer can render the whole city in the game within a few seconds.",
+    "zh": "电脑能在几秒内渲染出游戏里的整座城市。",
+    "g": 3,
+    "cz": [
+     [
+      "电脑",
+      1
+     ],
+     [
+      "几秒",
+      13
+     ],
+     [
+      "渲染",
+      3
+     ],
+     [
+      "游戏",
+      9
+     ],
+     [
+      "城市",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "renew",
+  "zh": "更新；续借",
+  "syllables": [
+   "re",
+   "new"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I must renew my book.",
+    "zh": "我必须续借我的书。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "续借",
+      2
+     ],
+     [
+      "书",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We renew our old books at the library.",
+    "zh": "我们在图书馆续借旧书。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "图书馆",
+      7
+     ],
+     [
+      "续借",
+      1
+     ],
+     [
+      "旧书",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Spring rain helps the grass renew itself and turn the park green again.",
+    "zh": "春雨帮助小草更新自己，让公园重新变绿。",
+    "g": 3,
+    "cz": [
+     [
+      "春雨",
+      0
+     ],
+     [
+      "小草",
+      4
+     ],
+     [
+      "更新",
+      5
+     ],
+     [
+      "公园",
+      10
+     ],
+     [
+      "变绿",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "repeatedly",
+  "zh": "反复地；再三地",
+  "syllables": [
+   "re",
+   "peat",
+   "ed",
+   "ly"
+  ],
+  "tones": [
+   2,
+   4,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "He asked repeatedly for water.",
+    "zh": "他反复地要水喝。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "反复",
+      2
+     ],
+     [
+      "要水",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher repeatedly reminded us to check our answers.",
+    "zh": "老师再三提醒我们检查答案。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "再三",
+      2
+     ],
+     [
+      "提醒",
+      3
+     ],
+     [
+      "答案",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "My little brother repeatedly opened the storybook because he loved the dragon pictures inside.",
+    "zh": "我弟弟反复翻开那本故事书，因为他喜欢里面的龙图画。",
+    "g": 3,
+    "cz": [
+     [
+      "弟弟",
+      2
+     ],
+     [
+      "反复",
+      3
+     ],
+     [
+      "故事书",
+      6
+     ],
+     [
+      "龙",
+      11
+     ],
+     [
+      "图画",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "repent",
+  "zh": "悔悟",
+  "syllables": [
+   "re",
+   "pent"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The fox began to repent.",
+    "zh": "狐狸开始悔悟了。",
+    "g": 1,
+    "cz": [
+     [
+      "狐狸",
+      1
+     ],
+     [
+      "开始",
+      2
+     ],
+     [
+      "悔悟",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He felt sorry and started to repent at once.",
+    "zh": "他感到抱歉，立刻开始悔悟。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "抱歉",
+      2
+     ],
+     [
+      "立刻",
+      7
+     ],
+     [
+      "悔悟",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the king learned to repent and be kind to his people.",
+    "zh": "在故事里，国王学会了悔悟，善待他的子民。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "国王",
+      5
+     ],
+     [
+      "悔悟",
+      7
+     ],
+     [
+      "子民",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "repetition",
+  "zh": "重复",
+  "syllables": [
+   "rep",
+   "e",
+   "ti",
+   "tion"
+  ],
+  "tones": [
+   1,
+   1,
+   4,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Repetition helps us learn.",
+    "zh": "重复帮助我们学习。",
+    "g": 1,
+    "cz": [
+     [
+      "重复",
+      0
+     ],
+     [
+      "学习",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Daily repetition made the song easy to remember.",
+    "zh": "每天的重复让这首歌容易记住。",
+    "g": 2,
+    "cz": [
+     [
+      "每天",
+      0
+     ],
+     [
+      "重复",
+      1
+     ],
+     [
+      "歌",
+      4
+     ],
+     [
+      "记住",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked for repetition of each dance step until all kids got it.",
+    "zh": "老师要求重复每一个舞步，直到所有孩子都学会。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "重复",
+      4
+     ],
+     [
+      "舞步",
+      8
+     ],
+     [
+      "孩子",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reproach",
+  "zh": "责备",
+  "syllables": [
+   "re",
+   "proach"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please do not reproach him.",
+    "zh": "请不要责备他。",
+    "g": 1,
+    "cz": [
+     [
+      "请",
+      0
+     ],
+     [
+      "责备",
+      3
+     ],
+     [
+      "他",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She did not reproach the boy for the cup.",
+    "zh": "她没有为杯子责备那个男孩。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "杯子",
+      8
+     ],
+     [
+      "责备",
+      3
+     ],
+     [
+      "男孩",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The gentle teacher did not reproach the students who forgot their homework that day.",
+    "zh": "那位和蔼的老师没有责备那天忘带作业的学生。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      2
+     ],
+     [
+      "责备",
+      5
+     ],
+     [
+      "作业",
+      11
+     ],
+     [
+      "学生",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reproduce",
+  "zh": "繁殖；复制",
+  "syllables": [
+   "re",
+   "pro",
+   "duce"
+  ],
+  "tones": [
+   2,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Rabbits reproduce very fast.",
+    "zh": "兔子繁殖得很快。",
+    "g": 1,
+    "cz": [
+     [
+      "兔子",
+      0
+     ],
+     [
+      "繁殖",
+      1
+     ],
+     [
+      "很快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This printer can reproduce colorful pictures very well.",
+    "zh": "这台打印机复制彩色图片的效果很好。",
+    "g": 2,
+    "cz": [
+     [
+      "打印机",
+      1
+     ],
+     [
+      "复制",
+      3
+     ],
+     [
+      "图片",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In science class, we watched tiny fish reproduce in the clear glass tank.",
+    "zh": "在科学课上，我们观察小鱼在透明的玻璃缸里繁殖。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      1
+     ],
+     [
+      "观察",
+      4
+     ],
+     [
+      "鱼",
+      6
+     ],
+     [
+      "玻璃缸",
+      12
+     ],
+     [
+      "繁殖",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "republican",
+  "zh": "共和的",
+  "syllables": [
+   "re",
+   "pub",
+   "li",
+   "can"
+  ],
+  "tones": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Rome had a republican government.",
+    "zh": "罗马曾实行共和政体。",
+    "g": 1,
+    "cz": [
+     [
+      "罗马",
+      0
+     ],
+     [
+      "共和",
+      3
+     ],
+     [
+      "政体",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We studied the republican period in history class today.",
+    "zh": "今天我们在历史课上学习了共和时期。",
+    "g": 2,
+    "cz": [
+     [
+      "今天",
+      8
+     ],
+     [
+      "历史课",
+      6
+     ],
+     [
+      "学习",
+      1
+     ],
+     [
+      "共和",
+      3
+     ],
+     [
+      "时期",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our history book explains how the republican form of government began in ancient Rome.",
+    "zh": "我们的历史书讲解了共和政体如何在古罗马开始。",
+    "g": 3,
+    "cz": [
+     [
+      "历史书",
+      1
+     ],
+     [
+      "讲解",
+      3
+     ],
+     [
+      "共和",
+      6
+     ],
+     [
+      "政体",
+      9
+     ],
+     [
+      "古罗马",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "researcher",
+  "zh": "研究员",
+  "syllables": [
+   "re",
+   "search",
+   "er"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The researcher studies pandas.",
+    "zh": "这位研究员研究熊猫。",
+    "g": 1,
+    "cz": [
+     [
+      "研究员",
+      1
+     ],
+     [
+      "研究",
+      2
+     ],
+     [
+      "熊猫",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A young researcher works in the big lab.",
+    "zh": "一位年轻的研究员在大实验室工作。",
+    "g": 2,
+    "cz": [
+     [
+      "年轻",
+      1
+     ],
+     [
+      "研究员",
+      2
+     ],
+     [
+      "实验室",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The kind researcher showed the children how to feed the birds in the park.",
+    "zh": "那位友善的研究员教孩子们如何在公园里喂鸟。",
+    "g": 3,
+    "cz": [
+     [
+      "研究员",
+      2
+     ],
+     [
+      "教",
+      3
+     ],
+     [
+      "孩子",
+      5
+     ],
+     [
+      "公园",
+      13
+     ],
+     [
+      "喂鸟",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "reservoir",
+  "zh": "水库",
+  "syllables": [
+   "res",
+   "er",
+   "voir"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The big reservoir looks calm.",
+    "zh": "大水库看起来很平静。",
+    "g": 1,
+    "cz": [
+     [
+      "水库",
+      2
+     ],
+     [
+      "平静",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our city gets water from the reservoir.",
+    "zh": "我们城市的水来自水库。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "城市",
+      1
+     ],
+     [
+      "水",
+      3
+     ],
+     [
+      "水库",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The wall of the reservoir holds back water for the farms and homes.",
+    "zh": "水库的堤坝为农田和住家挡水。",
+    "g": 3,
+    "cz": [
+     [
+      "水库",
+      4
+     ],
+     [
+      "堤坝",
+      1
+     ],
+     [
+      "农田",
+      10
+     ],
+     [
+      "住家",
+      12
+     ],
+     [
+      "挡水",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "residence",
+  "zh": "住所；居住",
+  "syllables": [
+   "res",
+   "i",
+   "dence"
+  ],
+  "tones": [
+   1,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This is my grandpa's residence.",
+    "zh": "这是我爷爷的住所。",
+    "g": 1,
+    "cz": [
+     [
+      "我爷爷",
+      3
+     ],
+     [
+      "住所",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old castle was the king's winter residence.",
+    "zh": "这座古城堡曾是国王的冬宫住所。",
+    "g": 2,
+    "cz": [
+     [
+      "古城堡",
+      2
+     ],
+     [
+      "国王",
+      5
+     ],
+     [
+      "冬宫住所",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Pandas make their residence in the cool bamboo forests high up in the mountains.",
+    "zh": "熊猫在高山上凉爽的竹林里安家。",
+    "g": 3,
+    "cz": [
+     [
+      "熊猫",
+      0
+     ],
+     [
+      "高山",
+      13
+     ],
+     [
+      "竹林",
+      8
+     ],
+     [
+      "安家",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "resident",
+  "zh": "居民",
+  "syllables": [
+   "res",
+   "i",
+   "dent"
+  ],
+  "tones": [
+   1,
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Every resident loves the park.",
+    "zh": "每位居民都喜爱这个公园。",
+    "g": 1,
+    "cz": [
+     [
+      "居民",
+      1
+     ],
+     [
+      "公园",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "One resident found a little cat near the gate.",
+    "zh": "一位居民在大门附近发现了一只小猫。",
+    "g": 2,
+    "cz": [
+     [
+      "居民",
+      1
+     ],
+     [
+      "大门",
+      8
+     ],
+     [
+      "发现",
+      2
+     ],
+     [
+      "小猫",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Each resident of the small town helped clean the beach last sunny Saturday morning.",
+    "zh": "上个晴朗的周六早上，小镇的每位居民都帮忙清扫了海滩。",
+    "g": 3,
+    "cz": [
+     [
+      "周六",
+      12
+     ],
+     [
+      "小镇",
+      5
+     ],
+     [
+      "居民",
+      1
+     ],
+     [
+      "清扫",
+      8
+     ],
+     [
+      "海滩",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "resignation",
+  "zh": "辞职；辞职信",
+  "syllables": [
+   "res",
+   "ig",
+   "na",
+   "tion"
+  ],
+  "tones": [
+   1,
+   1,
+   4,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The coach handed in his resignation.",
+    "zh": "教练递交了他的辞职信。",
+    "g": 1,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "递交",
+      2
+     ],
+     [
+      "辞职信",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Her resignation surprised everyone in the small office.",
+    "zh": "她的辞职让小办公室里的每个人都吃了一惊。",
+    "g": 2,
+    "cz": [
+     [
+      "辞职",
+      1
+     ],
+     [
+      "办公室",
+      7
+     ],
+     [
+      "吃了一惊",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "After twenty happy years, the old teacher gave her resignation to the principal.",
+    "zh": "任教二十年后，老教师向校长提交了辞职信。",
+    "g": 3,
+    "cz": [
+     [
+      "二十年",
+      1
+     ],
+     [
+      "老教师",
+      6
+     ],
+     [
+      "校长",
+      12
+     ],
+     [
+      "辞职信",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "resistance",
+  "zh": "抵抗；阻力",
+  "syllables": [
+   "re",
+   "sis",
+   "tance"
+  ],
+  "tones": [
+   2,
+   4,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The kite fights air resistance.",
+    "zh": "风筝要对抗空气阻力。",
+    "g": 1,
+    "cz": [
+     [
+      "风筝",
+      0
+     ],
+     [
+      "空气",
+      3
+     ],
+     [
+      "阻力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The swimmer felt the resistance of the water.",
+    "zh": "游泳的人感觉到水的阻力。",
+    "g": 2,
+    "cz": [
+     [
+      "游泳",
+      1
+     ],
+     [
+      "感觉",
+      2
+     ],
+     [
+      "水",
+      6
+     ],
+     [
+      "阻力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The swimmers trained hard to push through the resistance of the water every day.",
+    "zh": "游泳运动员们刻苦训练，每天努力克服水的阻力。",
+    "g": 3,
+    "cz": [
+     [
+      "游泳运动员",
+      1
+     ],
+     [
+      "训练",
+      2
+     ],
+     [
+      "每天",
+      12
+     ],
+     [
+      "克服",
+      6
+     ],
+     [
+      "阻力",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

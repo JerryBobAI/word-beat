@@ -1,0 +1,2001 @@
+[
+ {
+ "word": "location",
+ "zh": "位置",
+ "syllables": [
+  "lo",
+  "ca",
+  "tion"
+ ],
+ "tones": [
+  5,
+  1,
+  4
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "The map shows my location.",
+   "zh": "地图显示了我的位置。",
+   "g": 1,
+   "cz": [
+    [
+     "地图",
+     1
+    ],
+    [
+     "显示",
+     2
+    ],
+    [
+     "位置",
+     4
+    ]
+   ]
+  },
+  {
+   "t": "The app can find your location quickly.",
+   "zh": "这个应用能快速找到你的位置。",
+   "g": 2,
+   "cz": [
+    [
+     "应用",
+     1
+    ],
+    [
+     "找到",
+     3
+    ],
+    [
+     "位置",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "The pilot told us the exact location of the small island below.",
+   "zh": "飞行员告诉了我们下方那座小岛的准确位置。",
+   "g": 3,
+   "cz": [
+    [
+     "飞行员",
+     1
+    ],
+    [
+     "告诉",
+     2
+    ],
+    [
+     "小岛",
+     10
+    ],
+    [
+     "位置",
+     6
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "locomotive",
+ "zh": "火车头",
+ "syllables": [
+  "lo",
+  "co",
+  "mo",
+  "tive"
+ ],
+ "tones": [
+  1,
+  5,
+  5,
+  3
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "The big red locomotive is old.",
+   "zh": "那辆红色大火车头很旧。",
+   "g": 1,
+   "cz": [
+    [
+     "红色",
+     2
+    ],
+    [
+     "火车头",
+     3
+    ],
+    [
+     "旧",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "The old locomotive pulls ten heavy cars.",
+   "zh": "老火车头拉着十节重车厢。",
+   "g": 2,
+   "cz": [
+    [
+     "老火车头",
+     2
+    ],
+    [
+     "拉着",
+     3
+    ],
+    [
+     "重车厢",
+     6
+    ]
+   ]
+  },
+  {
+   "t": "In the museum, we saw an old steam locomotive that carried coal.",
+   "zh": "在博物馆里，我们看到一辆运煤的老蒸汽火车头。",
+   "g": 3,
+   "cz": [
+    [
+     "博物馆",
+     2
+    ],
+    [
+     "看到",
+     4
+    ],
+    [
+     "蒸汽火车头",
+     8
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "lodge",
+ "zh": "小屋",
+ "syllables": [
+  "lodge"
+ ],
+ "tones": [
+  4
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "We stayed in a small lodge.",
+   "zh": "我们住在一间小屋里。",
+   "g": 1,
+   "cz": [
+    [
+     "我们",
+     0
+    ],
+    [
+     "住在",
+     1
+    ],
+    [
+     "小屋",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "The mountain lodge has six warm rooms.",
+   "zh": "山间小屋有六个温暖的房间。",
+   "g": 2,
+   "cz": [
+    [
+     "山间小屋",
+     2
+    ],
+    [
+     "六个",
+     4
+    ],
+    [
+     "温暖的房间",
+     6
+    ]
+   ]
+  },
+  {
+   "t": "Last winter, my family skied all day and slept quietly in the wooden lodge.",
+   "zh": "去年冬天，我们全家滑了一整天雪，然后安静地睡在木头小屋里。",
+   "g": 3,
+   "cz": [
+    [
+     "去年冬天",
+     1
+    ],
+    [
+     "全家",
+     3
+    ],
+    [
+     "滑了一整天雪",
+     4
+    ],
+    [
+     "木头小屋",
+     13
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "log",
+ "zh": "原木",
+ "syllables": [
+  "log"
+ ],
+ "tones": [
+  4
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "The bear sat on a log.",
+   "zh": "那只熊坐在一根原木上。",
+   "g": 1,
+   "cz": [
+    [
+     "熊",
+     1
+    ],
+    [
+     "坐在",
+     2
+    ],
+    [
+     "原木",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "Dad cut a big log for the fire.",
+   "zh": "爸爸砍了一根大原木生火。",
+   "g": 2,
+   "cz": [
+    [
+     "爸爸",
+     0
+    ],
+    [
+     "砍了",
+     1
+    ],
+    [
+     "原木",
+     4
+    ],
+    [
+     "生火",
+     7
+    ]
+   ]
+  },
+  {
+   "t": "The workers rolled each heavy log down the hill into the river.",
+   "zh": "工人们把每根沉重的原木滚下山坡，滚进河里。",
+   "g": 3,
+   "cz": [
+    [
+     "工人们",
+     1
+    ],
+    [
+     "沉重的",
+     4
+    ],
+    [
+     "原木",
+     5
+    ],
+    [
+     "滚",
+     2
+    ],
+    [
+     "河里",
+     11
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "logical",
+ "zh": "合理的",
+ "syllables": [
+  "log",
+  "i",
+  "cal"
+ ],
+ "tones": [
+  1,
+  5,
+  3
+ ],
+ "lv": 6,
+ "pos": "adj",
+ "sents": [
+  {
+   "t": "Your answer is very logical.",
+   "zh": "你的回答非常合理。",
+   "g": 1,
+   "cz": [
+    [
+     "回答",
+     1
+    ],
+    [
+     "非常",
+     3
+    ],
+    [
+     "合理",
+     4
+    ]
+   ]
+  },
+  {
+   "t": "Her plan is clear and logical too.",
+   "zh": "她的计划清晰又合理。",
+   "g": 2,
+   "cz": [
+    [
+     "计划",
+     1
+    ],
+    [
+     "清晰",
+     3
+    ],
+    [
+     "合理",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "If it rains, we stay inside, so bringing an umbrella is a logical choice.",
+   "zh": "如果下雨我们就待在室内，所以带伞是合理的选择。",
+   "g": 3,
+   "cz": [
+    [
+     "如果下雨",
+     2
+    ],
+    [
+     "待在室内",
+     5
+    ],
+    [
+     "所以",
+     6
+    ],
+    [
+     "合理",
+     12
+    ],
+    [
+     "选择",
+     13
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "loop",
+ "zh": "圈",
+ "syllables": [
+  "loop"
+ ],
+ "tones": [
+  2
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "The road makes a big loop.",
+   "zh": "这条路绕了一个大圈。",
+   "g": 1,
+   "cz": [
+    [
+     "路",
+     1
+    ],
+    [
+     "绕了",
+     2
+    ],
+    [
+     "大圈",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "The plane flew in a wide loop.",
+   "zh": "飞机绕着飞了一个大圈。",
+   "g": 2,
+   "cz": [
+    [
+     "飞机",
+     1
+    ],
+    [
+     "绕着飞了",
+     2
+    ],
+    [
+     "大圈",
+     6
+    ]
+   ]
+  },
+  {
+   "t": "The skater turned a full loop in the air and landed on the ice.",
+   "zh": "滑冰者在空中转了一整圈，稳稳落回冰面。",
+   "g": 3,
+   "cz": [
+    [
+     "滑冰者",
+     1
+    ],
+    [
+     "空中",
+     8
+    ],
+    [
+     "一整圈",
+     5
+    ],
+    [
+     "落回",
+     10
+    ],
+    [
+     "冰面",
+     13
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "loosen",
+ "zh": "松开",
+ "syllables": [
+  "loo",
+  "sen"
+ ],
+ "tones": [
+  2,
+  5
+ ],
+ "lv": 6,
+ "pos": "v",
+ "sents": [
+  {
+   "t": "Please loosen the knot for me.",
+   "zh": "请帮我松开这个结。",
+   "g": 1,
+   "cz": [
+    [
+     "请",
+     0
+    ],
+    [
+     "松开",
+     1
+    ],
+    [
+     "结",
+     3
+    ]
+   ]
+  },
+  {
+   "t": "Loosen the lid before you open it.",
+   "zh": "先松开盖子再打开它。",
+   "g": 2,
+   "cz": [
+    [
+     "先",
+     3
+    ],
+    [
+     "松开",
+     0
+    ],
+    [
+     "盖子",
+     2
+    ],
+    [
+     "打开",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "After the walk, Grandpa stopped by the river to loosen his tight shoes slowly.",
+   "zh": "走了很久之后，爷爷在河边停下来慢慢松开他的紧鞋子。",
+   "g": 3,
+   "cz": [
+    [
+     "走了很久之后",
+     0
+    ],
+    [
+     "爷爷",
+     3
+    ],
+    [
+     "河边",
+     7
+    ],
+    [
+     "松开",
+     9
+    ],
+    [
+     "紧鞋子",
+     12
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "lord",
+ "zh": "领主",
+ "syllables": [
+  "lord"
+ ],
+ "tones": [
+  4
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "The kind lord helped the farmers.",
+   "zh": "善良的领主帮助了农民。",
+   "g": 1,
+   "cz": [
+    [
+     "善良的领主",
+     2
+    ],
+    [
+     "帮助",
+     3
+    ],
+    [
+     "农民",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "Long ago, the lord owned this land.",
+   "zh": "很久以前，这片土地归领主所有。",
+   "g": 2,
+   "cz": [
+    [
+     "很久以前",
+     1
+    ],
+    [
+     "土地",
+     6
+    ],
+    [
+     "领主",
+     3
+    ],
+    [
+     "所有",
+     4
+    ]
+   ]
+  },
+  {
+   "t": "In the story, the young lord rode through the forest to visit the village.",
+   "zh": "在古老的故事里，年轻的领主骑马穿过森林去拜访那座村庄。",
+   "g": 3,
+   "cz": [
+    [
+     "古老的故事",
+     2
+    ],
+    [
+     "年轻的领主",
+     5
+    ],
+    [
+     "骑马",
+     6
+    ],
+    [
+     "森林",
+     9
+    ],
+    [
+     "村庄",
+     13
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "lover",
+ "zh": "爱好者",
+ "syllables": [
+  "lov",
+  "er"
+ ],
+ "tones": [
+  1,
+  5
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "My sister is a music lover.",
+   "zh": "我姐姐是个音乐爱好者。",
+   "g": 1,
+   "cz": [
+    [
+     "姐姐",
+     1
+    ],
+    [
+     "音乐爱好者",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "My father is a lover of old songs.",
+   "zh": "我爸爸是个老歌爱好者。",
+   "g": 2,
+   "cz": [
+    [
+     "爸爸",
+     1
+    ],
+    [
+     "老歌",
+     6
+    ],
+    [
+     "爱好者",
+     4
+    ]
+   ]
+  },
+  {
+   "t": "Grandma is a lover of flowers, so she grows many roses in her garden.",
+   "zh": "奶奶酷爱花，所以她在花园里种了许多玫瑰。",
+   "g": 3,
+   "cz": [
+    [
+     "奶奶",
+     0
+    ],
+    [
+     "酷爱花",
+     3
+    ],
+    [
+     "种了",
+     8
+    ],
+    [
+     "玫瑰",
+     10
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "lower",
+ "zh": "降低",
+ "syllables": [
+  "low",
+  "er"
+ ],
+ "tones": [
+  1,
+  5
+ ],
+ "lv": 6,
+ "pos": "v",
+ "sents": [
+  {
+   "t": "Please lower your voice a little.",
+   "zh": "请把你的声音放低一点。",
+   "g": 1,
+   "cz": [
+    [
+     "请",
+     0
+    ],
+    [
+     "声音",
+     3
+    ],
+    [
+     "放低",
+     1
+    ]
+   ]
+  },
+  {
+   "t": "Lower the flag at the end of class.",
+   "zh": "下课时把旗帜降下来。",
+   "g": 2,
+   "cz": [
+    [
+     "下课时",
+     5
+    ],
+    [
+     "旗帜",
+     2
+    ],
+    [
+     "降下来",
+     0
+    ]
+   ]
+  },
+  {
+   "t": "When the plane came near the airport, the pilot began to lower its speed.",
+   "zh": "当飞机靠近机场时，飞行员开始慢慢降低速度。",
+   "g": 3,
+   "cz": [
+    [
+     "飞机",
+     2
+    ],
+    [
+     "机场",
+     6
+    ],
+    [
+     "飞行员",
+     8
+    ],
+    [
+     "降低",
+     11
+    ],
+    [
+     "速度",
+     13
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "loyal",
+ "zh": "忠诚的",
+ "syllables": [
+  "loy",
+  "al"
+ ],
+ "tones": [
+  1,
+  5
+ ],
+ "lv": 6,
+ "pos": "adj",
+ "sents": [
+  {
+   "t": "My dog is very loyal.",
+   "zh": "我的狗非常忠诚。",
+   "g": 1,
+   "cz": [
+    [
+     "狗",
+     1
+    ],
+    [
+     "非常",
+     3
+    ],
+    [
+     "忠诚",
+     4
+    ]
+   ]
+  },
+  {
+   "t": "A loyal friend always stands by you.",
+   "zh": "忠诚的朋友总会站在你身边。",
+   "g": 2,
+   "cz": [
+    [
+     "忠诚的",
+     1
+    ],
+    [
+     "朋友",
+     2
+    ],
+    [
+     "总会",
+     3
+    ],
+    [
+     "站在",
+     4
+    ]
+   ]
+  },
+  {
+   "t": "When the team kept losing games, the boy stayed loyal and cheered every match.",
+   "zh": "球队一直输球，但男孩依然忠诚，每场比赛都加油。",
+   "g": 3,
+   "cz": [
+    [
+     "球队",
+     2
+    ],
+    [
+     "一直输球",
+     4
+    ],
+    [
+     "男孩",
+     7
+    ],
+    [
+     "忠诚",
+     9
+    ],
+    [
+     "加油",
+     11
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "loyalty",
+ "zh": "忠诚",
+ "syllables": [
+  "loy",
+  "al",
+  "ty"
+ ],
+ "tones": [
+  1,
+  5,
+  2
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "The dog showed great loyalty.",
+   "zh": "这只狗表现出极大的忠诚。",
+   "g": 1,
+   "cz": [
+    [
+     "狗",
+     1
+    ],
+    [
+     "表现出",
+     2
+    ],
+    [
+     "忠诚",
+     4
+    ]
+   ]
+  },
+  {
+   "t": "His loyalty to his team never changes.",
+   "zh": "他对球队的忠诚从不改变。",
+   "g": 2,
+   "cz": [
+    [
+     "他",
+     0
+    ],
+    [
+     "球队",
+     4
+    ],
+    [
+     "忠诚",
+     1
+    ],
+    [
+     "改变",
+     6
+    ]
+   ]
+  },
+  {
+   "t": "The dog waited at the school gate every day, showing loyalty to the boy.",
+   "zh": "那只狗每天等在校门口，对男孩表现出深深的忠诚。",
+   "g": 3,
+   "cz": [
+    [
+     "狗",
+     1
+    ],
+    [
+     "每天",
+     7
+    ],
+    [
+     "校门口",
+     6
+    ],
+    [
+     "男孩",
+     13
+    ],
+    [
+     "忠诚",
+     10
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "lubricate",
+ "zh": "润滑",
+ "syllables": [
+  "lu",
+  "bri",
+  "cate"
+ ],
+ "tones": [
+  4,
+  5,
+  1
+ ],
+ "lv": 6,
+ "pos": "v",
+ "sents": [
+  {
+   "t": "Dad will lubricate the old bike.",
+   "zh": "爸爸会给这辆旧自行车润滑。",
+   "g": 1,
+   "cz": [
+    [
+     "爸爸",
+     0
+    ],
+    [
+     "旧自行车",
+     5
+    ],
+    [
+     "润滑",
+     2
+    ]
+   ]
+  },
+  {
+   "t": "Remember to lubricate the chain every month.",
+   "zh": "记得每个月给链条润滑。",
+   "g": 2,
+   "cz": [
+    [
+     "记得",
+     0
+    ],
+    [
+     "每个月",
+     5
+    ],
+    [
+     "链条",
+     4
+    ],
+    [
+     "润滑",
+     2
+    ]
+   ]
+  },
+  {
+   "t": "The machine made a noise until the worker came to lubricate its moving parts.",
+   "zh": "机器发出响声，直到工人来给活动部件润滑。",
+   "g": 3,
+   "cz": [
+    [
+     "机器",
+     1
+    ],
+    [
+     "响声",
+     4
+    ],
+    [
+     "工人",
+     7
+    ],
+    [
+     "活动部件",
+     13
+    ],
+    [
+     "润滑",
+     10
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "lumber",
+ "zh": "木材",
+ "syllables": [
+  "lum",
+  "ber"
+ ],
+ "tones": [
+  2,
+  5
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "The truck carried lots of lumber.",
+   "zh": "卡车运了很多木材。",
+   "g": 1,
+   "cz": [
+    [
+     "卡车",
+     1
+    ],
+    [
+     "运了",
+     2
+    ],
+    [
+     "木材",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "This strong table is made of lumber.",
+   "zh": "这张结实的桌子是木材做的。",
+   "g": 2,
+   "cz": [
+    [
+     "结实的",
+     1
+    ],
+    [
+     "桌子",
+     2
+    ],
+    [
+     "木材",
+     6
+    ]
+   ]
+  },
+  {
+   "t": "The carpenter bought some lumber and built a bird house for our garden.",
+   "zh": "木匠买了一些木材，给我们的花园做了一个鸟屋。",
+   "g": 3,
+   "cz": [
+    [
+     "木匠",
+     1
+    ],
+    [
+     "木材",
+     4
+    ],
+    [
+     "花园",
+     12
+    ],
+    [
+     "鸟屋",
+     9
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "lump",
+ "zh": "团，块",
+ "syllables": [
+  "lump"
+ ],
+ "tones": [
+  3
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "She made a lump of clay.",
+   "zh": "她做了一团黏土。",
+   "g": 1,
+   "cz": [
+    [
+     "她",
+     0
+    ],
+    [
+     "做了",
+     1
+    ],
+    [
+     "一团",
+     3
+    ]
+   ]
+  },
+  {
+   "t": "The porridge has a strange lump in it.",
+   "zh": "粥里有一个奇怪的疙瘩。",
+   "g": 2,
+   "cz": [
+    [
+     "粥",
+     1
+    ],
+    [
+     "奇怪",
+     4
+    ],
+    [
+     "疙瘩",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "Mom stirred the soup carefully until every lump of flour melted in the pot.",
+   "zh": "妈妈仔细搅拌汤，直到每一块面粉团都在锅里化开。",
+   "g": 3,
+   "cz": [
+    [
+     "妈妈",
+     0
+    ],
+    [
+     "搅拌",
+     1
+    ],
+    [
+     "面粉团",
+     7
+    ],
+    [
+     "化开",
+     10
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "lunar",
+ "zh": "月亮的",
+ "syllables": [
+  "lu",
+  "nar"
+ ],
+ "tones": [
+  1,
+  2
+ ],
+ "lv": 6,
+ "pos": "adj",
+ "sents": [
+  {
+   "t": "Mooncakes are lunar new year food.",
+   "zh": "月饼是农历新年的食物。",
+   "g": 1,
+   "cz": [
+    [
+     "月饼",
+     0
+    ],
+    [
+     "农历新年",
+     2
+    ],
+    [
+     "食物",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "The lunar calendar has special festival days.",
+   "zh": "阴历里有特别的节日。",
+   "g": 2,
+   "cz": [
+    [
+     "阴历",
+     1
+    ],
+    [
+     "特别",
+     4
+    ],
+    [
+     "节日",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "During the lunar new year holiday, the family travels back home to enjoy dinner.",
+   "zh": "农历新年假期，全家回老家一起吃团圆饭。",
+   "g": 3,
+   "cz": [
+    [
+     "农历新年",
+     2
+    ],
+    [
+     "假期",
+     5
+    ],
+    [
+     "全家",
+     7
+    ],
+    [
+     "团圆饭",
+     13
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "luxury",
+ "zh": "奢侈品",
+ "syllables": [
+  "lux",
+  "ur",
+  "y"
+ ],
+ "tones": [
+  1,
+  5,
+  2
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "A big palace is a luxury.",
+   "zh": "大宫殿是一种奢侈品。",
+   "g": 1,
+   "cz": [
+    [
+     "宫殿",
+     2
+    ],
+    [
+     "奢侈品",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "Swimming every day is my little luxury.",
+   "zh": "每天游泳是我的小小奢侈享受。",
+   "g": 2,
+   "cz": [
+    [
+     "每天游泳",
+     0
+    ],
+    [
+     "小小",
+     5
+    ],
+    [
+     "奢侈享受",
+     6
+    ]
+   ]
+  },
+  {
+   "t": "Long ago, sugar was a rare luxury, so children only tasted candy on festivals.",
+   "zh": "很久以前，糖是稀有的奢侈品，孩子们只在过节时才能尝到糖果。",
+   "g": 3,
+   "cz": [
+    [
+     "很久以前",
+     1
+    ],
+    [
+     "糖",
+     2
+    ],
+    [
+     "奢侈品",
+     6
+    ],
+    [
+     "孩子们",
+     8
+    ],
+    [
+     "糖果",
+     11
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "magnet",
+ "zh": "磁铁",
+ "syllables": [
+  "mag",
+  "net"
+ ],
+ "tones": [
+  2,
+  4
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "This magnet can hold my drawing.",
+   "zh": "这块磁铁能吸住我的画。",
+   "g": 1,
+   "cz": [
+    [
+     "磁铁",
+     1
+    ],
+    [
+     "吸住",
+     3
+    ],
+    [
+     "画",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "The two magnets push each other away.",
+   "zh": "两块磁铁互相推开。",
+   "g": 2,
+   "cz": [
+    [
+     "磁铁",
+     2
+    ],
+    [
+     "互相",
+     5
+    ],
+    [
+     "推开",
+     3
+    ]
+   ]
+  },
+  {
+   "t": "In science class, we used a strong magnet to pick up many paper clips.",
+   "zh": "科学课上，我们用一块强磁铁吸起了许多回形针。",
+   "g": 3,
+   "cz": [
+    [
+     "科学课",
+     1
+    ],
+    [
+     "磁铁",
+     7
+    ],
+    [
+     "吸起",
+     9
+    ],
+    [
+     "回形针",
+     13
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "magnetic",
+ "zh": "磁性的",
+ "syllables": [
+  "mag",
+  "net",
+  "ic"
+ ],
+ "tones": [
+  2,
+  4,
+  1
+ ],
+ "lv": 6,
+ "pos": "adj",
+ "sents": [
+  {
+   "t": "My new toy has magnetic parts.",
+   "zh": "我的新玩具有磁性部件。",
+   "g": 1,
+   "cz": [
+    [
+     "新玩具",
+     2
+    ],
+    [
+     "磁性",
+     4
+    ],
+    [
+     "部件",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "The magnetic door closes by itself quietly.",
+   "zh": "磁性门会自己安静地关上。",
+   "g": 2,
+   "cz": [
+    [
+     "磁性门",
+     1
+    ],
+    [
+     "自己",
+     5
+    ],
+    [
+     "关上",
+     3
+    ]
+   ]
+  },
+  {
+   "t": "A magnetic strip helps the card stick firmly to the metal board.",
+   "zh": "磁性条能让卡片牢牢贴在金属板上。",
+   "g": 3,
+   "cz": [
+    [
+     "磁性条",
+     1
+    ],
+    [
+     "卡片",
+     5
+    ],
+    [
+     "贴在",
+     6
+    ],
+    [
+     "金属板",
+     10
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "magnificent",
+ "zh": "壮丽的",
+ "syllables": [
+  "mag",
+  "nif",
+  "i",
+  "cent"
+ ],
+ "tones": [
+  5,
+  1,
+  5,
+  4
+ ],
+ "lv": 6,
+ "pos": "adj",
+ "sents": [
+  {
+   "t": "What a magnificent old castle!",
+   "zh": "多么壮丽的古城堡啊！",
+   "g": 1,
+   "cz": [
+    [
+     "壮丽的",
+     2
+    ],
+    [
+     "古城堡",
+     4
+    ]
+   ]
+  },
+  {
+   "t": "We watched the magnificent sunrise on the mountain.",
+   "zh": "我们在山上观看了壮丽的日出。",
+   "g": 2,
+   "cz": [
+    [
+     "山上",
+     7
+    ],
+    [
+     "观看了",
+     1
+    ],
+    [
+     "壮丽的",
+     3
+    ],
+    [
+     "日出",
+     4
+    ]
+   ]
+  },
+  {
+   "t": "From the hilltop, we saw a magnificent view of the golden fields below us.",
+   "zh": "从山顶上，我们看到下方金色田野的壮丽景色。",
+   "g": 3,
+   "cz": [
+    [
+     "山顶",
+     2
+    ],
+    [
+     "看到",
+     4
+    ],
+    [
+     "金色田野",
+     10
+    ],
+    [
+     "壮丽景色",
+     6
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "mainly",
+ "zh": "主要地",
+ "syllables": [
+  "main",
+  "ly"
+ ],
+ "tones": [
+  1,
+  5
+ ],
+ "lv": 6,
+ "pos": "adv",
+ "sents": [
+  {
+   "t": "This shop sells mainly school things.",
+   "zh": "这家店主要卖学习用品。",
+   "g": 1,
+   "cz": [
+    [
+     "主要",
+     3
+    ],
+    [
+     "卖",
+     2
+    ],
+    [
+     "学习用品",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "We eat mainly rice and vegetables here.",
+   "zh": "我们这里主要吃米饭和蔬菜。",
+   "g": 2,
+   "cz": [
+    [
+     "主要",
+     2
+    ],
+    [
+     "米饭",
+     3
+    ],
+    [
+     "蔬菜",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "Zoo animals sleep mainly during the afternoon and wake up in the cool evening.",
+   "zh": "动物园的动物主要在下午睡觉，傍晚凉爽时醒来。",
+   "g": 3,
+   "cz": [
+    [
+     "动物园的动物",
+     1
+    ],
+    [
+     "主要",
+     3
+    ],
+    [
+     "下午",
+     6
+    ],
+    [
+     "醒来",
+     8
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "maintain",
+ "zh": "维持，保养",
+ "syllables": [
+  "main",
+  "tain"
+ ],
+ "tones": [
+  2,
+  4
+ ],
+ "lv": 6,
+ "pos": "v",
+ "sents": [
+  {
+   "t": "We must maintain the old bridge.",
+   "zh": "我们必须维护这座旧桥。",
+   "g": 1,
+   "cz": [
+    [
+     "必须",
+     1
+    ],
+    [
+     "维护",
+     2
+    ],
+    [
+     "旧桥",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "The workers maintain the park every week.",
+   "zh": "工人们每周维护公园。",
+   "g": 2,
+   "cz": [
+    [
+     "工人们",
+     1
+    ],
+    [
+     "每周",
+     5
+    ],
+    [
+     "维护",
+     2
+    ],
+    [
+     "公园",
+     4
+    ]
+   ]
+  },
+  {
+   "t": "Drivers check and maintain the school bus carefully at the end of every day.",
+   "zh": "司机们每天收工时都仔细检查和保养校车。",
+   "g": 3,
+   "cz": [
+    [
+     "司机们",
+     0
+    ],
+    [
+     "收工时",
+     10
+    ],
+    [
+     "检查",
+     1
+    ],
+    [
+     "保养",
+     3
+    ],
+    [
+     "校车",
+     6
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "maintenance",
+ "zh": "维护，保养",
+ "syllables": [
+  "main",
+  "te",
+  "nance"
+ ],
+ "tones": [
+  1,
+  5,
+  5
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "The bridge needs care and maintenance.",
+   "zh": "这座桥需要保养。",
+   "g": 1,
+   "cz": [
+    [
+     "桥",
+     1
+    ],
+    [
+     "需要",
+     2
+    ],
+    [
+     "保养",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "Regular maintenance keeps the machine running well.",
+   "zh": "定期维护能让机器运转良好。",
+   "g": 2,
+   "cz": [
+    [
+     "定期维护",
+     1
+    ],
+    [
+     "机器",
+     4
+    ],
+    [
+     "运转良好",
+     6
+    ]
+   ]
+  },
+  {
+   "t": "The old temple stays strong today because workers give it careful maintenance every year.",
+   "zh": "这座古庙至今依然坚固，因为工人每年都细心维护它。",
+   "g": 3,
+   "cz": [
+    [
+     "古庙",
+     2
+    ],
+    [
+     "坚固",
+     4
+    ],
+    [
+     "工人",
+     7
+    ],
+    [
+     "每年",
+     12
+    ],
+    [
+     "维护",
+     11
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "management",
+ "zh": "管理",
+ "syllables": [
+  "man",
+  "age",
+  "ment"
+ ],
+ "tones": [
+  2,
+  1,
+  5
+ ],
+ "lv": 6,
+ "pos": "n",
+ "sents": [
+  {
+   "t": "The zoo needs good management.",
+   "zh": "动物园需要好的管理。",
+   "g": 1,
+   "cz": [
+    [
+     "动物园",
+     1
+    ],
+    [
+     "管理",
+     4
+    ]
+   ]
+  },
+  {
+   "t": "Good management keeps our school clean and safe.",
+   "zh": "好的管理让我们的学校干净又安全。",
+   "g": 2,
+   "cz": [
+    [
+     "管理",
+     1
+    ],
+    [
+     "学校",
+     4
+    ],
+    [
+     "干净又安全",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "The manager made a plan, and now the management of the farm works better.",
+   "zh": "经理定了一个计划，现在农场的管理好多了。",
+   "g": 3,
+   "cz": [
+    [
+     "经理",
+     1
+    ],
+    [
+     "计划",
+     4
+    ],
+    [
+     "农场",
+     11
+    ],
+    [
+     "管理",
+     8
+    ]
+   ]
+  }
+ ]
+},
+ {
+ "word": "manly",
+ "zh": "有男子气概的",
+ "syllables": [
+  "man",
+  "ly"
+ ],
+ "tones": [
+  2,
+  1
+ ],
+ "lv": 6,
+ "pos": "adj",
+ "sents": [
+  {
+   "t": "The brave boy looks very manly.",
+   "zh": "那个勇敢的男孩很有男子气概。",
+   "g": 1,
+   "cz": [
+    [
+     "勇敢的",
+     1
+    ],
+    [
+     "男孩",
+     2
+    ],
+    [
+     "男子气概",
+     5
+    ]
+   ]
+  },
+  {
+   "t": "Grandpa spoke in a deep and manly voice.",
+   "zh": "爷爷说话声音低沉又有男子气概。",
+   "g": 2,
+   "cz": [
+    [
+     "爷爷",
+     0
+    ],
+    [
+     "声音",
+     7
+    ],
+    [
+     "男子气概",
+     6
+    ]
+   ]
+  },
+  {
+   "t": "In the school play, the boy acted a brave soldier with a manly voice.",
+   "zh": "在学校话剧里，男孩扮演了一个勇敢的士兵，嗓音坚强又有男子气概。",
+   "g": 3,
+   "cz": [
+    [
+     "话剧",
+     3
+    ],
+    [
+     "男孩",
+     5
+    ],
+    [
+     "士兵",
+     9
+    ],
+    [
+     "男子气概",
+     12
+    ]
+   ]
+  }
+ ]
+}
+]

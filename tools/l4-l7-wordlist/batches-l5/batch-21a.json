@@ -1,0 +1,327 @@
+[
+ {
+  "word": "nationwide",
+  "zh": "全国性的",
+  "syllables": ["na", "tion", "wide"],
+  "tones": [2, 4, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The toy is sold nationwide.", "zh": "这个玩具在全国销售。", "g": 1, "cz": [["这个玩具", 0], ["全国", 4], ["销售", 3]]},
+   {"t": "The new book is famous nationwide now.", "zh": "这本新书现在全国闻名。", "g": 2, "cz": [["这本新书", 0], ["现在", 6], ["全国闻名", 5]]},
+   {"t": "The company opened new stores nationwide last month after the big show.", "zh": "上个月那场大型展示会后，这家公司在全国开了新商店。", "g": 3, "cz": [["上个月那场大型展示会后", 8], ["这家公司", 0], ["在全国", 5], ["开了", 2], ["新商店", 3]]}
+  ]
+ },
+ {
+  "word": "navy",
+  "zh": "海军",
+  "syllables": ["na", "vy"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My uncle is in the navy.", "zh": "我叔叔在海军服役。", "g": 1, "cz": [["我叔叔", 0], ["海军", 5]]},
+   {"t": "The young sailor joined the navy last year.", "zh": "这个年轻水手去年加入了海军。", "g": 2, "cz": [["这个年轻水手", 1], ["去年", 6], ["海军", 5]]},
+   {"t": "My uncle served in the navy for ten years before he came home.", "zh": "我叔叔在海军服役了十年，然后才回家。", "g": 3, "cz": [["我叔叔", 0], ["海军", 5], ["十年", 7], ["回家", 11]]}
+  ]
+ },
+ {
+  "word": "nearby",
+  "zh": "附近",
+  "syllables": ["near", "by"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "We played in the park nearby.", "zh": "我们在附近的公园玩了。", "g": 1, "cz": [["我们", 0], ["附近", 5], ["公园", 4]]},
+   {"t": "The birds sing loudly in the trees nearby.", "zh": "鸟儿在附近的树上大声唱歌。", "g": 2, "cz": [["鸟儿", 1], ["附近", 7], ["大声", 3]]},
+   {"t": "The old man walks his dog in the park nearby every single morning.", "zh": "老人每天清早在附近的公园遛狗。", "g": 3, "cz": [["老人", 1], ["每天清早", 10], ["附近", 9], ["遛狗", 3]]}
+  ]
+ },
+ {
+  "word": "neat",
+  "zh": "整洁的",
+  "syllables": ["neat"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Your room is very neat.", "zh": "你的房间非常整洁。", "g": 1, "cz": [["你的房间", 0], ["整洁", 4]]},
+   {"t": "She keeps her desk neat every day.", "zh": "她每天保持书桌整洁。", "g": 2, "cz": [["她", 0], ["每天", 5], ["整洁", 4]]},
+   {"t": "My little sister made her bed neat and tidy before breakfast this morning.", "zh": "今天早上早饭前，我妹妹把床铺收拾得干净整洁。", "g": 3, "cz": [["今天早上早饭前", 9], ["我妹妹", 2], ["干净整洁", 6]]}
+  ]
+ },
+ {
+  "word": "necklace",
+  "zh": "项链",
+  "syllables": ["neck", "lace"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Mom wears a gold necklace.", "zh": "妈妈戴着一条金项链。", "g": 1, "cz": [["妈妈", 0], ["金项链", 4]]},
+   {"t": "Grandma gave me a pretty necklace on my birthday.", "zh": "奶奶在我生日时送了我一条漂亮的项链。", "g": 2, "cz": [["奶奶", 0], ["我生日", 7], ["漂亮的项链", 5]]},
+   {"t": "The princess wore a shiny necklace made of pearls at the big party.", "zh": "在盛大的晚会上，公主戴着一条珍珠做的闪亮项链。", "g": 3, "cz": [["盛大的晚会", 11], ["公主", 1], ["闪亮项链", 5]]}
+  ]
+ },
+ {
+  "word": "necktie",
+  "zh": "领带",
+  "syllables": ["neck", "tie"],
+  "tones": [1, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad wears a blue necktie.", "zh": "爸爸戴着一条蓝领带。", "g": 1, "cz": [["爸爸", 0], ["蓝领带", 4]]},
+   {"t": "He put on his best necktie for the show.", "zh": "他为了演出戴上了他最好的领带。", "g": 2, "cz": [["他", 0], ["演出", 7], ["最好的领带", 5]]},
+   {"t": "The tall man in the gray suit picked a new necktie at the shop.", "zh": "那个穿灰西装的高个子男人在商店挑了一条新领带。", "g": 3, "cz": [["灰西装", 5], ["高个子男人", 2], ["商店", 13], ["新领带", 10]]}
+  ]
+ },
+ {
+  "word": "needle",
+  "zh": "针",
+  "syllables": ["nee", "dle"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandma uses a sharp needle.", "zh": "奶奶用一根尖针。", "g": 1, "cz": [["奶奶", 0], ["针", 4]]},
+   {"t": "Mom sewed the button with a needle and thread.", "zh": "妈妈用针线缝好了纽扣。", "g": 2, "cz": [["妈妈", 0], ["针线", 6], ["纽扣", 3]]},
+   {"t": "The nurse found a thin needle and gave the boy his shot quickly.", "zh": "护士找了一根细针，很快给男孩打了针。", "g": 3, "cz": [["护士", 1], ["细针", 5], ["男孩", 9]]}
+  ]
+ },
+ {
+  "word": "negotiate",
+  "zh": "谈判",
+  "syllables": ["ne", "go", "ti", "ate"],
+  "tones": [2, 1, 4, 3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The two sides negotiate calmly.", "zh": "双方平静地谈判。", "g": 1, "cz": [["双方", 1], ["平静地", 4], ["谈判", 3]]},
+   {"t": "The two teams negotiate about the game time.", "zh": "两个队就比赛时间进行谈判。", "g": 2, "cz": [["两个队", 2], ["比赛时间", 6], ["谈判", 3]]},
+   {"t": "The two countries will negotiate a trade plan next month to help both sides.", "zh": "下个月两国将谈判一项贸易计划，帮助双方。", "g": 3, "cz": [["下个月", 8], ["两国", 1], ["谈判", 4], ["贸易计划", 7], ["双方", 12]]}
+  ]
+ },
+ {
+  "word": "neighbourhood",
+  "zh": "街区",
+  "syllables": ["neigh", "bour", "hood"],
+  "tones": [1, 4, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our neighbourhood is quiet and safe.", "zh": "我们的街区安静又安全。", "g": 1, "cz": [["我们的街区", 1], ["安静", 3], ["安全", 5]]},
+   {"t": "The children ride bikes around the neighbourhood after school.", "zh": "放学后孩子们在街区周围骑自行车。", "g": 2, "cz": [["放学后", 7], ["孩子们", 1], ["街区", 6]]},
+   {"t": "A new library opened in our neighbourhood last week, and everyone there loves it.", "zh": "上周我们街区开了一家新图书馆，那里的每个人都喜欢它。", "g": 3, "cz": [["上周", 7], ["我们街区", 6], ["新图书馆", 2]]}
+  ]
+ },
+ {
+  "word": "nephew",
+  "zh": "侄子；外甥",
+  "syllables": ["nep", "hew"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My nephew is three years old.", "zh": "我的侄子三岁了。", "g": 1, "cz": [["侄子", 1], ["三岁", 3]]},
+   {"t": "Her little nephew loves to play with toy trains.", "zh": "她的小侄子喜欢玩玩具火车。", "g": 2, "cz": [["小侄子", 2], ["玩具火车", 7]]},
+   {"t": "My funny nephew visited us last summer and taught our dog a new trick.", "zh": "去年夏天我有趣的侄子来看我们，还教会了我们的狗一个新把戏。", "g": 3, "cz": [["去年夏天", 5], ["侄子", 2], ["狗", 10], ["新把戏", 13]]}
+  ]
+ },
+ {
+  "word": "nest",
+  "zh": "鸟巢；窝",
+  "syllables": ["nest"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The bird has a small nest.", "zh": "这只鸟有一个小窝。", "g": 1, "cz": [["鸟", 1], ["小窝", 5]]},
+   {"t": "Two baby birds sleep in the warm nest.", "zh": "两只小鸟睡在温暖的巢里。", "g": 2, "cz": [["两只小鸟", 2], ["温暖的巢", 7]]},
+   {"t": "The mother bird built her nest high in the tree, away from cats.", "zh": "鸟妈妈把巢筑在树上高处，猫够不着。", "g": 3, "cz": [["鸟妈妈", 1], ["巢", 5], ["树上高处", 8], ["猫", 12]]}
+  ]
+ },
+ {
+  "word": "net",
+  "zh": "网",
+  "syllables": ["net"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The fish is in the net.", "zh": "这条鱼在网里。", "g": 1, "cz": [["鱼", 1], ["网", 5]]},
+   {"t": "Dad bought a new net for catching fish.", "zh": "爸爸买了一个新网用来抓鱼。", "g": 2, "cz": [["爸爸", 0], ["新网", 4], ["抓鱼", 6]]},
+   {"t": "The two boys used a long net to catch fish in the shallow river.", "zh": "两个男孩用一张长网在浅浅的河里捕鱼。", "g": 3, "cz": [["两个男孩", 2], ["长网", 6], ["浅浅的河", 12], ["捕鱼", 8]]}
+  ]
+ },
+ {
+  "word": "niece",
+  "zh": "侄女；外甥女",
+  "syllables": ["niece"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My little niece loves drawing.", "zh": "我的小侄女爱画画。", "g": 1, "cz": [["小侄女", 2], ["画画", 4]]},
+   {"t": "His cute niece sings a song for us.", "zh": "他可爱的侄女为我们唱了一首歌。", "g": 2, "cz": [["侄女", 2], ["我们", 6], ["唱了一首歌", 3]]},
+   {"t": "My kind niece helped her grandmother carry the heavy bag all the way home.", "zh": "我善良的侄女帮奶奶把沉重的袋子一路提回家。", "g": 3, "cz": [["侄女", 2], ["奶奶", 5], ["袋子", 9], ["提回家", 12]]}
+  ]
+ },
+ {
+  "word": "noble",
+  "zh": "高贵的",
+  "syllables": ["no", "ble"],
+  "tones": [1, 3],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The noble king helps poor people.", "zh": "高贵的国王帮助穷人。", "g": 1, "cz": [["高贵的", 1], ["国王", 2], ["穷人", 4]]},
+   {"t": "She made a noble promise to help sick children.", "zh": "她许下帮助生病孩子们的崇高诺言。", "g": 2, "cz": [["她", 0], ["生病孩子们", 7], ["崇高", 3]]},
+   {"t": "The noble knight saved the village from the fire and everyone thanked him.", "zh": "高贵的骑士从大火中救了村庄，大家都感谢他。", "g": 3, "cz": [["高贵的", 1], ["骑士", 2], ["大火", 8], ["村庄", 5], ["感谢", 11]]}
+  ]
+ },
+ {
+  "word": "noisily",
+  "zh": "吵闹地",
+  "syllables": ["noi", "si", "ly"],
+  "tones": [2, 1, 5],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "The boys shout noisily outside.", "zh": "男孩们在外面吵闹地喊叫。", "g": 1, "cz": [["男孩们", 1], ["外面", 4], ["吵闹地", 3]]},
+   {"t": "The happy fans cheer noisily at the football game.", "zh": "快乐的球迷在足球赛上吵闹地欢呼。", "g": 2, "cz": [["快乐的球迷", 2], ["足球赛", 7], ["吵闹地", 4]]},
+   {"t": "The little monkeys played noisily in the tall trees all afternoon yesterday.", "zh": "昨天整个下午，小猴子们都在高高的树上吵闹地玩耍。", "g": 3, "cz": [["昨天整个下午", 10], ["小猴子们", 2], ["吵闹地", 4]]}
+  ]
+ },
+ {
+  "word": "noisy",
+  "zh": "吵闹的",
+  "syllables": ["nois", "y"],
+  "tones": [2, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The market is very noisy.", "zh": "市场非常吵闹。", "g": 1, "cz": [["市场", 0], ["吵闹", 4]]},
+   {"t": "Our noisy parrot talks all day long.", "zh": "我们吵闹的鹦鹉整天说话。", "g": 2, "cz": [["吵闹的", 1], ["鹦鹉", 2], ["整天", 4]]},
+   {"t": "The noisy children ran out of the classroom as soon as the bell rang.", "zh": "铃声一响，吵闹的孩子们就跑出了教室。", "g": 3, "cz": [["铃声一响", 12], ["吵闹的孩子们", 1], ["跑出了教室", 7]]}
+  ]
+ },
+ {
+  "word": "northeast",
+  "zh": "东北",
+  "syllables": ["north", "east"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The wind blows from the northeast.", "zh": "风从东北吹来。", "g": 1, "cz": [["风", 0], ["东北", 5]]},
+   {"t": "Their farm lies in the northeast of the country.", "zh": "他们的农场在这个国家的东北。", "g": 2, "cz": [["农场", 1], ["国家的东北", 5]]},
+   {"t": "The birds fly to the warm northeast every winter to stay away from snow.", "zh": "每年冬天鸟儿都飞往温暖的东北，远离大雪。", "g": 3, "cz": [["每年冬天", 7], ["鸟儿", 1], ["温暖的东北", 6], ["大雪", 13]]}
+  ]
+ },
+ {
+  "word": "northwards",
+  "zh": "向北",
+  "syllables": ["north", "wards"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "The birds fly northwards in autumn.", "zh": "秋天鸟儿向北飞。", "g": 1, "cz": [["秋天", 5], ["鸟儿", 1], ["向北", 3]]},
+   {"t": "The lost sheep walks slowly northwards along the road.", "zh": "走丢的羊沿着大路慢慢向北走。", "g": 2, "cz": [["走丢的羊", 2], ["大路", 8], ["慢慢", 4], ["向北", 5]]},
+   {"t": "The old fisherman sails his small boat northwards every spring to find the fish.", "zh": "每年春天老渔夫驾着小船向北航行去找鱼群。", "g": 3, "cz": [["每年春天", 9], ["老渔夫", 2], ["小船", 6], ["向北", 7], ["鱼群", 13]]}
+  ]
+ },
+ {
+  "word": "northwest",
+  "zh": "西北",
+  "syllables": ["north", "west"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The wind comes from the northwest.", "zh": "风从西北吹来。", "g": 1, "cz": [["风", 0], ["西北", 5]]},
+   {"t": "The sun sets behind the hills in the northwest.", "zh": "太阳落在西北边的山后。", "g": 2, "cz": [["太阳", 1], ["西北边", 8], ["山", 5]]},
+   {"t": "Their village lies in the dry northwest, so the people save water every day.", "zh": "他们的村庄在干旱的西北，所以那里的人每天节约用水。", "g": 3, "cz": [["村庄", 1], ["干旱的西北", 6], ["节约用水", 10]]}
+  ]
+ },
+ {
+  "word": "novelist",
+  "zh": "小说家",
+  "syllables": ["nov", "el", "ist"],
+  "tones": [1, 4, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The famous novelist writes stories.", "zh": "这位著名的小说家写故事。", "g": 1, "cz": [["小说家", 2], ["故事", 4]]},
+   {"t": "The young novelist finished her first book last year.", "zh": "这位年轻小说家去年完成了她的第一本书。", "g": 2, "cz": [["小说家", 2], ["去年", 7], ["第一本书", 6]]},
+   {"t": "The old novelist told the students that a good story comes from everyday life.", "zh": "这位老小说家告诉学生们，好故事来自日常生活。", "g": 3, "cz": [["小说家", 2], ["学生们", 5], ["好故事", 9], ["日常生活", 12]]}
+  ]
+ },
+ {
+  "word": "nowadays",
+  "zh": "如今",
+  "syllables": ["now", "a", "days"],
+  "tones": [2, 4, 1],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "Kids learn coding nowadays.", "zh": "如今孩子们学习编程。", "g": 1, "cz": [["如今", 0], ["孩子们", 1], ["编程", 3]]},
+   {"t": "Nowadays many people read news on their phones.", "zh": "如今很多人在手机上看新闻。", "g": 2, "cz": [["如今", 0], ["手机", 6], ["新闻", 4]]},
+   {"t": "Nowadays children can watch cartoons and talk to friends on small screens anywhere.", "zh": "如今孩子们可以在任何地方用小屏幕看动画片和朋友聊天。", "g": 3, "cz": [["如今", 0], ["任何地方", 12], ["动画片", 4], ["朋友", 8]]}
+  ]
+ },
+ {
+  "word": "nowhere",
+  "zh": "无处",
+  "syllables": ["no", "where"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "My keys are nowhere!", "zh": "我的钥匙哪儿都找不到！", "g": 1, "cz": [["我的钥匙", 0], ["哪儿都找不到", 3]]},
+   {"t": "He looked for his ball, but it was nowhere.", "zh": "他找他的球，可是哪儿都找不到。", "g": 2, "cz": [["他", 0], ["球", 4], ["哪儿都找不到", 8]]},
+   {"t": "We walked around the whole park, but the missing puppy was nowhere.", "zh": "我们走遍了整个公园，可那只走丢的小狗哪儿都没有。", "g": 3, "cz": [["我们", 0], ["整个公园", 5], ["走丢的小狗", 9], ["哪儿都没有", 11]]}
+  ]
+ },
+ {
+  "word": "nuclear",
+  "zh": "核的；核能的",
+  "syllables": ["nu", "cle", "ar"],
+  "tones": [2, 1, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "The old nuclear station closed.", "zh": "这座旧核电站关闭了。", "g": 1, "cz": [["旧核电站", 2], ["关闭", 4]]},
+   {"t": "Some countries use nuclear power to make electricity.", "zh": "一些国家用核能发电。", "g": 2, "cz": [["一些国家", 1], ["核能", 3], ["发电", 6]]},
+   {"t": "The scientists studied nuclear energy for many years before the first power plant opened.", "zh": "在第一座电站建成前，科学家们研究了很多年核能。", "g": 3, "cz": [["第一座电站", 12], ["科学家们", 1], ["研究", 2], ["核能", 3]]}
+  ]
+ },
+ {
+  "word": "numb",
+  "zh": "麻木的",
+  "syllables": ["numb"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "My cold hands feel numb.", "zh": "我冰冷的手感觉麻木。", "g": 1, "cz": [["冰冷的手", 2], ["麻木", 4]]},
+   {"t": "His toes were numb after walking in the snow.", "zh": "在雪里走了以后，他的脚趾麻木了。", "g": 2, "cz": [["雪", 7], ["脚趾", 1], ["麻木", 3]]},
+   {"t": "She sat with one leg under her and it felt numb.", "zh": "她压着一条腿坐着，那条腿麻木了。", "g": 3, "cz": [["压着一条腿", 4], ["麻木", 10]]}
+  ]
+ },
+ {
+  "word": "nursery",
+  "zh": "托儿所；苗圃",
+  "syllables": ["nur", "se", "ry"],
+  "tones": [1, 4, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My sister goes to nursery.", "zh": "我妹妹上托儿所。", "g": 1, "cz": [["妹妹", 1], ["托儿所", 4]]},
+   {"t": "The kind teachers sing songs at the nursery.", "zh": "友善的老师们在托儿所唱歌。", "g": 2, "cz": [["老师们", 2], ["托儿所", 7], ["唱歌", 3]]},
+   {"t": "Grandma grows young flowers and trees at the plant nursery near her small house.", "zh": "奶奶在她小房子附近的苗圃种花苗和树苗。", "g": 3, "cz": [["奶奶", 0], ["小房子", 12], ["苗圃", 9], ["种", 1]]}
+  ]
+ }
+]

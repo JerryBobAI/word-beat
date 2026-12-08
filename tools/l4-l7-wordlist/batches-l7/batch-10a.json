@@ -1,0 +1,1999 @@
+[
+ {
+  "word": "eradicate",
+  "zh": "根除；消灭",
+  "syllables": [
+   "er",
+   "a",
+   "di",
+   "cate"
+  ],
+  "tones": [
+   3,
+   1,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Farmers eradicate the weeds.",
+    "zh": "农民根除了杂草。",
+    "g": 1,
+    "cz": [
+     [
+      "农民",
+      0
+     ],
+     [
+      "根除",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Scientists hope to eradicate malaria worldwide soon.",
+    "zh": "科学家们希望很快在全世界根除疟疾。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "根除",
+      3
+     ],
+     [
+      "疟疾",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Doctors worked for many years to eradicate smallpox, and they finally succeeded in 1980.",
+    "zh": "医生们努力了很多年去根除天花，并在1980年终于成功了。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "根除",
+      6
+     ],
+     [
+      "天花",
+      7
+     ],
+     [
+      "成功",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "erosion",
+  "zh": "侵蚀；腐蚀",
+  "syllables": [
+   "e",
+   "ro",
+   "sion"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Water causes erosion on hills.",
+    "zh": "水会造成山坡的侵蚀。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "造成",
+      1
+     ],
+     [
+      "侵蚀",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Tree roots help stop soil erosion on mountains.",
+    "zh": "树根帮助阻止山上的水土侵蚀。",
+    "g": 2,
+    "cz": [
+     [
+      "树根",
+      0
+     ],
+     [
+      "阻止",
+      3
+     ],
+     [
+      "山上",
+      7
+     ],
+     [
+      "侵蚀",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Wind and rain caused serious erosion along the beach, so workers planted new grass.",
+    "zh": "风和雨造成了海边严重的侵蚀，所以工人们种了新草。",
+    "g": 3,
+    "cz": [
+     [
+      "风和雨",
+      0
+     ],
+     [
+      "海边",
+      8
+     ],
+     [
+      "侵蚀",
+      5
+     ],
+     [
+      "工人",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "errand",
+  "zh": "差事；跑腿",
+  "syllables": [
+   "er",
+   "rand"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Mom sent me on an errand.",
+    "zh": "妈妈派我去跑腿。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "跑腿",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "I rode my bike to finish the errand quickly.",
+    "zh": "我骑自行车快点完成了差事。",
+    "g": 2,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "自行车",
+      3
+     ],
+     [
+      "差事",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandma asked me to run an errand to the post office before five.",
+    "zh": "奶奶让我在五点前去邮局跑一趟腿。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "邮局",
+      10
+     ],
+     [
+      "跑",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "erroneous",
+  "zh": "错误的",
+  "syllables": [
+   "er",
+   "ro",
+   "ne",
+   "ous"
+  ],
+  "tones": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That answer is completely erroneous.",
+    "zh": "那个答案完全错误。",
+    "g": 1,
+    "cz": [
+     [
+      "答案",
+      1
+     ],
+     [
+      "错误",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The report contained erroneous facts about the red panda.",
+    "zh": "这份报告里包含关于小熊猫的错误事实。",
+    "g": 2,
+    "cz": [
+     [
+      "报告",
+      1
+     ],
+     [
+      "小熊猫",
+      8
+     ],
+     [
+      "错误",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old map showed an erroneous path, so the hikers got lost for hours.",
+    "zh": "这张旧地图标了一条错误的路径，所以远足者迷路了好几个小时。",
+    "g": 3,
+    "cz": [
+     [
+      "旧地图",
+      2
+     ],
+     [
+      "错误",
+      5
+     ],
+     [
+      "路径",
+      6
+     ],
+     [
+      "远足者",
+      9
+     ],
+     [
+      "迷路",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "eruption",
+  "zh": "喷发；爆发",
+  "syllables": [
+   "e",
+   "rup",
+   "tion"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The volcano eruption scared everyone.",
+    "zh": "火山喷发吓到了每个人。",
+    "g": 1,
+    "cz": [
+     [
+      "火山",
+      1
+     ],
+     [
+      "喷发",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We watched the volcanic eruption from a safe place.",
+    "zh": "我们从安全的地方观看了火山喷发。",
+    "g": 2,
+    "cz": [
+     [
+      "安全",
+      7
+     ],
+     [
+      "火山喷发",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Scientists study each eruption carefully so they can warn people before it starts.",
+    "zh": "科学家仔细研究每次喷发，以便能在它开始前警告人们。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "喷发",
+      3
+     ],
+     [
+      "警告",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "escort",
+  "zh": "护送；护卫",
+  "syllables": [
+   "es",
+   "cort"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The guard will escort you.",
+    "zh": "警卫会护送你。",
+    "g": 1,
+    "cz": [
+     [
+      "警卫",
+      1
+     ],
+     [
+      "护送",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A kind teacher escorted the lost child to class.",
+    "zh": "一位好心的老师把迷路的孩子护送到了教室。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      2
+     ],
+     [
+      "迷路的",
+      5
+     ],
+     [
+      "护送",
+      3
+     ],
+     [
+      "教室",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "When the queen left the palace, bright cars escorted her through the busy streets.",
+    "zh": "当女王离开宫殿时，闪亮的汽车在繁华的街道上护送她。",
+    "g": 3,
+    "cz": [
+     [
+      "女王",
+      2
+     ],
+     [
+      "宫殿",
+      5
+     ],
+     [
+      "街道",
+      13
+     ],
+     [
+      "护送",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "essence",
+  "zh": "本质；精髓",
+  "syllables": [
+   "es",
+   "sence"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Kindness is the essence of friendship.",
+    "zh": "善良是友谊的本质。",
+    "g": 1,
+    "cz": [
+     [
+      "善良",
+      0
+     ],
+     [
+      "友谊",
+      5
+     ],
+     [
+      "本质",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The essence of good cooking is fresh food.",
+    "zh": "美味烹饪的本质是新鲜食材。",
+    "g": 2,
+    "cz": [
+     [
+      "烹饪",
+      4
+     ],
+     [
+      "本质",
+      1
+     ],
+     [
+      "新鲜",
+      6
+     ],
+     [
+      "食材",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Inside the quiet forest, slow time is the essence of its magic.",
+    "zh": "在安静的森林里，缓慢的时间正是它魔法的本质。",
+    "g": 3,
+    "cz": [
+     [
+      "安静的",
+      2
+     ],
+     [
+      "森林",
+      3
+     ],
+     [
+      "时间",
+      5
+     ],
+     [
+      "魔法",
+      11
+     ],
+     [
+      "本质",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "esthetic",
+  "zh": "美观的；审美的",
+  "syllables": [
+   "es",
+   "thet",
+   "ic"
+  ],
+  "tones": [
+   3,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This vase is purely esthetic.",
+    "zh": "这只花瓶纯粹是为了美观。",
+    "g": 1,
+    "cz": [
+     [
+      "花瓶",
+      1
+     ],
+     [
+      "美观",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Museum designers chose an esthetic style for the hall.",
+    "zh": "博物馆设计师为大厅选了美观的风格。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      0
+     ],
+     [
+      "设计师",
+      1
+     ],
+     [
+      "大厅",
+      8
+     ],
+     [
+      "美观",
+      4
+     ],
+     [
+      "风格",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Good posters need pretty colors, and their esthetic style helps people understand fast.",
+    "zh": "好的海报需要漂亮的颜色，而它的美观风格帮助人们快速理解。",
+    "g": 3,
+    "cz": [
+     [
+      "海报",
+      1
+     ],
+     [
+      "颜色",
+      4
+     ],
+     [
+      "美观",
+      7
+     ],
+     [
+      "风格",
+      8
+     ],
+     [
+      "理解",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "eternal",
+  "zh": "永恒的",
+  "syllables": [
+   "e",
+   "ter",
+   "nal"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The mountains look eternal.",
+    "zh": "群山看起来永恒不变。",
+    "g": 1,
+    "cz": [
+     [
+      "群山",
+      1
+     ],
+     [
+      "永恒",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "In stories, heroes often search for eternal youth.",
+    "zh": "在故事里，英雄们常常寻找永恒的青春。",
+    "g": 2,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "英雄",
+      2
+     ],
+     [
+      "永恒",
+      6
+     ],
+     [
+      "青春",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The stone tower has watched our town for a hundred years, looking almost eternal.",
+    "zh": "这座石塔守望我们的镇子一百年了，看起来几乎永恒不变。",
+    "g": 3,
+    "cz": [
+     [
+      "石塔",
+      2
+     ],
+     [
+      "镇子",
+      6
+     ],
+     [
+      "永恒",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ethical",
+  "zh": "道德的",
+  "syllables": [
+   "eth",
+   "i",
+   "cal"
+  ],
+  "tones": [
+   1,
+   2,
+   3
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Telling the truth is ethical.",
+    "zh": "讲真话是道德的。",
+    "g": 1,
+    "cz": [
+     [
+      "讲真话",
+      0
+     ],
+     [
+      "道德",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "It is ethical to return the wallet you found.",
+    "zh": "归还捡到的钱包是道德的行为。",
+    "g": 2,
+    "cz": [
+     [
+      "归还",
+      4
+     ],
+     [
+      "钱包",
+      6
+     ],
+     [
+      "道德",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Scientists follow strict ethical rules when testing new medicine, so patients stay safe.",
+    "zh": "科学家在试验新药物时遵守严格的道德规则，所以病人保持安全。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "药物",
+      8
+     ],
+     [
+      "道德",
+      3
+     ],
+     [
+      "病人",
+      10
+     ],
+     [
+      "安全",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ethics",
+  "zh": "伦理道德",
+  "syllables": [
+   "eth",
+   "ics"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "His ethics guide his choices.",
+    "zh": "他的伦理观指引他的选择。",
+    "g": 1,
+    "cz": [
+     [
+      "伦理",
+      1
+     ],
+     [
+      "选择",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The company studied business ethics before opening its stores.",
+    "zh": "这家公司在开店前研究了商业伦理。",
+    "g": 2,
+    "cz": [
+     [
+      "公司",
+      1
+     ],
+     [
+      "开店",
+      8
+     ],
+     [
+      "商业伦理",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Doctors learn medical ethics so they can make fair choices for every patient.",
+    "zh": "医生学习医学伦理，以便能为每位病人做出公平的选择。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "伦理",
+      3
+     ],
+     [
+      "病人",
+      12
+     ],
+     [
+      "公平",
+      8
+     ],
+     [
+      "选择",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ethnic",
+  "zh": "民族的",
+  "syllables": [
+   "eth",
+   "nic"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We love ethnic food festivals.",
+    "zh": "我们喜爱民族美食的节日。",
+    "g": 1,
+    "cz": [
+     [
+      "民族",
+      2
+     ],
+     [
+      "美食",
+      3
+     ],
+     [
+      "节日",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The city celebrates many ethnic cultures every spring.",
+    "zh": "这座城市每年春天庆祝多种民族文化。",
+    "g": 2,
+    "cz": [
+     [
+      "城市",
+      1
+     ],
+     [
+      "春天",
+      7
+     ],
+     [
+      "民族文化",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our school hosted a fair where families shared ethnic clothing and dishes from home.",
+    "zh": "我们学校举办了一场集市，各个家庭分享了家乡的民族服装和菜肴。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "集市",
+      4
+     ],
+     [
+      "民族",
+      8
+     ],
+     [
+      "服装",
+      9
+     ],
+     [
+      "菜肴",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "evaluation",
+  "zh": "评估；评价",
+  "syllables": [
+   "e",
+   "val",
+   "u",
+   "a",
+   "tion"
+  ],
+  "tones": [
+   1,
+   2,
+   3,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The teacher gave an evaluation.",
+    "zh": "老师做了一次评估。",
+    "g": 1,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "评估",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Each student received a fair evaluation of their project.",
+    "zh": "每个学生都收到了一份公正的项目评估。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      1
+     ],
+     [
+      "公正",
+      4
+     ],
+     [
+      "项目",
+      8
+     ],
+     [
+      "评估",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Before the science fair, each experiment needs a careful evaluation from a teacher.",
+    "zh": "在科学集市之前，每个实验都需要老师仔细的评估。",
+    "g": 3,
+    "cz": [
+     [
+      "科学",
+      2
+     ],
+     [
+      "实验",
+      5
+     ],
+     [
+      "老师",
+      12
+     ],
+     [
+      "评估",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "evaporation",
+  "zh": "蒸发",
+  "syllables": [
+   "e",
+   "vap",
+   "o",
+   "ra",
+   "tion"
+  ],
+  "tones": [
+   1,
+   2,
+   3,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Evaporation turns water into vapor.",
+    "zh": "蒸发把水变成水蒸气。",
+    "g": 1,
+    "cz": [
+     [
+      "蒸发",
+      0
+     ],
+     [
+      "水",
+      2
+     ],
+     [
+      "水蒸气",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Puddles vanished quickly because of evaporation in the sun.",
+    "zh": "水洼因为蒸发很快就消失了。",
+    "g": 2,
+    "cz": [
+     [
+      "水洼",
+      0
+     ],
+     [
+      "蒸发",
+      5
+     ],
+     [
+      "消失",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "On a windy day, evaporation happens faster, so wet clothes outside dry quickly.",
+    "zh": "在有风的日子，蒸发发生得更快，所以外面的湿衣服干得很快。",
+    "g": 3,
+    "cz": [
+     [
+      "风",
+      2
+     ],
+     [
+      "蒸发",
+      4
+     ],
+     [
+      "湿衣服",
+      9
+     ],
+     [
+      "干",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "evenly",
+  "zh": "均匀地",
+  "syllables": [
+   "even",
+   "ly"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Spread the butter evenly.",
+    "zh": "把黄油均匀地涂开。",
+    "g": 1,
+    "cz": [
+     [
+      "黄油",
+      2
+     ],
+     [
+      "均匀",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The paint dried evenly because she brushed it slowly.",
+    "zh": "因为她刷得慢，油漆干得很均匀。",
+    "g": 2,
+    "cz": [
+     [
+      "刷",
+      6
+     ],
+     [
+      "油漆",
+      1
+     ],
+     [
+      "均匀",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The baker sprinkled sugar evenly over the warm cake so every piece tastes sweet.",
+    "zh": "面包师把糖均匀地撒在温热的蛋糕上，让每块都甜。",
+    "g": 3,
+    "cz": [
+     [
+      "面包师",
+      1
+     ],
+     [
+      "糖",
+      3
+     ],
+     [
+      "均匀",
+      4
+     ],
+     [
+      "蛋糕",
+      8
+     ],
+     [
+      "甜",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "everlasting",
+  "zh": "永久的",
+  "syllables": [
+   "ever",
+   "last",
+   "ing"
+  ],
+  "tones": [
+   2,
+   3,
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "They promised everlasting friendship.",
+    "zh": "她们许诺了永久的友谊。",
+    "g": 1,
+    "cz": [
+     [
+      "永久的",
+      2
+     ],
+     [
+      "友谊",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The ring was a sign of their everlasting love.",
+    "zh": "这枚戒指是他们永久爱情的信物。",
+    "g": 2,
+    "cz": [
+     [
+      "戒指",
+      1
+     ],
+     [
+      "永久",
+      7
+     ],
+     [
+      "爱情",
+      8
+     ],
+     [
+      "信物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the tale, a wizard cast an everlasting spell to keep the castle safe.",
+    "zh": "在故事里，巫师施了一个永久的咒语来保护城堡安全。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "巫师",
+      4
+     ],
+     [
+      "永久",
+      7
+     ],
+     [
+      "咒语",
+      8
+     ],
+     [
+      "城堡",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "evoke",
+  "zh": "唤起",
+  "syllables": [
+   "e",
+   "voke"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Old songs evoke warm memories.",
+    "zh": "老歌能唤起温暖的回忆。",
+    "g": 1,
+    "cz": [
+     [
+      "老歌",
+      1
+     ],
+     [
+      "唤起",
+      2
+     ],
+     [
+      "回忆",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The smell of bread evokes memories of Grandma's kitchen.",
+    "zh": "面包的香味唤起了对奶奶厨房的回忆。",
+    "g": 2,
+    "cz": [
+     [
+      "面包",
+      3
+     ],
+     [
+      "香味",
+      1
+     ],
+     [
+      "唤起",
+      4
+     ],
+     [
+      "厨房",
+      8
+     ],
+     [
+      "回忆",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The painter used soft autumn colors to evoke a feeling of peace in everyone.",
+    "zh": "画家用柔和的秋色唤起每个人心中的平静之感。",
+    "g": 3,
+    "cz": [
+     [
+      "画家",
+      1
+     ],
+     [
+      "秋色",
+      4
+     ],
+     [
+      "唤起",
+      7
+     ],
+     [
+      "平静",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "evolutionary",
+  "zh": "进化的",
+  "syllables": [
+   "ev",
+   "o",
+   "lu",
+   "tion",
+   "ar",
+   "y"
+  ],
+  "tones": [
+   3,
+   1,
+   3,
+   2,
+   4,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is an evolutionary change.",
+    "zh": "这是一种进化的改变。",
+    "g": 1,
+    "cz": [
+     [
+      "进化的",
+      3
+     ],
+     [
+      "改变",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Scientists compare evolutionary history by studying old bones.",
+    "zh": "科学家通过研究古老的骨头比较进化的历史。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "骨头",
+      7
+     ],
+     [
+      "进化",
+      2
+     ],
+     [
+      "历史",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Because of evolutionary pressure, only the fastest rabbits survived and passed on their speed.",
+    "zh": "由于进化的压力，只有跑得最快的兔子活下来并传下了速度。",
+    "g": 3,
+    "cz": [
+     [
+      "进化",
+      2
+     ],
+     [
+      "压力",
+      3
+     ],
+     [
+      "兔子",
+      7
+     ],
+     [
+      "速度",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "excel",
+  "zh": "擅长；出色",
+  "syllables": [
+   "ex",
+   "cel"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "She excels at math.",
+    "zh": "她很擅长数学。",
+    "g": 1,
+    "cz": [
+     [
+      "擅长",
+      1
+     ],
+     [
+      "数学",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My sister excels at swimming and wins every race.",
+    "zh": "我姐姐很擅长游泳，赢了每场比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "擅长",
+      2
+     ],
+     [
+      "游泳",
+      4
+     ],
+     [
+      "比赛",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "With steady practice every morning, the young pianist is excelling at difficult pieces.",
+    "zh": "每天早晨坚持练习，这位年轻的钢琴手在难的曲子上表现出色。",
+    "g": 3,
+    "cz": [
+     [
+      "练习",
+      2
+     ],
+     [
+      "钢琴手",
+      7
+     ],
+     [
+      "曲子",
+      12
+     ],
+     [
+      "出色",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "exceptional",
+  "zh": "非凡的",
+  "syllables": [
+   "ex",
+   "cep",
+   "tion",
+   "al"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That is an exceptional result.",
+    "zh": "那是一个非凡的结果。",
+    "g": 1,
+    "cz": [
+     [
+      "非凡",
+      3
+     ],
+     [
+      "结果",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She showed exceptional courage during the storm last night.",
+    "zh": "昨晚在暴风雨中她表现出非凡的勇气。",
+    "g": 2,
+    "cz": [
+     [
+      "暴风雨",
+      6
+     ],
+     [
+      "非凡",
+      2
+     ],
+     [
+      "勇气",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The museum keeps an exceptional collection of old coins that visitors love to see.",
+    "zh": "博物馆收藏了一批非凡的古钱币，游客们都爱看。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "非凡",
+      4
+     ],
+     [
+      "钱币",
+      8
+     ],
+     [
+      "游客",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "excessively",
+  "zh": "过度地",
+  "syllables": [
+   "ex",
+   "ces",
+   "sive",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   2
+  ],
+  "lv": 7,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Don't talk excessively in class.",
+    "zh": "上课别过度讲话。",
+    "g": 1,
+    "cz": [
+     [
+      "过度",
+      2
+     ],
+     [
+      "讲话",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "He was fined for driving excessively fast near schools.",
+    "zh": "他因在学校附近过度超速开车而被罚款。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      8
+     ],
+     [
+      "过度",
+      5
+     ],
+     [
+      "开车",
+      4
+     ],
+     [
+      "罚款",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Doctors warn that eating excessively sweet snacks every day can harm your teeth.",
+    "zh": "医生警告说，每天吃过甜的零食会伤害你的牙齿。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "警告",
+      1
+     ],
+     [
+      "过甜",
+      4
+     ],
+     [
+      "零食",
+      6
+     ],
+     [
+      "牙齿",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "exclamation",
+  "zh": "感叹",
+  "syllables": [
+   "ex",
+   "cla",
+   "ma",
+   "tion"
+  ],
+  "tones": [
+   4,
+   1,
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Wow is a fun exclamation.",
+    "zh": "哇是一个有趣的感叹词。",
+    "g": 1,
+    "cz": [
+     [
+      "哇",
+      0
+     ],
+     [
+      "感叹",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "An exclamation mark shows strong feeling in writing.",
+    "zh": "感叹号在书面语中表示强烈的感情。",
+    "g": 2,
+    "cz": [
+     [
+      "感叹号",
+      1
+     ],
+     [
+      "书面",
+      7
+     ],
+     [
+      "感情",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "When the team scored, the crowd gave a huge exclamation of joy.",
+    "zh": "当球队进球时，人群发出巨大的欢乐惊叹。",
+    "g": 3,
+    "cz": [
+     [
+      "球队",
+      2
+     ],
+     [
+      "人群",
+      5
+     ],
+     [
+      "欢乐",
+      11
+     ],
+     [
+      "惊叹",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "excrete",
+  "zh": "排泄",
+  "syllables": [
+   "ex",
+   "crete"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Our bodies excrete waste.",
+    "zh": "我们的身体会排泄废物。",
+    "g": 1,
+    "cz": [
+     [
+      "身体",
+      1
+     ],
+     [
+      "排泄",
+      2
+     ],
+     [
+      "废物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Kidneys excrete extra salt and water as urine.",
+    "zh": "肾脏把多余的盐分和水排泄成尿液。",
+    "g": 2,
+    "cz": [
+     [
+      "肾脏",
+      0
+     ],
+     [
+      "盐分",
+      3
+     ],
+     [
+      "排泄",
+      1
+     ],
+     [
+      "尿液",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Plants also excrete some gases through tiny holes in their leaves all day.",
+    "zh": "植物也会通过叶子上细小的气孔整天排出一些气体。",
+    "g": 3,
+    "cz": [
+     [
+      "植物",
+      0
+     ],
+     [
+      "叶子",
+      10
+     ],
+     [
+      "气孔",
+      7
+     ],
+     [
+      "排出",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "execution",
+  "zh": "执行",
+  "syllables": [
+   "ex",
+   "e",
+   "cu",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The plan needs careful execution.",
+    "zh": "这个计划需要仔细执行。",
+    "g": 1,
+    "cz": [
+     [
+      "计划",
+      1
+     ],
+     [
+      "执行",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The crowd cheered the smooth execution of the trick.",
+    "zh": "人群为这个戏法的流畅执行而欢呼。",
+    "g": 2,
+    "cz": [
+     [
+      "人群",
+      1
+     ],
+     [
+      "戏法",
+      8
+     ],
+     [
+      "流畅",
+      4
+     ],
+     [
+      "执行",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A good idea is not enough, because strong execution turns the plan into success.",
+    "zh": "光有好主意还不够，因为强有力的执行能把计划变成成功。",
+    "g": 3,
+    "cz": [
+     [
+      "主意",
+      2
+     ],
+     [
+      "执行",
+      8
+     ],
+     [
+      "计划",
+      11
+     ],
+     [
+      "成功",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "exemplify",
+  "zh": "例证；示范",
+  "syllables": [
+   "ex",
+   "em",
+   "pli",
+   "fy"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "These pictures exemplify teamwork.",
+    "zh": "这些图片例证了团队合作。",
+    "g": 1,
+    "cz": [
+     [
+      "图片",
+      1
+     ],
+     [
+      "例证",
+      2
+     ],
+     [
+      "团队合作",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Her hard work exemplifies the spirit of our school.",
+    "zh": "她的努力例证了我们学校的精神。",
+    "g": 2,
+    "cz": [
+     [
+      "努力",
+      2
+     ],
+     [
+      "例证",
+      3
+     ],
+     [
+      "学校",
+      8
+     ],
+     [
+      "精神",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Tiny earthworms in the garden exemplify how small animals keep the soil healthy.",
+    "zh": "花园里小小的蚯蚓例证了小动物如何保持土壤健康。",
+    "g": 3,
+    "cz": [
+     [
+      "蚯蚓",
+      1
+     ],
+     [
+      "例证",
+      5
+     ],
+     [
+      "动物",
+      8
+     ],
+     [
+      "土壤",
+      11
+     ]
+    ]
+   }
+  ]
+ }
+]

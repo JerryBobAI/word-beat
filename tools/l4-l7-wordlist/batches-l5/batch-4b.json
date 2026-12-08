@@ -1,0 +1,127 @@
+[
+ {"word": "bedclothes", "zh": "床上用品", "syllables": ["bed", "clothes"], "tones": [1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "The bedclothes are soft.", "zh": "床上用品很软。", "g": 1, "cz": [["床上用品", 1], ["很软", 3]]},
+  {"t": "Mom washes the bedclothes every Sunday morning.", "zh": "妈妈每个星期天早上洗床上用品。", "g": 2, "cz": [["妈妈", 0], ["每个星期天早上", 4], ["洗", 1], ["床上用品", 3]]},
+  {"t": "Grandma changed all the bedclothes in the guest room this afternoon.", "zh": "今天下午奶奶把客房里所有的床上用品都换了。", "g": 3, "cz": [["今天下午", 10], ["奶奶", 0], ["客房", 7], ["床上用品", 4], ["换了", 1]]}
+ ]},
+ {"word": "beddings", "zh": "寝具", "syllables": ["bed", "dings"], "tones": [1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "The beddings smell nice.", "zh": "寝具闻起来很香。", "g": 1, "cz": [["寝具", 1], ["闻起来很香", 2]]},
+  {"t": "We put fresh beddings on every bed today.", "zh": "今天我们给每张床铺上新鲜寝具。", "g": 2, "cz": [["今天", 7], ["我们", 0], ["每张床", 6], ["铺上", 1], ["新鲜", 2], ["寝具", 3]]},
+  {"t": "The hotel changes all the beddings and towels for every new guest.", "zh": "酒店为每位新客人更换所有寝具和毛巾。", "g": 3, "cz": [["酒店", 1], ["为每位新客人", 9], ["更换", 2], ["所有", 3], ["寝具", 5], ["和毛巾", 6]]}
+ ]},
+ {"word": "beehive", "zh": "蜂箱", "syllables": ["bee", "hive"], "tones": [1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "Look at that beehive!", "zh": "看那个蜂箱！", "g": 1, "cz": [["看", 0], ["那个蜂箱", 3]]},
+  {"t": "Bees fly in and out of the beehive.", "zh": "蜜蜂飞进飞出蜂箱。", "g": 2, "cz": [["蜜蜂", 0], ["飞进飞出", 1], ["蜂箱", 7]]},
+  {"t": "The farmer wears a big hat when he moves the beehive.", "zh": "农夫搬蜂箱时会戴一顶大帽子。", "g": 3, "cz": [["农夫", 1], ["搬", 8], ["蜂箱", 10], ["时会戴一顶大帽子", 2]]}
+ ]},
+ {"word": "beer", "zh": "啤酒", "syllables": ["beer"], "tones": [2], "lv": 5, "pos": "n", "sents": [
+  {"t": "Dad only drinks one beer.", "zh": "爸爸只喝一杯啤酒。", "g": 1, "cz": [["爸爸", 0], ["只", 1], ["喝", 2], ["一杯", 3], ["啤酒", 4]]},
+  {"t": "This restaurant sells juice, milk, and beer.", "zh": "这家餐厅卖果汁、牛奶和啤酒。", "g": 2, "cz": [["这家餐厅", 1], ["卖", 2], ["果汁", 3], ["牛奶", 4], ["和", 5], ["啤酒", 6]]},
+  {"t": "Uncle Tom made a special cake that tastes a little like beer.", "zh": "汤姆叔叔做了一种尝起来有点像啤酒的特殊蛋糕。", "g": 3, "cz": [["汤姆叔叔", 0], ["做了", 2], ["一种", 3], ["尝起来有点像", 7], ["啤酒", 11], ["特殊蛋糕", 4]]}
+ ]},
+ {"word": "beginning", "zh": "开端", "syllables": ["be", "gin", "ning"], "tones": [5, 1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "Read the beginning first.", "zh": "先读开头部分。", "g": 1, "cz": [["先读", 0], ["开头部分", 2]]},
+  {"t": "The story gets exciting from the beginning.", "zh": "这个故事从一开始就很精彩。", "g": 2, "cz": [["这个故事", 1], ["从", 4], ["一开始", 6], ["就很精彩", 3]]},
+  {"t": "Our team scored two goals in the beginning of the football match.", "zh": "我们队在足球赛一开始就进了两个球。", "g": 3, "cz": [["我们队", 1], ["在足球赛", 10], ["一开始", 7], ["就进了", 2], ["两个球", 3]]}
+ ]},
+ {"word": "behalf", "zh": "代表", "syllables": ["be", "half"], "tones": [5, 1], "lv": 5, "pos": "n", "sents": [
+  {"t": "He spoke on her behalf.", "zh": "他代表她发言。", "g": 1, "cz": [["他", 0], ["代表", 4], ["她", 3], ["发言", 1]]},
+  {"t": "My teacher accepted the prize on my behalf.", "zh": "我的老师代表我领了奖。", "g": 2, "cz": [["我的老师", 1], ["代表我", 7], ["领了奖", 2]]},
+  {"t": "Our monitor gave a thank-you speech on behalf of the whole class today.", "zh": "今天我们班长代表全班做了一场感谢致辞。", "g": 3, "cz": [["今天", 12], ["我们班长", 1], ["代表", 7], ["全班", 11], ["做了一场", 2], ["感谢致辞", 5]]}
+ ]},
+ {"word": "behave", "zh": "表现", "syllables": ["be", "have"], "tones": [5, 1], "lv": 5, "pos": "v", "sents": [
+  {"t": "Please behave well today.", "zh": "今天请好好表现。", "g": 1, "cz": [["今天", 3], ["请", 0], ["好好表现", 1]]},
+  {"t": "The puppy behaves very well at home.", "zh": "这只小狗在家里表现很好。", "g": 2, "cz": [["这只小狗", 1], ["在家里", 5], ["表现", 2], ["很好", 4]]},
+  {"t": "The new student behaved badly on the first day but improved quickly.", "zh": "那个新同学第一天表现很差，但是很快进步了。", "g": 3, "cz": [["那个新同学", 2], ["第一天", 8], ["表现", 3], ["很差", 4], ["但是", 9], ["很快进步了", 10]]}
+ ]},
+ {"word": "being", "zh": "生物", "syllables": ["be", "ing"], "tones": [1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "Every being needs water.", "zh": "每个生物都需要水。", "g": 1, "cz": [["每个", 0], ["生物", 1], ["都需要", 2]]},
+  {"t": "A whale is the largest being in the sea.", "zh": "鲸鱼是海里最大的生物。", "g": 2, "cz": [["鲸鱼", 1], ["是", 2], ["海里", 7], ["最大的", 4], ["生物", 5]]},
+  {"t": "Scientists study every living being, from tiny ants to huge elephants.", "zh": "科学家研究每一种生物，从微小的蚂蚁到巨大的大象。", "g": 3, "cz": [["科学家", 0], ["研究", 1], ["每一种", 2], ["生物", 4], ["从微小的", 6], ["蚂蚁", 7], ["到", 8], ["巨大的", 9], ["大象", 10]]}
+ ]},
+ {"word": "belgium", "zh": "比利时", "syllables": ["bel", "gium"], "tones": [1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "Belgium is in Europe.", "zh": "比利时在欧洲。", "g": 1, "cz": [["比利时", 0], ["在欧洲", 3]]},
+  {"t": "My pen friend lives in Belgium with her family.", "zh": "我的笔友和家人住在比利时。", "g": 2, "cz": [["我的笔友", 2], ["和家人", 8], ["住在", 3], ["比利时", 5]]},
+  {"t": "Belgium is famous for chocolate, football, and its beautiful old cities.", "zh": "比利时以巧克力、足球和美丽的古老城市而闻名。", "g": 3, "cz": [["比利时", 0], ["以", 3], ["巧克力", 4], ["足球", 5], ["和", 6], ["美丽的", 8], ["古老城市", 9], ["而闻名", 2]]}
+ ]},
+ {"word": "belief", "zh": "信念", "syllables": ["be", "lief"], "tones": [5, 1], "lv": 5, "pos": "n", "sents": [
+  {"t": "Never lose your belief.", "zh": "永远不要失去信念。", "g": 1, "cz": [["永远", 0], ["不要失去", 1], ["信念", 3]]},
+  {"t": "Her belief in herself helped her win.", "zh": "她对自己的信念帮助她获胜。", "g": 2, "cz": [["她", 0], ["对自己", 3], ["的信念", 1], ["帮助", 4], ["她", 5], ["获胜", 6]]},
+  {"t": "My grandpa never gave up because his belief in hard work was strong.", "zh": "爷爷从不放弃，因为他对努力工作的信念很坚定。", "g": 3, "cz": [["爷爷", 1], ["从不放弃", 3], ["因为", 5], ["他对", 6], ["努力工作", 9], ["的信念", 7], ["很坚定", 11]]}
+ ]},
+ {"word": "belly", "zh": "肚子", "syllables": ["bel", "ly"], "tones": [1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "My belly is full.", "zh": "我的肚子饱了。", "g": 1, "cz": [["我的", 0], ["肚子", 1], ["饱了", 3]]},
+  {"t": "The penguin waddled with its big white belly.", "zh": "企鹅挺着雪白的大肚子摇摇摆摆地走。", "g": 2, "cz": [["企鹅", 1], ["挺着", 2], ["雪白的", 5], ["大肚子", 7], ["摇摇摆摆地走", 2]]},
+  {"t": "The little penguin waddled across the ice with its big white belly.", "zh": "小企鹅挺着雪白的大肚子摇摇摆摆地走过冰面。", "g": 3, "cz": [["小企鹅", 2], ["挺着", 3], ["雪白的", 10], ["大肚子", 11], ["摇摇摆摆地走过", 3], ["冰面", 6]]}
+ ]},
+ {"word": "bench", "zh": "长凳", "syllables": ["bench"], "tones": [3], "lv": 5, "pos": "n", "sents": [
+  {"t": "Sit on this bench.", "zh": "坐在这条长凳上。", "g": 1, "cz": [["坐在", 0], ["这条", 2], ["长凳上", 3]]},
+  {"t": "Two old men are playing chess on the bench.", "zh": "两位老人正在长凳上下棋。", "g": 2, "cz": [["两位", 0], ["老人", 2], ["正在长凳上", 8], ["下棋", 5]]},
+  {"t": "We sat on a wooden bench near the lake and watched the ducks swim.", "zh": "我们坐在湖边的一条木长凳上看鸭子游泳。", "g": 3, "cz": [["我们", 0], ["坐在", 2], ["湖边的", 8], ["一条木", 4], ["长凳", 5], ["看", 10], ["鸭子", 12], ["游泳", 13]]}
+ ]},
+ {"word": "beneath", "zh": "在下面", "syllables": ["be", "neath"], "tones": [5, 1], "lv": 5, "pos": "prep", "sents": [
+  {"t": "The cat slept beneath the bed.", "zh": "猫睡在床底下。", "g": 1, "cz": [["猫", 1], ["睡在", 2], ["床底下", 3]]},
+  {"t": "We hid the letters beneath a pile of books.", "zh": "我们把信藏在一堆书下面。", "g": 2, "cz": [["我们", 0], ["把信", 3], ["藏在", 1], ["一堆书下面", 4]]},
+  {"t": "The workers found an old box beneath the floor of the house.", "zh": "工人们在房子的地板下面发现了一个旧盒子。", "g": 3, "cz": [["工人们", 1], ["在房子的地板下面", 6], ["发现了", 2], ["一个旧盒子", 5]]}
+ ]},
+ {"word": "beneficial", "zh": "有益的", "syllables": ["ben", "e", "fi", "cial"], "tones": [5, 3, 1, 5], "lv": 5, "pos": "adj", "sents": [
+  {"t": "Morning exercise is beneficial.", "zh": "晨间锻炼是有益的。", "g": 1, "cz": [["晨间", 0], ["锻炼", 1], ["是有益的", 3]]},
+  {"t": "Eating vegetables is beneficial to your health.", "zh": "吃蔬菜对你的健康有益。", "g": 2, "cz": [["吃蔬菜", 1], ["对", 4], ["你的", 5], ["健康", 6], ["有益", 3]]},
+  {"t": "Doctors say that reading before bed is beneficial for children and helps them sleep.", "zh": "医生说睡前阅读对儿童有益，还能帮助他们入睡。", "g": 3, "cz": [["医生", 0], ["说", 1], ["睡前阅读", 4], ["对", 8], ["儿童", 9], ["有益", 7], ["还能帮助他们入睡", 11]]}
+ ]},
+ {"word": "bent", "zh": "弯曲的", "syllables": ["bent"], "tones": [4], "lv": 5, "pos": "adj", "sents": [
+  {"t": "The spoon is bent.", "zh": "勺子弯了。", "g": 1, "cz": [["勺子", 1], ["弯了", 3]]},
+  {"t": "He picked up the bent nail from the ground.", "zh": "他从地上捡起一枚弯钉子。", "g": 2, "cz": [["他", 0], ["从地上", 8], ["捡起", 1], ["一枚", 3], ["弯", 4], ["钉子", 5]]},
+  {"t": "The old wheel was so bent that the bike could not move at all.", "zh": "旧轮子弯得太厉害，自行车根本动不了。", "g": 3, "cz": [["旧轮子", 1], ["弯得", 5], ["太厉害", 3], ["自行车", 8], ["根本动不了", 9]]}
+ ]},
+ {"word": "betray", "zh": "背叛", "syllables": ["be", "tray"], "tones": [5, 1], "lv": 5, "pos": "v", "sents": [
+  {"t": "Friends never betray friends.", "zh": "朋友绝不背叛朋友。", "g": 1, "cz": [["朋友", 0], ["绝不", 1], ["背叛", 2]]},
+  {"t": "A good friend will never betray your trust.", "zh": "好朋友绝不会背叛你的信任。", "g": 2, "cz": [["好朋友", 2], ["绝不会", 3], ["背叛", 5], ["你的信任", 6]]},
+  {"t": "The guard sold the secret for money and betrayed his own country.", "zh": "卫兵为了钱卖掉秘密，背叛了自己的国家。", "g": 3, "cz": [["卫兵", 1], ["为了钱", 6], ["卖掉", 2], ["秘密", 4], ["背叛了", 8], ["自己的", 10], ["国家", 11]]}
+ ]},
+ {"word": "better", "zh": "更好的", "syllables": ["bet", "ter"], "tones": [1, 5], "lv": 5, "pos": "adj", "sents": [
+  {"t": "I feel much better.", "zh": "我感觉好多了。", "g": 1, "cz": [["我", 0], ["感觉", 1], ["好多了", 3]]},
+  {"t": "Fresh air makes you feel better quickly.", "zh": "新鲜空气能让你很快感觉好些。", "g": 2, "cz": [["新鲜空气", 1], ["能让你", 3], ["很快", 6], ["感觉", 4], ["好些", 5]]},
+  {"t": "Practice every day and your English will become better and better.", "zh": "每天练习，你的英语就会变得越来越好。", "g": 3, "cz": [["每天", 1], ["练习", 0], ["你的", 4], ["英语", 5], ["就会变得", 7], ["越来越好", 8]]}
+ ]},
+ {"word": "bid", "zh": "出价", "syllables": ["bid"], "tones": [1], "lv": 5, "pos": "v", "sents": [
+  {"t": "Bid five dollars now.", "zh": "现在出价五美元。", "g": 1, "cz": [["现在", 3], ["出价", 0], ["五美元", 2]]},
+  {"t": "She made the highest bid for the old painting.", "zh": "她为那幅旧画出了最高的价。", "g": 2, "cz": [["她", 0], ["为", 5], ["那幅旧画", 7], ["出了最高的价", 4]]},
+  {"t": "Two buyers at the auction kept raising their bids for the special stamp.", "zh": "拍卖会上两个买家不断为这枚特别的邮票抬高出价。", "g": 3, "cz": [["拍卖会上", 4], ["两个买家", 1], ["不断", 5], ["为", 9], ["这枚特别的邮票", 11], ["抬高出价", 8]]}
+ ]},
+ {"word": "bingo", "zh": "宾戈游戏", "syllables": ["bin", "go"], "tones": [1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "Let's play bingo tonight!", "zh": "我们今晚玩宾戈游戏吧！", "g": 1, "cz": [["我们", 0], ["今晚", 3], ["玩", 1], ["宾戈游戏", 2]]},
+  {"t": "Grandma won two games of bingo at the party.", "zh": "奶奶在派对上赢了两局宾戈游戏。", "g": 2, "cz": [["奶奶", 0], ["在派对上", 8], ["赢了", 1], ["两局", 2], ["宾戈游戏", 5]]},
+  {"t": "The whole family played bingo together after dinner and laughed a lot.", "zh": "晚饭后全家一起玩宾戈游戏，笑得很开心。", "g": 3, "cz": [["晚饭后", 7], ["全家", 1], ["一起", 5], ["玩宾戈游戏", 4], ["笑得很开心", 9]]}
+ ]},
+ {"word": "biochemistry", "zh": "生物化学", "syllables": ["bi", "o", "chem", "is", "try"], "tones": [5, 3, 1, 5, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "She studies biochemistry at school.", "zh": "她在学校学习生物化学。", "g": 1, "cz": [["她", 0], ["在学校", 4], ["学习", 1], ["生物化学", 2]]},
+  {"t": "My cousin loves biochemistry because she likes experiments.", "zh": "我的表姐喜欢生物化学，因为她喜欢做实验。", "g": 2, "cz": [["我的表姐", 1], ["喜欢", 2], ["生物化学", 3], ["因为", 4], ["她", 5], ["喜欢做实验", 6]]},
+  {"t": "Biochemistry helps doctors understand how food changes into energy inside our bodies.", "zh": "生物化学帮助医生理解食物如何在我们体内转化为能量。", "g": 3, "cz": [["生物化学", 0], ["帮助", 1], ["医生", 2], ["理解", 3], ["食物", 5], ["如何", 4], ["在我们体内", 10], ["转化为", 6], ["能量", 8]]}
+ ]},
+ {"word": "biography", "zh": "传记", "syllables": ["bi", "og", "ra", "phy"], "tones": [5, 1, 5, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "This biography is interesting.", "zh": "这本传记很有趣。", "g": 1, "cz": [["这本", 0], ["传记", 1], ["很有趣", 3]]},
+  {"t": "Dad read a biography of a famous scientist.", "zh": "爸爸读了一本著名科学家的传记。", "g": 2, "cz": [["爸爸", 0], ["读了", 1], ["一本", 2], ["著名科学家", 7], ["的传记", 3]]},
+  {"t": "Our library bought ten new biographies of great people last month.", "zh": "上个月我们图书馆买了十本伟人的新传记。", "g": 3, "cz": [["上个月", 10], ["我们图书馆", 1], ["买了", 2], ["十本", 3], ["伟人的", 8], ["新传记", 5]]}
+ ]},
+ {"word": "biology", "zh": "生物学", "syllables": ["bi", "ol", "o", "gy"], "tones": [5, 1, 5, 4], "lv": 5, "pos": "n", "sents": [
+  {"t": "We have biology today.", "zh": "今天我们有生物课。", "g": 1, "cz": [["今天", 3], ["我们有", 0], ["生物课", 2]]},
+  {"t": "In biology class we learned about plants.", "zh": "在生物课上我们学习了植物。", "g": 2, "cz": [["在", 0], ["生物课", 1], ["上", 2], ["我们", 3], ["学习了", 4], ["植物", 6]]},
+  {"t": "My sister chose biology because she wants to protect animals in the future.", "zh": "我姐姐选了生物学，因为她将来想保护动物。", "g": 3, "cz": [["我姐姐", 1], ["选了", 2], ["生物学", 3], ["因为", 4], ["她", 5], ["将来", 12], ["想保护", 8], ["动物", 9]]}
+ ]},
+ {"word": "birdcage", "zh": "鸟笼", "syllables": ["bird", "cage"], "tones": [1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "Clean the birdcage daily.", "zh": "每天清洗鸟笼。", "g": 1, "cz": [["每天", 3], ["清洗", 0], ["鸟笼", 2]]},
+  {"t": "The parrot sings loudly inside its birdcage.", "zh": "鹦鹉在鸟笼里大声唱歌。", "g": 2, "cz": [["鹦鹉", 1], ["在鸟笼里", 6], ["大声", 3], ["唱歌", 2]]},
+  {"t": "Grandpa made a wooden birdcage for his two yellow birds last winter.", "zh": "去年冬天爷爷为他的两只黄色的鸟做了一个木鸟笼。", "g": 3, "cz": [["去年冬天", 11], ["爷爷", 0], ["为他的", 6], ["两只", 7], ["黄色的", 8], ["鸟", 9], ["做了一个", 1], ["木", 3], ["鸟笼", 4]]}
+ ]},
+ {"word": "birthplace", "zh": "出生地", "syllables": ["birth", "place"], "tones": [1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "Beijing is my birthplace.", "zh": "北京是我的出生地。", "g": 1, "cz": [["北京", 0], ["是", 1], ["我的", 2], ["出生地", 3]]},
+  {"t": "We visited grandpa's birthplace in the countryside.", "zh": "我们参观了爷爷在农村的出生地。", "g": 2, "cz": [["我们", 0], ["参观了", 1], ["爷爷", 2], ["在农村", 4], ["的出生地", 3]]},
+  {"t": "The Yellow River is called the birthplace of Chinese culture by many people.", "zh": "黄河被许多人称为中华文化的发源地。", "g": 3, "cz": [["黄河", 1], ["被", 10], ["许多人", 11], ["称为", 4], ["中华文化", 8], ["的发源地", 6]]}
+ ]},
+ {"word": "bishop", "zh": "主教", "syllables": ["bish", "op"], "tones": [1, 5], "lv": 5, "pos": "n", "sents": [
+  {"t": "The bishop wears special clothes.", "zh": "主教穿着特别的衣服。", "g": 1, "cz": [["主教", 1], ["穿着", 2], ["特别的", 3], ["衣服", 4]]},
+  {"t": "The kind bishop gave bread to the poor children.", "zh": "善良的主教把面包分给贫穷的孩子们。", "g": 2, "cz": [["善良的", 1], ["主教", 2], ["把面包", 4], ["分给", 3], ["贫穷的", 7], ["孩子们", 8]]},
+  {"t": "In the old story, the wise bishop helped build a school for the village.", "zh": "在古老的故事里，智慧的主教帮村里建了一所学校。", "g": 3, "cz": [["在", 0], ["古老的", 2], ["故事里", 3], ["智慧的", 5], ["主教", 6], ["帮", 7], ["村里", 13], ["建了", 8], ["一所学校", 10]]}
+ ]}
+]

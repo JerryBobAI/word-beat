@@ -1,0 +1,2253 @@
+[
+ {
+  "word": "peninsula",
+  "zh": "半岛",
+  "syllables": [
+   "pen",
+   "in",
+   "su",
+   "la"
+  ],
+  "tones": [
+   2,
+   2,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The ship sailed around the peninsula.",
+    "zh": "船绕着半岛航行。",
+    "g": 1,
+    "cz": [
+     [
+      "船",
+      1
+     ],
+     [
+      "半岛",
+      5
+     ],
+     [
+      "航行",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We drove to a small town on the peninsula.",
+    "zh": "我们开车去了半岛上的一个小镇。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "开车去了",
+      1
+     ],
+     [
+      "半岛",
+      8
+     ],
+     [
+      "小镇",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old lighthouse stands on a rocky peninsula by the sea.",
+    "zh": "那座古老的灯塔耸立在海边一个多岩石的半岛上。",
+    "g": 3,
+    "cz": [
+     [
+      "灯塔",
+      2
+     ],
+     [
+      "耸立",
+      3
+     ],
+     [
+      "海边",
+      10
+     ],
+     [
+      "多岩石的",
+      6
+     ],
+     [
+      "半岛",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "perceive",
+  "zh": "察觉",
+  "syllables": [
+   "per",
+   "ceive"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Dogs can perceive high sounds.",
+    "zh": "狗能感知到很高的声音。",
+    "g": 1,
+    "cz": [
+     [
+      "狗",
+      0
+     ],
+     [
+      "能",
+      1
+     ],
+     [
+      "感知",
+      2
+     ],
+     [
+      "声音",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We perceive the world through our eyes and ears.",
+    "zh": "我们通过眼睛和耳朵感知世界。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "通过",
+      4
+     ],
+     [
+      "眼睛",
+      6
+     ],
+     [
+      "耳朵",
+      8
+     ],
+     [
+      "感知",
+      1
+     ],
+     [
+      "世界",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Babies can perceive the difference between a happy voice and an angry one.",
+    "zh": "婴儿能够察觉快乐的声音和愤怒的声音之间的差别。",
+    "g": 3,
+    "cz": [
+     [
+      "婴儿",
+      0
+     ],
+     [
+      "能够",
+      1
+     ],
+     [
+      "察觉",
+      2
+     ],
+     [
+      "快乐的声音",
+      7
+     ],
+     [
+      "愤怒的声音",
+      11
+     ],
+     [
+      "差别",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "perfectly",
+  "zh": "完美地",
+  "syllables": [
+   "per",
+   "fect",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The plan worked perfectly.",
+    "zh": "计划执行得很完美。",
+    "g": 1,
+    "cz": [
+     [
+      "计划",
+      1
+     ],
+     [
+      "完美",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She can count to one hundred perfectly.",
+    "zh": "她能完美地从一数到一百。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "能",
+      1
+     ],
+     [
+      "完美地",
+      6
+     ],
+     [
+      "一百",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The magic trick worked perfectly, and everyone in the room clapped loudly.",
+    "zh": "魔术表演得非常完美，房间里的每个人都大声鼓掌。",
+    "g": 3,
+    "cz": [
+     [
+      "魔术",
+      1
+     ],
+     [
+      "完美",
+      4
+     ],
+     [
+      "房间里的每个人",
+      6
+     ],
+     [
+      "大声鼓掌",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "permanently",
+  "zh": "永久地",
+  "syllables": [
+   "per",
+   "ma",
+   "nent",
+   "ly"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The library is now permanently closed.",
+    "zh": "图书馆现已永久关闭。",
+    "g": 1,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "永久",
+      4
+     ],
+     [
+      "关闭",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "His family moved to Beijing permanently last year.",
+    "zh": "他一家人去年永久搬到了北京。",
+    "g": 2,
+    "cz": [
+     [
+      "他一家人",
+      0
+     ],
+     [
+      "去年",
+      6
+     ],
+     [
+      "永久",
+      5
+     ],
+     [
+      "搬到了",
+      2
+     ],
+     [
+      "北京",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The heavy rain washed the sand away, and the little beach changed permanently.",
+    "zh": "大雨冲走了沙子，那个小海滩永久地改变了。",
+    "g": 3,
+    "cz": [
+     [
+      "大雨",
+      2
+     ],
+     [
+      "冲走了",
+      3
+     ],
+     [
+      "沙子",
+      5
+     ],
+     [
+      "那个小海滩",
+      10
+     ],
+     [
+      "永久地",
+      12
+     ],
+     [
+      "改变了",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "persist",
+  "zh": "坚持",
+  "syllables": [
+   "per",
+   "sist"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "If you persist, you will succeed.",
+    "zh": "如果你坚持下去，你就会成功。",
+    "g": 1,
+    "cz": [
+     [
+      "如果",
+      0
+     ],
+     [
+      "你",
+      1
+     ],
+     [
+      "坚持下去",
+      2
+     ],
+     [
+      "成功",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The rain persisted for three days without stopping.",
+    "zh": "雨持续下了三天都没有停。",
+    "g": 2,
+    "cz": [
+     [
+      "雨",
+      1
+     ],
+     [
+      "持续",
+      2
+     ],
+     [
+      "三天",
+      4
+     ],
+     [
+      "没有停",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa says if you persist in reading every day, your English will improve.",
+    "zh": "爷爷说，如果你坚持每天阅读，你的英语就会进步。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "说",
+      1
+     ],
+     [
+      "如果你",
+      3
+     ],
+     [
+      "坚持",
+      4
+     ],
+     [
+      "每天阅读",
+      6
+     ],
+     [
+      "英语",
+      10
+     ],
+     [
+      "进步",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pessimistic",
+  "zh": "悲观的",
+  "syllables": [
+   "pes",
+   "si",
+   "mis",
+   "tic"
+  ],
+  "tones": [
+   4,
+   1,
+   3,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Don't be pessimistic about the test.",
+    "zh": "不要对考试那么悲观。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "考试",
+      5
+     ],
+     [
+      "悲观",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "He felt pessimistic about winning the game.",
+    "zh": "他对赢得比赛感到悲观。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "赢得",
+      4
+     ],
+     [
+      "比赛",
+      6
+     ],
+     [
+      "感到",
+      1
+     ],
+     [
+      "悲观",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Even when the team was losing, the coach never became pessimistic.",
+    "zh": "即使球队输了，教练也从不变得悲观。",
+    "g": 3,
+    "cz": [
+     [
+      "即使",
+      0
+     ],
+     [
+      "球队",
+      3
+     ],
+     [
+      "输了",
+      5
+     ],
+     [
+      "教练",
+      7
+     ],
+     [
+      "从不",
+      8
+     ],
+     [
+      "变得",
+      9
+     ],
+     [
+      "悲观",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "petroleum",
+  "zh": "石油",
+  "syllables": [
+   "pe",
+   "tro",
+   "le",
+   "um"
+  ],
+  "tones": [
+   4,
+   2,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We get gasoline from petroleum.",
+    "zh": "我们从石油里得到汽油。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "石油",
+      4
+     ],
+     [
+      "汽油",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Plastic toys and gasoline are both made from petroleum.",
+    "zh": "塑料玩具和汽油都是用石油做的。",
+    "g": 2,
+    "cz": [
+     [
+      "塑料玩具",
+      0
+     ],
+     [
+      "汽油",
+      3
+     ],
+     [
+      "石油",
+      8
+     ],
+     [
+      "做的",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Many countries buy petroleum under the sea to make fuel for planes.",
+    "zh": "许多国家购买海底石油，为飞机制造燃料。",
+    "g": 3,
+    "cz": [
+     [
+      "许多",
+      0
+     ],
+     [
+      "国家",
+      1
+     ],
+     [
+      "购买",
+      2
+     ],
+     [
+      "海底",
+      6
+     ],
+     [
+      "石油",
+      3
+     ],
+     [
+      "飞机",
+      11
+     ],
+     [
+      "燃料",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "phase",
+  "zh": "阶段",
+  "syllables": [
+   "phase"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My plan has two phases.",
+    "zh": "我的计划有两个阶段。",
+    "g": 1,
+    "cz": [
+     [
+      "我的计划",
+      1
+     ],
+     [
+      "两个",
+      3
+     ],
+     [
+      "阶段",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My little sister is going through a shy phase.",
+    "zh": "我妹妹正经历一段害羞的阶段。",
+    "g": 2,
+    "cz": [
+     [
+      "妹妹",
+      2
+     ],
+     [
+      "经历",
+      4
+     ],
+     [
+      "害羞的",
+      7
+     ],
+     [
+      "阶段",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Building the new school library will happen in three phases, starting next spring.",
+    "zh": "新建学校图书馆将分三个阶段进行，从明年春天开始。",
+    "g": 3,
+    "cz": [
+     [
+      "新建",
+      0
+     ],
+     [
+      "学校图书馆",
+      3
+     ],
+     [
+      "三个阶段",
+      9
+     ],
+     [
+      "进行",
+      6
+     ],
+     [
+      "明年春天",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "philosopher",
+  "zh": "哲学家",
+  "syllables": [
+   "phi",
+   "los",
+   "o",
+   "pher"
+  ],
+  "tones": [
+   1,
+   2,
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Confucius was a famous philosopher.",
+    "zh": "孔子是一位著名的哲学家。",
+    "g": 1,
+    "cz": [
+     [
+      "孔子",
+      0
+     ],
+     [
+      "著名",
+      3
+     ],
+     [
+      "哲学家",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old philosopher loved asking questions about life.",
+    "zh": "这位老哲学家喜欢问关于人生的问题。",
+    "g": 2,
+    "cz": [
+     [
+      "老哲学家",
+      2
+     ],
+     [
+      "喜欢",
+      3
+     ],
+     [
+      "问",
+      4
+     ],
+     [
+      "人生",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Long ago in Greece, a philosopher sat under a tree and thought quietly.",
+    "zh": "很久以前在希腊，一位哲学家安静地坐在树下思考。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      0
+     ],
+     [
+      "希腊",
+      3
+     ],
+     [
+      "哲学家",
+      5
+     ],
+     [
+      "安静地",
+      12
+     ],
+     [
+      "坐在树下",
+      6
+     ],
+     [
+      "思考",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "photographic",
+  "zh": "摄影的",
+  "syllables": [
+   "pho",
+   "to",
+   "graph",
+   "ic"
+  ],
+  "tones": [
+   1,
+   2,
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He has a photographic memory.",
+    "zh": "他有过目不忘的记忆力。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "过目不忘",
+      3
+     ],
+     [
+      "记忆力",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The museum keeps photographic records of old paintings.",
+    "zh": "博物馆保存着古画的摄影记录。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "保存着",
+      2
+     ],
+     [
+      "古画",
+      6
+     ],
+     [
+      "摄影记录",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The scientist took photographic pictures of the moon every night for a whole year.",
+    "zh": "科学家每晚给月亮拍摄影像，坚持了整整一年。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "给月亮",
+      7
+     ],
+     [
+      "拍摄影像",
+      3
+     ],
+     [
+      "整整一年",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pierce",
+  "zh": "刺穿",
+  "syllables": [
+   "pierce"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The nail pierced the tire.",
+    "zh": "钉子刺穿了轮胎。",
+    "g": 1,
+    "cz": [
+     [
+      "钉子",
+      1
+     ],
+     [
+      "刺穿",
+      2
+     ],
+     [
+      "轮胎",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A loud scream pierced the quiet night.",
+    "zh": "一声尖叫划破了宁静的夜晚。",
+    "g": 2,
+    "cz": [
+     [
+      "尖叫",
+      2
+     ],
+     [
+      "划破",
+      3
+     ],
+     [
+      "宁静的",
+      5
+     ],
+     [
+      "夜晚",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The cold wind pierced his thin jacket, so he ran home quickly.",
+    "zh": "寒风穿透了他薄薄的外套，所以他飞快地跑回了家。",
+    "g": 3,
+    "cz": [
+     [
+      "寒风",
+      2
+     ],
+     [
+      "穿透",
+      3
+     ],
+     [
+      "薄薄的",
+      5
+     ],
+     [
+      "外套",
+      6
+     ],
+     [
+      "飞快地",
+      11
+     ],
+     [
+      "跑回了家",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pigeon",
+  "zh": "鸽子",
+  "syllables": [
+   "pi",
+   "geon"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A pigeon ate my bread.",
+    "zh": "一只鸽子吃了我的面包。",
+    "g": 1,
+    "cz": [
+     [
+      "鸽子",
+      1
+     ],
+     [
+      "吃了",
+      2
+     ],
+     [
+      "面包",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa feeds the pigeons every morning in the square.",
+    "zh": "爷爷每天早上在广场喂鸽子。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "每天早上",
+      5
+     ],
+     [
+      "广场",
+      8
+     ],
+     [
+      "喂",
+      1
+     ],
+     [
+      "鸽子",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, people trained pigeons to carry small letters across mountains and rivers.",
+    "zh": "很久以前，人们训练鸽子翻山越岭送信。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      0
+     ],
+     [
+      "人们",
+      2
+     ],
+     [
+      "训练",
+      3
+     ],
+     [
+      "鸽子",
+      4
+     ],
+     [
+      "送信",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pillar",
+  "zh": "柱子",
+  "syllables": [
+   "pil",
+   "lar"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old temple has red pillars.",
+    "zh": "那座古庙有红色的柱子。",
+    "g": 1,
+    "cz": [
+     [
+      "古庙",
+      2
+     ],
+     [
+      "红色",
+      4
+     ],
+     [
+      "柱子",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The cat hid behind a stone pillar.",
+    "zh": "猫躲在一根石柱后面。",
+    "g": 2,
+    "cz": [
+     [
+      "猫",
+      1
+     ],
+     [
+      "躲在",
+      2
+     ],
+     [
+      "石柱",
+      6
+     ],
+     [
+      "后面",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Four tall stone pillars hold up the roof of the ancient Greek temple.",
+    "zh": "四根高大的石柱支撑着古希腊神庙的屋顶。",
+    "g": 3,
+    "cz": [
+     [
+      "四根",
+      0
+     ],
+     [
+      "高大的",
+      1
+     ],
+     [
+      "石柱",
+      3
+     ],
+     [
+      "支撑着",
+      4
+     ],
+     [
+      "古希腊",
+      10
+     ],
+     [
+      "神庙",
+      11
+     ],
+     [
+      "屋顶",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pinch",
+  "zh": "捏",
+  "syllables": [
+   "pinch"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Mom gave my cheek a pinch.",
+    "zh": "妈妈捏了捏我的脸颊。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "捏了捏",
+      5
+     ],
+     [
+      "脸颊",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Add a pinch of salt to the soup.",
+    "zh": "往汤里加一小撮盐。",
+    "g": 2,
+    "cz": [
+     [
+      "往汤里",
+      7
+     ],
+     [
+      "加",
+      0
+     ],
+     [
+      "一小撮",
+      2
+     ],
+     [
+      "盐",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "If you pinch the tip of the balloon tightly, no air will get out.",
+    "zh": "如果你捏紧气球的口，空气就不会跑出来。",
+    "g": 3,
+    "cz": [
+     [
+      "如果",
+      0
+     ],
+     [
+      "你",
+      1
+     ],
+     [
+      "捏紧",
+      2
+     ],
+     [
+      "气球",
+      7
+     ],
+     [
+      "空气",
+      10
+     ],
+     [
+      "跑出来",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pipeline",
+  "zh": "管道",
+  "syllables": [
+   "pipe",
+   "line"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Gas travels through the pipeline.",
+    "zh": "天然气通过管道输送。",
+    "g": 1,
+    "cz": [
+     [
+      "天然气",
+      0
+     ],
+     [
+      "通过",
+      2
+     ],
+     [
+      "管道",
+      4
+     ],
+     [
+      "输送",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Workers are fixing a broken oil pipeline.",
+    "zh": "工人们正在修理一条破损的输油管道。",
+    "g": 2,
+    "cz": [
+     [
+      "工人们",
+      0
+     ],
+     [
+      "修理",
+      2
+     ],
+     [
+      "破损的",
+      4
+     ],
+     [
+      "输油管道",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The new water pipeline will bring clean water to every village in the mountains.",
+    "zh": "新的供水管道将把干净的水送到山里的每个村庄。",
+    "g": 3,
+    "cz": [
+     [
+      "新的",
+      1
+     ],
+     [
+      "供水管道",
+      3
+     ],
+     [
+      "干净的水",
+      7
+     ],
+     [
+      "送到",
+      5
+     ],
+     [
+      "村庄",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pistol",
+  "zh": "手枪",
+  "syllables": [
+   "pis",
+   "tol"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The museum keeps an old pistol.",
+    "zh": "博物馆保存着一把老式手枪。",
+    "g": 1,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "保存着",
+      2
+     ],
+     [
+      "老式",
+      4
+     ],
+     [
+      "手枪",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The soldier carried a pistol during the long march.",
+    "zh": "行军途中士兵带着一把手枪。",
+    "g": 2,
+    "cz": [
+     [
+      "行军途中",
+      8
+     ],
+     [
+      "士兵",
+      1
+     ],
+     [
+      "带着",
+      2
+     ],
+     [
+      "手枪",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In history class we learned that early pistols were heavy and hard to use.",
+    "zh": "在历史课上，我们了解到早期的手枪又重又难用。",
+    "g": 3,
+    "cz": [
+     [
+      "历史课",
+      1
+     ],
+     [
+      "了解到",
+      4
+     ],
+     [
+      "早期",
+      6
+     ],
+     [
+      "手枪",
+      7
+     ],
+     [
+      "又重",
+      9
+     ],
+     [
+      "难用",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pit",
+  "zh": "坑",
+  "syllables": [
+   "pit"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The workers dug a deep pit.",
+    "zh": "工人们挖了一个深坑。",
+    "g": 1,
+    "cz": [
+     [
+      "工人们",
+      1
+     ],
+     [
+      "挖",
+      2
+     ],
+     [
+      "深坑",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Careful! A deep pit is near the tents.",
+    "zh": "小心！帐篷附近有一个深坑。",
+    "g": 2,
+    "cz": [
+     [
+      "小心",
+      0
+     ],
+     [
+      "帐篷",
+      7
+     ],
+     [
+      "附近",
+      5
+     ],
+     [
+      "深坑",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The farmers dug a big pit and planted an apple tree inside it.",
+    "zh": "农民们挖了一个大坑，在里面种了一棵苹果树。",
+    "g": 3,
+    "cz": [
+     [
+      "农民们",
+      1
+     ],
+     [
+      "挖",
+      2
+     ],
+     [
+      "大坑",
+      5
+     ],
+     [
+      "种了",
+      7
+     ],
+     [
+      "苹果树",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pitch",
+  "zh": "音高",
+  "syllables": [
+   "pitch"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The song has a high pitch.",
+    "zh": "这首歌音调很高。",
+    "g": 1,
+    "cz": [
+     [
+      "歌",
+      1
+     ],
+     [
+      "音调",
+      5
+     ],
+     [
+      "很高",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Can you sing this song at a higher pitch?",
+    "zh": "你能用更高的音调唱这首歌吗？",
+    "g": 2,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "更高的",
+      7
+     ],
+     [
+      "音调",
+      8
+     ],
+     [
+      "唱",
+      2
+     ],
+     [
+      "这首歌",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher asked us to listen carefully to the rising pitch of the tune.",
+    "zh": "老师让我们仔细听这段旋律逐渐升高的音调。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "让我们",
+      3
+     ],
+     [
+      "仔细听",
+      5
+     ],
+     [
+      "旋律",
+      13
+     ],
+     [
+      "升高",
+      9
+     ],
+     [
+      "音调",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "plantation",
+  "zh": "种植园",
+  "syllables": [
+   "plan",
+   "ta",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Grandpa works on a tea plantation.",
+    "zh": "爷爷在茶园里工作。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "茶园",
+      5
+     ],
+     [
+      "工作",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "There is a huge banana plantation near the river.",
+    "zh": "河边有一个巨大的香蕉种植园。",
+    "g": 2,
+    "cz": [
+     [
+      "河边",
+      8
+     ],
+     [
+      "巨大的",
+      3
+     ],
+     [
+      "香蕉",
+      4
+     ],
+     [
+      "种植园",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, many people worked on cotton plantations in the south of America.",
+    "zh": "很久以前，许多人在美国南方的棉花种植园里干活。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      0
+     ],
+     [
+      "许多人",
+      3
+     ],
+     [
+      "美国南方",
+      10
+     ],
+     [
+      "棉花",
+      6
+     ],
+     [
+      "种植园",
+      7
+     ],
+     [
+      "干活",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "plaster",
+  "zh": "灰泥",
+  "syllables": [
+   "plas",
+   "ter"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The wall needs more plaster.",
+    "zh": "这面墙需要更多灰泥。",
+    "g": 1,
+    "cz": [
+     [
+      "这面墙",
+      1
+     ],
+     [
+      "需要",
+      2
+     ],
+     [
+      "灰泥",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad used plaster to fix the hole.",
+    "zh": "爸爸用灰泥修补了那个洞。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "灰泥",
+      2
+     ],
+     [
+      "修补",
+      4
+     ],
+     [
+      "洞",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The old walls had cracks, so grandpa covered them with fresh plaster.",
+    "zh": "老墙有了裂缝，所以爷爷用新灰泥把它们盖住。",
+    "g": 3,
+    "cz": [
+     [
+      "老墙",
+      2
+     ],
+     [
+      "裂缝",
+      4
+     ],
+     [
+      "爷爷",
+      6
+     ],
+     [
+      "新灰泥",
+      11
+     ],
+     [
+      "盖住",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "plentiful",
+  "zh": "丰富的",
+  "syllables": [
+   "plen",
+   "ti",
+   "ful"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Food is plentiful here.",
+    "zh": "这里食物充足。",
+    "g": 1,
+    "cz": [
+     [
+      "这里",
+      3
+     ],
+     [
+      "食物",
+      0
+     ],
+     [
+      "充足",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Rain was plentiful this spring, so flowers grew tall.",
+    "zh": "今春雨水充足，花儿长得高。",
+    "g": 2,
+    "cz": [
+     [
+      "今春",
+      4
+     ],
+     [
+      "雨水",
+      0
+     ],
+     [
+      "充足",
+      2
+     ],
+     [
+      "花儿",
+      6
+     ],
+     [
+      "长得高",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Fish are plentiful in the lake, so the fishing village never goes hungry.",
+    "zh": "湖里鱼群充足，所以这个渔村从不挨饿。",
+    "g": 3,
+    "cz": [
+     [
+      "湖里",
+      5
+     ],
+     [
+      "鱼群",
+      0
+     ],
+     [
+      "充足",
+      2
+     ],
+     [
+      "渔村",
+      9
+     ],
+     [
+      "从不",
+      10
+     ],
+     [
+      "挨饿",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "plough",
+  "zh": "犁",
+  "syllables": [
+   "plough"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The farmer uses a plough.",
+    "zh": "农民使用犁耕地。",
+    "g": 1,
+    "cz": [
+     [
+      "农民",
+      1
+     ],
+     [
+      "使用",
+      2
+     ],
+     [
+      "犁",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Horses once pulled heavy ploughs across the fields.",
+    "zh": "从前马拉着沉重的犁在田里干活。",
+    "g": 2,
+    "cz": [
+     [
+      "从前",
+      1
+     ],
+     [
+      "马",
+      0
+     ],
+     [
+      "拉着",
+      2
+     ],
+     [
+      "沉重的",
+      3
+     ],
+     [
+      "犁",
+      4
+     ],
+     [
+      "田里",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Every spring, grandpa ploughs the garden so the soil is soft for seeds.",
+    "zh": "每年春天，爷爷犁园子，让土壤松软好播种。",
+    "g": 3,
+    "cz": [
+     [
+      "每年春天",
+      1
+     ],
+     [
+      "爷爷",
+      2
+     ],
+     [
+      "犁",
+      3
+     ],
+     [
+      "园子",
+      5
+     ],
+     [
+      "土壤",
+      8
+     ],
+     [
+      "松软",
+      10
+     ],
+     [
+      "播种",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pluck",
+  "zh": "采摘；拨",
+  "syllables": [
+   "pluck"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Do not pluck garden flowers.",
+    "zh": "不要采摘花园里的花。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "采摘",
+      2
+     ],
+     [
+      "花",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She plucked the guitar strings softly.",
+    "zh": "她轻轻拨动吉他琴弦。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "轻轻",
+      5
+     ],
+     [
+      "拨动",
+      1
+     ],
+     [
+      "琴弦",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The musician plucked the harp while everyone in the hall listened quietly.",
+    "zh": "音乐家拨着竖琴，大厅里的每个人都安静地听着。",
+    "g": 3,
+    "cz": [
+     [
+      "音乐家",
+      1
+     ],
+     [
+      "拨着",
+      2
+     ],
+     [
+      "竖琴",
+      4
+     ],
+     [
+      "大厅",
+      9
+     ],
+     [
+      "安静地",
+      11
+     ],
+     [
+      "听着",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "plunge",
+  "zh": "跳入",
+  "syllables": [
+   "plunge"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "He plunged into the cool lake.",
+    "zh": "他跳进了清凉的湖里。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "跳进",
+      1
+     ],
+     [
+      "清凉",
+      4
+     ],
+     [
+      "湖里",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The roller coaster plunges down from the highest point.",
+    "zh": "过山车从最高点猛冲而下。",
+    "g": 2,
+    "cz": [
+     [
+      "过山车",
+      1
+     ],
+     [
+      "最高点",
+      7
+     ],
+     [
+      "猛冲而下",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "On hot days, the children plunge into the river and swim until sunset.",
+    "zh": "炎热的日子里，孩子们跳进河里游泳，一直游到日落。",
+    "g": 3,
+    "cz": [
+     [
+      "炎热",
+      1
+     ],
+     [
+      "孩子们",
+      4
+     ],
+     [
+      "跳进",
+      5
+     ],
+     [
+      "河里",
+      8
+     ],
+     [
+      "游泳",
+      10
+     ],
+     [
+      "日落",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "plural",
+  "zh": "复数",
+  "syllables": [
+   "plu",
+   "ral"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Mice is the plural of mouse.",
+    "zh": "Mice 是 mouse 的复数。",
+    "g": 1,
+    "cz": [
+     [
+      "复数",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Most English nouns add an s for the plural.",
+    "zh": "大多数英语名词加 s 构成复数。",
+    "g": 2,
+    "cz": [
+     [
+      "大多数",
+      0
+     ],
+     [
+      "英语名词",
+      2
+     ],
+     [
+      "复数",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Some words like child and man do not follow the usual plural rule.",
+    "zh": "有些词比如 child 和 man 不遵循通常的复数规则。",
+    "g": 3,
+    "cz": [
+     [
+      "有些词",
+      0
+     ],
+     [
+      "不遵循",
+      8
+     ],
+     [
+      "通常的",
+      10
+     ],
+     [
+      "复数",
+      11
+     ],
+     [
+      "规则",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,2161 @@
+[
+ {
+  "word": "tuna",
+  "zh": "金枪鱼",
+  "syllables": [
+   "tu",
+   "na"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The tuna sandwich looks tasty.",
+    "zh": "金枪鱼三明治看起来很好吃。",
+    "g": 1,
+    "cz": [
+     [
+      "金枪鱼",
+      1
+     ],
+     [
+      "三明治",
+      2
+     ],
+     [
+      "好吃",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad caught a big tuna in the sea.",
+    "zh": "爸爸在海里捕到一条大金枪鱼。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "海",
+      7
+     ],
+     [
+      "金枪鱼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Tuna swim thousands of miles across the ocean every year to lay their eggs.",
+    "zh": "金枪鱼每年游过几千英里的海洋去产卵。",
+    "g": 3,
+    "cz": [
+     [
+      "金枪鱼",
+      0
+     ],
+     [
+      "每年",
+      8
+     ],
+     [
+      "海洋",
+      7
+     ],
+     [
+      "产卵",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "turmoil",
+  "zh": "动荡",
+  "syllables": [
+   "tur",
+   "moil"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "War brought turmoil to the country.",
+    "zh": "战争给国家带来动荡。",
+    "g": 1,
+    "cz": [
+     [
+      "战争",
+      0
+     ],
+     [
+      "国家",
+      5
+     ],
+     [
+      "带来",
+      1
+     ],
+     [
+      "动荡",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The stock market saw great turmoil last week.",
+    "zh": "上周股市经历了巨大的动荡。",
+    "g": 2,
+    "cz": [
+     [
+      "上周",
+      6
+     ],
+     [
+      "股市",
+      2
+     ],
+     [
+      "动荡",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "History books describe the turmoil of that period without hiding the hard facts.",
+    "zh": "史书描述那个时期的动荡，并不掩盖艰难的事实。",
+    "g": 3,
+    "cz": [
+     [
+      "史书",
+      0
+     ],
+     [
+      "描述",
+      2
+     ],
+     [
+      "时期",
+      7
+     ],
+     [
+      "动荡",
+      4
+     ],
+     [
+      "事实",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "turnover",
+  "zh": "营业额",
+  "syllables": [
+   "turn",
+   "o",
+   "ver"
+  ],
+  "tones": [
+   1,
+   3,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The shop has a big turnover.",
+    "zh": "这家店的营业额很高。",
+    "g": 1,
+    "cz": [
+     [
+      "店",
+      1
+     ],
+     [
+      "营业额",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The bakery doubled its turnover this year.",
+    "zh": "面包店今年营业额翻了一番。",
+    "g": 2,
+    "cz": [
+     [
+      "面包店",
+      1
+     ],
+     [
+      "今年",
+      5
+     ],
+     [
+      "营业额",
+      4
+     ],
+     [
+      "翻了一番",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The company reported a record turnover of ten million dollars in its yearly report.",
+    "zh": "公司在年报中报告了一千万美元的创纪录营业额。",
+    "g": 3,
+    "cz": [
+     [
+      "公司",
+      1
+     ],
+     [
+      "年报",
+      13
+     ],
+     [
+      "报告",
+      2
+     ],
+     [
+      "美元",
+      9
+     ],
+     [
+      "营业额",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "turtle",
+  "zh": "海龟",
+  "syllables": [
+   "tur",
+   "tle"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "A turtle lays many eggs.",
+    "zh": "海龟会下很多蛋。",
+    "g": 1,
+    "cz": [
+     [
+      "海龟",
+      1
+     ],
+     [
+      "下",
+      2
+     ],
+     [
+      "蛋",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The old turtle returns to the beach every summer.",
+    "zh": "老海龟每年夏天都会回到海滩。",
+    "g": 2,
+    "cz": [
+     [
+      "海龟",
+      2
+     ],
+     [
+      "每年",
+      7
+     ],
+     [
+      "夏天",
+      8
+     ],
+     [
+      "海滩",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The mother turtle crawls onto the beach at night to lay her eggs.",
+    "zh": "海龟妈妈夜里爬上沙滩下蛋。",
+    "g": 3,
+    "cz": [
+     [
+      "海龟",
+      2
+     ],
+     [
+      "妈妈",
+      1
+     ],
+     [
+      "夜里",
+      8
+     ],
+     [
+      "爬上",
+      3
+     ],
+     [
+      "沙滩",
+      6
+     ],
+     [
+      "下蛋",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "twilight",
+  "zh": "黄昏",
+  "syllables": [
+   "twi",
+   "light"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The sky is pink at twilight.",
+    "zh": "黄昏时天空是粉色的。",
+    "g": 1,
+    "cz": [
+     [
+      "黄昏",
+      5
+     ],
+     [
+      "天空",
+      1
+     ],
+     [
+      "粉色",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We took a walk in the beautiful twilight.",
+    "zh": "我们在美丽的黄昏散步。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "黄昏",
+      7
+     ],
+     [
+      "散步",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Fireflies come out at twilight and light up the garden like little stars.",
+    "zh": "黄昏时萤火虫出来，像小星星一样照亮花园。",
+    "g": 3,
+    "cz": [
+     [
+      "黄昏",
+      4
+     ],
+     [
+      "萤火虫",
+      0
+     ],
+     [
+      "小星星",
+      12
+     ],
+     [
+      "花园",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tyranny",
+  "zh": "暴政",
+  "syllables": [
+   "tyr",
+   "an",
+   "ny"
+  ],
+  "tones": [
+   1,
+   4,
+   2
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The people ended the tyranny.",
+    "zh": "人民结束了暴政。",
+    "g": 1,
+    "cz": [
+     [
+      "人民",
+      1
+     ],
+     [
+      "结束",
+      2
+     ],
+     [
+      "暴政",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Long ago the city finally freed itself from tyranny.",
+    "zh": "很久以前，这座城市终于摆脱了暴政。",
+    "g": 2,
+    "cz": [
+     [
+      "很久",
+      0
+     ],
+     [
+      "城市",
+      3
+     ],
+     [
+      "摆脱",
+      5
+     ],
+     [
+      "暴政",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In the museum we learned how people lived under tyranny long ago.",
+    "zh": "在博物馆里，我们了解到很久以前人们在暴政下的生活。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      2
+     ],
+     [
+      "了解",
+      4
+     ],
+     [
+      "暴政",
+      9
+     ],
+     [
+      "生活",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tyrant",
+  "zh": "暴君",
+  "syllables": [
+   "ty",
+   "rant"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "pos": "n",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The tyrant was not popular.",
+    "zh": "那个暴君不得人心。",
+    "g": 1,
+    "cz": [
+     [
+      "暴君",
+      1
+     ],
+     [
+      "不得人心",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The stories tell how the tyrant lost his power.",
+    "zh": "故事讲述了暴君如何失去权力。",
+    "g": 2,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "讲述",
+      2
+     ],
+     [
+      "暴君",
+      5
+     ],
+     [
+      "失去",
+      6
+     ],
+     [
+      "权力",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The history book explains why the people did not accept the tyrant.",
+    "zh": "历史书解释了人们为什么不接受那个暴君。",
+    "g": 3,
+    "cz": [
+     [
+      "历史",
+      1
+     ],
+     [
+      "书",
+      2
+     ],
+     [
+      "解释",
+      3
+     ],
+     [
+      "人们",
+      6
+     ],
+     [
+      "暴君",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ultrasonic",
+  "zh": "超声波的",
+  "syllables": [
+   "ul",
+   "tra",
+   "son",
+   "ic"
+  ],
+  "tones": [
+   1,
+   2,
+   4,
+   2
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Bats use ultrasonic sounds at night.",
+    "zh": "蝙蝠在夜里使用超声波。",
+    "g": 1,
+    "cz": [
+     [
+      "蝙蝠",
+      0
+     ],
+     [
+      "夜里",
+      5
+     ],
+     [
+      "使用",
+      1
+     ],
+     [
+      "超声波",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The dentist cleans teeth with an ultrasonic tool.",
+    "zh": "牙医用超声波工具清洁牙齿。",
+    "g": 2,
+    "cz": [
+     [
+      "牙医",
+      1
+     ],
+     [
+      "超声波",
+      6
+     ],
+     [
+      "清洁",
+      2
+     ],
+     [
+      "牙齿",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Scientists record ultrasonic calls of bats to learn how they find food at night.",
+    "zh": "科学家记录蝙蝠的超声波，研究它们如何在夜里找到食物。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "记录",
+      1
+     ],
+     [
+      "蝙蝠",
+      5
+     ],
+     [
+      "超声波",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ultraviolet",
+  "zh": "紫外线的",
+  "syllables": [
+   "ul",
+   "tra",
+   "vi",
+   "o",
+   "let"
+  ],
+  "tones": [
+   1,
+   2,
+   4,
+   1,
+   3
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Sunscreen blocks ultraviolet rays.",
+    "zh": "防晒霜能阻挡紫外线。",
+    "g": 1,
+    "cz": [
+     [
+      "防晒霜",
+      0
+     ],
+     [
+      "阻挡",
+      1
+     ],
+     [
+      "紫外线",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Ultraviolet light from the sun can hurt our skin.",
+    "zh": "阳光中的紫外线会伤害我们的皮肤。",
+    "g": 2,
+    "cz": [
+     [
+      "阳光",
+      4
+     ],
+     [
+      "紫外线",
+      0
+     ],
+     [
+      "伤害",
+      6
+     ],
+     [
+      "皮肤",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Doctors say strong ultraviolet light in summer can burn our skin easily.",
+    "zh": "医生说夏天强烈的紫外线很容易晒伤我们的皮肤。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "夏天",
+      6
+     ],
+     [
+      "紫外线",
+      3
+     ],
+     [
+      "晒伤",
+      8
+     ],
+     [
+      "皮肤",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "unanimous",
+  "zh": "一致的",
+  "syllables": [
+   "u",
+   "na",
+   "ni",
+   "mous"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   1
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The vote was completely unanimous.",
+    "zh": "投票结果全体一致。",
+    "g": 1,
+    "cz": [
+     [
+      "投票",
+      1
+     ],
+     [
+      "全体",
+      3
+     ],
+     [
+      "一致",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The class made a unanimous decision about the trip.",
+    "zh": "全班对旅行做出了一致的决定。",
+    "g": 2,
+    "cz": [
+     [
+      "全班",
+      1
+     ],
+     [
+      "旅行",
+      8
+     ],
+     [
+      "一致",
+      4
+     ],
+     [
+      "决定",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "After a short talk, the team reached a unanimous agreement on the plan.",
+    "zh": "简短讨论后，团队对计划达成了一致意见。",
+    "g": 3,
+    "cz": [
+     [
+      "简短",
+      2
+     ],
+     [
+      "讨论",
+      3
+     ],
+     [
+      "团队",
+      5
+     ],
+     [
+      "计划",
+      12
+     ],
+     [
+      "一致",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "unavoidable",
+  "zh": "不可避免的",
+  "syllables": [
+   "un",
+   "a",
+   "void",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   1,
+   3
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Some change is unavoidable.",
+    "zh": "有些变化是不可避免的。",
+    "g": 1,
+    "cz": [
+     [
+      "变化",
+      1
+     ],
+     [
+      "不可避免",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Rain made the delay unavoidable for the whole team.",
+    "zh": "下雨让整个团队的延迟不可避免。",
+    "g": 2,
+    "cz": [
+     [
+      "下雨",
+      0
+     ],
+     [
+      "团队",
+      8
+     ],
+     [
+      "延迟",
+      3
+     ],
+     [
+      "不可避免",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "With the bridge closed, taking the longer road became unavoidable for all drivers.",
+    "zh": "由于桥关闭，所有司机都不可避免要走更远的路。",
+    "g": 3,
+    "cz": [
+     [
+      "桥",
+      2
+     ],
+     [
+      "司机",
+      12
+     ],
+     [
+      "不可避免",
+      9
+     ],
+     [
+      "路",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "unconventional",
+  "zh": "非传统的",
+  "syllables": [
+   "un",
+   "con",
+   "ven",
+   "tion",
+   "al"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   2,
+   1
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "His idea was unconventional but great.",
+    "zh": "他的想法不合常规但很棒。",
+    "g": 1,
+    "cz": [
+     [
+      "想法",
+      1
+     ],
+     [
+      "不合常规",
+      3
+     ],
+     [
+      "很棒",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The artist uses an unconventional style that surprises people.",
+    "zh": "这位画家使用令人惊讶的非传统风格。",
+    "g": 2,
+    "cz": [
+     [
+      "画家",
+      1
+     ],
+     [
+      "使用",
+      2
+     ],
+     [
+      "惊讶",
+      7
+     ],
+     [
+      "非传统",
+      4
+     ],
+     [
+      "风格",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The chef became famous for his unconventional way of mixing sweet and salty flavors.",
+    "zh": "这位厨师因混合甜咸味道的非传统做法而闻名。",
+    "g": 3,
+    "cz": [
+     [
+      "厨师",
+      1
+     ],
+     [
+      "味道",
+      13
+     ],
+     [
+      "非传统",
+      6
+     ],
+     [
+      "闻名",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "underestimate",
+  "zh": "低估",
+  "syllables": [
+   "un",
+   "der",
+   "es",
+   "ti",
+   "mate"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4,
+   1
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Do not underestimate yourself.",
+    "zh": "不要低估自己。",
+    "g": 1,
+    "cz": [
+     [
+      "低估",
+      2
+     ],
+     [
+      "自己",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Do not underestimate the power of small daily practice.",
+    "zh": "不要低估每天小练习的力量。",
+    "g": 2,
+    "cz": [
+     [
+      "低估",
+      2
+     ],
+     [
+      "练习",
+      8
+     ],
+     [
+      "力量",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Many people underestimated her, but she worked hard and finished the long race first.",
+    "zh": "许多人低估了她，但她努力训练，第一个跑完了长跑。",
+    "g": 3,
+    "cz": [
+     [
+      "许多人",
+      0
+     ],
+     [
+      "低估",
+      2
+     ],
+     [
+      "训练",
+      6
+     ],
+     [
+      "长跑",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "underlying",
+  "zh": "潜在的",
+  "syllables": [
+   "un",
+   "der",
+   "ly",
+   "ing"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The underlying problem is fear.",
+    "zh": "潜在的问题是恐惧。",
+    "g": 1,
+    "cz": [
+     [
+      "潜在",
+      1
+     ],
+     [
+      "问题",
+      2
+     ],
+     [
+      "恐惧",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Doctors found the underlying cause of his headache.",
+    "zh": "医生找到了他头痛的潜在原因。",
+    "g": 2,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "找到",
+      1
+     ],
+     [
+      "头痛",
+      7
+     ],
+     [
+      "潜在",
+      3
+     ],
+     [
+      "原因",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher helped us find the underlying reason why the answer was wrong.",
+    "zh": "老师帮我们找出答案错误的底层原因。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "找出",
+      4
+     ],
+     [
+      "错误",
+      12
+     ],
+     [
+      "底层",
+      6
+     ],
+     [
+      "原因",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "undermine",
+  "zh": "削弱",
+  "syllables": [
+   "un",
+   "der",
+   "mine"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Lies can undermine trust.",
+    "zh": "谎言会削弱信任。",
+    "g": 1,
+    "cz": [
+     [
+      "谎言",
+      0
+     ],
+     [
+      "削弱",
+      2
+     ],
+     [
+      "信任",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Constant criticism may undermine a child's confidence over time.",
+    "zh": "不断的批评会渐渐削弱孩子的信心。",
+    "g": 2,
+    "cz": [
+     [
+      "批评",
+      1
+     ],
+     [
+      "削弱",
+      3
+     ],
+     [
+      "孩子",
+      5
+     ],
+     [
+      "信心",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The coach warned that spreading rumors would undermine the trust that the team built.",
+    "zh": "教练警告说，散布谣言会削弱球队建立的信任。",
+    "g": 3,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "警告",
+      2
+     ],
+     [
+      "散布",
+      4
+     ],
+     [
+      "谣言",
+      5
+     ],
+     [
+      "削弱",
+      7
+     ],
+     [
+      "球队",
+      12
+     ],
+     [
+      "信任",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "undesirable",
+  "zh": "不受欢迎的",
+  "syllables": [
+   "un",
+   "de",
+   "si",
+   "ra",
+   "ble"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3,
+   1
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Litter is undesirable in parks.",
+    "zh": "垃圾在公园里不受欢迎。",
+    "g": 1,
+    "cz": [
+     [
+      "垃圾",
+      0
+     ],
+     [
+      "公园",
+      4
+     ],
+     [
+      "不受欢迎",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mosquitoes are undesirable guests at our summer picnic.",
+    "zh": "蚊子是夏日野餐上不受欢迎的客人。",
+    "g": 2,
+    "cz": [
+     [
+      "蚊子",
+      0
+     ],
+     [
+      "野餐",
+      7
+     ],
+     [
+      "不受欢迎",
+      2
+     ],
+     [
+      "客人",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher removed undesirable comments from the board to keep the wall friendly.",
+    "zh": "老师把不受欢迎的留言从墙上移走，让墙面保持友好。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "不受欢迎",
+      3
+     ],
+     [
+      "留言",
+      4
+     ],
+     [
+      "墙",
+      11
+     ],
+     [
+      "友好",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "uniformly",
+  "zh": "均匀地",
+  "syllables": [
+   "u",
+   "ni",
+   "form",
+   "ly"
+  ],
+  "tones": [
+   1,
+   2,
+   4,
+   3
+  ],
+  "pos": "adv",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Spread the seeds uniformly.",
+    "zh": "把种子均匀地撒开。",
+    "g": 1,
+    "cz": [
+     [
+      "种子",
+      2
+     ],
+     [
+      "均匀地",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The frosting was spread uniformly over the whole cake.",
+    "zh": "糖霜均匀地涂满了整个蛋糕。",
+    "g": 2,
+    "cz": [
+     [
+      "糖霜",
+      1
+     ],
+     [
+      "均匀地",
+      4
+     ],
+     [
+      "蛋糕",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The paint dried uniformly across the wall, so every corner had the same color.",
+    "zh": "油漆在整个墙上均匀地干透，每个角落颜色都一样。",
+    "g": 3,
+    "cz": [
+     [
+      "油漆",
+      1
+     ],
+     [
+      "墙",
+      6
+     ],
+     [
+      "均匀地",
+      3
+     ],
+     [
+      "角落",
+      9
+     ],
+     [
+      "颜色",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "unify",
+  "zh": "统一",
+  "syllables": [
+   "u",
+   "ni",
+   "fy"
+  ],
+  "tones": [
+   1,
+   2,
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Music can unify people.",
+    "zh": "音乐能把人们联合起来。",
+    "g": 1,
+    "cz": [
+     [
+      "音乐",
+      0
+     ],
+     [
+      "人们",
+      3
+     ],
+     [
+      "联合",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The captain unified the players into one strong team.",
+    "zh": "队长把队员们统一成一支强队。",
+    "g": 2,
+    "cz": [
+     [
+      "队长",
+      1
+     ],
+     [
+      "队员",
+      4
+     ],
+     [
+      "统一",
+      2
+     ],
+     [
+      "强队",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "A shared goal can unify the whole class and make every project easier.",
+    "zh": "共同的目标能把全班统一起来，让每个项目更容易。",
+    "g": 3,
+    "cz": [
+     [
+      "共同的",
+      1
+     ],
+     [
+      "目标",
+      2
+     ],
+     [
+      "全班",
+      7
+     ],
+     [
+      "统一",
+      4
+     ],
+     [
+      "项目",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "universally",
+  "zh": "普遍地",
+  "syllables": [
+   "u",
+   "ni",
+   "ver",
+   "sal",
+   "ly"
+  ],
+  "tones": [
+   1,
+   2,
+   4,
+   3,
+   2
+  ],
+  "pos": "adv",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Kindness is universally loved.",
+    "zh": "善良受到普遍喜爱。",
+    "g": 1,
+    "cz": [
+     [
+      "善良",
+      0
+     ],
+     [
+      "普遍",
+      2
+     ],
+     [
+      "喜爱",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The song became universally popular within a few weeks.",
+    "zh": "这首歌在几周内变得普遍流行。",
+    "g": 2,
+    "cz": [
+     [
+      "歌",
+      1
+     ],
+     [
+      "周",
+      8
+     ],
+     [
+      "普遍",
+      3
+     ],
+     [
+      "流行",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young hero's story spread universally, and children in every city read it.",
+    "zh": "小英雄的故事普遍流传，每个城市的孩子都读过它。",
+    "g": 3,
+    "cz": [
+     [
+      "小英雄",
+      2
+     ],
+     [
+      "故事",
+      3
+     ],
+     [
+      "普遍",
+      5
+     ],
+     [
+      "流传",
+      4
+     ],
+     [
+      "城市",
+      10
+     ],
+     [
+      "孩子",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "unlimited",
+  "zh": "无限的",
+  "syllables": [
+   "un",
+   "lim",
+   "it",
+   "ed"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The ticket gives unlimited rides.",
+    "zh": "这张票能无限次乘坐。",
+    "g": 1,
+    "cz": [
+     [
+      "票",
+      1
+     ],
+     [
+      "无限",
+      3
+     ],
+     [
+      "乘坐",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Members enjoy unlimited access to all the library books.",
+    "zh": "会员可以无限借阅图书馆所有的书。",
+    "g": 2,
+    "cz": [
+     [
+      "会员",
+      0
+     ],
+     [
+      "无限",
+      2
+     ],
+     [
+      "借阅",
+      3
+     ],
+     [
+      "书",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The summer pass offers unlimited entry to the pool, the slides, and the gym.",
+    "zh": "夏季通票提供泳池、滑梯和健身房的无限次入场。",
+    "g": 3,
+    "cz": [
+     [
+      "夏季",
+      1
+     ],
+     [
+      "通票",
+      2
+     ],
+     [
+      "泳池",
+      8
+     ],
+     [
+      "滑梯",
+      10
+     ],
+     [
+      "无限",
+      4
+     ],
+     [
+      "入场",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "unlock",
+  "zh": "解锁",
+  "syllables": [
+   "un",
+   "lock"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "pos": "v",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "You can unlock new levels.",
+    "zh": "你可以解锁新关卡。",
+    "g": 1,
+    "cz": [
+     [
+      "解锁",
+      2
+     ],
+     [
+      "关卡",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Collect three stars to unlock the secret door.",
+    "zh": "收集三颗星来解锁秘密门。",
+    "g": 2,
+    "cz": [
+     [
+      "收集",
+      0
+     ],
+     [
+      "星",
+      2
+     ],
+     [
+      "解锁",
+      4
+     ],
+     [
+      "门",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The player unlocked the final level after solving every puzzle in the magic castle.",
+    "zh": "解开魔法城堡里的每个谜题后，玩家解锁了最终关卡。",
+    "g": 3,
+    "cz": [
+     [
+      "城堡",
+      13
+     ],
+     [
+      "谜题",
+      9
+     ],
+     [
+      "玩家",
+      1
+     ],
+     [
+      "解锁",
+      2
+     ],
+     [
+      "关卡",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "unorthodox",
+  "zh": "非正统的",
+  "syllables": [
+   "un",
+   "or",
+   "tho",
+   "dox"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Grandpa has unorthodox ideas.",
+    "zh": "爷爷的想法非正统。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "非正统",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The chef used an unorthodox method to cook rice.",
+    "zh": "厨师用非正统的方法煮米饭。",
+    "g": 2,
+    "cz": [
+     [
+      "厨师",
+      1
+     ],
+     [
+      "非正统",
+      4
+     ],
+     [
+      "方法",
+      5
+     ],
+     [
+      "米饭",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Everyone laughed at first, but his unorthodox training plan made the team much stronger.",
+    "zh": "起初大家都在笑，但他的非正统训练法让球队强多了。",
+    "g": 3,
+    "cz": [
+     [
+      "笑",
+      1
+     ],
+     [
+      "非正统",
+      6
+     ],
+     [
+      "训练",
+      7
+     ],
+     [
+      "球队",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "unpaid",
+  "zh": "无薪的",
+  "syllables": [
+   "un",
+   "paid"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "The unpaid helpers worked happily.",
+    "zh": "无薪志愿者开心地工作。",
+    "g": 1,
+    "cz": [
+     [
+      "无薪",
+      1
+     ],
+     [
+      "志愿者",
+      2
+     ],
+     [
+      "工作",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She did unpaid work at the animal shelter.",
+    "zh": "她在动物收容所做无薪的志愿工作。",
+    "g": 2,
+    "cz": [
+     [
+      "动物",
+      6
+     ],
+     [
+      "收容所",
+      7
+     ],
+     [
+      "无薪",
+      2
+     ],
+     [
+      "志愿工作",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The unpaid volunteers received warm thanks from the whole town for cleaning the river.",
+    "zh": "无薪志愿者们清理河流，收到了全镇温暖的感谢。",
+    "g": 3,
+    "cz": [
+     [
+      "无薪",
+      1
+     ],
+     [
+      "志愿者",
+      2
+     ],
+     [
+      "河流",
+      13
+     ],
+     [
+      "镇",
+      9
+     ],
+     [
+      "感谢",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "unprecedented",
+  "zh": "前所未有的",
+  "syllables": [
+   "un",
+   "pre",
+   "ceden",
+   "ted"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "Snow in May is unprecedented.",
+    "zh": "五月下雪是前所未有的。",
+    "g": 1,
+    "cz": [
+     [
+      "五月",
+      2
+     ],
+     [
+      "下雪",
+      0
+     ],
+     [
+      "前所未有",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The library received an unprecedented number of books.",
+    "zh": "图书馆收到了数量前所未有的书。",
+    "g": 2,
+    "cz": [
+     [
+      "数量",
+      5
+     ],
+     [
+      "前所未有",
+      4
+     ],
+     [
+      "书",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Scientists called the discovery unprecedented because nothing like it had ever been found before.",
+    "zh": "科学家称这一发现前所未有，因为从未找到过类似的东西。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "称",
+      1
+     ],
+     [
+      "发现",
+      3
+     ],
+     [
+      "前所未有",
+      4
+     ],
+     [
+      "找到",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "unreasonable",
+  "zh": "不合理的",
+  "syllables": [
+   "un",
+   "rea",
+   "son",
+   "a",
+   "ble"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   3,
+   1
+  ],
+  "pos": "adj",
+  "lv": 7,
+  "sents": [
+   {
+    "t": "That price is unreasonable.",
+    "zh": "那个价格高得不合理。",
+    "g": 1,
+    "cz": [
+     [
+      "价格",
+      1
+     ],
+     [
+      "不合理",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Mom said the request was unreasonable and explained why.",
+    "zh": "妈妈说这个要求不合理，并解释了原因。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "要求",
+      3
+     ],
+     [
+      "不合理",
+      5
+     ],
+     [
+      "解释",
+      7
+     ],
+     [
+      "原因",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The referee's decision seemed unreasonable at first, but the video showed he was right.",
+    "zh": "裁判的决定起初看似不合理，但录像显示他是对的。",
+    "g": 3,
+    "cz": [
+     [
+      "裁判",
+      1
+     ],
+     [
+      "决定",
+      2
+     ],
+     [
+      "不合理",
+      4
+     ],
+     [
+      "录像",
+      9
+     ],
+     [
+      "对",
+      13
+     ]
+    ]
+   }
+  ]
+ }
+]

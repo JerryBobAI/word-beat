@@ -1,0 +1,1783 @@
+[
+  {
+    "word": "molecular",
+    "zh": "分子的",
+    "syllables": [
+      "mo",
+      "lec",
+      "u",
+      "lar"
+    ],
+    "tones": [
+      3,
+      2,
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This is a molecular structure.",
+        "zh": "这是一个分子结构。",
+        "g": 1,
+        "cz": [
+          [
+            "分子",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Water has a simple molecular makeup with three atoms.",
+        "zh": "水有简单的分子结构，含三个原子。",
+        "g": 2,
+        "cz": [
+          [
+            "水",
+            0
+          ],
+          [
+            "分子",
+            4
+          ],
+          [
+            "原子",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "Scientists studied the molecular structure of the new plastic material for years.",
+        "zh": "科学家们多年来研究这种新塑料材料的分子结构。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "分子",
+            3
+          ],
+          [
+            "结构",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "momentary",
+    "zh": "短暂的",
+    "syllables": [
+      "mo",
+      "men",
+      "ta",
+      "ry"
+    ],
+    "tones": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Her feeling of joy was momentary.",
+        "zh": "她的喜悦之感是短暂的。",
+        "g": 1,
+        "cz": [
+          [
+            "喜悦",
+            3
+          ],
+          [
+            "短暂",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "A momentary pause came before she answered.",
+        "zh": "她回答前有一段短暂的停顿。",
+        "g": 2,
+        "cz": [
+          [
+            "短暂",
+            1
+          ],
+          [
+            "停顿",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The momentary flash of lightning lit up the whole dark valley for one second.",
+        "zh": "短暂的闪电照亮了整个黑暗的山谷，持续了一秒。",
+        "g": 3,
+        "cz": [
+          [
+            "短暂",
+            1
+          ],
+          [
+            "闪电",
+            4
+          ],
+          [
+            "山谷",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "momentum",
+    "zh": "势头",
+    "syllables": [
+      "mo",
+      "men",
+      "tum"
+    ],
+    "tones": [
+      3,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The ball gained momentum downhill.",
+        "zh": "球在下坡时获得了势头。",
+        "g": 1,
+        "cz": [
+          [
+            "球",
+            1
+          ],
+          [
+            "势头",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The team lost momentum after missing two easy shots.",
+        "zh": "球队在连续两次投篮不中后失去了势头。",
+        "g": 2,
+        "cz": [
+          [
+            "球队",
+            1
+          ],
+          [
+            "势头",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The campaign gained strong momentum as more and more people joined the cause weekly.",
+        "zh": "随着每周越来越多的人加入这项事业，运动获得了强劲的势头。",
+        "g": 3,
+        "cz": [
+          [
+            "运动",
+            1
+          ],
+          [
+            "势头",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "monarch",
+    "zh": "君主",
+    "syllables": [
+      "mon",
+      "arch"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The monarch lives in a palace.",
+        "zh": "君主住在宫殿里。",
+        "g": 1,
+        "cz": [
+          [
+            "君主",
+            1
+          ],
+          [
+            "宫殿",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "A young monarch ruled the country fairly.",
+        "zh": "一位年轻君主公正地统治国家。",
+        "g": 2,
+        "cz": [
+          [
+            "君主",
+            2
+          ],
+          [
+            "统治",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The monarch opened the new parliament and gave a warm speech to the crowd.",
+        "zh": "君主为新议会揭幕，并向人群发表了热情的讲话。",
+        "g": 3,
+        "cz": [
+          [
+            "君主",
+            1
+          ],
+          [
+            "议会",
+            5
+          ],
+          [
+            "人群",
+            13
+          ],
+          [
+            "讲话",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "monetary",
+    "zh": "货币的",
+    "syllables": [
+      "mon",
+      "e",
+      "ta",
+      "ry"
+    ],
+    "tones": [
+      2,
+      1,
+      3,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The country changed its monetary system.",
+        "zh": "该国改变了它的货币制度。",
+        "g": 1,
+        "cz": [
+          [
+            "该国",
+            1
+          ],
+          [
+            "货币",
+            4
+          ],
+          [
+            "制度",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The bank gives monetary advice to small businesses.",
+        "zh": "银行为小型企业提供货币方面的建议。",
+        "g": 2,
+        "cz": [
+          [
+            "银行",
+            1
+          ],
+          [
+            "货币",
+            3
+          ],
+          [
+            "建议",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The government introduced a new monetary policy to keep prices stable across the country.",
+        "zh": "政府推出新货币政策，以保持全国物价稳定。",
+        "g": 3,
+        "cz": [
+          [
+            "政府",
+            1
+          ],
+          [
+            "货币",
+            5
+          ],
+          [
+            "政策",
+            6
+          ],
+          [
+            "物价",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "monk",
+    "zh": "僧侣",
+    "syllables": [
+      "monk"
+    ],
+    "tones": [
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The monk prays in the temple.",
+        "zh": "僧侣在寺庙里祈祷。",
+        "g": 1,
+        "cz": [
+          [
+            "僧侣",
+            1
+          ],
+          [
+            "寺庙",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "A kind monk taught the children about peace.",
+        "zh": "一位和善的僧侣教孩子们关于平和的道理。",
+        "g": 2,
+        "cz": [
+          [
+            "僧侣",
+            2
+          ],
+          [
+            "孩子",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The old monk walked quietly through the garden and fed the little birds.",
+        "zh": "老僧侣静静地走过花园，喂了那些小鸟。",
+        "g": 3,
+        "cz": [
+          [
+            "僧侣",
+            2
+          ],
+          [
+            "花园",
+            7
+          ],
+          [
+            "鸟",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "monopoly",
+    "zh": "垄断",
+    "syllables": [
+      "mo",
+      "nop",
+      "o",
+      "ly"
+    ],
+    "tones": [
+      3,
+      2,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "One company has a monopoly.",
+        "zh": "一家公司拥有垄断地位。",
+        "g": 1,
+        "cz": [
+          [
+            "公司",
+            1
+          ],
+          [
+            "垄断",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The company built a monopoly on local water sales.",
+        "zh": "该公司在本地自来水销售上建立了垄断。",
+        "g": 2,
+        "cz": [
+          [
+            "公司",
+            1
+          ],
+          [
+            "水",
+            7
+          ],
+          [
+            "垄断",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "For nearly a century the company held a complete monopoly on local telephone service.",
+        "zh": "近一个世纪以来，该公司在本地电话服务上保持着完全垄断。",
+        "g": 3,
+        "cz": [
+          [
+            "公司",
+            5
+          ],
+          [
+            "电话",
+            12
+          ],
+          [
+            "垄断",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "monster",
+    "zh": "怪物",
+    "syllables": [
+      "mon",
+      "ster"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The monster hides under my bed.",
+        "zh": "怪物藏在我的床下。",
+        "g": 1,
+        "cz": [
+          [
+            "怪物",
+            1
+          ],
+          [
+            "床",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "A friendly monster helps the lost boy go home.",
+        "zh": "一只友善的怪物帮助迷路的男孩回家。",
+        "g": 2,
+        "cz": [
+          [
+            "怪物",
+            2
+          ],
+          [
+            "男孩",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Legends describe a huge monster in the lake, but nobody has ever caught it.",
+        "zh": "传说湖中住着一只巨大的怪物，但从来没人抓到过它。",
+        "g": 3,
+        "cz": [
+          [
+            "传说",
+            0
+          ],
+          [
+            "湖",
+            7
+          ],
+          [
+            "怪物",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "monstrous",
+    "zh": "可怕的",
+    "syllables": [
+      "mon",
+      "strous"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "That is a monstrous wave.",
+        "zh": "那是一个可怕的巨浪。",
+        "g": 1,
+        "cz": [
+          [
+            "可怕",
+            3
+          ],
+          [
+            "巨浪",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The storm raised monstrous waves over the sea wall.",
+        "zh": "风暴掀起了漫过海堤的可怕巨浪。",
+        "g": 2,
+        "cz": [
+          [
+            "风暴",
+            1
+          ],
+          [
+            "海堤",
+            8
+          ],
+          [
+            "可怕",
+            3
+          ],
+          [
+            "巨浪",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "From the cliff we watched monstrous waves break against the dark rocks that night.",
+        "zh": "那晚我们从悬崖上看着可怕的巨浪拍打黑暗的岩石。",
+        "g": 3,
+        "cz": [
+          [
+            "悬崖",
+            2
+          ],
+          [
+            "可怕",
+            5
+          ],
+          [
+            "巨浪",
+            6
+          ],
+          [
+            "岩石",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "moor",
+    "zh": "荒野",
+    "syllables": [
+      "moor"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Sheep wander across the open moor.",
+        "zh": "羊群在开阔的荒野上漫步。",
+        "g": 1,
+        "cz": [
+          [
+            "羊群",
+            0
+          ],
+          [
+            "荒野",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Cold winds blew across the wide moor all day.",
+        "zh": "冷风整天吹过辽阔的荒野。",
+        "g": 2,
+        "cz": [
+          [
+            "冷风",
+            0
+          ],
+          [
+            "荒野",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The writer lived alone on the misty moor, finding peace in its quiet mornings.",
+        "zh": "作家独自住在迷雾笼罩的荒野上，在宁静的清晨里找到平静。",
+        "g": 3,
+        "cz": [
+          [
+            "作家",
+            1
+          ],
+          [
+            "荒野",
+            7
+          ],
+          [
+            "清晨",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "morality",
+    "zh": "道德",
+    "syllables": [
+      "mo",
+      "ral",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      3,
+      1,
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Honesty is part of good morality.",
+        "zh": "诚实是良好道德的一部分。",
+        "g": 1,
+        "cz": [
+          [
+            "诚实",
+            0
+          ],
+          [
+            "道德",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The old stories teach children simple lessons about morality.",
+        "zh": "古老的故事教孩子们关于道德的简单道理。",
+        "g": 2,
+        "cz": [
+          [
+            "故事",
+            2
+          ],
+          [
+            "孩子",
+            4
+          ],
+          [
+            "道德",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "People often disagree about morality, yet every society needs shared rules to survive.",
+        "zh": "人们对道德问题常有分歧，但每个社会都需要共同规则才能存续。",
+        "g": 3,
+        "cz": [
+          [
+            "人们",
+            0
+          ],
+          [
+            "道德",
+            4
+          ],
+          [
+            "社会",
+            7
+          ],
+          [
+            "规则",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "mortgage",
+    "zh": "抵押贷款",
+    "syllables": [
+      "mor",
+      "t",
+      "gage"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "They pay a mortgage every month.",
+        "zh": "他们每个月偿还抵押贷款。",
+        "g": 1,
+        "cz": [
+          [
+            "偿还",
+            1
+          ],
+          [
+            "抵押贷款",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The young couple took a mortgage for their flat.",
+        "zh": "这对年轻夫妇为他们的公寓办理了抵押贷款。",
+        "g": 2,
+        "cz": [
+          [
+            "夫妇",
+            2
+          ],
+          [
+            "公寓",
+            8
+          ],
+          [
+            "抵押贷款",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Rising interest rates made the monthly mortgage payments harder for many working families.",
+        "zh": "利率上升使许多工薪家庭的每月抵押贷款还款更加困难。",
+        "g": 3,
+        "cz": [
+          [
+            "利率",
+            1
+          ],
+          [
+            "家庭",
+            12
+          ],
+          [
+            "抵押贷款",
+            6
+          ],
+          [
+            "还款",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "mosque",
+    "zh": "清真寺",
+    "syllables": [
+      "mos",
+      "que"
+    ],
+    "tones": [
+      3,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The mosque has a tall tower.",
+        "zh": "这座清真寺有一座高塔。",
+        "g": 1,
+        "cz": [
+          [
+            "清真寺",
+            1
+          ],
+          [
+            "高塔",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "People take off their shoes inside the mosque.",
+        "zh": "人们在清真寺里脱掉鞋子。",
+        "g": 2,
+        "cz": [
+          [
+            "人们",
+            0
+          ],
+          [
+            "清真寺",
+            7
+          ],
+          [
+            "鞋子",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The old mosque downtown welcomes visitors who want to learn about its long history.",
+        "zh": "市中心古老的清真寺欢迎想了解其悠久历史的访客。",
+        "g": 3,
+        "cz": [
+          [
+            "清真寺",
+            2
+          ],
+          [
+            "历史",
+            13
+          ],
+          [
+            "访客",
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "moss",
+    "zh": "苔藓",
+    "syllables": [
+      "moss"
+    ],
+    "tones": [
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Soft moss grows on old stones.",
+        "zh": "软苔藓长在老石头上。",
+        "g": 1,
+        "cz": [
+          [
+            "苔藓",
+            1
+          ],
+          [
+            "石头",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Rain turned the forest floor bright green with moss.",
+        "zh": "雨水让森林地面披上鲜绿的苔藓。",
+        "g": 2,
+        "cz": [
+          [
+            "森林",
+            3
+          ],
+          [
+            "苔藓",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "Deep in the shaded valley, thick moss wrapped every fallen trunk like a blanket.",
+        "zh": "在背阴的深谷里，厚厚的苔藓像毯子一样裹住每根倒下的树干。",
+        "g": 3,
+        "cz": [
+          [
+            "深谷",
+            4
+          ],
+          [
+            "苔藓",
+            6
+          ],
+          [
+            "毯子",
+            13
+          ],
+          [
+            "树干",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "motorway",
+    "zh": "高速公路",
+    "syllables": [
+      "mo",
+      "tor",
+      "way"
+    ],
+    "tones": [
+      3,
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The motorway is very busy today.",
+        "zh": "今天高速公路非常繁忙。",
+        "g": 1,
+        "cz": [
+          [
+            "高速公路",
+            1
+          ],
+          [
+            "繁忙",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The new motorway links the two cities quickly.",
+        "zh": "新高速公路快速连接这两座城市。",
+        "g": 2,
+        "cz": [
+          [
+            "高速公路",
+            2
+          ],
+          [
+            "连接",
+            3
+          ],
+          [
+            "城市",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Traffic on the motorway slowed to a crawl after a lorry lost its load.",
+        "zh": "一辆货车货物散落后，高速公路上的交通慢如爬行。",
+        "g": 3,
+        "cz": [
+          [
+            "货车",
+            10
+          ],
+          [
+            "高速公路",
+            3
+          ],
+          [
+            "交通",
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "multiplication",
+    "zh": "乘法",
+    "syllables": [
+      "mul",
+      "ti",
+      "pli",
+      "ca",
+      "tion"
+    ],
+    "tones": [
+      3,
+      1,
+      4,
+      2,
+      5
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "We learn multiplication in third grade.",
+        "zh": "我们在三年级学习乘法。",
+        "g": 1,
+        "cz": [
+          [
+            "三年级",
+            5
+          ],
+          [
+            "学习",
+            1
+          ],
+          [
+            "乘法",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The teacher used blocks to explain multiplication.",
+        "zh": "老师用积木讲解乘法。",
+        "g": 2,
+        "cz": [
+          [
+            "老师",
+            1
+          ],
+          [
+            "积木",
+            3
+          ],
+          [
+            "乘法",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Quick recall of the multiplication tables helps children solve harder maths problems with confidence.",
+        "zh": "快速记住乘法表能帮助孩子自信地解答更难的数学题。",
+        "g": 3,
+        "cz": [
+          [
+            "乘法",
+            4
+          ],
+          [
+            "孩子",
+            7
+          ],
+          [
+            "数学",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "multitude",
+    "zh": "大量",
+    "syllables": [
+      "mul",
+      "ti",
+      "tude"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "A multitude of stars shone tonight.",
+        "zh": "大量星星今晚闪耀。",
+        "g": 1,
+        "cz": [
+          [
+            "大量",
+            1
+          ],
+          [
+            "星星",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The market was full of a multitude of goods.",
+        "zh": "市场上摆满了大量的货物。",
+        "g": 2,
+        "cz": [
+          [
+            "市场",
+            1
+          ],
+          [
+            "大量",
+            6
+          ],
+          [
+            "货物",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The festival drew a multitude of visitors, filling every street with music and colour.",
+        "zh": "节日吸引了大量游客，让每条街道都充满音乐和色彩。",
+        "g": 3,
+        "cz": [
+          [
+            "节日",
+            1
+          ],
+          [
+            "大量",
+            4
+          ],
+          [
+            "游客",
+            6
+          ],
+          [
+            "街道",
+            9
+          ],
+          [
+            "音乐",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "municipal",
+    "zh": "市政的",
+    "syllables": [
+      "mu",
+      "nic",
+      "i",
+      "pal"
+    ],
+    "tones": [
+      3,
+      1,
+      2,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The municipal library is free.",
+        "zh": "市政图书馆是免费的。",
+        "g": 1,
+        "cz": [
+          [
+            "市政",
+            1
+          ],
+          [
+            "图书馆",
+            2
+          ],
+          [
+            "免费",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The municipal council plans a park by the river.",
+        "zh": "市政委员会规划河边的公园。",
+        "g": 2,
+        "cz": [
+          [
+            "市政",
+            1
+          ],
+          [
+            "委员会",
+            2
+          ],
+          [
+            "河边",
+            8
+          ],
+          [
+            "公园",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The municipal government promised to repair every broken street light in the oldest quarter.",
+        "zh": "市政府承诺修理老城区里每一盏损坏的路灯。",
+        "g": 3,
+        "cz": [
+          [
+            "市政",
+            1
+          ],
+          [
+            "修理",
+            5
+          ],
+          [
+            "路灯",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "murmur",
+    "zh": "低语",
+    "syllables": [
+      "mur",
+      "mur"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The class heard a soft murmur.",
+        "zh": "全班听到一阵轻声低语。",
+        "g": 1,
+        "cz": [
+          [
+            "轻声",
+            4
+          ],
+          [
+            "低语",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The students began to murmur when the bell rang.",
+        "zh": "铃声响起时，学生们开始低语。",
+        "g": 2,
+        "cz": [
+          [
+            "铃声",
+            7
+          ],
+          [
+            "学生",
+            1
+          ],
+          [
+            "低语",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "A warm murmur of talk filled the cafe as friends shared stories over tea.",
+        "zh": "朋友们边喝茶边聊，温暖的低语声充满了咖啡馆。",
+        "g": 3,
+        "cz": [
+          [
+            "朋友",
+            9
+          ],
+          [
+            "低语",
+            2
+          ],
+          [
+            "咖啡馆",
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "muscular",
+    "zh": "肌肉的",
+    "syllables": [
+      "mus",
+      "cu",
+      "lar"
+    ],
+    "tones": [
+      2,
+      1,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The horse has strong muscular legs.",
+        "zh": "这匹马腿部肌肉强壮。",
+        "g": 1,
+        "cz": [
+          [
+            "马",
+            1
+          ],
+          [
+            "肌肉",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Swimming builds a strong muscular body over time.",
+        "zh": "游泳能让身体随时间变得肌肉发达。",
+        "g": 2,
+        "cz": [
+          [
+            "游泳",
+            0
+          ],
+          [
+            "身体",
+            5
+          ],
+          [
+            "肌肉",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Doctors say regular exercise keeps the muscular system strong and protects the joints.",
+        "zh": "医生说经常锻炼能保持肌肉系统强壮并保护关节。",
+        "g": 3,
+        "cz": [
+          [
+            "医生",
+            0
+          ],
+          [
+            "锻炼",
+            3
+          ],
+          [
+            "肌肉",
+            6
+          ],
+          [
+            "关节",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "muse",
+    "zh": "沉思",
+    "syllables": [
+      "muse"
+    ],
+    "tones": [
+      1
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "She often muses by the sea.",
+        "zh": "她常在海边沉思。",
+        "g": 1,
+        "cz": [
+          [
+            "海边",
+            5
+          ],
+          [
+            "沉思",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The poet would muse about life in the woods.",
+        "zh": "诗人在树林里沉思人生。",
+        "g": 2,
+        "cz": [
+          [
+            "诗人",
+            1
+          ],
+          [
+            "树林",
+            8
+          ],
+          [
+            "沉思",
+            3
+          ],
+          [
+            "人生",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Standing at the window, she would muse about the journey she never began.",
+        "zh": "站在窗前，她会沉思那段从未启程的旅程。",
+        "g": 3,
+        "cz": [
+          [
+            "窗前",
+            3
+          ],
+          [
+            "沉思",
+            6
+          ],
+          [
+            "旅程",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "myth",
+    "zh": "神话",
+    "syllables": [
+      "myth"
+    ],
+    "tones": [
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Ancient people told myths.",
+        "zh": "古代的人讲神话。",
+        "g": 1,
+        "cz": [
+          [
+            "古代",
+            0
+          ],
+          [
+            "神话",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Every culture creates myths to explain the world.",
+        "zh": "每种文化都创造神话来解释世界。",
+        "g": 2,
+        "cz": [
+          [
+            "文化",
+            1
+          ],
+          [
+            "神话",
+            3
+          ],
+          [
+            "世界",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Scholars believed the myth of a lost city until divers found its ruins.",
+        "zh": "学者们曾相信失落之城的神话，直到潜水员发现了它的遗迹。",
+        "g": 3,
+        "cz": [
+          [
+            "学者",
+            0
+          ],
+          [
+            "神话",
+            3
+          ],
+          [
+            "潜水员",
+            9
+          ],
+          [
+            "遗迹",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "naive",
+    "zh": "天真的",
+    "syllables": [
+      "na",
+      "ive"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The naive boy trusts everyone.",
+        "zh": "天真的男孩相信每个人。",
+        "g": 1,
+        "cz": [
+          [
+            "天真的",
+            1
+          ],
+          [
+            "男孩",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Her naive answer made the whole class laugh kindly.",
+        "zh": "她天真的回答让全班善意地笑了。",
+        "g": 2,
+        "cz": [
+          [
+            "天真的",
+            1
+          ],
+          [
+            "回答",
+            2
+          ],
+          [
+            "全班",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "It seems naive to believe every advertisement, so smart shoppers compare prices first.",
+        "zh": "相信每条广告显得天真，所以聪明的购物者先比较价格。",
+        "g": 3,
+        "cz": [
+          [
+            "广告",
+            6
+          ],
+          [
+            "天真",
+            2
+          ],
+          [
+            "价格",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "napkin",
+    "zh": "餐巾",
+    "syllables": [
+      "nap",
+      "kin"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Please pass me a napkin.",
+        "zh": "请递给我一张餐巾。",
+        "g": 1,
+        "cz": [
+          [
+            "餐巾",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The waiter placed a clean napkin beside each plate.",
+        "zh": "服务员在每个盘子旁放了一条干净的餐巾。",
+        "g": 2,
+        "cz": [
+          [
+            "服务员",
+            1
+          ],
+          [
+            "盘子",
+            8
+          ],
+          [
+            "餐巾",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "He folded the paper napkin into a small swan beside the birthday cake.",
+        "zh": "他把纸餐巾折成小天鹅，放在生日蛋糕旁。",
+        "g": 3,
+        "cz": [
+          [
+            "餐巾",
+            4
+          ],
+          [
+            "天鹅",
+            8
+          ],
+          [
+            "蛋糕",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "narration",
+    "zh": "叙述",
+    "syllables": [
+      "nar",
+      "ra",
+      "tion"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The film uses a calm narration.",
+        "zh": "这部电影用了平静的叙述。",
+        "g": 1,
+        "cz": [
+          [
+            "电影",
+            1
+          ],
+          [
+            "平静",
+            4
+          ],
+          [
+            "叙述",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Her clear narration made the story easy to follow.",
+        "zh": "她清晰的叙述让故事容易听懂。",
+        "g": 2,
+        "cz": [
+          [
+            "叙述",
+            2
+          ],
+          [
+            "故事",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The documentary's calm narration guided viewers through the deep ocean, scene by scene.",
+        "zh": "纪录片平静的叙述引导观众一幕幕深入海洋。",
+        "g": 3,
+        "cz": [
+          [
+            "叙述",
+            3
+          ],
+          [
+            "观众",
+            5
+          ],
+          [
+            "海洋",
+            9
+          ]
+        ]
+      }
+    ]
+  }
+]

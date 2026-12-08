@@ -1,0 +1,1629 @@
+[
+ {
+  "word": "ampere",
+  "zh": "安培",
+  "syllables": [
+   "am",
+   "pere"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "One ampere is a unit.",
+    "zh": "一安培是一个单位。",
+    "g": 1,
+    "cz": [
+     [
+      "安培",
+      1
+     ],
+     [
+      "单位",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The current is five amperes here.",
+    "zh": "这里的电流是五安培。",
+    "g": 2,
+    "cz": [
+     [
+      "电流",
+      1
+     ],
+     [
+      "安培",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher said one ampere flows when one volt pushes current through the wire.",
+    "zh": "老师说，当一伏特推动电流通过导线时，就是一安培。",
+    "g": 3,
+    "cz": [
+     [
+      "老师说",
+      2
+     ],
+     [
+      "一安培",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "amplify",
+  "zh": "放大",
+  "syllables": [
+   "am",
+   "pli",
+   "fy"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Music players amplify quiet sounds.",
+    "zh": "音乐播放器放大轻柔的声音。",
+    "g": 1,
+    "cz": [
+     [
+      "音乐播放器",
+      1
+     ],
+     [
+      "放大",
+      2
+     ],
+     [
+      "声音",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This machine can amplify the teacher's voice.",
+    "zh": "这台机器能放大老师的声音。",
+    "g": 2,
+    "cz": [
+     [
+      "机器",
+      1
+     ],
+     [
+      "放大",
+      3
+     ],
+     [
+      "声音",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The microphone helped amplify her quiet voice so everyone in the hall could hear.",
+    "zh": "麦克风帮她放大轻柔的声音，让大厅里的每个人都能听见。",
+    "g": 3,
+    "cz": [
+     [
+      "麦克风",
+      1
+     ],
+     [
+      "放大",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "analyse",
+  "zh": "分析",
+  "syllables": [
+   "an",
+   "a",
+   "lyse"
+  ],
+  "tones": [
+   1,
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Let us analyse this problem.",
+    "zh": "让我们分析这个问题。",
+    "g": 1,
+    "cz": [
+     [
+      "分析",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Scientists analyse the water every week.",
+    "zh": "科学家每周分析这些水。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "分析",
+      1
+     ],
+     [
+      "水",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Our class will analyse the test results to find which questions were the hardest.",
+    "zh": "我们班将分析测验结果，找出哪些问题最难。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班",
+      1
+     ],
+     [
+      "分析",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "anchor",
+  "zh": "锚",
+  "syllables": [
+   "an",
+   "chor"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The boat needs an anchor.",
+    "zh": "这条船需要一个锚。",
+    "g": 1,
+    "cz": [
+     [
+      "船",
+      1
+     ],
+     [
+      "锚",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad dropped the anchor into the sea.",
+    "zh": "爸爸把锚抛进海里。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "锚",
+      3
+     ],
+     [
+      "海",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The sailors threw the heavy anchor into the water to keep the boat still.",
+    "zh": "水手们把沉重的锚抛进水里，让船保持不动。",
+    "g": 3,
+    "cz": [
+     [
+      "水手们",
+      1
+     ],
+     [
+      "锚",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "angel",
+  "zh": "天使",
+  "syllables": [
+   "an",
+   "gel"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "She draws a little angel.",
+    "zh": "她画一个小天使。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "天使",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The card shows a white angel.",
+    "zh": "卡片上画着一个白色的天使。",
+    "g": 2,
+    "cz": [
+     [
+      "卡片",
+      1
+     ],
+     [
+      "天使",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the story, a kind angel helps the lost girl find her way home.",
+    "zh": "在故事里，一位善良的天使帮助迷路的女孩找到回家的路。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "天使",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "announcer",
+  "zh": "播音员",
+  "syllables": [
+   "an",
+   "noun",
+   "cer"
+  ],
+  "tones": [
+   2,
+   4,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The announcer speaks very clearly.",
+    "zh": "播音员说得很清楚。",
+    "g": 1,
+    "cz": [
+     [
+      "播音员",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "A friendly announcer tells us the train time.",
+    "zh": "一位友好的播音员告诉我们火车时间。",
+    "g": 2,
+    "cz": [
+     [
+      "播音员",
+      2
+     ],
+     [
+      "火车",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The announcer said the next train would arrive in five minutes, so we ran.",
+    "zh": "播音员说下一班火车五分钟后到，我们跑了起来。",
+    "g": 3,
+    "cz": [
+     [
+      "播音员",
+      1
+     ],
+     [
+      "五分钟",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "anticipate",
+  "zh": "预料",
+  "syllables": [
+   "an",
+   "ti",
+   "ci",
+   "pate"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We anticipate a fun trip.",
+    "zh": "我们预料这次旅行很有趣。",
+    "g": 1,
+    "cz": [
+     [
+      "预料",
+      1
+     ],
+     [
+      "旅行",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Good players anticipate where the ball will go.",
+    "zh": "优秀的球员会预料球往哪里去。",
+    "g": 2,
+    "cz": [
+     [
+      "球员",
+      1
+     ],
+     [
+      "预料",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Mom could anticipate the storm, so she closed the windows before the rain started.",
+    "zh": "妈妈能预料到暴风雨，所以在下雨前关上了窗户。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "预料",
+      2
+     ],
+     [
+      "暴风雨",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "apparatus",
+  "zh": "装置",
+  "syllables": [
+   "ap",
+   "pa",
+   "ra",
+   "tus"
+  ],
+  "tones": [
+   2,
+   2,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This apparatus makes clean water.",
+    "zh": "这个装置能造干净的水。",
+    "g": 1,
+    "cz": [
+     [
+      "装置",
+      1
+     ],
+     [
+      "水",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The science room has a strange apparatus.",
+    "zh": "科学教室里有一台奇怪的装置。",
+    "g": 2,
+    "cz": [
+     [
+      "科学教室",
+      1
+     ],
+     [
+      "装置",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The young inventor built an apparatus that turns dirty water into safe drinking water.",
+    "zh": "小发明家造出一台装置，能把脏水变成安全的饮用水。",
+    "g": 3,
+    "cz": [
+     [
+      "发明家",
+      2
+     ],
+     [
+      "装置",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "applause",
+  "zh": "掌声",
+  "syllables": [
+   "ap",
+   "plause"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Listen to the warm applause.",
+    "zh": "听这热烈的掌声。",
+    "g": 1,
+    "cz": [
+     [
+      "掌声",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her song won loud applause from everyone.",
+    "zh": "她的歌赢得了大家响亮的掌声。",
+    "g": 2,
+    "cz": [
+     [
+      "歌",
+      1
+     ],
+     [
+      "掌声",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "When the little boy finished his piano piece, warm applause filled the school hall.",
+    "zh": "小男孩弹完钢琴曲，热烈的掌声充满了学校礼堂。",
+    "g": 3,
+    "cz": [
+     [
+      "男孩",
+      3
+     ],
+     [
+      "掌声",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "appliance",
+  "zh": "电器",
+  "syllables": [
+   "ap",
+   "pli",
+   "ance"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This appliance keeps food cold.",
+    "zh": "这台电器能让食物保持低温。",
+    "g": 1,
+    "cz": [
+     [
+      "电器",
+      1
+     ],
+     [
+      "食物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Every new appliance in the kitchen needs electricity.",
+    "zh": "厨房里每台新电器都需要电。",
+    "g": 2,
+    "cz": [
+     [
+      "厨房",
+      5
+     ],
+     [
+      "电器",
+      2
+     ],
+     [
+      "电",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa taught me to turn off each appliance before I clean the kitchen.",
+    "zh": "爷爷教我打扫厨房前，先把每台电器关掉。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "厨房",
+      12
+     ],
+     [
+      "电器",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "applicable",
+  "zh": "适用的",
+  "syllables": [
+   "ap",
+   "pli",
+   "ca",
+   "ble"
+  ],
+  "tones": [
+   2,
+   4,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This rule is applicable here.",
+    "zh": "这条规则在这里适用。",
+    "g": 1,
+    "cz": [
+     [
+      "规则",
+      1
+     ],
+     [
+      "适用",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old price is not applicable today.",
+    "zh": "旧价格今天已不适用。",
+    "g": 2,
+    "cz": [
+     [
+      "价格",
+      2
+     ],
+     [
+      "适用",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The teacher said the new rule is applicable to both stories and science books.",
+    "zh": "老师说这条新规则对故事书和科学书都适用。",
+    "g": 3,
+    "cz": [
+     [
+      "老师说",
+      2
+     ],
+     [
+      "规则",
+      5
+     ],
+     [
+      "适用",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "approval",
+  "zh": "赞成；批准",
+  "syllables": [
+   "ap",
+   "prov",
+   "al"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Dad nodded with approval.",
+    "zh": "爸爸点头表示赞成。",
+    "g": 1,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "赞成",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher smiled to show her approval.",
+    "zh": "老师微笑表示她的赞成。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "赞成",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Our plan got the school's approval, so we can start the garden next Monday.",
+    "zh": "我们的计划得到了学校的批准，所以下周一就能开始建小花园。",
+    "g": 3,
+    "cz": [
+     [
+      "计划",
+      1
+     ],
+     [
+      "批准",
+      5
+     ],
+     [
+      "花园",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "approximate",
+  "zh": "大约的",
+  "syllables": [
+   "ap",
+   "prox",
+   "i",
+   "mate"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Give an approximate answer.",
+    "zh": "给出一个大约的答案。",
+    "g": 1,
+    "cz": [
+     [
+      "大约的",
+      2
+     ],
+     [
+      "答案",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The approximate number of stars is one hundred.",
+    "zh": "星星的大约数目是一百。",
+    "g": 2,
+    "cz": [
+     [
+      "大约",
+      1
+     ],
+     [
+      "一百",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Please tell me the approximate time the train arrives, so I can meet you.",
+    "zh": "请告诉我火车到达的大约时间，我好去接你。",
+    "g": 3,
+    "cz": [
+     [
+      "火车",
+      7
+     ],
+     [
+      "大约",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "arabian",
+  "zh": "阿拉伯的",
+  "syllables": [
+   "a",
+   "ra",
+   "bi",
+   "an"
+  ],
+  "tones": [
+   1,
+   2,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is an Arabian horse.",
+    "zh": "这是一匹阿拉伯马。",
+    "g": 1,
+    "cz": [
+     [
+      "阿拉伯",
+      3
+     ],
+     [
+      "马",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The Arabian horse can run very fast.",
+    "zh": "这匹阿拉伯马跑得非常快。",
+    "g": 2,
+    "cz": [
+     [
+      "阿拉伯",
+      1
+     ],
+     [
+      "快",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa told us an Arabian story about a sailor who sailed across warm seas.",
+    "zh": "爷爷给我们讲了一个阿拉伯故事，一位水手航行过温暖的大海。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "阿拉伯",
+      4
+     ],
+     [
+      "水手",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "arouse",
+  "zh": "唤起",
+  "syllables": [
+   "a",
+   "rouse"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Bright toys arouse his interest.",
+    "zh": "鲜艳的玩具唤起他的兴趣。",
+    "g": 1,
+    "cz": [
+     [
+      "玩具",
+      1
+     ],
+     [
+      "唤起",
+      2
+     ],
+     [
+      "兴趣",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The funny book aroused my interest in birds.",
+    "zh": "这本有趣的书唤起了我对鸟类的兴趣。",
+    "g": 2,
+    "cz": [
+     [
+      "书",
+      2
+     ],
+     [
+      "唤起",
+      3
+     ],
+     [
+      "兴趣",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The strange sound in the old house aroused our fear at once.",
+    "zh": "老房子里奇怪的声音立刻唤起了我们的恐惧。",
+    "g": 3,
+    "cz": [
+     [
+      "声音",
+      2
+     ],
+     [
+      "唤起",
+      7
+     ],
+     [
+      "恐惧",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "artistic",
+  "zh": "艺术的",
+  "syllables": [
+   "ar",
+   "tis",
+   "tic"
+  ],
+  "tones": [
+   1,
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My sister is very artistic.",
+    "zh": "我的姐姐很有艺术天分。",
+    "g": 1,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "艺术",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The artistic girl draws beautiful pictures of cats.",
+    "zh": "那个女孩很有艺术天分，画了美丽的猫。",
+    "g": 2,
+    "cz": [
+     [
+      "女孩",
+      2
+     ],
+     [
+      "艺术",
+      1
+     ],
+     [
+      "猫",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Our school will hold an artistic show where children can sing, dance and draw.",
+    "zh": "我们学校将举办一场艺术表演，孩子们可以唱歌、跳舞和画画。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "艺术",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ascribe",
+  "zh": "归因于",
+  "syllables": [
+   "as",
+   "cribe"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They ascribe the win to luck.",
+    "zh": "他们把胜利归因于运气。",
+    "g": 1,
+    "cz": [
+     [
+      "胜利",
+      3
+     ],
+     [
+      "归因于",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Fans ascribe the team's success to hard work.",
+    "zh": "球迷把球队的成功归因于刻苦训练。",
+    "g": 2,
+    "cz": [
+     [
+      "球迷",
+      0
+     ],
+     [
+      "成功",
+      4
+     ],
+     [
+      "归因于",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The old villagers ascribe the good harvest to the rain that fell last spring.",
+    "zh": "老村民们把好收成归因于去年春天的雨。",
+    "g": 3,
+    "cz": [
+     [
+      "村民",
+      2
+     ],
+     [
+      "收成",
+      6
+     ],
+     [
+      "归因于",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assemble",
+  "zh": "组装",
+  "syllables": [
+   "as",
+   "sem",
+   "ble"
+  ],
+  "tones": [
+   2,
+   1,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Let us assemble the model.",
+    "zh": "我们来组装这个模型。",
+    "g": 1,
+    "cz": [
+     [
+      "组装",
+      2
+     ],
+     [
+      "模型",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad and I assemble the bookshelf together.",
+    "zh": "爸爸和我一起组装书架。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "组装",
+      3
+     ],
+     [
+      "书架",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The whole family helped assemble the new desk, and it was ready before dinner.",
+    "zh": "全家人帮忙组装新书桌，晚饭前就装好了。",
+    "g": 3,
+    "cz": [
+     [
+      "家人",
+      2
+     ],
+     [
+      "组装",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assembly",
+  "zh": "集会",
+  "syllables": [
+   "as",
+   "sem",
+   "bly"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The school assembly starts now.",
+    "zh": "学校集会现在开始。",
+    "g": 1,
+    "cz": [
+     [
+      "集会",
+      2
+     ],
+     [
+      "开始",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Everyone sings at the Monday assembly.",
+    "zh": "每个人都在周一集会上唱歌。",
+    "g": 2,
+    "cz": [
+     [
+      "每个人",
+      0
+     ],
+     [
+      "集会",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "At this morning's assembly, the headmaster told us about the sports day next month.",
+    "zh": "在今天早上的集会上，校长告诉我们下个月运动会的消息。",
+    "g": 3,
+    "cz": [
+     [
+      "集会",
+      3
+     ],
+     [
+      "校长",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assign",
+  "zh": "指派",
+  "syllables": [
+   "as",
+   "sign"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please assign me a seat.",
+    "zh": "请指派我一个座位。",
+    "g": 1,
+    "cz": [
+     [
+      "指派",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The coach will assign each player a task.",
+    "zh": "教练将给每个球员指派一项任务。",
+    "g": 2,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "指派",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher will assign different books to each group so we can share ideas.",
+    "zh": "老师将给每组指派不同的书，这样我们能分享想法。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "指派",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assignment",
+  "zh": "任务",
+  "syllables": [
+   "as",
+   "sign",
+   "ment"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My assignment is easy.",
+    "zh": "我的任务很简单。",
+    "g": 1,
+    "cz": [
+     [
+      "任务",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Today's homework assignment has only three questions.",
+    "zh": "今天的作业任务只有三道题。",
+    "g": 2,
+    "cz": [
+     [
+      "任务",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Our group finished the science assignment early, so we helped another class with theirs.",
+    "zh": "我们小组早早完成了科学任务，还帮了另一个班。",
+    "g": 3,
+    "cz": [
+     [
+      "小组",
+      1
+     ],
+     [
+      "任务",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "assure",
+  "zh": "保证",
+  "syllables": [
+   "as",
+   "sure"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I assure you it works.",
+    "zh": "我向你保证它好用。",
+    "g": 1,
+    "cz": [
+     [
+      "保证",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Mom assured me the dog is friendly.",
+    "zh": "妈妈向我保证这只狗很友好。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "保证",
+      1
+     ],
+     [
+      "狗",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The doctor assured the little boy that the medicine would help him feel better.",
+    "zh": "医生向小男孩保证，药物会很快让他感觉好起来。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "保证",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "atmospheric",
+  "zh": "大气的",
+  "syllables": [
+   "at",
+   "mos",
+   "pher",
+   "ic"
+  ],
+  "tones": [
+   2,
+   1,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We study atmospheric science.",
+    "zh": "我们学习大气科学。",
+    "g": 1,
+    "cz": [
+     [
+      "大气",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Atmospheric pressure changes before the rain comes.",
+    "zh": "下雨前大气压力会变化。",
+    "g": 2,
+    "cz": [
+     [
+      "雨",
+      5
+     ],
+     [
+      "大气",
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Scientists watch atmospheric changes daily to learn when storms will come to our city.",
+    "zh": "科学家每天观察大气的变化，了解风暴何时来到我们的城市。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "大气",
+      2
+     ],
+     [
+      "风暴",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "atomic",
+  "zh": "原子的",
+  "syllables": [
+   "a",
+   "tom",
+   "ic"
+  ],
+  "tones": [
+   1,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is an atomic model.",
+    "zh": "这是一个原子模型。",
+    "g": 1,
+    "cz": [
+     [
+      "原子",
+      3
+     ],
+     [
+      "模型",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The museum shows an atomic energy exhibit.",
+    "zh": "博物馆展出原子能展品。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "原子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In science class we built an atomic model with small balls and sticks.",
+    "zh": "在科学课上，我们用小球和棍子搭了一个原子模型。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      2
+     ],
+     [
+      "小球",
+      10
+     ],
+     [
+      "原子",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "attentive",
+  "zh": "专注的",
+  "syllables": [
+   "at",
+   "ten",
+   "tive"
+  ],
+  "tones": [
+   2,
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Be attentive in class.",
+    "zh": "上课要保持专注。",
+    "g": 1,
+    "cz": [
+     [
+      "上课",
+      3
+     ],
+     [
+      "专注",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The attentive boy heard every word.",
+    "zh": "专注的男孩听到了每个字。",
+    "g": 2,
+    "cz": [
+     [
+      "专注",
+      1
+     ],
+     [
+      "男孩",
+      2
+     ],
+     [
+      "字",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Good listeners stay attentive during the story and can answer every question.",
+    "zh": "好的听众在故事进行时保持专注，能回答每个问题。",
+    "g": 3,
+    "cz": [
+     [
+      "听众",
+      1
+     ],
+     [
+      "故事",
+      6
+     ],
+     [
+      "专注",
+      3
+     ]
+    ]
+   }
+  ]
+ }
+]

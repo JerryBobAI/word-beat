@@ -1,0 +1,2331 @@
+[
+ {
+  "word": "exhibit",
+  "zh": "展出；展览",
+  "syllables": [
+   "ex",
+   "hib",
+   "it"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "They exhibit their drawings.",
+    "zh": "他们展出他们的画。",
+    "g": 1,
+    "cz": [
+     [
+      "他们",
+      0
+     ],
+     [
+      "展出",
+      1
+     ],
+     [
+      "他们的画",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The museum will exhibit old toys next week.",
+    "zh": "博物馆下周将展出旧玩具。",
+    "g": 2,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "下周",
+      6
+     ],
+     [
+      "展出",
+      3
+     ],
+     [
+      "旧玩具",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our school will exhibit student paintings in the library this Friday afternoon.",
+    "zh": "本周五下午，我们学校将在图书馆展出学生们的画作。",
+    "g": 3,
+    "cz": [
+     [
+      "本周五下午",
+      9
+     ],
+     [
+      "我们学校",
+      0
+     ],
+     [
+      "在图书馆",
+      7
+     ],
+     [
+      "展出",
+      3
+     ],
+     [
+      "学生们的画作",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "expansion",
+  "zh": "扩大；扩张",
+  "syllables": [
+   "ex",
+   "pan",
+   "sion"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We saw the city's expansion.",
+    "zh": "我们看到了城市的扩张。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "看到了",
+      1
+     ],
+     [
+      "城市的扩张",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The expansion of the park gives kids more space.",
+    "zh": "公园的扩建给孩子们更多空间。",
+    "g": 2,
+    "cz": [
+     [
+      "公园的扩建",
+      1
+     ],
+     [
+      "给",
+      5
+     ],
+     [
+      "孩子们",
+      6
+     ],
+     [
+      "更多空间",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The rapid expansion of the little town surprised everyone because new houses appeared everywhere.",
+    "zh": "小镇的快速扩张让每个人都惊讶不已，因为到处都出现了新房子。",
+    "g": 3,
+    "cz": [
+     [
+      "小镇的",
+      4
+     ],
+     [
+      "快速扩张",
+      2
+     ],
+     [
+      "让每个人都惊讶不已",
+      7
+     ],
+     [
+      "因为",
+      9
+     ],
+     [
+      "到处都出现了新房子",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "expel",
+  "zh": "开除；排出",
+  "syllables": [
+   "ex",
+   "pel"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Schools may expel bad students.",
+    "zh": "学校可能开除坏学生。",
+    "g": 1,
+    "cz": [
+     [
+      "学校",
+      0
+     ],
+     [
+      "可能开除",
+      2
+     ],
+     [
+      "坏学生",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The fan expels hot air from the room quickly.",
+    "zh": "风扇快速地把热空气排出房间。",
+    "g": 2,
+    "cz": [
+     [
+      "风扇",
+      1
+     ],
+     [
+      "快速地",
+      8
+     ],
+     [
+      "把热空气",
+      3
+     ],
+     [
+      "排出",
+      2
+     ],
+     [
+      "房间",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The principal said the school would expel any student who hurts others on purpose.",
+    "zh": "校长说学校将开除任何故意伤害别人的学生。",
+    "g": 3,
+    "cz": [
+     [
+      "校长",
+      1
+     ],
+     [
+      "说",
+      2
+     ],
+     [
+      "学校",
+      4
+     ],
+     [
+      "将开除",
+      6
+     ],
+     [
+      "任何",
+      7
+     ],
+     [
+      "故意伤害别人",
+      9
+     ],
+     [
+      "学生",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "expend",
+  "zh": "花费；消耗",
+  "syllables": [
+   "ex",
+   "pend"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't expend all your energy.",
+    "zh": "不要耗尽你所有的精力。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "耗尽",
+      1
+     ],
+     [
+      "你所有的精力",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Athletes expend lots of energy during a game.",
+    "zh": "运动员在比赛中消耗大量能量。",
+    "g": 2,
+    "cz": [
+     [
+      "运动员",
+      0
+     ],
+     [
+      "在比赛中",
+      5
+     ],
+     [
+      "消耗",
+      1
+     ],
+     [
+      "大量能量",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "If you expend too much time on video games, your homework will pile up.",
+    "zh": "如果你在电子游戏上花费太多时间，你的作业就会堆积如山。",
+    "g": 3,
+    "cz": [
+     [
+      "如果你",
+      0
+     ],
+     [
+      "在电子游戏上",
+      6
+     ],
+     [
+      "花费",
+      2
+     ],
+     [
+      "太多时间",
+      3
+     ],
+     [
+      "你的作业",
+      9
+     ],
+     [
+      "堆积如山",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "expenditure",
+  "zh": "支出；花费",
+  "syllables": [
+   "ex",
+   "pen",
+   "di",
+   "ture"
+  ],
+  "tones": [
+   2,
+   4,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our family tracks its expenditure.",
+    "zh": "我们家记录每笔支出。",
+    "g": 1,
+    "cz": [
+     [
+      "我们家",
+      0
+     ],
+     [
+      "记录",
+      2
+     ],
+     [
+      "每笔支出",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The government cut its expenditure on new roads.",
+    "zh": "政府削减了新道路的开支。",
+    "g": 2,
+    "cz": [
+     [
+      "政府",
+      1
+     ],
+     [
+      "削减了",
+      2
+     ],
+     [
+      "新道路的开支",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad records the family's expenditure on food, clothes and trips each month.",
+    "zh": "爸爸记录家里每月在食物、衣服和旅行上的支出。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "记录",
+      1
+     ],
+     [
+      "家里",
+      2
+     ],
+     [
+      "每月",
+      10
+     ],
+     [
+      "食物",
+      6
+     ],
+     [
+      "衣服",
+      7
+     ],
+     [
+      "旅行",
+      9
+     ],
+     [
+      "支出",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "experimental",
+  "zh": "实验性的",
+  "syllables": [
+   "ex",
+   "per",
+   "i",
+   "men",
+   "tal"
+  ],
+  "tones": [
+   2,
+   4,
+   1,
+   5,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is an experimental plane.",
+    "zh": "这是一架实验性飞机。",
+    "g": 1,
+    "cz": [
+     [
+      "这是",
+      0
+     ],
+     [
+      "一架",
+      2
+     ],
+     [
+      "实验性",
+      3
+     ],
+     [
+      "飞机",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The scientists built an experimental car last year.",
+    "zh": "科学家们去年造了一辆实验性汽车。",
+    "g": 2,
+    "cz": [
+     [
+      "科学家们",
+      1
+     ],
+     [
+      "去年",
+      6
+     ],
+     [
+      "造了",
+      2
+     ],
+     [
+      "一辆",
+      3
+     ],
+     [
+      "实验性汽车",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The new medicine is still experimental, so doctors must watch the patients very carefully.",
+    "zh": "这种新药仍处于实验阶段，所以医生必须非常小心地观察病人。",
+    "g": 3,
+    "cz": [
+     [
+      "这种新药",
+      0
+     ],
+     [
+      "仍处于实验阶段",
+      5
+     ],
+     [
+      "所以",
+      6
+     ],
+     [
+      "医生",
+      7
+     ],
+     [
+      "必须",
+      8
+     ],
+     [
+      "非常小心地",
+      12
+     ],
+     [
+      "观察",
+      9
+     ],
+     [
+      "病人",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "explosion",
+  "zh": "爆炸；爆发",
+  "syllables": [
+   "ex",
+   "plo",
+   "sion"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We heard a loud explosion.",
+    "zh": "我们听到了巨大的爆炸声。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "听到了",
+      1
+     ],
+     [
+      "巨大的爆炸声",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The explosion of fireworks lit up the sky.",
+    "zh": "烟花的绽放点亮了夜空。",
+    "g": 2,
+    "cz": [
+     [
+      "烟花的绽放",
+      1
+     ],
+     [
+      "点亮了",
+      4
+     ],
+     [
+      "夜空",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Scientists study every volcano explosion to learn how to keep nearby people safe.",
+    "zh": "科学家研究每一次火山爆发，学习如何保护附近的人们安全。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "研究",
+      1
+     ],
+     [
+      "每一次",
+      2
+     ],
+     [
+      "火山爆发",
+      4
+     ],
+     [
+      "学习",
+      6
+     ],
+     [
+      "如何保护",
+      7
+     ],
+     [
+      "附近的人们安全",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "explosive",
+  "zh": "炸药",
+  "syllables": [
+   "ex",
+   "plo",
+   "sive"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Miners use explosives at work.",
+    "zh": "矿工工作时使用炸药。",
+    "g": 1,
+    "cz": [
+     [
+      "矿工",
+      0
+     ],
+     [
+      "工作时",
+      3
+     ],
+     [
+      "使用",
+      1
+     ],
+     [
+      "炸药",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Workers move the explosive very carefully every time.",
+    "zh": "工人们每次都非常小心地搬运炸药。",
+    "g": 2,
+    "cz": [
+     [
+      "工人们",
+      0
+     ],
+     [
+      "每次",
+      6
+     ],
+     [
+      "都非常小心地",
+      4
+     ],
+     [
+      "搬运",
+      1
+     ],
+     [
+      "炸药",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The movie showed how experts move explosive materials safely from one place to another.",
+    "zh": "这部电影展示了专家们如何把爆炸性材料安全地从一个地方搬到另一个地方。",
+    "g": 3,
+    "cz": [
+     [
+      "这部电影",
+      0
+     ],
+     [
+      "展示了",
+      2
+     ],
+     [
+      "专家们",
+      4
+     ],
+     [
+      "如何",
+      3
+     ],
+     [
+      "把爆炸性材料",
+      6
+     ],
+     [
+      "安全地",
+      8
+     ],
+     [
+      "从一个地方",
+      10
+     ],
+     [
+      "搬到另一个地方",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "exposure",
+  "zh": "暴露；接触",
+  "syllables": [
+   "ex",
+   "po",
+   "sure"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Sun exposure can hurt your skin.",
+    "zh": "暴露在阳光下会伤皮肤。",
+    "g": 1,
+    "cz": [
+     [
+      "暴露在阳光下",
+      1
+     ],
+     [
+      "会伤",
+      3
+     ],
+     [
+      "皮肤",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Daily exposure to books helps children learn faster.",
+    "zh": "每天接触书本帮助孩子学得更快。",
+    "g": 2,
+    "cz": [
+     [
+      "每天",
+      0
+     ],
+     [
+      "接触",
+      1
+     ],
+     [
+      "书本",
+      3
+     ],
+     [
+      "帮助孩子",
+      4
+     ],
+     [
+      "学得更快",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Doctors say long exposure to loud music may hurt your ears over time.",
+    "zh": "医生说长时间暴露在吵闹的音乐中，时间久了可能会伤耳朵。",
+    "g": 3,
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "说",
+      1
+     ],
+     [
+      "长时间暴露",
+      3
+     ],
+     [
+      "吵闹的音乐中",
+      4
+     ],
+     [
+      "时间久了",
+      11
+     ],
+     [
+      "可能会伤",
+      7
+     ],
+     [
+      "耳朵",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "extend",
+  "zh": "延长；伸展",
+  "syllables": [
+   "ex",
+   "tend"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Can you extend your arm?",
+    "zh": "你能伸直手臂吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      1
+     ],
+     [
+      "能伸直",
+      2
+     ],
+     [
+      "手臂",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The school will extend the library hours this term.",
+    "zh": "这学期学校将延长图书馆的开放时间。",
+    "g": 2,
+    "cz": [
+     [
+      "这学期",
+      7
+     ],
+     [
+      "学校",
+      1
+     ],
+     [
+      "将延长",
+      3
+     ],
+     [
+      "图书馆的开放时间",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma extended her ticket because she wanted to stay longer with us.",
+    "zh": "奶奶改签了机票，因为她想和我们多待一段时间。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "改签了机票",
+      1
+     ],
+     [
+      "因为",
+      4
+     ],
+     [
+      "她想",
+      5
+     ],
+     [
+      "和我们",
+      10
+     ],
+     [
+      "多待一段时间",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "extensive",
+  "zh": "广泛的",
+  "syllables": [
+   "ex",
+   "ten",
+   "sive"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The book has extensive maps.",
+    "zh": "这本书有大量的地图。",
+    "g": 1,
+    "cz": [
+     [
+      "这本书",
+      0
+     ],
+     [
+      "有",
+      2
+     ],
+     [
+      "大量的",
+      3
+     ],
+     [
+      "地图",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The farmer gave the cow extensive grass fields.",
+    "zh": "农夫给了奶牛广阔的草地。",
+    "g": 2,
+    "cz": [
+     [
+      "农夫",
+      1
+     ],
+     [
+      "给了",
+      2
+     ],
+     [
+      "奶牛",
+      4
+     ],
+     [
+      "广阔的",
+      5
+     ],
+     [
+      "草地",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The young scientist did extensive research on pandas before writing her first long report.",
+    "zh": "这位年轻科学家在写第一份长篇报告之前，对熊猫做了广泛的研究。",
+    "g": 3,
+    "cz": [
+     [
+      "这位年轻科学家",
+      0
+     ],
+     [
+      "在写",
+      9
+     ],
+     [
+      "第一份长篇报告",
+      10
+     ],
+     [
+      "之前",
+      8
+     ],
+     [
+      "对熊猫",
+      7
+     ],
+     [
+      "做了广泛的研究",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "extent",
+  "zh": "程度；范围",
+  "syllables": [
+   "ex",
+   "tent"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "To some extent, you're right.",
+    "zh": "从某种程度上说，你是对的。",
+    "g": 1,
+    "cz": [
+     [
+      "从某种程度上说",
+      2
+     ],
+     [
+      "你是对的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "We cannot see the full extent of the ocean.",
+    "zh": "我们无法看到大海的全部范围。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "无法看到",
+      1
+     ],
+     [
+      "大海的",
+      7
+     ],
+     [
+      "全部范围",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The teacher was happy about the extent of vocabulary the students learned this year.",
+    "zh": "老师对学生们今年掌握的词汇量之广感到高兴。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "对学生",
+      9
+     ],
+     [
+      "今年",
+      12
+     ],
+     [
+      "掌握的词汇量之广",
+      6
+     ],
+     [
+      "感到高兴",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "exterior",
+  "zh": "外部；外观",
+  "syllables": [
+   "ex",
+   "te",
+   "ri",
+   "or"
+  ],
+  "tones": [
+   2,
+   4,
+   5,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The house has a red exterior.",
+    "zh": "这房子外观是红色的。",
+    "g": 1,
+    "cz": [
+     [
+      "这房子",
+      0
+     ],
+     [
+      "外观",
+      5
+     ],
+     [
+      "是红色的",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The painter will paint the exterior of the building.",
+    "zh": "油漆工将粉刷大楼的外部。",
+    "g": 2,
+    "cz": [
+     [
+      "油漆工",
+      1
+     ],
+     [
+      "将粉刷",
+      3
+     ],
+     [
+      "大楼的外部",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old temple looks dark, but its exterior walls carry beautiful dragon pictures.",
+    "zh": "这座古庙看起来很暗，但外墙上有美丽的龙图案。",
+    "g": 3,
+    "cz": [
+     [
+      "这座古庙",
+      0
+     ],
+     [
+      "看起来很暗",
+      3
+     ],
+     [
+      "但",
+      5
+     ],
+     [
+      "外墙",
+      7
+     ],
+     [
+      "有",
+      9
+     ],
+     [
+      "美丽的龙图案",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "external",
+  "zh": "外部的",
+  "syllables": [
+   "ex",
+   "ter",
+   "nal"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The external door is broken.",
+    "zh": "外面的门坏了。",
+    "g": 1,
+    "cz": [
+     [
+      "外面",
+      1
+     ],
+     [
+      "的门",
+      2
+     ],
+     [
+      "坏了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This phone case protects the external screen very well.",
+    "zh": "这个手机壳能很好地保护外屏。",
+    "g": 2,
+    "cz": [
+     [
+      "这个手机壳",
+      0
+     ],
+     [
+      "能很好地",
+      6
+     ],
+     [
+      "保护",
+      3
+     ],
+     [
+      "外屏",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A turtle carries its external shell everywhere, so it always has a safe house.",
+    "zh": "乌龟随身带着外面的壳，所以总有一个安全的小家。",
+    "g": 3,
+    "cz": [
+     [
+      "乌龟",
+      1
+     ],
+     [
+      "随身带着",
+      2
+     ],
+     [
+      "外面的壳",
+      4
+     ],
+     [
+      "所以",
+      7
+     ],
+     [
+      "总有一个",
+      9
+     ],
+     [
+      "安全的小家",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "extinct",
+  "zh": "灭绝的",
+  "syllables": [
+   "ex",
+   "tinct"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Dinosaurs are now extinct animals.",
+    "zh": "恐龙如今已经灭绝了。",
+    "g": 1,
+    "cz": [
+     [
+      "恐龙",
+      0
+     ],
+     [
+      "如今",
+      2
+     ],
+     [
+      "已经灭绝",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Many animals became extinct because forests disappeared.",
+    "zh": "许多动物因森林消失而灭绝了。",
+    "g": 2,
+    "cz": [
+     [
+      "许多动物",
+      0
+     ],
+     [
+      "因森林消失",
+      5
+     ],
+     [
+      "灭绝了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Scientists study old bones to learn why huge animals went extinct long ago.",
+    "zh": "科学家研究古老的骨头，想知道巨大的动物为什么很久以前灭绝了。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "研究",
+      1
+     ],
+     [
+      "古老的骨头",
+      2
+     ],
+     [
+      "想知道",
+      4
+     ],
+     [
+      "巨大的动物",
+      7
+     ],
+     [
+      "为什么",
+      6
+     ],
+     [
+      "很久以前",
+      11
+     ],
+     [
+      "灭绝了",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fabric",
+  "zh": "织物；布料",
+  "syllables": [
+   "fab",
+   "ric"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This soft fabric feels warm.",
+    "zh": "这种柔软的布料摸起来很暖。",
+    "g": 1,
+    "cz": [
+     [
+      "这种",
+      0
+     ],
+     [
+      "柔软的布料",
+      2
+     ],
+     [
+      "摸起来很暖",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma bought some beautiful fabric for my new dress.",
+    "zh": "奶奶为我的新裙子买了一些漂亮的布料。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "为我的",
+      5
+     ],
+     [
+      "新裙子",
+      6
+     ],
+     [
+      "买了一些",
+      2
+     ],
+     [
+      "漂亮的布料",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher turns old fabric pieces into warm little bags for winter.",
+    "zh": "我们的老师把旧布料做成温暖的小袋子过冬。",
+    "g": 3,
+    "cz": [
+     [
+      "我们的",
+      0
+     ],
+     [
+      "老师",
+      1
+     ],
+     [
+      "把旧布料",
+      4
+     ],
+     [
+      "做成",
+      2
+     ],
+     [
+      "温暖的小袋子",
+      7
+     ],
+     [
+      "过冬",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "facility",
+  "zh": "设施",
+  "syllables": [
+   "fa",
+   "ci",
+   "li",
+   "ty"
+  ],
+  "tones": [
+   5,
+   4,
+   1,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our school has a sports facility.",
+    "zh": "我们学校有一个体育设施。",
+    "g": 1,
+    "cz": [
+     [
+      "我们学校",
+      0
+     ],
+     [
+      "有",
+      2
+     ],
+     [
+      "一个体育设施",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The new facility keeps the pool water warm.",
+    "zh": "新设施让泳池的水保持温暖。",
+    "g": 2,
+    "cz": [
+     [
+      "新设施",
+      1
+     ],
+     [
+      "让",
+      2
+     ],
+     [
+      "泳池的水",
+      4
+     ],
+     [
+      "保持温暖",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Visitors can use every facility in the park, from toilets to free water.",
+    "zh": "游客可以使用公园里的每一个设施，从厕所到免费的水。",
+    "g": 3,
+    "cz": [
+     [
+      "游客",
+      0
+     ],
+     [
+      "可以使用",
+      2
+     ],
+     [
+      "公园里",
+      5
+     ],
+     [
+      "每一个设施",
+      4
+     ],
+     [
+      "从厕所",
+      8
+     ],
+     [
+      "到免费的水",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "faculty",
+  "zh": "全体教员",
+  "syllables": [
+   "fac",
+   "ul",
+   "ty"
+  ],
+  "tones": [
+   5,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The faculty meets every Monday.",
+    "zh": "全体教员每周一开会。",
+    "g": 1,
+    "cz": [
+     [
+      "全体教员",
+      1
+     ],
+     [
+      "每周一",
+      3
+     ],
+     [
+      "开会",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The faculty plans a fun science day for us.",
+    "zh": "全体教员为我们策划了一个有趣的科学日。",
+    "g": 2,
+    "cz": [
+     [
+      "全体教员",
+      1
+     ],
+     [
+      "为我们",
+      7
+     ],
+     [
+      "策划了",
+      2
+     ],
+     [
+      "一个有趣的",
+      3
+     ],
+     [
+      "科学日",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The whole faculty worked for weeks to prepare the big spring concert.",
+    "zh": "全体教员花了几个星期准备大型春季音乐会。",
+    "g": 3,
+    "cz": [
+     [
+      "全体教员",
+      2
+     ],
+     [
+      "花了几个星期",
+      4
+     ],
+     [
+      "准备",
+      6
+     ],
+     [
+      "大型春季音乐会",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fahrenheit",
+  "zh": "华氏温度",
+  "syllables": [
+   "fah",
+   "ren",
+   "heit"
+  ],
+  "tones": [
+   4,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Water boils at 212 degrees Fahrenheit.",
+    "zh": "水在 212 华氏度沸腾。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      0
+     ],
+     [
+      "212",
+      3
+     ],
+     [
+      "华氏度",
+      5
+     ],
+     [
+      "沸腾",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The thermometer shows 98 degrees Fahrenheit today.",
+    "zh": "温度计今天显示 98 华氏度。",
+    "g": 2,
+    "cz": [
+     [
+      "温度计",
+      1
+     ],
+     [
+      "今天",
+      6
+     ],
+     [
+      "显示",
+      2
+     ],
+     [
+      "98",
+      3
+     ],
+     [
+      "华氏度",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In America people often measure hot summer days in Fahrenheit instead of Celsius degrees.",
+    "zh": "在美国，人们常用华氏度而不是摄氏度来测量炎热的夏日。",
+    "g": 3,
+    "cz": [
+     [
+      "在美国",
+      0
+     ],
+     [
+      "人们",
+      2
+     ],
+     [
+      "常用",
+      3
+     ],
+     [
+      "华氏度",
+      9
+     ],
+     [
+      "而不是",
+      10
+     ],
+     [
+      "摄氏度",
+      12
+     ],
+     [
+      "来测量",
+      4
+     ],
+     [
+      "炎热的夏日",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "faint",
+  "zh": "微弱的",
+  "syllables": [
+   "faint"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "I heard a faint sound.",
+    "zh": "我听到微弱的声音。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "听到",
+      1
+     ],
+     [
+      "微弱的",
+      3
+     ],
+     [
+      "声音",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little cat made a faint cry for help.",
+    "zh": "小猫发出了微弱的求救声。",
+    "g": 2,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "发出了",
+      3
+     ],
+     [
+      "微弱的求救声",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The music was so faint that we moved closer to hear it.",
+    "zh": "音乐太微弱了，我们靠近一点才听到。",
+    "g": 3,
+    "cz": [
+     [
+      "音乐",
+      1
+     ],
+     [
+      "太微弱了",
+      4
+     ],
+     [
+      "我们",
+      6
+     ],
+     [
+      "靠近一点",
+      7
+     ],
+     [
+      "才听到",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "faithful",
+  "zh": "忠实的",
+  "syllables": [
+   "faith",
+   "ful"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My dog is very faithful.",
+    "zh": "我的狗非常忠实。",
+    "g": 1,
+    "cz": [
+     [
+      "我的狗",
+      0
+     ],
+     [
+      "非常",
+      3
+     ],
+     [
+      "忠实",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The faithful old horse carried the farmer for years.",
+    "zh": "这匹忠实的老公马载了农夫好多年。",
+    "g": 2,
+    "cz": [
+     [
+      "这匹忠实的",
+      1
+     ],
+     [
+      "老公马",
+      2
+     ],
+     [
+      "载了",
+      4
+     ],
+     [
+      "农夫",
+      5
+     ],
+     [
+      "好多年",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "A faithful friend stays with you when you are sad and needs nothing back.",
+    "zh": "忠实的朋友在你难过时陪着你，且不求回报。",
+    "g": 3,
+    "cz": [
+     [
+      "忠实的朋友",
+      1
+     ],
+     [
+      "在你难过时",
+      6
+     ],
+     [
+      "陪着你",
+      3
+     ],
+     [
+      "且不求回报",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "fame",
+  "zh": "名声",
+  "syllables": [
+   "fame"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The singer won great fame.",
+    "zh": "这位歌手赢得了巨大的名声。",
+    "g": 1,
+    "cz": [
+     [
+      "这位歌手",
+      1
+     ],
+     [
+      "赢得了",
+      2
+     ],
+     [
+      "巨大的名声",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "His famous soup brought fame to the small town.",
+    "zh": "他美味的汤给小镇带来了名声。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "美味的汤",
+      1
+     ],
+     [
+      "给小镇",
+      6
+     ],
+     [
+      "带来了",
+      3
+     ],
+     [
+      "名声",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young player found fame after his wonderful goal, but he stayed humble.",
+    "zh": "这位年轻球员在精彩进球后名声大噪，但他保持谦逊。",
+    "g": 3,
+    "cz": [
+     [
+      "这位年轻球员",
+      1
+     ],
+     [
+      "在",
+      6
+     ],
+     [
+      "精彩进球后",
+      8
+     ],
+     [
+      "名声大噪",
+      4
+     ],
+     [
+      "但他",
+      10
+     ],
+     [
+      "保持谦逊",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "famine",
+  "zh": "饥荒",
+  "syllables": [
+   "fam",
+   "ine"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The famine made people hungry.",
+    "zh": "饥荒使人们挨饿。",
+    "g": 1,
+    "cz": [
+     [
+      "饥荒",
+      1
+     ],
+     [
+      "使",
+      2
+     ],
+     [
+      "人们",
+      3
+     ],
+     [
+      "挨饿",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, a terrible famine hit this small village.",
+    "zh": "很久以前，一场可怕的饥荒袭击了这个小村庄。",
+    "g": 2,
+    "cz": [
+     [
+      "很久以前",
+      0
+     ],
+     [
+      "一场可怕的",
+      3
+     ],
+     [
+      "饥荒",
+      4
+     ],
+     [
+      "袭击了",
+      5
+     ],
+     [
+      "这个小村庄",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Today many countries work together so that no child will suffer from famine again.",
+    "zh": "如今许多国家共同努力，让每个孩子都不再遭受饥荒。",
+    "g": 3,
+    "cz": [
+     [
+      "如今",
+      0
+     ],
+     [
+      "许多国家",
+      1
+     ],
+     [
+      "共同努力",
+      3
+     ],
+     [
+      "让",
+      5
+     ],
+     [
+      "每个孩子",
+      8
+     ],
+     [
+      "不再遭受",
+      10
+     ],
+     [
+      "饥荒",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "farewell",
+  "zh": "告别",
+  "syllables": [
+   "fare",
+   "well"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We said farewell to summer.",
+    "zh": "我们向夏天告别。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "向",
+      3
+     ],
+     [
+      "夏天",
+      4
+     ],
+     [
+      "告别",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The students waved a warm farewell to their teacher.",
+    "zh": "学生们热情地向老师挥手告别。",
+    "g": 2,
+    "cz": [
+     [
+      "学生们",
+      1
+     ],
+     [
+      "热情地",
+      4
+     ],
+     [
+      "向",
+      6
+     ],
+     [
+      "挥手",
+      2
+     ],
+     [
+      "告别",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "At the airport, Grandma hugged everyone as a sweet farewell before boarding her plane.",
+    "zh": "在机场，奶奶拥抱了每个人，作为登机前甜蜜的告别。",
+    "g": 3,
+    "cz": [
+     [
+      "在机场",
+      1
+     ],
+     [
+      "奶奶",
+      3
+     ],
+     [
+      "拥抱了每个人",
+      4
+     ],
+     [
+      "作为",
+      6
+     ],
+     [
+      "登机前",
+      10
+     ],
+     [
+      "甜蜜的告别",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "farther",
+  "zh": "更远的",
+  "syllables": [
+   "far",
+   "ther"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "The bus stop is farther away.",
+    "zh": "公交站更远一些。",
+    "g": 1,
+    "cz": [
+     [
+      "公交站",
+      1
+     ],
+     [
+      "更远一些",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little bird flew farther than its brothers today.",
+    "zh": "小鸟今天飞得比它的兄弟们更远。",
+    "g": 2,
+    "cz": [
+     [
+      "小鸟",
+      1
+     ],
+     [
+      "今天",
+      8
+     ],
+     [
+      "飞得比它的兄弟们",
+      5
+     ],
+     [
+      "更远",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our map showed the town, but the village was even farther north.",
+    "zh": "地图上标着小镇，但那个村子还要更靠北边。",
+    "g": 3,
+    "cz": [
+     [
+      "地图",
+      1
+     ],
+     [
+      "上标着",
+      2
+     ],
+     [
+      "小镇",
+      3
+     ],
+     [
+      "但",
+      5
+     ],
+     [
+      "那个村子",
+      7
+     ],
+     [
+      "还要更靠北边",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]

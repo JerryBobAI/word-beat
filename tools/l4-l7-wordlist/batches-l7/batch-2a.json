@@ -1,0 +1,1825 @@
+[
+ {
+  "word": "bankruptcy",
+  "zh": "破产",
+  "syllables": [
+   "bank",
+   "rupt",
+   "cy"
+  ],
+  "tones": [
+   1,
+   4,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The company faced bankruptcy last year.",
+    "zh": "那家公司去年破产了。",
+    "g": 1,
+    "cz": [
+     [
+      "那家公司",
+      1
+     ],
+     [
+      "去年",
+      4
+     ],
+     [
+      "破产",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "His toy shop almost went into bankruptcy last summer.",
+    "zh": "他的玩具店去年夏天差点破产。",
+    "g": 2,
+    "cz": [
+     [
+      "他的玩具店",
+      2
+     ],
+     [
+      "去年夏天",
+      8
+     ],
+     [
+      "差点",
+      3
+     ],
+     [
+      "破产",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The old bakery avoided bankruptcy because families in our town bought lots of bread.",
+    "zh": "那家老面包店没有破产，因为我们镇上的家庭买了许多面包。",
+    "g": 3,
+    "cz": [
+     [
+      "那家老面包店",
+      2
+     ],
+     [
+      "没有破产",
+      4
+     ],
+     [
+      "镇上",
+      9
+     ],
+     [
+      "家庭",
+      6
+     ],
+     [
+      "面包",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "banquet",
+  "zh": "宴会",
+  "syllables": [
+   "ban",
+   "quet"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We enjoyed a big banquet.",
+    "zh": "我们享用了一场盛大的宴会。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "宴会",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The school held a banquet for the winning team.",
+    "zh": "学校为获胜的队伍举办了一场宴会。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "获胜的队伍",
+      8
+     ],
+     [
+      "宴会",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandma cooked all night to prepare a huge banquet for my birthday party tomorrow.",
+    "zh": "奶奶做了一整夜，为明天的生日聚会准备了一场盛大的宴会。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "生日聚会",
+      11
+     ],
+     [
+      "宴会",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "barge",
+  "zh": "驳船",
+  "syllables": [
+   "barge"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A long barge passed by.",
+    "zh": "一艘长长的驳船驶过。",
+    "g": 1,
+    "cz": [
+     [
+      "一艘长长的",
+      0
+     ],
+     [
+      "驳船",
+      2
+     ],
+     [
+      "驶过",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The big barge carried sand along the river.",
+    "zh": "那艘大驳船沿着河运送沙子。",
+    "g": 2,
+    "cz": [
+     [
+      "大驳船",
+      2
+     ],
+     [
+      "河",
+      6
+     ],
+     [
+      "沙子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The workers loaded heavy boxes onto the barge and sent it down the river.",
+    "zh": "工人们把沉重的箱子装上驳船，让它顺流而下。",
+    "g": 3,
+    "cz": [
+     [
+      "工人们",
+      1
+     ],
+     [
+      "箱子",
+      4
+     ],
+     [
+      "驳船",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "barley",
+  "zh": "大麦",
+  "syllables": [
+   "bar",
+   "ley"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The farmer grows golden barley.",
+    "zh": "农民种植金黄的大麦。",
+    "g": 1,
+    "cz": [
+     [
+      "农民",
+      1
+     ],
+     [
+      "金黄的",
+      3
+     ],
+     [
+      "大麦",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Barley grows tall in the sunny field.",
+    "zh": "大麦在阳光充足的田里长得很高。",
+    "g": 2,
+    "cz": [
+     [
+      "大麦",
+      0
+     ],
+     [
+      "田",
+      4
+     ],
+     [
+      "长得很高",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa makes warm soup with barley and vegetables when the weather gets cold.",
+    "zh": "天气变冷时，爷爷用大麦和蔬菜做热汤。",
+    "g": 3,
+    "cz": [
+     [
+      "天气变冷",
+      11
+     ],
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "大麦",
+      5
+     ],
+     [
+      "蔬菜",
+      7
+     ],
+     [
+      "热汤",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "barometer",
+  "zh": "气压计",
+  "syllables": [
+   "ba",
+   "rom",
+   "e",
+   "ter"
+  ],
+  "tones": [
+   4,
+   5,
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The barometer shows stormy weather.",
+    "zh": "气压计显示暴风雨天气。",
+    "g": 1,
+    "cz": [
+     [
+      "气压计",
+      1
+     ],
+     [
+      "显示",
+      2
+     ],
+     [
+      "暴风雨天气",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher uses a barometer in science class.",
+    "zh": "我们老师在科学课上使用气压计。",
+    "g": 2,
+    "cz": [
+     [
+      "我们老师",
+      1
+     ],
+     [
+      "科学课",
+      6
+     ],
+     [
+      "气压计",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little barometer on the wall dropped quickly, so Dad said rain was coming.",
+    "zh": "墙上的小气压计降得很快，所以爸爸说雨要来了。",
+    "g": 3,
+    "cz": [
+     [
+      "墙上",
+      4
+     ],
+     [
+      "气压计",
+      2
+     ],
+     [
+      "爸爸",
+      9
+     ],
+     [
+      "雨",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "baron",
+  "zh": "男爵",
+  "syllables": [
+   "ba",
+   "ron"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The baron lived in a castle.",
+    "zh": "男爵住在一座城堡里。",
+    "g": 1,
+    "cz": [
+     [
+      "男爵",
+      1
+     ],
+     [
+      "城堡",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "In the story, a kind baron helps poor villagers.",
+    "zh": "故事里，一位善良的男爵帮助穷苦的村民。",
+    "g": 2,
+    "cz": [
+     [
+      "故事里",
+      2
+     ],
+     [
+      "善良的男爵",
+      5
+     ],
+     [
+      "村民",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, a powerful baron ruled the land and protected the farmers living there.",
+    "zh": "很久以前，一位有权势的男爵统治这片土地，保护住在那里的农民。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      4
+     ],
+     [
+      "男爵",
+      7
+     ],
+     [
+      "土地",
+      10
+     ],
+     [
+      "农民",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "barren",
+  "zh": "贫瘠的",
+  "syllables": [
+   "bar",
+   "ren"
+  ],
+  "tones": [
+   4,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Nothing grows on barren land.",
+    "zh": "贫瘠的土地上什么也不长。",
+    "g": 1,
+    "cz": [
+     [
+      "贫瘠的",
+      3
+     ],
+     [
+      "土地",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The barren desert has almost no plants at all.",
+    "zh": "贫瘠的沙漠里几乎没有植物。",
+    "g": 2,
+    "cz": [
+     [
+      "贫瘠的沙漠",
+      1
+     ],
+     [
+      "植物",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The dry, barren field could not feed the animals, so the farmer moved away.",
+    "zh": "干旱贫瘠的田地养不活动物，所以农民搬走了。",
+    "g": 3,
+    "cz": [
+     [
+      "干旱",
+      1
+     ],
+     [
+      "贫瘠的",
+      2
+     ],
+     [
+      "田地",
+      3
+     ],
+     [
+      "动物",
+      8
+     ],
+     [
+      "农民",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "batch",
+  "zh": "一批",
+  "syllables": [
+   "batch"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Mom baked a batch of cookies.",
+    "zh": "妈妈烤了一批饼干。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "一批",
+      3
+     ],
+     [
+      "饼干",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The bakery sells each fresh batch before noon.",
+    "zh": "面包店在中午前卖完每批新鲜的面包。",
+    "g": 2,
+    "cz": [
+     [
+      "面包店",
+      1
+     ],
+     [
+      "中午前",
+      5
+     ],
+     [
+      "每批",
+      3
+     ],
+     [
+      "面包",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The class baked a big batch of muffins and shared them with the teachers.",
+    "zh": "全班烤了一大批玛芬，和老师们分享。",
+    "g": 3,
+    "cz": [
+     [
+      "全班",
+      1
+     ],
+     [
+      "一大批",
+      5
+     ],
+     [
+      "老师们",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bazaar",
+  "zh": "集市",
+  "syllables": [
+   "ba",
+   "zaar"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We bought toys at the bazaar.",
+    "zh": "我们在集市上买了玩具。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "集市",
+      3
+     ],
+     [
+      "玩具",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The school bazaar sells old books and snacks.",
+    "zh": "学校义卖会卖旧书和零食。",
+    "g": 2,
+    "cz": [
+     [
+      "学校义卖会",
+      2
+     ],
+     [
+      "旧书",
+      4
+     ],
+     [
+      "零食",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "At the spring bazaar, my sister sold handmade cards for the school library.",
+    "zh": "在春季集市上，姐姐卖手工卡片给学校图书馆。",
+    "g": 3,
+    "cz": [
+     [
+      "春季集市",
+      3
+     ],
+     [
+      "姐姐",
+      5
+     ],
+     [
+      "手工卡片",
+      7
+     ],
+     [
+      "图书馆",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bead",
+  "zh": "珠子",
+  "syllables": [
+   "bead"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The red bead rolled away.",
+    "zh": "红珠子滚走了。",
+    "g": 1,
+    "cz": [
+     [
+      "红珠子",
+      2
+     ],
+     [
+      "滚走了",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My sister strung small beads into a pretty bracelet.",
+    "zh": "姐姐把小珠子串成了漂亮的手链。",
+    "g": 2,
+    "cz": [
+     [
+      "姐姐",
+      1
+     ],
+     [
+      "珠子",
+      4
+     ],
+     [
+      "手链",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "We glued tiny beads onto a picture frame to make a shiny gift.",
+    "zh": "我们把小珠子粘在相框上，做了一份闪亮的礼物。",
+    "g": 3,
+    "cz": [
+     [
+      "小珠子",
+      3
+     ],
+     [
+      "相框",
+      6
+     ],
+     [
+      "礼物",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bearing",
+  "zh": "轴承",
+  "syllables": [
+   "bear",
+   "ing"
+  ],
+  "tones": [
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The wheel needs a new bearing.",
+    "zh": "这个轮子需要一个新轴承。",
+    "g": 1,
+    "cz": [
+     [
+      "轮子",
+      1
+     ],
+     [
+      "轴承",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Clean bearings help the skateboard roll smoothly.",
+    "zh": "干净的轴承让滑板滑得很顺。",
+    "g": 2,
+    "cz": [
+     [
+      "轴承",
+      1
+     ],
+     [
+      "滑板",
+      4
+     ],
+     [
+      "滑得很顺",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Dad showed me the little steel bearings inside the wheels of my new bike.",
+    "zh": "爸爸给我看了新自行车轮子里的小钢轴承。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "轮子",
+      9
+     ],
+     [
+      "钢轴承",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "beetle",
+  "zh": "甲虫",
+  "syllables": [
+   "bee",
+   "tle"
+  ],
+  "tones": [
+   1,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "A shiny green beetle crawled past.",
+    "zh": "一只闪亮的绿甲虫爬过。",
+    "g": 1,
+    "cz": [
+     [
+      "绿甲虫",
+      3
+     ],
+     [
+      "爬过",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little beetle hid under a big leaf.",
+    "zh": "小甲虫躲在一片大叶子下面。",
+    "g": 2,
+    "cz": [
+     [
+      "小甲虫",
+      2
+     ],
+     [
+      "叶子",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "In science class, we watched a beetle climb up the side of the jar.",
+    "zh": "科学课上，我们看甲虫沿着罐子边往上爬。",
+    "g": 3,
+    "cz": [
+     [
+      "科学课",
+      2
+     ],
+     [
+      "甲虫",
+      6
+     ],
+     [
+      "罐子",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "beneficiary",
+  "zh": "受益人",
+  "syllables": [
+   "ben",
+   "e",
+   "fi",
+   "ci",
+   "ar",
+   "y"
+  ],
+  "tones": [
+   1,
+   5,
+   1,
+   5,
+   5,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The charity helped many beneficiaries.",
+    "zh": "慈善机构帮助了许多受益人。",
+    "g": 1,
+    "cz": [
+     [
+      "慈善机构",
+      1
+     ],
+     [
+      "受益人",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Each beneficiary of the fund gets new school books.",
+    "zh": "基金的每位受益人都拿到新书。",
+    "g": 2,
+    "cz": [
+     [
+      "基金",
+      4
+     ],
+     [
+      "受益人",
+      1
+     ],
+     [
+      "新书",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The kind man gave money to the hospital, and sick children became the beneficiaries.",
+    "zh": "好心的男人把钱捐给医院，生病的孩子成了受益人。",
+    "g": 3,
+    "cz": [
+     [
+      "医院",
+      7
+     ],
+     [
+      "孩子",
+      10
+     ],
+     [
+      "受益人",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "benign",
+  "zh": "良性的",
+  "syllables": [
+   "be",
+   "nign"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The doctor said it was benign.",
+    "zh": "医生说那是良性的。",
+    "g": 1,
+    "cz": [
+     [
+      "医生",
+      1
+     ],
+     [
+      "良性的",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The benign lump will not hurt him.",
+    "zh": "良性的肿块不会伤害他。",
+    "g": 2,
+    "cz": [
+     [
+      "良性的肿块",
+      1
+     ],
+     [
+      "伤害",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandma was worried, but the doctor said the benign growth would never hurt her.",
+    "zh": "奶奶很担心，但医生说良性的肿瘤永远不会伤害她。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "医生",
+      5
+     ],
+     [
+      "良性的",
+      8
+     ],
+     [
+      "伤害",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bestow",
+  "zh": "授予",
+  "syllables": [
+   "be",
+   "stow"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The king will bestow an award.",
+    "zh": "国王将授予一个奖项。",
+    "g": 1,
+    "cz": [
+     [
+      "国王",
+      1
+     ],
+     [
+      "授予",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The queen will bestow a medal on the firefighter.",
+    "zh": "女王将给消防员授予一枚奖章。",
+    "g": 2,
+    "cz": [
+     [
+      "女王",
+      1
+     ],
+     [
+      "消防员",
+      7
+     ],
+     [
+      "授予",
+      3
+     ],
+     [
+      "奖章",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "At assembly, the headmaster will bestow a special prize on the winning team.",
+    "zh": "在全校集会上，校长将给获胜队伍授予一个特别奖。",
+    "g": 3,
+    "cz": [
+     [
+      "校长",
+      3
+     ],
+     [
+      "获胜队伍",
+      11
+     ],
+     [
+      "授予",
+      5
+     ],
+     [
+      "特别奖",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "beware",
+  "zh": "当心",
+  "syllables": [
+   "be",
+   "ware"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Beware of the big dog.",
+    "zh": "当心那条大狗。",
+    "g": 1,
+    "cz": [
+     [
+      "当心",
+      0
+     ],
+     [
+      "大狗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The sign says, Beware of falling rocks here.",
+    "zh": "牌子上写着：此处当心落石。",
+    "g": 2,
+    "cz": [
+     [
+      "牌子上",
+      1
+     ],
+     [
+      "当心",
+      3
+     ],
+     [
+      "落石",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Mom told us to beware of wet paint on the bench before sitting down.",
+    "zh": "妈妈让我们当心长椅上未干的油漆，然后再坐下。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "当心",
+      4
+     ],
+     [
+      "长椅",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bewilder",
+  "zh": "使困惑",
+  "syllables": [
+   "be",
+   "wil",
+   "der"
+  ],
+  "tones": [
+   2,
+   1,
+   5
+  ],
+  "lv": 7,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The magic trick bewildered everyone.",
+    "zh": "魔术把大家都弄困惑了。",
+    "g": 1,
+    "cz": [
+     [
+      "魔术",
+      1
+     ],
+     [
+      "困惑",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The hard math problem bewildered most of the students.",
+    "zh": "这道很难的数学题让大多数学生困惑。",
+    "g": 2,
+    "cz": [
+     [
+      "数学题",
+      2
+     ],
+     [
+      "学生",
+      7
+     ],
+     [
+      "困惑",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The strange new rules bewildered the new students on their first day at school.",
+    "zh": "奇怪的新规定让新生们在开学第一天就很困惑。",
+    "g": 3,
+    "cz": [
+     [
+      "新生",
+      5
+     ],
+     [
+      "第一天",
+      10
+     ],
+     [
+      "困惑",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bias",
+  "zh": "偏见",
+  "syllables": [
+   "bi",
+   "as"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The judge showed clear bias.",
+    "zh": "裁判表现出明显的偏见。",
+    "g": 1,
+    "cz": [
+     [
+      "裁判",
+      1
+     ],
+     [
+      "偏见",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A good referee must judge the game without bias.",
+    "zh": "好的裁判必须不带偏见地评判比赛。",
+    "g": 2,
+    "cz": [
+     [
+      "裁判",
+      2
+     ],
+     [
+      "偏见",
+      7
+     ],
+     [
+      "比赛",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The teacher checks her bias so every student gets a fair chance to answer.",
+    "zh": "老师审视自己的偏见，让每个学生都有公平的回答机会。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "偏见",
+      4
+     ],
+     [
+      "学生",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "biased",
+  "zh": "有偏见的",
+  "syllables": [
+   "bi",
+   "as",
+   "ed"
+  ],
+  "tones": [
+   1,
+   5,
+   3
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That referee is totally biased.",
+    "zh": "那个裁判完全有偏见。",
+    "g": 1,
+    "cz": [
+     [
+      "裁判",
+      1
+     ],
+     [
+      "有偏见",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Picking your best friend as judge seems biased.",
+    "zh": "选你最好的朋友当裁判显得有偏见。",
+    "g": 2,
+    "cz": [
+     [
+      "最好的朋友",
+      3
+     ],
+     [
+      "裁判",
+      5
+     ],
+     [
+      "有偏见",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The contest results felt biased because half of the judges came from one school.",
+    "zh": "比赛结果显得有偏见，因为一半评委来自同一所学校。",
+    "g": 3,
+    "cz": [
+     [
+      "比赛结果",
+      1
+     ],
+     [
+      "有偏见",
+      4
+     ],
+     [
+      "评委",
+      9
+     ],
+     [
+      "学校",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "biotech",
+  "zh": "生物技术",
+  "syllables": [
+   "bi",
+   "o",
+   "tech"
+  ],
+  "tones": [
+   1,
+   5,
+   4
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My cousin works in biotech.",
+    "zh": "我表哥在生物技术行业工作。",
+    "g": 1,
+    "cz": [
+     [
+      "表哥",
+      1
+     ],
+     [
+      "生物技术",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The biotech lab grows stronger rice plants for farmers.",
+    "zh": "生物技术实验室为农民培育更强壮的水稻。",
+    "g": 2,
+    "cz": [
+     [
+      "生物技术",
+      1
+     ],
+     [
+      "农民",
+      7
+     ],
+     [
+      "水稻",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Scientists at the biotech company study tiny cells to find new medicines.",
+    "zh": "生物技术公司的科学家研究微小的细胞来寻找新药物。",
+    "g": 3,
+    "cz": [
+     [
+      "生物技术",
+      3
+     ],
+     [
+      "科学家",
+      0
+     ],
+     [
+      "细胞",
+      7
+     ],
+     [
+      "药物",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bitterness",
+  "zh": "苦味",
+  "syllables": [
+   "bit",
+   "ter",
+   "ness"
+  ],
+  "tones": [
+   1,
+   5,
+   1
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The medicine left strong bitterness.",
+    "zh": "这药留下了浓浓的苦味。",
+    "g": 1,
+    "cz": [
+     [
+      "药",
+      1
+     ],
+     [
+      "苦味",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He drank the tea and felt its bitterness.",
+    "zh": "他喝了茶，立刻感觉到了苦味。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "茶",
+      3
+     ],
+     [
+      "苦味",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandma says a little bitterness in vegetables is normal and even good for you.",
+    "zh": "奶奶说蔬菜里有一点苦味很正常，甚至对你有好处。",
+    "g": 3,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "蔬菜",
+      6
+     ],
+     [
+      "苦味",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bizarre",
+  "zh": "怪异的",
+  "syllables": [
+   "bi",
+   "zar",
+   "re"
+  ],
+  "tones": [
+   2,
+   4,
+   5
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He wore a bizarre hat today.",
+    "zh": "他今天戴了一顶怪异的帽子。",
+    "g": 1,
+    "cz": [
+     [
+      "怪异的",
+      3
+     ],
+     [
+      "帽子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The clown wore bizarre clothes and made us laugh.",
+    "zh": "小丑穿着怪异的衣服，逗得我们大笑。",
+    "g": 2,
+    "cz": [
+     [
+      "小丑",
+      1
+     ],
+     [
+      "怪异的衣服",
+      3
+     ],
+     [
+      "大笑",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "At the costume party, my friend wore a bizarre outfit made of leaves.",
+    "zh": "在化装舞会上，我的朋友穿了一身树叶做的怪异服装。",
+    "g": 3,
+    "cz": [
+     [
+      "朋友",
+      5
+     ],
+     [
+      "树叶",
+      12
+     ],
+     [
+      "怪异服装",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "blacksmith",
+  "zh": "铁匠",
+  "syllables": [
+   "black",
+   "smith"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The blacksmith makes iron tools.",
+    "zh": "铁匠制作铁制工具。",
+    "g": 1,
+    "cz": [
+     [
+      "铁匠",
+      1
+     ],
+     [
+      "工具",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We watched a blacksmith bend hot metal there.",
+    "zh": "我们看到铁匠在那里敲打热金属。",
+    "g": 2,
+    "cz": [
+     [
+      "铁匠",
+      3
+     ],
+     [
+      "金属",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, each village had a blacksmith who made nails and farm tools.",
+    "zh": "很久以前，每个村子都有铁匠打钉子和农具。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      4
+     ],
+     [
+      "村子",
+      3
+     ],
+     [
+      "铁匠",
+      6
+     ],
+     [
+      "农具",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bleach",
+  "zh": "漂白剂",
+  "syllables": [
+   "bleach"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 7,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Mom uses bleach to clean.",
+    "zh": "妈妈用漂白剂来清洁。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "漂白剂",
+      2
+     ],
+     [
+      "清洁",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad put some bleach in the white clothes.",
+    "zh": "爸爸在白衣服里放了些漂白剂。",
+    "g": 2,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "白衣服",
+      6
+     ],
+     [
+      "漂白剂",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The janitor mixed bleach with water to clean the classroom floor after art class.",
+    "zh": "保洁员把漂白剂和水混合，在美术课后清洁教室地板。",
+    "g": 3,
+    "cz": [
+     [
+      "保洁员",
+      1
+     ],
+     [
+      "漂白剂",
+      3
+     ],
+     [
+      "水",
+      5
+     ],
+     [
+      "教室",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "bleak",
+  "zh": "荒凉的",
+  "syllables": [
+   "bleak"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 7,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The winter field looked bleak.",
+    "zh": "冬天的田野看起来很荒凉。",
+    "g": 1,
+    "cz": [
+     [
+      "田野",
+      2
+     ],
+     [
+      "荒凉",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The bleak hillside had no trees or grass.",
+    "zh": "荒凉的山坡上没有树也没有草。",
+    "g": 2,
+    "cz": [
+     [
+      "荒凉的山坡",
+      1
+     ],
+     [
+      "树",
+      5
+     ],
+     [
+      "草",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After the dry summer, the green garden looked brown and bleak in October.",
+    "zh": "干旱的夏天过后，绿色的花园在十月显得枯黄又荒凉。",
+    "g": 3,
+    "cz": [
+     [
+      "夏天",
+      3
+     ],
+     [
+      "花园",
+      6
+     ],
+     [
+      "荒凉",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]

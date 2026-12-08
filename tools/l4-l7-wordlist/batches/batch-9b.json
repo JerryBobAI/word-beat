@@ -1,0 +1,52 @@
+[
+ {"word": "wolf", "zh": "狼", "syllables": ["wolf"], "tones": [4], "lv": 4, "pos": "n", "sents": [
+  {"t": "The wolf runs fast.", "zh": "狼跑得很快。", "g": 1, "cz": [["狼",1],["跑",2],["快",3]]},
+  {"t": "A little wolf lives in the forest.", "zh": "一只小狼住在森林里。", "g": 2, "cz": [["小狼",2],["住在",3],["森林",6]]},
+  {"t": "In the story, a kind girl helps a lost wolf find its way home.", "zh": "在故事里，善良的女孩帮助迷路的狼找到回家的路。", "g": 3, "cz": [["故事",2],["善良的",4],["帮助",6],["迷路的",8],["狼",9]]}
+ ]},
+ {"word": "word", "zh": "单词；话", "syllables": ["word"], "tones": [4], "lv": 4, "pos": "n", "sents": [
+  {"t": "I know this word.", "zh": "我认识这个单词。", "g": 1, "cz": [["我",0],["认识",1],["单词",3]]},
+  {"t": "Can you spell the word for me?", "zh": "你能为我拼一下这个单词吗？", "g": 2, "cz": [["你",1],["我",6],["拼",2],["单词",4]]},
+  {"t": "Our English teacher asks us to learn ten new words every day for homework.", "zh": "我们的英语老师要求我们每天学习十个新单词作为作业。", "g": 3, "cz": [["老师",2],["学习",6],["单词",9],["作业",13]]}
+ ]},
+ {"word": "worker", "zh": "工人", "syllables": ["work","er"], "tones": [2,4], "lv": 4, "pos": "n", "sents": [
+  {"t": "He is a worker.", "zh": "他是一名工人。", "g": 1, "cz": [["他",0],["工人",3]]},
+  {"t": "The worker fixes cars very well.", "zh": "这位工人修车修得非常好。", "g": 2, "cz": [["工人",1],["修车",2],["非常好",5]]},
+  {"t": "Every worker in the factory wears a helmet before starting the machines each morning.", "zh": "每天早晨，工厂里的每个工人在开动机器前都戴上安全头盔。", "g": 3, "cz": [["早晨",13],["工厂",4],["工人",1],["机器",12],["头盔",8]]}
+ ]},
+ {"word": "would", "zh": "愿意；将会", "syllables": ["would"], "tones": [3], "lv": 4, "pos": "v", "sents": [
+  {"t": "I would like tea.", "zh": "我想要茶。", "g": 1, "cz": [["我",0],["想要",1],["茶",3]]},
+  {"t": "Would you help me carry this box?", "zh": "你愿意帮我搬这个箱子吗？", "g": 2, "cz": [["你",1],["愿意",0],["搬",4],["箱子",6]]},
+  {"t": "She said she would visit her grandparents in the countryside during the summer holidays.", "zh": "她说她暑假会去看望乡下的祖父母。", "g": 3, "cz": [["她",0],["暑假",12],["会",3],["看望",4],["祖父母",6]]}
+ ]},
+ {"word": "wound", "zh": "伤口", "syllables": ["wound"], "tones": [3], "lv": 4, "pos": "n", "sents": [
+  {"t": "The wound hurts a lot.", "zh": "伤口很疼。", "g": 1, "cz": [["伤口",1],["疼",2]]},
+  {"t": "The nurse cleaned my wound gently.", "zh": "护士轻轻清洗了我的伤口。", "g": 2, "cz": [["护士",1],["清洗",2],["伤口",4]]},
+  {"t": "The doctor put a clean bandage on the wound to help it heal quickly.", "zh": "医生在伤口上敷了干净的绷带，帮助它快速愈合。", "g": 3, "cz": [["医生",1],["伤口",8],["绷带",5],["愈合",12]]}
+ ]},
+ {"word": "yard", "zh": "院子", "syllables": ["yard"], "tones": [2], "lv": 4, "pos": "n", "sents": [
+  {"t": "The yard is big.", "zh": "院子很大。", "g": 1, "cz": [["院子",1],["很大",3]]},
+  {"t": "We play football in the yard.", "zh": "我们在院子里踢足球。", "g": 2, "cz": [["我们",0],["院子",5],["踢足球",1]]},
+  {"t": "My father plants flowers in the yard every spring, and they look really lovely.", "zh": "每年春天，爸爸都在院子里种花，它们看起来非常美丽。", "g": 3, "cz": [["春天",8],["爸爸",1],["院子",6],["美丽",12]]}
+ ]},
+ {"word": "yours", "zh": "你的", "syllables": ["yours"], "tones": [3], "lv": 4, "pos": "pron", "sents": [
+  {"t": "This book is yours.", "zh": "这本书是你的。", "g": 1, "cz": [["这本书",0],["你的",3]]},
+  {"t": "Is this blue pen yours or mine?", "zh": "这支蓝笔是你的还是我的？", "g": 2, "cz": [["蓝笔",2],["你的",4],["我的",6]]},
+  {"t": "I found this scarf in the classroom, so tell me if it is yours.", "zh": "我在教室里发现了这条围巾，告诉我它是不是你的。", "g": 3, "cz": [["我",0],["教室",5],["围巾",3],["告诉",8],["你的",13]]}
+ ]},
+ {"word": "yourself", "zh": "你自己", "syllables": ["your","self"], "tones": [2,4], "lv": 4, "pos": "pron", "sents": [
+  {"t": "Help yourself to some cake.", "zh": "请你自己拿些蛋糕。", "g": 1, "cz": [["你自己",1],["蛋糕",4]]},
+  {"t": "You can cook the meal by yourself today.", "zh": "今天你可以自己做这顿饭。", "g": 2, "cz": [["今天",7],["你",0],["自己做",6],["饭",4]]},
+  {"t": "Look at yourself in the mirror each morning and remember to smile brightly.", "zh": "每天早晨照照镜子里的你自己，记得开心地微笑。", "g": 3, "cz": [["早晨",6],["镜子",5],["你自己",2],["微笑",11]]}
+ ]},
+ {"word": "yourselves", "zh": "你们自己", "syllables": ["your","selves"], "tones": [2,4], "lv": 4, "pos": "pron", "sents": [
+  {"t": "Enjoy yourselves at the party.", "zh": "请你们自己尽情享受聚会。", "g": 1, "cz": [["你们自己",1],["聚会",4]]},
+  {"t": "Did you paint the room yourselves?", "zh": "这个房间是你们自己刷的吗？", "g": 2, "cz": [["房间",4],["你们自己",5],["刷",2]]},
+  {"t": "The teacher said you should finish the project yourselves without help from your parents.", "zh": "老师说你们应该不靠父母帮忙，自己完成这个项目。", "g": 3, "cz": [["老师",1],["你们",3],["父母",13],["自己",8],["项目",7]]}
+ ]},
+ {"word": "zebra", "zh": "斑马", "syllables": ["ze","bra"], "tones": [4,2], "lv": 4, "pos": "n", "sents": [
+  {"t": "The zebra has stripes.", "zh": "斑马有条纹。", "g": 1, "cz": [["斑马",1],["条纹",3]]},
+  {"t": "A zebra looks like a small horse.", "zh": "斑马看起来像一匹小马。", "g": 2, "cz": [["斑马",1],["看起来",2],["小马",6]]},
+  {"t": "At the zoo, we watched a zebra eat grass while its baby stood nearby.", "zh": "在动物园里，我们看到一只斑马在吃草，它的宝宝就站在附近。", "g": 3, "cz": [["动物园",2],["斑马",6],["吃草",7],["宝宝",11]]}
+ ]}
+]

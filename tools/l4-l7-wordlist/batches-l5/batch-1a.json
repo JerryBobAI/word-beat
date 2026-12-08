@@ -1,0 +1,327 @@
+[
+ {
+  "word": "adolescent",
+  "zh": "青少年",
+  "syllables": ["ad", "o", "les", "cent"],
+  "tones": [3, 5, 1, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The adolescent loves basketball.", "zh": "这个青少年爱打篮球。", "g": 1, "cz": [["青少年", 1], ["爱打篮球", 2]]},
+   {"t": "Each adolescent in the class joined the club.", "zh": "班里每个青少年都参加了俱乐部。", "g": 2, "cz": [["班里", 2], ["每个青少年", 1], ["都参加了", 5], ["俱乐部", 7]]},
+   {"t": "Every adolescent needs about nine hours of sleep to stay healthy and grow well.", "zh": "每个青少年都需要大约九小时睡眠来保持健康。", "g": 3, "cz": [["每个", 0], ["青少年", 1], ["需要", 2], ["大约", 3], ["九小时", 4], ["睡眠", 7], ["保持健康", 10]]}
+  ]
+ },
+ {
+  "word": "adopt",
+  "zh": "收养",
+  "syllables": ["a", "dopt"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "They adopt a cat.", "zh": "他们收养了一只猫。", "g": 1, "cz": [["他们", 0], ["收养", 1], ["猫", 3]]},
+   {"t": "Many families adopt children from other countries.", "zh": "许多家庭收养来自其他国家的孩子。", "g": 2, "cz": [["许多", 0], ["家庭", 1], ["收养", 2], ["其他国家", 5], ["孩子", 3]]},
+   {"t": "The kind family decided to adopt a little girl last spring.", "zh": "这好心的家庭决定去年春天收养一个小女孩。", "g": 3, "cz": [["这好心的家庭", 2], ["决定", 3], ["去年春天", 9], ["收养", 5], ["小女孩", 8]]}
+  ]
+ },
+ {
+  "word": "adore",
+  "zh": "深爱",
+  "syllables": ["a", "dore"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "I adore my grandma.", "zh": "我深爱我的奶奶。", "g": 1, "cz": [["我", 0], ["深爱", 1], ["奶奶", 3]]},
+   {"t": "My little sister adores funny cartoon books.", "zh": "我妹妹非常喜欢有趣的漫画书。", "g": 2, "cz": [["我妹妹", 2], ["非常喜欢", 3], ["漫画书", 6]]},
+   {"t": "Grandpa adores the quiet garden because all his lovely flowers grow there.", "zh": "爷爷深爱那座安静的花园，因为他所有可爱的花都长在那里。", "g": 3, "cz": [["爷爷", 0], ["深爱", 1], ["安静的花园", 4], ["可爱的花", 9]]}
+  ]
+ },
+ {
+  "word": "adult",
+  "zh": "成年人",
+  "syllables": ["a", "dult"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The adult smiled at us.", "zh": "那位成年人朝我们微笑。", "g": 1, "cz": [["那位", 0], ["成年人", 1], ["微笑", 2]]},
+   {"t": "An adult must open the door for you.", "zh": "成年人必须为你开门。", "g": 2, "cz": [["成年人", 1], ["必须", 2], ["开门", 3]]},
+   {"t": "When you become an adult, you can learn to drive a car.", "zh": "当你成为成年人后，就可以学开车了。", "g": 3, "cz": [["当你", 1], ["成为", 2], ["成年人", 4], ["开车", 9]]}
+  ]
+ },
+ {
+  "word": "advance",
+  "zh": "前进",
+  "syllables": ["ad", "vance"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "We advance to level two.", "zh": "我们前进到第二关。", "g": 1, "cz": [["我们", 0], ["前进", 1], ["第二关", 4]]},
+   {"t": "The ducks advance toward the pond for food.", "zh": "鸭子们朝池塘前进觅食。", "g": 2, "cz": [["鸭子们", 1], ["朝池塘", 3], ["前进", 2]]},
+   {"t": "The penguins advance slowly across the ice to reach the sea.", "zh": "企鹅们在冰上缓慢前进以到达大海。", "g": 3, "cz": [["企鹅们", 1], ["缓慢", 3], ["前进", 2], ["大海", 10]]}
+  ]
+ },
+ {
+  "word": "advertise",
+  "zh": "做广告",
+  "syllables": ["ad", "ver", "tise"],
+  "tones": [3, 1, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "They advertise the new toy.", "zh": "他们给新玩具做广告。", "g": 1, "cz": [["他们", 0], ["新玩具", 3], ["做广告", 1]]},
+   {"t": "The shop advertises its sweet bread on TV.", "zh": "这家商店在电视上为它的甜面包做广告。", "g": 2, "cz": [["商店", 1], ["在电视上", 6], ["甜面包", 4], ["做广告", 2]]},
+   {"t": "Many companies advertise their products online so more people can see them easily.", "zh": "许多公司在网上为它们的产品做广告，这样更多人能轻松看到。", "g": 3, "cz": [["许多公司", 1], ["在网上", 5], ["产品", 4], ["做广告", 2], ["更多人", 7]]}
+  ]
+ },
+ {
+  "word": "advocate",
+  "zh": "提倡",
+  "syllables": ["ad", "vo", "cate"],
+  "tones": [2, 1, 5],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Teachers advocate safe habits.", "zh": "老师们提倡安全习惯。", "g": 1, "cz": [["老师们", 0], ["提倡", 1], ["安全习惯", 2]]},
+   {"t": "Our school advocates reading for twenty minutes every day.", "zh": "我们学校提倡每天阅读二十分钟。", "g": 2, "cz": [["我们学校", 1], ["提倡", 2], ["每天", 7], ["阅读", 3], ["二十分钟", 5]]},
+   {"t": "The doctor advocates eating more vegetables because they keep our bodies strong.", "zh": "这位医生提倡多吃蔬菜，因为它们让我们的身体强壮。", "g": 3, "cz": [["医生", 1], ["提倡", 2], ["蔬菜", 5], ["身体", 10], ["强壮", 11]]}
+  ]
+ },
+ {
+  "word": "aeroplane",
+  "zh": "飞机",
+  "syllables": ["aer", "o", "plane"],
+  "tones": [3, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The aeroplane flies very high.", "zh": "飞机飞得很高。", "g": 1, "cz": [["飞机", 1], ["飞得", 2], ["很高", 4]]},
+   {"t": "We saw a big aeroplane above the clouds.", "zh": "我们看见云层上方有一架大飞机。", "g": 2, "cz": [["我们", 0], ["看见", 1], ["云层", 6], ["大飞机", 4]]},
+   {"t": "My uncle flies an aeroplane and takes visitors over the beautiful city.", "zh": "我叔叔驾驶飞机，带游客飞越这座美丽的城市。", "g": 3, "cz": [["我叔叔", 1], ["飞机", 4], ["游客", 7], ["美丽的城市", 10]]}
+  ]
+ },
+ {
+  "word": "affair",
+  "zh": "事务；事情",
+  "syllables": ["af", "fair"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Mom talks about family affairs.", "zh": "妈妈谈论家里的事务。", "g": 1, "cz": [["妈妈", 0], ["谈论", 1], ["家里的事务", 4]]},
+   {"t": "Dad handles business affairs at his office every day.", "zh": "爸爸每天在办公室处理商务事务。", "g": 2, "cz": [["爸爸", 0], ["每天", 7], ["商务事务", 3]]},
+   {"t": "The head teacher discussed many school affairs at the meeting this morning.", "zh": "校长在今天上午的会议上讨论了许多学校事务。", "g": 3, "cz": [["校长", 1], ["今天上午", 10], ["讨论", 3], ["学校事务", 6]]}
+  ]
+ },
+ {
+  "word": "affection",
+  "zh": "喜爱；慈爱",
+  "syllables": ["af", "fec", "tion"],
+  "tones": [2, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "She shows affection to her cat.", "zh": "她对她的猫表达喜爱。", "g": 1, "cz": [["她", 0], ["猫", 5], ["表达", 1], ["喜爱", 2]]},
+   {"t": "The old dog looks at the boy with affection.", "zh": "这只老狗深情地看着男孩。", "g": 2, "cz": [["老狗", 2], ["深情", 8], ["男孩", 6]]},
+   {"t": "Grandma's affection warms the whole house on cold winter evenings.", "zh": "寒冷的冬夜，奶奶的慈爱温暖着整个房子。", "g": 3, "cz": [["冬夜", 8], ["奶奶的", 0], ["慈爱", 1], ["温暖", 2], ["房子", 5]]}
+  ]
+ },
+ {
+  "word": "africa",
+  "zh": "非洲",
+  "syllables": ["af", "ri", "ca"],
+  "tones": [2, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Africa is a big place.", "zh": "非洲是个很大的地方。", "g": 1, "cz": [["非洲", 0], ["很大", 3], ["地方", 4]]},
+   {"t": "Many wild animals live in Africa.", "zh": "许多野生动物生活在非洲。", "g": 2, "cz": [["许多", 0], ["野生动物", 2], ["非洲", 5]]},
+   {"t": "My teacher showed us photos of lions and rivers in Africa last week.", "zh": "上周老师给我们看了非洲狮子和河流的照片。", "g": 3, "cz": [["上周", 11], ["老师", 1], ["非洲", 10], ["狮子", 6], ["照片", 4]]}
+  ]
+ },
+ {
+  "word": "african",
+  "zh": "非洲的；非洲人",
+  "syllables": ["af", "ri", "can"],
+  "tones": [2, 1, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "I like African drums.", "zh": "我喜欢非洲的鼓。", "g": 1, "cz": [["我", 0], ["喜欢", 1], ["非洲的", 2], ["鼓", 3]]},
+   {"t": "This African story is about a clever rabbit.", "zh": "这个非洲故事讲的是一只聪明的兔子。", "g": 2, "cz": [["非洲", 1], ["故事", 2], ["聪明的兔子", 7]]},
+   {"t": "Our music teacher played some beautiful African songs for the whole class.", "zh": "我们的音乐老师为全班播放了一些动听的非洲歌曲。", "g": 3, "cz": [["音乐老师", 2], ["全班", 10], ["非洲歌曲", 6]]}
+  ]
+ },
+ {
+  "word": "afterward",
+  "zh": "后来；之后",
+  "syllables": ["af", "ter", "ward"],
+  "tones": [2, 1, 5],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "Afterward, we played outside.", "zh": "后来我们在外面玩。", "g": 1, "cz": [["后来", 0], ["在外面玩", 3]]},
+   {"t": "We finished dinner, and afterward we took a walk.", "zh": "我们吃完晚饭，之后出去散步。", "g": 2, "cz": [["我们", 0], ["吃完", 1], ["晚饭", 2], ["之后", 4], ["散步", 8]]},
+   {"t": "The show ended at eight, and afterward everyone shared ice cream in the park.", "zh": "演出八点结束，之后大家在公园里分吃了冰淇淋。", "g": 3, "cz": [["演出", 0], ["八点", 4], ["结束", 2], ["之后", 6], ["大家", 7], ["公园", 12], ["冰淇淋", 9]]}
+  ]
+ },
+ {
+  "word": "agency",
+  "zh": "代理机构",
+  "syllables": ["a", "gen", "cy"],
+  "tones": [2, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad works at an agency.", "zh": "爸爸在一家代理机构工作。", "g": 1, "cz": [["爸爸", 0], ["代理机构", 4], ["工作", 1]]},
+   {"t": "The travel agency plans fun trips for families.", "zh": "这家旅行社为家庭规划有趣的旅行。", "g": 2, "cz": [["旅行社", 2], ["家庭", 7], ["有趣的旅行", 5]]},
+   {"t": "My aunt works for a news agency and writes stories about animals.", "zh": "我姑姑在一家新闻社工作，写关于动物的故事。", "g": 3, "cz": [["我姑姑", 1], ["新闻社", 6], ["写", 8], ["动物", 11]]}
+  ]
+ },
+ {
+  "word": "agenda",
+  "zh": "议程；日程",
+  "syllables": ["a", "gen", "da"],
+  "tones": [2, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Look at the meeting agenda.", "zh": "看看会议议程。", "g": 1, "cz": [["看看", 0], ["会议", 3], ["议程", 4]]},
+   {"t": "Our class agenda shows art after lunch.", "zh": "我们班的日程表显示午饭后是美术课。", "g": 2, "cz": [["我们班", 1], ["日程表", 2], ["午饭后", 5], ["美术", 4]]},
+   {"t": "The teacher wrote the agenda on the board so everyone knew the plan.", "zh": "老师把议程写在黑板上，这样每个人都知道计划。", "g": 3, "cz": [["老师", 1], ["议程", 4], ["黑板", 7], ["每个人", 9], ["计划", 12]]}
+  ]
+ },
+ {
+  "word": "agent",
+  "zh": "特工；代理人",
+  "syllables": ["a", "gent"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The secret agent has a plan.", "zh": "这名特工有一个计划。", "g": 1, "cz": [["特工", 2], ["有一个", 3], ["计划", 5]]},
+   {"t": "My favorite agent catches bad guys in the movie.", "zh": "在这部电影里，我最喜欢的特工抓住坏人。", "g": 2, "cz": [["电影", 7], ["最喜欢的", 1], ["特工", 2], ["抓住", 3]]},
+   {"t": "The clever agent hid behind the door and waited for the right moment.", "zh": "聪明的特工躲在门后，等待合适的时机。", "g": 3, "cz": [["聪明的", 1], ["特工", 2], ["门", 6], ["等待", 8], ["时机", 12]]}
+  ]
+ },
+ {
+  "word": "aggression",
+  "zh": "攻击性；侵犯",
+  "syllables": ["ag", "gres", "sion"],
+  "tones": [2, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The dog's aggression scared the cat.", "zh": "那只狗的攻击性吓到了猫。", "g": 1, "cz": [["狗的", 1], ["攻击性", 2], ["吓到了", 3], ["猫", 5]]},
+   {"t": "Trainers teach dogs to calm down and stop aggression.", "zh": "训练师教狗冷静下来并停止攻击行为。", "g": 2, "cz": [["训练师", 0], ["教", 1], ["冷静下来", 4], ["攻击行为", 8]]},
+   {"t": "Some animals use aggression to protect their homes from other animals.", "zh": "一些动物用攻击来保护自己的家园。", "g": 3, "cz": [["一些动物", 1], ["攻击", 3], ["保护", 5], ["家园", 7]]}
+  ]
+ },
+ {
+  "word": "agricultural",
+  "zh": "农业的",
+  "syllables": ["ag", "ri", "cul", "tur", "al"],
+  "tones": [2, 1, 1, 5, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Grandpa knows agricultural work well.", "zh": "爷爷熟悉农业工作。", "g": 1, "cz": [["爷爷", 0], ["农业", 2], ["工作", 4]]},
+   {"t": "Our town has a big agricultural show every autumn.", "zh": "我们镇每年秋天都有大型农业展。", "g": 2, "cz": [["我们镇", 1], ["秋天", 7], ["大型", 4], ["农业展", 5]]},
+   {"t": "China has a long agricultural history, and many families still grow rice today.", "zh": "中国有悠久的农业历史，许多家庭今天仍然种植水稻。", "g": 3, "cz": [["中国", 0], ["农业", 4], ["历史", 5], ["家庭", 8], ["水稻", 11]]}
+  ]
+ },
+ {
+  "word": "agriculture",
+  "zh": "农业",
+  "syllables": ["ag", "ri", "cul", "ture"],
+  "tones": [2, 1, 1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Agriculture gives us food.", "zh": "农业给我们食物。", "g": 1, "cz": [["农业", 0], ["食物", 3]]},
+   {"t": "People study agriculture to learn how crops grow.", "zh": "人们学习农业来了解庄稼如何生长。", "g": 2, "cz": [["人们", 0], ["学习", 1], ["农业", 2], ["庄稼", 6], ["生长", 7]]},
+   {"t": "In the past, most families worked in agriculture and grew their own food.", "zh": "过去，大多数家庭从事农业并种植自己的食物。", "g": 3, "cz": [["过去", 2], ["大多数家庭", 4], ["农业", 7], ["食物", 12]]}
+  ]
+ },
+ {
+  "word": "ahead",
+  "zh": "向前；在前面",
+  "syllables": ["a", "head"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "The car ahead stopped suddenly.", "zh": "前面那辆车突然停了下来。", "g": 1, "cz": [["前面", 2], ["突然", 4], ["停", 3]]},
+   {"t": "Our team is ahead by two points now.", "zh": "我们队现在领先两分。", "g": 2, "cz": [["我们队", 1], ["领先", 3], ["两分", 5]]},
+   {"t": "Plan your week ahead so you have time for homework and play.", "zh": "提前计划你的一周，这样你就有时间做作业和玩耍。", "g": 3, "cz": [["提前", 3], ["计划", 0], ["一周", 2], ["作业", 9], ["玩耍", 11]]}
+  ]
+ },
+ {
+  "word": "aid",
+  "zh": "帮助；援助",
+  "syllables": ["aid"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "First aid helps hurt people.", "zh": "急救帮助受伤的人。", "g": 1, "cz": [["急救", 1], ["帮助", 2], ["受伤的", 3]]},
+   {"t": "Doctors gave aid to people after the storm.", "zh": "风暴过后医生给人们提供援助。", "g": 2, "cz": [["风暴过后", 5], ["医生", 0], ["提供援助", 2]]},
+   {"t": "The Red Cross sends food and aid to families after big floods every year.", "zh": "红十字会每年在大洪水后向家庭送去食物和援助。", "g": 3, "cz": [["红十字会", 2], ["每年", 12], ["大洪水", 11], ["家庭", 8], ["食物", 4], ["援助", 6]]}
+  ]
+ },
+ {
+  "word": "aids",
+  "zh": "艾滋病",
+  "syllables": ["aids"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "AIDS is a serious illness.", "zh": "艾滋病是一种严重的疾病。", "g": 1, "cz": [["艾滋病", 0], ["严重的", 3], ["疾病", 4]]},
+   {"t": "Scientists work hard to help people with AIDS.", "zh": "科学家努力帮助艾滋病患者。", "g": 2, "cz": [["科学家", 0], ["努力", 1], ["帮助", 4], ["艾滋病", 7]]},
+   {"t": "December the first is World AIDS Day, and schools teach children about health.", "zh": "十二月一日是世界艾滋病日，学校教孩子们健康知识。", "g": 3, "cz": [["十二月一日", 2], ["世界", 4], ["艾滋病", 5], ["学校", 8], ["孩子", 10]]}
+  ]
+ },
+ {
+  "word": "aim",
+  "zh": "目标；瞄准",
+  "syllables": ["aim"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My aim is to win.", "zh": "我的目标是赢。", "g": 1, "cz": [["我的", 0], ["目标", 1], ["赢", 4]]},
+   {"t": "He aims at the target and shoots.", "zh": "他瞄准靶子然后射击。", "g": 2, "cz": [["他", 0], ["瞄准", 1], ["靶子", 4], ["射击", 6]]},
+   {"t": "The team worked hard all season because their aim was to reach the finals.", "zh": "这支队伍整个赛季都很努力，因为他们的目标是进入决赛。", "g": 3, "cz": [["队伍", 1], ["赛季", 5], ["努力", 2], ["目标", 8], ["决赛", 13]]}
+  ]
+ },
+ {
+  "word": "aircraft",
+  "zh": "飞机；航空器",
+  "syllables": ["air", "craft"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The aircraft flies over clouds.", "zh": "飞机在云上飞行。", "g": 1, "cz": [["飞机", 1], ["在云上", 3], ["飞行", 2]]},
+   {"t": "Big aircraft carry people across the sea safely.", "zh": "大型飞机安全地载着人们飞越大海。", "g": 2, "cz": [["大型", 0], ["飞机", 1], ["安全地", 7], ["大海", 6]]},
+   {"t": "The museum has an old aircraft that flew across the country many years ago.", "zh": "博物馆有一架很多年前飞越全国的旧飞机。", "g": 3, "cz": [["博物馆", 1], ["很多年前", 11], ["全国", 10], ["旧飞机", 5]]}
+  ]
+ },
+ {
+  "word": "airmail",
+  "zh": "航空邮件",
+  "syllables": ["air", "mail"],
+  "tones": [1, 5],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Grandpa sent a letter by airmail.", "zh": "爷爷用航空邮件寄了一封信。", "g": 1, "cz": [["爷爷", 0], ["航空邮件", 5], ["信", 3]]},
+   {"t": "The post office sends airmail faster than normal mail.", "zh": "邮局寄航空邮件比普通邮件快。", "g": 2, "cz": [["邮局", 2], ["寄", 3], ["航空邮件", 4], ["普通邮件", 7], ["快", 5]]},
+   {"t": "My pen friend in Canada got my airmail in only five days.", "zh": "我在加拿大的笔友只用了五天就收到了我的航空邮件。", "g": 3, "cz": [["加拿大", 4], ["笔友", 1], ["五天", 10], ["航空邮件", 7]]}
+  ]
+ }
+]

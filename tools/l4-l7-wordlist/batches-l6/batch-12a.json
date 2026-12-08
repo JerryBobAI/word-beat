@@ -1,0 +1,2131 @@
+[
+ {
+  "word": "illustrate",
+  "zh": "举例说明",
+  "syllables": [
+   "il",
+   "lu",
+   "strate"
+  ],
+  "tones": [
+   2,
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Can you illustrate this idea?",
+    "zh": "你能举例说明这个想法吗？",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "举例说明",
+      2
+     ],
+     [
+      "想法",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher will illustrate how rain forms with pictures.",
+    "zh": "老师会用图画举例说明雨是怎么形成的。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "会",
+      2
+     ],
+     [
+      "举例说明",
+      3
+     ],
+     [
+      "雨",
+      5
+     ],
+     [
+      "形成",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "My teacher drew a funny picture to illustrate the story about the dog.",
+    "zh": "我的老师画了一幅滑稽的图画，来举例说明这个关于小狗的故事。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "图画",
+      5
+     ],
+     [
+      "举例说明",
+      7
+     ],
+     [
+      "小狗",
+      12
+     ],
+     [
+      "故事",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "illustration",
+  "zh": "插图",
+  "syllables": [
+   "il",
+   "lu",
+   "stra",
+   "tion"
+  ],
+  "tones": [
+   2,
+   2,
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This book has a beautiful illustration.",
+    "zh": "这本书有一幅漂亮的插图。",
+    "g": 1,
+    "cz": [
+     [
+      "这本书",
+      0
+     ],
+     [
+      "一幅",
+      3
+     ],
+     [
+      "漂亮的",
+      4
+     ],
+     [
+      "插图",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Every page in my book has a colorful illustration.",
+    "zh": "我书的每一页都有一幅色彩鲜艳的插图。",
+    "g": 2,
+    "cz": [
+     [
+      "我书",
+      3
+     ],
+     [
+      "每一页",
+      1
+     ],
+     [
+      "色彩鲜艳的",
+      7
+     ],
+     [
+      "插图",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The artist spent the whole morning drawing a lovely illustration for the children's book.",
+    "zh": "画家花了整个上午，为这本儿童书画了一幅可爱的插图。",
+    "g": 3,
+    "cz": [
+     [
+      "画家",
+      1
+     ],
+     [
+      "整个上午",
+      4
+     ],
+     [
+      "儿童书",
+      12
+     ],
+     [
+      "可爱的",
+      8
+     ],
+     [
+      "插图",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "image",
+  "zh": "图像",
+  "syllables": [
+   "i",
+   "mage"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The screen shows a clear image.",
+    "zh": "屏幕显示出清晰的图像。",
+    "g": 1,
+    "cz": [
+     [
+      "屏幕",
+      0
+     ],
+     [
+      "清晰的",
+      4
+     ],
+     [
+      "图像",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The camera saves every image on this card.",
+    "zh": "相机把每一张图像都存在这张卡上。",
+    "g": 2,
+    "cz": [
+     [
+      "相机",
+      1
+     ],
+     [
+      "图像",
+      4
+     ],
+     [
+      "这张卡",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa printed his favorite image of the family and put it in a frame.",
+    "zh": "爷爷把最喜欢的一张全家福图像打印出来，装进了相框。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "全家",
+      7
+     ],
+     [
+      "图像",
+      4
+     ],
+     [
+      "相框",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "imaginary",
+  "zh": "想象中的",
+  "syllables": [
+   "i",
+   "ma",
+   "gi",
+   "na",
+   "ry"
+  ],
+  "tones": [
+   2,
+   4,
+   2,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My sister has an imaginary friend.",
+    "zh": "我妹妹有一个想象中的朋友。",
+    "g": 1,
+    "cz": [
+     [
+      "我妹妹",
+      0
+     ],
+     [
+      "想象中的",
+      4
+     ],
+     [
+      "朋友",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The dragon in the story is completely imaginary.",
+    "zh": "故事里的那条龙完全是想象出来的。",
+    "g": 2,
+    "cz": [
+     [
+      "故事里的",
+      4
+     ],
+     [
+      "龙",
+      1
+     ],
+     [
+      "完全",
+      6
+     ],
+     [
+      "想象出来",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In the game, you can fly over imaginary mountains and rivers nobody has seen.",
+    "zh": "在游戏里，你可以飞越想象中的、没人见过的山河。",
+    "g": 3,
+    "cz": [
+     [
+      "游戏里",
+      2
+     ],
+     [
+      "飞越",
+      5
+     ],
+     [
+      "想象中的",
+      7
+     ],
+     [
+      "山河",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "imitate",
+  "zh": "模仿",
+  "syllables": [
+   "i",
+   "mi",
+   "tate"
+  ],
+  "tones": [
+   4,
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Parrots can imitate people very well.",
+    "zh": "鹦鹉能很好地模仿人。",
+    "g": 1,
+    "cz": [
+     [
+      "鹦鹉",
+      0
+     ],
+     [
+      "模仿",
+      2
+     ],
+     [
+      "人",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The baby likes to imitate everything her mother does.",
+    "zh": "宝宝喜欢模仿妈妈做的一切。",
+    "g": 2,
+    "cz": [
+     [
+      "宝宝",
+      1
+     ],
+     [
+      "模仿",
+      4
+     ],
+     [
+      "妈妈",
+      7
+     ],
+     [
+      "一切",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher asked us to imitate the bird sounds we heard in the park.",
+    "zh": "老师让我们模仿我们在公园里听到的鸟叫声。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "让我们",
+      2
+     ],
+     [
+      "模仿",
+      5
+     ],
+     [
+      "公园",
+      13
+     ],
+     [
+      "鸟叫声",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "immense",
+  "zh": "巨大的",
+  "syllables": [
+   "im",
+   "mense"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The whale is an immense animal.",
+    "zh": "鲸鱼是巨大的动物。",
+    "g": 1,
+    "cz": [
+     [
+      "鲸鱼",
+      1
+     ],
+     [
+      "巨大的",
+      4
+     ],
+     [
+      "动物",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We saw an immense elephant at the zoo.",
+    "zh": "我们在动物园看到了一头巨大的大象。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "动物园",
+      7
+     ],
+     [
+      "巨大的",
+      3
+     ],
+     [
+      "大象",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "An immense wave rushed over the beach and made the children scream with joy.",
+    "zh": "一道巨大的海浪冲过海滩，孩子们高兴得尖叫起来。",
+    "g": 3,
+    "cz": [
+     [
+      "巨大的",
+      1
+     ],
+     [
+      "海浪",
+      2
+     ],
+     [
+      "海滩",
+      6
+     ],
+     [
+      "孩子们",
+      10
+     ],
+     [
+      "尖叫",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "immigrant",
+  "zh": "移民",
+  "syllables": [
+   "im",
+   "mi",
+   "grant"
+  ],
+  "tones": [
+   4,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Her grandpa was an immigrant.",
+    "zh": "她的爷爷是一名移民。",
+    "g": 1,
+    "cz": [
+     [
+      "爷爷",
+      1
+     ],
+     [
+      "一名",
+      3
+     ],
+     [
+      "移民",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Many immigrants moved to this city for work.",
+    "zh": "许多移民为了工作搬到这座城市。",
+    "g": 2,
+    "cz": [
+     [
+      "移民",
+      1
+     ],
+     [
+      "工作",
+      7
+     ],
+     [
+      "城市",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "My classmate's family came here as immigrants and now run a small restaurant.",
+    "zh": "我同学一家作为移民来到这里，现在开了一家小餐馆。",
+    "g": 3,
+    "cz": [
+     [
+      "我同学一家",
+      0
+     ],
+     [
+      "移民",
+      6
+     ],
+     [
+      "来到",
+      3
+     ],
+     [
+      "小餐馆",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "immigrate",
+  "zh": "移居",
+  "syllables": [
+   "im",
+   "mi",
+   "grate"
+  ],
+  "tones": [
+   2,
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "When did your family immigrate?",
+    "zh": "你家是什么时候移居的？",
+    "g": 1,
+    "cz": [
+     [
+      "你家",
+      2
+     ],
+     [
+      "什么时候",
+      0
+     ],
+     [
+      "移居",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her grandparents chose to immigrate to Canada.",
+    "zh": "她的祖父母选择移居加拿大。",
+    "g": 2,
+    "cz": [
+     [
+      "祖父母",
+      1
+     ],
+     [
+      "选择",
+      2
+     ],
+     [
+      "移居",
+      4
+     ],
+     [
+      "加拿大",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Uncle Li will immigrate to a warm country because winters here are very cold.",
+    "zh": "李叔叔要移居到一个温暖的国家，因为这里的冬天非常冷。",
+    "g": 3,
+    "cz": [
+     [
+      "李叔叔",
+      0
+     ],
+     [
+      "移居",
+      3
+     ],
+     [
+      "温暖的",
+      6
+     ],
+     [
+      "国家",
+      7
+     ],
+     [
+      "冬天",
+      9
+     ],
+     [
+      "冷",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "impact",
+  "zh": "影响",
+  "syllables": [
+   "im",
+   "pact"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Phones have a big impact.",
+    "zh": "手机的影响很大。",
+    "g": 1,
+    "cz": [
+     [
+      "手机",
+      0
+     ],
+     [
+      "影响",
+      4
+     ],
+     [
+      "很大",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Reading has a great impact on children.",
+    "zh": "读书对孩子影响很大。",
+    "g": 2,
+    "cz": [
+     [
+      "读书",
+      0
+     ],
+     [
+      "孩子",
+      6
+     ],
+     [
+      "影响",
+      4
+     ],
+     [
+      "很大",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The new park had a huge impact on our town and our weekends.",
+    "zh": "新公园对我们的城镇影响巨大，连我们的周末都变了。",
+    "g": 3,
+    "cz": [
+     [
+      "新公园",
+      2
+     ],
+     [
+      "城镇",
+      9
+     ],
+     [
+      "影响",
+      6
+     ],
+     [
+      "周末",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "impatient",
+  "zh": "不耐烦的",
+  "syllables": [
+   "im",
+   "pa",
+   "tient"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Don't be impatient with Grandma.",
+    "zh": "不要对奶奶不耐烦。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "奶奶",
+      4
+     ],
+     [
+      "不耐烦",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Tom gets impatient when the bus is late.",
+    "zh": "公交车晚点时汤姆会不耐烦。",
+    "g": 2,
+    "cz": [
+     [
+      "公交车",
+      5
+     ],
+     [
+      "晚点",
+      7
+     ],
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "不耐烦",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The boy grew impatient in the long line and started jumping up and down.",
+    "zh": "男孩排着长长的队伍，变得不耐烦，开始又蹦又跳。",
+    "g": 3,
+    "cz": [
+     [
+      "男孩",
+      1
+     ],
+     [
+      "长长的队伍",
+      7
+     ],
+     [
+      "不耐烦",
+      3
+     ],
+     [
+      "又蹦又跳",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "implement",
+  "zh": "实施",
+  "syllables": [
+   "im",
+   "ple",
+   "ment"
+  ],
+  "tones": [
+   2,
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Our school will implement new rules.",
+    "zh": "我们学校将实施新规定。",
+    "g": 1,
+    "cz": [
+     [
+      "我们学校",
+      0
+     ],
+     [
+      "实施",
+      3
+     ],
+     [
+      "新规定",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The city will implement a plan to plant trees.",
+    "zh": "城市将实施一个种树的计划。",
+    "g": 2,
+    "cz": [
+     [
+      "城市",
+      1
+     ],
+     [
+      "实施",
+      3
+     ],
+     [
+      "种树",
+      7
+     ],
+     [
+      "计划",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The farmers implemented the new watering method and their vegetables grew better this year.",
+    "zh": "农民们实施了新的浇水方法，今年他们的蔬菜长得更好了。",
+    "g": 3,
+    "cz": [
+     [
+      "农民们",
+      1
+     ],
+     [
+      "实施了",
+      2
+     ],
+     [
+      "浇水方法",
+      5
+     ],
+     [
+      "蔬菜",
+      9
+     ],
+     [
+      "长得更好",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "implication",
+  "zh": "含义",
+  "syllables": [
+   "im",
+   "pli",
+   "ca",
+   "tion"
+  ],
+  "tones": [
+   2,
+   2,
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "What is the implication here?",
+    "zh": "这里的含义是什么？",
+    "g": 1,
+    "cz": [
+     [
+      "这里",
+      4
+     ],
+     [
+      "含义",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Think about the implication of your words.",
+    "zh": "想想你话语中的含义。",
+    "g": 2,
+    "cz": [
+     [
+      "想想",
+      0
+     ],
+     [
+      "话语",
+      6
+     ],
+     [
+      "含义",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The teacher explained the implication of the story so every student understood the message.",
+    "zh": "老师解释了这个故事的含义，让每个学生都明白其中的道理。",
+    "g": 3,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "解释了",
+      2
+     ],
+     [
+      "故事",
+      7
+     ],
+     [
+      "含义",
+      4
+     ],
+     [
+      "学生",
+      10
+     ],
+     [
+      "明白",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "imply",
+  "zh": "暗示",
+  "syllables": [
+   "im",
+   "ply"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "His smile implies he agrees.",
+    "zh": "他的微笑暗示他同意了。",
+    "g": 1,
+    "cz": [
+     [
+      "微笑",
+      1
+     ],
+     [
+      "暗示",
+      2
+     ],
+     [
+      "同意",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Her red eyes implied that she had been crying.",
+    "zh": "她红红的眼睛暗示她哭过。",
+    "g": 2,
+    "cz": [
+     [
+      "红红的眼睛",
+      1
+     ],
+     [
+      "暗示",
+      3
+     ],
+     [
+      "哭过",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Does the empty chair imply that Grandpa has already gone to bed?",
+    "zh": "空椅子是不是暗示爷爷已经去睡觉了？",
+    "g": 3,
+    "cz": [
+     [
+      "空椅子",
+      2
+     ],
+     [
+      "暗示",
+      4
+     ],
+     [
+      "爷爷",
+      6
+     ],
+     [
+      "已经",
+      8
+     ],
+     [
+      "睡觉",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "impose",
+  "zh": "强加",
+  "syllables": [
+   "im",
+   "pose"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't impose your ideas on others.",
+    "zh": "别把自己的想法强加给别人。",
+    "g": 1,
+    "cz": [
+     [
+      "自己的想法",
+      2
+     ],
+     [
+      "强加",
+      1
+     ],
+     [
+      "别人",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mum never imposes her hobbies on me.",
+    "zh": "妈妈从不把她的爱好强加给我。",
+    "g": 2,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "爱好",
+      4
+     ],
+     [
+      "强加",
+      2
+     ],
+     [
+      "给我",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The coach does not impose his style on players and lets them play freely.",
+    "zh": "教练不把自己的风格强加给队员，而是让他们自由发挥。",
+    "g": 3,
+    "cz": [
+     [
+      "教练",
+      1
+     ],
+     [
+      "风格",
+      6
+     ],
+     [
+      "强加",
+      4
+     ],
+     [
+      "队员",
+      8
+     ],
+     [
+      "自由发挥",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "impressive",
+  "zh": "令人印象深刻的",
+  "syllables": [
+   "im",
+   "pres",
+   "sive"
+  ],
+  "tones": [
+   2,
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Your magic trick was impressive.",
+    "zh": "你的魔术令人印象深刻。",
+    "g": 1,
+    "cz": [
+     [
+      "魔术",
+      1
+     ],
+     [
+      "令人印象深刻",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The acrobat gave an impressive show last night.",
+    "zh": "昨晚杂技演员带来了一场令人印象深刻的表演。",
+    "g": 2,
+    "cz": [
+     [
+      "昨晚",
+      6
+     ],
+     [
+      "杂技演员",
+      1
+     ],
+     [
+      "令人印象深刻的",
+      4
+     ],
+     [
+      "表演",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The children built an impressive model bridge that could hold ten books without breaking.",
+    "zh": "孩子们搭出了一座令人印象深刻的模型桥，能承住十本书不断。",
+    "g": 3,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "令人印象深刻的",
+      4
+     ],
+     [
+      "模型桥",
+      5
+     ],
+     [
+      "承住",
+      9
+     ],
+     [
+      "十本书",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "imprison",
+  "zh": "监禁",
+  "syllables": [
+   "im",
+   "pri",
+   "son"
+  ],
+  "tones": [
+   2,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The bad king imprisons people.",
+    "zh": "坏国王监禁人们。",
+    "g": 1,
+    "cz": [
+     [
+      "坏国王",
+      1
+     ],
+     [
+      "监禁",
+      3
+     ],
+     [
+      "人们",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "In the fairy tale, a giant imprisons the princess.",
+    "zh": "童话里，一个巨人监禁了公主。",
+    "g": 2,
+    "cz": [
+     [
+      "童话里",
+      1
+     ],
+     [
+      "巨人",
+      4
+     ],
+     [
+      "监禁",
+      6
+     ],
+     [
+      "公主",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, kings would imprison anyone who wrote the wrong things about them.",
+    "zh": "很久以前，国王会监禁任何说他们坏话的人。",
+    "g": 3,
+    "cz": [
+     [
+      "很久以前",
+      1
+     ],
+     [
+      "国王",
+      2
+     ],
+     [
+      "监禁",
+      4
+     ],
+     [
+      "坏话",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "improvement",
+  "zh": "进步",
+  "syllables": [
+   "im",
+   "prove",
+   "ment"
+  ],
+  "tones": [
+   2,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Your drawing shows big improvement.",
+    "zh": "你的画画进步很大。",
+    "g": 1,
+    "cz": [
+     [
+      "画画",
+      1
+     ],
+     [
+      "进步",
+      4
+     ],
+     [
+      "很大",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Practice every day and you will see improvement.",
+    "zh": "每天练习，你就会看到进步。",
+    "g": 2,
+    "cz": [
+     [
+      "每天练习",
+      0
+     ],
+     [
+      "看到",
+      6
+     ],
+     [
+      "进步",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "After one month of swimming lessons, my brother showed great improvement in the water.",
+    "zh": "上了一个月的游泳课后，我弟弟在水里进步明显。",
+    "g": 3,
+    "cz": [
+     [
+      "一个月",
+      1
+     ],
+     [
+      "游泳课",
+      4
+     ],
+     [
+      "弟弟",
+      7
+     ],
+     [
+      "水里",
+      13
+     ],
+     [
+      "进步",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "incline",
+  "zh": "斜坡",
+  "syllables": [
+   "in",
+   "cline"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The sled slides down the incline.",
+    "zh": "雪橇沿着斜坡滑下来。",
+    "g": 1,
+    "cz": [
+     [
+      "雪橇",
+      1
+     ],
+     [
+      "斜坡",
+      5
+     ],
+     [
+      "滑下来",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Be careful when you ride down that steep incline.",
+    "zh": "骑下那个陡斜坡时要小心。",
+    "g": 2,
+    "cz": [
+     [
+      "骑下",
+      4
+     ],
+     [
+      "陡斜坡",
+      8
+     ],
+     [
+      "小心",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The workers built a long wooden incline so heavy boxes could be rolled up.",
+    "zh": "工人们搭了一条长长的木头斜坡，好让沉重的箱子能被推上去。",
+    "g": 3,
+    "cz": [
+     [
+      "工人们",
+      1
+     ],
+     [
+      "长长的木头斜坡",
+      6
+     ],
+     [
+      "沉重的箱子",
+      8
+     ],
+     [
+      "推上去",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "increasingly",
+  "zh": "越来越",
+  "syllables": [
+   "in",
+   "creas",
+   "ing",
+   "ly"
+  ],
+  "tones": [
+   2,
+   3,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "Winters here are increasingly cold.",
+    "zh": "这里的冬天越来越冷。",
+    "g": 1,
+    "cz": [
+     [
+      "冬天",
+      0
+     ],
+     [
+      "越来越",
+      3
+     ],
+     [
+      "冷",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The little puppy is increasingly brave every day.",
+    "zh": "小狗变得越来越勇敢。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      2
+     ],
+     [
+      "越来越",
+      4
+     ],
+     [
+      "勇敢",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "As the exam came closer, Amy felt increasingly nervous about her math test.",
+    "zh": "随着考试临近，艾米对数学测试感到越来越紧张。",
+    "g": 3,
+    "cz": [
+     [
+      "考试",
+      2
+     ],
+     [
+      "临近",
+      3
+     ],
+     [
+      "艾米",
+      5
+     ],
+     [
+      "越来越",
+      7
+     ],
+     [
+      "紧张",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "indefinite",
+  "zh": "不确定的",
+  "syllables": [
+   "in",
+   "def",
+   "i",
+   "nite"
+  ],
+  "tones": [
+   2,
+   1,
+   2,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The game date is indefinite.",
+    "zh": "比赛日期还不确定。",
+    "g": 1,
+    "cz": [
+     [
+      "比赛",
+      1
+     ],
+     [
+      "日期",
+      2
+     ],
+     [
+      "不确定",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The meeting time is indefinite because of the storm.",
+    "zh": "因为暴风雨，会议时间还不确定。",
+    "g": 2,
+    "cz": [
+     [
+      "因为",
+      5
+     ],
+     [
+      "暴风雨",
+      8
+     ],
+     [
+      "会议时间",
+      1
+     ],
+     [
+      "不确定",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Dad's trip would last an indefinite time, so nobody knew when he would return.",
+    "zh": "爸爸的行程时间还不确定，所以没人知道他什么时候回来。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸的行程",
+      0
+     ],
+     [
+      "时间",
+      6
+     ],
+     [
+      "不确定",
+      5
+     ],
+     [
+      "没人知道",
+      8
+     ],
+     [
+      "回来",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "index",
+  "zh": "索引",
+  "syllables": [
+   "in",
+   "dex"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The book has a helpful index.",
+    "zh": "这本书有一个好用的索引。",
+    "g": 1,
+    "cz": [
+     [
+      "这本书",
+      0
+     ],
+     [
+      "好用的",
+      3
+     ],
+     [
+      "索引",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "You can find the page number in the index.",
+    "zh": "你可以在索引里找到页码。",
+    "g": 2,
+    "cz": [
+     [
+      "索引",
+      8
+     ],
+     [
+      "找到",
+      2
+     ],
+     [
+      "页码",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The librarian showed me how to use the index to find stories about pandas.",
+    "zh": "图书管理员教我用索引找到所有关于熊猫的故事。",
+    "g": 3,
+    "cz": [
+     [
+      "图书管理员",
+      1
+     ],
+     [
+      "教我",
+      2
+     ],
+     [
+      "索引",
+      8
+     ],
+     [
+      "熊猫",
+      13
+     ],
+     [
+      "故事",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "indication",
+  "zh": "迹象",
+  "syllables": [
+   "in",
+   "di",
+   "ca",
+   "tion"
+  ],
+  "tones": [
+   2,
+   2,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Clouds are an indication of rain.",
+    "zh": "云是下雨的迹象。",
+    "g": 1,
+    "cz": [
+     [
+      "云",
+      0
+     ],
+     [
+      "下雨",
+      5
+     ],
+     [
+      "迹象",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Her big smile was an indication of her joy.",
+    "zh": "她满脸笑容，这是开心的迹象。",
+    "g": 2,
+    "cz": [
+     [
+      "笑容",
+      2
+     ],
+     [
+      "这是",
+      3
+     ],
+     [
+      "开心的",
+      8
+     ],
+     [
+      "迹象",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "There was no indication of danger, so the children kept playing in the park.",
+    "zh": "没有任何危险的迹象，所以孩子们一直在公园里玩。",
+    "g": 3,
+    "cz": [
+     [
+      "没有",
+      2
+     ],
+     [
+      "危险的",
+      5
+     ],
+     [
+      "迹象",
+      3
+     ],
+     [
+      "孩子们",
+      8
+     ],
+     [
+      "公园",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "indifferent",
+  "zh": "漠不关心的",
+  "syllables": [
+   "in",
+   "dif",
+   "fer",
+   "ent"
+  ],
+  "tones": [
+   2,
+   1,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "He seemed indifferent to the noise.",
+    "zh": "他对噪音漠不关心。",
+    "g": 1,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "噪音",
+      5
+     ],
+     [
+      "漠不关心",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The cat was indifferent to the new toy.",
+    "zh": "小猫对新玩具漠不关心。",
+    "g": 2,
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "新玩具",
+      6
+     ],
+     [
+      "漠不关心",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Although everyone cheered loudly, the tired old man seemed indifferent to all the excitement.",
+    "zh": "尽管大家欢呼得很响，疲惫的老人对这一切漠不关心。",
+    "g": 3,
+    "cz": [
+     [
+      "尽管",
+      0
+     ],
+     [
+      "大家",
+      1
+     ],
+     [
+      "欢呼",
+      2
+     ],
+     [
+      "疲惫的老人",
+      5
+     ],
+     [
+      "这一切",
+      11
+     ],
+     [
+      "漠不关心",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "indignant",
+  "zh": "气愤的",
+  "syllables": [
+   "in",
+   "dig",
+   "nant"
+  ],
+  "tones": [
+   2,
+   1,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "She felt indignant about the lie.",
+    "zh": "她对谎言感到气愤。",
+    "g": 1,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "谎言",
+      5
+     ],
+     [
+      "气愤",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Tom was indignant when someone took his seat.",
+    "zh": "有人抢了汤姆的座位，他很气愤。",
+    "g": 2,
+    "cz": [
+     [
+      "有人",
+      4
+     ],
+     [
+      "汤姆",
+      0
+     ],
+     [
+      "座位",
+      7
+     ],
+     [
+      "气愤",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The students became indignant when they heard someone had thrown rubbish into the garden.",
+    "zh": "听说有人往花园里扔垃圾，学生们变得很气愤。",
+    "g": 3,
+    "cz": [
+     [
+      "听说",
+      6
+     ],
+     [
+      "有人",
+      7
+     ],
+     [
+      "花园",
+      13
+     ],
+     [
+      "垃圾",
+      10
+     ],
+     [
+      "学生们",
+      1
+     ],
+     [
+      "气愤",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "indirect",
+  "zh": "间接的",
+  "syllables": [
+   "in",
+   "di",
+   "rect"
+  ],
+  "tones": [
+   2,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "That is an indirect answer.",
+    "zh": "那是一个间接的回答。",
+    "g": 1,
+    "cz": [
+     [
+      "一个",
+      2
+     ],
+     [
+      "间接的",
+      3
+     ],
+     [
+      "回答",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "We took an indirect road to avoid the traffic.",
+    "zh": "我们走了一条间接的路来避开车流。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "间接的",
+      3
+     ],
+     [
+      "路",
+      4
+     ],
+     [
+      "避开",
+      6
+     ],
+     [
+      "车流",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Mum made an indirect hint that it was time for bed.",
+    "zh": "妈妈给了个间接的暗示，说该睡觉了。",
+    "g": 3,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "间接的",
+      3
+     ],
+     [
+      "暗示",
+      4
+     ],
+     [
+      "睡觉",
+      10
+     ]
+    ]
+   }
+  ]
+ }
+]

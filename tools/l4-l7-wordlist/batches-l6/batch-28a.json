@@ -1,0 +1,1875 @@
+[
+ {
+  "word": "trail",
+  "zh": "小径",
+  "syllables": [
+   "trail"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We walk on the trail.",
+    "g": 1,
+    "zh": "我们走在小径上。",
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "走",
+      1
+     ],
+     [
+      "小径",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The dog followed the trail to the river.",
+    "g": 2,
+    "zh": "狗沿着小径走到了河边。",
+    "cz": [
+     [
+      "狗",
+      1
+     ],
+     [
+      "小径",
+      4
+     ],
+     [
+      "河",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The hikers followed a steep mountain trail and reached the top before sunset.",
+    "g": 3,
+    "zh": "徒步者们沿着陡峭的山间小径，在日落前到达了山顶。",
+    "cz": [
+     [
+      "徒步者",
+      1
+     ],
+     [
+      "陡峭",
+      4
+     ],
+     [
+      "小径",
+      6
+     ],
+     [
+      "日落",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "traitor",
+  "zh": "叛徒",
+  "syllables": [
+   "trai",
+   "tor"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The traitor sold our secrets.",
+    "g": 1,
+    "zh": "叛徒出卖了我们的秘密。",
+    "cz": [
+     [
+      "叛徒",
+      1
+     ],
+     [
+      "秘密",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "People were shocked when the traitor betrayed his friends.",
+    "g": 2,
+    "zh": "当叛徒背叛朋友时，人们都很震惊。",
+    "cz": [
+     [
+      "叛徒",
+      5
+     ],
+     [
+      "人们",
+      0
+     ],
+     [
+      "震惊",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the traitor opened the gate and let the enemy army in.",
+    "g": 3,
+    "zh": "故事里，叛徒打开城门，放敌人的军队进来了。",
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "叛徒",
+      4
+     ],
+     [
+      "城门",
+      7
+     ],
+     [
+      "军队",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tramp",
+  "zh": "流浪汉",
+  "syllables": [
+   "tramp"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The old tramp walked alone.",
+    "g": 1,
+    "zh": "老流浪汉独自走路。",
+    "cz": [
+     [
+      "流浪汉",
+      2
+     ],
+     [
+      "走路",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A kind farmer gave the tired tramp some bread.",
+    "g": 2,
+    "zh": "好心的农夫给了疲惫的流浪汉一些面包。",
+    "cz": [
+     [
+      "农夫",
+      2
+     ],
+     [
+      "流浪汉",
+      6
+     ],
+     [
+      "面包",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The weary tramp wandered from town to town, sleeping in barns along the way.",
+    "g": 3,
+    "zh": "疲惫的流浪汉从一个镇走到另一个镇，一路睡在谷仓里。",
+    "cz": [
+     [
+      "流浪汉",
+      2
+     ],
+     [
+      "镇",
+      5
+     ],
+     [
+      "睡",
+      8
+     ],
+     [
+      "谷仓",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "transfer",
+  "zh": "转移",
+  "syllables": [
+   "trans",
+   "fer"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Transfer the rice to this bowl.",
+    "g": 1,
+    "zh": "把米饭转移到这个碗里。",
+    "cz": [
+     [
+      "米饭",
+      2
+     ],
+     [
+      "转移",
+      0
+     ],
+     [
+      "碗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She transferred the photo to the computer.",
+    "g": 2,
+    "zh": "她把照片转移到了电脑里。",
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "照片",
+      3
+     ],
+     [
+      "转移",
+      1
+     ],
+     [
+      "电脑",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The company transferred him to an office in another city last spring.",
+    "g": 3,
+    "zh": "公司去年春天把他转移到了另一座城市的办事处。",
+    "cz": [
+     [
+      "公司",
+      1
+     ],
+     [
+      "去年",
+      11
+     ],
+     [
+      "转移",
+      2
+     ],
+     [
+      "城市",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "transformation",
+  "zh": "转变",
+  "syllables": [
+   "trans",
+   "for",
+   "ma",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The transformation amazed us all.",
+    "g": 1,
+    "zh": "这场转变让我们都很惊讶。",
+    "cz": [
+     [
+      "转变",
+      1
+     ],
+     [
+      "我们",
+      3
+     ],
+     [
+      "惊讶",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The caterpillar's transformation into a butterfly takes weeks.",
+    "g": 2,
+    "zh": "毛毛虫变成蝴蝶的转变需要数周。",
+    "cz": [
+     [
+      "毛毛虫",
+      1
+     ],
+     [
+      "蝴蝶",
+      5
+     ],
+     [
+      "转变",
+      2
+     ],
+     [
+      "周",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "People watched the empty lot's transformation into a bright new playground for kids.",
+    "g": 3,
+    "zh": "人们见证了空地转变成儿童新游乐场的全过程。",
+    "cz": [
+     [
+      "人们",
+      0
+     ],
+     [
+      "空地",
+      4
+     ],
+     [
+      "转变",
+      5
+     ],
+     [
+      "游乐场",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "transformer",
+  "zh": "变压器",
+  "syllables": [
+   "trans",
+   "form",
+   "er"
+  ],
+  "tones": [
+   2,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The transformer is very heavy.",
+    "g": 1,
+    "zh": "这个变压器非常重。",
+    "cz": [
+     [
+      "变压器",
+      1
+     ],
+     [
+      "重",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A broken transformer left the whole street without power.",
+    "g": 2,
+    "zh": "一台坏掉的变压器让整条街都断了电。",
+    "cz": [
+     [
+      "变压器",
+      2
+     ],
+     [
+      "街",
+      6
+     ],
+     [
+      "电",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Workers replaced the old transformer because it could no longer carry the load.",
+    "g": 3,
+    "zh": "工人们更换了旧变压器，因为它再也承受不了负荷。",
+    "cz": [
+     [
+      "工人",
+      0
+     ],
+     [
+      "变压器",
+      4
+     ],
+     [
+      "负荷",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "transistor",
+  "zh": "晶体管",
+  "syllables": [
+   "tran",
+   "sis",
+   "tor"
+  ],
+  "tones": [
+   3,
+   4,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This chip has many transistors.",
+    "g": 1,
+    "zh": "这块芯片有许多晶体管。",
+    "cz": [
+     [
+      "芯片",
+      1
+     ],
+     [
+      "晶体管",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "A transistor works like a tiny electric switch.",
+    "g": 2,
+    "zh": "晶体管的作用像一个小小的电开关。",
+    "cz": [
+     [
+      "晶体管",
+      1
+     ],
+     [
+      "开关",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Modern computer chips pack billions of transistors into a space smaller than your fingernail.",
+    "g": 3,
+    "zh": "现代计算机芯片把数十亿个晶体管塞进比指甲还小的空间里。",
+    "cz": [
+     [
+      "芯片",
+      2
+     ],
+     [
+      "晶体管",
+      6
+     ],
+     [
+      "指甲",
+      13
+     ],
+     [
+      "空间",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "transmission",
+  "zh": "传播",
+  "syllables": [
+   "trans",
+   "mis",
+   "sion"
+  ],
+  "tones": [
+   3,
+   4,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The transmission of news is fast.",
+    "g": 1,
+    "zh": "消息的传播速度很快。",
+    "cz": [
+     [
+      "消息",
+      3
+     ],
+     [
+      "传播",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Washing your hands can stop the transmission of germs.",
+    "g": 2,
+    "zh": "洗手可以阻止病菌的传播。",
+    "cz": [
+     [
+      "洗手",
+      0
+     ],
+     [
+      "病菌",
+      8
+     ],
+     [
+      "传播",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Scientists studied the transmission of the disease and found masks slowed it down.",
+    "g": 3,
+    "zh": "科学家研究了疾病的传播，发现口罩大大减缓了它。",
+    "cz": [
+     [
+      "科学家",
+      0
+     ],
+     [
+      "疾病",
+      6
+     ],
+     [
+      "传播",
+      3
+     ],
+     [
+      "口罩",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "transmit",
+  "zh": "传送",
+  "syllables": [
+   "trans",
+   "mit"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Mosquitoes can transmit disease.",
+    "g": 1,
+    "zh": "蚊子能传播疾病。",
+    "cz": [
+     [
+      "蚊子",
+      0
+     ],
+     [
+      "传播",
+      2
+     ],
+     [
+      "疾病",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Satellites transmit signals to homes across the country.",
+    "g": 2,
+    "zh": "卫星把信号传送到全国的千家万户。",
+    "cz": [
+     [
+      "卫星",
+      0
+     ],
+     [
+      "信号",
+      2
+     ],
+     [
+      "传送",
+      1
+     ],
+     [
+      "全国",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Nerves transmit messages from your skin to your brain in less than a second.",
+    "g": 3,
+    "zh": "神经在一秒之内就能把信息从皮肤传送到大脑。",
+    "cz": [
+     [
+      "神经",
+      0
+     ],
+     [
+      "信息",
+      2
+     ],
+     [
+      "皮肤",
+      5
+     ],
+     [
+      "传送",
+      1
+     ],
+     [
+      "大脑",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "transplant",
+  "zh": "移植",
+  "syllables": [
+   "trans",
+   "plant"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Doctors transplant organs to save lives.",
+    "g": 1,
+    "zh": "医生移植器官来挽救生命。",
+    "cz": [
+     [
+      "医生",
+      0
+     ],
+     [
+      "移植",
+      1
+     ],
+     [
+      "器官",
+      2
+     ],
+     [
+      "生命",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa had a heart transplant last winter.",
+    "g": 2,
+    "zh": "爷爷在去年冬天做了心脏移植手术。",
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "冬天",
+      6
+     ],
+     [
+      "心脏",
+      3
+     ],
+     [
+      "移植",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The gardener transplanted the young trees to a sunnier spot near the wall.",
+    "g": 3,
+    "zh": "园丁把幼苗移植到了墙边更向阳的地方。",
+    "cz": [
+     [
+      "园丁",
+      1
+     ],
+     [
+      "幼苗",
+      5
+     ],
+     [
+      "移植",
+      2
+     ],
+     [
+      "墙",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "transportation",
+  "zh": "交通",
+  "syllables": [
+   "trans",
+   "por",
+   "ta",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Buses are public transportation.",
+    "g": 1,
+    "zh": "公交车是公共交通。",
+    "cz": [
+     [
+      "公交车",
+      0
+     ],
+     [
+      "交通",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The city improved its transportation by adding bike lanes.",
+    "g": 2,
+    "zh": "这座城市通过增设自行车道改善了交通。",
+    "cz": [
+     [
+      "城市",
+      1
+     ],
+     [
+      "自行车道",
+      7
+     ],
+     [
+      "交通",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Electric trains are a clean form of transportation that produces less pollution.",
+    "g": 3,
+    "zh": "电动火车是一种清洁的交通方式，产生的污染更少。",
+    "cz": [
+     [
+      "火车",
+      1
+     ],
+     [
+      "交通",
+      7
+     ],
+     [
+      "污染",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tray",
+  "zh": "托盘",
+  "syllables": [
+   "tray"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Put the cups on the tray.",
+    "g": 1,
+    "zh": "把杯子放在托盘上。",
+    "cz": [
+     [
+      "杯子",
+      2
+     ],
+     [
+      "托盘",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The waiter carried a tray full of cold drinks.",
+    "g": 2,
+    "zh": "服务员端着装满冷饮的托盘。",
+    "cz": [
+     [
+      "服务员",
+      1
+     ],
+     [
+      "冷饮",
+      8
+     ],
+     [
+      "托盘",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Mom arranged the cookies neatly on a wooden tray for the guests.",
+    "g": 3,
+    "zh": "妈妈把饼干整齐地摆在木托盘上招待客人。",
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "饼干",
+      3
+     ],
+     [
+      "托盘",
+      8
+     ],
+     [
+      "客人",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "treason",
+  "zh": "叛国罪",
+  "syllables": [
+   "trea",
+   "son"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Treason was punished very harshly.",
+    "g": 1,
+    "zh": "叛国罪曾受到严厉惩罚。",
+    "cz": [
+     [
+      "叛国罪",
+      0
+     ],
+     [
+      "严厉",
+      4
+     ],
+     [
+      "惩罚",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Long ago, treason often led to life in prison.",
+    "g": 2,
+    "zh": "很久以前，叛国罪常常带来终身监禁。",
+    "cz": [
+     [
+      "叛国罪",
+      2
+     ],
+     [
+      "监禁",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The general was charged with treason for selling military plans to the enemy.",
+    "g": 3,
+    "zh": "那位将军因向敌人出售军事计划而被控叛国罪。",
+    "cz": [
+     [
+      "将军",
+      1
+     ],
+     [
+      "敌人",
+      12
+     ],
+     [
+      "叛国罪",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "treaty",
+  "zh": "条约",
+  "syllables": [
+   "trea",
+   "ty"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The two countries signed a treaty.",
+    "g": 1,
+    "zh": "两国签署了一项条约。",
+    "cz": [
+     [
+      "两国",
+      1
+     ],
+     [
+      "条约",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The peace treaty ended the long war between them.",
+    "g": 2,
+    "zh": "和平条约结束了两国之间的长期战争。",
+    "cz": [
+     [
+      "条约",
+      2
+     ],
+     [
+      "两国",
+      8
+     ],
+     [
+      "战争",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Leaders from twelve nations signed a treaty that protects the ocean from overfishing.",
+    "g": 3,
+    "zh": "十二个国家的领导人签署了保护海洋免遭过度捕捞的条约。",
+    "cz": [
+     [
+      "国家",
+      3
+     ],
+     [
+      "领导人",
+      0
+     ],
+     [
+      "海洋",
+      10
+     ],
+     [
+      "条约",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tremendous",
+  "zh": "巨大的",
+  "syllables": [
+   "tre",
+   "men",
+   "dous"
+  ],
+  "tones": [
+   4,
+   3,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We heard a tremendous noise.",
+    "g": 1,
+    "zh": "我们听到一声巨大的响声。",
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "巨大的",
+      3
+     ],
+     [
+      "响声",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The show was a tremendous success with families.",
+    "g": 2,
+    "zh": "这场演出在家庭观众中取得了巨大的成功。",
+    "cz": [
+     [
+      "演出",
+      1
+     ],
+     [
+      "巨大的",
+      4
+     ],
+     [
+      "成功",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Swimming across the lake took tremendous courage, but Maya never gave up.",
+    "g": 3,
+    "zh": "游过那个湖需要巨大的勇气，但玛雅从未放弃。",
+    "cz": [
+     [
+      "湖",
+      3
+     ],
+     [
+      "巨大的",
+      5
+     ],
+     [
+      "勇气",
+      6
+     ],
+     [
+      "放弃",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tribe",
+  "zh": "部落",
+  "syllables": [
+   "tribe"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The tribe lives near the river.",
+    "g": 1,
+    "zh": "这个部落住在河边。",
+    "cz": [
+     [
+      "部落",
+      1
+     ],
+     [
+      "河",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Each tribe has its own language and old stories.",
+    "g": 2,
+    "zh": "每个部落都有自己的语言和古老的故事。",
+    "cz": [
+     [
+      "部落",
+      1
+     ],
+     [
+      "语言",
+      5
+     ],
+     [
+      "故事",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The whole tribe gathered around the fire to celebrate the harvest with songs.",
+    "g": 3,
+    "zh": "整个部落围坐在篝火旁，用歌声庆祝丰收。",
+    "cz": [
+     [
+      "部落",
+      2
+     ],
+     [
+      "篝火",
+      6
+     ],
+     [
+      "庆祝",
+      8
+     ],
+     [
+      "丰收",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "trifle",
+  "zh": "琐事",
+  "syllables": [
+   "tri",
+   "fle"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Don't cry over such a trifle.",
+    "g": 1,
+    "zh": "别为这点琐事哭鼻子。",
+    "cz": [
+     [
+      "琐事",
+      5
+     ],
+     [
+      "哭",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "He argued with his brother over some silly trifle.",
+    "g": 2,
+    "zh": "他为一件愚蠢的琐事和哥哥吵了起来。",
+    "cz": [
+     [
+      "琐事",
+      8
+     ],
+     [
+      "哥哥",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She refused to waste time on trifles and finished her science project early.",
+    "g": 3,
+    "zh": "她拒绝把时间浪费在琐事上，提前完成了科学项目。",
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "时间",
+      4
+     ],
+     [
+      "琐事",
+      6
+     ],
+     [
+      "项目",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "trim",
+  "zh": "修剪",
+  "syllables": [
+   "trim"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Please trim the hedge today.",
+    "g": 1,
+    "zh": "请把树篱修剪一下。",
+    "cz": [
+     [
+      "树篱",
+      3
+     ],
+     [
+      "修剪",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Dad trims the grass along the path every week.",
+    "g": 2,
+    "zh": "爸爸每周修剪小路边的草。",
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "修剪",
+      1
+     ],
+     [
+      "草",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The barber trimmed my hair carefully and then handed me the mirror.",
+    "g": 3,
+    "zh": "理发师仔细地修剪了我的头发，然后把镜子递给我。",
+    "cz": [
+     [
+      "理发师",
+      1
+     ],
+     [
+      "修剪",
+      2
+     ],
+     [
+      "头发",
+      4
+     ],
+     [
+      "镜子",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "triumph",
+  "zh": "胜利",
+  "syllables": [
+   "tri",
+   "umph"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Our team's triumph made us happy.",
+    "g": 1,
+    "zh": "我们队的胜利让我们很开心。",
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "胜利",
+      2
+     ],
+     [
+      "开心",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Tears of triumph rolled down her cheeks.",
+    "g": 2,
+    "zh": "胜利的泪水从她的脸颊滚落。",
+    "cz": [
+     [
+      "胜利",
+      2
+     ],
+     [
+      "泪水",
+      0
+     ],
+     [
+      "脸颊",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "After months of hard training, the young skier finally triumphed at the national championship.",
+    "g": 3,
+    "zh": "经过数月艰苦训练，年轻的滑雪选手终于在锦标赛上取得了胜利。",
+    "cz": [
+     [
+      "训练",
+      4
+     ],
+     [
+      "滑雪",
+      7
+     ],
+     [
+      "胜利",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tropical",
+  "zh": "热带的",
+  "syllables": [
+   "trop",
+   "i",
+   "cal"
+  ],
+  "tones": [
+   3,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Palm trees grow in tropical areas.",
+    "g": 1,
+    "zh": "棕榈树生长在热带地区。",
+    "cz": [
+     [
+      "棕榈树",
+      0
+     ],
+     [
+      "热带",
+      4
+     ],
+     [
+      "地区",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "We saw colorful tropical fish near the island.",
+    "g": 2,
+    "zh": "我们在海岛附近看到了色彩缤纷的热带鱼。",
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "海岛",
+      7
+     ],
+     [
+      "热带",
+      3
+     ],
+     [
+      "鱼",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Tropical storms bring heavy rain and strong winds to the coast every summer.",
+    "g": 3,
+    "zh": "热带风暴每年夏天都会给海岸带来暴雨和强风。",
+    "cz": [
+     [
+      "热带",
+      0
+     ],
+     [
+      "风暴",
+      1
+     ],
+     [
+      "海岸",
+      10
+     ],
+     [
+      "暴雨",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "trumpet",
+  "zh": "小号",
+  "syllables": [
+   "trum",
+   "pet"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "He plays the trumpet loudly.",
+    "g": 1,
+    "zh": "他大声地吹小号。",
+    "cz": [
+     [
+      "吹",
+      1
+     ],
+     [
+      "小号",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The golden trumpet sounded bright and clear.",
+    "g": 2,
+    "zh": "金色的小号声音嘹亮而清脆。",
+    "cz": [
+     [
+      "小号",
+      2
+     ],
+     [
+      "嘹亮",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "My sister practiced the trumpet every evening until she knew the song perfectly.",
+    "g": 3,
+    "zh": "我妹妹每天晚上练习小号，直到把那首曲子吹得滚瓜烂熟。",
+    "cz": [
+     [
+      "妹妹",
+      1
+     ],
+     [
+      "练习",
+      2
+     ],
+     [
+      "小号",
+      4
+     ],
+     [
+      "曲子",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tuck",
+  "zh": "塞进",
+  "syllables": [
+   "tuck"
+  ],
+  "tones": [
+   5
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Tuck the letter into your pocket.",
+    "g": 1,
+    "zh": "把信塞进口袋里。",
+    "cz": [
+     [
+      "信",
+      2
+     ],
+     [
+      "塞进",
+      0
+     ],
+     [
+      "口袋",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Mom tucked the blanket around the sleeping baby.",
+    "g": 2,
+    "zh": "妈妈把毯子掖在熟睡的宝宝周围。",
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "毯子",
+      3
+     ],
+     [
+      "掖",
+      1
+     ],
+     [
+      "宝宝",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The robin tucked its nest deep in the hedge where cats can't reach.",
+    "g": 3,
+    "zh": "知更鸟把巢深藏在树篱里，猫够不到。",
+    "cz": [
+     [
+      "知更鸟",
+      1
+     ],
+     [
+      "巢",
+      2
+     ],
+     [
+      "树篱",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tuition",
+  "zh": "学费",
+  "syllables": [
+   "tu",
+   "i",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Tuition costs too much money.",
+    "g": 1,
+    "zh": "学费太贵了。",
+    "cz": [
+     [
+      "学费",
+      0
+     ],
+     [
+      "贵",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Her part-time job helps pay the tuition for college.",
+    "g": 2,
+    "zh": "她的兼职帮助支付大学的学费。",
+    "cz": [
+     [
+      "兼职",
+      2
+     ],
+     [
+      "支付",
+      4
+     ],
+     [
+      "大学",
+      8
+     ],
+     [
+      "学费",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Rising tuition made many students borrow money and work on weekends.",
+    "g": 3,
+    "zh": "上涨的学费使许多学生不得不借钱并在周末打工。",
+    "cz": [
+     [
+      "学费",
+      1
+     ],
+     [
+      "学生",
+      4
+     ],
+     [
+      "周末",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tumble",
+  "zh": "跌倒",
+  "syllables": [
+   "tum",
+   "ble"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The blocks tumble down quickly.",
+    "g": 1,
+    "zh": "积木很快跌落下来。",
+    "cz": [
+     [
+      "积木",
+      1
+     ],
+     [
+      "跌",
+      2
+     ],
+     [
+      "下来",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The kitten tumbled off the sofa but landed softly.",
+    "g": 2,
+    "zh": "小猫从沙发上跌下来，但轻轻着了地。",
+    "cz": [
+     [
+      "小猫",
+      1
+     ],
+     [
+      "沙发",
+      5
+     ],
+     [
+      "跌",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Loose rocks tumbled down the steep hillside toward the road below.",
+    "g": 3,
+    "zh": "松动的岩石从陡峭的山坡上跌滚而下，冲向下方的小路。",
+    "cz": [
+     [
+      "岩石",
+      1
+     ],
+     [
+      "山坡",
+      6
+     ],
+     [
+      "跌",
+      2
+     ],
+     [
+      "小路",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tunnel",
+  "zh": "隧道",
+  "syllables": [
+   "tun",
+   "nel"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The train goes through the tunnel.",
+    "g": 1,
+    "zh": "火车穿过隧道。",
+    "cz": [
+     [
+      "火车",
+      1
+     ],
+     [
+      "隧道",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Workers dug a tunnel under the wide river.",
+    "g": 2,
+    "zh": "工人们在宽阔的河底下挖了一条隧道。",
+    "cz": [
+     [
+      "工人",
+      0
+     ],
+     [
+      "河",
+      7
+     ],
+     [
+      "隧道",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old tunnel under the mountain was finally reopened after two years of repairs.",
+    "g": 3,
+    "zh": "经过两年的维修，山下的那条老隧道终于重新开放了。",
+    "cz": [
+     [
+      "维修",
+      13
+     ],
+     [
+      "山",
+      5
+     ],
+     [
+      "隧道",
+      2
+     ],
+     [
+      "开放",
+      8
+     ]
+    ]
+   }
+  ]
+ }
+]

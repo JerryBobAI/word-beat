@@ -1,0 +1,327 @@
+[
+{
+ "word": "tour",
+ "zh": "旅行；游览",
+ "syllables": ["tour"],
+ "tones": [4],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "The bus tour was fun.", "zh": "这趟巴士旅行很有趣。", "g": 1, "cz": [["巴士",1],["旅行",2],["有趣",4]]},
+  {"t": "They went on a tour of the old town.", "zh": "他们上周去老城区旅行了。", "g": 2, "cz": [["他们",0],["上周",2],["旅行",4]]},
+  {"t": "My uncle took a long bus tour around the beautiful island in summer.", "zh": "我叔叔夏天坐巴士绕着美丽的岛屿旅行。", "g": 3, "cz": [["叔叔",1],["夏天",3],["巴士",5],["旅行",6]]}
+ ]
+},
+{
+ "word": "tourist",
+ "zh": "游客",
+ "syllables": ["tour","ist"],
+ "tones": [4,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "The tourist takes many photos.", "zh": "这位游客拍了很多照片。", "g": 1, "cz": [["游客",1],["拍",2],["照片",4]]},
+  {"t": "Many tourists visit the Great Wall every year.", "zh": "每年许多游客参观长城。", "g": 2, "cz": [["每年",6],["游客",1],["参观",2],["长城",5]]},
+  {"t": "The tourist asked a policeman how to get to the museum.", "zh": "这位游客问一位警察怎么去博物馆。", "g": 3, "cz": [["游客",1],["警察",4],["博物馆",10]]}
+ ]
+},
+{
+ "word": "tower",
+ "zh": "塔",
+ "syllables": ["tow","er"],
+ "tones": [3,5],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "The tower is very tall.", "zh": "这座塔非常高。", "g": 1, "cz": [["这座塔",1],["非常",3],["高",4]]},
+  {"t": "We climbed the old tower to see the city.", "zh": "我们爬上古塔去看城市。", "g": 2, "cz": [["我们",0],["爬上",1],["古塔",4],["城市",8]]},
+  {"t": "From the top of the tower, we could see the river and the bridges.", "zh": "从塔顶上，我们能看到河和那些桥。", "g": 3, "cz": [["塔顶",5],["我们",6],["看到",8],["河",10],["桥",13]]}
+ ]
+},
+{
+ "word": "traditional",
+ "zh": "传统的",
+ "syllables": ["tra","di","tion","al"],
+ "tones": [3,1,4,2],
+ "lv": 4,
+ "pos": "adj",
+ "sents": [
+  {"t": "I like traditional Chinese paintings.", "zh": "我喜欢传统中国画。", "g": 1, "cz": [["我",0],["喜欢",1],["传统",2],["中国画",4]]},
+  {"t": "My grandma makes traditional dumplings at the Spring Festival.", "zh": "春节时奶奶包传统饺子。", "g": 2, "cz": [["春节",7],["奶奶",1],["传统",3],["饺子",4]]},
+  {"t": "The dancers wore traditional clothes and performed an old folk dance at the festival.", "zh": "舞者们穿着传统服装，在节日上表演了一支古老的民间舞蹈。", "g": 3, "cz": [["舞者们",1],["传统",3],["节日",11],["民间舞蹈",9]]}
+ ]
+},
+{
+ "word": "training",
+ "zh": "训练",
+ "syllables": ["train","ing"],
+ "tones": [4,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "Swimming training starts at seven.", "zh": "游泳训练七点开始。", "g": 1, "cz": [["游泳",0],["训练",1],["七点",3],["开始",2]]},
+  {"t": "The players do hard training every morning.", "zh": "队员们每天早晨进行刻苦训练。", "g": 2, "cz": [["队员们",1],["每天早晨",3],["训练",4]]},
+  {"t": "After months of training, the young player finally joined the school team.", "zh": "经过几个月的训练，这位年轻的球员终于加入了校队。", "g": 3, "cz": [["训练",3],["年轻的球员",6],["终于",7],["加入",8],["校队",11]]}
+ ]
+},
+{
+ "word": "trousers",
+ "zh": "裤子",
+ "syllables": ["trou","sers"],
+ "tones": [4,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "These blue trousers are mine.", "zh": "这条蓝裤子是我的。", "g": 1, "cz": [["这条",0],["蓝裤子",2],["我的",4]]},
+  {"t": "He wears smart trousers for the school concert.", "zh": "他穿笔挺的裤子参加学校音乐会。", "g": 2, "cz": [["他",0],["裤子",3],["学校音乐会",6]]},
+  {"t": "My mother bought me a new pair of trousers for my birthday.", "zh": "妈妈给我买了一条新裤子作为生日礼物。", "g": 3, "cz": [["妈妈",1],["买",2],["新裤子",8],["生日礼物",10]]}
+ ]
+},
+{
+ "word": "truth",
+ "zh": "真相；事实",
+ "syllables": ["truth"],
+ "tones": [3],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "Tell me the truth, please.", "zh": "请告诉我真相。", "g": 1, "cz": [["请",4],["告诉",0],["真相",3]]},
+  {"t": "A good friend always tells you the truth.", "zh": "好朋友总是告诉你真相。", "g": 2, "cz": [["好朋友",2],["总是",3],["真相",7]]},
+  {"t": "It took him a long time to learn the truth about the old photo.", "zh": "他花了很长时间才知道那张旧照片背后的真相。", "g": 3, "cz": [["他",2],["很长时间",4],["旧照片",12],["真相",9]]}
+ ]
+},
+{
+ "word": "twice",
+ "zh": "两次",
+ "syllables": ["twice"],
+ "tones": [4],
+ "lv": 4,
+ "pos": "adv",
+ "sents": [
+  {"t": "We eat here twice a week.", "zh": "我们每周在这里吃两次。", "g": 1, "cz": [["我们",0],["每周",2],["两次",3]]},
+  {"t": "He read the funny story twice last night.", "zh": "昨晚他把这个有趣的故事读了两遍。", "g": 2, "cz": [["昨晚",7],["故事",4],["两遍",5]]},
+  {"t": "The teacher asked us to check our spelling twice before handing in our homework.", "zh": "老师要求我们在交作业前把拼写检查两遍。", "g": 3, "cz": [["老师",1],["交作业",10],["拼写",7],["检查",5],["两遍",8]]}
+ ]
+},
+{
+ "word": "underground",
+ "zh": "地铁",
+ "syllables": ["under","ground"],
+ "tones": [3,1],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "We take the underground to school.", "zh": "我们坐地铁去上学。", "g": 1, "cz": [["我们",0],["地铁",3],["上学",5]]},
+  {"t": "The underground station near our home is very new.", "zh": "我们家附近的地铁站非常新。", "g": 2, "cz": [["我们家附近",0],["地铁站",1],["新",8]]},
+  {"t": "The underground train runs under the city, so the streets above stay quiet.", "zh": "地铁在城市下面行驶，所以上面的街道很安静。", "g": 3, "cz": [["地铁",1],["城市",6],["街道",9],["安静",12]]}
+ ]
+},
+{
+ "word": "until",
+ "zh": "直到",
+ "syllables": ["un","til"],
+ "tones": [2,4],
+ "lv": 4,
+ "pos": "prep",
+ "sents": [
+  {"t": "Wait here until I come back.", "zh": "在这里等到我回来。", "g": 1, "cz": [["这里",1],["等到",2],["回来",5]]},
+  {"t": "The little shop stays open until ten at night.", "zh": "这家小店一直营业到晚上十点。", "g": 2, "cz": [["小店",2],["营业到",3],["晚上",5],["十点",6]]},
+  {"t": "The children played in the park until their parents called them home for dinner.", "zh": "孩子们在公园里一直玩到父母叫他们回家吃晚饭。", "g": 3, "cz": [["孩子们",1],["公园",5],["玩到",6],["父母",8],["回家",11]]}
+ ]
+},
+{
+ "word": "upon",
+ "zh": "在……之上",
+ "syllables": ["up","on"],
+ "tones": [3,5],
+ "lv": 4,
+ "pos": "prep",
+ "sents": [
+  {"t": "This letter lies upon the table.", "zh": "这封信放在桌子上面。", "g": 1, "cz": [["这封信",1],["桌子",4],["上面",3]]},
+  {"t": "The castle stands upon a hill near town.", "zh": "这座城堡坐落在城边的小山上。", "g": 2, "cz": [["城堡",1],["坐落在",2],["小山上",3]]},
+  {"t": "Once upon a time, a kind girl lived with her grandmother in a village.", "zh": "从前，一个善良的女孩和奶奶住在一个村子里。", "g": 3, "cz": [["从前",1],["善良",5],["奶奶",10],["村子",12]]}
+ ]
+},
+{
+ "word": "upstairs",
+ "zh": "在楼上",
+ "syllables": ["up","stairs"],
+ "tones": [3,4],
+ "lv": 4,
+ "pos": "adv",
+ "sents": [
+  {"t": "My room is upstairs.", "zh": "我的房间在楼上。", "g": 1, "cz": [["我的房间",0],["在",2],["楼上",3]]},
+  {"t": "Grandpa is sleeping quietly upstairs right now.", "zh": "爷爷现在正在楼上安静地睡觉。", "g": 2, "cz": [["爷爷",0],["楼上",4],["睡觉",2]]},
+  {"t": "The cat ran upstairs quickly and hid under the bed in my sister's room.", "zh": "猫飞快地跑上楼，躲在我姐姐房间的床底下。", "g": 3, "cz": [["猫",1],["跑上楼",3],["姐姐房间",12],["床底下",9]]}
+ ]
+},
+{
+ "word": "used",
+ "zh": "过去常常",
+ "syllables": ["used"],
+ "tones": [3],
+ "lv": 4,
+ "pos": "v",
+ "sents": [
+  {"t": "I used to swim every day.", "zh": "我过去每天游泳。", "g": 1, "cz": [["我",0],["过去",1],["游泳",3]]},
+  {"t": "She used to live in a small town.", "zh": "她过去住在一个小镇上。", "g": 2, "cz": [["她",0],["过去",1],["小镇",6]]},
+  {"t": "My grandfather used to tell me stories when I was a little child.", "zh": "我小时候爷爷常给我讲故事。", "g": 3, "cz": [["小时候",12],["爷爷",1],["常",2],["讲故事",4]]}
+ ]
+},
+{
+ "word": "useful",
+ "zh": "有用的",
+ "syllables": ["use","ful"],
+ "tones": [3,1],
+ "lv": 4,
+ "pos": "adj",
+ "sents": [
+  {"t": "This book is very useful.", "zh": "这本书很有用。", "g": 1, "cz": [["这本书",1],["很",3],["有用",4]]},
+  {"t": "This little dictionary is useful for students.", "zh": "这本小词典对学生很有用。", "g": 2, "cz": [["小词典",2],["学生",6],["有用",4]]},
+  {"t": "My father taught me some useful skills for fixing things at home.", "zh": "爸爸教了我一些在家修理东西的实用技能。", "g": 3, "cz": [["爸爸",1],["在家",10],["修理",8],["实用技能",5]]}
+ ]
+},
+{
+ "word": "usual",
+ "zh": "通常的",
+ "syllables": ["u","su","al"],
+ "tones": [3,1,4],
+ "lv": 4,
+ "pos": "adj",
+ "sents": [
+  {"t": "He came at the usual time.", "zh": "他在平常的时间来了。", "g": 1, "cz": [["他",0],["平常",4],["时间",5]]},
+  {"t": "She ordered her usual noodle soup at the restaurant.", "zh": "她在餐馆照常点了汤面。", "g": 2, "cz": [["餐馆",7],["照常",3],["汤面",4]]},
+  {"t": "As usual, my best friend met me at the school gate after class.", "zh": "和往常一样，放学后我最好的朋友在校门口等我。", "g": 3, "cz": [["和往常一样",1],["放学后",11],["最好的朋友",4],["校门口",10]]}
+ ]
+},
+{
+ "word": "value",
+ "zh": "价值",
+ "syllables": ["val","ue"],
+ "tones": [4,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "Old books have great value.", "zh": "旧书有很大的价值。", "g": 1, "cz": [["旧书",0],["很大",2],["价值",4]]},
+  {"t": "This painting has great value for our museum.", "zh": "这幅画对我们的博物馆很有价值。", "g": 2, "cz": [["这幅画",1],["博物馆",6],["有价值",4]]},
+  {"t": "The old coins my grandpa kept have a special value for our family.", "zh": "爷爷收藏的旧硬币对我们家有一种特别的价值。", "g": 3, "cz": [["爷爷收藏",4],["旧硬币",2],["我们家",11],["特别的价值",9]]}
+ ]
+},
+{
+ "word": "vcd",
+ "zh": "影碟",
+ "syllables": ["vcd"],
+ "tones": [2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "This VCD has cartoon films.", "zh": "这张影碟有动画片。", "g": 1, "cz": [["影碟",1],["有",2],["动画片",4]]},
+  {"t": "We watched an old VCD at grandpa's house.", "zh": "我们在爷爷家看了一张旧影碟。", "g": 2, "cz": [["爷爷家",6],["看了",1],["旧影碟",4]]},
+  {"t": "Before DVD players appeared, many families watched films on VCD at home.", "zh": "在DVD播放机出现之前，许多家庭在家用影碟看电影。", "g": 3, "cz": [["DVD",1],["许多家庭",4],["影碟",9],["看电影",6]]}
+ ]
+},
+{
+ "word": "victory",
+ "zh": "胜利",
+ "syllables": ["vic","to","ry"],
+ "tones": [3,5,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "Victory made the team happy.", "zh": "胜利让队伍很开心。", "g": 1, "cz": [["胜利",0],["队伍",3],["开心",4]]},
+  {"t": "The final goal brought us a great victory.", "zh": "最后的进球给我们带来了伟大的胜利。", "g": 2, "cz": [["进球",2],["带",3],["胜利",7]]},
+  {"t": "After a hard game, the school basketball team celebrated their victory with cheers.", "zh": "经过一场艰苦的比赛，学校篮球队用欢呼庆祝他们的胜利。", "g": 3, "cz": [["艰苦",2],["篮球队",7],["庆祝",8],["胜利",10]]}
+ ]
+},
+{
+ "word": "violin",
+ "zh": "小提琴",
+ "syllables": ["vi","o","lin"],
+ "tones": [3,1,4],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "She plays the violin well.", "zh": "她小提琴拉得很好。", "g": 1, "cz": [["小提琴",3],["拉",4],["很好",4]]},
+  {"t": "My cousin practices the violin for an hour daily.", "zh": "我表哥每天练一小时小提琴。", "g": 2, "cz": [["表哥",1],["每天",3],["小提琴",4]]},
+  {"t": "The girl who won the music contest has played the violin for six years.", "zh": "赢得音乐比赛的那个女孩已经拉了六年小提琴。", "g": 3, "cz": [["音乐比赛",5],["女孩",1],["小提琴",10]]}
+ ]
+},
+{
+ "word": "visitor",
+ "zh": "参观者；游客",
+ "syllables": ["vis","i","tor"],
+ "tones": [4,2,5],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "A visitor knocks at the door.", "zh": "一位访客在敲门。", "g": 1, "cz": [["访客",1],["在",4],["敲门",2]]},
+  {"t": "The museum welcomes thousands of visitors every summer.", "zh": "博物馆每年夏天迎来成千上万的参观者。", "g": 2, "cz": [["博物馆",1],["夏天",6],["参观者",5]]},
+  {"t": "Every visitor to the zoo must follow the rules to keep the animals safe.", "zh": "每位动物园的参观者都必须遵守规则来保护动物安全。", "g": 3, "cz": [["动物园",4],["参观者",1],["遵守规则",6],["保护",12]]}
+ ]
+},
+{
+ "word": "volleyball",
+ "zh": "排球",
+ "syllables": ["volley","ball"],
+ "tones": [3,1],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "We often play volleyball together.", "zh": "我们经常一起打排球。", "g": 1, "cz": [["我们",0],["一起",4],["打排球",3]]},
+  {"t": "The girls practice volleyball after class on Fridays.", "zh": "女孩们周五放学后练习排球。", "g": 2, "cz": [["女孩们",1],["周五",6],["练习",2],["排球",3]]},
+  {"t": "Our class won the volleyball match because everyone passed the ball carefully.", "zh": "我们班赢得了排球赛，因为每个人都认真传球。", "g": 3, "cz": [["我们班",1],["排球赛",4],["每个人",7],["传球",8]]}
+ ]
+},
+{
+ "word": "war",
+ "zh": "战争",
+ "syllables": ["war"],
+ "tones": [3],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "The movie tells a war story.", "zh": "这部电影讲了一个战争故事。", "g": 1, "cz": [["电影",1],["战争",4],["故事",5]]},
+  {"t": "The museum shows photos from the war years ago.", "zh": "博物馆展出了多年前的战争照片。", "g": 2, "cz": [["博物馆",1],["展出",2],["战争",6],["照片",8]]},
+  {"t": "Our history teacher told us how people helped each other during the long war.", "zh": "历史老师给我们讲漫长战争期间人们如何互相帮助。", "g": 3, "cz": [["历史老师",2],["战争",13],["互相帮助",7]]}
+ ]
+},
+{
+ "word": "wealth",
+ "zh": "财富",
+ "syllables": ["wealth"],
+ "tones": [4],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "Health is real wealth.", "zh": "健康是真正的财富。", "g": 1, "cz": [["健康",0],["真正的",2],["财富",3]]},
+  {"t": "My grandfather says knowledge is a great wealth.", "zh": "爷爷说知识是巨大的财富。", "g": 2, "cz": [["爷爷",1],["知识",3],["财富",7]]},
+  {"t": "The old man shared his story: real wealth comes from helping others in need.", "zh": "老人分享了他的故事：真正的财富来自帮助有需要的人。", "g": 3, "cz": [["老人",2],["故事",5],["真正的财富",7],["帮助",10]]}
+ ]
+},
+{
+ "word": "website",
+ "zh": "网站",
+ "syllables": ["web","site"],
+ "tones": [3,1],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "This website has fun games.", "zh": "这个网站有好玩的游戏。", "g": 1, "cz": [["网站",1],["好玩",3],["游戏",4]]},
+  {"t": "My sister built her own website about cute cats.", "zh": "我姐姐建了一个关于可爱猫咪的网站。", "g": 2, "cz": [["姐姐",1],["可爱猫咪",7],["网站",5]]},
+  {"t": "The school website posts news and photos of every sports meeting for parents.", "zh": "学校网站为家长发布每次运动会的新闻和照片。", "g": 3, "cz": [["学校网站",2],["家长",11],["运动会",9],["照片",6]]}
+ ]
+},
+{
+ "word": "week",
+ "zh": "星期；周",
+ "syllables": ["week"],
+ "tones": [3],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "I will finish it this week.", "zh": "我这周会完成它。", "g": 1, "cz": [["我这周",5],["会",3],["完成",2]]},
+  {"t": "We have a math test next week on Friday.", "zh": "我们下周五有数学考试。", "g": 2, "cz": [["我们",0],["下周五",6],["数学考试",4]]},
+  {"t": "Our class spent a happy week preparing songs for the art festival.", "zh": "我们班度过了快乐的一周，为艺术节排练歌曲。", "g": 3, "cz": [["我们班",1],["快乐的一周",5],["艺术节",11],["排练歌曲",6]]}
+ ]
+}
+]

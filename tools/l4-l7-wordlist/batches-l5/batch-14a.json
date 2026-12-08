@@ -1,0 +1,327 @@
+[
+ {
+  "word": "finance",
+  "zh": "金融",
+  "syllables": ["fi", "nance"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Dad works in finance.", "zh": "爸爸从事金融工作。", "g": 1, "cz": [["爸爸", 0], ["金融", 3]]},
+   {"t": "The company needs help with its finance plan.", "zh": "这家公司在财务规划上需要帮助。", "g": 2, "cz": [["这家公司", 0], ["财务", 6], ["需要帮助", 7]]},
+   {"t": "My uncle studied finance at university and now manages money for a big bank.", "zh": "我叔叔在大学学了金融，现在为一家大银行管理资金。", "g": 3, "cz": [["我叔叔", 1], ["在大学", 4], ["金融", 3], ["管理资金", 8]]}
+  ]
+ },
+ {
+  "word": "fingernail",
+  "zh": "手指甲",
+  "syllables": ["fin", "ger", "nail"],
+  "tones": [1, 4, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "My fingernail is too long.", "zh": "我的手指甲太长了。", "g": 1, "cz": [["我的手指甲", 1], ["太长了", 4]]},
+   {"t": "She cuts her fingernails every Sunday after her bath.", "zh": "她每周日洗完澡后剪手指甲。", "g": 2, "cz": [["她", 0], ["每周日", 4], ["剪", 2], ["手指甲", 3]]},
+   {"t": "The little girl painted her fingernails bright red before the school party on Friday.", "zh": "周五学校聚会前，小女孩把自己的手指甲涂成了亮红色。", "g": 3, "cz": [["周五学校聚会前", 12], ["小女孩", 8], ["手指甲", 5], ["涂成", 3], ["亮红色", 7]]}
+  ]
+ },
+ {
+  "word": "firefighter",
+  "zh": "消防员",
+  "syllables": ["fire", "fight", "er"],
+  "tones": [2, 3, 2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The firefighter saves people from fires.", "zh": "消防员从火中救人。", "g": 1, "cz": [["消防员", 1], ["火", 5], ["救人", 2]]},
+   {"t": "A brave firefighter put out the big fire fast.", "zh": "勇敢的消防员很快扑灭了大火。", "g": 2, "cz": [["勇敢的", 1], ["消防员", 2], ["扑灭", 3], ["大火", 7]]},
+   {"t": "Everyone thanked the firefighter who carried the old man out of the tall building.", "zh": "大家都感谢那位把老人从高楼里安全抱出来的消防员。", "g": 3, "cz": [["大家都感谢", 0], ["老人", 8], ["高楼", 12], ["消防员", 3]]}
+  ]
+ },
+ {
+  "word": "fireplace",
+  "zh": "壁炉",
+  "syllables": ["fire", "place"],
+  "tones": [2, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our cat sleeps by the fireplace.", "zh": "我们的猫睡在壁炉旁。", "g": 1, "cz": [["猫", 1], ["睡", 2], ["壁炉", 5]]},
+   {"t": "We sat near the warm fireplace and told stories.", "zh": "我们坐在温暖的壁炉边讲故事。", "g": 2, "cz": [["我们", 0], ["温暖的", 4], ["壁炉", 5], ["讲故事", 7]]},
+   {"t": "In winter, grandpa lights the fireplace so the whole house feels warm and cozy.", "zh": "冬天，爷爷会点燃壁炉，让整个房子都温暖舒适。", "g": 3, "cz": [["冬天", 0], ["爷爷", 2], ["点燃", 3], ["壁炉", 5], ["温暖舒适", 10]]}
+  ]
+ },
+ {
+  "word": "firewood",
+  "zh": "木柴",
+  "syllables": ["fire", "wood"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We need more firewood tonight.", "zh": "今晚我们需要更多木柴。", "g": 1, "cz": [["今晚", 4], ["更多", 2], ["木柴", 3]]},
+   {"t": "Dad chopped firewood for the cold winter days.", "zh": "爸爸为寒冷的冬天砍了木柴。", "g": 2, "cz": [["爸爸", 0], ["冬天", 6], ["砍", 1], ["木柴", 2]]},
+   {"t": "My brother and I carried the heavy firewood from the garden to the kitchen.", "zh": "我和哥哥把重的木柴从花园搬到了厨房。", "g": 3, "cz": [["我和哥哥", 0], ["木柴", 7], ["花园", 10], ["搬", 4], ["厨房", 13]]}
+  ]
+ },
+ {
+  "word": "firework",
+  "zh": "烟花",
+  "syllables": ["fire", "work"],
+  "tones": [2, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "We watched a big firework.", "zh": "我们看了一个大烟花。", "g": 1, "cz": [["我们看", 0], ["大", 3], ["烟花", 4]]},
+   {"t": "Colorful fireworks filled the sky on New Year's Eve.", "zh": "新年前夜，五彩的烟花布满天空。", "g": 2, "cz": [["新年前夜", 6], ["五彩的", 0], ["烟花", 1], ["天空", 4]]},
+   {"t": "During the festival, a huge firework exploded above the river and everyone cheered loudly.", "zh": "节日里，一个巨大的烟花在河上空炸开，大家都大声欢呼。", "g": 3, "cz": [["节日", 1], ["巨大", 4], ["烟花", 5], ["河", 9], ["欢呼", 12]]}
+  ]
+ },
+ {
+  "word": "firmly",
+  "zh": "紧紧地",
+  "syllables": ["firm", "ly"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "adv",
+  "sents": [
+   {"t": "Hold my hand firmly, please.", "zh": "请紧紧抓住我的手。", "g": 1, "cz": [["紧紧", 3], ["抓住", 0], ["手", 2]]},
+   {"t": "The teacher firmly closed the noisy classroom door.", "zh": "老师坚定地关上了吵闹的教室门。", "g": 2, "cz": [["老师", 0], ["坚定地", 2], ["关上", 3], ["门", 7]]},
+   {"t": "The little dog held firmly to its toy and would not let go.", "zh": "小狗紧紧咬住玩具，不肯松口还给我。", "g": 3, "cz": [["小狗", 2], ["紧紧", 4], ["咬住", 3], ["玩具", 7]]}
+  ]
+ },
+ {
+  "word": "fist",
+  "zh": "拳头",
+  "syllables": ["fist"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "He opened his fist slowly.", "zh": "他慢慢张开了拳头。", "g": 1, "cz": [["慢慢", 4], ["张开", 1], ["拳头", 3]]},
+   {"t": "She hit the door with her small fist.", "zh": "她用小拳头敲门。", "g": 2, "cz": [["她", 0], ["小", 6], ["拳头", 7], ["敲门", 1]]},
+   {"t": "The angry boy shook his fist at the bird stealing his food.", "zh": "生气的男孩对着偷他食物的鸟挥了挥拳头。", "g": 3, "cz": [["生气的男孩", 2], ["食物", 11], ["鸟", 8], ["挥了挥拳头", 5]]}
+  ]
+ },
+ {
+  "word": "flame",
+  "zh": "火焰",
+  "syllables": ["flame"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The candle flame went out.", "zh": "蜡烛的火焰熄灭了。", "g": 1, "cz": [["蜡烛", 1], ["火焰", 2], ["熄灭", 3]]},
+   {"t": "Never put paper near the hot flame.", "zh": "不要把纸放在热火焰附近。", "g": 2, "cz": [["纸", 2], ["热火焰", 6], ["附近", 3]]},
+   {"t": "The cook turned the flame down low so the soup would not burn.", "zh": "厨师把火焰调小，这样汤就不会烧糊了。", "g": 3, "cz": [["厨师", 1], ["火焰", 4], ["调小", 5], ["汤", 9], ["烧糊", 12]]}
+  ]
+ },
+ {
+  "word": "flaming",
+  "zh": "火红的",
+  "syllables": ["flam", "ing"],
+  "tones": [1, 4],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Look at that flaming red rose!", "zh": "看那朵火红的玫瑰！", "g": 1, "cz": [["看", 0], ["火红的", 3], ["玫瑰", 5]]},
+   {"t": "The flaming sun set slowly behind the tall mountains.", "zh": "火红的太阳慢慢落到高山后面。", "g": 2, "cz": [["火红的", 1], ["太阳", 2], ["慢慢", 4], ["高山", 8]]},
+   {"t": "The flaming grill cooked our meat quickly and smelled wonderful in the evening air.", "zh": "燃烧的烤架很快烤好了肉，在傍晚的空气中闻起来很香。", "g": 3, "cz": [["燃烧的烤架", 1], ["烤好", 3], ["肉", 5], ["傍晚", 12]]}
+  ]
+ },
+ {
+  "word": "flash",
+  "zh": "闪光",
+  "syllables": ["flash"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The camera flash was too bright.", "zh": "相机的闪光太亮了。", "g": 1, "cz": [["相机", 1], ["闪光", 2], ["太亮", 4]]},
+   {"t": "Lightning flashed across the dark sky last night.", "zh": "昨晚闪电划过黑暗的天空。", "g": 2, "cz": [["昨晚", 6], ["闪电", 0], ["划过", 1], ["黑暗的天空", 5]]},
+   {"t": "When the storm came, bright lightning flashed again and again over the quiet village.", "zh": "暴风雨来的时候，明亮的闪电在安静的村庄上空一次又一次地闪过。", "g": 3, "cz": [["暴风雨", 2], ["闪电", 5], ["村庄", 13], ["闪过", 6]]}
+  ]
+ },
+ {
+  "word": "flashlight",
+  "zh": "手电筒",
+  "syllables": ["flash", "light"],
+  "tones": [3, 4],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Please bring a flashlight tonight.", "zh": "今晚请带一个手电筒。", "g": 1, "cz": [["今晚", 4], ["带", 1], ["手电筒", 3]]},
+   {"t": "Ben used his flashlight to find his lost key.", "zh": "本用手电筒找到了丢失的钥匙。", "g": 2, "cz": [["本", 0], ["手电筒", 3], ["找到", 5], ["钥匙", 8]]},
+   {"t": "The power went out, so we walked through the dark house with a flashlight.", "zh": "停电了，所以我们打着手电筒走过黑暗的房子。", "g": 3, "cz": [["停电", 1], ["手电筒", 13], ["走过", 6], ["黑暗的房子", 10]]}
+  ]
+ },
+ {
+  "word": "flee",
+  "zh": "逃跑",
+  "syllables": ["flee"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The rabbit will flee fast.", "zh": "兔子会飞快逃跑。", "g": 1, "cz": [["兔子", 1], ["飞快", 4], ["逃跑", 3]]},
+   {"t": "Mice flee quickly when a cat comes near.", "zh": "猫靠近时，老鼠们飞快逃走。", "g": 2, "cz": [["猫", 5], ["靠近", 6], ["老鼠", 1], ["逃走", 1]]},
+   {"t": "When the fire started, everyone had to flee from the old wooden house.", "zh": "火灾发生时，所有人都必须从那座旧木屋里逃出来。", "g": 3, "cz": [["火灾", 2], ["所有人", 4], ["旧木屋", 11], ["逃出来", 7]]}
+  ]
+ },
+ {
+  "word": "flesh",
+  "zh": "果肉",
+  "syllables": ["flesh"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "The melon flesh is very sweet.", "zh": "瓜的果肉非常甜。", "g": 1, "cz": [["瓜", 1], ["果肉", 2], ["甜", 5]]},
+   {"t": "Cut away the dark flesh before eating the fruit.", "zh": "吃水果前把深色的果肉切掉。", "g": 2, "cz": [["吃", 6], ["水果", 8], ["果肉", 4], ["切掉", 2]]},
+   {"t": "The doctor put a bandage on the cut flesh so it could heal fast.", "zh": "医生在破了皮的伤口上贴创可贴，让它快点长好。", "g": 3, "cz": [["医生", 1], ["伤口", 8], ["创可贴", 4], ["快点", 12]]}
+  ]
+ },
+ {
+  "word": "flexible",
+  "zh": "柔韧的",
+  "syllables": ["flex", "i", "ble"],
+  "tones": [2, 3, 5],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "This wire is very flexible.", "zh": "这根电线非常柔韧。", "g": 1, "cz": [["电线", 1], ["柔韧", 4]]},
+   {"t": "Gymnasts have flexible bodies and can bend easily.", "zh": "体操运动员身体柔韧，能轻松弯折。", "g": 2, "cz": [["体操运动员", 0], ["身体", 3], ["柔韧", 2], ["弯折", 6]]},
+   {"t": "This new plastic is so flexible that the case will not break when dropped.", "zh": "这种新塑料非常柔韧，外壳掉在地上也不会摔坏。", "g": 3, "cz": [["塑料", 2], ["柔韧", 5], ["外壳", 8], ["摔坏", 11]]}
+  ]
+ },
+ {
+  "word": "flight",
+  "zh": "航班",
+  "syllables": ["flight"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Our flight leaves at noon.", "zh": "我们的航班中午起飞。", "g": 1, "cz": [["航班", 1], ["中午", 4], ["起飞", 2]]},
+   {"t": "The long flight made the little boy very tired.", "zh": "漫长的飞行让小男孩很累。", "g": 2, "cz": [["飞行", 2], ["小男孩", 6], ["累", 8]]},
+   {"t": "We waited two hours at the airport before our flight to Beijing took off.", "zh": "我们在机场等了两个小时，飞往北京的航班才起飞。", "g": 3, "cz": [["我们", 0], ["机场", 6], ["两个小时", 3], ["航班", 9], ["起飞", 12]]}
+  ]
+ },
+ {
+  "word": "float",
+  "zh": "漂浮",
+  "syllables": ["float"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Boats float on the water.", "zh": "船浮在水面上。", "g": 1, "cz": [["船", 0], ["浮", 1], ["水面", 4]]},
+   {"t": "The toy duck will float in your bath.", "zh": "玩具鸭子会浮在你的浴缸里。", "g": 2, "cz": [["玩具鸭子", 2], ["浮", 4], ["浴缸", 7]]},
+   {"t": "Leaves float along the slow river until they reach the big lake.", "zh": "树叶沿着缓慢的河流漂流，直到到达大湖。", "g": 3, "cz": [["树叶", 0], ["河流", 5], ["漂流", 1], ["大湖", 11]]}
+  ]
+ },
+ {
+  "word": "flood",
+  "zh": "洪水",
+  "syllables": ["flood"],
+  "tones": [3],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "The rain made a big flood.", "zh": "大雨造成了大洪水。", "g": 1, "cz": [["大雨", 1], ["大", 4], ["洪水", 5]]},
+   {"t": "The river flooded the streets after the heavy rain.", "zh": "大雨过后，河水淹没了街道。", "g": 2, "cz": [["大雨", 8], ["河水", 1], ["淹没", 2], ["街道", 4]]},
+   {"t": "After three days of rain, water flooded the small houses near the quiet river.", "zh": "下了三天雨之后，水淹没了安静河流附近的小房子。", "g": 3, "cz": [["三天", 1], ["淹没", 6], ["河流", 13], ["小房子", 9]]}
+  ]
+ },
+ {
+  "word": "flour",
+  "zh": "面粉",
+  "syllables": ["flour"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Mom uses flour to make bread.", "zh": "妈妈用面粉做面包。", "g": 1, "cz": [["妈妈", 0], ["面粉", 2], ["面包", 5]]},
+   {"t": "Add two cups of flour to the big bowl.", "zh": "往大碗里加两杯面粉。", "g": 2, "cz": [["大碗", 7], ["加", 0], ["两杯", 2], ["面粉", 4]]},
+   {"t": "The baker bought a big bag of flour to bake fresh bread every morning.", "zh": "面包师买了一大袋面粉，每天早上烤新鲜的面包。", "g": 3, "cz": [["面包师", 1], ["面粉", 7], ["烤", 9], ["面包", 11]]}
+  ]
+ },
+ {
+  "word": "flow",
+  "zh": "流动",
+  "syllables": ["flow"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "v",
+  "sents": [
+   {"t": "Rivers flow to the sea.", "zh": "河流流入大海。", "g": 1, "cz": [["河流", 0], ["流入", 1], ["大海", 4]]},
+   {"t": "Clean water flows down from the green mountains.", "zh": "干净的水从青山上流下来。", "g": 2, "cz": [["水", 1], ["青山", 7], ["流下来", 2]]},
+   {"t": "The cool breeze made the long red curtains flow gently around the open window.", "zh": "凉风吹得长长的红色窗帘在开着的窗边轻轻飘动。", "g": 3, "cz": [["凉风", 2], ["窗帘", 7], ["窗", 13], ["飘动", 8]]}
+  ]
+ },
+ {
+  "word": "fluency",
+  "zh": "流利",
+  "syllables": ["flu", "en", "cy"],
+  "tones": [2, 1, 3],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Practice gives you fluency in English.", "zh": "练习让你英语流利。", "g": 1, "cz": [["练习", 0], ["英语", 5], ["流利", 3]]},
+   {"t": "Reading every day builds fluency in a new language.", "zh": "每天阅读能培养新语言的流利度。", "g": 2, "cz": [["阅读", 0], ["培养", 3], ["语言", 8], ["流利度", 4]]},
+   {"t": "She speaks with fluency because she has practiced French for three years.", "zh": "她说得很流利，因为她已经练了三年法语。", "g": 3, "cz": [["流利", 3], ["练", 7], ["三年", 10], ["法语", 8]]}
+  ]
+ },
+ {
+  "word": "fluent",
+  "zh": "流利的",
+  "syllables": ["flu", "ent"],
+  "tones": [2, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "My cousin is fluent in English.", "zh": "我表哥英语很流利。", "g": 1, "cz": [["表哥", 1], ["英语", 5], ["流利", 3]]},
+   {"t": "He is fluent in Chinese and Japanese.", "zh": "他的中文和日语都很流利。", "g": 2, "cz": [["中文", 4], ["日语", 6], ["流利", 2]]},
+   {"t": "After five summers in Paris, she spoke fluent French with her new friends.", "zh": "在巴黎过了五个夏天后，她能用流利的法语和新朋友交谈。", "g": 3, "cz": [["巴黎", 4], ["流利的", 7], ["法语", 8], ["新朋友", 11]]}
+  ]
+ },
+ {
+  "word": "fog",
+  "zh": "雾",
+  "syllables": ["fog"],
+  "tones": [1],
+  "lv": 5,
+  "pos": "n",
+  "sents": [
+   {"t": "Thick fog covered the quiet city.", "zh": "浓雾笼罩了安静的城市。", "g": 1, "cz": [["浓雾", 1], ["笼罩", 2], ["城市", 5]]},
+   {"t": "The plane could not fly because of the fog.", "zh": "因为雾太大，飞机不能起飞。", "g": 2, "cz": [["因为", 5], ["雾", 8], ["飞机", 1], ["起飞", 4]]},
+   {"t": "The morning fog was so thick that boats could not see the old lighthouse.", "zh": "早晨的雾太浓了，船上看不见那座旧灯塔。", "g": 3, "cz": [["雾", 2], ["船", 7], ["看不见", 10], ["灯塔", 13]]}
+  ]
+ },
+ {
+  "word": "foggy",
+  "zh": "有雾的",
+  "syllables": ["fog", "gy"],
+  "tones": [3, 1],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "It is foggy near the lake.", "zh": "湖边雾蒙蒙的。", "g": 1, "cz": [["湖边", 5], ["雾蒙蒙", 2]]},
+   {"t": "Drive slowly on the foggy road this morning.", "zh": "今天早上在有雾的路上开慢点。", "g": 2, "cz": [["早上", 7], ["有雾的", 4], ["路", 5], ["开慢点", 0]]},
+   {"t": "The foggy weather stopped the ferry, and we waited by the cold sea.", "zh": "有雾的天气让渡轮停开，我们在寒冷的海边等着。", "g": 3, "cz": [["有雾的天气", 1], ["渡轮", 5], ["停开", 3], ["海边", 12]]}
+  ]
+ },
+ {
+  "word": "folk",
+  "zh": "民间的",
+  "syllables": ["folk"],
+  "tones": [2],
+  "lv": 5,
+  "pos": "adj",
+  "sents": [
+   {"t": "Grandma loves old folk songs.", "zh": "奶奶喜欢古老的民谣。", "g": 1, "cz": [["奶奶", 0], ["古老", 2], ["民谣", 3]]},
+   {"t": "Many folk stories talk about clever animals and magic.", "zh": "许多民间故事讲聪明的动物和魔法。", "g": 2, "cz": [["民间故事", 1], ["讲", 3], ["动物", 6], ["魔法", 8]]},
+   {"t": "At the festival, people danced to happy folk music in the village square.", "zh": "节日里，人们在村里广场上跟着欢快的民间音乐跳舞。", "g": 3, "cz": [["节日", 2], ["人们", 3], ["民间音乐", 7], ["跳舞", 4]]}
+  ]
+ }
+]

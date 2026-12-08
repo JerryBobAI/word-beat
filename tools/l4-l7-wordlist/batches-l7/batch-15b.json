@@ -1,0 +1,2555 @@
+[
+  {
+    "word": "induction",
+    "zh": "归纳",
+    "syllables": [
+      "in",
+      "duc",
+      "tion"
+    ],
+    "tones": [
+      2,
+      4,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This math trick uses induction.",
+        "zh": "这个数学技巧用到了归纳。",
+        "g": 1,
+        "cz": [
+          [
+            "这个数学",
+            1
+          ],
+          [
+            "归纳",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The coach explained induction with simple examples.",
+        "zh": "教练用简单的例子解释了归纳。",
+        "g": 2,
+        "cz": [
+          [
+            "教练",
+            1
+          ],
+          [
+            "例子",
+            6
+          ],
+          [
+            "归纳",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The science teacher showed how induction works in physics experiments with magnets.",
+        "zh": "科学老师演示了归纳如何在磁铁物理实验中起作用。",
+        "g": 3,
+        "cz": [
+          [
+            "科学老师",
+            2
+          ],
+          [
+            "归纳",
+            5
+          ],
+          [
+            "磁铁",
+            11
+          ],
+          [
+            "物理实验中起作用",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "indulge",
+    "zh": "放任",
+    "syllables": [
+      "in",
+      "dulge"
+    ],
+    "tones": [
+      2,
+      3
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Grandma loves to indulge us.",
+        "zh": "奶奶喜欢放任我们。",
+        "g": 1,
+        "cz": [
+          [
+            "奶奶",
+            0
+          ],
+          [
+            "放任",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "We indulge in tasty snacks during the trip.",
+        "zh": "旅途中我们放任自己吃好吃的零食。",
+        "g": 2,
+        "cz": [
+          [
+            "旅途",
+            7
+          ],
+          [
+            "放任",
+            1
+          ],
+          [
+            "零食",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "After the exams the twins indulged in a whole day of video games.",
+        "zh": "考试结束后，双胞胎放任自己玩了一整天电子游戏。",
+        "g": 3,
+        "cz": [
+          [
+            "考试",
+            2
+          ],
+          [
+            "双胞胎",
+            4
+          ],
+          [
+            "放任自己玩了一整天",
+            5
+          ],
+          [
+            "电子游戏",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "industrious",
+    "zh": "勤劳的",
+    "syllables": [
+      "in",
+      "dus",
+      "tri",
+      "ous"
+    ],
+    "tones": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Ants are industrious insects.",
+        "zh": "蚂蚁是勤劳的昆虫。",
+        "g": 1,
+        "cz": [
+          [
+            "蚂蚁",
+            0
+          ],
+          [
+            "勤劳的",
+            2
+          ],
+          [
+            "昆虫",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The industrious students finished their homework before dinner.",
+        "zh": "勤劳的学生们在晚饭前做完了作业。",
+        "g": 2,
+        "cz": [
+          [
+            "勤劳的",
+            1
+          ],
+          [
+            "学生们在",
+            2
+          ],
+          [
+            "晚饭",
+            7
+          ],
+          [
+            "作业",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "The industrious beavers built a strong dam across the river before winter arrived.",
+        "zh": "勤劳的河狸在冬天来临前横跨河流筑起了坚固的水坝。",
+        "g": 3,
+        "cz": [
+          [
+            "勤劳的",
+            1
+          ],
+          [
+            "河狸",
+            2
+          ],
+          [
+            "冬天",
+            11
+          ],
+          [
+            "河流",
+            9
+          ],
+          [
+            "水坝",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inertia",
+    "zh": "惯性",
+    "syllables": [
+      "in",
+      "er",
+      "tia"
+    ],
+    "tones": [
+      2,
+      3,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Inertia keeps the sled sliding.",
+        "zh": "惯性让雪橇继续滑行。",
+        "g": 1,
+        "cz": [
+          [
+            "惯性",
+            0
+          ],
+          [
+            "雪橇",
+            3
+          ],
+          [
+            "继续滑行",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The heavy train has lots of inertia when stopping.",
+        "zh": "沉重的火车停下时有很大的惯性。",
+        "g": 2,
+        "cz": [
+          [
+            "沉重的",
+            1
+          ],
+          [
+            "火车",
+            2
+          ],
+          [
+            "惯性",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Inertia explains why a rolling ball keeps moving until friction slowly stops it.",
+        "zh": "惯性解释了为什么滚动的球会一直运动，直到摩擦力慢慢让它停下。",
+        "g": 3,
+        "cz": [
+          [
+            "惯性",
+            0
+          ],
+          [
+            "滚动的",
+            4
+          ],
+          [
+            "球",
+            5
+          ],
+          [
+            "摩擦力",
+            9
+          ],
+          [
+            "慢慢让它停下",
+            11
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inevitably",
+    "zh": "不可避免地",
+    "syllables": [
+      "in",
+      "ev",
+      "i",
+      "ta",
+      "bly"
+    ],
+    "tones": [
+      1,
+      4,
+      2,
+      3,
+      5
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Rain means we inevitably get wet.",
+        "zh": "下雨意味着我们不可避免地会淋湿。",
+        "g": 1,
+        "cz": [
+          [
+            "下雨",
+            0
+          ],
+          [
+            "不可避免地",
+            3
+          ],
+          [
+            "淋湿",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "If you skip practice you will inevitably make mistakes.",
+        "zh": "如果你不练习，就不可避免地会出错。",
+        "g": 2,
+        "cz": [
+          [
+            "如果你不",
+            0
+          ],
+          [
+            "练习",
+            3
+          ],
+          [
+            "不可避免地",
+            6
+          ],
+          [
+            "会出错",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "As the city grows bigger, traffic problems inevitably appear on almost every busy road.",
+        "zh": "随着城市变大，交通问题不可避免地出现在几乎所有繁忙的道路上。",
+        "g": 3,
+        "cz": [
+          [
+            "随着",
+            0
+          ],
+          [
+            "城市",
+            2
+          ],
+          [
+            "变大，",
+            4
+          ],
+          [
+            "交通",
+            5
+          ],
+          [
+            "问题",
+            6
+          ],
+          [
+            "不可避免地",
+            7
+          ],
+          [
+            "道路上",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "infancy",
+    "zh": "婴儿期",
+    "syllables": [
+      "in",
+      "fan",
+      "cy"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Babies grow fast during infancy.",
+        "zh": "宝宝在婴儿期长得很快。",
+        "g": 1,
+        "cz": [
+          [
+            "宝宝",
+            0
+          ],
+          [
+            "婴儿期",
+            4
+          ],
+          [
+            "长得很快",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The puppy was weak in infancy but strong now.",
+        "zh": "这只小狗在幼年很虚弱，但现在很强壮。",
+        "g": 2,
+        "cz": [
+          [
+            "这只",
+            0
+          ],
+          [
+            "小狗",
+            1
+          ],
+          [
+            "幼年",
+            5
+          ],
+          [
+            "强壮",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Traditional Chinese medicine was still in its infancy hundreds of years ago but developed",
+        "zh": "数百年前中医药还处于婴儿期，但发展迅速。",
+        "g": 3,
+        "cz": [
+          [
+            "数百年",
+            8
+          ],
+          [
+            "中医药",
+            2
+          ],
+          [
+            "婴儿期",
+            7
+          ],
+          [
+            "发展",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "infectious",
+    "zh": "传染性的",
+    "syllables": [
+      "in",
+      "fec",
+      "tious"
+    ],
+    "tones": [
+      2,
+      3,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Colds are infectious diseases.",
+        "zh": "感冒是传染性的疾病。",
+        "g": 1,
+        "cz": [
+          [
+            "感冒",
+            0
+          ],
+          [
+            "传染性的",
+            2
+          ],
+          [
+            "疾病",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Wash your hands because flu is highly infectious.",
+        "zh": "要洗手，因为流感传染性很强。",
+        "g": 2,
+        "cz": [
+          [
+            "要",
+            0
+          ],
+          [
+            "洗手",
+            2
+          ],
+          [
+            "流感",
+            4
+          ],
+          [
+            "传染性",
+            7
+          ],
+          [
+            "很强",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The doctor warned that the infectious rash could spread quickly in the crowded classroom.",
+        "zh": "医生警告说这种传染性的皮疹可能在拥挤的教室里快速传播。",
+        "g": 3,
+        "cz": [
+          [
+            "医生",
+            1
+          ],
+          [
+            "警告说这种",
+            2
+          ],
+          [
+            "传染性的",
+            5
+          ],
+          [
+            "皮疹",
+            6
+          ],
+          [
+            "可能在拥挤的",
+            12
+          ],
+          [
+            "教室",
+            13
+          ],
+          [
+            "里快速传播",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inference",
+    "zh": "推理",
+    "syllables": [
+      "in",
+      "fer",
+      "ence"
+    ],
+    "tones": [
+      2,
+      4,
+      1
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Detectives use careful inference.",
+        "zh": "侦探运用仔细的推理。",
+        "g": 1,
+        "cz": [
+          [
+            "侦探",
+            0
+          ],
+          [
+            "仔细的",
+            2
+          ],
+          [
+            "推理",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "From muddy shoes she made an inference about rain.",
+        "zh": "从沾泥的鞋子她做出了下雨的推理。",
+        "g": 2,
+        "cz": [
+          [
+            "沾泥的",
+            1
+          ],
+          [
+            "鞋子",
+            2
+          ],
+          [
+            "下雨的",
+            8
+          ],
+          [
+            "推理",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The scientist drew an inference about dinosaur diets from the shape of fossil teeth.",
+        "zh": "科学家从化石牙齿的形状做出了关于恐龙食性的推理。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            1
+          ],
+          [
+            "化石",
+            12
+          ],
+          [
+            "牙齿",
+            13
+          ],
+          [
+            "的形状",
+            10
+          ],
+          [
+            "恐龙",
+            6
+          ],
+          [
+            "食性的",
+            7
+          ],
+          [
+            "推理",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inferiority",
+    "zh": "自卑",
+    "syllables": [
+      "in",
+      "fe",
+      "ri",
+      "or",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      2,
+      3,
+      1,
+      4,
+      2,
+      5
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "He hid his inferiority well.",
+        "zh": "他把自卑藏得很好。",
+        "g": 1,
+        "cz": [
+          [
+            "他",
+            0
+          ],
+          [
+            "自卑",
+            3
+          ],
+          [
+            "藏得很好",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Comparing yourself too much creates feelings of inferiority.",
+        "zh": "过多比较会产生自卑感。",
+        "g": 2,
+        "cz": [
+          [
+            "过多",
+            3
+          ],
+          [
+            "比较",
+            0
+          ],
+          [
+            "自卑",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The coach helped the shy boy overcome his inferiority by praising each small improvement.",
+        "zh": "教练通过表扬每一个小进步，帮助害羞的男孩克服了他的自卑。",
+        "g": 3,
+        "cz": [
+          [
+            "教练",
+            1
+          ],
+          [
+            "通过表扬每一个",
+            10
+          ],
+          [
+            "小",
+            12
+          ],
+          [
+            "进步，",
+            13
+          ],
+          [
+            "帮助害羞的",
+            4
+          ],
+          [
+            "男孩",
+            5
+          ],
+          [
+            "克服了",
+            6
+          ],
+          [
+            "他的",
+            7
+          ],
+          [
+            "自卑",
+            8
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "infinitely",
+    "zh": "无限地",
+    "syllables": [
+      "in",
+      "fi",
+      "nite",
+      "ly"
+    ],
+    "tones": [
+      2,
+      3,
+      1,
+      5
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Space seems infinitely big.",
+        "zh": "太空看起来无限大。",
+        "g": 1,
+        "cz": [
+          [
+            "太空",
+            0
+          ],
+          [
+            "看起来",
+            1
+          ],
+          [
+            "无限",
+            2
+          ],
+          [
+            "大",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Numbers go on infinitely without ever stopping.",
+        "zh": "数字无限地延续下去，永不停止。",
+        "g": 2,
+        "cz": [
+          [
+            "数字",
+            0
+          ],
+          [
+            "无限地",
+            3
+          ],
+          [
+            "延续下去，",
+            1
+          ],
+          [
+            "永不停止",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "The teacher said the universe is infinitely large, and nobody can measure its edge.",
+        "zh": "老师说宇宙无限地大，没有人能测量它的边界。",
+        "g": 3,
+        "cz": [
+          [
+            "老师",
+            1
+          ],
+          [
+            "宇宙",
+            4
+          ],
+          [
+            "无限地",
+            6
+          ],
+          [
+            "测量它的",
+            11
+          ],
+          [
+            "边界",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "infinity",
+    "zh": "无穷",
+    "syllables": [
+      "in",
+      "fi",
+      "ni",
+      "ty"
+    ],
+    "tones": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The symbol means infinity.",
+        "zh": "这个符号表示无穷。",
+        "g": 1,
+        "cz": [
+          [
+            "这个",
+            0
+          ],
+          [
+            "符号",
+            1
+          ],
+          [
+            "表示",
+            2
+          ],
+          [
+            "无穷",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Counting numbers stretch toward infinity and never end.",
+        "zh": "计数数字延伸向无穷，永不结束。",
+        "g": 2,
+        "cz": [
+          [
+            "计数",
+            0
+          ],
+          [
+            "数字",
+            1
+          ],
+          [
+            "延伸向",
+            2
+          ],
+          [
+            "无穷",
+            4
+          ],
+          [
+            "，永不",
+            6
+          ],
+          [
+            "结束",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Mathematicians use the idea of infinity when they study endless lines and repeating patterns.",
+        "zh": "数学家在研究无尽直线和重复模式时运用无穷的概念。",
+        "g": 3,
+        "cz": [
+          [
+            "数学家",
+            0
+          ],
+          [
+            "在研究",
+            8
+          ],
+          [
+            "无尽",
+            9
+          ],
+          [
+            "直线",
+            10
+          ],
+          [
+            "和重复",
+            12
+          ],
+          [
+            "模式",
+            13
+          ],
+          [
+            "时运用",
+            1
+          ],
+          [
+            "无穷",
+            5
+          ],
+          [
+            "的概念",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inflate",
+    "zh": "充气",
+    "syllables": [
+      "in",
+      "flate"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Please inflate this balloon.",
+        "zh": "请给这个气球充气。",
+        "g": 1,
+        "cz": [
+          [
+            "请",
+            0
+          ],
+          [
+            "给这个",
+            2
+          ],
+          [
+            "气球",
+            3
+          ],
+          [
+            "充气",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "We inflate the pool toys before swimming.",
+        "zh": "游泳前我们给泳池玩具充气。",
+        "g": 2,
+        "cz": [
+          [
+            "游泳",
+            6
+          ],
+          [
+            "前我们给",
+            5
+          ],
+          [
+            "泳池",
+            3
+          ],
+          [
+            "玩具",
+            4
+          ],
+          [
+            "充气",
+            1
+          ]
+        ]
+      },
+      {
+        "t": "The mechanic used a pump to inflate each tire to the correct pressure level.",
+        "zh": "修理工用气泵给每个轮胎充气到正确的胎压水平。",
+        "g": 3,
+        "cz": [
+          [
+            "修理工",
+            1
+          ],
+          [
+            "用",
+            2
+          ],
+          [
+            "气泵",
+            4
+          ],
+          [
+            "给每个",
+            7
+          ],
+          [
+            "轮胎",
+            8
+          ],
+          [
+            "充气",
+            6
+          ],
+          [
+            "到正确的",
+            11
+          ],
+          [
+            "胎压",
+            12
+          ],
+          [
+            "水平",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inflation",
+    "zh": "通货膨胀",
+    "syllables": [
+      "in",
+      "fla",
+      "tion"
+    ],
+    "tones": [
+      1,
+      2,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Inflation makes candy cost more.",
+        "zh": "通货膨胀让糖果涨价更多。",
+        "g": 1,
+        "cz": [
+          [
+            "通货膨胀",
+            0
+          ],
+          [
+            "糖果",
+            2
+          ],
+          [
+            "涨价",
+            3
+          ],
+          [
+            "更多",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "During inflation the same pocket money buys fewer snacks.",
+        "zh": "通货膨胀期间同样的零花钱买的零食变少了。",
+        "g": 2,
+        "cz": [
+          [
+            "通货膨胀",
+            1
+          ],
+          [
+            "期间同样的",
+            3
+          ],
+          [
+            "零花钱",
+            5
+          ],
+          [
+            "买的",
+            6
+          ],
+          [
+            "零食",
+            8
+          ],
+          [
+            "变少了",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "Grandpa says inflation explains why one yuan bought more snacks decades ago.",
+        "zh": "爷爷说通货膨胀解释了为什么几十年前一元能买更多零食。",
+        "g": 3,
+        "cz": [
+          [
+            "爷爷",
+            0
+          ],
+          [
+            "通货膨胀",
+            2
+          ],
+          [
+            "解释了为什么",
+            3
+          ],
+          [
+            "几十年前",
+            10
+          ],
+          [
+            "一",
+            5
+          ],
+          [
+            "元",
+            6
+          ],
+          [
+            "能买更多",
+            8
+          ],
+          [
+            "零食",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inflict",
+    "zh": "施加",
+    "syllables": [
+      "in",
+      "flict"
+    ],
+    "tones": [
+      2,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Bullies inflict pain on others.",
+        "zh": "恶霸对别人施加痛苦。",
+        "g": 1,
+        "cz": [
+          [
+            "恶霸",
+            0
+          ],
+          [
+            "对别人",
+            3
+          ],
+          [
+            "施加",
+            1
+          ],
+          [
+            "痛苦",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "The storm inflicted heavy damage on the small town.",
+        "zh": "暴风雨给小镇施加了严重破坏。",
+        "g": 2,
+        "cz": [
+          [
+            "暴风雨",
+            1
+          ],
+          [
+            "给",
+            5
+          ],
+          [
+            "小镇",
+            8
+          ],
+          [
+            "施加了",
+            2
+          ],
+          [
+            "严重",
+            3
+          ],
+          [
+            "破坏",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The rules inflict a fine on any factory that dumps waste into the river.",
+        "zh": "这些规定对任何向河里倾倒废物的工厂施加罚款。",
+        "g": 3,
+        "cz": [
+          [
+            "规定",
+            1
+          ],
+          [
+            "对任何",
+            6
+          ],
+          [
+            "向",
+            11
+          ],
+          [
+            "河",
+            13
+          ],
+          [
+            "里倾倒",
+            9
+          ],
+          [
+            "废物",
+            10
+          ],
+          [
+            "的工厂",
+            7
+          ],
+          [
+            "施加",
+            2
+          ],
+          [
+            "罚款",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "infrastructure",
+    "zh": "基础设施",
+    "syllables": [
+      "in",
+      "fra",
+      "struc",
+      "ture"
+    ],
+    "tones": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Bridges are part of infrastructure.",
+        "zh": "桥梁是基础设施的一部分。",
+        "g": 1,
+        "cz": [
+          [
+            "桥梁",
+            0
+          ],
+          [
+            "基础设施",
+            4
+          ],
+          [
+            "的一部分",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Good infrastructure means smooth roads and steady power.",
+        "zh": "良好的基础设施意味着平整的道路和稳定的电力。",
+        "g": 2,
+        "cz": [
+          [
+            "良好的",
+            0
+          ],
+          [
+            "基础设施",
+            1
+          ],
+          [
+            "意味着",
+            2
+          ],
+          [
+            "平整的道路",
+            3
+          ],
+          [
+            "和稳定的",
+            6
+          ],
+          [
+            "电力",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The government plans to improve city infrastructure by building new subway lines and hospitals.",
+        "zh": "政府计划通过修建新地铁线和医院来改善城市基础设施。",
+        "g": 3,
+        "cz": [
+          [
+            "政府",
+            1
+          ],
+          [
+            "计划",
+            2
+          ],
+          [
+            "通过修建",
+            8
+          ],
+          [
+            "新",
+            9
+          ],
+          [
+            "地铁",
+            10
+          ],
+          [
+            "线和",
+            11
+          ],
+          [
+            "医院",
+            13
+          ],
+          [
+            "来改善",
+            4
+          ],
+          [
+            "城市",
+            5
+          ],
+          [
+            "基础设施",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "infusion",
+    "zh": "注入",
+    "syllables": [
+      "in",
+      "fu",
+      "sion"
+    ],
+    "tones": [
+      1,
+      3,
+      2
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The patient got an infusion.",
+        "zh": "病人接受了药物注入。",
+        "g": 1,
+        "cz": [
+          [
+            "病人",
+            1
+          ],
+          [
+            "接受了",
+            2
+          ],
+          [
+            "注入",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "This tea is an infusion of herbs and flowers.",
+        "zh": "这种茶是花草浸泡成的饮品。",
+        "g": 2,
+        "cz": [
+          [
+            "这种",
+            0
+          ],
+          [
+            "茶",
+            1
+          ],
+          [
+            "花草",
+            6
+          ],
+          [
+            "浸泡",
+            4
+          ],
+          [
+            "成的饮品",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The new manager brought an infusion of fresh ideas that quickly changed the company.",
+        "zh": "新经理带来了新鲜想法的注入，很快改变了公司。",
+        "g": 3,
+        "cz": [
+          [
+            "经理",
+            2
+          ],
+          [
+            "带来了",
+            3
+          ],
+          [
+            "新鲜",
+            7
+          ],
+          [
+            "想法的",
+            8
+          ],
+          [
+            "注入",
+            5
+          ],
+          [
+            "，很快",
+            10
+          ],
+          [
+            "改变了",
+            11
+          ],
+          [
+            "公司",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ingenious",
+    "zh": "巧妙的",
+    "syllables": [
+      "in",
+      "gen",
+      "ious"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "What an ingenious plan!",
+        "zh": "多么巧妙的计划！",
+        "g": 1,
+        "cz": [
+          [
+            "多么",
+            0
+          ],
+          [
+            "巧妙的",
+            2
+          ],
+          [
+            "计划",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "She made an ingenious trap to catch the mice.",
+        "zh": "她做了一个巧妙的陷阱来抓老鼠。",
+        "g": 2,
+        "cz": [
+          [
+            "她",
+            0
+          ],
+          [
+            "做了一个",
+            1
+          ],
+          [
+            "巧妙的",
+            3
+          ],
+          [
+            "陷阱",
+            4
+          ],
+          [
+            "来抓",
+            6
+          ],
+          [
+            "老鼠",
+            8
+          ]
+        ]
+      },
+      {
+        "t": "The ingenious design of the folding umbrella lets it fit inside a school bag.",
+        "zh": "折叠伞的巧妙设计让它能装进书包里。",
+        "g": 3,
+        "cz": [
+          [
+            "折叠",
+            5
+          ],
+          [
+            "伞",
+            6
+          ],
+          [
+            "巧妙",
+            1
+          ],
+          [
+            "设计",
+            2
+          ],
+          [
+            "让它能装进",
+            9
+          ],
+          [
+            "书包",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ingenuity",
+    "zh": "巧思",
+    "syllables": [
+      "in",
+      "ge",
+      "nu",
+      "i",
+      "ty"
+    ],
+    "tones": [
+      2,
+      4,
+      1,
+      3,
+      5
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Her ingenuity fixes everything.",
+        "zh": "她的巧思能解决一切。",
+        "g": 1,
+        "cz": [
+          [
+            "她的",
+            0
+          ],
+          [
+            "巧思",
+            1
+          ],
+          [
+            "能解决",
+            2
+          ],
+          [
+            "一切",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Human ingenuity turned sand into shiny glass.",
+        "zh": "人类的巧思把沙子变成了闪亮的玻璃。",
+        "g": 2,
+        "cz": [
+          [
+            "人类",
+            0
+          ],
+          [
+            "巧思",
+            1
+          ],
+          [
+            "沙子",
+            3
+          ],
+          [
+            "变成了",
+            2
+          ],
+          [
+            "闪亮的",
+            5
+          ],
+          [
+            "玻璃",
+            6
+          ]
+        ]
+      },
+      {
+        "t": "Ancient builders showed great ingenuity by moving huge stones without any modern machines.",
+        "zh": "古代建造者不用任何现代机器就搬动了巨石，展现出伟大的巧思。",
+        "g": 3,
+        "cz": [
+          [
+            "古代",
+            0
+          ],
+          [
+            "建造者",
+            1
+          ],
+          [
+            "不用",
+            9
+          ],
+          [
+            "任何",
+            10
+          ],
+          [
+            "现代",
+            11
+          ],
+          [
+            "机器",
+            12
+          ],
+          [
+            "就搬动了",
+            6
+          ],
+          [
+            "巨石",
+            8
+          ],
+          [
+            "，展现出",
+            2
+          ],
+          [
+            "伟大的",
+            3
+          ],
+          [
+            "巧思",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inherent",
+    "zh": "固有的",
+    "syllables": [
+      "in",
+      "her",
+      "ent"
+    ],
+    "tones": [
+      2,
+      1,
+      4
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Risk is inherent in sports.",
+        "zh": "风险是运动中固有的。",
+        "g": 1,
+        "cz": [
+          [
+            "风险",
+            0
+          ],
+          [
+            "运动",
+            4
+          ],
+          [
+            "中",
+            3
+          ],
+          [
+            "固有的",
+            2
+          ]
+        ]
+      },
+      {
+        "t": "Every plan has inherent weaknesses that we should discuss.",
+        "zh": "每个计划都有我们应该讨论的固有缺点。",
+        "g": 2,
+        "cz": [
+          [
+            "每个",
+            0
+          ],
+          [
+            "计划",
+            1
+          ],
+          [
+            "都有我们应该",
+            6
+          ],
+          [
+            "讨论的",
+            8
+          ],
+          [
+            "固有",
+            3
+          ],
+          [
+            "缺点",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Curiosity seems inherent in children, who ask questions about everything they see around them.",
+        "zh": "好奇心似乎是儿童固有的，他们对周围看到的一切都会提问。",
+        "g": 3,
+        "cz": [
+          [
+            "好奇心",
+            0
+          ],
+          [
+            "似乎是",
+            1
+          ],
+          [
+            "儿童",
+            4
+          ],
+          [
+            "固有的",
+            2
+          ],
+          [
+            "提问",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inhibit",
+    "zh": "抑制",
+    "syllables": [
+      "in",
+      "hib",
+      "it"
+    ],
+    "tones": [
+      2,
+      3,
+      1
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Fear can inhibit learning.",
+        "zh": "恐惧会抑制学习。",
+        "g": 1,
+        "cz": [
+          [
+            "恐惧",
+            0
+          ],
+          [
+            "会",
+            1
+          ],
+          [
+            "抑制",
+            2
+          ],
+          [
+            "学习",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "Cold weather inhibits the growth of most garden plants.",
+        "zh": "寒冷天气抑制大多数花园植物的生长。",
+        "g": 2,
+        "cz": [
+          [
+            "寒冷",
+            0
+          ],
+          [
+            "天气",
+            1
+          ],
+          [
+            "抑制",
+            2
+          ],
+          [
+            "大多数花园",
+            7
+          ],
+          [
+            "植物的",
+            8
+          ],
+          [
+            "生长",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "Some medicines inhibit the virus from copying itself, helping patients recover much faster.",
+        "zh": "一些药物抑制病毒自我复制，帮助病人更快康复。",
+        "g": 3,
+        "cz": [
+          [
+            "一些",
+            0
+          ],
+          [
+            "药物",
+            1
+          ],
+          [
+            "抑制",
+            2
+          ],
+          [
+            "病毒",
+            4
+          ],
+          [
+            "自我复制",
+            6
+          ],
+          [
+            "，帮助",
+            8
+          ],
+          [
+            "病人",
+            9
+          ],
+          [
+            "更快康复",
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "initially",
+    "zh": "最初",
+    "syllables": [
+      "in",
+      "i",
+      "tial",
+      "ly"
+    ],
+    "tones": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "pos": "adv",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "The plan initially failed.",
+        "zh": "这个计划最初失败了。",
+        "g": 1,
+        "cz": [
+          [
+            "这个",
+            0
+          ],
+          [
+            "计划",
+            1
+          ],
+          [
+            "最初",
+            2
+          ],
+          [
+            "失败了",
+            3
+          ]
+        ]
+      },
+      {
+        "t": "The kitten was scared initially but soon played happily.",
+        "zh": "小猫最初很害怕，但很快就开心地玩了。",
+        "g": 2,
+        "cz": [
+          [
+            "小猫",
+            1
+          ],
+          [
+            "最初",
+            4
+          ],
+          [
+            "很害怕，",
+            3
+          ],
+          [
+            "但很快就",
+            6
+          ],
+          [
+            "开心地",
+            8
+          ],
+          [
+            "玩了",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The new app initially confused many users, but the updated design fixed most problems.",
+        "zh": "这款新应用最初让许多用户困惑，但更新后的设计解决了大部分问题。",
+        "g": 3,
+        "cz": [
+          [
+            "应用",
+            2
+          ],
+          [
+            "最初",
+            3
+          ],
+          [
+            "让许多",
+            5
+          ],
+          [
+            "用户",
+            6
+          ],
+          [
+            "困惑，",
+            4
+          ],
+          [
+            "但",
+            7
+          ],
+          [
+            "更新后的",
+            9
+          ],
+          [
+            "设计",
+            10
+          ],
+          [
+            "解决了",
+            11
+          ],
+          [
+            "大部分问题",
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "initiate",
+    "zh": "发起",
+    "syllables": [
+      "i",
+      "ni",
+      "ti",
+      "ate"
+    ],
+    "tones": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "pos": "v",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Let us initiate the game.",
+        "zh": "让我们发起这个游戏。",
+        "g": 1,
+        "cz": [
+          [
+            "让我们",
+            1
+          ],
+          [
+            "发起",
+            2
+          ],
+          [
+            "这个",
+            3
+          ],
+          [
+            "游戏",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "She will initiate a club for young bird watchers.",
+        "zh": "她将发起一个观鸟者的俱乐部。",
+        "g": 2,
+        "cz": [
+          [
+            "她",
+            0
+          ],
+          [
+            "将",
+            1
+          ],
+          [
+            "发起",
+            2
+          ],
+          [
+            "一个",
+            3
+          ],
+          [
+            "观鸟者的",
+            7
+          ],
+          [
+            "俱乐部",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The government initiated a tree planting project to make the dusty city greener.",
+        "zh": "政府发起了一个植树项目，让尘土飞扬的城市更绿。",
+        "g": 3,
+        "cz": [
+          [
+            "政府",
+            1
+          ],
+          [
+            "发起",
+            2
+          ],
+          [
+            "了一个",
+            3
+          ],
+          [
+            "植树",
+            4
+          ],
+          [
+            "项目",
+            6
+          ],
+          [
+            "，让尘土飞扬的",
+            10
+          ],
+          [
+            "城市",
+            11
+          ],
+          [
+            "更绿",
+            12
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inlet",
+    "zh": "水湾",
+    "syllables": [
+      "in",
+      "let"
+    ],
+    "tones": [
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Fish swim into the inlet.",
+        "zh": "鱼游进水湾。",
+        "g": 1,
+        "cz": [
+          [
+            "鱼",
+            0
+          ],
+          [
+            "游进",
+            1
+          ],
+          [
+            "水湾",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "We paddled our canoe along the rocky inlet.",
+        "zh": "我们划着独木舟沿岩石水湾前行。",
+        "g": 2,
+        "cz": [
+          [
+            "我们",
+            0
+          ],
+          [
+            "划着",
+            1
+          ],
+          [
+            "独木舟",
+            3
+          ],
+          [
+            "沿",
+            4
+          ],
+          [
+            "岩石",
+            6
+          ],
+          [
+            "水湾",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The calm inlet sheltered small fishing boats whenever a storm swept across the coast.",
+        "zh": "每当风暴席卷海岸时，平静的水湾都会庇护小渔船。",
+        "g": 3,
+        "cz": [
+          [
+            "每当风暴",
+            9
+          ],
+          [
+            "席卷",
+            10
+          ],
+          [
+            "海岸",
+            13
+          ],
+          [
+            "时，平静的",
+            1
+          ],
+          [
+            "水湾",
+            2
+          ],
+          [
+            "都会庇护",
+            3
+          ],
+          [
+            "小渔船",
+            6
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "innate",
+    "zh": "天生的",
+    "syllables": [
+      "in",
+      "nate"
+    ],
+    "tones": [
+      2,
+      1
+    ],
+    "pos": "adj",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "Birds have innate singing skills.",
+        "zh": "鸟儿有天生的歌唱本领。",
+        "g": 1,
+        "cz": [
+          [
+            "鸟儿",
+            0
+          ],
+          [
+            "有",
+            1
+          ],
+          [
+            "天生的",
+            2
+          ],
+          [
+            "歌唱",
+            3
+          ],
+          [
+            "本领",
+            4
+          ]
+        ]
+      },
+      {
+        "t": "The duckling showed an innate ability to swim.",
+        "zh": "小鸭子表现出天生的游泳能力。",
+        "g": 2,
+        "cz": [
+          [
+            "小鸭子",
+            1
+          ],
+          [
+            "表现出",
+            2
+          ],
+          [
+            "天生的",
+            4
+          ],
+          [
+            "游泳",
+            7
+          ],
+          [
+            "能力",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Scientists believe that babies possess an innate sense of rhythm long before music lessons.",
+        "zh": "科学家认为婴儿早在上音乐课前就拥有天生的节奏感。",
+        "g": 3,
+        "cz": [
+          [
+            "科学家",
+            0
+          ],
+          [
+            "认为",
+            1
+          ],
+          [
+            "婴儿",
+            3
+          ],
+          [
+            "早在上",
+            11
+          ],
+          [
+            "音乐课",
+            12
+          ],
+          [
+            "前就拥有",
+            4
+          ],
+          [
+            "天生的",
+            6
+          ],
+          [
+            "节奏感",
+            9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "word": "innovation",
+    "zh": "创新",
+    "syllables": [
+      "in",
+      "no",
+      "va",
+      "tion"
+    ],
+    "tones": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "pos": "n",
+    "lv": 7,
+    "sents": [
+      {
+        "t": "This robot is a cool innovation.",
+        "zh": "这个机器人是很酷的创新。",
+        "g": 1,
+        "cz": [
+          [
+            "这个",
+            0
+          ],
+          [
+            "机器人",
+            1
+          ],
+          [
+            "是很酷的",
+            4
+          ],
+          [
+            "创新",
+            5
+          ]
+        ]
+      },
+      {
+        "t": "Each innovation makes our phones smaller and smarter.",
+        "zh": "每一项创新都让手机更小更智能。",
+        "g": 2,
+        "cz": [
+          [
+            "每一项",
+            0
+          ],
+          [
+            "创新",
+            1
+          ],
+          [
+            "都让",
+            2
+          ],
+          [
+            "手机",
+            4
+          ],
+          [
+            "更小",
+            5
+          ],
+          [
+            "更智能",
+            7
+          ]
+        ]
+      },
+      {
+        "t": "The printing press was an innovation that spread knowledge faster than anyone had imagined.",
+        "zh": "印刷机是一项创新，它传播知识的速度超出了任何人的想象。",
+        "g": 3,
+        "cz": [
+          [
+            "印刷机",
+            2
+          ],
+          [
+            "是一项",
+            3
+          ],
+          [
+            "创新",
+            5
+          ],
+          [
+            "，它",
+            6
+          ],
+          [
+            "传播",
+            7
+          ],
+          [
+            "知识的速度超出了任何人的",
+            9
+          ],
+          [
+            "想象",
+            13
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,327 @@
+[
+ {
+  "word": "gloomy",
+  "zh": "阴沉的；忧郁的",
+  "syllables": ["gloom","y"],
+  "tones": [1,5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"The sky is gloomy today.","zh":"今天天空很阴沉。","g":1,"cz":[["今天",4],["阴沉",3]]},
+   {"t":"Don't be gloomy, the sun will come out soon.","zh":"别这么忧郁，太阳很快就会出来。","g":2,"cz":[["别",0],["忧郁",2],["太阳",4],["很快",8]]},
+   {"t":"It was a cold and gloomy day, so we stayed inside and read books.","zh":"那是一个阴冷又阴沉的日子，所以我们待在家里看书。","g":3,"cz":[["那",0],["阴沉",5],["日子",6],["所以",7],["看书",12]]}
+  ]
+ },
+ {
+  "word": "glorious",
+  "zh": "辉煌的；光荣的",
+  "syllables": ["glo","ri","ous"],
+  "tones": [1,5,3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"What a glorious sunny day!","zh":"多么灿烂的好天气呀！","g":1,"cz":[["多么",0],["灿烂",2]]},
+   {"t":"We watched the glorious sunset by the sea.","zh":"我们在海边看了灿烂的日落。","g":2,"cz":[["我们",0],["看了",1],["灿烂",3],["日落",4]]},
+   {"t":"The palace looked glorious in the golden light of the morning sun.","zh":"在早晨金色的阳光里，宫殿显得金碧辉煌。","g":3,"cz":[["在早晨",10],["宫殿",1],["金碧辉煌",3]]}
+  ]
+ },
+ {
+  "word": "glow",
+  "zh": "发光；红光",
+  "syllables": ["glow"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t":"The stars glow at night.","zh":"星星在夜里发光。","g":1,"cz":[["星星",1],["发光",2]]},
+   {"t":"The warm fire glowed in the dark room.","zh":"温暖的炉火在黑暗的房间里发着光。","g":2,"cz":[["温暖的",1],["炉火",2],["黑暗",6],["发着光",3]]},
+   {"t":"When the sun went down, the little lamp began to glow in the dark.","zh":"太阳下山后，小台灯开始在黑暗中发光。","g":3,"cz":[["太阳",2],["小台灯",7],["开始",8],["黑暗",13],["发光",10]]}
+  ]
+ },
+ {
+  "word": "governor",
+  "zh": "州长；省长",
+  "syllables": ["gov","er","nor"],
+  "tones": [3,1,1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"The governor visited our school.","zh":"州长参观了我们的学校。","g":1,"cz":[["州长",1],["参观",2],["学校",4]]},
+   {"t":"People voted for a new governor last year.","zh":"去年人们投票选出了一位新州长。","g":2,"cz":[["去年",7],["人们",0],["投票",1],["新州长",5]]},
+   {"t":"The governor of the state came to see the children's new library on Monday.","zh":"星期一，这个州的州长来看了孩子们的新图书馆。","g":3,"cz":[["星期一",13],["州长",1],["看",7],["图书馆",11]]}
+  ]
+ },
+ {
+  "word": "grace",
+  "zh": "优雅；恩惠",
+  "syllables": ["grace"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"The dancer moved with grace.","zh":"舞者的动作很优雅。","g":1,"cz":[["舞者",1],["优雅",4]]},
+   {"t":"The swan swam across the lake with grace.","zh":"天鹅优雅地游过湖面。","g":2,"cz":[["天鹅",1],["优雅地",7],["游过",2]]},
+   {"t":"We said grace before dinner to thank for the food.","zh":"晚饭前我们做了感恩祷告，感谢食物。","g":3,"cz":[["晚饭前",3],["我们",1],["祷告",2],["感谢",6],["食物",9]]}
+  ]
+ },
+ {
+  "word": "graceful",
+  "zh": "优雅的",
+  "syllables": ["grace","ful"],
+  "tones": [2,5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"She is a graceful dancer.","zh":"她是位优雅的舞者。","g":1,"cz":[["她",0],["优雅的",3],["舞者",4]]},
+   {"t":"The cat made a graceful jump onto the wall.","zh":"那只猫优雅地跳上了墙。","g":2,"cz":[["那只猫",1],["优雅地",4],["跳上",5]]},
+   {"t":"The graceful swan moved across the quiet lake like a little white boat.","zh":"优雅的天鹅划过安静的湖面，像一只小白船。","g":3,"cz":[["优雅的",1],["天鹅",2],["湖面",7],["小白船",12]]}
+  ]
+ },
+ {
+  "word": "gracious",
+  "zh": "亲切的；有礼的",
+  "syllables": ["gra","cious"],
+  "tones": [1,3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"Our host was kind and gracious.","zh":"我们的主人既亲切又有礼。","g":1,"cz":[["主人",1],["亲切",3],["有礼",5]]},
+   {"t":"The old lady gave us a gracious smile.","zh":"老太太向我们露出亲切的微笑。","g":2,"cz":[["老太太",2],["亲切的",6],["微笑",7]]},
+   {"t":"Grandma was always gracious to the new neighbors and welcomed them with warm tea.","zh":"奶奶对新邻居总是很亲切，还用热茶欢迎他们。","g":3,"cz":[["奶奶",0],["新邻居",7],["亲切",3],["热茶",13]]}
+  ]
+ },
+ {
+  "word": "gradual",
+  "zh": "逐渐的",
+  "syllables": ["grad","u","al"],
+  "tones": [2,1,5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"The change was slow and gradual.","zh":"变化是缓慢而逐渐的。","g":1,"cz":[["变化",1],["缓慢",3],["逐渐",5]]},
+   {"t":"There was a gradual rise in temperature this week.","zh":"本周气温逐渐升高。","g":2,"cz":[["本周",8],["气温",6],["逐渐",3],["升高",4]]},
+   {"t":"The little seed grew into a tall tree through a slow and gradual process.","zh":"小小的种子经过缓慢而逐渐的过程，长成了大树。","g":3,"cz":[["种子",2],["逐渐",12],["过程",13],["大树",7]]}
+  ]
+ },
+ {
+  "word": "grammatical",
+  "zh": "语法的",
+  "syllables": ["gram","mat","i","cal"],
+  "tones": [2,4,1,5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"This is a grammatical sentence.","zh":"这是一个合语法的句子。","g":1,"cz":[["合语法的",3],["句子",4]]},
+   {"t":"The teacher said my answer was grammatical and correct.","zh":"老师说我的答案语法正确。","g":2,"cz":[["老师说",1],["我的",3],["答案",4],["语法",6]]},
+   {"t":"Check if every sentence in your story is grammatical before you hand it in.","zh":"交作业前，检查一下故事里的每个句子是否合语法。","g":3,"cz":[["交作业",11],["句子",3],["合语法",8]]}
+  ]
+ },
+ {
+  "word": "gramme",
+  "zh": "克",
+  "syllables": ["gramme"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"This apple weighs two hundred grammes.","zh":"这个苹果重两百克。","g":1,"cz":[["苹果",1],["重",2],["两百克",5]]},
+   {"t":"The little goldfish weighs about fifty grammes.","zh":"这条小金鱼大约重五十克。","g":2,"cz":[["金鱼",2],["大约",4],["五十克",6]]},
+   {"t":"Mom bought five hundred grammes of fresh strawberries at the fruit shop today.","zh":"妈妈今天在水果店买了五百克新鲜草莓。","g":3,"cz":[["妈妈",0],["水果店",10],["五百克",4],["新鲜",6],["草莓",7]]}
+  ]
+ },
+ {
+  "word": "grant",
+  "zh": "拨款；授予",
+  "syllables": ["grant"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t":"The school got a grant.","zh":"学校得到了一笔拨款。","g":1,"cz":[["学校",1],["拨款",4]]},
+   {"t":"The city gave the library a grant for books.","zh":"市政府给图书馆一笔购书资助。","g":2,"cz":[["市政府",1],["图书馆",4],["资助",6]]},
+   {"t":"A kind company granted money to our school to build a small garden.","zh":"一家善良的公司给学校拨款，建了一个小花园。","g":3,"cz":[["公司",2],["学校",7],["拨款",3],["花园",12]]}
+  ]
+ },
+ {
+  "word": "grave",
+  "zh": "严重的；严肃的",
+  "syllables": ["grave"],
+  "tones": [4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"The panda is in grave danger.","zh":"熊猫的处境十分严重。","g":1,"cz":[["熊猫",1],["处境",3],["严重",4]]},
+   {"t":"The doctor looked grave after the test.","zh":"检查之后，医生的表情很严肃。","g":2,"cz":[["医生",1],["严肃",3]]},
+   {"t":"The flood was a grave problem for the small town near the river.","zh":"洪水对河边的小镇来说是个严重的问题。","g":3,"cz":[["洪水",1],["小镇",9],["严重的",4],["问题",5]]}
+  ]
+ },
+ {
+  "word": "gray",
+  "zh": "灰色的",
+  "syllables": ["gray"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"Grandpa has gray hair now.","zh":"爷爷现在的头发是灰白色的。","g":1,"cz":[["爷爷",0],["头发",3],["灰白色的",2]]},
+   {"t":"A little gray mouse ran under the bed.","zh":"一只小灰鼠跑到了床底下。","g":2,"cz":[["一只",0],["小灰鼠",2],["跑到了",4],["床底下",5]]},
+   {"t":"In winter the sky turns gray and birds fly to warmer places.","zh":"冬天里天空变得灰蒙蒙，鸟儿飞去更暖的地方。","g":3,"cz":[["冬天",1],["天空",3],["灰蒙蒙",5],["鸟儿",7],["更暖的地方",10]]}
+  ]
+ },
+ {
+  "word": "greatly",
+  "zh": "大大地；非常",
+  "syllables": ["great","ly"],
+  "tones": [2,5],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t":"I enjoyed the show greatly.","zh":"我非常喜欢这场表演。","g":1,"cz":[["我",0],["非常喜欢",4],["表演",3]]},
+   {"t":"Our team improved greatly after more practice.","zh":"多加练习后，我们队进步很大。","g":2,"cz":[["多加练习后",6],["我们队",1],["进步很大",3]]},
+   {"t":"The city has changed greatly since the new park and library opened last year.","zh":"自从去年新公园和图书馆开放以来，这座城市变化很大。","g":3,"cz":[["去年",12],["公园",8],["图书馆",10],["城市",1],["变化很大",4]]}
+  ]
+ },
+ {
+  "word": "greenhouse",
+  "zh": "温室",
+  "syllables": ["green","house"],
+  "tones": [1,3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"Flowers grow fast in the greenhouse.","zh":"花在温室里长得快。","g":1,"cz":[["花",0],["温室",5],["长得快",2]]},
+   {"t":"Grandpa grows fresh vegetables in his greenhouse in winter.","zh":"爷爷冬天在温室里种新鲜蔬菜。","g":2,"cz":[["爷爷",0],["冬天",8],["温室",6],["新鲜蔬菜",3]]},
+   {"t":"Our class visited a big greenhouse where banana trees grow in the cold north.","zh":"我们班参观了一个大温室，寒冷的北方能在那里种香蕉树。","g":3,"cz":[["我们班",1],["温室",5],["寒冷",12],["北方",13],["香蕉树",7]]}
+  ]
+ },
+ {
+  "word": "grey",
+  "zh": "灰色的",
+  "syllables": ["grey"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t":"The elephant is big and grey.","zh":"这头大象是灰色的。","g":1,"cz":[["大象",1],["灰色的",5]]},
+   {"t":"A grey cloud covered the whole sky.","zh":"一朵灰云遮住了整个天空。","g":2,"cz":[["灰云",1],["遮住了",3],["天空",6]]},
+   {"t":"The old man wore a long grey coat and walked up the hill slowly.","zh":"老人穿着一件长长的灰外套，慢慢地走上山丘。","g":3,"cz":[["老人",2],["灰外套",6],["走上",10],["山丘",12]]}
+  ]
+ },
+ {
+  "word": "grieve",
+  "zh": "悲伤；哀悼",
+  "syllables": ["grieve"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t":"We grieve when a pet dies.","zh":"宠物死去时，我们会悲伤。","g":1,"cz":[["宠物",4],["死去",5],["悲伤",1]]},
+   {"t":"The boy grieved for his old dog.","zh":"男孩为他的老狗悲伤。","g":2,"cz":[["男孩",1],["老狗",5],["悲伤",2]]},
+   {"t":"Her goldfish died and the little girl grieved quietly all afternoon.","zh":"金鱼死了，小女孩整个下午都静静地伤心。","g":3,"cz":[["金鱼",1],["死了",2],["小女孩",6],["伤心",7]]}
+  ]
+ },
+ {
+  "word": "grind",
+  "zh": "磨；磨碎",
+  "syllables": ["grind"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t":"Please grind the coffee beans.","zh":"请把咖啡豆磨碎。","g":1,"cz":[["咖啡豆",3],["磨碎",1]]},
+   {"t":"Mom uses a stone to grind rice into flour.","zh":"妈妈用石头把米磨成面粉。","g":2,"cz":[["妈妈",0],["石头",3],["磨成",5],["面粉",8]]},
+   {"t":"We watched the old mill grind wheat into fine white flour at the farm.","zh":"在农场，我们看着老磨坊把小麦磨成细腻的白面粉。","g":3,"cz":[["农场",13],["老磨坊",4],["小麦",6],["磨成",5],["白面粉",10]]}
+  ]
+ },
+ {
+  "word": "grip",
+  "zh": "紧握；抓住",
+  "syllables": ["grip"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t":"Grip the rope with both hands.","zh":"用双手抓紧绳子。","g":1,"cz":[["双手",4],["抓紧",0],["绳子",2]]},
+   {"t":"The little monkey gripped the branch very tightly.","zh":"小猴子紧紧抓住树枝。","g":2,"cz":[["小猴子",2],["紧紧",6],["抓住",3],["树枝",5]]},
+   {"t":"Keep a firm grip on the rock so you will not fall.","zh":"紧紧抓住岩石，这样你就不会掉下去。","g":3,"cz":[["紧紧抓住",3],["岩石",6],["掉下去",11]]}
+  ]
+ },
+ {
+  "word": "groan",
+  "zh": "呻吟；哼声",
+  "syllables": ["groan"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t":"The old man gave a groan.","zh":"老人发出一声呻吟。","g":1,"cz":[["老人",2],["呻吟",5]]},
+   {"t":"We all groaned when the teacher gave more homework.","zh":"老师布置更多作业时，我们都哼了一声。","g":2,"cz":[["老师",5],["作业",8],["哼了一声",2]]},
+   {"t":"The tired players groaned when the coach asked them to run one more lap.","zh":"教练要求他们再跑一圈时，疲惫的队员们都发出哼声。","g":3,"cz":[["教练",6],["再跑一圈",10],["发出哼声",3]]}
+  ]
+ },
+ {
+  "word": "grocery",
+  "zh": "食品杂货",
+  "syllables": ["gro","ce","ry"],
+  "tones": [1,5,2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"Mom buys groceries every week.","zh":"妈妈每周买食品杂货。","g":1,"cz":[["妈妈",0],["每周",3],["食品杂货",2]]},
+   {"t":"Dad stopped at the grocery store after work.","zh":"爸爸下班后去了杂货店。","g":2,"cz":[["爸爸",0],["下班后",6],["杂货店",4]]},
+   {"t":"We wrote a grocery list and bought bread, eggs, and fresh fruit.","zh":"我们写了张购物清单，买了面包、鸡蛋和新鲜水果。","g":3,"cz":[["购物清单",3],["面包",7],["鸡蛋",8],["新鲜水果",10]]}
+  ]
+ },
+ {
+  "word": "gulf",
+  "zh": "海湾",
+  "syllables": ["gulf"],
+  "tones": [3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"The ship sailed across the gulf.","zh":"轮船驶过了海湾。","g":1,"cz":[["轮船",1],["驶过",2],["海湾",5]]},
+   {"t":"Many fish live in the warm gulf waters.","zh":"许多鱼生活在温暖的海湾里。","g":2,"cz":[["许多鱼",1],["温暖",5],["海湾",6]]},
+   {"t":"The fishermen sailed out of the quiet gulf at dawn to catch fish.","zh":"渔夫们天刚亮就驶出安静的海湾去捕鱼。","g":3,"cz":[["渔夫们",1],["驶出",2],["海湾",7],["捕鱼",11]]}
+  ]
+ },
+ {
+  "word": "gum",
+  "zh": "口香糖",
+  "syllables": ["gum"],
+  "tones": [3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"Please don't chew gum in class.","zh":"上课请不要嚼口香糖。","g":1,"cz":[["上课",5],["嚼",2],["口香糖",3]]},
+   {"t":"She bought a pack of fruit gum.","zh":"她买了一包水果味口香糖。","g":2,"cz":[["她",0],["一包",3],["口香糖",6]]},
+   {"t":"Chewing gum too long can make your jaws feel tired and sore.","zh":"嚼口香糖太久会让下巴又累又酸。","g":3,"cz":[["嚼",0],["口香糖",1],["太久",3],["下巴",7],["又累又酸",9]]}
+  ]
+ },
+ {
+  "word": "gunpowder",
+  "zh": "火药",
+  "syllables": ["gun","pow","der"],
+  "tones": [4,3,5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"Fireworks are made with gunpowder.","zh":"烟花是用火药做的。","g":1,"cz":[["烟花",0],["火药",4],["做的",2]]},
+   {"t":"The Chinese invented gunpowder long long ago.","zh":"中国人很久以前就发明了火药。","g":2,"cz":[["中国人",1],["很久以前",4],["发明",2],["火药",3]]},
+   {"t":"Long ago, people in China used gunpowder to make bright fireworks for big festivals.","zh":"很久以前，中国人用火药为盛大节日制作明亮的烟花。","g":3,"cz":[["很久以前",1],["中国人",4],["火药",6],["烟花",10]]}
+  ]
+ },
+ {
+  "word": "guy",
+  "zh": "家伙；人",
+  "syllables": ["guy"],
+  "tones": [4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t":"That guy is my new friend.","zh":"那个家伙是我的新朋友。","g":1,"cz":[["家伙",1],["新朋友",4]]},
+   {"t":"The tall guy over there sells fresh fruit.","zh":"那边那个高个子男人卖新鲜水果。","g":2,"cz":[["男人",2],["新鲜水果",6]]},
+   {"t":"My big brother is a funny guy who makes everyone laugh at family dinners.","zh":"我哥哥是个有趣的家伙，总让全家吃饭时哈哈大笑。","g":3,"cz":[["哥哥",2],["家伙",6],["笑",10]]}
+  ]
+ }
+]

@@ -1,0 +1,127 @@
+[
+ { "word": "capacity", "zh": "容量", "syllables": ["ca", "pa", "ci", "ty"], "tones": [3, 1, 5, 5], "lv": 6, "pos": "n", "sents": [
+  { "t": "The box has a big capacity.", "zh": "这个盒子容量很大。", "g": 1, "cz": [["盒子", 1], ["容量", 5], ["很大", 4]] },
+  { "t": "This bottle has a capacity of one liter.", "zh": "这个瓶子的容量是一升。", "g": 2, "cz": [["瓶子", 1], ["容量", 4], ["一升", 6]] },
+  { "t": "The bus has a capacity of fifty people, so our class rides together.", "zh": "这辆公交车的容量是五十人，所以我们班一起坐车。", "g": 3, "cz": [["公交车", 1], ["容量", 4], ["五十人", 6], ["我们班", 9]] }
+ ] },
+ { "word": "captive", "zh": "俘虏", "syllables": ["cap", "tive"], "tones": [3, 5], "lv": 6, "pos": "n", "sents": [
+  { "t": "The zoo keeps a captive panda.", "zh": "动物园养着一只圈养的熊猫。", "g": 1, "cz": [["动物园", 1], ["圈养", 4], ["熊猫", 5]] },
+  { "t": "The captive bird could not fly out.", "zh": "那只圈养的鸟飞不出去。", "g": 2, "cz": [["圈养", 1], ["鸟", 2], ["飞不出去", 5]] },
+  { "t": "The keeper gave the captive bear more food and a warm cave.", "zh": "饲养员给了圈养的熊更多食物和一个暖和的洞穴。", "g": 3, "cz": [["饲养员", 1], ["圈养", 4], ["熊", 5], ["更多食物", 6], ["洞穴", 10]] }
+ ] },
+ { "word": "capture", "zh": "捕获", "syllables": ["cap", "ture"], "tones": [3, 1], "lv": 6, "pos": "v", "sents": [
+  { "t": "Cats can capture mice very fast.", "zh": "猫能很快捕获老鼠。", "g": 1, "cz": [["猫", 0], ["捕获", 2], ["老鼠", 3]] },
+  { "t": "The police tried to capture the running fox.", "zh": "警察试图捕获那只奔跑的狐狸。", "g": 2, "cz": [["警察", 1], ["捕获", 4], ["狐狸", 6]] },
+  { "t": "Our team worked hard to capture the flag before the other team reached it.", "zh": "我们队努力想在另一队到达之前捕获那面旗子。", "g": 3, "cz": [["我们队", 1], ["另一队", 10], ["捕获", 5], ["旗子", 7]] }
+ ] },
+ { "word": "cargo", "zh": "货物", "syllables": ["car", "go"], "tones": [1, 5], "lv": 6, "pos": "n", "sents": [
+  { "t": "The ship carries heavy cargo.", "zh": "这艘船运载重货物。", "g": 1, "cz": [["船", 1], ["运载", 2], ["货物", 4]] },
+  { "t": "A big plane flew here with fruit cargo.", "zh": "一架大飞机运来了一整舱水果货物。", "g": 2, "cz": [["大飞机", 2], ["运来", 3], ["水果", 6], ["货物", 7]] },
+  { "t": "The workers moved all the cargo from the truck into the tall storage room.", "zh": "工人们把卡车上的所有货物搬进了高高的储藏室。", "g": 3, "cz": [["工人们", 1], ["卡车", 8], ["货物", 5], ["储藏室", 12]] }
+ ] },
+ { "word": "cart", "zh": "手推车", "syllables": ["cart"], "tones": [1], "lv": 6, "pos": "n", "sents": [
+  { "t": "Dad pulls the cart slowly.", "zh": "爸爸慢慢地拉着手推车。", "g": 1, "cz": [["爸爸", 0], ["拉着", 1], ["手推车", 3]] },
+  { "t": "The horse pulls a cart full of corn.", "zh": "马拉着一辆装满玉米的手推车。", "g": 2, "cz": [["马", 1], ["拉着", 2], ["玉米", 7], ["手推车", 4]] },
+  { "t": "Long ago, people used a wooden cart to carry water home every day.", "zh": "很久以前，人们用木手推车每天把水运回家。", "g": 3, "cz": [["很久以前", 1], ["人们", 2], ["木手推车", 6], ["水", 9], ["运回家", 10]] }
+ ] },
+ { "word": "cassette", "zh": "磁带", "syllables": ["cas", "sette"], "tones": [1, 3], "lv": 6, "pos": "n", "sents": [
+  { "t": "Grandpa still plays old cassettes.", "zh": "爷爷还在放旧磁带。", "g": 1, "cz": [["爷爷", 0], ["放", 2], ["旧磁带", 4]] },
+  { "t": "She found a music cassette under the bed.", "zh": "她在床下找到一盘音乐磁带。", "g": 2, "cz": [["她", 0], ["床下", 5], ["找到", 1], ["音乐磁带", 4]] },
+  { "t": "Before phones could play music, we listened to songs on a cassette.", "zh": "在手机能放音乐之前，我们用磁带听歌。", "g": 3, "cz": [["手机", 1], ["音乐", 4], ["之前", 0], ["我们", 5], ["磁带", 11], ["听歌", 8]] }
+ ] },
+ { "word": "catalog", "zh": "目录", "syllables": ["cat", "a", "log"], "tones": [1, 5, 3], "lv": 6, "pos": "n", "sents": [
+  { "t": "This toy catalog has many pages.", "zh": "这本玩具目录有很多页。", "g": 1, "cz": [["玩具", 1], ["目录", 2], ["很多页", 4]] },
+  { "t": "Mom ordered my shoes from a catalog.", "zh": "妈妈从目录上订购了我的鞋。", "g": 2, "cz": [["妈妈", 0], ["目录", 6], ["订购", 1], ["鞋", 3]] },
+  { "t": "The seed catalog shows each flower with a picture and a planting month.", "zh": "种子目录给每种花配了图片和最佳种植月份。", "g": 3, "cz": [["种子", 1], ["目录", 2], ["每种花", 5], ["图片", 8], ["种植", 11]] }
+ ] },
+ { "word": "cease", "zh": "停止", "syllables": ["cease"], "tones": [2], "lv": 6, "pos": "v", "sents": [
+  { "t": "The rain will cease soon.", "zh": "雨很快就会停止。", "g": 1, "cz": [["雨", 1], ["很快", 4], ["停止", 3]] },
+  { "t": "The two dogs ceased fighting after the owner came.", "zh": "主人来了以后，两只狗停止了打架。", "g": 2, "cz": [["主人", 7], ["两只狗", 2], ["停止", 3], ["打架", 4]] },
+  { "t": "The factory promised to cease night noise so the nearby families could sleep well.", "zh": "工厂承诺停止夜间噪音，好让附近的家人睡个好觉。", "g": 3, "cz": [["工厂", 1], ["停止", 4], ["夜间噪音", 5], ["家人", 10], ["睡个好觉", 12]] }
+ ] },
+ { "word": "cement", "zh": "水泥", "syllables": ["ce", "ment"], "tones": [5, 1], "lv": 6, "pos": "n", "sents": [
+  { "t": "The workers mix sand and cement.", "zh": "工人们混合沙子和水泥。", "g": 1, "cz": [["工人们", 1], ["混合", 2], ["沙子", 3], ["水泥", 5]] },
+  { "t": "The wet cement became hard overnight.", "zh": "湿水泥一夜之间变硬了。", "g": 2, "cz": [["湿水泥", 2], ["变硬", 4]] },
+  { "t": "Grandpa used cement to fix the broken step in front of our house.", "zh": "爷爷用水泥修好了我们房子前面坏掉的台阶。", "g": 3, "cz": [["爷爷", 0], ["水泥", 2], ["修好了", 4], ["台阶", 7]] }
+ ] },
+ { "word": "certainty", "zh": "确定性", "syllables": ["cer", "tain", "ty"], "tones": [3, 5, 5], "lv": 6, "pos": "n", "sents": [
+  { "t": "I know the answer with certainty.", "zh": "我确定地知道答案。", "g": 1, "cz": [["我", 0], ["确定", 5], ["知道", 1], ["答案", 3]] },
+  { "t": "Nobody can say with certainty when it will snow.", "zh": "没人能确定地说什么时候下雪。", "g": 2, "cz": [["没人", 0], ["确定", 4], ["说", 2], ["下雪", 8]] },
+  { "t": "Scientists cannot say with certainty when the volcano will wake up again.", "zh": "科学家无法确定地说火山什么时候会再次醒来。", "g": 3, "cz": [["科学家", 0], ["无法", 1], ["确定", 4], ["火山", 7], ["再次醒来", 9]] }
+ ] },
+ { "word": "chamber", "zh": "房间", "syllables": ["cham", "ber"], "tones": [3, 5], "lv": 6, "pos": "n", "sents": [
+  { "t": "The castle has a secret chamber.", "zh": "这座城堡有一个秘密房间。", "g": 1, "cz": [["城堡", 1], ["秘密", 4], ["房间", 5]] },
+  { "t": "A warm chamber keeps the queen bee safe.", "zh": "温暖的蜂房保护着蜂后的安全。", "g": 2, "cz": [["温暖的", 1], ["蜂房", 2], ["蜂后", 5], ["安全", 7]] },
+  { "t": "The explorers found an old stone chamber deep inside the pyramid last summer.", "zh": "去年夏天，探险家在金字塔深处发现了一个古老的石头房间。", "g": 3, "cz": [["去年夏天", 11], ["探险家", 1], ["金字塔", 10], ["石头房间", 6]] }
+ ] },
+ { "word": "characterize", "zh": "描绘特征", "syllables": ["char", "ac", "ter", "ize"], "tones": [3, 5, 5, 1], "lv": 6, "pos": "v", "sents": [
+  { "t": "Bright colors characterize this fun book.", "zh": "鲜艳的颜色是这本有趣书的特征。", "g": 1, "cz": [["鲜艳", 0], ["颜色", 1], ["特征", 2]] },
+  { "t": "Long ears and a short tail characterize the rabbit.", "zh": "长耳朵和短尾巴是兔子的特征。", "g": 2, "cz": [["长耳朵", 1], ["短尾巴", 5], ["兔子", 8], ["特征", 6]] },
+  { "t": "Kind words and a warm smile characterize the teacher all the kids love.", "zh": "亲切的话语和温暖的微笑是孩子们都喜欢的老师的特征。", "g": 3, "cz": [["亲切的话语", 1], ["温暖的微笑", 5], ["孩子", 11], ["特征", 6]] }
+ ] },
+ { "word": "charming", "zh": "迷人的", "syllables": ["charm", "ing"], "tones": [1, 3], "lv": 6, "pos": "adj", "sents": [
+  { "t": "The bunny has charming big eyes.", "zh": "这只兔子有迷人的大眼睛。", "g": 1, "cz": [["兔子", 1], ["迷人", 3], ["大眼睛", 5]] },
+  { "t": "Our charming guide told funny stories all day.", "zh": "我们迷人的导游整天讲有趣的故事。", "g": 2, "cz": [["我们", 0], ["迷人", 1], ["导游", 2], ["有趣的故事", 4]] },
+  { "t": "The little town by the lake is so charming that we took many photos.", "zh": "湖边的小镇太迷人了，我们在那里拍了很多照片。", "g": 3, "cz": [["湖边", 5], ["小镇", 2], ["迷人", 8], ["照片", 13]] }
+ ] },
+ { "word": "chase", "zh": "追逐", "syllables": ["chase"], "tones": [2], "lv": 6, "pos": "v", "sents": [
+  { "t": "The puppy loves to chase balls.", "zh": "小狗喜欢追逐球。", "g": 1, "cz": [["小狗", 1], ["喜欢", 2], ["追逐", 4], ["球", 5]] },
+  { "t": "The cat began to chase the red butterfly.", "zh": "猫开始追逐那只红色的蝴蝶。", "g": 2, "cz": [["猫", 1], ["开始", 2], ["追逐", 4], ["红色的蝴蝶", 6]] },
+  { "t": "Our dog likes to chase squirrels up the tall trees every morning.", "zh": "我们家的狗每天早上喜欢把松鼠追上高高的大树。", "g": 3, "cz": [["狗", 1], ["每天早上", 10], ["松鼠", 5], ["追上", 4], ["大树", 9]] }
+ ] },
+ { "word": "cherry", "zh": "樱桃", "syllables": ["cher", "ry"], "tones": [3, 5], "lv": 6, "pos": "n", "sents": [
+  { "t": "I picked a sweet cherry.", "zh": "我摘了一颗甜樱桃。", "g": 1, "cz": [["摘了", 1], ["甜樱桃", 4]] },
+  { "t": "The cake on top has one red cherry.", "zh": "蛋糕顶上有一颗红樱桃。", "g": 2, "cz": [["蛋糕", 1], ["顶上", 3], ["红樱桃", 7]] },
+  { "t": "Grandma's cherry tree by the fence gives us sweet fruit every June.", "zh": "篱笆旁奶奶的樱桃树每年六月都给我们甜果子。", "g": 3, "cz": [["奶奶", 0], ["樱桃树", 1], ["每年六月", 10], ["甜果子", 8]] }
+ ] },
+ { "word": "childish", "zh": "幼稚的", "syllables": ["child", "ish"], "tones": [2, 5], "lv": 6, "pos": "adj", "sents": [
+  { "t": "Stop that childish loud crying.", "zh": "别那么幼稚地大哭。", "g": 1, "cz": [["别那么", 0], ["幼稚", 2], ["大哭", 4]] },
+  { "t": "Throwing food is a childish thing to do.", "zh": "扔食物是幼稚的行为。", "g": 2, "cz": [["扔食物", 1], ["幼稚", 4], ["行为", 5]] },
+  { "t": "My big brother says my little trick is childish, but Mom laughs at it.", "zh": "哥哥说我的小把戏很幼稚，但妈妈被逗笑了。", "g": 3, "cz": [["哥哥", 2], ["小把戏", 6], ["幼稚", 8], ["妈妈", 10], ["逗笑了", 11]] }
+ ] },
+ { "word": "chill", "zh": "寒意", "syllables": ["chill"], "tones": [1], "lv": 6, "pos": "n", "sents": [
+  { "t": "I feel a chill inside.", "zh": "我感到一阵寒意。", "g": 1, "cz": [["我", 0], ["感到", 1], ["寒意", 3]] },
+  { "t": "A cold wind put a chill in the room.", "zh": "冷风给房间里带来寒意。", "g": 2, "cz": [["冷风", 2], ["房间", 8], ["寒意", 5]] },
+  { "t": "When the sun set, a chill spread across the field, so we hurried home.", "zh": "太阳落山后，寒意弥漫田野，所以我们赶紧回家。", "g": 3, "cz": [["太阳", 2], ["寒意", 5], ["田野", 9], ["回家", 13]] }
+ ] },
+ { "word": "chin", "zh": "下巴", "syllables": ["chin"], "tones": [1], "lv": 6, "pos": "n", "sents": [
+  { "t": "The baby has a round chin.", "zh": "婴儿有圆圆的下巴。", "g": 1, "cz": [["婴儿", 1], ["圆圆的", 4], ["下巴", 5]] },
+  { "t": "He raised his chin to look at the kites.", "zh": "他抬起下巴看风筝。", "g": 2, "cz": [["他", 0], ["抬起", 1], ["下巴", 3], ["风筝", 8]] },
+  { "t": "The penguin rested its chin on the ice and watched the fish below.", "zh": "企鹅把下巴搁在冰上，看下面的鱼。", "g": 3, "cz": [["企鹅", 1], ["下巴", 4], ["冰上", 7], ["下面的鱼", 11]] }
+ ] },
+ { "word": "chop", "zh": "砍", "syllables": ["chop"], "tones": [1], "lv": 6, "pos": "v", "sents": [
+  { "t": "The cook will chop carrots.", "zh": "厨师要切胡萝卜。", "g": 1, "cz": [["厨师", 1], ["切", 3], ["胡萝卜", 4]] },
+  { "t": "Dad used an axe to chop wood outside.", "zh": "爸爸在外面用斧头砍柴。", "g": 2, "cz": [["爸爸", 0], ["斧头", 3], ["砍", 5], ["柴", 6]] },
+  { "t": "The farmer needed to chop some branches after the storm broke them last night.", "zh": "昨晚暴风雨折断了树枝，农夫需要把树枝砍掉一些。", "g": 3, "cz": [["昨晚", 12], ["暴风雨", 9], ["农夫", 1], ["砍掉", 4]] }
+ ] },
+ { "word": "circular", "zh": "圆形的", "syllables": ["cir", "cu", "lar"], "tones": [3, 5, 1], "lv": 6, "pos": "adj", "sents": [
+  { "t": "The table has a circular top.", "zh": "这张桌子是圆形桌面。", "g": 1, "cz": [["桌子", 1], ["圆形桌面", 4]] },
+  { "t": "The fountain sits in a circular pool.", "zh": "喷泉坐落在一个圆形水池里。", "g": 2, "cz": [["喷泉", 1], ["圆形", 5], ["水池", 6]] },
+  { "t": "The kids ran in a circular path around the playground until the bell rang.", "zh": "孩子们沿着操场周围的圆形路线跑，直到铃响。", "g": 3, "cz": [["孩子们", 1], ["操场", 9], ["圆形路线", 5], ["铃响", 12]] }
+ ] },
+ { "word": "circumference", "zh": "周长", "syllables": ["cir", "cum", "fer", "ence"], "tones": [3, 5, 1, 5], "lv": 6, "pos": "n", "sents": [
+  { "t": "We measured the circle's circumference.", "zh": "我们测量了圆的周长。", "g": 1, "cz": [["我们", 0], ["测量", 1], ["周长", 4]] },
+  { "t": "The teacher asked us to find the circle's circumference.", "zh": "老师让我们求圆的周长。", "g": 2, "cz": [["老师", 1], ["让我们", 3], ["求", 5], ["周长", 8]] },
+  { "t": "Wrap a string around the cake, then measure it to learn the circumference.", "zh": "用绳子绕蛋糕一圈，再量一量就知道周长。", "g": 3, "cz": [["绳子", 2], ["蛋糕", 5], ["量一量", 7], ["周长", 12]] }
+ ] },
+ { "word": "civilize", "zh": "使文明", "syllables": ["civ", "i", "lize"], "tones": [1, 5, 3], "lv": 6, "pos": "v", "sents": [
+  { "t": "Books can civilize young minds.", "zh": "书籍能让年轻心灵更文明。", "g": 1, "cz": [["书籍", 0], ["年轻", 3], ["文明", 2]] },
+  { "t": "People learn rules that civilize a busy city.", "zh": "人们学习让繁忙城市文明的规则。", "g": 2, "cz": [["人们", 0], ["学习", 1], ["文明", 4], ["规则", 2]] },
+  { "t": "Long ago, schools were built to civilize wild west towns and teach reading.", "zh": "很久以前，人们建学校来教化荒野西部小镇并教阅读。", "g": 3, "cz": [["很久以前", 0], ["学校", 2], ["教化", 6], ["小镇", 9]] }
+ ] },
+ { "word": "clasp", "zh": "搭扣", "syllables": ["clasp"], "tones": [1], "lv": 6, "pos": "n", "sents": [
+  { "t": "My bag has a gold clasp.", "zh": "我的包有一个金色搭扣。", "g": 1, "cz": [["我的包", 1], ["金色", 4], ["搭扣", 5]] },
+  { "t": "She fixed the broken clasp on her necklace.", "zh": "她修好了项链上坏掉的搭扣。", "g": 2, "cz": [["她", 0], ["修好了", 1], ["项链", 7], ["搭扣", 4]] },
+  { "t": "The old sailor gave me a silver clasp that once held his map case.", "zh": "老水手给了我一个曾扣住他地图盒的银搭扣。", "g": 3, "cz": [["老水手", 2], ["地图盒", 12], ["银搭扣", 7]] }
+ ] },
+ { "word": "classification", "zh": "分类", "syllables": ["class", "i", "fi", "ca", "tion"], "tones": [2, 5, 5, 3, 5], "lv": 6, "pos": "n", "sents": [
+  { "t": "The classification of bugs is fun.", "zh": "给昆虫分类很有趣。", "g": 1, "cz": [["昆虫", 3], ["分类", 1], ["有趣", 5]] },
+  { "t": "The library uses classification to arrange all its books.", "zh": "图书馆用分类来整理所有的书。", "g": 2, "cz": [["图书馆", 1], ["分类", 3], ["整理", 5], ["书", 8]] },
+  { "t": "In science class, we learned the classification of animals by what they eat.", "zh": "在科学课上，我们学习了按食物给动物分类。", "g": 3, "cz": [["科学课", 2], ["学习", 4], ["食物", 12], ["动物", 8], ["分类", 6]] }
+ ] },
+ { "word": "cliff", "zh": "悬崖", "syllables": ["cliff"], "tones": [1], "lv": 6, "pos": "n", "sents": [
+  { "t": "The goats climbed the tall cliff.", "zh": "山羊爬上了高高的悬崖。", "g": 1, "cz": [["山羊", 1], ["爬上了", 2], ["悬崖", 5]] },
+  { "t": "Waves crash loudly at the bottom of the cliff.", "zh": "海浪在悬崖底部大声拍打。", "g": 2, "cz": [["海浪", 0], ["悬崖", 8], ["底部", 5]] },
+  { "t": "From the cliff top, we could see the whole blue sea and tiny boats.", "zh": "从悬崖顶上，我们能看到整片蓝色大海和小小的船。", "g": 3, "cz": [["悬崖顶上", 2], ["我们", 4], ["蓝色大海", 10], ["船", 13]] }
+ ] }
+]

@@ -1,0 +1,1887 @@
+[
+ {
+  "word": "propose",
+  "zh": "提议",
+  "syllables": [
+   "pro",
+   "pose"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I propose a new game.",
+    "zh": "我提议一个新游戏。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "提议",
+      1
+     ],
+     [
+      "新游戏",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She proposes to read one book every week.",
+    "zh": "她提议每周读一本书。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "提议",
+      1
+     ],
+     [
+      "每周",
+      6
+     ],
+     [
+      "一本书",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our class proposes to plant ten trees in the park this spring.",
+    "zh": "我们班提议今年春天在公园里种十棵树。",
+    "g": 3,
+    "cz": [
+     [
+      "我们班",
+      0
+     ],
+     [
+      "提议",
+      2
+     ],
+     [
+      "今年春天",
+      10
+     ],
+     [
+      "十棵树",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prospect",
+  "zh": "前景",
+  "syllables": [
+   "pros",
+   "pect"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The job has a good prospect.",
+    "zh": "这份工作前景很好。",
+    "g": 1,
+    "cz": [
+     [
+      "工作",
+      1
+     ],
+     [
+      "前景",
+      5
+     ],
+     [
+      "很好",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Warm weather gives the trip a bright prospect.",
+    "zh": "温暖的天气给这次旅行带来了好前景。",
+    "g": 2,
+    "cz": [
+     [
+      "天气",
+      1
+     ],
+     [
+      "旅行",
+      4
+     ],
+     [
+      "前景",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The young player has a bright prospect if he keeps training every day.",
+    "zh": "如果这位年轻球员每天坚持训练，他的前景会很光明。",
+    "g": 3,
+    "cz": [
+     [
+      "球员",
+      2
+     ],
+     [
+      "每天",
+      11
+     ],
+     [
+      "训练",
+      10
+     ],
+     [
+      "前景",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prosperity",
+  "zh": "繁荣",
+  "syllables": [
+   "pros",
+   "per",
+   "i",
+   "ty"
+  ],
+  "tones": [
+   1,
+   2,
+   1,
+   5
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Peace brings prosperity to the city.",
+    "zh": "和平给这座城市带来繁荣。",
+    "g": 1,
+    "cz": [
+     [
+      "和平",
+      0
+     ],
+     [
+      "城市",
+      5
+     ],
+     [
+      "繁荣",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Hard work helped the small town find prosperity again.",
+    "zh": "辛勤的劳动帮助小镇重新找到了繁荣。",
+    "g": 2,
+    "cz": [
+     [
+      "劳动",
+      1
+     ],
+     [
+      "小镇",
+      5
+     ],
+     [
+      "繁荣",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The museum shows the prosperity of the old town two hundred years ago.",
+    "zh": "博物馆展示了这座老城两百年前的繁荣。",
+    "g": 3,
+    "cz": [
+     [
+      "博物馆",
+      1
+     ],
+     [
+      "老城",
+      8
+     ],
+     [
+      "繁荣",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prosperous",
+  "zh": "繁荣的",
+  "syllables": [
+   "pros",
+   "per",
+   "ous"
+  ],
+  "tones": [
+   1,
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is a prosperous farm.",
+    "zh": "这是一个繁荣的农场。",
+    "g": 1,
+    "cz": [
+     [
+      "繁荣的",
+      3
+     ],
+     [
+      "农场",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The city became prosperous after the new railway opened.",
+    "zh": "新铁路通车后，这座城市变得繁荣起来。",
+    "g": 2,
+    "cz": [
+     [
+      "铁路",
+      6
+     ],
+     [
+      "城市",
+      1
+     ],
+     [
+      "繁荣",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa says the village was not prosperous when he was a young boy.",
+    "zh": "爷爷说他小时候，村子并不繁荣。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "村子",
+      3
+     ],
+     [
+      "繁荣",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "protective",
+  "zh": "保护的",
+  "syllables": [
+   "pro",
+   "tec",
+   "tive"
+  ],
+  "tones": [
+   3,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Mom wears protective gloves.",
+    "zh": "妈妈戴着防护手套。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "防护",
+      2
+     ],
+     [
+      "手套",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Sunscreen gives your skin protective cover at the beach.",
+    "zh": "在海滩上，防晒霜能给你的皮肤提供保护。",
+    "g": 2,
+    "cz": [
+     [
+      "海滩",
+      8
+     ],
+     [
+      "防晒霜",
+      0
+     ],
+     [
+      "皮肤",
+      3
+     ],
+     [
+      "保护",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The mother bird stays protective when a cat walks near her nest.",
+    "zh": "猫走近鸟巢时，鸟妈妈会护着她的宝宝。",
+    "g": 3,
+    "cz": [
+     [
+      "猫",
+      7
+     ],
+     [
+      "鸟巢",
+      11
+     ],
+     [
+      "鸟妈妈",
+      1
+     ],
+     [
+      "护着",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "protest",
+  "zh": "抗议",
+  "syllables": [
+   "pro",
+   "test"
+  ],
+  "tones": [
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The workers made a protest.",
+    "zh": "工人们发起了抗议。",
+    "g": 1,
+    "cz": [
+     [
+      "工人",
+      1
+     ],
+     [
+      "抗议",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The students protest because they want a bigger library.",
+    "zh": "学生们抗议，因为他们想要一个更大的图书馆。",
+    "g": 2,
+    "cz": [
+     [
+      "学生",
+      1
+     ],
+     [
+      "抗议",
+      2
+     ],
+     [
+      "图书馆",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Some people held a quiet protest outside the factory last Friday afternoon.",
+    "zh": "上周五下午，一些人在工厂外举行了和平抗议。",
+    "g": 3,
+    "cz": [
+     [
+      "上周五下午",
+      9
+     ],
+     [
+      "一些人",
+      1
+     ],
+     [
+      "工厂",
+      8
+     ],
+     [
+      "抗议",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "provided",
+  "zh": "只要",
+  "syllables": [
+   "pro",
+   "vi",
+   "ded"
+  ],
+  "tones": [
+   3,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "conj",
+  "sents": [
+   {
+    "t": "You can play, provided you behave.",
+    "zh": "只要你听话，就可以玩。",
+    "g": 1,
+    "cz": [
+     [
+      "只要",
+      3
+     ],
+     [
+      "听话",
+      5
+     ],
+     [
+      "玩",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "We can have a picnic provided it stays dry.",
+    "zh": "只要天气保持干燥，我们就能去野餐。",
+    "g": 2,
+    "cz": [
+     [
+      "只要",
+      5
+     ],
+     [
+      "干燥",
+      8
+     ],
+     [
+      "野餐",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "You can keep the book for two more weeks provided nobody wants it.",
+    "zh": "只要没有别人想要这本书，你就可以多借两周。",
+    "g": 3,
+    "cz": [
+     [
+      "只要",
+      9
+     ],
+     [
+      "别人",
+      10
+     ],
+     [
+      "两周",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "provision",
+  "zh": "供应",
+  "syllables": [
+   "pro",
+   "vi",
+   "sion"
+  ],
+  "tones": [
+   3,
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The provision of water is important.",
+    "zh": "水的供应很重要。",
+    "g": 1,
+    "cz": [
+     [
+      "水",
+      3
+     ],
+     [
+      "供应",
+      1
+     ],
+     [
+      "重要",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The plan covers provision of clean water for villages.",
+    "zh": "该计划包括为村庄供应干净的水。",
+    "g": 2,
+    "cz": [
+     [
+      "计划",
+      1
+     ],
+     [
+      "村庄",
+      8
+     ],
+     [
+      "供应",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The provision of free books helps children in poor areas read more.",
+    "zh": "免费图书的供应帮助贫困地区的孩子读到更多书。",
+    "g": 3,
+    "cz": [
+     [
+      "图书",
+      4
+     ],
+     [
+      "供应",
+      1
+     ],
+     [
+      "孩子",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "psychological",
+  "zh": "心理的",
+  "syllables": [
+   "psy",
+   "cho",
+   "lo",
+   "gi",
+   "cal"
+  ],
+  "tones": [
+   1,
+   1,
+   2,
+   4,
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "Sleep helps your psychological health.",
+    "zh": "睡眠有助于心理健康。",
+    "g": 1,
+    "cz": [
+     [
+      "睡眠",
+      0
+     ],
+     [
+      "心理",
+      3
+     ],
+     [
+      "健康",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Colors can have a psychological effect on us.",
+    "zh": "颜色会对我们产生心理影响。",
+    "g": 2,
+    "cz": [
+     [
+      "颜色",
+      0
+     ],
+     [
+      "我们",
+      6
+     ],
+     [
+      "心理",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The teacher uses fun games for psychological comfort when tests make children nervous.",
+    "zh": "当考试让孩子们紧张时，老师用有趣的游戏进行心理安抚。",
+    "g": 3,
+    "cz": [
+     [
+      "考试",
+      9
+     ],
+     [
+      "孩子",
+      11
+     ],
+     [
+      "老师",
+      1
+     ],
+     [
+      "心理",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "publication",
+  "zh": "出版",
+  "syllables": [
+   "pub",
+   "li",
+   "ca",
+   "tion"
+  ],
+  "tones": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "This is a fun publication.",
+    "zh": "这是一本有趣的出版物。",
+    "g": 1,
+    "cz": [
+     [
+      "有趣的",
+      3
+     ],
+     [
+      "出版物",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The publication of her first book made her famous.",
+    "zh": "她的第一本书出版后，她出名了。",
+    "g": 2,
+    "cz": [
+     [
+      "第一本书",
+      5
+     ],
+     [
+      "出版",
+      1
+     ],
+     [
+      "出名",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The magazine stopped its publication because fewer people bought paper copies.",
+    "zh": "因为买纸质副本的人变少，杂志停止了出版。",
+    "g": 3,
+    "cz": [
+     [
+      "纸质",
+      9
+     ],
+     [
+      "杂志",
+      1
+     ],
+     [
+      "出版",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pudding",
+  "zh": "布丁",
+  "syllables": [
+   "pud",
+   "ding"
+  ],
+  "tones": [
+   2,
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I love chocolate pudding.",
+    "zh": "我爱巧克力布丁。",
+    "g": 1,
+    "cz": [
+     [
+      "爱",
+      1
+     ],
+     [
+      "巧克力",
+      2
+     ],
+     [
+      "布丁",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma makes a warm pudding on cold winter days.",
+    "zh": "寒冷的冬日，奶奶会做热热的布丁。",
+    "g": 2,
+    "cz": [
+     [
+      "冬日",
+      7
+     ],
+     [
+      "奶奶",
+      1
+     ],
+     [
+      "布丁",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After dinner, the children shared a big bowl of sweet rice pudding.",
+    "zh": "晚饭后，孩子们分吃了一大碗甜甜的米布丁。",
+    "g": 3,
+    "cz": [
+     [
+      "晚饭",
+      0
+     ],
+     [
+      "孩子们",
+      3
+     ],
+     [
+      "布丁",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "puff",
+  "zh": "喷出",
+  "syllables": [
+   "puff"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The little train puffs white smoke.",
+    "zh": "小火车喷出白烟。",
+    "g": 1,
+    "cz": [
+     [
+      "小火车",
+      2
+     ],
+     [
+      "喷出",
+      3
+     ],
+     [
+      "白烟",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The dragon puffs out fire in the story book.",
+    "zh": "故事书里的龙会喷出火。",
+    "g": 2,
+    "cz": [
+     [
+      "故事书",
+      6
+     ],
+     [
+      "龙",
+      1
+     ],
+     [
+      "喷出",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The old kettle puffed steam and whistled loudly on the hot stove.",
+    "zh": "热炉上的旧水壶喷出蒸汽，大声地鸣叫。",
+    "g": 3,
+    "cz": [
+     [
+      "热炉",
+      10
+     ],
+     [
+      "水壶",
+      2
+     ],
+     [
+      "喷出",
+      3
+     ],
+     [
+      "蒸汽",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "punch",
+  "zh": "用拳打",
+  "syllables": [
+   "punch"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The boxer can punch hard.",
+    "zh": "这个拳击手能用力出拳。",
+    "g": 1,
+    "cz": [
+     [
+      "拳击手",
+      1
+     ],
+     [
+      "出拳",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "He learns to punch the sandbag at the gym.",
+    "zh": "他在健身房学习打沙袋。",
+    "g": 2,
+    "cz": [
+     [
+      "健身房",
+      7
+     ],
+     [
+      "打",
+      3
+     ],
+     [
+      "沙袋",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The video game character can punch and jump at the same time.",
+    "zh": "游戏角色可以同时出拳和跳跃。",
+    "g": 3,
+    "cz": [
+     [
+      "角色",
+      3
+     ],
+     [
+      "出拳",
+      5
+     ],
+     [
+      "跳跃",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "puppet",
+  "zh": "木偶",
+  "syllables": [
+   "pup",
+   "pet"
+  ],
+  "tones": [
+   2,
+   3
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The puppet has a red nose.",
+    "zh": "这个木偶有红鼻子。",
+    "g": 1,
+    "cz": [
+     [
+      "木偶",
+      1
+     ],
+     [
+      "红鼻子",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa moves the puppet with strings for the show.",
+    "zh": "爷爷用线操纵木偶表演节目。",
+    "g": 2,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "木偶",
+      3
+     ],
+     [
+      "表演",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The children made paper puppets and put on a show after school.",
+    "zh": "孩子们做了纸木偶，放学后上演了一场表演。",
+    "g": 3,
+    "cz": [
+     [
+      "孩子们",
+      1
+     ],
+     [
+      "木偶",
+      4
+     ],
+     [
+      "放学",
+      10
+     ],
+     [
+      "表演",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "purely",
+  "zh": "纯粹",
+  "syllables": [
+   "pure",
+   "ly"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {
+    "t": "It was purely an accident.",
+    "zh": "这纯粹是个意外。",
+    "g": 1,
+    "cz": [
+     [
+      "纯粹",
+      2
+     ],
+     [
+      "意外",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "I help him purely because he is my friend.",
+    "zh": "我帮他纯粹因为他是我的朋友。",
+    "g": 2,
+    "cz": [
+     [
+      "帮",
+      1
+     ],
+     [
+      "纯粹",
+      3
+     ],
+     [
+      "朋友",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The white rabbit in the story is purely made up by the writer.",
+    "zh": "故事里的白兔是作者纯粹虚构出来的。",
+    "g": 3,
+    "cz": [
+     [
+      "白兔",
+      2
+     ],
+     [
+      "作者",
+      10
+     ],
+     [
+      "纯粹",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "purify",
+  "zh": "净化",
+  "syllables": [
+   "pu",
+   "ri",
+   "fy"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Plants can purify the air.",
+    "zh": "植物能净化空气。",
+    "g": 1,
+    "cz": [
+     [
+      "植物",
+      0
+     ],
+     [
+      "净化",
+      2
+     ],
+     [
+      "空气",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "This machine purifies water so we can drink it.",
+    "zh": "这台机器净化水，我们就能喝了。",
+    "g": 2,
+    "cz": [
+     [
+      "机器",
+      1
+     ],
+     [
+      "净化",
+      2
+     ],
+     [
+      "水",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old filter purifies the lake water before it reaches our homes.",
+    "zh": "旧过滤器在湖水到达我们家之前将其净化。",
+    "g": 3,
+    "cz": [
+     [
+      "过滤器",
+      2
+     ],
+     [
+      "湖水",
+      5
+     ],
+     [
+      "净化",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "purity",
+  "zh": "纯净",
+  "syllables": [
+   "pu",
+   "ri",
+   "ty"
+  ],
+  "tones": [
+   2,
+   1,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "We test the purity of water.",
+    "zh": "我们检测水的纯净度。",
+    "g": 1,
+    "cz": [
+     [
+      "检测",
+      1
+     ],
+     [
+      "水",
+      5
+     ],
+     [
+      "纯净",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Snow shows the purity of nature after a storm.",
+    "zh": "暴风雨后，雪展现了大自然的纯净。",
+    "g": 2,
+    "cz": [
+     [
+      "雪",
+      1
+     ],
+     [
+      "自然",
+      5
+     ],
+     [
+      "纯净",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The scientist checks the purity of the gold before making the tiny ring.",
+    "zh": "科学家在制作小戒指前检查黄金的纯度。",
+    "g": 3,
+    "cz": [
+     [
+      "科学家",
+      1
+     ],
+     [
+      "检查",
+      2
+     ],
+     [
+      "黄金",
+      7
+     ],
+     [
+      "纯度",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pursue",
+  "zh": "追求",
+  "syllables": [
+   "pur",
+   "sue"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I pursue my big dream.",
+    "zh": "我追求我的大梦想。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "追求",
+      1
+     ],
+     [
+      "梦想",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "She wants to pursue music at the art school.",
+    "zh": "她想在艺术学校追求音乐。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "学校",
+      8
+     ],
+     [
+      "追求",
+      3
+     ],
+     [
+      "音乐",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The young man pursued his dream of flying for ten long years.",
+    "zh": "这个年轻人十年来一直追求飞翔的梦想。",
+    "g": 3,
+    "cz": [
+     [
+      "年轻人",
+      2
+     ],
+     [
+      "十年",
+      9
+     ],
+     [
+      "追求",
+      3
+     ],
+     [
+      "梦想",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pursuit",
+  "zh": "追求",
+  "syllables": [
+   "pur",
+   "suit"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Chess became his main pursuit.",
+    "zh": "国际象棋成了他的主要追求。",
+    "g": 1,
+    "cz": [
+     [
+      "象棋",
+      1
+     ],
+     [
+      "主要",
+      3
+     ],
+     [
+      "追求",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The puppy was in pursuit of the rabbit.",
+    "zh": "小狗在追赶那只兔子。",
+    "g": 2,
+    "cz": [
+     [
+      "小狗",
+      1
+     ],
+     [
+      "追赶",
+      4
+     ],
+     [
+      "兔子",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "In her pursuit of better handwriting, Lily practiced every single evening.",
+    "zh": "在追求更好字迹的过程中，莉莉每晚都练习。",
+    "g": 3,
+    "cz": [
+     [
+      "追求",
+      2
+     ],
+     [
+      "莉莉",
+      6
+     ],
+     [
+      "练习",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quart",
+  "zh": "夸脱",
+  "syllables": [
+   "quart"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Add a quart of milk.",
+    "zh": "加一夸脱牛奶。",
+    "g": 1,
+    "cz": [
+     [
+      "加",
+      0
+     ],
+     [
+      "夸脱",
+      2
+     ],
+     [
+      "牛奶",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The soup recipe needs a quart of water.",
+    "zh": "这道汤的食谱需要一夸脱的水。",
+    "g": 2,
+    "cz": [
+     [
+      "食谱",
+      2
+     ],
+     [
+      "夸脱",
+      5
+     ],
+     [
+      "水",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Dad bought a quart of orange juice for our picnic in the park.",
+    "zh": "爸爸买了一夸脱橙汁，供我们去公园野餐。",
+    "g": 3,
+    "cz": [
+     [
+      "爸爸",
+      0
+     ],
+     [
+      "夸脱",
+      3
+     ],
+     [
+      "橙汁",
+      6
+     ],
+     [
+      "野餐",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quarterly",
+  "zh": "每季的",
+  "syllables": [
+   "quar",
+   "ter",
+   "ly"
+  ],
+  "tones": [
+   1,
+   2,
+   4
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The club has quarterly meetings.",
+    "zh": "俱乐部每季度开会。",
+    "g": 1,
+    "cz": [
+     [
+      "俱乐部",
+      1
+     ],
+     [
+      "每季度",
+      3
+     ],
+     [
+      "开会",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our family holds a quarterly game night with pizza.",
+    "zh": "我们家每季度办一次游戏之夜，还吃披萨。",
+    "g": 2,
+    "cz": [
+     [
+      "家",
+      1
+     ],
+     [
+      "每季度",
+      4
+     ],
+     [
+      "披萨",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The school sends a quarterly report to parents about each child's progress.",
+    "zh": "学校每季度向家长发送每个孩子的进步报告。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "每季度",
+      4
+     ],
+     [
+      "家长",
+      7
+     ],
+     [
+      "报告",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "queer",
+  "zh": "奇怪的",
+  "syllables": [
+   "queer"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The box made a queer sound.",
+    "zh": "盒子发出奇怪的声音。",
+    "g": 1,
+    "cz": [
+     [
+      "盒子",
+      1
+     ],
+     [
+      "奇怪",
+      4
+     ],
+     [
+      "声音",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "The old house has a queer smell inside.",
+    "zh": "老房子里有一股奇怪的气味。",
+    "g": 2,
+    "cz": [
+     [
+      "房子",
+      2
+     ],
+     [
+      "奇怪",
+      5
+     ],
+     [
+      "气味",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Ben heard a queer noise from the attic and ran to tell his mom.",
+    "zh": "本听到阁楼传来奇怪的声音，跑去告诉妈妈。",
+    "g": 3,
+    "cz": [
+     [
+      "本",
+      0
+     ],
+     [
+      "阁楼",
+      7
+     ],
+     [
+      "奇怪",
+      3
+     ],
+     [
+      "声音",
+      4
+     ],
+     [
+      "妈妈",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quicken",
+  "zh": "加快",
+  "syllables": [
+   "quick",
+   "en"
+  ],
+  "tones": [
+   1,
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "The music quickens my steps.",
+    "zh": "音乐让我的脚步加快。",
+    "g": 1,
+    "cz": [
+     [
+      "音乐",
+      1
+     ],
+     [
+      "脚步",
+      4
+     ],
+     [
+      "加快",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The rabbit's breathing quickened after the long jump.",
+    "zh": "长跳之后，兔子的呼吸加快了。",
+    "g": 2,
+    "cz": [
+     [
+      "兔子",
+      1
+     ],
+     [
+      "呼吸",
+      2
+     ],
+     [
+      "加快",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "As the finish line came closer, Tom quickened his pace and won the race.",
+    "zh": "随着终点线越来越近，汤姆加快步伐赢得了比赛。",
+    "g": 3,
+    "cz": [
+     [
+      "终点线",
+      2
+     ],
+     [
+      "汤姆",
+      6
+     ],
+     [
+      "加快",
+      7
+     ],
+     [
+      "比赛",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quotation",
+  "zh": "引语",
+  "syllables": [
+   "quo",
+   "ta",
+   "tion"
+  ],
+  "tones": [
+   2,
+   3,
+   4
+  ],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "My notebook has a quotation.",
+    "zh": "我的笔记本上有一句引语。",
+    "g": 1,
+    "cz": [
+     [
+      "笔记本",
+      1
+     ],
+     [
+      "引语",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Our teacher wrote a famous quotation on the board.",
+    "zh": "老师在黑板上写了一句著名的引语。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      1
+     ],
+     [
+      "黑板",
+      8
+     ],
+     [
+      "引语",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "She opened her speech with a quotation from a famous scientist.",
+    "zh": "她以一位著名科学家的话作为引语开始了演讲。",
+    "g": 3,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "科学家",
+      10
+     ],
+     [
+      "引语",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quote",
+  "zh": "引用",
+  "syllables": [
+   "quote"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I quote my favorite line.",
+    "zh": "我引用我最喜欢的一句。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "引用",
+      1
+     ],
+     [
+      "最喜欢",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The writer quotes an old poem in her book.",
+    "zh": "作者在她的书里引用了一首古诗。",
+    "g": 2,
+    "cz": [
+     [
+      "作者",
+      1
+     ],
+     [
+      "引用",
+      2
+     ],
+     [
+      "古诗",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa often quotes wise sayings to teach us good lessons about life.",
+    "zh": "爷爷常引用明智的谚语教我们人生的好道理。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "引用",
+      2
+     ],
+     [
+      "谚语",
+      4
+     ]
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,2101 @@
+[
+ {
+  "word": "present",
+  "zh": "赠送；呈现",
+  "syllables": [
+   "pre",
+   "sent"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I present a flower.",
+    "zh": "我赠送一朵花。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "赠送",
+      1
+     ],
+     [
+      "花",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She will present her report to the class.",
+    "zh": "她将向全班展示她的报告。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "全班",
+      6
+     ],
+     [
+      "展示",
+      2
+     ],
+     [
+      "报告",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The mayor will present the prizes after the final race ends.",
+    "zh": "在最后一场比赛结束后，市长将颁发奖品。",
+    "g": 3,
+    "cz": [
+     [
+      "最后",
+      8
+     ],
+     [
+      "比赛",
+      9
+     ],
+     [
+      "市长",
+      1
+     ],
+     [
+      "颁发",
+      3
+     ],
+     [
+      "奖品",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "president",
+  "zh": "总统；校长",
+  "syllables": [
+   "pre",
+   "si",
+   "dent"
+  ],
+  "tones": [
+   3,
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The president speaks today.",
+    "zh": "总统今天讲话。",
+    "g": 1,
+    "cz": [
+     [
+      "总统",
+      0
+     ],
+     [
+      "今天",
+      2
+     ],
+     [
+      "讲话",
+      1
+     ]
+    ]
+   },
+   {
+    "t": "The president of our school gave a warm speech.",
+    "zh": "我们学校的校长作了一场温暖的演讲。",
+    "g": 2,
+    "cz": [
+     [
+      "我们",
+      3
+     ],
+     [
+      "学校",
+      4
+     ],
+     [
+      "校长",
+      1
+     ],
+     [
+      "温暖",
+      7
+     ],
+     [
+      "演讲",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "The president promised to help every poor family in the city.",
+    "zh": "总统承诺帮助城市里的每一个贫困家庭。",
+    "g": 3,
+    "cz": [
+     [
+      "总统",
+      1
+     ],
+     [
+      "承诺",
+      2
+     ],
+     [
+      "帮助",
+      4
+     ],
+     [
+      "城市",
+      10
+     ],
+     [
+      "家庭",
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prevent",
+  "zh": "阻止；预防",
+  "syllables": [
+   "pre",
+   "vent"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Wash hands to prevent illness.",
+    "zh": "洗手预防疾病。",
+    "g": 1,
+    "cz": [
+     [
+      "洗手",
+      0
+     ],
+     [
+      "预防",
+      3
+     ],
+     [
+      "疾病",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "Seat belts can prevent serious injuries in cars.",
+    "zh": "安全带能预防汽车里的严重伤害。",
+    "g": 2,
+    "cz": [
+     [
+      "安全带",
+      0
+     ],
+     [
+      "预防",
+      3
+     ],
+     [
+      "汽车",
+      7
+     ],
+     [
+      "伤害",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Regular exercise helps prevent many health problems as we grow older.",
+    "zh": "随着我们变老，经常锻炼有助于预防许多健康问题。",
+    "g": 3,
+    "cz": [
+     [
+      "变老",
+      9
+     ],
+     [
+      "锻炼",
+      1
+     ],
+     [
+      "预防",
+      3
+     ],
+     [
+      "健康",
+      5
+     ],
+     [
+      "问题",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pride",
+  "zh": "自豪；骄傲",
+  "syllables": [
+   "pride"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I feel great pride.",
+    "zh": "我感到非常自豪。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "感到",
+      1
+     ],
+     [
+      "自豪",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She takes pride in her beautiful garden.",
+    "zh": "她为自己美丽的花园感到骄傲。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "美丽",
+      5
+     ],
+     [
+      "花园",
+      6
+     ],
+     [
+      "骄傲",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The whole town felt pride when their team won the national final.",
+    "zh": "当他们的球队赢得全国决赛时，全镇都感到骄傲。",
+    "g": 3,
+    "cz": [
+     [
+      "球队",
+      7
+     ],
+     [
+      "全国",
+      10
+     ],
+     [
+      "决赛",
+      11
+     ],
+     [
+      "全镇",
+      2
+     ],
+     [
+      "骄傲",
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "primary",
+  "zh": "初级的；首要的",
+  "syllables": [
+   "pri",
+   "ma",
+   "ry"
+  ],
+  "tones": [
+   3,
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "My primary school is small.",
+    "zh": "我的小学很小。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "小学",
+      1
+     ],
+     [
+      "小",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The primary cause of the fire was old wires.",
+    "zh": "火灾的首要原因是旧电线。",
+    "g": 2,
+    "cz": [
+     [
+      "火灾",
+      5
+     ],
+     [
+      "首要",
+      1
+     ],
+     [
+      "原因",
+      2
+     ],
+     [
+      "电线",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "Learning to read is the primary goal of every first year student.",
+    "zh": "学会阅读是每一个一年级学生的首要目标。",
+    "g": 3,
+    "cz": [
+     [
+      "阅读",
+      2
+     ],
+     [
+      "一年级",
+      9
+     ],
+     [
+      "学生",
+      11
+     ],
+     [
+      "首要",
+      5
+     ],
+     [
+      "目标",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "print",
+  "zh": "打印；印刷",
+  "syllables": [
+   "print"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I print my photos.",
+    "zh": "我打印我的照片。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "打印",
+      1
+     ],
+     [
+      "照片",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The library lets students print their homework pages.",
+    "zh": "图书馆允许学生打印他们的作业页。",
+    "g": 2,
+    "cz": [
+     [
+      "图书馆",
+      1
+     ],
+     [
+      "学生",
+      3
+     ],
+     [
+      "打印",
+      4
+     ],
+     [
+      "作业",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa asked me to print some old family photos for him.",
+    "zh": "爷爷让我为他打印一些旧的家庭照片。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "打印",
+      4
+     ],
+     [
+      "家庭",
+      7
+     ],
+     [
+      "照片",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prison",
+  "zh": "监狱",
+  "syllables": [
+   "pris",
+   "on"
+  ],
+  "tones": [
+   2,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The prison is old.",
+    "zh": "监狱很旧。",
+    "g": 1,
+    "cz": [
+     [
+      "监狱",
+      1
+     ],
+     [
+      "很",
+      2
+     ],
+     [
+      "旧",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The old prison by the river is a museum.",
+    "zh": "河边那座旧监狱现在是博物馆。",
+    "g": 2,
+    "cz": [
+     [
+      "河边",
+      5
+     ],
+     [
+      "旧",
+      1
+     ],
+     [
+      "监狱",
+      2
+     ],
+     [
+      "现在",
+      7
+     ],
+     [
+      "博物馆",
+      8
+     ]
+    ]
+   },
+   {
+    "t": "In the story, the kind guard helped the prisoner escape from the prison.",
+    "zh": "在故事里，善良的狱警帮助囚犯逃出了监狱。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      2
+     ],
+     [
+      "善良",
+      4
+     ],
+     [
+      "狱警",
+      5
+     ],
+     [
+      "囚犯",
+      8
+     ],
+     [
+      "监狱",
+      12
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prisoner",
+  "zh": "囚犯",
+  "syllables": [
+   "pris",
+   "o",
+   "ner"
+  ],
+  "tones": [
+   2,
+   4,
+   1
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The prisoner walks slowly.",
+    "zh": "囚犯走得很慢。",
+    "g": 1,
+    "cz": [
+     [
+      "囚犯",
+      0
+     ],
+     [
+      "走",
+      1
+     ],
+     [
+      "慢",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The prisoner wrote a letter to his family.",
+    "zh": "囚犯给他的家人写了一封信。",
+    "g": 2,
+    "cz": [
+     [
+      "囚犯",
+      1
+     ],
+     [
+      "给",
+      5
+     ],
+     [
+      "家人",
+      7
+     ],
+     [
+      "一封信",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "After many years, the prisoner finally returned home and hugged his mother.",
+    "zh": "多年以后，囚犯终于回到家中，拥抱了他的母亲。",
+    "g": 3,
+    "cz": [
+     [
+      "多年",
+      1
+     ],
+     [
+      "囚犯",
+      4
+     ],
+     [
+      "回到家中",
+      7
+     ],
+     [
+      "拥抱",
+      9
+     ],
+     [
+      "母亲",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "private",
+  "zh": "私人的；私立的",
+  "syllables": [
+   "pri",
+   "vate"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "This is my private diary.",
+    "zh": "这是我的私人日记。",
+    "g": 1,
+    "cz": [
+     [
+      "这",
+      0
+     ],
+     [
+      "私人",
+      3
+     ],
+     [
+      "日记",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "He keeps his private photos in a small box.",
+    "zh": "他把他的私人照片放在一个小盒子里。",
+    "g": 2,
+    "cz": [
+     [
+      "他",
+      0
+     ],
+     [
+      "私人",
+      3
+     ],
+     [
+      "照片",
+      4
+     ],
+     [
+      "盒子",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The famous singer seldom talks about her private life in public.",
+    "zh": "这位著名歌手很少在公开场合谈论她的私人生活。",
+    "g": 3,
+    "cz": [
+     [
+      "歌手",
+      2
+     ],
+     [
+      "公开",
+      10
+     ],
+     [
+      "私人",
+      7
+     ],
+     [
+      "生活",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "produce",
+  "zh": "生产；制造",
+  "syllables": [
+   "pro",
+   "duce"
+  ],
+  "tones": [
+   3,
+   1
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Farms produce fresh food.",
+    "zh": "农场生产新鲜食物。",
+    "g": 1,
+    "cz": [
+     [
+      "农场",
+      0
+     ],
+     [
+      "生产",
+      1
+     ],
+     [
+      "食物",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "This factory produces two hundred bikes every week.",
+    "zh": "这家工厂每周生产两百辆自行车。",
+    "g": 2,
+    "cz": [
+     [
+      "工厂",
+      1
+     ],
+     [
+      "每周",
+      6
+     ],
+     [
+      "生产",
+      2
+     ],
+     [
+      "自行车",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Warm sunshine and enough rain help farmers produce better fruit.",
+    "zh": "温暖的阳光和充足的雨水帮助农民生产出更好的水果。",
+    "g": 3,
+    "cz": [
+     [
+      "阳光",
+      1
+     ],
+     [
+      "雨水",
+      4
+     ],
+     [
+      "农民",
+      6
+     ],
+     [
+      "生产",
+      7
+     ],
+     [
+      "水果",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "programme",
+  "zh": "节目；方案",
+  "syllables": [
+   "pro",
+   "gramme"
+  ],
+  "tones": [
+   4,
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "I like this programme.",
+    "zh": "我喜欢这个节目。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "喜欢",
+      1
+     ],
+     [
+      "节目",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "My favourite TV programme starts at seven tonight.",
+    "zh": "我最喜欢的电视节目今晚七点开始。",
+    "g": 2,
+    "cz": [
+     [
+      "最喜欢",
+      1
+     ],
+     [
+      "电视节目",
+      3
+     ],
+     [
+      "今晚",
+      7
+     ],
+     [
+      "开始",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The school music programme includes singing, drums and guitar lessons.",
+    "zh": "学校的音乐课程项目包括唱歌、鼓和吉他课。",
+    "g": 3,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "音乐",
+      2
+     ],
+     [
+      "课程项目",
+      3
+     ],
+     [
+      "包括",
+      4
+     ],
+     [
+      "唱歌",
+      5
+     ],
+     [
+      "吉他",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pronunciation",
+  "zh": "发音",
+  "syllables": [
+   "pro",
+   "nun",
+   "ci",
+   "a",
+   "tion"
+  ],
+  "tones": [
+   4,
+   2,
+   3,
+   1,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Your pronunciation is good.",
+    "zh": "你的发音很好。",
+    "g": 1,
+    "cz": [
+     [
+      "你",
+      0
+     ],
+     [
+      "发音",
+      1
+     ],
+     [
+      "好",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Please ask the teacher about this word's pronunciation.",
+    "zh": "请问老师这个词的发音。",
+    "g": 2,
+    "cz": [
+     [
+      "问",
+      1
+     ],
+     [
+      "老师",
+      3
+     ],
+     [
+      "词",
+      5
+     ],
+     [
+      "发音",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Listening to English songs every day improved her pronunciation quickly.",
+    "zh": "每天听英文歌让她的发音快速进步了。",
+    "g": 3,
+    "cz": [
+     [
+      "每天",
+      4
+     ],
+     [
+      "英文歌",
+      3
+     ],
+     [
+      "发音",
+      8
+     ],
+     [
+      "进步",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "protect",
+  "zh": "保护",
+  "syllables": [
+   "pro",
+   "tect"
+  ],
+  "tones": [
+   3,
+   5
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "We protect the earth.",
+    "zh": "我们保护地球。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "保护",
+      1
+     ],
+     [
+      "地球",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Sunglasses protect your eyes from bright sunlight.",
+    "zh": "太阳镜保护你的眼睛免受刺眼的阳光。",
+    "g": 2,
+    "cz": [
+     [
+      "太阳镜",
+      0
+     ],
+     [
+      "保护",
+      1
+     ],
+     [
+      "眼睛",
+      3
+     ],
+     [
+      "阳光",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "Parents work hard to protect their children from any danger.",
+    "zh": "父母努力工作，保护他们的孩子远离任何危险。",
+    "g": 3,
+    "cz": [
+     [
+      "父母",
+      0
+     ],
+     [
+      "努力工作",
+      2
+     ],
+     [
+      "保护",
+      4
+     ],
+     [
+      "孩子",
+      6
+     ],
+     [
+      "危险",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prove",
+  "zh": "证明",
+  "syllables": [
+   "prove"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "I can prove it.",
+    "zh": "我能证明它。",
+    "g": 1,
+    "cz": [
+     [
+      "我",
+      0
+     ],
+     [
+      "证明",
+      2
+     ],
+     [
+      "它",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The photo proves that they were really there.",
+    "zh": "这张照片证明他们真的在那里。",
+    "g": 2,
+    "cz": [
+     [
+      "照片",
+      1
+     ],
+     [
+      "证明",
+      2
+     ],
+     [
+      "那里",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Practice will prove to everyone that hard work really pays off.",
+    "zh": "练习会向每个人证明努力真的有回报。",
+    "g": 3,
+    "cz": [
+     [
+      "练习",
+      0
+     ],
+     [
+      "每个人",
+      4
+     ],
+     [
+      "证明",
+      2
+     ],
+     [
+      "努力",
+      6
+     ],
+     [
+      "回报",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "provide",
+  "zh": "提供",
+  "syllables": [
+   "pro",
+   "vide"
+  ],
+  "tones": [
+   3,
+   2
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Trees provide cool shade.",
+    "zh": "树木提供阴凉。",
+    "g": 1,
+    "cz": [
+     [
+      "树木",
+      0
+     ],
+     [
+      "提供",
+      1
+     ],
+     [
+      "阴凉",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The school provides free milk for every student.",
+    "zh": "学校为每个学生提供免费牛奶。",
+    "g": 2,
+    "cz": [
+     [
+      "学校",
+      1
+     ],
+     [
+      "学生",
+      6
+     ],
+     [
+      "提供",
+      2
+     ],
+     [
+      "牛奶",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The kind old man provides hot meals for hungry street cats.",
+    "zh": "这位善良的老人为饥饿的流浪猫提供热食。",
+    "g": 3,
+    "cz": [
+     [
+      "善良",
+      1
+     ],
+     [
+      "老人",
+      3
+     ],
+     [
+      "流浪猫",
+      10
+     ],
+     [
+      "提供",
+      4
+     ],
+     [
+      "热食",
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "punish",
+  "zh": "惩罚",
+  "syllables": [
+   "pu",
+   "nish"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "v",
+  "sents": [
+   {
+    "t": "Don't punish the puppy.",
+    "zh": "不要惩罚小狗。",
+    "g": 1,
+    "cz": [
+     [
+      "不要",
+      0
+     ],
+     [
+      "惩罚",
+      1
+     ],
+     [
+      "小狗",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Teachers should not punish students for honest mistakes.",
+    "zh": "老师不应因诚实的错误惩罚学生。",
+    "g": 2,
+    "cz": [
+     [
+      "老师",
+      0
+     ],
+     [
+      "错误",
+      6
+     ],
+     [
+      "惩罚",
+      3
+     ],
+     [
+      "学生",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The coach punished the whole team because they arrived late again.",
+    "zh": "因为队伍再次迟到，教练惩罚了全队。",
+    "g": 3,
+    "cz": [
+     [
+      "队伍",
+      4
+     ],
+     [
+      "迟到",
+      9
+     ],
+     [
+      "教练",
+      1
+     ],
+     [
+      "惩罚",
+      2
+     ],
+     [
+      "全队",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "purple",
+  "zh": "紫色的",
+  "syllables": [
+   "pur",
+   "ple"
+  ],
+  "tones": [
+   5,
+   3
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The flower is purple.",
+    "zh": "这朵花是紫色的。",
+    "g": 1,
+    "cz": [
+     [
+      "这朵",
+      0
+     ],
+     [
+      "花",
+      1
+     ],
+     [
+      "紫色的",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She wore a purple dress to the party.",
+    "zh": "她穿着一条紫色的裙子去参加聚会。",
+    "g": 2,
+    "cz": [
+     [
+      "她",
+      0
+     ],
+     [
+      "紫色的",
+      3
+     ],
+     [
+      "裙子",
+      4
+     ],
+     [
+      "聚会",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The sky turned purple and gold as the sun went down.",
+    "zh": "太阳落山时，天空变成了紫色和金色。",
+    "g": 3,
+    "cz": [
+     [
+      "太阳落山",
+      8
+     ],
+     [
+      "天空",
+      1
+     ],
+     [
+      "变成",
+      2
+     ],
+     [
+      "紫色",
+      3
+     ],
+     [
+      "金色",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "purse",
+  "zh": "钱包",
+  "syllables": [
+   "purse"
+  ],
+  "tones": [
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Mom lost her purse.",
+    "zh": "妈妈丢了她的钱包。",
+    "g": 1,
+    "cz": [
+     [
+      "妈妈",
+      0
+     ],
+     [
+      "丢了",
+      1
+     ],
+     [
+      "钱包",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "Grandma keeps sweets in her little purple purse.",
+    "zh": "奶奶把糖果放在她小小的紫色钱包里。",
+    "g": 2,
+    "cz": [
+     [
+      "奶奶",
+      0
+     ],
+     [
+      "糖果",
+      2
+     ],
+     [
+      "紫色",
+      6
+     ],
+     [
+      "钱包",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "An honest student found the purse and returned it to the teacher.",
+    "zh": "一名诚实的学生捡到了钱包，并把它还给了老师。",
+    "g": 3,
+    "cz": [
+     [
+      "学生",
+      2
+     ],
+     [
+      "钱包",
+      5
+     ],
+     [
+      "还给",
+      7
+     ],
+     [
+      "老师",
+      11
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quarter",
+  "zh": "一刻钟；四分之一",
+  "syllables": [
+   "quar",
+   "ter"
+  ],
+  "tones": [
+   1,
+   4
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "It's a quarter past six.",
+    "zh": "现在是六点一刻。",
+    "g": 1,
+    "cz": [
+     [
+      "现在",
+      0
+     ],
+     [
+      "是",
+      0
+     ],
+     [
+      "六点一刻",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "The bus left a quarter of an hour ago.",
+    "zh": "公交车一刻钟前开走了。",
+    "g": 2,
+    "cz": [
+     [
+      "公交车",
+      1
+     ],
+     [
+      "一刻钟",
+      4
+     ],
+     [
+      "开走了",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "Only a quarter of the class finished the long race.",
+    "zh": "只有班里四分之一的人跑完了这场长跑。",
+    "g": 3,
+    "cz": [
+     [
+      "班里",
+      5
+     ],
+     [
+      "四分之一",
+      2
+     ],
+     [
+      "跑完",
+      6
+     ],
+     [
+      "长跑",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "queen",
+  "zh": "女王；王后",
+  "syllables": [
+   "queen"
+  ],
+  "tones": [
+   3
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The queen is kind.",
+    "zh": "女王很善良。",
+    "g": 1,
+    "cz": [
+     [
+      "女王",
+      1
+     ],
+     [
+      "很",
+      2
+     ],
+     [
+      "善良",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "People waved happily when the queen walked past.",
+    "zh": "女王走过时，人们开心地挥着手。",
+    "g": 2,
+    "cz": [
+     [
+      "女王",
+      5
+     ],
+     [
+      "走过",
+      6
+     ],
+     [
+      "人们",
+      0
+     ],
+     [
+      "挥着手",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "The story tells how a brave girl became a wise queen.",
+    "zh": "这个故事讲述了一个勇敢的女孩如何成为智慧的女王。",
+    "g": 3,
+    "cz": [
+     [
+      "故事",
+      1
+     ],
+     [
+      "勇敢",
+      5
+     ],
+     [
+      "女孩",
+      6
+     ],
+     [
+      "成为",
+      7
+     ],
+     [
+      "女王",
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "quick",
+  "zh": "快的；迅速的",
+  "syllables": [
+   "quick"
+  ],
+  "tones": [
+   1
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "We must be quick.",
+    "zh": "我们必须快点。",
+    "g": 1,
+    "cz": [
+     [
+      "我们",
+      0
+     ],
+     [
+      "必须",
+      1
+     ],
+     [
+      "快点",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She gave me a quick smile before the show.",
+    "zh": "演出前她对我快速地笑了一下。",
+    "g": 2,
+    "cz": [
+     [
+      "演出",
+      7
+     ],
+     [
+      "她",
+      0
+     ],
+     [
+      "快速",
+      4
+     ],
+     [
+      "笑",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "A quick shower after football always makes him feel fresh.",
+    "zh": "踢完足球后快速冲个澡总能让他神清气爽。",
+    "g": 3,
+    "cz": [
+     [
+      "足球",
+      4
+     ],
+     [
+      "快速",
+      1
+     ],
+     [
+      "冲个澡",
+      2
+     ],
+     [
+      "神清气爽",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "railway",
+  "zh": "铁路",
+  "syllables": [
+   "rail",
+   "way"
+  ],
+  "tones": [
+   2,
+   5
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The railway is long.",
+    "zh": "铁路很长。",
+    "g": 1,
+    "cz": [
+     [
+      "铁路",
+      1
+     ],
+     [
+      "很",
+      2
+     ],
+     [
+      "长",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A new railway joins the two mountain towns.",
+    "zh": "一条新铁路连接了两个山间小镇。",
+    "g": 2,
+    "cz": [
+     [
+      "新",
+      1
+     ],
+     [
+      "铁路",
+      2
+     ],
+     [
+      "连接",
+      3
+     ],
+     [
+      "小镇",
+      7
+     ]
+    ]
+   },
+   {
+    "t": "Grandpa remembers when the first railway reached his quiet village.",
+    "zh": "爷爷还记得第一条铁路通到他安静的村庄时。",
+    "g": 3,
+    "cz": [
+     [
+      "爷爷",
+      0
+     ],
+     [
+      "记得",
+      1
+     ],
+     [
+      "铁路",
+      5
+     ],
+     [
+      "安静",
+      8
+     ],
+     [
+      "村庄",
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "raincoat",
+  "zh": "雨衣",
+  "syllables": [
+   "rain",
+   "coat"
+  ],
+  "tones": [
+   5,
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "Take your raincoat, Tom.",
+    "zh": "带上你的雨衣，汤姆。",
+    "g": 1,
+    "cz": [
+     [
+      "带上",
+      0
+     ],
+     [
+      "雨衣",
+      2
+     ],
+     [
+      "汤姆",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "The yellow raincoat keeps him dry in heavy rain.",
+    "zh": "大雨中黄色的雨衣让他保持干燥。",
+    "g": 2,
+    "cz": [
+     [
+      "大雨",
+      7
+     ],
+     [
+      "黄色的",
+      1
+     ],
+     [
+      "雨衣",
+      2
+     ],
+     [
+      "干燥",
+      5
+     ]
+    ]
+   },
+   {
+    "t": "Don't forget your raincoat because the sky looks dark already.",
+    "zh": "别忘了带雨衣，因为天空看起来已经阴沉沉的了。",
+    "g": 3,
+    "cz": [
+     [
+      "别忘了",
+      0
+     ],
+     [
+      "雨衣",
+      3
+     ],
+     [
+      "天空",
+      6
+     ],
+     [
+      "阴沉沉",
+      8
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rapid",
+  "zh": "快速的",
+  "syllables": [
+   "rap",
+   "id"
+  ],
+  "tones": [
+   4,
+   1
+  ],
+  "lv": 4,
+  "pos": "adj",
+  "sents": [
+   {
+    "t": "The river has a rapid flow.",
+    "zh": "这条河水流湍急。",
+    "g": 1,
+    "cz": [
+     [
+      "这条",
+      0
+     ],
+     [
+      "河水",
+      1
+     ],
+     [
+      "湍急",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "The town saw rapid growth after the road opened.",
+    "zh": "新路开通后，小镇发展迅速。",
+    "g": 2,
+    "cz": [
+     [
+      "新路",
+      7
+     ],
+     [
+      "小镇",
+      1
+     ],
+     [
+      "发展",
+      4
+     ],
+     [
+      "迅速",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "She made rapid progress in maths after joining the study group.",
+    "zh": "加入学习小组后，她的数学进步很快。",
+    "g": 3,
+    "cz": [
+     [
+      "加入",
+      7
+     ],
+     [
+      "学习小组",
+      9
+     ],
+     [
+      "数学",
+      5
+     ],
+     [
+      "进步",
+      3
+     ],
+     [
+      "很快",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "word": "rat",
+  "zh": "老鼠",
+  "syllables": [
+   "rat"
+  ],
+  "tones": [
+   2
+  ],
+  "lv": 4,
+  "pos": "n",
+  "sents": [
+   {
+    "t": "The rat is small.",
+    "zh": "这只老鼠很小。",
+    "g": 1,
+    "cz": [
+     [
+      "这",
+      0
+     ],
+     [
+      "老鼠",
+      1
+     ],
+     [
+      "小",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "A little rat ran across the kitchen floor.",
+    "zh": "一只小老鼠跑过了厨房的地板。",
+    "g": 2,
+    "cz": [
+     [
+      "一只",
+      0
+     ],
+     [
+      "老鼠",
+      2
+     ],
+     [
+      "跑过",
+      3
+     ],
+     [
+      "厨房",
+      6
+     ]
+    ]
+   },
+   {
+    "t": "The cat waited quietly by the hole for the rat to come out.",
+    "zh": "猫悄悄地在洞边等待老鼠出来。",
+    "g": 3,
+    "cz": [
+     [
+      "猫",
+      0
+     ],
+     [
+      "洞边",
+      6
+     ],
+     [
+      "等待",
+      3
+     ],
+     [
+      "老鼠",
+      9
+     ],
+     [
+      "出来",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+]

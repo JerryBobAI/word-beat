@@ -1,0 +1,327 @@
+[
+{
+  "word": "ditch",
+  "zh": "水沟",
+  "syllables": ["ditch"],
+  "tones": [3],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "We jumped over the ditch.", "zh": "我们跳过了那条水沟。", "g": 1, "cz": [["我们", 0], ["跳过了", 1], ["水沟", 4]]},
+   {"t": "The farmers dug a deep ditch near the field.", "zh": "农民们在田边挖了一条深水沟。", "g": 2, "cz": [["农民们", 1], ["挖了", 2], ["深水沟", 5]]},
+   {"t": "The little stream runs along the ditch and helps water the vegetables every morning.", "zh": "小溪沿着水沟流，每天早上都帮着浇蔬菜。", "g": 3, "cz": [["小溪", 2], ["沿着", 4], ["水沟", 6], ["每天早上", 12], ["浇蔬菜", 9]]}
+  ]
+ },
+ {
+  "word": "dock",
+  "zh": "码头",
+  "syllables": ["dock"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The boat stops at the dock.", "zh": "小船停在码头。", "g": 1, "cz": [["小船", 1], ["停在", 2], ["码头", 5]]},
+   {"t": "Dad fixed the old dock by the lake.", "zh": "爸爸修好了湖边的旧码头。", "g": 2, "cz": [["爸爸", 0], ["修好了", 1], ["码头", 4]]},
+   {"t": "The children sat on the wooden dock and watched the ducks swim past.", "zh": "孩子们坐在木码头上，看鸭子游过去。", "g": 3, "cz": [["孩子们", 1], ["坐在", 2], ["码头", 6], ["鸭子", 10], ["游过去", 12]]}
+  ]
+ },
+ {
+  "word": "domestic",
+  "zh": "家养的",
+  "syllables": ["do", "mes", "tic"],
+  "tones": [1, 4, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "Cows are domestic animals.", "zh": "牛是家养动物。", "g": 1, "cz": [["牛", 0], ["家养", 2]]},
+   {"t": "My grandma keeps domestic rabbits in a warm cage.", "zh": "奶奶把家养兔子养在暖和的笼子里。", "g": 2, "cz": [["奶奶", 1], ["家养兔子", 3], ["笼子", 8]]},
+   {"t": "Dogs and cats are domestic animals, but wolves live wild in the forest.", "zh": "狗和猫是家养动物，而狼在森林里自由生活。", "g": 3, "cz": [["狗和猫", 0], ["家养动物", 4], ["狼", 7], ["森林", 11], ["自由生活", 9]]}
+  ]
+ },
+ {
+  "word": "dominate",
+  "zh": "称霸；主导",
+  "syllables": ["dom", "i", "nate"],
+  "tones": [2, 1, 4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Lions dominate their grassland home.", "zh": "狮子称霸草原家园。", "g": 1, "cz": [["狮子", 0], ["称霸", 1]]},
+   {"t": "The tall boy dominates every basketball game at school.", "zh": "那个高个子男孩主导学校里的每场篮球赛。", "g": 2, "cz": [["高个子男孩", 2], ["主导", 3], ["篮球赛", 5]]},
+   {"t": "One strong player dominates the whole game and helps his team win the cup.", "zh": "一名强壮的球员主导整场比赛，帮助他的球队赢得奖杯。", "g": 3, "cz": [["球员", 2], ["主导", 3], ["比赛", 6], ["球队", 10], ["奖杯", 13]]}
+  ]
+ },
+ {
+  "word": "donkey",
+  "zh": "驴",
+  "syllables": ["don", "key"],
+  "tones": [3, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The donkey eats grass.", "zh": "这头驴在吃草。", "g": 1, "cz": [["驴", 1], ["吃草", 2]]},
+   {"t": "A friendly donkey carried our bags up the hill.", "zh": "一头友好的驴驮着我们的包上了山。", "g": 2, "cz": [["友好的", 1], ["驴", 2], ["驮着", 3], ["包", 5], ["上了山", 8]]},
+   {"t": "The little donkey helps grandpa carry vegetables from the farm to the market.", "zh": "小驴帮爷爷把蔬菜从农场驮到集市。", "g": 3, "cz": [["小驴", 2], ["帮", 3], ["爷爷", 4], ["蔬菜", 6], ["农场", 9], ["集市", 12]]}
+  ]
+ },
+{
+  "word": "dorm",
+  "zh": "宿舍",
+  "syllables": ["dorm"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "My dorm has six beds.", "zh": "我的宿舍有六张床。", "g": 1, "cz": [["我的", 0], ["宿舍", 1], ["六张床", 3]]},
+   {"t": "The students tidy their dorm every Saturday morning.", "zh": "学生们每周六早上打扫宿舍。", "g": 2, "cz": [["学生们", 1], ["打扫", 2], ["宿舍", 4]]},
+   {"t": "After the trip, we went back to the dorm and told stories until bedtime.", "zh": "旅行结束后，我们回到宿舍讲故事，一直讲到睡觉时间。", "g": 3, "cz": [["旅行结束后", 2], ["我们", 3], ["回到", 5], ["宿舍", 8], ["讲故事", 11]]}
+  ]
+ },
+ {
+  "word": "dose",
+  "zh": "药量；一剂",
+  "syllables": ["dose"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "Take one dose a day.", "zh": "一天吃一剂药。", "g": 1, "cz": [["一天", 3], ["一剂药", 2]]},
+   {"t": "The doctor gave mom the right dose of medicine.", "zh": "医生给了妈妈正好剂量的药。", "g": 2, "cz": [["医生", 1], ["妈妈", 3], ["剂量", 6], ["药", 8]]},
+   {"t": "Mom read the label to check the dose before giving me the cough syrup.", "zh": "给我喝咳嗽药水前，妈妈先看标签核对药量。", "g": 3, "cz": [["咳嗽药水", 12], ["妈妈", 0], ["标签", 3], ["核对", 5], ["药量", 7]]}
+  ]
+ },
+ {
+  "word": "doubtful",
+  "zh": "怀疑的",
+  "syllables": ["doubt", "ful"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "He looks doubtful about it.", "zh": "他对此表示怀疑。", "g": 1, "cz": [["他", 0], ["怀疑", 2]]},
+   {"t": "I am doubtful that the ice can hold us.", "zh": "我很怀疑这块冰能不能撑住我们。", "g": 2, "cz": [["我", 0], ["怀疑", 2], ["冰", 5], ["撑住", 7], ["我们", 8]]},
+   {"t": "The old bridge looks shaky, so most visitors are doubtful about walking across it.", "zh": "这座旧桥看起来摇摇晃晃，所以大多数游客都怀疑能不能走过去。", "g": 3, "cz": [["旧桥", 1], ["摇摇晃晃", 4], ["游客", 7], ["怀疑", 9], ["走过去", 12]]}
+  ]
+ },
+ {
+  "word": "doubtless",
+  "zh": "无疑",
+  "syllables": ["doubt", "less"],
+  "tones": [2, 4],
+  "lv": 6,
+  "pos": "adv",
+  "sents": [
+   {"t": "He will doubtless win.", "zh": "他无疑会赢。", "g": 1, "cz": [["他", 0], ["无疑", 2], ["赢", 3]]},
+   {"t": "She will doubtless pass the test because she studied.", "zh": "她努力学习，无疑会通过考试。", "g": 2, "cz": [["她", 0], ["努力学习", 7], ["无疑", 2], ["通过考试", 4]]},
+   {"t": "The rain has stopped, so the match will doubtless start on time this afternoon.", "zh": "雨终于停了，所以今天下午的比赛无疑会准时开始。", "g": 3, "cz": [["雨", 1], ["停了", 3], ["比赛", 6], ["无疑", 8], ["准时开始", 9]]}
+  ]
+ },
+ {
+  "word": "dragon",
+  "zh": "龙",
+  "syllables": ["drag", "on"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The dragon breathes fire.", "zh": "这条龙喷出火焰。", "g": 1, "cz": [["龙", 1], ["喷出", 2], ["火焰", 3]]},
+   {"t": "A kind dragon helps the lost boy home.", "zh": "一条善良的龙帮助迷路的男孩回家。", "g": 2, "cz": [["善良的", 1], ["龙", 2], ["迷路的男孩", 5], ["回家", 7]]},
+   {"t": "Dancers held a long paper dragon and ran across the stage at the show.", "zh": "表演时，舞者们举着长纸龙跑过舞台。", "g": 3, "cz": [["舞者们", 0], ["举着", 1], ["纸龙", 5], ["跑过", 7], ["舞台", 10]]}
+  ]
+ },
+{
+  "word": "drain",
+  "zh": "排水；下水道",
+  "syllables": ["drain"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "The drain is blocked again.", "zh": "下水道又堵住了。", "g": 1, "cz": [["下水道", 1], ["堵住", 4]]},
+   {"t": "Rain water drains away through these small holes.", "zh": "雨水通过这些小孔排走。", "g": 2, "cz": [["雨水", 1], ["小孔", 6], ["排走", 2]]},
+   {"t": "Grandpa dug a little channel to drain the water away from the vegetable garden.", "zh": "爷爷挖了一条小水渠，把菜园里的水排走。", "g": 3, "cz": [["爷爷", 0], ["小水渠", 4], ["菜园", 11], ["排走", 6]]}
+  ]
+ },
+ {
+  "word": "dramatic",
+  "zh": "戏剧性的",
+  "syllables": ["dra", "mat", "ic"],
+  "tones": [2, 1, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "What a dramatic change!", "zh": "多么巨大的变化！", "g": 1, "cz": [["巨大的", 2], ["变化", 3]]},
+   {"t": "Our team made a dramatic comeback in the game.", "zh": "我们队在比赛中上演了戏剧性的翻盘。", "g": 2, "cz": [["我们队", 1], ["上演了", 2], ["戏剧性的翻盘", 4]]},
+   {"t": "The weather took a dramatic turn, and the sunny sky turned dark within minutes.", "zh": "天气发生了戏剧性的变化，晴朗的天空几分钟内就变黑了。", "g": 3, "cz": [["天气", 1], ["戏剧性的变化", 4], ["天空", 8], ["变黑了", 10]]}
+  ]
+ },
+ {
+  "word": "dread",
+  "zh": "恐惧；害怕",
+  "syllables": ["dread"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "I dread going to the dentist.", "zh": "我害怕去看牙医。", "g": 1, "cz": [["我", 0], ["害怕", 1], ["牙医", 5]]},
+   {"t": "Tom dreads piano tests, so he practices daily.", "zh": "汤姆害怕钢琴考试，所以他每天练习。", "g": 2, "cz": [["汤姆", 0], ["害怕", 1], ["钢琴考试", 2], ["练习", 6]]},
+   {"t": "Before the contest, many children dread standing on the stage in front of everyone.", "zh": "比赛前，许多孩子害怕站在大家面前的舞台上。", "g": 3, "cz": [["比赛前", 1], ["孩子", 4], ["害怕", 5], ["舞台", 9]]}
+  ]
+ },
+ {
+  "word": "drift",
+  "zh": "漂流；飘",
+  "syllables": ["drift"],
+  "tones": [2],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Leaves drift down slowly.", "zh": "树叶慢慢飘落。", "g": 1, "cz": [["树叶", 0], ["飘落", 1]]},
+   {"t": "The little boat drifts along the quiet river.", "zh": "小船沿着安静的河慢慢漂流。", "g": 2, "cz": [["小船", 2], ["漂流", 3]]},
+   {"t": "Without oars, the empty boat drifts farther and farther away from the beach.", "zh": "没有桨，空船离沙滩越漂越远。", "g": 3, "cz": [["没有桨", 1], ["空船", 4], ["沙滩", 12], ["越漂越远", 5]]}
+  ]
+ },
+ {
+  "word": "drip",
+  "zh": "滴落；水滴",
+  "syllables": ["drip"],
+  "tones": [1],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Water drips from the tap.", "zh": "水从水龙头滴下。", "g": 1, "cz": [["水", 0], ["滴下", 1]]},
+   {"t": "Rain drips loudly on our window at night.", "zh": "夜里雨水大声地滴在我们的窗上。", "g": 2, "cz": [["夜里", 7], ["雨水", 0], ["滴", 1], ["窗上", 5]]},
+   {"t": "The old faucet drips all night, and the sound keeps the little boy awake.", "zh": "旧水龙头整夜滴个不停，声音吵得小男孩睡不着。", "g": 3, "cz": [["旧水龙头", 2], ["滴个不停", 3], ["声音", 8], ["小男孩", 12], ["睡不着", 13]]}
+  ]
+ },
+{
+  "word": "drought",
+  "zh": "旱灾；干旱",
+  "syllables": ["drought"],
+  "tones": [4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The drought dried the field.", "zh": "旱灾让田地都干了。", "g": 1, "cz": [["旱灾", 1], ["田地", 3], ["干了", 4]]},
+   {"t": "The long drought killed many plants in the garden.", "zh": "漫长的旱灾让花园里许多植物枯死了。", "g": 2, "cz": [["漫长的旱灾", 2], ["植物", 5], ["枯死", 7]]},
+   {"t": "During the summer drought, the village saved every drop of water for the animals.", "zh": "夏季干旱期间，村里为动物们节省了每一滴水。", "g": 3, "cz": [["夏季干旱", 3], ["村里", 4], ["动物", 12], ["每一滴水", 7]]}
+  ]
+ },
+ {
+  "word": "dumb",
+  "zh": "哑的；沉默的",
+  "syllables": ["dumb"],
+  "tones": [3],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The toy dog is dumb.", "zh": "这只玩具狗不会叫。", "g": 1, "cz": [["玩具狗", 2], ["不会叫", 4]]},
+   {"t": "My brother stayed dumb during the whole scary movie.", "zh": "看整部恐怖片时，哥哥一直沉默不语。", "g": 2, "cz": [["恐怖片", 7], ["哥哥", 1], ["沉默不语", 3]]},
+   {"t": "The old parrot seemed dumb for weeks, but one morning it suddenly spoke again.", "zh": "老鹦鹉好几周都不出声，可一天早上它突然又开口说话了。", "g": 3, "cz": [["老鹦鹉", 2], ["不出声", 4], ["突然", 11], ["开口", 12]]}
+  ]
+ },
+ {
+  "word": "dump",
+  "zh": "倾倒；垃圾场",
+  "syllables": ["dump"],
+  "tones": [4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Please don't dump trash here.", "zh": "请不要在这里倒垃圾。", "g": 1, "cz": [["请", 0], ["不要", 1], ["倒垃圾", 2]]},
+   {"t": "The truck dumps sand near the new building site.", "zh": "卡车把沙子倾倒在新工地旁。", "g": 2, "cz": [["卡车", 1], ["倾倒", 2], ["新工地", 5]]},
+   {"t": "Some people dump old bikes by the river, and volunteers pick them up.", "zh": "有人把旧自行车丢在河边，志愿者把它们捡走。", "g": 3, "cz": [["有人", 0], ["丢", 2], ["河边", 7], ["志愿者", 9], ["捡走", 11]]}
+  ]
+ },
+ {
+  "word": "durable",
+  "zh": "耐用的",
+  "syllables": ["dur", "a", "ble"],
+  "tones": [2, 1, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "These boots are durable.", "zh": "这双靴子很耐用。", "g": 1, "cz": [["靴子", 1], ["耐用", 3]]},
+   {"t": "Durable schoolbags can last for many school years.", "zh": "耐用的书包可以用上好几年。", "g": 2, "cz": [["耐用的", 0], ["书包", 1], ["好几年", 7]]},
+   {"t": "Grandpa's old watch is durable, and it still keeps perfect time after twenty years.", "zh": "爷爷的旧手表很耐用，二十年后依然走得很准。", "g": 3, "cz": [["爷爷", 0], ["手表", 2], ["耐用", 4], ["二十年", 12], ["走得很准", 8]]}
+  ]
+ },
+ {
+  "word": "duration",
+  "zh": "持续时间",
+  "syllables": ["du", "ra", "tion"],
+  "tones": [3, 1, 4],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "The flight's duration is two hours.", "zh": "飞行持续时间为两小时。", "g": 1, "cz": [["飞行", 1], ["持续时间", 2], ["两小时", 5]]},
+   {"t": "Please write down the duration of your daily reading.", "zh": "请写下你每天阅读的持续时间。", "g": 2, "cz": [["请写下", 0], ["每天", 6], ["阅读的", 7], ["持续时间", 4]]},
+   {"t": "Our teacher asked us to record the duration of the science experiment carefully.", "zh": "老师让我们认真记录科学实验的持续时间。", "g": 3, "cz": [["老师", 1], ["记录", 5], ["科学实验", 10], ["持续时间", 7]]}
+  ]
+ },
+{
+  "word": "dwelling",
+  "zh": "住所；住宅",
+  "syllables": ["dwell", "ing"],
+  "tones": [4, 2],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "This old cottage is our dwelling.", "zh": "这座旧农舍是我们的住所。", "g": 1, "cz": [["旧农舍", 2], ["我们的", 4], ["住所", 5]]},
+   {"t": "Birds build their tiny dwelling high in the tree.", "zh": "鸟儿把小小的住所筑在高高的树上。", "g": 2, "cz": [["鸟儿", 0], ["住所", 4], ["树上", 7]]},
+   {"t": "Long ago, people made their dwelling from mud and stones, not bricks.", "zh": "很久以前，人们用泥和石头盖住所，而不是砖。", "g": 3, "cz": [["很久以前", 1], ["泥", 7], ["石头", 9], ["住所", 5], ["砖", 11]]}
+  ]
+ },
+ {
+  "word": "dye",
+  "zh": "染色；染料",
+  "syllables": ["dye"],
+  "tones": [4],
+  "lv": 6,
+  "pos": "v",
+  "sents": [
+   {"t": "Grandma dyes cloth purple.", "zh": "奶奶把布染成紫色。", "g": 1, "cz": [["奶奶", 0], ["染成", 1], ["紫色", 3]]},
+   {"t": "The artist mixed blue dye into the water.", "zh": "艺术家把蓝色染料混进水里。", "g": 2, "cz": [["艺术家", 1], ["蓝色染料", 4], ["水", 7]]},
+   {"t": "In science class, we used red dye to color the white flowers.", "zh": "科学课上，我们用红色染料给白花上色。", "g": 3, "cz": [["科学课", 1], ["我们", 3], ["红色染料", 6], ["白花", 10], ["上色", 8]]}
+  ]
+ },
+ {
+  "word": "dying",
+  "zh": "垂死的",
+  "syllables": ["dy", "ing"],
+  "tones": [2, 5],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "The old flowers are dying.", "zh": "那些花快枯死了。", "g": 1, "cz": [["那些花", 2], ["快枯死了", 4]]},
+   {"t": "The vet tried to save the dying little bird.", "zh": "兽医努力救治那只垂死的小鸟。", "g": 2, "cz": [["兽医", 1], ["救治", 2], ["垂死的", 6], ["小鸟", 8]]},
+   {"t": "Autumn comes, and the leaves on the old tree are slowly dying.", "zh": "秋天来了，老树上的叶子正慢慢死去。", "g": 3, "cz": [["秋天", 0], ["老树", 7], ["叶子", 4], ["慢慢", 10], ["死去", 11]]}
+  ]
+ },
+ {
+  "word": "earnest",
+  "zh": "认真的；诚挚的",
+  "syllables": ["ear", "nest"],
+  "tones": [1, 4],
+  "lv": 6,
+  "pos": "adj",
+  "sents": [
+   {"t": "She made an earnest promise.", "zh": "她郑重地许下诺言。", "g": 1, "cz": [["她", 0], ["郑重地", 3], ["诺言", 4]]},
+   {"t": "The boy was earnest about feeding the hungry cat.", "zh": "男孩喂饥饿的小猫时十分认真。", "g": 2, "cz": [["男孩", 1], ["喂", 5], ["小猫", 7], ["认真", 3]]},
+   {"t": "With an earnest smile, the guide promised to show us the old museum.", "zh": "向导带着真诚的微笑，答应带我们参观旧博物馆。", "g": 3, "cz": [["向导", 5], ["真诚的微笑", 2], ["答应", 6], ["旧博物馆", 11]]}
+  ]
+ },
+ {
+  "word": "echo",
+  "zh": "回声；回响",
+  "syllables": ["ech", "o"],
+  "tones": [2, 1],
+  "lv": 6,
+  "pos": "n",
+  "sents": [
+   {"t": "My voice made an echo.", "zh": "我的声音产生了回声。", "g": 1, "cz": [["我的", 0], ["声音", 1], ["回声", 4]]},
+   {"t": "We heard our echo in the mountains.", "zh": "我们在山里听到了回声。", "g": 2, "cz": [["我们", 0], ["听到了", 1], ["回声", 3]]},
+   {"t": "The girl clapped, and a clear echo came back from the tall cave wall.", "zh": "女孩一拍手，高高的洞壁传来清晰的回声。", "g": 3, "cz": [["女孩", 1], ["拍手", 2], ["洞壁", 12], ["回声", 6]]}
+  ]
+ }
+]

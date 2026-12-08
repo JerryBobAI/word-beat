@@ -1,0 +1,327 @@
+[
+{
+ "word": "supply",
+ "zh": "供应",
+ "syllables": ["sup","ply"],
+ "tones": [3,1],
+ "lv": 4,
+ "pos": "v",
+ "sents": [
+  {"t": "The farm supplies milk to us.", "zh": "农场给我们供应牛奶。", "g": 1, "cz": [["农场",1],["供应",2],["牛奶",3]]},
+  {"t": "The shop supplies fresh fruit every morning.", "zh": "这家商店每天早晨供应新鲜水果。", "g": 2, "cz": [["商店",1],["每天早晨",5],["供应",2],["新鲜水果",4]]},
+  {"t": "The kind farmer supplies fresh vegetables to the school canteen every week.", "zh": "好心的农夫每周给学校食堂供应新鲜蔬菜。", "g": 3, "cz": [["好心的农夫",2],["每周",10],["学校食堂",8],["供应",3],["新鲜蔬菜",5]]}
+ ]
+},
+{
+ "word": "suppose",
+ "zh": "猜想；假定",
+ "syllables": ["sup","pose"],
+ "tones": [3,5],
+ "lv": 4,
+ "pos": "v",
+ "sents": [
+  {"t": "I suppose you are right.", "zh": "我猜想你是对的。", "g": 1, "cz": [["我",0],["猜想",1],["你",2],["对的",4]]},
+  {"t": "Let us suppose the bus comes late today.", "zh": "让我们假定公交车今天晚点来。", "g": 2, "cz": [["让我们",0],["假定",2],["公交车",4],["今天",7],["晚点",6]]},
+  {"t": "Suppose you find a wallet on the street, what would you do with it?", "zh": "假定你在街上捡到一个钱包，你会拿它做什么？", "g": 3, "cz": [["假定",0],["你",1],["街上",4],["钱包",10],["什么",8]]}
+ ]
+},
+{
+ "word": "surface",
+ "zh": "表面",
+ "syllables": ["sur","face"],
+ "tones": [2,4],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "The lake surface is calm.", "zh": "湖面很平静。", "g": 1, "cz": [["湖面",2],["很",3],["平静",4]]},
+  {"t": "The table has a smooth shiny surface.", "zh": "这张桌子有光滑明亮的表面。", "g": 2, "cz": [["桌子",1],["光滑明亮",4],["表面",6]]},
+  {"t": "You can see the moon light up the surface of the quiet lake.", "zh": "你能看见月亮照亮安静的湖面。", "g": 3, "cz": [["你能",0],["月亮",4],["照亮",5],["湖面",8]]}
+ ]
+},
+{
+ "word": "sweep",
+ "zh": "打扫",
+ "syllables": ["sweep"],
+ "tones": [3],
+ "lv": 4,
+ "pos": "v",
+ "sents": [
+  {"t": "Please sweep the floor.", "zh": "请打扫地板。", "g": 1, "cz": [["请",0],["打扫",1],["地板",2]]},
+  {"t": "My sister sweeps the kitchen every evening.", "zh": "我姐姐每天晚上打扫厨房。", "g": 2, "cz": [["我姐姐",0],["每天晚上",3],["打扫",2],["厨房",4]]},
+  {"t": "The old man sweeps the fallen leaves in front of his house every autumn.", "zh": "老人每年秋天都打扫屋前的落叶。", "g": 3, "cz": [["老人",2],["每年秋天",3],["打扫",3],["落叶",6]]}
+ ]
+},
+{
+ "word": "swimming",
+ "zh": "游泳",
+ "syllables": ["swim","ming"],
+ "tones": [4,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "I like swimming in summer.", "zh": "我喜欢在夏天游泳。", "g": 1, "cz": [["我",0],["喜欢",1],["夏天",4],["游泳",2]]},
+  {"t": "Her swimming is getting better and better.", "zh": "她的游泳越来越好。", "g": 2, "cz": [["她的",0],["游泳",1],["越来越好",4]]},
+  {"t": "Swimming in the cool river is the best way to relax on hot days.", "zh": "在凉爽的河里游泳是热天放松的最好方式。", "g": 3, "cz": [["凉爽",1],["河",4],["游泳",0],["热天",9],["最好",7]]}
+ ]
+},
+{
+ "word": "swing",
+ "zh": "摇摆；秋千",
+ "syllables": ["swing"],
+ "tones": [4],
+ "lv": 4,
+ "pos": "v",
+ "sents": [
+  {"t": "Monkeys swing on the ropes.", "zh": "猴子在绳子上摇摆。", "g": 1, "cz": [["猴子",0],["绳子",3],["摇摆",1]]},
+  {"t": "The children love to swing high in the park.", "zh": "孩子们喜欢在公园里荡秋千。", "g": 2, "cz": [["孩子们",1],["喜欢",2],["公园",7],["秋千",4]]},
+  {"t": "The girl plays on the swing in the park after school every day.", "zh": "这个女孩每天放学后都在公园里荡秋千。", "g": 3, "cz": [["女孩",2],["放学后",6],["公园",10],["秋千",5]]}
+ ]
+},
+{
+ "word": "symbol",
+ "zh": "象征；标志",
+ "syllables": ["sym","bol"],
+ "tones": [4,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "The dove is a peace symbol.", "zh": "鸽子是和平的象征。", "g": 1, "cz": [["鸽子",1],["和平",4],["象征",5]]},
+  {"t": "Red is a symbol of luck in China.", "zh": "在中国红色是好运的象征。", "g": 2, "cz": [["中国",7],["红色",0],["好运",5],["象征",3]]},
+  {"t": "The five stars on our flag are an important symbol of the country.", "zh": "我们旗帜上的五颗星是国家的重要象征。", "g": 3, "cz": [["我们",4],["旗帜",4],["五颗星",2],["国家",12],["象征",9]]}
+ ]
+},
+{
+ "word": "tale",
+ "zh": "故事；传说",
+ "syllables": ["tale"],
+ "tones": [3],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "Grandma tells me a tale.", "zh": "奶奶给我讲一个故事。", "g": 1, "cz": [["奶奶",0],["讲",1],["故事",4]]},
+  {"t": "This old tale comes from a mountain village.", "zh": "这个古老的传说来自一个山村。", "g": 2, "cz": [["这个",0],["古老",1],["传说",2],["山村",6]]},
+  {"t": "My grandfather often tells us tales about his childhood near the sea.", "zh": "爷爷经常给我们讲他小时候在海边的故事。", "g": 3, "cz": [["爷爷",1],["经常",2],["小时候",7],["海边",11],["故事",5]]}
+ ]
+},
+{
+ "word": "technology",
+ "zh": "科技；技术",
+ "syllables": ["tech","nol","o","gy"],
+ "tones": [3,5,2,4],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "Technology changes our lives fast.", "zh": "科技快速改变我们的生活。", "g": 1, "cz": [["科技",0],["改变",1],["生活",3]]},
+  {"t": "Modern technology helps doctors treat more patients.", "zh": "现代科技帮助医生治疗更多病人。", "g": 2, "cz": [["现代",0],["科技",1],["医生",3],["病人",6]]},
+  {"t": "Students use new technology in class to learn English in a fun way.", "zh": "学生们在课堂上用新科技有趣地学英语。", "g": 3, "cz": [["学生们",0],["课堂",3],["科技",3],["英语",12]]}
+ ]
+},
+{
+ "word": "television",
+ "zh": "电视",
+ "syllables": ["tel","e","vi","sion"],
+ "tones": [3,1,4,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "We watch television after dinner.", "zh": "我们晚饭后看电视。", "g": 1, "cz": [["我们",0],["晚饭",4],["电视",2]]},
+  {"t": "There is a new television in our living room.", "zh": "我们的客厅里有一台新电视。", "g": 2, "cz": [["我们",2],["客厅",3],["电视",4]]},
+  {"t": "My family watches the news on television together every evening at seven.", "zh": "我的家人每晚七点一起看电视新闻。", "g": 3, "cz": [["家人",1],["七点",11],["电视",6],["新闻",4]]}
+ ]
+},
+{
+ "word": "tennis",
+ "zh": "网球",
+ "syllables": ["ten","nis"],
+ "tones": [3,5],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "We play tennis on Saturdays.", "zh": "我们周六打网球。", "g": 1, "cz": [["我们",0],["周六",3],["网球",2]]},
+  {"t": "Her tennis has improved a lot this year.", "zh": "她的网球水平今年提高了很多。", "g": 2, "cz": [["她的",0],["网球",1],["今年",6],["提高",3]]},
+  {"t": "The two brothers often play tennis at the court near their home.", "zh": "兄弟俩经常在家附近的球场打网球。", "g": 3, "cz": [["兄弟俩",2],["经常",3],["球场",8],["打网球",5]]}
+ ]
+},
+{
+ "word": "tent",
+ "zh": "帐篷",
+ "syllables": ["tent"],
+ "tones": [3],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "We sleep in a tent tonight.", "zh": "我们今晚睡在帐篷里。", "g": 1, "cz": [["我们",0],["今晚",5],["帐篷",4]]},
+  {"t": "Dad put up the tent near the river.", "zh": "爸爸在河边搭起了帐篷。", "g": 2, "cz": [["爸爸",0],["河边",7],["帐篷",4]]},
+  {"t": "The wind blew hard all night, but our tent stayed warm and safe.", "zh": "风刮了一整夜，但我们的帐篷又暖和又安全。", "g": 3, "cz": [["风",1],["帐篷",8],["暖和",10],["安全",12]]}
+ ]
+},
+{
+ "word": "tenth",
+ "zh": "第十",
+ "syllables": ["tenth"],
+ "tones": [3],
+ "lv": 4,
+ "pos": "num",
+ "sents": [
+  {"t": "My birthday is on May tenth.", "zh": "我的生日在五月十日。", "g": 1, "cz": [["我的",0],["生日",1],["五月十日",5]]},
+  {"t": "He lives on the tenth floor of this building.", "zh": "他住在这栋楼的第十层。", "g": 2, "cz": [["他",0],["楼",8],["第十层",4]]},
+  {"t": "She finished the race in tenth place but felt proud of herself.", "zh": "她以第十名完成比赛，但为自己感到骄傲。", "g": 3, "cz": [["她",0],["第十名",5],["完成",4],["骄傲",9]]}
+ ]
+},
+{
+ "word": "term",
+ "zh": "学期；术语",
+ "syllables": ["term"],
+ "tones": [3],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "The new term starts in September.", "zh": "新学期九月份开始。", "g": 1, "cz": [["新学期",2],["九月份",5],["开始",3]]},
+  {"t": "We have six classes a day this term.", "zh": "这个学期我们每天上六节课。", "g": 2, "cz": [["学期",7],["我们",0],["每天",3],["六节课",6]]},
+  {"t": "At the end of term, each student gets a report card from the teacher.", "zh": "学期结束时，每个学生都会收到老师的成绩单。", "g": 3, "cz": [["学期",4],["学生",6],["老师",13],["成绩单",9]]}
+ ]
+},
+{
+ "word": "theatre",
+ "zh": "剧院",
+ "syllables": ["thea","tre"],
+ "tones": [4,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "The theatre is old and beautiful.", "zh": "这座剧院古老而美丽。", "g": 1, "cz": [["剧院",1],["古老",3],["美丽",5]]},
+  {"t": "We took a bus to the theatre last night.", "zh": "昨晚我们坐公交去了剧院。", "g": 2, "cz": [["昨晚",7],["公交",3],["剧院",6]]},
+  {"t": "The whole family went to the theatre to watch a funny play on Sunday.", "zh": "周日下午全家人去剧院看了一出有趣的戏。", "g": 3, "cz": [["周日下午",12],["全家人",2],["剧院",6],["戏",11]]}
+ ]
+},
+{
+ "word": "theirs",
+ "zh": "他们的",
+ "syllables": ["theirs"],
+ "tones": [3],
+ "lv": 4,
+ "pos": "pron",
+ "sents": [
+  {"t": "That blue bike is theirs.", "zh": "那辆蓝色自行车是他们的。", "g": 1, "cz": [["蓝色",1],["自行车",2],["他们的",4]]},
+  {"t": "Our house is small, but theirs is very big.", "zh": "我们的房子小，但他们的很大。", "g": 2, "cz": [["房子",1],["他们的",5],["很大",8]]},
+  {"t": "The twins share their toys, so half of the room is theirs.", "zh": "双胞胎分享玩具，所以房间一半是他们的。", "g": 3, "cz": [["双胞胎",1],["玩具",4],["一半",6],["他们的",11]]}
+ ]
+},
+{
+ "word": "themselves",
+ "zh": "他们自己",
+ "syllables": ["them","selves"],
+ "tones": [4,2],
+ "lv": 4,
+ "pos": "pron",
+ "sents": [
+  {"t": "The children made the cake themselves.", "zh": "孩子们自己做了蛋糕。", "g": 1, "cz": [["孩子们",1],["自己",5],["蛋糕",4]]},
+  {"t": "The students clean the classroom by themselves.", "zh": "学生们自己打扫教室。", "g": 2, "cz": [["学生们",1],["自己",6],["教室",4]]},
+  {"t": "The boys built a small birdhouse in the garden all by themselves.", "zh": "男孩们完全靠自己搭好了花园里的小鸟屋。", "g": 3, "cz": [["男孩们",1],["自己",11],["花园里",8],["小鸟屋",5]]}
+ ]
+},
+{
+ "word": "thread",
+ "zh": "线",
+ "syllables": ["thread"],
+ "tones": [3],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "I need a long thread.", "zh": "我需要一根长线。", "g": 1, "cz": [["我",0],["需要",1],["长线",4]]},
+  {"t": "She uses red thread to sew the button.", "zh": "她用红线缝这颗纽扣。", "g": 2, "cz": [["她",0],["红线",3],["纽扣",7]]},
+  {"t": "My grandma taught me how to pull the thread through the needle.", "zh": "奶奶教我怎么把线穿过针眼。", "g": 3, "cz": [["奶奶",1],["线",8],["针眼",11]]}
+ ]
+},
+{
+ "word": "tidy",
+ "zh": "整洁的",
+ "syllables": ["ti","dy"],
+ "tones": [3,5],
+ "lv": 4,
+ "pos": "adj",
+ "sents": [
+  {"t": "Your room is very tidy.", "zh": "你的房间很整洁。", "g": 1, "cz": [["房间",1],["很",3],["整洁",4]]},
+  {"t": "Please keep your desk tidy every day.", "zh": "请每天保持你的书桌整洁。", "g": 2, "cz": [["每天",1],["书桌",3],["整洁",4]]},
+  {"t": "A tidy room helps you find your books quickly before school in the morning.", "zh": "整洁的房间帮你在早晨上学前快速找到书本。", "g": 3, "cz": [["整洁的房间",1],["早晨",8],["书本",7]]}
+ ]
+},
+{
+ "word": "tiny",
+ "zh": "极小的",
+ "syllables": ["ti","ny"],
+ "tones": [3,5],
+ "lv": 4,
+ "pos": "adj",
+ "sents": [
+  {"t": "A tiny cat sleeps here.", "zh": "一只小小的猫睡在这里。", "g": 1, "cz": [["一只",0],["小小的",1],["猫",2],["睡",3]]},
+  {"t": "The baby has tiny hands and feet.", "zh": "宝宝有小小的手和脚。", "g": 2, "cz": [["宝宝",1],["小小的",3],["脚",6]]},
+  {"t": "We found a tiny flower growing between the old stones in the garden.", "zh": "我们在花园的旧石缝里发现一朵小花。", "g": 3, "cz": [["我们",0],["花园",12],["发现",1],["小花",3]]}
+ ]
+},
+{
+ "word": "toilet",
+ "zh": "厕所",
+ "syllables": ["toi","let"],
+ "tones": [4,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "Where is the toilet, please?", "zh": "请问厕所在哪里？", "g": 1, "cz": [["请问",4],["厕所",3],["哪里",0]]},
+  {"t": "The toilet in this park is very clean.", "zh": "这个公园的厕所很干净。", "g": 2, "cz": [["公园",4],["厕所",1],["干净",7]]},
+  {"t": "He washed his hands after using the toilet and before eating lunch.", "zh": "他上完厕所后、吃午饭前洗了手。", "g": 3, "cz": [["他",0],["厕所",7],["午饭",10],["洗了手",1]]}
+ ]
+},
+{
+ "word": "ton",
+ "zh": "吨",
+ "syllables": ["ton"],
+ "tones": [3],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "The big stone weighs one ton.", "zh": "这块大石头重一吨。", "g": 1, "cz": [["大石头",2],["重",3],["一吨",5]]},
+  {"t": "A blue whale weighs over a hundred tons.", "zh": "一头蓝鲸的体重超过一百吨。", "g": 2, "cz": [["蓝鲸",2],["体重",4],["吨",7]]},
+  {"t": "The truck carried tons of fresh apples from the farm to the city market.", "zh": "卡车把成吨的新鲜苹果从农场运到城市市场。", "g": 3, "cz": [["卡车",1],["吨",3],["苹果",6],["农场",9],["城市",12]]}
+ ]
+},
+{
+ "word": "toothache",
+ "zh": "牙痛",
+ "syllables": ["tooth","ache"],
+ "tones": [4,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "I have a bad toothache.", "zh": "我牙痛得厉害。", "g": 1, "cz": [["我",0],["牙痛",4],["厉害",3]]},
+  {"t": "She could not sleep because of the toothache.", "zh": "她因为牙痛睡不着。", "g": 2, "cz": [["她",0],["牙痛",7],["睡不着",3]]},
+  {"t": "The boy ate too much candy, so he got a terrible toothache that night.", "zh": "男孩吃了太多糖，所以那天晚上牙痛得厉害。", "g": 3, "cz": [["男孩",1],["糖",5],["那天晚上",12],["牙痛",11]]}
+ ]
+},
+{
+ "word": "toothbrush",
+ "zh": "牙刷",
+ "syllables": ["tooth","brush"],
+ "tones": [4,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "This is my new toothbrush.", "zh": "这是我的新牙刷。", "g": 1, "cz": [["这",0],["新",3],["牙刷",4]]},
+  {"t": "Remember to bring your toothbrush when you travel.", "zh": "旅行时记得带上你的牙刷。", "g": 2, "cz": [["旅行",7],["记得",0],["牙刷",4]]},
+  {"t": "The dentist says we should change our toothbrush every three months.", "zh": "牙医说我们应该每三个月换一次牙刷。", "g": 3, "cz": [["牙医",1],["三个月",9],["牙刷",7]]}
+ ]
+},
+{
+ "word": "toothpaste",
+ "zh": "牙膏",
+ "syllables": ["tooth","paste"],
+ "tones": [4,2],
+ "lv": 4,
+ "pos": "n",
+ "sents": [
+  {"t": "Put some toothpaste on the brush.", "zh": "在刷子上挤一些牙膏。", "g": 1, "cz": [["刷子",4],["挤",5],["牙膏",2]]},
+  {"t": "We buy a big tube of toothpaste every month.", "zh": "我们每个月买一大管牙膏。", "g": 2, "cz": [["我们",0],["每个月",7],["牙膏",6]]},
+  {"t": "Mom bought mint toothpaste because it keeps our teeth strong and healthy.", "zh": "妈妈买了薄荷牙膏，因为它能让我们的牙齿强壮健康。", "g": 3, "cz": [["妈妈",0],["牙膏",3],["牙齿",8],["健康",11]]}
+ ]
+}
+]
