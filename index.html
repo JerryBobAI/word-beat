@@ -3353,8 +3353,8 @@ function bookPill() {                                     // the card-book door 
   var w = Math.max(200 * S, cx.measureText(label).width + 44 * S);
   return { x: W / 2 - w / 2, y: BY + 84 * S, w: w, h: 36 * S };
 }
-function bookBack() {                                     // the ← pill inside the book page — icon only, centered on the title's 44px line (user call, 2026-12-07)
-  return { x: 14, y: 24, w: 40, h: 40 };
+function bookBack() {                                     // the ← pill inside the book page — icon only, centered on the title's 44px line (user call, 2026-12-07); 与卡网格左缘对齐（用户实锤 2026-12-08：同主题册 back，别孤悬屏幕左上角）
+  return { x: bookGrid().x0, y: 24, w: 40, h: 40 };
 }
 function bookSeg() {                                      // the 全部/本档 view switch — two pills between the title and the summary line
   var w2 = 118, h2 = 32, gap = 12, tot = w2 * 2 + gap;
