@@ -3702,10 +3702,11 @@ function previewCore() {                 // pair 局的核心词（本局必学�
   themePairWords(themePreview).forEach(function (w) { m[w.word] = true; });
   return m;
 }
-function previewBox() {                  // 预览页几何 — 列表区（top 到按钮上方）与按钮框
+function previewBox() {                  // 预览页几何 — 列表区（top 到按钮上方）与按钮框；行宽与主题册列表同款，全宽突兀（用户实锤 2026-12-08）
   var top = 100, goH = 64, goW = Math.min(320, W - 80);
   var go = { x: W / 2 - goW / 2, y: H - goH - 26, w: goW, h: goH };
-  return { top: top, bottom: go.y - 14, go: go, rh: 56 };
+  var rowW = Math.min(W - 24, 600);
+  return { top: top, bottom: go.y - 14, go: go, rh: 56, rowW: rowW, x0: W / 2 - rowW / 2 };
 }
 function previewScrollMax() {            // 词表内容超出的高度 — 行数 × 行高，减去可视区
   var b = previewBox();
@@ -3716,7 +3717,7 @@ function previewButtonAt(x, y) {         // 预览页命中 — back pill / 开�
   if (x >= bk.x && x <= bk.x + bk.w && y >= bk.y && y <= bk.y + bk.h) return 'back';
   var b = previewBox();
   if (x >= b.go.x && x <= b.go.x + b.go.w && y >= b.go.y && y <= b.go.y + b.go.h) return 'go';
-  if (x < 16 || x > W - 16 || y < b.top || y > b.bottom) return null;
+  if (x < b.x0 || x > b.x0 + b.rowW || y < b.top || y > b.bottom) return null;
   var i = Math.floor((y - b.top + previewScroll) / b.rh);
   var rows = previewRows();
   return i >= 0 && i < rows.length ? 'w:' + rows[i].word : null;
@@ -3754,19 +3755,19 @@ function drawPreview() {                 // 组词表预览页 — 「点了就�
     if (y + b.rh < b.top || y > b.bottom) continue;
     var isCore = core[w.word], known = KNOWN[w.word], hotW = prevHover === 'w:' + w.word;
     cx.fillStyle = hotW ? (isCore ? 'rgba(78,205,196,0.20)' : 'rgba(255,255,255,0.12)') : isCore ? 'rgba(78,205,196,0.10)' : 'rgba(255,255,255,0.05)';
-    roundRect(16, y + 4, W - 32, b.rh - 8, 12); cx.fill();
-    if (isCore) { cx.fillStyle = 'rgba(78,205,196,0.9)'; cx.fillRect(16, y + 12, 3.5, b.rh - 24); }
+    roundRect(b.x0, y + 4, b.rowW, b.rh - 8, 12); cx.fill();
+    if (isCore) { cx.fillStyle = 'rgba(78,205,196,0.9)'; cx.fillRect(b.x0, y + 12, 3.5, b.rh - 24); }
     cx.textBaseline = 'middle'; cx.textAlign = 'left';
     cx.fillStyle = known ? 'rgba(255,255,255,0.38)' : isCore ? '#4ecdc4' : 'rgba(255,255,255,0.92)';
     cx.font = '600 19px ' + FONT;
-    cx.fillText(w.word, 34, y + b.rh / 2 - 2);
+    cx.fillText(w.word, b.x0 + 18, y + b.rh / 2 - 2);
     cx.textAlign = 'right';
     cx.fillStyle = known ? 'rgba(255,255,255,0.25)' : 'rgba(138,147,173,0.85)';
     cx.font = '500 13px ' + FONT;
-    cx.fillText((known ? '已会 · ' : '') + w.zh, W - 34, y + b.rh / 2 - 2);
+    cx.fillText((known ? '已会 · ' : '') + w.zh, b.x0 + b.rowW - 18, y + b.rh / 2 - 2);
     cx.textAlign = 'left';
     cx.fillStyle = 'rgba(138,147,173,0.5)'; cx.font = '600 10px ' + FONT;
-    cx.fillText('L' + (w.lv || 1), 34, y + b.rh - 12);
+    cx.fillText('L' + (w.lv || 1), b.x0 + 18, y + b.rh - 12);
     cx.textBaseline = 'alphabetic';
   }
   cx.restore();
