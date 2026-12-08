@@ -3596,7 +3596,7 @@ function themePairWords(sel) {          // 'fam:<词根>' / 'conf:<a>|<b>' / 'ro
   if (sel.indexOf('root:') === 0) {
     var rr = themeRootOf(sel);
     if (!rr) return [];
-    for (var rj = 0; rj < rr.w.length; rj++) for (var rk = 0; rk < WORDS_ALL.length; rk++) if (WORDS_ALL[rk].word === rr.w[rj] && (WORDS_ALL[rk].lv || 1) <= lv && out.indexOf(WORDS_ALL[rk]) < 0) { out.push(WORDS_ALL[rk]); break; }   // 按词表序 — coreLock 提首后局首就是整族
+    for (var rj = 0; rj < rr.w.length; rj++) for (var rk = 0; rk < WORDS_ALL.length; rk++) if (WORDS_ALL[rk].word === rr.w[rj] && out.indexOf(WORDS_ALL[rk]) < 0) { out.push(WORDS_ALL[rk]); break; }   // 按词表序，全词位上桌不按档过滤 — 构件反复见面的入口设计（1723 行），L1 档下只剩 1 词、同根对照全灭是误伤（用户实锤 2026-12-08 sequ 局）；借词仍按档过滤
     return out;
   }
   if (sel.indexOf('fam:') === 0) {
@@ -3720,7 +3720,7 @@ function previewLayout() {               // 预览页行布局 — pair 局分�
     var cRows = [], xRows = [];
     for (var i = 0; i < rows.length; i++) (core[rows[i].word] ? cRows : xRows).push(rows[i]);
     if (cRows.length) {
-      var headLabel = themePreview.indexOf('conf:') === 0 ? '易混对' : '词族';
+      var headLabel = themePreview.indexOf('conf:') === 0 ? '易混对' : themePreview.indexOf('root:') === 0 ? '同根' : '词族';   // 词根局核心是同根词对照，叫「词族」会跟词族 tab 撞概念（用户实锤 2026-12-08 sequ 局「词族·1 词」）
       out.push({ head: headLabel + ' · ' + cRows.length + ' 词', y: y, h: 30 }); y += 30;   // 核心区头 — teal
       for (var c = 0; c < cRows.length; c++) { out.push({ w: cRows[c], core: true, y: y, h: b.rh }); y += b.rh; }
     }
@@ -3835,6 +3835,20 @@ function themeTabs() {                  // tab 栏几何 — 一屏一类；无�
   return { x0: x0, rowW: rowW, y: 92, h: 36, tw: rowW / names.length, names: names };
 }
 var themeRowCache = {};                 // 'tab@lv' → 行布局 — 每帧重建太贵（scene tab 要跑 24 次 themePool 全表扫），档与 tab 不变直接吃缓存
+var FAM_GROUPS = [                      // 词族对按派生词后缀归组 — 748 对平铺没法扫（用户 2026-12-08「列表不好看」）；取对 [a,b] 的 b（派生词）后缀首个命中组，fam 是后缀派生对，后缀就是天然分组轴；组内保持 fam 表序（基词聚拢）
+  [/(tion|sion)$/,                                               '-tion/-sion',       '动作→名词'],
+  [/(er|or|ian|ist)$/,                                           '-er/-or/-ist',      '做…的人·物'],
+  [/(ment|ness|ity|cy|th|ce|ure|age|ship|ism|ee|dom|hood|ery)$/, '-ment/-ness/-ity…', '状态·抽象名词'],
+  [/ly$/,                                                        '-ly',               '形容·副词'],
+  [/(y|ic|ish|ese|o)$/,                                          '-y/-ic/-ish',       '名词→形容词'],
+  [/(ful|less)$/,                                                '-ful/-less',        '有/无…'],
+  [/(able|ible)$/,                                               '-able/-ible',       '能…的'],
+  [/(ive|ous)$/,                                                 '-ive/-ous',         '…性质的'],
+  [/al$/,                                                        '-al',               '…的'],
+  [/(ant|ent)$/,                                                 '-ant/-ent',         '…的·人'],
+  [/(ing|ize|ify)$/,                                             '-ing/-ize',         '动作化'],
+  [/(ed|en)$/,                                                   '-ed/-en',           '被动·完成'],
+];
 function themeRowsFor(tab) {            // 行布局 — draw 与命中共享一个真相；tab 定内容，LEVEL 回归行固定每 tab 首行；累计口径下该档没有对应词的行整行不显示（用户裁定 2026-12-08「一个都没有就都不显示」）
   if (!THEMES) return { rows: [], h: 0, rh: 54 };
   var key = tab + '@' + settings.difficulty;
@@ -3853,9 +3867,28 @@ function themeRowsFor(tab) {            // 行布局 — draw 与命中共享一
     }
   } else {
     var pairs = tab === 'fam' ? THEMES.fam : THEMES.conf;   // 对行：{pair:[a,b], k:'fam'|'conf'} — 点击开词族局/混淆局
-    for (var pi = 0; pi < pairs.length; pi++) {
-      if (lvm && lvm[pairs[pi][0]] > lv && lvm[pairs[pi][1]] > lv) continue;   // 两词都在档之上才隐身 — 任一词在累计档内就显示
-      rows.push({ pair: pairs[pi], k: tab, y: y, h: RH }); y += RH + GAP;
+    if (tab === 'fam') {               // 词族按派生词后缀归组 — 单遍分桶（每对只归首个命中组：ment/ent 等后缀交叉，逐组扫表会重复计数，L7 实锤 826>742）；组内保持 fam 表序；组内对全被档滤掉则组头也不显示（「一个都没有就都不显示」同口径）
+      var buckets = [];
+      for (var fg = 0; fg < FAM_GROUPS.length; fg++) buckets.push([]);
+      var unmatched = [];               // 不命中任何组的对 — 兜底桶放最后（-ly 后缀组兜掉残余）
+      for (var pi = 0; pi < pairs.length; pi++) {
+        if (lvm && lvm[pairs[pi][0]] > lv && lvm[pairs[pi][1]] > lv) continue;   // 两词都在档之上才隐身 — 任一词在累计档内就显示
+        var hitG = -1;
+        for (var fg2 = 0; fg2 < FAM_GROUPS.length; fg2++) if (FAM_GROUPS[fg2][0].test(pairs[pi][1])) { hitG = fg2; break; }
+        (hitG >= 0 ? buckets[hitG] : unmatched).push(pairs[pi]);
+      }
+      for (var fg3 = 0; fg3 <= FAM_GROUPS.length; fg3++) {
+        var gRows = fg3 < FAM_GROUPS.length ? buckets[fg3] : unmatched;
+        if (!gRows.length) continue;
+        var gLab = fg3 < FAM_GROUPS.length ? FAM_GROUPS[fg3][1] + ' · ' + FAM_GROUPS[fg3][2] : '其他';
+        rows.push({ head: gLab, n: gRows.length, y: y, h: 30 }); y += 34;
+        for (var pi2 = 0; pi2 < gRows.length; pi2++) { rows.push({ pair: gRows[pi2], k: tab, y: y, h: RH }); y += RH + GAP; }
+      }
+    } else {
+      for (var pi = 0; pi < pairs.length; pi++) {
+        if (lvm && lvm[pairs[pi][0]] > lv && lvm[pairs[pi][1]] > lv) continue;   // 两词都在档之上才隐身 — 任一词在累计档内就显示
+        rows.push({ pair: pairs[pi], k: tab, y: y, h: RH }); y += RH + GAP;
+      }
     }
   }
   themeRowCache[key] = { rows: rows, h: y, rh: RH };
@@ -3929,6 +3962,15 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
   for (var i = 0; i < R.rows.length; i++) {
     var r = R.rows[i], ry = r.y - bookScroll;
     if (ry + r.h < clipTop || ry > clipBot) continue;   // viewport cull
+    if (r.head) {                        // 词族组头行 — 裸文字无卡片底，不参与 hover/命中（无 bid，themeRowAt 也天然跳过）
+      cx.textAlign = 'left';
+      cx.fillStyle = '#4ecdc4'; cx.font = '600 13px ' + FONT;
+      cx.fillText(r.head, x0 + 24, ry + r.h / 2 + 1);
+      cx.textAlign = 'right';
+      cx.fillStyle = 'rgba(138,147,173,0.9)'; cx.font = '11px ' + FONT;
+      cx.fillText(r.n + ' 对', x0 + rowW - 16, ry + r.h / 2 + 1);
+      continue;
+    }
     var isLvl = r.id === '__level', gid = isLvl ? null : r.g ? r.g.id : null;
     var bid = isLvl ? 'level' : r.g ? 'g:' + gid : r.rt ? 'r:' + r.rt.id : (r.k === 'fam' ? 'f:' : 'c:') + r.pair.join('|');
     var on = isLvl ? !themeSel : themeRowIsSel(r);
@@ -3972,11 +4014,8 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       cx.textAlign = 'right';
       cx.fillStyle = on ? 'rgba(255,255,255,0.92)' : 'rgba(255,255,255,0.45)';
       cx.font = '600 12px ' + FONT;
-      var rn = 0, rtot = 0;              // 徽标按累计档计数（≤ 当前档，超集语义）— 与局内发的词一致（用户裁定 2026-12-08）
-      for (var ri2 = 0; ri2 < r.rt.w.length; ri2++) {
-        if (LVMAP && LVMAP[r.rt.w[ri2]] > settings.difficulty + 1) continue;
-        rtot++; if (KNOWN[r.rt.w[ri2]]) rn++;
-      }
+      var rn = 0, rtot = r.rt.w.length;   // 徽标按全词位计数 — 局内全族上桌不按档过滤，行上数字与进局看到的一致（用户实锤 2026-12-08：L1 档每行「1 词」但 sequ 局有 14 个同根词）；行显示条件仍是族内累计档有词（L1 只列有起步词的根）
+      for (var ri2 = 0; ri2 < r.rt.w.length; ri2++) if (KNOWN[r.rt.w[ri2]]) rn++;
       cx.fillText(rn ? rtot + ' 词 · ' + rn + ' 已会' : rtot + ' 词', x0 + rowW - 16, cy);
     } else {                             // 对行 — 词族/混淆：两词夹中缝箭头，zh 小注随行；对行天然成对，不画词数徽标
       var pa = r.pair[0], pb = r.pair[1], midX = x0 + rowW / 2;
