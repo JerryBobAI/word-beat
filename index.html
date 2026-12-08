@@ -3606,14 +3606,25 @@ function themePairWords(sel) {          // 'fam:<词根>' / 'conf:<a>|<b>' / 'ro
       if (fp.indexOf(root) < 0) continue;
       for (var p2 = 0; p2 < fp.length; p2++) if (seen.indexOf(fp[p2]) < 0) seen.push(fp[p2]);
     }
-    for (var s = 0; s < seen.length; s++) for (var j2 = 0; j2 < WORDS_ALL.length; j2++) if (WORDS_ALL[j2].word === seen[s] && (WORDS_ALL[j2].lv || 1) <= lv && out.indexOf(WORDS_ALL[j2]) < 0) { out.push(WORDS_ALL[j2]); break; }   // 按收集序（本词打头）出词 — 提首后核心区 [direct, direction, directly, director]
+    for (var s = 0; s < seen.length; s++) for (var j2 = 0; j2 < WORDS_ALL.length; j2++) if (WORDS_ALL[j2].word === seen[s] && out.indexOf(WORDS_ALL[j2]) < 0) { out.push(WORDS_ALL[j2]); break; }   // 按收集序出词，全族上桌不按档过滤 — speaker L4、drive L3 被 L1 档滤掉后「词族 · 1 词」只剩孤词（用户实锤 2026-12-08 speak/drive 局）；派生对照是词族局本体，借词仍按档过滤
   } else {
     var ps = sel.slice(5).split('|');
     for (var p = 0; p < ps.length; p++) for (var j = 0; j < WORDS_ALL.length; j++) if (WORDS_ALL[j].word === ps[p] && (WORDS_ALL[j].lv || 1) <= lv && out.indexOf(WORDS_ALL[j]) < 0) { out.push(WORDS_ALL[j]); break; }   // 按对表顺序出词 — 提首后 [their, there] 与行内展示同序
   }
   return out;
 }
-function themePairPool(sel) {           // 词族/混淆/词根局发牌池 — 关联度分层借词（用户实锤 2026-12-08：invent/invention 局混进 walk/mend，「对不上」）：①核心词所在词根的亲戚（invent 拽 prevent/adventure，共享构件语义真相关）②核心词参与的其它 fam 对伙伴（invention 局顺带 inventor）③核心词主题组兜底只补到局长+4 为止（首版 ① 漏了成员判定 + ③ 整组倒池，invent 局实锤 2288 词池、walk/mend 回归；核心词提首后借词只占局尾，小池局感才纯）— conf 局只用 ③（拼写对照局拽词根亲戚反而跑题）
+var FAM_BUCKETS = null;                 // fam 对按 FAM_GROUPS 分桶缓存 — 词族局同后缀借词层用（与列表分组同构）；桶是全集与档无关，档过滤在 addW 里做
+function famBuckets() {
+  if (FAM_BUCKETS || !THEMES) return FAM_BUCKETS;
+  FAM_BUCKETS = FAM_GROUPS.map(function () { return []; });
+  for (var i = 0; i < THEMES.fam.length; i++) {
+    var p = THEMES.fam[i], hit = -1;
+    for (var g = 0; g < FAM_GROUPS.length; g++) if (FAM_GROUPS[g][0].test(p[1])) { hit = g; break; }
+    if (hit >= 0) FAM_BUCKETS[hit].push(p);
+  }
+  return FAM_BUCKETS;
+}
+function themePairPool(sel) {           // 词族/混淆/词根局发牌池 — 关联度分层借词（用户实锤 2026-12-08：invent/invention 局混进 walk/mend，「对不上」）：①核心词所在词根的亲戚（invent 拽 prevent/adventure，共享构件语义真相关）②核心词参与的其它 fam 对伙伴（invention 局顺带 inventor）②.5 词族局同后缀家族（drive→driver 学的是 -er 派生，顺带 farmer/teacher 同规则词——词族局的关联是派生规则不是主题场景，drive 局拽 doctor/ferry「关联性在哪里」用户实锤）③核心词主题组兜底只补到局长+4 为止（首版 ① 漏了成员判定 + ③ 整组倒池，invent 局实锤 2288 词池、walk/mend 回归；核心词提首后借词只占局尾，小池局感才纯）— conf 局只用 ③（拼写对照局拽词根亲戚反而跑题）
   var core = themePairWords(sel), pool = core.slice(), lv = settings.difficulty + 1;
   var addW = function (e) { if (e && (e.lv || 1) <= lv && pool.indexOf(e) < 0) pool.push(e); };
   var isPair = sel.indexOf('root:') === 0 || sel.indexOf('fam:') === 0;
@@ -3631,10 +3642,29 @@ function themePairPool(sel) {           // 词族/混淆/词根局发牌池 — 
         for (var f2 = 0; f2 < fp.length; f2++) if (core.some(function (c) { return c.word === fp[f2]; })) { hit = true; break; }
         if (hit) for (var f3 = 0; f3 < fp.length; f3++) addW(WMAP[fp[f3]]);
       }
+      if (sel.indexOf('fam:') === 0) {   // ②.5 同后缀家族 — 取族内首对派生词的后缀组，桶内其它对的基词+派生词按档入池
+        var famB = famBuckets(), theW = sel.slice(4);
+        for (var f4 = 0; f4 < THEMES.fam.length; f4++) if (THEMES.fam[f4][0] === theW) {
+          var dp = THEMES.fam[f4][1];
+          for (var g4 = 0; g4 < FAM_GROUPS.length; g4++) if (FAM_GROUPS[g4][0].test(dp)) {
+            var bk = famB[g4];
+            for (var b4 = 0; b4 < bk.length; b4++) {
+              if (bk[b4][0] === theW) continue;   // 自己的对跳过（已进核心）
+              var dw = WMAP[bk[b4][1]];
+              if (!dw || (dw.lv || 1) > lv) continue;   // 派生词不在档则整对不拽 — 光拽基词成无关联孤儿（speak 局拽 clean 但 cleaner 被档滤掉，「关联性」没了，用户实锤 2026-12-08）
+              addW(WMAP[bk[b4][0]]); addW(dw);   // 基词+派生词成对进池 — farm/farmer、teach/teacher 同规则对照
+            }
+            break;
+          }
+          break;   // 只取第一个对定后缀组
+        }
+      }
     }
   }
   var groups = {};                       // ③ 主题组兜底 — 逐个组按序补词，到局长+4 收手：核心词往往 ①② 就够局长，③ 只伺候「两词小族」（walk 家只有 walk/walked 这类）
-  for (var i2 = 0; i2 < core.length; i2++) if (core[i2].th) for (var g = 0; g < core[i2].th.length; g++) groups[core[i2].th[g]] = true;
+  if (sel.indexOf('fam:') !== 0) {       // 词族局不走主题兜底 — 同后缀家族补不满宁可局小，也不混无关主题词（drive 局拽 doctor/ferry「关联性在哪里」用户实锤 2026-12-08）；root/conf 局照旧
+    for (var i2 = 0; i2 < core.length; i2++) if (core[i2].th) for (var g = 0; g < core[i2].th.length; g++) groups[core[i2].th[g]] = true;
+  }
   var fillN = RUN_LENS[settings.runLen].n + 4;
   for (var gid in groups) {
     if (pool.length >= fillN) break;
