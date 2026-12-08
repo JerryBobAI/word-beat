@@ -53,7 +53,19 @@ T = {
 '社会规则': 'law government rule discipline responsibility permission economy industry international national community organization organize tradition culture history politics policy crime peace safe dangerous security public charity wedding funeral ceremony christmas holiday vacation army authority legal duty religion relation relative divorce engagement generation volunteer society ancient native role staff award fair fault favor freedom manner proper privilege respect threat steal',
 }
 
-# ---- 词族 fam（19 对，派生真同根；巧合假阳性已筛除）----
+# ---- 增量扩展：tools/themes-extra.json（L4-L7 新词归类，6 分片 agent 产出合并）----
+# 结构：{"组名": ["词"...], "_skip": ["真无处安放的词"]}；存在即并入 T，_skip 作为校验 2 豁免
+EXTRA_PATH = os.path.join(ROOT, 'tools', 'themes-extra.json')
+SKIP = set()
+if os.path.exists(EXTRA_PATH):
+    _extra = json.load(open(EXTRA_PATH))
+    for _gid, _ws in _extra.items():
+        if _gid == '_skip':
+            SKIP = set(_ws)
+            continue
+        T[_gid] = (T.get(_gid, '') + ' ' + ' '.join(_ws)).strip()
+
+# ---- 词族 fam（基座 19 对 + tools/fam-final.json 增量：后缀规则提取 + 人工排除假阳性）----
 FAM = [
     ('teach', 'teacher'), ('drive', 'driver'), ('farm', 'farmer'),
     ('build', 'building'), ('engine', 'engineer'), ('direct', 'direction'),
@@ -63,6 +75,14 @@ FAM = [
     ('climb', 'climbing'), ('dance', 'dancing'), ('cross', 'crossing'),
     ('meet', 'meeting'),
 ]
+FAM_EXTRA_PATH = os.path.join(ROOT, 'tools', 'fam-final.json')
+if os.path.exists(FAM_EXTRA_PATH):
+    _seen = set(map(tuple, FAM))
+    for _p in json.load(open(FAM_EXTRA_PATH)):
+        _t = tuple(_p)
+        if _t not in _seen:
+            _seen.add(_t)
+            FAM.append(_t)
 
 # ---- 混淆对 conf（音形近对照，两侧都在词表才写入 themes.json）----
 CONF = [
@@ -97,8 +117,8 @@ def main():
     miss = sorted(w for w in th_of if w not in wset)
     if miss:
         sys.exit(f'表内不命中(标注列错/词表没有): {miss}')
-    # 校验 2：词表有但没归组
-    rest = sorted(w for w in wset if w not in th_of)
+    # 校验 2：词表有但没归组（_skip 豁免——真无处安放的词，如极边缘专名）
+    rest = sorted(w for w in wset if w not in th_of and w not in SKIP)
     if rest:
         sys.exit(f'未归组 {len(rest)} 词: {rest}')
     # 校验 3：组图标借用词在 icons.json 且 paths 非空（computer/spell 是空 paths 实锤，2026-12-08）
