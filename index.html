@@ -1586,6 +1586,7 @@ function tap(x, y) {
     return;
   }
   if (state === 'themes') {              // the theme page rides the same scroll machine — a tap starts the drag, the release decides tap vs scroll
+    if (themeLvOpen) return;             // 档位弹层开着：按下不滚动背景列表
     bookVel = 0;
     bookDrag = { x: x, y: y, s: bookScroll, moved: false };
     return;
@@ -1676,14 +1677,24 @@ window.addEventListener('pointermove', function (e) {   // card book scroll: poi
 window.addEventListener('pointerup', function (e) {   // staged row changes land on release — a physical-switch feel with real press feedback
   if (settingsOpen && setPress >= 0 && (setPress >= 100 ? panelHit(e.clientX, e.clientY) < 0 : panelHit(e.clientX, e.clientY) === setPress)) settingsTap(e.clientX, e.clientY);   // staged history rows (100+i) hand any panel release to settingsTap — it re-finds the row under the finger, so sliding off cancels
   setPress = -9;
+  if (state === 'themes' && themeLvOpen) {             // 档位弹层不走 drag 机器（down 已短路不建 bookDrag）— 点击在这里直接结案：行命中选档，点外关闭，选完留在册里（用户裁定 2026-12-08）
+    var lvx = e.clientX, lvy = e.clientY;
+    var li3 = themeLvRowAt(lvx, lvy);
+    if (li3 >= 0 && li3 !== settings.difficulty) {
+      settings.difficulty = li3; GRADE = li3 + 1; settings.keycaps = li3 >= 2 ? 1 : 0;   // keycaps 联动与设置面板同一规则
+      saveSet(); uiSnd('move');
+    }
+    themeLvOpen = false;
+    return;
+  }
   if ((state === 'book' || state === 'themes') && bookDrag) {
     if (!bookDrag.moved) {
       var bx = e.clientX, by = e.clientY;
-      if (state === 'themes') {                        // theme page: back walks out, a row deals — 组行/对行点击直接开局
+      if (state === 'themes') {                        // theme page: back walks out, a row deals — 组行/对行点击直接开局（档位弹层在上面已拦截，走不到这）
         var tb = themeButtonAt(bx, by);
         if (tb === 'back') { state = 'start'; uiSnd('close'); }
         else if (tb && tb.indexOf('tab:') === 0) { themeTab = tb.slice(4); bookScroll = 0; uiSnd('move'); }
-        else if (tb === 'level') { themeSel = null; saveTheme(); startGame(); }
+        else if (tb === 'level') { themeLvOpen = true; uiSnd('open'); }   // 难度档行 → 弹档位选择器（原为直接开日常局）
         else if (tb && tb.indexOf('g:') === 0) { themeSel = tb.slice(2); saveTheme(); startGame(); }
         else if (tb && tb.indexOf('r:') === 0) { themeSel = 'root:' + tb.slice(2); saveTheme(); startGame(); }   // 词根局 — 同源词全族上桌，词根构件反复见面
         else if (tb && tb.indexOf('f:') === 0) { themeSel = 'fam:' + tb.slice(2); saveTheme(); startGame(); }   // 词族局 — 同根词同屏对照
@@ -3533,6 +3544,7 @@ var themeSel = null;                    // 当前主题 — 组名 / 'fam:<词�
 try { var ths = JSON.parse(localStorage.getItem('wb-theme') || 'null'); if (ths && typeof ths === 'string') themeSel = ths; } catch (e) {}
 function saveTheme() { try { if (themeSel) localStorage.setItem('wb-theme', JSON.stringify(themeSel)); else localStorage.removeItem('wb-theme'); } catch (e) {} }
 var themeTab = 'scene';                 // 主题页当前 tab — scene/type/fam/conf，会话内记忆不持久化
+var themeLvOpen = false;                // 档位选择弹层 — 难度档行点开，选完留在册里继续浏览（用户裁定 2026-12-08：行是入口不是开局键）
 var themeStartWord = null;              // 词卡册「从这词的组开始」锁定的首词 — startGame 把它提到第一顺位后清空
 var themeHover = null;                  // desktop hover row — the scroll offset itself is bookScroll (两页 never coexist，进页清零)
 var ZH_OF = null;                       // word→中文释义 缓存 — 对行小注每帧要查，线性扫 1595 词会拖累 drawThemes
@@ -3618,6 +3630,16 @@ function themeFocusScroll() {            // 选中行滚到 tab 栏下方首屏�
   return 0;
 }
 function themeBack() { return { x: 14, y: 24, w: 40, h: 40 }; }   // ← pill — book 同位
+function themeLvBox() {                  // 档位选择弹层几何 — 居中小面板，draw 与命中共用
+  var w = Math.min(360, W - 36), rh = 52, head = 56, h = head + LEVELS.length * rh + 14;
+  return { x: W / 2 - w / 2, y: H / 2 - h / 2, w: w, h: h, rh: rh, head: head };
+}
+function themeLvRowAt(x, y) {            // 弹层行下标 — 面板外/头区返回 -1
+  var lb = themeLvBox();
+  if (x < lb.x + 12 || x > lb.x + lb.w - 12 || y < lb.y + lb.head || y > lb.y + lb.h) return -1;
+  var i = Math.floor((y - lb.y - lb.head) / lb.rh);
+  return i >= 0 && i < LEVELS.length ? i : -1;
+}
 function themeTabs() {                  // tab 栏几何 — 一屏一类；无内容的 tab 整个不显示（L7 档内没有混淆对，空 tab 挂着不如藏掉，用户裁定 2026-12-08「一个都没有就都不显示」）
   var rowW = Math.min(W - 24, 600), x0 = W / 2 - rowW / 2;
   var names = [['scene', '场景'], ['type', '词类'], ['root', '词根'], ['fam', '词族'], ['conf', '混淆']].filter(function (n) { return themeRowsFor(n[0]).rows.length > 1; });   // rows[0] 恒为难度档行，>1 = 有真行；走 themeRowCache，零额外成本
@@ -3732,6 +3754,10 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.85)';
       cx.font = '600 16px ' + FONT;
       cx.fillText('难度档 · L' + (settings.difficulty + 1), x0 + 20, cy);
+      cx.textAlign = 'right';            // 右端 › — 这行是选择器入口不是开局键（用户裁定 2026-12-08）
+      cx.fillStyle = 'rgba(255,255,255,0.4)';
+      cx.font = '600 18px ' + FONT;
+      cx.fillText('›', x0 + rowW - 18, cy);
     } else if (r.g) {
       drawWordIcon(r.g.icon, x0 + 32, cy, 0.95, on ? '#4ecdc4' : 'rgba(255,255,255,0.75)');
       cx.textAlign = 'left';
@@ -3803,6 +3829,33 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
     cx.textAlign = 'center';
   }
   cx.restore();
+  if (themeLvOpen) {                     // 档位选择弹层 — 画在最上层，背景压暗
+    var lb = themeLvBox();
+    cx.fillStyle = 'rgba(8,10,22,0.72)'; cx.fillRect(0, 0, W, H);
+    cx.fillStyle = 'rgba(30,32,56,0.98)';
+    roundRect(lb.x, lb.y, lb.w, lb.h, 20); cx.fill();
+    cx.strokeStyle = 'rgba(255,255,255,0.18)'; cx.lineWidth = 2;
+    roundRect(lb.x, lb.y, lb.w, lb.h, 20); cx.stroke();
+    cx.fillStyle = '#fff'; cx.font = '600 20px ' + FONT;
+    cx.fillText('选难度档', W / 2, lb.y + lb.head / 2);
+    for (var li2 = 0; li2 < LEVELS.length; li2++) {
+      var ly = lb.y + lb.head + li2 * lb.rh, on = li2 === settings.difficulty;
+      cx.fillStyle = on ? 'rgba(78,205,196,0.22)' : 'rgba(255,255,255,0.06)';
+      roundRect(lb.x + 12, ly + 4, lb.w - 24, lb.rh - 8, 12); cx.fill();
+      cx.strokeStyle = on ? 'rgba(78,205,196,0.85)' : 'rgba(255,255,255,0.14)'; cx.lineWidth = 1.5;
+      roundRect(lb.x + 12, ly + 4, lb.w - 24, lb.rh - 8, 12); cx.stroke();
+      cx.textBaseline = 'middle';
+      cx.textAlign = 'left';
+      cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.85)';
+      cx.font = '600 15px ' + FONT;
+      cx.fillText('L' + (li2 + 1), lb.x + 34, ly + lb.rh / 2);
+      cx.textAlign = 'right';
+      cx.fillStyle = on ? 'rgba(255,255,255,0.92)' : 'rgba(255,255,255,0.45)';
+      cx.font = '600 12px ' + FONT;
+      cx.fillText('累计 ' + LEVELS[li2].name, lb.x + lb.w - 34, ly + lb.rh / 2);   // name = 词表实际累计词数（loadContent 算好）
+      cx.textAlign = 'center'; cx.textBaseline = 'alphabetic';
+    }
+  }
 }
 function pairConf(ws) {                  // conf 对里两词都在本局时，把第二个挪到第一个的邻位 — 同屏对照是主题模式的存在理由
   if (!THEMES || !THEMES.conf.length) return;
