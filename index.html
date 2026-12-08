@@ -3753,7 +3753,9 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       cx.textAlign = 'left';
       cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.85)';
       cx.font = '600 16px ' + FONT;
-      cx.fillText('难度档 · L' + (settings.difficulty + 1), x0 + 20, cy);
+      var tabN = 0;                      // 括号备注当前 tab 的行数 — 切 tab/切档即变（用户 2026-12-08）
+      for (var tn = 0; tn < R.rows.length; tn++) if (R.rows[tn].g || R.rows[tn].rt || R.rows[tn].pair) tabN++;
+      cx.fillText('难度档 · L' + (settings.difficulty + 1) + '（' + tabN + '个）', x0 + 20, cy);
       cx.textAlign = 'right';            // 右端 › — 这行是选择器入口不是开局键（用户裁定 2026-12-08）
       cx.fillStyle = 'rgba(255,255,255,0.4)';
       cx.font = '600 18px ' + FONT;
