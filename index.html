@@ -1494,10 +1494,10 @@ var vkPress = null;                     // {ch, t0} — the tapped cap sinks and
 var VK_ROWS = ['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM'];   // three letter rows; the space bar lives below on its own row — a real keyboard's space is a wide centre bar at the board's foot, not a sliver squeezed to row 3's end (user call, 2026-12-07)
 function vkKeys() {                     // geometry, recomputed per call — W/H are live
   var gap = 7, kh = Math.max(38, Math.min(48, H * 0.055)), kbTop = H - 4 * kh - 3 * gap - 16;
+  var wk = Math.min(58, (W - 24 - 9 * gap) / 10);   // 统一键宽，以最长的 Q 行（10 键）为准 — 键帽恒定，短行居中收窄；按行均分行宽会让 Z 行（7 键）键帽膨胀成 Q 行的 1.5 倍，越往下越大（用户实锤 2026-12-08 手机竖屏）
   var out = [], row3W = 0;
   for (var r = 0; r < 3; r++) {
     var row = VK_ROWS[r], n = row.length;
-    var wk = Math.min(58, (W - 24 - (n - 1) * gap) / n);
     var rowW = n * wk + (n - 1) * gap;
     if (r === 2) row3W = rowW;         // remember the bottom letter row's width — the space bar is sized to it
     var x0 = (W - rowW) / 2, y0 = kbTop + r * (kh + gap);
@@ -1510,8 +1510,11 @@ function vkHit(x, y) {                  // null when the keyboard isn't up or th
   if (!typing || paused || settingsOpen) return null;
   var ks = vkKeys();
   if (y < ks[0].y - 8 || y > ks[ks.length - 1].y + ks[ks.length - 1].h) return null;   // guard band above/below the board
+  var prev = ks[ks.length - 2];          // M 键 — Z 行的底边
+  var space = ks[ks.length - 1];
+  if (y >= space.y - (space.y - prev.y - prev.h) / 2) return ' ';   // 行隔离：Z 行下 gap 中线以下全归空格 — 空格条又宽又低，最近键中心会把空格条上半的 tap 判给 m/n（用户实锤 2026-12-08 手机点空格出 m）
   var best = null, bd = Infinity;
-  for (var i = 0; i < ks.length; i++) {
+  for (var i = 0; i < ks.length - 1; i++) {   // 字母行内最近中心（空格已被行隔离接管）
     var k = ks[i];
     var ax = x - (k.x + k.w / 2), ay = y - (k.y + k.h / 2);
     var d = ax * ax + ay * ay;
@@ -1591,16 +1594,18 @@ function tap(x, y) {
       histOpen = -1; uiSnd('close'); return;
     }
     var hit = panelHit(x, y);
-    if (hit === 'tab' || hit < 0) {
-      if (settingsTab === 4 && histOpen < 0 && hit === -2) {   // history rows stage too — down lights the row, release opens it (user call, 2026-12-07); 100+i keeps clear of the tabRows index domain
-        for (var hp = 0; hp < histRows.length; hp++) {
-          var hbx = histRows[hp];
-          if (x > hbx.x && x < hbx.x + hbx.w && y > hbx.y && y < hbx.y + hbx.h) { setPress = 100 + hp; return; }
-        }
+    if (hit === 'tab' || hit === -1) {
+      settingsTap(x, y); return;         // tab 轨切换、面板外出界关 — 按下即结算（行间空隙 -2 从立即 tap 改挂拖动，固定面板滚动 2026-12-08）
+    }
+    if (settingsTab === 4 && histOpen < 0 && hit === -2) {   // history rows stage too — down lights the row, release opens it (user call, 2026-12-07); 100+i keeps clear of the tabRows index domain
+      for (var hp = 0; hp < histRows.length; hp++) {
+        var hbx = histRows[hp];
+        if (x > hbx.x && x < hbx.x + hbx.w && y > hbx.y && y < hbx.y + hbx.h) { setPress = 100 + hp; return; }
       }
-      settingsTap(x, y); return;         // outside the card still closes on touch-down
+      return;
     }
     setPress = hit;
+    if (settingsTab !== 3 && settingsTab !== 4) setDrag = { y: y, s: setScroll, sm: setScrollMax(), moved: false };   // 行 tab 内容区（行上或行间空隙）挂拖动 — 挪过 6px 是滚，不挪抬指是 tap；成绩/历史自绘 tab 不滚不挂
     return;
   }
   if (state === 'book') {                // the book owns its taps even mid-pause (bookFrom='play'): every click resuming the run behind the page would be chaos
@@ -1677,9 +1682,15 @@ function tap(x, y) {
   judge(lane);
 }
 cv.addEventListener('pointerdown', function (e) { if (!e.isTrusted) { console.trace('[回顶侦探] 不可信 pointerdown 忽略 (y=' + e.clientY + ')'); return; } e.preventDefault(); ensureAudio(); ttsUnlock(false); tap(e.clientX, e.clientY); });   // ensureAudio here too: iPadOS refuses the visibilitychange resume (no gesture behind it) and only a real touch reopens the audio gate (user call 2026-12-06)   // isTrusted：扩展/脚本注入的假按下（inpage.js 嫌疑）不建 bookDrag
-window.addEventListener('pointercancel', function () { bookDrag = null; bookVel = 0; });   // 浏览器接管手势（老 touch-action 或系统级拦截）时 pointerup 永远不来 — 残留 bookDrag 会冻住惯性并让下次 move 飞跳
+window.addEventListener('pointercancel', function () { bookDrag = null; bookVel = 0; setDrag = null; });   // 浏览器接管手势（老 touch-action 或系统级拦截）时 pointerup 永远不来 — 残留拖动状态会误结算下一次 tap
 window.addEventListener('pointermove', function (e) {   // card book scroll: pointer drags the page; 6px of travel flips a tap into a scroll
   if (!e.isTrusted) { console.trace('[回顶侦探] 不可信 pointermove 忽略 (y=' + e.clientY + ', drag=' + !!bookDrag + ')'); return; }   // 扩展/脚本注入的假移动不碰滚动位（Arc 跳顶嫌疑路径 2026-12-08）
+  if (setDrag) {                         // 设置列表拖滚 — 6px 翻 tap 为滚（bookDrag 同一门径）；面板开着时 state 不是 book/themes，必须在其 state 短路前面截住
+    var dy2 = e.clientY - setDrag.y;
+    if (Math.abs(dy2) > 6) { setDrag.moved = true; setPress = -9; }   // 变成滚动：按住的行熄掉，抬指不再结算成 tap
+    if (setDrag.moved) setScroll = Math.max(0, Math.min(setDrag.sm, setDrag.s - dy2));
+    return;
+  }
   if (state !== 'book' && state !== 'themes') {          // leaving the book clears the hover light and the pointer cursor
     if (bookHover || themeHover || prevHover) { bookHover = null; themeHover = null; prevHover = null; cv.style.cursor = 'default'; }
     return;
@@ -1724,7 +1735,11 @@ window.addEventListener('pointermove', function (e) {   // card book scroll: poi
   }
 });
 window.addEventListener('pointerup', function (e) {   // staged row changes land on release — a physical-switch feel with real press feedback
-  if (!e.isTrusted) { if (bookDrag) { bookDrag = null; bookVel = 0; } console.trace('[回顶侦探] 不可信 pointerup 忽略 (y=' + e.clientY + ')'); return; }   // 假抬起不当 tap 结案；真实按下+假抬起的组合清拖动防残留
+  if (!e.isTrusted) { if (bookDrag) { bookDrag = null; bookVel = 0; } if (setDrag) setDrag = null; console.trace('[回顶侦探] 不可信 pointerup 忽略 (y=' + e.clientY + ')'); return; }   // 假抬起不当 tap 结案；真实按下+假抬起的组合清拖动防残留
+  if (setDrag) {                       // 拖滚结案：挪过的是滚不是 tap；没挪的放行给下面的 staged release
+    var sdMoved = setDrag.moved; setDrag = null;
+    if (sdMoved) { setPress = -9; return; }
+  }
   if (settingsOpen && setPress >= 0 && (setPress >= 100 ? panelHit(e.clientX, e.clientY) < 0 : panelHit(e.clientX, e.clientY) === setPress)) settingsTap(e.clientX, e.clientY);   // staged history rows (100+i) hand any panel release to settingsTap — it re-finds the row under the finger, so sliding off cancels
   setPress = -9;
   if (state === 'themes' && themeLvOpen) {             // 档位弹层不走 drag 机器（down 已短路不建 bookDrag）— 点击在这里直接结案：行命中选档，点外关闭，选完留在册里（用户裁定 2026-12-08）
@@ -1801,6 +1816,13 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
   }
 });
 window.addEventListener('wheel', function (e) {        // card book scrolls with the wheel — trackpad kids get the same page
+  if (settingsOpen) {                  // 设置行列表滚轮 — 固定面板装不下的 tab 滚（replay 全屏不滚）
+    if (!(settingsTab === 4 && histOpen >= 0)) {
+      var sm = setScrollMax();
+      if (sm > 0) { setScroll = Math.max(0, Math.min(sm, setScroll + e.deltaY)); e.preventDefault(); }
+    }
+    return;
+  }
   if (state === 'themes') { themeWheel(e); return; }
   if (state !== 'book') return;
   _bsSkip = true; window.bookScroll = Math.max(0, Math.min(bookScrollMax(), window.bookScroll + e.deltaY)); _bsSkip = false;   // wheel 豁免守门 — 连续动量事件本就大幅
@@ -2391,10 +2413,14 @@ function draw() {
     }
     if (sentFly) {                           // gliding home: the flying copy owns the whole title line — neither en nor zh nor the word's zh may echo it
   } else if (phase !== 'word') {    // same rule for the zh line under it — one sentence on screen, never two
-      cx.font = '20px ' + FONT;
       if (czUnits.length) {              // zh drawn per word, each wearing its English word's lane colour live
-        var cg = 2, cw0 = [], ctot = -cg;   // near-seamless: the old 8px gaps read as stray spaces in a continuous sentence (user call, 2026-12-07) — segments stay colour-linked, just not gapped
-        for (var cu = 0; cu < czUnits.length; cu++) { var w0z = cx.measureText(czUnits[cu].txt).width; cw0.push(w0z); ctot += w0z + cg; }
+        var czFs = 20, cg = 2, cw0 = [], ctot = -cg;   // near-seamless: the old 8px gaps read as stray spaces in a continuous sentence (user call, 2026-12-07) — segments stay colour-linked, just not gapped
+        do {                             // 逐词 zh 行自适应缩号，下限 12 与 drawZhWrapped 同底线 — 长句窄屏一行装不下时硬溢出两端被裁（用户实锤 2026-12-08 手机）
+          cx.font = czFs + 'px ' + FONT;
+          cw0 = []; ctot = -cg;
+          for (var cu = 0; cu < czUnits.length; cu++) { var w0z = cx.measureText(czUnits[cu].txt).width; cw0.push(w0z); ctot += w0z + cg; }
+          if (ctot <= W - 32) break;
+        } while (--czFs > 12);
         var cz0 = W / 2 - ctot / 2;
         for (cu = 0; cu < czUnits.length; cu++) {
           var z = czUnits[cu];
@@ -3002,18 +3028,23 @@ SETTING_ROWS.forEach(function (r) {    // self-heal stale saved values: an out-o
     saveSet();
   }
 });
-var PANEL = { w: 480, rowH: 70, headH: 84, tabH: 72, pad: 38 };  // panel geometry, shared by draw + hit tests (short screens still squeeze via panelMetrics); tabH 62→72 — the zh/en two-liner gets breathing room (user call, 2026-12-08)
-function panelMetrics() {              // short screens squeeze the panel: never taller than 70% of the viewport — no page scroll on iPad/phone
-  var rows = tabRows().length || 1, budget = H * 0.7;   // 面板按当前 tab 行数自适应（用户实锤 2026-12-08：按最高 tab 定高，玩法 tab 底部空一大块）
+var PANEL = { w: 480, rowH: 70, headH: 84, tabH: 72, pad: 38 };  // panel geometry, shared by draw + hit tests; tabH 62→72 — the zh/en two-liner gets breathing room (user call, 2026-12-08)
+var setScroll = 0, setDrag = null;     // 行列表滚动位 + 按下拖动（固定面板口径 2026-12-08：装不下的 tab 滚，写方负责钳 [0, scrollMax]）
+function setScrollMax() { return panelMetrics().scrollMax || 0; }
+function setRowCy(b, m, i) {           // 行 i 的中心 y — draw / panelHit / settingsTap 三处同源（滚动位一起算，命中永远不会跟绘制错位）
+  return b.y + m.headH + m.tabH + i * m.rowH + m.rowH / 2 - setScroll;
+}
+function panelMetrics() {              // 面板总高 + chrome 恒定（用户实锤 2026-12-08 二改：旧口径「按当前 tab 行数自适应」只在行多的 tab 压 chrome，tab 条跟着行数忽高忽低）— 装不下滚（scrollMax）；装得下保持设计行高顶起排、底部留白，不硬摊（三改同日：1.45× 摊开让 3 行开关 tab 行距大到丑）
   var m = { headH: PANEL.headH, tabH: PANEL.tabH, rowH: PANEL.rowH, pad: PANEL.pad, en: true };
-  if (m.headH + m.tabH + rows * m.rowH + m.pad <= budget) return m;
-  m.headH = 62; m.tabH = 50; m.pad = 14;             // squeeze the chrome before squeezing the rows
-  m.rowH = Math.max(34, Math.floor((budget - m.headH - m.tabH - m.pad) / rows));
-  if (m.rowH < 48) m.en = false;                     // drop the EN subtitles before text overlaps
+  var chrome = m.headH + m.tabH + m.pad;
+  m.contentH = Math.min(H - 20 - chrome, Math.max(110, Math.floor(H * 0.7) - chrome));   // 固定内容区：视口 70% 减 chrome；矮窗（横屏）钳进视口，下限 110 保底
+  var rows = tabRows().length;       // 成绩/历史自绘 tab 这里是 0 — 直接画进固定 contentH，不再补等效行数（旧塌缩防御随旧口径退役）
+  m.rows = rows;
+  if (rows * m.rowH > m.contentH) m.scrollMax = rows * m.rowH - m.contentH;   // 装不下：设计行高滚动 — 字号行距不动，裁切交给 clip
   return m;
 }
 function panelBox() {
-  var m = panelMetrics(), h = m.headH + m.tabH + tabRows().length * m.rowH + m.pad;
+  var m = panelMetrics(), h = m.headH + m.tabH + m.contentH + m.pad;   // 总高恒定，只随视口走 — 切 tab 面板与 tab 条都不再跳
   var w = Math.min(PANEL.w, W - 12);   // phones: fill the viewport minus a sliver of backdrop each side — 480 fixed blew past 390pt screens (user call, 2026-12-06)
   return { x: W / 2 - w / 2, y: H / 2 - h / 2, w: w, h: h, m: m };
 }
@@ -3025,6 +3056,7 @@ function openSettings() {              // opening mid-play pauses the run; closi
   }
   settingsOpen = true;
   histOpen = -1;                       // a fresh panel never lands inside a stale replay
+  setScroll = 0;                       // 新面板从列表头读起
   uiSnd('open');
 }
 function closeSettings() {
@@ -3115,8 +3147,11 @@ function drawSettingsPanel() {
     if (m.en) { cx.fillStyle = on ? 'rgba(78,205,196,0.55)' : 'rgba(255,255,255,0.22)'; cx.font = '10px ' + FONT; cx.fillText(TABS[ti].en, tx + segW / 2, ty + m.tabH / 2 + 10); }
   }
   var rows = tabRows();
-  for (var i = 0; i < rows.length; i++) {
-    var r = rows[i], ry = b.y + m.headH + m.tabH + i * m.rowH + m.rowH / 2;
+  if (rows.length) {                     // 行列表裁进固定内容区 — 溢出滚动（scrollMax），不再压缩行高硬塞
+    cx.save();
+    cx.beginPath(); cx.rect(b.x + 2, b.y + m.headH + m.tabH, b.w - 4, m.contentH); cx.clip();
+    for (var i = 0; i < rows.length; i++) {
+    var r = rows[i], ry = setRowCy(b, m, i);
     var dim = r.needs && !settings[r.needs];           // chunk-first dims out when sentence echo is off
     if (i === setPress) { cx.fillStyle = 'rgba(255,255,255,0.09)'; roundRect(b.x + 14, ry - m.rowH / 2 + 5, b.w - 28, m.rowH - 10, 12); cx.fill(); }   // the finger's row lights up until release
     drawWordIcon(r.key, b.x + 42, ry + 2, 1.1, dim ? 'rgba(255,255,255,0.15)' : '#4ecdc4', 1.8);   // row icon leads the label
@@ -3152,6 +3187,14 @@ function drawSettingsPanel() {
       }
     } else if (r.tone) drawToneRow(b.x + b.w - 30, ry, r);
     else drawToggle(b.x + b.w - 30, ry, settings[r.key], dim);
+    }
+    cx.restore();
+    if (m.scrollMax > 0) {               // 可滚提示：细拇指条，行程随滚动位走 — 内容被裁时给出「还有更多」的信号
+      var thH = Math.max(30, Math.round(m.contentH * m.contentH / (m.contentH + m.scrollMax)));
+      var thY = b.y + m.headH + m.tabH + (m.contentH - thH) * (setScroll / m.scrollMax);
+      cx.fillStyle = 'rgba(255,255,255,0.16)';
+      roundRect(b.x + b.w - 9, thY, 4, thH, 2); cx.fill();
+    }
   }
   if (settingsTab === 3) drawScoreTab(b, m);   // badge wall + lifetime counters + how scoring works — read-only, no rows
   if (settingsTab === 4) drawHistTab(b, m);    // the run log: list, tap a row to replay its result card
@@ -3294,8 +3337,7 @@ function panelHit(x, y) {              // where in the panel a point lands: 'tab
   if (y > b.y + b.m.headH && y < b.y + b.m.headH + b.m.tabH) return 'tab';
   var rows = tabRows();
   for (var i = 0; i < rows.length; i++) {
-    var ry = b.y + b.m.headH + b.m.tabH + i * b.m.rowH + b.m.rowH / 2;
-    if (Math.abs(y - ry) <= b.m.rowH / 2 - 6) return i;
+    if (Math.abs(y - setRowCy(b, b.m, i)) <= b.m.rowH / 2 - 6) return i;
   }
   return -2;
 }
@@ -3306,6 +3348,7 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
     var segW = (b.w - 28) / TABS.length;
     settingsTab = Math.max(0, Math.min(TABS.length - 1, Math.floor((x - (b.x + 14)) / segW)));
     histOpen = -1;                       // leaving the history tab always lands back on the list
+    setScroll = 0;                       // 每个 tab 从头读起 — 滚动位不跨 tab 带走
     return;
   }
   if (settingsTab === 4) {               // history tab: a row opens its replay card, the card closes on any tap
@@ -3318,7 +3361,7 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
   }
   var rows = tabRows();
   for (var i = 0; i < rows.length; i++) {
-    var r = rows[i], ry = b.y + b.m.headH + b.m.tabH + i * b.m.rowH + b.m.rowH / 2;
+    var r = rows[i], ry = setRowCy(b, b.m, i);
     if (Math.abs(y - ry) > b.m.rowH / 2 - 6) continue;
     if (r.nav) { bookFrom = settingsFromPlay ? 'play' : 'start'; settingsOpen = false; settingsFromPlay = false; uiSnd('close'); if (r.key === 'pet') { state = 'pet'; } else if (r.key === 'themes') { state = 'themes'; window.bookScroll = 0; floats = []; } else { state = 'book'; window.bookScroll = 0; floats = []; } return; }   // in-app page: panel hands off to the card book / theme book / the otter — NEVER closeSettings() here, its fromPlay path un-pauses and the run keeps playing blind behind the page; pet's exit reads bookFrom too, so a pause-time visit walks back into the paused run; the book's floats=[] is the same frozen-float guard as its start-page entry
     if (r.link) { window.open(r.link, '_blank'); return; }   // about rows jump out — a tap is a user gesture, so no popup block
