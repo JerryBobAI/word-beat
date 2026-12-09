@@ -603,20 +603,21 @@ var BGMS = [                             // ambient bed under everything — 0 i
   { name: '关闭', en: 'OFF' },
   { name: '轻柔', en: 'SOFT' }
 ];
+var TICK_VOL = 0.5;                      // global tick trim, −6dB — user call: the metronome outran both the bed and the voice (2026-12-09); per-voice strong/weak ratios intact
 function tickSound(t, strong) {          // strong = the downbeat of each 4-beat bar — the accent is what makes a metronome read as music, not noise
   if (!actx || !settings.tick) return;   // OFF is a real pick: silence, not the fallback voice (the settings preview answers a 0-pick with the deny sound instead)
   var o = actx.createOscillator(), g = actx.createGain();
   if (settings.tick === 2) {             // METAL: a square click at ~2kHz — the mechanical pendulum wand's tick, all attack no body
     o.type = 'square';
     o.frequency.setValueAtTime(strong ? 2300 : 1800, t);
-    g.gain.setValueAtTime(strong ? 0.18 : 0.11, t);
+    g.gain.setValueAtTime((strong ? 0.18 : 0.11) * TICK_VOL, t);
     g.gain.exponentialRampToValueAtTime(0.001, t + 0.03);
     o.connect(g); g.connect(actx.destination);
     o.start(t); o.stop(t + 0.04);
   } else if (settings.tick === 3) {      // BEEP: pure sine, the accent an octave up — electronic metronome
     o.type = 'sine';
     o.frequency.setValueAtTime(strong ? 1318 : 880, t);
-    g.gain.setValueAtTime(strong ? 0.26 : 0.15, t);
+    g.gain.setValueAtTime((strong ? 0.26 : 0.15) * TICK_VOL, t);
     g.gain.exponentialRampToValueAtTime(0.001, t + 0.07);
     o.connect(g); g.connect(actx.destination);
     o.start(t); o.stop(t + 0.08);
@@ -624,7 +625,7 @@ function tickSound(t, strong) {          // strong = the downbeat of each 4-beat
     o.type = 'triangle';
     o.frequency.setValueAtTime(strong ? 220 : 170, t);
     o.frequency.exponentialRampToValueAtTime(60, t + 0.10);
-    g.gain.setValueAtTime(strong ? 0.5 : 0.3, t);
+    g.gain.setValueAtTime((strong ? 0.5 : 0.3) * TICK_VOL, t);
     g.gain.exponentialRampToValueAtTime(0.001, t + 0.12);
     o.connect(g); g.connect(actx.destination);
     o.start(t); o.stop(t + 0.13);
@@ -632,7 +633,7 @@ function tickSound(t, strong) {          // strong = the downbeat of each 4-beat
     o.type = 'sine';
     o.frequency.setValueAtTime(strong ? 880 : 440, t);
     o.frequency.exponentialRampToValueAtTime(strong ? 220 : 330, t + 0.06);
-    g.gain.setValueAtTime(strong ? 0.5 : 0.22, t);
+    g.gain.setValueAtTime((strong ? 0.5 : 0.22) * TICK_VOL, t);
     g.gain.exponentialRampToValueAtTime(0.001, t + 0.09);
     o.connect(g); g.connect(actx.destination);
     o.start(t); o.stop(t + 0.1);
