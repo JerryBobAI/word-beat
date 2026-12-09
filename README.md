@@ -26,6 +26,7 @@ npx serve .        # 或 python3 -m http.server
 index.html    全部游戏逻辑（单文件）
 words.json    词库 + 音节切分 + 谱面数据
 voice/        词与音节朗读音频（13,928 个片段，切片自 1,596 个音频文件，约 200 MB）
+bgm.mp3       背景音乐 loop（23s，-30 LUFS 轻柔垫底，TTS 朗读时自动 duck 到 40%）
 icons.json    PWA 图标清单
 tools/        词表与谱面生成工具
 ```

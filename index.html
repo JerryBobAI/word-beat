@@ -122,12 +122,14 @@ function togglePause() {
   if (!paused) {
     paused = true; pausedAt = rawNow() - pauseTotal; pauseStart = rawNow();
     uiSnd('pause');
+    bgmDuck(true);                                       // paused = the bed fades to zero too (bgmDuck reads the paused flag) — a frozen run shouldn't hum
     if ('speechSynthesis' in window) speechSynthesis.cancel();
     vHush();                                             // kill the live clip + queued BufferSources immediately — silence must be instant (user report 2026-12-07)
     if (replayView && replayView.forceDone) replayView.forceDone();   // pausing voids playback — its voice must never leak under later words
   } else {
     pauseTotal += rawNow() - pauseStart; paused = false;
     uiSnd('resume');
+    bgmDuck(false);                                      // climb back to rest volume — the run and the bed return together
     if (actx) nextTick = actx.currentTime + 0.05;
     if (replayView) {                      // the replay was cut by this pause — say it again from zero
       replayView.hi = 0; replayView.t0 = now(); replayView.seen = false;
@@ -234,6 +236,7 @@ function liveVoice() {                    // re-resolve by name EVERY speak — 
 function say(text, rate, onWord, onEnd) {
   if (TTSDBG) ttsDbg.sayN++;           // count every call, even the ones the paused gate drops — the debug strip must see the attempt
   if (SHOT || paused) { if (onEnd) after(300, onEnd); return; }
+  bgmHold(true);                       // the bed ducks for this voice; every exit path below must release its hold
   if (text.length === 1 && LETTER_NAMES[text.toLowerCase()]) text = LETTER_NAMES[text.toLowerCase()];   // a bare letter reads "capital X" — spell its name instead
   var clip = VOICE.idx && VOICE.idx[text];             // pre-generated clip for this exact text?
   if (clip && VOICE.bufs[clip.f]) {                    // WebAudio path — bypasses the dead iOS speechSynthesis entirely
@@ -241,14 +244,14 @@ function say(text, rate, onWord, onEnd) {
     fakeBoundary(text, clip.d / pb, onWord);
     vPush(function (next) {
       var buf = VOICE.bufs[clip.f];                    // may have been LRU-evicted while queued — re-check, fall through to onEnd
-      if (!buf || !actx) { if (onEnd) onEnd(); next(); return; }
+      if (!buf || !actx) { bgmHold(false); if (onEnd) onEnd(); next(); return; }
       ensureAudio();
-      if (!actx) { if (onEnd) onEnd(); next(); return; }
+      if (!actx) { bgmHold(false); if (onEnd) onEnd(); next(); return; }
       var src = actx.createBufferSource();
       src.buffer = buf; src.playbackRate.value = pb;
       src.connect(actx.destination);
       var fired = false;
-      var fire = function () { if (fired) return; fired = true; if (onEnd) onEnd(); next(); };
+      var fire = function () { if (fired) return; fired = true; bgmHold(false); if (onEnd) onEnd(); next(); };
       src.onended = fire;
       setTimeout(fire, clip.d / pb * 1000 + 400);      // iOS sometimes never fires onended — timer backstop, same pattern as the speech path
       src.start(0, clip.at, clip.d);
@@ -257,7 +260,7 @@ function say(text, rate, onWord, onEnd) {
     });
     return;
   }
-  if (!('speechSynthesis' in window)) { if (onEnd) after(300, onEnd); return; }
+  if (!('speechSynthesis' in window)) { bgmHold(false); if (onEnd) after(300, onEnd); return; }
   var u = new SpeechSynthesisUtterance(text);
   var lv = liveVoice();
   if (lv) u.voice = lv;
@@ -265,12 +268,10 @@ function say(text, rate, onWord, onEnd) {
   if (onWord) u.onboundary = function (e) { onWord(e.charIndex); };
   u.onstart = function () { u.__started = true; ttsEver = true; if (TTSDBG) ttsDbg.startN++; };
   if (TTSDBG) u.onerror = function (e) { ttsDbg.errN++; ttsDbg.lastErr = (e && e.error) || 'unknown'; };
-  if (onEnd) {                           // Chrome sometimes never fires onend — timer backstop
-    var fired = false;
-    var fire = function () { if (!fired) { fired = true; onEnd(); } };
-    u.onend = fire; u.onerror = fire;
-    after(600 + text.length * 95, fire);
-  }
+  var fired = false;                     // fires exactly once, with or without an onEnd — the bed's duck needs a release even when the caller doesn't care
+  var fire = function () { if (fired) return; fired = true; bgmHold(false); if (onEnd) onEnd(); };
+  u.onend = fire; u.onerror = fire;
+  after(600 + text.length * 95, fire);   // Chrome sometimes never fires onend — timer backstop
   utterPin.push(u); if (utterPin.length > 8) utterPin.shift();
   if (!ttsEver && !speechSynthesis.speaking && !speechSynthesis.pending) { try { speechSynthesis.cancel(); } catch (e) {} }   // zombie queue: on iOS one early failed utterance wedges the engine forever — clear it until the first successful start proves it alive
   speechSynthesis.speak(u);
@@ -512,6 +513,7 @@ function reopenAudio() {                   // swap in a factory-fresh context �
   nextTick = actx.currentTime + 0.1;
   if (old) { try { old.close(); } catch (e) {} }
   if (recProc) { try { abortRec(); } catch (e) {} }      // mic nodes belonged to the dead context; startRec re-arms on the next echo
+  bgmStop(); bgmStart();                   // the bed's src/gain belonged to the closed ctx — restart on the fresh one (buffer cached, restart is cheap)
 }
 function ensureAudio() {
   if (SHOT || PAUSETEST) return;
@@ -524,14 +526,68 @@ function ensureAudio() {
     var ub = actx.createBuffer(1, 1, actx.sampleRate); // one silent frame played in-gesture: iOS's audio gate opens on real playback, not on creation (user call, 2026-12-06)
     var us = actx.createBufferSource();
     us.buffer = ub; us.connect(actx.destination); us.start(0);
+    bgmStart();                                        // first ctx ever: the bed joins the gate-opening gesture, same stack, iOS-legal
   } catch (e) { actx = null; }
 }
+// ---------------------------------------------------------------- 背景音乐（ambient bed）
+// 一切走 actx：与 tick/hit 同生共死——iOS 'running but silent' 时整个渲染管线哑掉，BGM 混在里头跟着哑是特性，
+// 不然「游戏没声了垫乐还在响」才诡异。reopenAudio 换新 ctx 后重启 loop（buffer 已缓存，重启廉价）。
+// 音量控制不能指望 audio 元素的 volume（iOS 只读）——专属 GainNode 才是正路；轻柔主要烙在素材本身（-30 LUFS）。
+var BGM = { buf: null, gain: null, src: null, failed: false };
+var BGM_VOL = 0.85;                      // bed at rest; ducking multiplies from here — the file already sits at -30 LUFS, this is just trim
+function fetchBGM() {                    // page-load prefetch: decode needs no gesture, the first gesture only starts it
+  fetch('bgm.mp3').then(function (r) { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(vdecode).then(function (buf) { BGM.buf = buf; bgmStart(); })
+    .catch(function () { BGM.failed = true; });   // missing/corrupt file: the game runs silent under it, nothing else changes
+}
+function bgmStart() {                    // start/refresh the loop on the live ctx — idempotent, safe to call from every gesture
+  if (!actx || !BGM.buf || !settings.bgm || BGM.src || BGM.failed) return;
+  try {
+    var g = actx.createGain();
+    g.gain.value = paused ? 0 : BGM_VOL; // born paused (autoResume's reopen path) starts silent, the resume ramp lifts it
+    g.connect(actx.destination);
+    var s = actx.createBufferSource();
+    s.buffer = BGM.buf; s.loop = true;
+    s.connect(g); s.start(0);
+    BGM.gain = g; BGM.src = s;
+  } catch (e) { BGM.gain = null; BGM.src = null; }
+}
+function bgmStop() {                     // the OFF pick (and reopenAudio's ctx swap) — instant, no fade: settings answers with silence
+  if (BGM.src) { try { BGM.src.stop(); } catch (e) {} try { BGM.src.disconnect(); } catch (e) {} }
+  if (BGM.gain) { try { BGM.gain.disconnect(); } catch (e) {} }
+  BGM.src = null; BGM.gain = null;
+}
+function bgmDuck(on) {                   // fade toward whatever the current state owes: TTS yields to half, pause yields to zero, resume climbs back
+  if (!BGM.gain || !actx) return;
+  var t = actx.currentTime, v = paused ? 0 : BGM_VOL * (on ? 0.4 : 1);
+  try {
+    BGM.gain.gain.cancelScheduledValues(t);
+    BGM.gain.gain.setValueAtTime(BGM.gain.gain.value, t);
+    BGM.gain.gain.linearRampToValueAtTime(v, t + (on ? 0.25 : 0.6));
+  } catch (e) {}
+}
+var bgmHoldN = 0, bgmHoldAt = 0, bgmRelTimer = 0;
+function bgmHold(on) {                   // say() pairing: every voice start takes a hold, its end releases one — chained sentences keep the duck down till the last word lands
+  if (on) {
+    bgmHoldN++; bgmHoldAt = Date.now();
+    if (bgmRelTimer) { clearTimeout(bgmRelTimer); bgmRelTimer = 0; }
+    bgmDuck(true);
+    return;
+  }
+  bgmHoldN = Math.max(0, bgmHoldN - 1);
+  if (bgmHoldN && Date.now() - bgmHoldAt > 8000) bgmHoldN = 0;   // leaked hold: a cancelled engine never fires its end — time out and un-duck anyway
+  if (!bgmHoldN && !bgmRelTimer) bgmRelTimer = setTimeout(function () { bgmRelTimer = 0; if (!bgmHoldN) bgmDuck(false); }, 400);
+}
+if (!SHOT) fetchBGM();
 var TICKS = [                            // backing-beat voices, metronome-style — 0 is a real stop (the beat silences), 1 is the original wood
   { name: '关闭', en: 'OFF' },
   { name: '木块', en: 'WOOD' },
   { name: '机械', en: 'METAL' },
   { name: '电子', en: 'BEEP' },
   { name: '鼓点', en: 'DRUM' }
+];
+var BGMS = [                             // ambient bed under everything — 0 is a real stop; the softness is baked into the file (-30 LUFS), not a volume knob
+  { name: '关闭', en: 'OFF' },
+  { name: '轻柔', en: 'SOFT' }
 ];
 function tickSound(t, strong) {          // strong = the downbeat of each 4-beat bar — the accent is what makes a metronome read as music, not noise
   if (!actx || !settings.tick) return;   // OFF is a real pick: silence, not the fallback voice (the settings preview answers a 0-pick with the deny sound instead)
@@ -607,7 +663,7 @@ var shake = 0, bgShake = 0, pulse = 0, punch = 0, overlayA = 0;   // bgShake: bo
 var hitFlashLane = -1, hitFlashAt = -9;
 
 var phase = 'word';                     // 'word' | 'sentence'
-var settings = { difficulty: 0, runLen: 1, echoWord: false, echoSent: false, chunkFirst: true, tick: 1, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0 };   // difficulty 0 = starter 500; runLen 1 = 10 words a run — the default held at 10 while the ladder grew a 5-word MINI bottom (user call, 2026-12-07); bombs are opt-in; keycaps 0 = D F J K for keyboard beginners
+var settings = { difficulty: 0, runLen: 1, echoWord: false, echoSent: false, chunkFirst: true, tick: 1, thump: 0, typeSnd: 0, bombs: false, tone: 0, typeDrill: true, keycaps: 0, bgm: 1 };   // difficulty 0 = starter 500; runLen 1 = 10 words a run — the default held at 10 while the ladder grew a 5-word MINI bottom (user call, 2026-12-07); bombs are opt-in; keycaps 0 = D F J K for keyboard beginners; bgm 1 = the soft bed loops under everything (2026-12-09)
 var IS_TOUCH = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);   // coarse pointer ONLY — 'ontouchstart' in window is always true on desktop Chrome and mis-fired every touch downgrade on Macs (fonts, copy, pads all shrank)
 if (/[?&]touch/.test(location.search)) IS_TOUCH = true;   // staging: audit the touch-only path on a desktop
 function saveSet() { try { localStorage.setItem('wb-settings', JSON.stringify(settings)); } catch (e) {} }
@@ -3012,6 +3068,7 @@ var SETTING_ROWS = [
   { key: 'chunkFirst', label: '句子先分块', en: 'CHUNK FIRST', needs: 'echoSent', tab: 2 },
   { key: 'bombs',      label: '炸弹关卡',   en: 'BOMBS', tab: 0 },
   { key: 'tick',       label: '节拍底音',   en: 'METRONOME', tone: true, voices: TICKS, tab: 1 },
+  { key: 'bgm',        label: '背景音乐',   en: 'BGM', tone: true, voices: BGMS, tab: 1 },
   { key: 'book',   label: '词卡册',             en: 'CARD BOOK', tab: 5, nav: true },
   { key: 'themes', label: '主题册',             en: 'THEME BOOK', tab: 5, nav: true },
   { key: 'pet',    label: '獭獭 · 喂扇贝',      en: 'OTTER',     tab: 5, nav: true },
@@ -3382,6 +3439,7 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
           for (var pi = 0; pi < 4; pi++) pianoNote(PENTA[pi % PENTA.length], pt0 + pi * 0.09, 0.8);
         } else if (r.key === 'typeSnd') typeKey('a');   // one keystroke of the picked voice
         else if (r.key === 'tick') { if (settings.tick) tickSound(actx.currentTime + 0.05, true); else uiSnd('deny'); }   // one strong beat of the picked tick — the OFF pick answers with the deny alone: that tier is silence, hear it by absence
+        else if (r.key === 'bgm') { if (settings.bgm) bgmStart(); else bgmStop(); }   // SOFT starts the bed at once; OFF answers with the bed vanishing — silence is the preview
         else keyThump();
       }
     } else {                                           // toggles take the whole row — a bigger target for small fingers
