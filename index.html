@@ -533,8 +533,10 @@ function ensureAudio() {
 // 一切走 actx：与 tick/hit 同生共死——iOS 'running but silent' 时整个渲染管线哑掉，BGM 混在里头跟着哑是特性，
 // 不然「游戏没声了垫乐还在响」才诡异。reopenAudio 换新 ctx 后重启 loop（buffer 已缓存，重启廉价）。
 // 音量控制不能指望 audio 元素的 volume（iOS 只读）——专属 GainNode 才是正路；轻柔主要烙在素材本身（-30 LUFS）。
-var BGM = { buf: null, gain: null, src: null, failed: false };
+var BGM = { buf: null, gain: null, src: null, failed: false, t0: 0 };
 var BGM_VOL = 0.85;                      // bed at rest; ducking multiplies from here — the file already sits at -30 LUFS, this is just trim
+var BGM_RATE = 1.0084;                   // 96/95.2: the file renders at 95.2 BPM (measured), nudged onto the game's exact 96 — pitch +0.14 semitone, inaudible
+var BGM_BEATS = 32;                      // loop length in beats (20.168s raw / BEAT after rate trim) — an integer beat count is what keeps the loop point ON the grid forever
 function fetchBGM() {                    // page-load prefetch: decode needs no gesture, the first gesture only starts it
   fetch('bgm.mp3').then(function (r) { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(vdecode).then(function (buf) { BGM.buf = buf; bgmStart(); })
     .catch(function () { BGM.failed = true; });   // missing/corrupt file: the game runs silent under it, nothing else changes
@@ -546,9 +548,9 @@ function bgmStart() {                    // start/refresh the loop on the live c
     g.gain.value = paused ? 0 : BGM_VOL; // born paused (autoResume's reopen path) starts silent, the resume ramp lifts it
     g.connect(actx.destination);
     var s = actx.createBufferSource();
-    s.buffer = BGM.buf; s.loop = true;
+    s.buffer = BGM.buf; s.loop = true; s.playbackRate.value = BGM_RATE;
     s.connect(g); s.start(0);
-    BGM.gain = g; BGM.src = s;
+    BGM.gain = g; BGM.src = s; BGM.t0 = actx.currentTime;   // phase anchor for the downbeat audit — sample-level slop here is far inside the 60ms audit threshold
   } catch (e) { BGM.gain = null; BGM.src = null; }
 }
 function bgmStop() {                     // the OFF pick (and reopenAudio's ctx swap) — instant, no fade: settings answers with silence
@@ -556,9 +558,9 @@ function bgmStop() {                     // the OFF pick (and reopenAudio's ctx 
   if (BGM.gain) { try { BGM.gain.disconnect(); } catch (e) {} }
   BGM.src = null; BGM.gain = null;
 }
-function bgmDuck(on) {                   // fade toward whatever the current state owes: TTS yields to half, pause yields to zero, resume climbs back
+function bgmDuck(on) {                   // fade toward whatever the current state owes: TTS yields toward 55%, pause yields to zero, resume climbs back
   if (!BGM.gain || !actx) return;
-  var t = actx.currentTime, v = paused ? 0 : BGM_VOL * (on ? 0.4 : 1);
+  var t = actx.currentTime, v = paused ? 0 : BGM_VOL * (on ? 0.55 : 1);   // 55% not 40%: user call — full silence-under-voice read as "the game went quiet"; keep the bed breathing
   try {
     BGM.gain.gain.cancelScheduledValues(t);
     BGM.gain.gain.setValueAtTime(BGM.gain.gain.value, t);
@@ -576,6 +578,17 @@ function bgmHold(on) {                   // say() pairing: every voice start tak
   bgmHoldN = Math.max(0, bgmHoldN - 1);
   if (bgmHoldN && Date.now() - bgmHoldAt > 8000) bgmHoldN = 0;   // leaked hold: a cancelled engine never fires its end — time out and un-duck anyway
   if (!bgmHoldN && !bgmRelTimer) bgmRelTimer = setTimeout(function () { bgmRelTimer = 0; if (!bgmHoldN) bgmDuck(false); }, 400);
+}
+function bgmAlign(td) {                  // metronome-grid audit, called on scheduled downbeats (tick ON only — the tick grid is the only beat a kid can hear; tick OFF lets the bed free-run)
+  if (!BGM.src || paused) return;
+  var m = ((td - BGM.t0) % BEAT + BEAT) % BEAT;
+  var d = Math.min(m, BEAT - m);
+  if (d <= 0.06) return;                 // within 60ms of the grid: no ear can hold a grudge that small
+  try { BGM.src.stop(); } catch (e) {} try { BGM.src.disconnect(); } catch (e) {}   // off the grid (free-run start, post-resume phase reset): swap the source only — bgmStop would also drop the shared gain (review fix)
+  var s = actx.createBufferSource();
+  s.buffer = BGM.buf; s.loop = true; s.playbackRate.value = BGM_RATE;
+  s.connect(BGM.gain); s.start(td, 0);   // td is scheduler-ahead (≤0.25s future): a tiny hush before the realigned bed re-enters on the beat
+  BGM.src = s; BGM.t0 = td;
 }
 if (!SHOT) fetchBGM();
 var TICKS = [                            // backing-beat voices, metronome-style — 0 is a real stop (the beat silences), 1 is the original wood
@@ -1992,6 +2005,7 @@ setInterval(function () {
   if (nextTick < t) nextTick = t + 0.05;
   while (nextTick < t + 0.25) {
     tickSound(nextTick, tickN % 4 === 0);   // every 4th beat rings strong — a bar needs its downbeat to lean on
+    if (tickN % 4 === 0) bgmAlign(nextTick);   // audit the bed's phase against the true downbeat moment, scheduler-ahead — same clock, no drift
     tickN++;
     nextTick += BEAT;
   }
