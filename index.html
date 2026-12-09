@@ -534,7 +534,8 @@ function ensureAudio() {
 // 不然「游戏没声了垫乐还在响」才诡异。reopenAudio 换新 ctx 后重启 loop（buffer 已缓存，重启廉价）。
 // 音量控制不能指望 audio 元素的 volume（iOS 只读）——专属 GainNode 才是正路；轻柔主要烙在素材本身（-30 LUFS）。
 var BGM = { buf: null, gain: null, src: null, failed: false, t0: 0 };
-var BGM_VOL = 0.85;                      // bed at rest; ducking multiplies from here — the file already sits at -30 LUFS, this is just trim
+var BGM_VOL = 1.35;                      // bed at rest ≈ -27.4 LUFS — TTS clips measure -17..-19, so the voice leads by ~9dB: clearly audible, never the lead (user call: -31 was "swallowed")
+var BGM_DUCK = 0.7;                      // under speech: -30.5 LUFS, ~12.5dB under the voice — a real 3dB yield the ear can track without the bed vanishing
 var BGM_RATE = 1.0084;                   // 96/95.2: the file renders at 95.2 BPM (measured), nudged onto the game's exact 96 — pitch +0.14 semitone, inaudible
 var BGM_BEATS = 32;                      // loop length in beats (20.168s raw / BEAT after rate trim) — an integer beat count is what keeps the loop point ON the grid forever
 function fetchBGM() {                    // page-load prefetch: decode needs no gesture, the first gesture only starts it
@@ -558,9 +559,9 @@ function bgmStop() {                     // the OFF pick (and reopenAudio's ctx 
   if (BGM.gain) { try { BGM.gain.disconnect(); } catch (e) {} }
   BGM.src = null; BGM.gain = null;
 }
-function bgmDuck(on) {                   // fade toward whatever the current state owes: TTS yields toward 55%, pause yields to zero, resume climbs back
+function bgmDuck(on) {                   // fade toward whatever the current state owes: TTS yields to BGM_DUCK, pause yields to zero, resume climbs back
   if (!BGM.gain || !actx) return;
-  var t = actx.currentTime, v = paused ? 0 : BGM_VOL * (on ? 0.55 : 1);   // 55% not 40%: user call — full silence-under-voice read as "the game went quiet"; keep the bed breathing
+  var t = actx.currentTime, v = paused ? 0 : BGM_VOL * (on ? BGM_DUCK : 1);
   try {
     BGM.gain.gain.cancelScheduledValues(t);
     BGM.gain.gain.setValueAtTime(BGM.gain.gain.value, t);
