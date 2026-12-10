@@ -152,18 +152,18 @@ if (!SHOT && 'speechSynthesis' in window) {
 // (engine accepts utterances, never starts them — four fix rounds and a WebKit twin all green, devices
 // still mute), so all voice audio is generated offline (tools/genvoice.cjs: macOS `say` at pitch 1.15,
 // Samantha/Tingting) and say() routes here first; speechSynthesis remains the desktop fallback on a miss.
-var VOICE = { idx: null, bufs: {}, loading: {}, ord: [] };
+var VOICE = { idx: null, bufs: {}, loading: {}, ord: [], init: 0 };
 var VDEC = null;
 function vdecode(ab) {                    // decodeAudioData needs a context but not a live one — OfflineAudioContext needs no gesture
   if (!VDEC) VDEC = new OfflineAudioContext(1, 1, 22050);
   return VDEC.decodeAudioData(ab);
 }
 function voiceInit() {
-  // ?v=2 破浏览器里 immutable 的旧清单 — 2026-12-08 全量补齐前线上只有 L1-L4 时代的 1653 词形，且曾被 immutable 缓存一年；
-  // worker 侧对清单已改发 no-store（worker.js r2Get），这个戳保持不变即可，之后清单不再进浏览器缓存
-  fetch('voice/index.json?v=2').then(function (r) { return r.json(); }).then(function (j) {
+  if (VOICE.init) return;                // 懒加载单发：startGame 首局与 say() 首句都会触发，谁先到谁拉（2026-12-11 启动提速：首页不再拉清单，5.4MB→br 后实测 100KB 也要每次 no-store 重拉）
+  VOICE.init = 1;
+  fetch('voice/index.json').then(function (r) { return r.json(); }).then(function (j) {
     VOICE.idx = j.clips; prefetchVoice();
-  }).catch(function () {});
+  }).catch(function () { VOICE.init = 0; });   // 失败允许下次触发重试 — say() 的兜底还会再调
 }
 function prefetchVoice() {                // the current word's pack plus the next — decode finishes long before the kid reaches the word
   if (!VOICE.idx) return;
@@ -201,7 +201,6 @@ function vHush() {                        // pause: drop queued jobs and stop th
   try { if (vqSrc) vqSrc.stop(); } catch (e) {}
   vqSrc = null;
 }
-if (!SHOT) voiceInit();                   // fetch the clip index right away; packs follow per word
 function fakeBoundary(text, dur, onWord) {   // speechSynthesis fired real boundary events; clips have none — light the echo words on char-proportion timers
   if (!onWord) return;
   var toks = text.split(' ');
@@ -225,6 +224,7 @@ function say(text, rate, onWord, onEnd) {
   if (TTSDBG) ttsDbg.sayN++;           // count every call, even the ones the paused gate drops — the debug strip must see the attempt
   if (SHOT || paused) { if (onEnd) after(300, onEnd); return; }
   bgmHold(true);                       // the bed ducks for this voice; every exit path below must release its hold
+  if (!VOICE.init) voiceInit();        // 清单懒加载兜底：首页 logo 块朗读等路径也想说话 — 先落 TTS，清单到位后新发言走真音频
   if (text.length === 1 && LETTER_NAMES[text.toLowerCase()]) text = LETTER_NAMES[text.toLowerCase()];   // a bare letter reads "capital X" — spell its name instead
   var clip = VOICE.idx && VOICE.idx[text];             // pre-generated clip for this exact text?
   if (clip && VOICE.bufs[clip.f]) {                    // WebAudio path — bypasses the dead iOS speechSynthesis entirely
@@ -735,6 +735,138 @@ function saveRun() {
               sc: score, mc: maxCombo, pf: perfectN, gd: goodN, ms: missN, df: runDefuses };   // the scoreboard rides the snapshot — a resumed run must keep its points (user catch, 2026-12-07); theme rides too — a reloaded theme run resumes as a theme run
   try { localStorage.setItem('wb-run', JSON.stringify(runSave)); } catch (e) {}
 }
+
+// ---------------- cross-device sync（2026-12-11）
+// 同步码：无账号跨设备进度同步。6 位码即凭证，服务端（one-mac worker.js /api/wb-sync）
+// 只按「并集 / 最大值 / 更早 due」合并——与这里 mergeSync 同构，改一处必改另一处。
+// 任何设备的写入都无法破坏另一台的进度：最坏后果是多掌握几个词。
+// settings / run / theme 是设备本地偏好，不进同步包。
+var syncCode = null;
+try { var scc = JSON.parse(localStorage.getItem('wb-sync-code') || 'null'); if (scc && /^[2-9A-HJKMNP-Z]{6}$/.test(scc)) syncCode = scc; } catch (e) {}
+var syncBusy = false, syncMsg = null;                   // syncMsg：最近一次同步动作的结果，落在「跨设备同步」行副行位
+function fmtCode(c) { return c.slice(0, 3) + '-' + c.slice(3); }
+function saveSyncCode() { try { localStorage.setItem('wb-sync-code', JSON.stringify(syncCode)); } catch (e) {} }
+function syncPack() {                                   // 本机可同步数据快照
+  return { ach: { unlocked: ACH.unlocked, defuseTotal: ACH.defuseTotal, words: ACH.words, games: ACH.games, best: ACH.best, total: ACH.total, hist: ACH.hist },
+           pet: PET, prog: prog, review: REVIEW, known: KNOWN };
+}
+function syncNorm(d) {                                  // 空档案/半档防御：远端 d:{} 时各子对象补零值 — 与 worker wbSyncMerge 的 ?. 兜底同义
+  var a = d && d.ach && typeof d.ach === 'object' ? d.ach : {};
+  return {
+    ach: { unlocked: a.unlocked && typeof a.unlocked === 'object' ? a.unlocked : {}, words: a.words && typeof a.words === 'object' ? a.words : {},
+           defuseTotal: a.defuseTotal | 0, games: a.games | 0, best: a.best | 0, total: a.total | 0, hist: Array.isArray(a.hist) ? a.hist : [] },
+    pet: d && d.pet && typeof d.pet === 'object' ? d.pet : { sc: 0, fed: 0, last: 0 },
+    prog: d && d.prog && typeof d.prog === 'object' ? d.prog : {},
+    review: d && d.review && typeof d.review === 'object' ? d.review : {},
+    known: d && d.known && typeof d.known === 'object' ? d.known : {}
+  };
+}
+function mergeSync(a, b) {                              // 双向合并：两台设备的档案取超集
+  a = syncNorm(a); b = syncNorm(b);
+  return {
+    ach: { unlocked: Object.assign({}, a.ach.unlocked, b.ach.unlocked),
+           words: Object.assign({}, a.ach.words, b.ach.words),
+           defuseTotal: Math.max(a.ach.defuseTotal | 0, b.ach.defuseTotal | 0),
+           games: Math.max(a.ach.games | 0, b.ach.games | 0),
+           best: Math.max(a.ach.best | 0, b.ach.best | 0),
+           total: Math.max(a.ach.total | 0, b.ach.total | 0),
+           hist: mergeHist(a.ach.hist, b.ach.hist) },
+    pet: { sc: Math.max(a.pet.sc | 0, b.pet.sc | 0), fed: Math.max(a.pet.fed | 0, b.pet.fed | 0), last: Math.max(a.pet.last | 0, b.pet.last | 0) },
+    prog: mergeObjNum(a.prog, b.prog),
+    review: mergeReview(a.review, b.review),
+    known: Object.assign({}, a.known, b.known)
+  };
+}
+function mergeHist(ha, hb) {                            // 局史按 ts|sc 指纹去重，最新 20 条（与 985 行写入端同上限）
+  var seen = {}, out = [], i;
+  for (i = 0; i < ha.length + hb.length; i++) {
+    var h = i < ha.length ? ha[i] : hb[i - ha.length];
+    if (!h || typeof h !== 'object') continue;
+    var fp = (h.ts | 0) + '|' + (h.sc | 0);
+    if (seen[fp]) continue;
+    seen[fp] = 1; out.push(h);
+  }
+  out.sort(function (x, y) { return (y.ts | 0) - (x.ts | 0); });
+  if (out.length > 20) out.length = 20;
+  return out;
+}
+function mergeObjNum(oa, ob) {                          // prog：档位 -> 玩过词数，取 max
+  var out = {}, k;
+  for (k in oa) out[k] = Math.max(oa[k] | 0, ob[k] | 0);
+  for (k in ob) if (!(k in out)) out[k] = ob[k] | 0;
+  return out;
+}
+function mergeReview(ra, rb) {                          // 回炉队列：每词取 due 更早者（更急的复习赢），due 平手取 s 高者
+  var out = {}, k;
+  for (k in ra) out[k] = ra[k];
+  for (k in rb) {
+    var x = out[k], y = rb[k];
+    if (!x) { out[k] = y; continue; }
+    var dx = (x && x.due) || '9999-99-99', dy = (y && y.due) || '9999-99-99';
+    out[k] = dy < dx ? y : (dy === dx && ((y.s | 0) > (x.s | 0)) ? y : x);
+  }
+  return out;
+}
+function syncApply(d) {                                 // 合并结果落地本机 — 只收已知 shape（同各存档的 merge-back 纪律）
+  if (!d || typeof d !== 'object') return;
+  var a = d.ach;
+  if (a && typeof a === 'object') {
+    if (a.unlocked && typeof a.unlocked === 'object') ACH.unlocked = a.unlocked;
+    if (a.words && typeof a.words === 'object') ACH.words = a.words;
+    ACH.defuseTotal = Math.max(ACH.defuseTotal | 0, a.defuseTotal | 0);
+    ACH.games = Math.max(ACH.games | 0, a.games | 0);
+    ACH.best = Math.max(ACH.best | 0, a.best | 0);
+    ACH.total = Math.max(ACH.total | 0, a.total | 0);
+    if (Array.isArray(a.hist)) {                        // 收下远端局史并重建 best 兜底（678 行 heal 同款）
+      var keep = ACH.best;
+      ACH.hist = a.hist;
+      for (var hi = 0; hi < ACH.hist.length; hi++) if ((ACH.hist[hi].sc | 0) > ACH.best) ACH.best = ACH.hist[hi].sc | 0;
+      if (ACH.best < keep) ACH.best = keep;
+    }
+  }
+  var p = d.pet;
+  if (p && typeof p === 'object') { PET.sc = Math.max(PET.sc | 0, p.sc | 0); PET.fed = Math.max(PET.fed | 0, p.fed | 0); PET.last = Math.max(PET.last | 0, p.last | 0); savePet(); }
+  if (d.prog && typeof d.prog === 'object') for (var pk in d.prog) prog[pk] = Math.max(prog[pk] | 0, d.prog[pk] | 0);
+  if (d.review && typeof d.review === 'object') REVIEW = d.review;
+  if (d.known && typeof d.known === 'object') KNOWN = d.known;
+  saveAch(); saveProg(); saveReview(); saveKnown();
+}
+function syncPush(silent) {                             // GET 远端 → 双向合并 → PUT 全量回传；silent=已经 apply 过的调用方跳过重复落地
+  var pack = syncPack();
+  return fetch('/api/wb-sync?code=' + syncCode).then(function (r) { return r.status === 404 ? { data: null } : r.json(); }).then(function (j) {
+    var merged = j && j.data ? mergeSync(pack, j.data) : pack;
+    if (!silent) syncApply(merged);
+    return fetch('/api/wb-sync?code=' + syncCode, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify(merged) });
+  });
+}
+function syncSay(msg) { syncMsg = msg; }
+function syncAct(act) {                                 // 设置→关于 的三个同步动作；结果文案落 syncMsg
+  if (syncBusy) { uiSnd('deny'); return; }
+  if (/^\s*file:/i.test(location.href)) { syncSay('同步需要在线使用'); uiSnd('deny'); return; }
+  syncBusy = true; syncSay('同步中…');
+  var fin = function (msg, bad) { syncBusy = false; syncSay(msg); uiSnd(bad ? 'deny' : 'finish'); };
+  if (act === 'new') {
+    fetch('/api/wb-sync', { method: 'POST' }).then(function (r) { return r.json(); }).then(function (j) {
+      if (!j || !j.code) return fin('生成失败，稍后再试', 1);
+      syncCode = j.code; saveSyncCode();
+      return syncPush(true).then(function () { fin('已生成 ' + fmtCode(syncCode)); });
+    }).catch(function () { fin('网络不通，稍后再试', 1); });
+  } else if (act === 'pull') {
+    var raw = prompt('输入另一台设备显示的同步码（如 KT3-9FQ）：');
+    if (!raw) { syncBusy = false; syncMsg = null; return; }             // 取消不算失败，文案归位
+    var c = raw.toUpperCase().replace(/[^2-9A-HJKMNP-Z]/g, '');
+    if (c.length !== 6) return fin('码是 6 位字母数字，再看看', 1);
+    fetch('/api/wb-sync?code=' + c).then(function (r) { return r.status === 404 ? { error: 'no-code' } : r.json(); }).then(function (j) {
+      if (!j || j.error) return fin('没有找到这个码', 1);
+      syncApply(mergeSync(syncPack(), j.data));         // 远端进度先落地本机，立即可玩
+      syncCode = c; saveSyncCode();                     // 本机换绑到这个码
+      return syncPush(true).then(function () { fin('已导入 · 共掌握 ' + Object.keys(ACH.words).length + ' 词'); });
+    }).catch(function () { fin('网络不通，稍后再试', 1); });
+  } else {                                              // push
+    if (!syncCode) return fin('先点「生成本机同步码」', 1);
+    syncPush(false).then(function () { fin('已上传 · ' + fmtCode(syncCode)); }).catch(function () { fin('网络不通，稍后再试', 1); });
+  }
+}
 function clearRun() { runSave = null; try { localStorage.removeItem('wb-run'); } catch (e) {} }
 function retuneRun() {                  // mid-run length change lands at once — shrink trims the tail, growth pulls the next words off the same shuffled deck (user call 2026-12-07)
   if (state !== 'play' || !runDeck.length) return;
@@ -1044,6 +1176,7 @@ function skipWord() {                    // 我会了: retire this word — no s
 function startGame() {
   if (!WORDS_ALL || !ICON_PATHS) return;   // word library still fetching (local files: sub-100ms, but a gate beats a TypeError on a cold tab)
   ensureAudio();
+  if (!SHOT) voiceInit();                // 懒加载语音清单：进游戏才拉，首页秒开 — 点开始到第一个词的选词间隔足够清单到位（2026-12-11）
   if (!SHOT && 'speechSynthesis' in window) {
     try {                                              // iOS: the first speak() must land inside a user gesture, or the whole TTS engine stays mute — warm it with a near-silent word
       var warm = new SpeechSynthesisUtterance('ok');
@@ -3075,6 +3208,10 @@ var SETTING_ROWS = [
   { key: 'book',   label: '词卡册',             en: 'CARD BOOK', tab: 5, nav: true },
   { key: 'themes', label: '主题册',             en: 'THEME BOOK', tab: 5, nav: true },
   { key: 'pet',    label: '獭獭 · 喂扇贝',      en: 'OTTER',     tab: 5, nav: true },
+  { key: 'syncCode', label: '跨设备同步',       en: 'SYNC',      tab: 5, info: true },   // label 动态覆盖：同步码或「未关联」；副行显示最近一次同步结果
+  { key: 'syncNew',  label: '生成本机同步码',   en: 'GENERATE',  tab: 5, act: 'new' },
+  { key: 'syncPull', label: '导入另一台设备的码', en: 'IMPORT',  tab: 5, act: 'pull' },
+  { key: 'syncPush', label: '上传本机进度',     en: 'UPLOAD',    tab: 5, act: 'push' },
   { key: 'author', label: '作者 JerryBobAI',    en: 'AUTHOR',    tab: 5, link: 'https://github.com/JerryBobAI' },
   { key: 'site',   label: '个人网站 jerrybob.com', en: 'WEBSITE',  tab: 5, link: 'https://jerrybob.com' },
   { key: 'onemac', label: '造物站 onemac.fun',  en: 'CREATIONS', tab: 5, link: 'https://onemac.fun' },
@@ -3220,15 +3357,16 @@ function drawSettingsPanel() {
     cx.textAlign = 'left';
     cx.fillStyle = dim ? 'rgba(255,255,255,0.28)' : 'rgba(255,255,255,0.88)';
     cx.font = '600 17px ' + FONT;
-    var lbl = r.key === 'version' ? (BUILD_STAMP || BUILD || '版本 …') : r.label;   // deployed copies carry BUILD_STAMP (sed-injected) while BUILD only fills from the dev server's HEAD — reading BUILD alone left production at 版本 … forever
+    var lbl = r.key === 'version' ? (BUILD_STAMP || BUILD || '版本 …')
+            : r.key === 'syncCode' ? (syncCode ? '同步码 ' + fmtCode(syncCode) : '跨设备同步 · 未关联') : r.label;   // version/syncCode are live rows: deployed copies carry BUILD_STAMP (sed-injected) while BUILD only fills from the dev server's HEAD — reading BUILD alone left production at 版本 … forever
     cx.fillText(lbl, b.x + 62, ry + (m.en ? -4 : 0));
     if (m.en) {
       cx.fillStyle = dim ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.38)';
       cx.font = '10px ' + FONT;
-      cx.fillText(r.en, b.x + 62, ry + 13);
+      cx.fillText(r.key === 'syncCode' ? (syncMsg || '与另一台设备共用进度 · 无账号') : r.en, b.x + 62, ry + 13);
     }
     if (r.info) { /* display-only row: no control on the right */ }
-    else if (r.link || r.nav) {                        // right-edge glyph: link rows leave the app (external-link), nav rows open a page inside it (chevron) — the old outward-arrow read as a tangle and lied for the in-app book (user call, 2026-12-07)
+    else if (r.link || r.nav || r.act) {               // right-edge glyph: link rows leave the app (external-link), nav/act rows stay in it (chevron) — the old outward-arrow read as a tangle and lied for the in-app book (user call, 2026-12-07)
       var ax = b.x + b.w - 46;
       cx.lineCap = 'round'; cx.lineJoin = 'round';
       if (r.nav) {                                     // chevron ›: this row never leaves
@@ -3427,6 +3565,7 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
     if (Math.abs(y - ry) > b.m.rowH / 2 - 6) continue;
     if (r.nav) { bookFrom = settingsFromPlay ? 'play' : 'start'; settingsOpen = false; settingsFromPlay = false; uiSnd('close'); if (r.key === 'pet') { state = 'pet'; } else if (r.key === 'themes') { state = 'themes'; window.bookScroll = 0; floats = []; } else { state = 'book'; window.bookScroll = 0; floats = []; } return; }   // in-app page: panel hands off to the card book / theme book / the otter — NEVER closeSettings() here, its fromPlay path un-pauses and the run keeps playing blind behind the page; pet's exit reads bookFrom too, so a pause-time visit walks back into the paused run; the book's floats=[] is the same frozen-float guard as its start-page entry
     if (r.link) { window.open(r.link, '_blank'); return; }   // about rows jump out — a tap is a user gesture, so no popup block
+    if (r.act) { syncAct(r.act); return; }            // 同步码三动作（生成/导入/上传）— 手动触发，结果文案落「跨设备同步」行副行
     if (r.info) return;                               // display-only: version row ignores taps
     if (r.tone) {
       var xr = b.x + b.w - 30, list = r.voices || TONES;

@@ -1,10 +1,10 @@
 # 单词节拍 Word Beat
 
-给 6-8 岁孩子的单词音游：词的音节结构直接变成下落式谱面——banana 不是七个字母，是三拍。打中音节即朗读，整词完成亮 victory。
+给孩子的单词音游：词的音节结构直接变成下落式谱面——banana 不是七个字母，是三拍。词库从一年级启蒙词一路供到高考/CET，孩子长大，词库跟着长。打中音节即朗读，整词完成亮 victory。
 
 在线玩：[onemac.fun/study/word-beat/](https://onemac.fun/study/word-beat/) ｜ 档案页：[onemac.fun/works/word-beat/](https://onemac.fun/works/word-beat/)
 
-Word Beat is a browser rhythm game for 6–8 year olds: the syllables of a word become falling notes. Hit a note and the syllable is spoken; clear the word and it plays back. No signup, no uploads — everything runs in one HTML file.
+Word Beat is a browser rhythm game for kids: the syllables of a word become falling notes. Hit a note and the syllable is spoken; clear the word and it plays back. The word bank grows with the child, from grade-school starters to CET-6 exam lists. No signup — everything runs in one HTML file.
 
 ## 玩法
 
@@ -14,7 +14,7 @@ Word Beat is a browser rhythm game for 6–8 year olds: the syllables of a word 
 - 主题背诵：场景/词类/词根/词族/混淆五类入口，混淆对同局相邻对照，词卡册点卡可从所在组开局
 - 错词回炉：漏掉的词按艾宾浩斯 1/2/4/7/15 天梯无感回流局首
 - 词卡册收集页：掌握/救援/见过/剪影四态卡，支持存 PNG 与系统分享
-- 记录留本地，无账号无上传
+- 记录默认留本地；可选 6 位同步码跨设备合并进度，无账号无邮箱（设置 → 关于 → 跨设备同步）——服务端只做并集/最大值合并，任何设备都无法覆盖另一台的进度
 
 ## 本地运行
 
