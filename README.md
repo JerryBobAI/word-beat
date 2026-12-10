@@ -8,8 +8,12 @@ Word Beat is a browser rhythm game for 6–8 year olds: the syllables of a word 
 
 ## 玩法
 
-- 1,595 词、7 个难度档，键盘 D F J K 四车道或触屏点按
+- 7,133 词、7 个难度档（L5/L6/L7 词表分别取高考、CET4、CET6 考纲差集），键盘 D F J K 四车道或触屏点按
 - 判定窗口、连击与朗读时轴都绑在音节上，谱面数据按 chart JSON schema 组织（`words.json`）
+- 一条词学完五步链：词谱 → 整词朗读 → 麦克风跟读回放 → 句子谱 → 打字关 → 跟读
+- 主题背诵：场景/词类/词根/词族/混淆五类入口，混淆对同局相邻对照，词卡册点卡可从所在组开局
+- 错词回炉：漏掉的词按艾宾浩斯 1/2/4/7/15 天梯无感回流局首
+- 词卡册收集页：掌握/救援/见过/剪影四态卡，支持存 PNG 与系统分享
 - 记录留本地，无账号无上传
 
 ## 本地运行
@@ -24,11 +28,12 @@ npx serve .        # 或 python3 -m http.server
 
 ```
 index.html    全部游戏逻辑（单文件）
-words.json    词库 + 音节切分 + 谱面数据
-voice/        词与音节朗读音频（13,928 个片段，切片自 1,596 个音频文件，约 200 MB）
+words.json    词库 + 音节切分 + 谱面数据（7,133 词）
+themes.json   主题组（19 场景 + 48 词类）、混淆对、词族对、词根表
+voice/        词与音节朗读音频（63,345 个片段，切片自 2,541 个音频文件，约 1.1 GB）
 bgm.mp3       背景音乐 loop（20.2s = 32 拍 @96 BPM，与节拍器网格锁相；-30 LUFS 轻柔垫底，TTS 朗读时 duck 到 55%）
-icons.json    PWA 图标清单
-tools/        词表与谱面生成工具
+icons.json    词卡插画 path 库（2,134 组矢量图案）
+tools/        词表、主题标注与语音切片生成工具
 ```
 
 ## 部署（onemac.fun）
@@ -39,7 +44,7 @@ tools/        词表与谱面生成工具
 npx wrangler r2 object put onemac-audio/word-beat/voice/<file> --remote
 ```
 
-GitHub 仓库：[JerryBobAI/word-beat](https://github.com/JerryBobAI/word-beat)，MIT License。仓库包含约 200 MB 预生成音频；只需要代码时可 `git clone --filter=blob:none` 浅取，或 `git sparse-checkout set index.html words.json tools`。
+GitHub 仓库：[JerryBobAI/word-beat](https://github.com/JerryBobAI/word-beat)，MIT License。仓库包含约 1.1 GB 预生成音频；只需要代码时可 `git clone --filter=blob:none` 浅取，或 `git sparse-checkout set index.html words.json themes.json tools`。
 
 ## License
 

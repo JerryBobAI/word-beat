@@ -46,25 +46,6 @@ document.addEventListener('visibilitychange', function () { if (!document.hidden
 window.addEventListener('focus', resize);
 history.pushState(null, '', location.href);             // 同 URL 压栈占位 — iOS 边缘侧滑返回消耗的是这条占位（不重载页面），SPA 无路由，真导航走 = 整页重载一切归零（用户实锤 2026-12-08「点进去后返回跳回顶部」）
 window.addEventListener('popstate', function () { history.pushState(null, '', location.href); });   // 侧滑后再补一条占位 — 侧滑永远无效果，退出走 App 内 back 按钮
-try { var _wbdbg = sessionStorage.getItem('wb-debug-last'); if (_wbdbg) console.log('[跨重载侦探] ⚠️ 页面曾被卸载/重载，卸载前状态:', _wbdbg); } catch (err) {}
-window.addEventListener('pagehide', function (e) {   // 跨重载侦探：页面真被导航/休眠/重载时留下最后状态 — 「等好一会跳顶」若伴随本日志出现 = Arc tab 休眠实锤
-  try { sessionStorage.setItem('wb-debug-last', JSON.stringify({ t: new Date().toISOString().slice(11, 19), scroll: Math.round(window.bookScroll), pv: themePreview, st: state, persisted: e.persisted })); } catch (err) {}
-});
-window.addEventListener('pageshow', function (e) { if (e.persisted) console.log('[跨重载侦探] bfcache 快照恢复'); });
-window.__wbProbe = [];   // [回顶侦探·轮询探针] 每 150ms 采样全状态 — 跳顶复现后控制台敲 __wbDump() 导出完整轨迹
-(function () {
-  var last = -1;
-  setInterval(function () {
-    try {
-      var s = Math.round(window.bookScroll), v = Math.round(bookVel || 0);
-      window.__wbProbe.push({ t: new Date().toISOString().slice(11, 19), s: s, v: v, tab: themeTab, lv: settings.difficulty, st: state, pv: themePreview || '', mx: Math.round(themeScrollMax()) });
-      if (window.__wbProbe.length > 800) window.__wbProbe.shift();
-      if (last >= 0 && s < last - 300) console.log('[回顶侦探·突变] ' + last + ' → ' + s + ' (tab=' + themeTab + ' st=' + state + ' pv=' + (themePreview || '') + ' v=' + v + ' mx=' + Math.round(themeScrollMax()) + ')');
-      last = s;
-    } catch (err) {}
-  }, 150);
-  window.__wbDump = function () { console.log('[探针轨迹] ' + JSON.stringify(window.__wbProbe)); };
-})();
 resize();
 
 // ---------------------------------------------------------------- chart data
@@ -76,6 +57,7 @@ var ICON_PATHS = null;                  // word -> {paths:[...]} — fetched alo
 var THEMES = null;                      // { groups:[{id,kind,icon}], conf:[[a,b],...] } — 主题背诵模式的组元数据与混淆对表
 var LVMAP = null;                       // word -> lv — 对行/词根行的按档过滤要查词的档位，逐帧全表扫太贵，载入时建一次索引
 var WMAP = null;                        // word -> 词条 — 借词分层的 O(1) 亲戚查找
+var GROUP_INDEX = null;                 // 组 id -> 词条数组 — themePool/徽标计数的组成员查找，载入时建一次索引
 (function loadContent() {               // local files: ready in milliseconds, long before a kid can click the start pill
   Promise.all([
     fetch('words.json').then(function (r) { if (!r.ok) throw new Error('words.json ' + r.status); return r.json(); }),
@@ -88,6 +70,12 @@ var WMAP = null;                        // word -> 词条 — 借词分层的 O(
     LVMAP = {};                                        // 词根行/词族对行/混淆对行的按档过滤与徽标计数都查这张表
     WMAP = {};                                         // 词根亲戚/派生伙伴的借词查找
     for (var wi = 0; wi < WORDS_ALL.length; wi++) { LVMAP[WORDS_ALL[wi].word] = WORDS_ALL[wi].lv || 1; WMAP[WORDS_ALL[wi].word] = WORDS_ALL[wi]; }
+    GROUP_INDEX = {};                                  // 主题组成员一次建好 — 原 themePool 每组全表扫（67 组 × 7133 词），选择页首帧多付一截
+    for (var gi = 0; gi < WORDS_ALL.length; gi++) {
+      var thA = WORDS_ALL[gi].th;
+      if (!thA) continue;
+      for (var tj = 0; tj < thA.length; tj++) (GROUP_INDEX[thA[tj]] = GROUP_INDEX[thA[tj]] || []).push(WORDS_ALL[gi]);
+    }
     for (var li = 0; li < LEVELS.length; li++) {       // 难度档标签 = 词表实际累计词数（用户裁决 2026-12-08，替换课标里程碑硬编码 500/1000/1368…）
       var acc = 0;
       for (var wi = 0; wi < WORDS_ALL.length; wi++) if ((WORDS_ALL[wi].lv || 1) <= li + 1) acc++;
@@ -753,6 +741,7 @@ function retuneRun() {                  // mid-run length change lands at once �
   var n = Math.max(RUN_LENS[settings.runLen].n, wordIx + 1);   // the word on screen always stays — a shrink below it takes effect once this word is done
   if (n === WORDS.length) return;
   WORDS = runDeck.slice(0, n);
+  if (themeSel) { injectConf(WORDS); pairConf(WORDS); }   // 主题局热调后重跑 conf 注入+相邻化 — runDeck 是注入前的原始序，扩局把牺牲词拽回来会悄悄拆散对照（2026-12-10 实锤修复）
   saveRun();
 }
 function todayStr(offsetDays) {                         // local-timezone YYYY-MM-DD — toISOString would drift a late-evening session into tomorrow
@@ -1077,17 +1066,19 @@ function startGame() {
   if (fresh.length) pool = fresh;        // every word retired: deal the full pool again — the kid re-skips at their own pace, never an empty run
   var deck = pool.length ? pool
     : themeSel ? (themePool(themeSel).length ? themePool(themeSel) : WORDS_ALL.filter(function (w) { return (w.lv || 1) <= settings.difficulty + 1; }))   // 换档后残留的旧 themeSel 空池 — 落回累计档词表，局永远开得成
-    : WORDS_ALL;   // the picked tier becomes the deck; tiers without a library yet keep the full deck
+    : WORDS_ALL.slice();   // the picked tier becomes the deck; tiers without a library yet keep the full deck — slice 防 Fisher-Yates 原地洗乱全表（出界档兜底路径，2026-12-10 修复）
   for (var si = deck.length - 1; si > 0; si--) {   // Fisher-Yates: every run walks the deck in a fresh order — shuffling WORDS before the tier swap landed on a discarded array, so every run after the first walked a frozen order (review 2026-12-06)
     var sj = (Math.random() * (si + 1)) | 0;
     var sw = deck[si]; deck[si] = deck[sj]; deck[sj] = sw;
   }
   var seen = prog[settings.difficulty] || [];       // progress survives reloads: the deck leads with words the kid hasn't met yet
   var t0 = todayStr();                              // due review words lead the run — failed ones come back first, no gate, no UI
+  var seenMap = {};                                 // O(1) 成员查找 — 大池（L5 1800+ 词）×大 prog 时比较器里逐个 indexOf 是 O(n²)，开局一卡顿（2026-12-10 修复）
+  for (var smi = 0; smi < seen.length; smi++) seenMap[seen[smi]] = 1;
   deck.sort(function (a, b) {
     var ra = REVIEW[a.word], rb = REVIEW[b.word];
-    var ka = ra && ra.due <= t0 ? 0 : seen.indexOf(a.word) >= 0 ? 2 : 1;
-    var kb = rb && rb.due <= t0 ? 0 : seen.indexOf(b.word) >= 0 ? 2 : 1;
+    var ka = ra && ra.due <= t0 ? 0 : seenMap[a.word] ? 2 : 1;
+    var kb = rb && rb.due <= t0 ? 0 : seenMap[b.word] ? 2 : 1;
     return ka - kb;
   });
   if (themeStartWord) {                 // 提首必须在 sort 之后 — 排序的「未见优先」会把见过的锁定词跨组挤走（2026-12-07 冒烟实锤）
@@ -1101,7 +1092,7 @@ function startGame() {
   particles = []; floats = []; rings = [];
   var resumed = false;                  // today's unfinished run resumes where it left off — a reload must not redeal from word 1 (user call 2026-12-07)
   if (runSave && runSave.day === todayStr() && runSave.diff === settings.difficulty && (runSave.theme || null) === themeSel && runSave.ix > 0 && runSave.ix < runSave.words.length) {
-    var rw = runSave.words.map(function (s) { for (var i = 0; i < deck.length; i++) if (deck[i].word === s) return deck[i]; return null; });
+    var rw = runSave.words.map(function (s) { for (var i = 0; i < deck.length; i++) if (deck[i].word === s) return deck[i]; return (WMAP && WMAP[s]) || null; });   // 局中「我会了」的词已进 KNOWN、不在 deck — 回全表取回词条，跳一词+刷新不再丢整局（2026-12-10 实锤修复）
     if (rw.indexOf(null) < 0) {
       WORDS = rw; wordIx = runSave.ix;   // every word still in this tier's pool — resume; otherwise fall through to a fresh deal
       score = runSave.sc | 0; maxCombo = runSave.mc | 0; perfectN = runSave.pf | 0; goodN = runSave.gd | 0; missN = runSave.ms | 0; runDefuses = runSave.df | 0;   // old snapshots without these just resume at 0 — same fields, one shape
@@ -1720,7 +1711,7 @@ function tap(x, y) {
     if (tp && hitBox(x, y, tp)) {          // 主题背诵入口 — 带着当前局进来：tab 落到对应类，选中行滚到首屏可见
       state = 'themes'; floats = []; uiSnd('open');
       var tt = themeTabOfSel(themeSel); if (tt) themeTab = tt;
-      console.trace('[回顶侦探] 进页 themeFocusScroll → ' + Math.round(themeFocusScroll()) + ' (此刻 window.bookScroll=' + Math.round(window.bookScroll) + ')'); window.bookScroll = themeFocusScroll();
+      window.bookScroll = themeFocusScroll();
       return;
     }   // window.bookScroll=0 — 两页共用偏移，进页清零
     var osp = otterSpot();               // 獭獭: first tap says hi (cheer), a quick second tap walks into the feeding page — one critter, two depths
@@ -1754,10 +1745,10 @@ function tap(x, y) {
   var lane = Math.max(0, Math.min(LANES - 1, (x / W * LANES) | 0));
   judge(lane);
 }
-cv.addEventListener('pointerdown', function (e) { if (!e.isTrusted) { console.trace('[回顶侦探] 不可信 pointerdown 忽略 (y=' + e.clientY + ')'); return; } e.preventDefault(); ensureAudio(); ttsUnlock(false); tap(e.clientX, e.clientY); });   // ensureAudio here too: iPadOS refuses the visibilitychange resume (no gesture behind it) and only a real touch reopens the audio gate (user call 2026-12-06)   // isTrusted：扩展/脚本注入的假按下（inpage.js 嫌疑）不建 bookDrag
+cv.addEventListener('pointerdown', function (e) { if (!e.isTrusted) return; e.preventDefault(); ensureAudio(); ttsUnlock(false); tap(e.clientX, e.clientY); });   // ensureAudio here too: iPadOS refuses the visibilitychange resume (no gesture behind it) and only a real touch reopens the audio gate (user call 2026-12-06)   // isTrusted：扩展/脚本注入的假按下（inpage.js 嫌疑）不建 bookDrag
 window.addEventListener('pointercancel', function () { bookDrag = null; bookVel = 0; setDrag = null; });   // 浏览器接管手势（老 touch-action 或系统级拦截）时 pointerup 永远不来 — 残留拖动状态会误结算下一次 tap
 window.addEventListener('pointermove', function (e) {   // card book scroll: pointer drags the page; 6px of travel flips a tap into a scroll
-  if (!e.isTrusted) { console.trace('[回顶侦探] 不可信 pointermove 忽略 (y=' + e.clientY + ', drag=' + !!bookDrag + ')'); return; }   // 扩展/脚本注入的假移动不碰滚动位（Arc 跳顶嫌疑路径 2026-12-08）
+  if (!e.isTrusted) return;   // 扩展/脚本注入的假移动不碰滚动位（Arc 跳顶嫌疑路径 2026-12-08）
   if (setDrag) {                         // 设置列表拖滚 — 6px 翻 tap 为滚（bookDrag 同一门径）；面板开着时 state 不是 book/themes，必须在其 state 短路前面截住
     var dy2 = e.clientY - setDrag.y;
     if (Math.abs(dy2) > 6) { setDrag.moved = true; setPress = -9; }   // 变成滚动：按住的行熄掉，抬指不再结算成 tap
@@ -1788,10 +1779,9 @@ window.addEventListener('pointermove', function (e) {   // card book scroll: poi
   }
   var ly = bookDrag.my == null ? bookDrag.y : bookDrag.my;   // 上一帧指针位（首帧=按下点）
   var cy = Math.max(ly - 150, Math.min(ly + 150, e.clientY));   // 指针单步瞬移 >150px 非人手所能（Arc 停留后注入的合成 move，坐标一帧跳 624+）——钳进连续轨迹，瞬跳顶被压成 ≤150px 微调（2026-12-08 写零拦截实锤 1711）
-  if (cy !== e.clientY) console.trace('[回顶侦探] 异常指针步进: ' + Math.round(ly) + ' → ' + Math.round(e.clientY) + '，钳到 ' + Math.round(cy) + ' (downY=' + Math.round(bookDrag.y) + ' s=' + Math.round(bookDrag.s) + ')');
   var dy = cy - bookDrag.y;
   if (bookDrag.first) {   // 首帧验证：人手从静止起步一帧 ≤40px；合成序列要快速走完全程，首帧即大步（钳制上限附近）——hostile 会话整段不碰滚动，人手误伤松手重拖即自愈（2026-12-08 Arc 跳顶第四道防）
-    if (Math.abs(dy) > 80) { bookDrag.hostile = true; console.trace('[回顶侦探·hostile] 首帧步 ' + Math.round(dy) + 'px — 合成序列嫌疑，本次按下不滚动'); }
+    if (Math.abs(dy) > 80) { bookDrag.hostile = true; }
     bookDrag.first = false;
   }
   if (bookDrag.hostile) { bookDrag.moved = true; bookDrag.my = cy; return; }   // moved=true：假抬起不当 tap 结案，不误点行
@@ -1799,7 +1789,6 @@ window.addEventListener('pointermove', function (e) {   // card book scroll: poi
   if (bookDrag.moved) {
     var pv = state === 'themes' && themePreview;         // 预览页拖的是词表 — 册列表滚动位留在原处不动
     var dragMax = state === 'themes' ? (pv ? previewScrollMax() : themeScrollMax()) : bookScrollMax();
-    if (bookDrag.s - dy > 300 && dragMax < bookDrag.s - dy - 300) console.trace('[回顶侦探] 拖动clamp: 想到' + Math.round(bookDrag.s - dy) + ' 但 dragMax=' + Math.round(dragMax) + ' (h=' + Math.round(themeRows().h) + ' H=' + H + ')');
     var ns = Math.max(0, Math.min(dragMax, bookDrag.s - dy));
     if (pv) previewScroll = ns; else window.bookScroll = ns;
     var nw = performance.now(), md = Math.max(8, nw - (bookDrag.mt || nw - 16));
@@ -1808,7 +1797,7 @@ window.addEventListener('pointermove', function (e) {   // card book scroll: poi
   }
 });
 window.addEventListener('pointerup', function (e) {   // staged row changes land on release — a physical-switch feel with real press feedback
-  if (!e.isTrusted) { if (bookDrag) { bookDrag = null; bookVel = 0; } if (setDrag) setDrag = null; console.trace('[回顶侦探] 不可信 pointerup 忽略 (y=' + e.clientY + ')'); return; }   // 假抬起不当 tap 结案；真实按下+假抬起的组合清拖动防残留
+  if (!e.isTrusted) { if (bookDrag) { bookDrag = null; bookVel = 0; } if (setDrag) setDrag = null; return; }   // 假抬起不当 tap 结案；真实按下+假抬起的组合清拖动防残留
   if (setDrag) {                       // 拖滚结案：挪过的是滚不是 tap；没挪的放行给下面的 staged release
     var sdMoved = setDrag.moved; setDrag = null;
     if (sdMoved) { setPress = -9; return; }
@@ -1831,20 +1820,20 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
       if (state === 'themes') {                        // theme page: back walks out — 组行/对行点击先看词表预览再开打（用户裁定 2026-12-08；档位弹层在上面已拦截，走不到这）
         if (themePreview) {                            // 预览页自己的按钮组：back 回册、go 开局、词行朗读
           var pb = previewButtonAt(bx, by);
-          if (pb === 'back') { console.trace('[回顶侦探] back 恢复: prevBookScroll=' + Math.round(prevBookScroll)); themePreview = null; previewScroll = 0; prevHover = null; window.bookScroll = prevBookScroll; uiSnd('close'); }
+          if (pb === 'back') { themePreview = null; previewScroll = 0; prevHover = null; window.bookScroll = prevBookScroll; uiSnd('close'); }
           else if (pb === 'go') { themeSel = themePreview; saveTheme(); themePreview = null; previewScroll = 0; prevHover = null; uiSnd('go'); startGame(); }
           else if (pb && pb.indexOf('w:') === 0) say(pb.slice(2), 0.85);
         }
         else {
         var tb = themeButtonAt(bx, by);
         if (tb === 'back') { state = 'start'; uiSnd('close'); }
-        else if (tb && tb.indexOf('tab:') === 0) { if (window.bookScroll > 80) console.trace('[回顶侦探] tab 切换清零 (window.bookScroll=' + Math.round(window.bookScroll) + ')'); themeTab = tb.slice(4); window.bookScroll = 0; uiSnd('move'); }
+        else if (tb && tb.indexOf('tab:') === 0) { themeTab = tb.slice(4); window.bookScroll = 0; uiSnd('move'); }
         else if (tb && tb.indexOf('h:') === 0) { var fk = tb.slice(2); themeFold[fk] = !themeFold[fk]; themeRowCache = {}; uiSnd('move'); }   // 组头折叠 toggle — 行缓存全清（各 tab/档重建是内存循环，成本可忽略）
         else if (tb === 'level') { themeLvOpen = true; lvHover = -1; uiSnd('open'); }   // 难度档行 → 弹档位选择器（原为直接开日常局）
-        else if (tb && tb.indexOf('g:') === 0) { console.trace('[回顶侦探] 进预览记录: window.bookScroll=' + Math.round(window.bookScroll)); prevBookScroll = window.bookScroll; themePreview = tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }
-        else if (tb && tb.indexOf('r:') === 0) { console.trace('[回顶侦探] 进预览记录: window.bookScroll=' + Math.round(window.bookScroll)); prevBookScroll = window.bookScroll; themePreview = 'root:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 词根局 — 同源词全族上桌，词根构件反复见面
-        else if (tb && tb.indexOf('f:') === 0) { console.trace('[回顶侦探] 进预览记录: window.bookScroll=' + Math.round(window.bookScroll)); prevBookScroll = window.bookScroll; themePreview = 'fam:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 词族局 — 同根词同屏对照
-        else if (tb && tb.indexOf('c:') === 0) { console.trace('[回顶侦探] 进预览记录: window.bookScroll=' + Math.round(window.bookScroll)); prevBookScroll = window.bookScroll; themePreview = 'conf:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 混淆局 — 易混对同屏对照
+        else if (tb && tb.indexOf('g:') === 0) { prevBookScroll = window.bookScroll; themePreview = tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }
+        else if (tb && tb.indexOf('r:') === 0) { prevBookScroll = window.bookScroll; themePreview = 'root:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 词根局 — 同源词全族上桌，词根构件反复见面
+        else if (tb && tb.indexOf('f:') === 0) { prevBookScroll = window.bookScroll; themePreview = 'fam:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 词族局 — 同根词同屏对照
+        else if (tb && tb.indexOf('c:') === 0) { prevBookScroll = window.bookScroll; themePreview = 'conf:' + tb.slice(2); previewScroll = 0; prevHover = null; uiSnd('open'); }   // 混淆局 — 易混对同屏对照
         }   // else 闭 — 预览页/册列表结案互斥；所有路径落到底部 bookDrag=null 统一清理（词行点读 return 跳清理导致鼠标黏住，2026-12-08 实锤）
       }
       else {
@@ -1859,23 +1848,23 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
         if (card) {                                    // lit/met cards speak the word — the zh float was noise: the card already prints it (user call, 2026-12-07)
           say(card.word, 0.85);
           if (KNOWN[card.word]) {
-            if (rawNow() - knownTapAt < 2) {           // a quick second tap on an 已会 card un-retires it — the otter page's two-depth idiom, one critter two depths; rawNow — the frozen pause clock never advanced, the 2s window would stay armed forever (freeze audit 2026-12-07)
+            if (armTap.word === card.word && rawNow() - armTap.at < 2) {   // 同卡 2s 内第二下才撤销 — the otter page's two-depth idiom, one critter two depths; rawNow — the frozen pause clock never advanced, the 2s window would stay armed forever (freeze audit 2026-12-07)
               delete KNOWN[card.word]; saveKnown();
               floats.push({ txt: '已会已取消 · 回到发牌池', x: W / 2, y: H - 90, t: rawNow(), col: '#7dffb2', life: 1.6, fs: 16 });
               uiSnd('close');
-              knownTapAt = -1e9;
+              armTap = { word: null, at: -1e9 };
             } else {
-              knownTapAt = rawNow();                   // first tap arms the undo — the float tells the parent how; rawNow to match the read above (freeze audit 2026-12-07)
+              armTap = { word: card.word, at: rawNow() };  // first tap arms the undo — the float tells the parent how; rawNow to match the read above (freeze audit 2026-12-07)
               floats.push({ txt: '再点一下取消已会', x: W / 2, y: H - 90, t: rawNow(), col: '#4ecdc4', life: 1.6, fs: 16 });
             }
-          } else if (card.th && card.th.length) {      // 未退役且带组标注的词：两段式「从这词的组开始」— 同一个 2s 窗口惯用语
-            if (rawNow() - knownTapAt < 2) {
+          } else if (card.th && card.th.length) {      // 未退役且带组标注的词：两段式「从这词的组开始」— 同一个 2s 窗口惯用语，布防只认同一张卡
+            if (armTap.word === card.word && rawNow() - armTap.at < 2) {
               themeSel = card.th[0]; saveTheme();
               themeStartWord = card.word;              // 该词锁定本局第一顺位 — startGame 用完即清
               uiSnd('go');
               startGame();                             // state → 'play'，book 页自然让位；块尾的 bookDrag 清理照常跑
             } else {
-              knownTapAt = rawNow();
+              armTap = { word: card.word, at: rawNow() };
               floats.push({ txt: '再点一下从「' + card.th[0] + '」组开始', x: W / 2, y: H - 90, t: rawNow(), col: '#ffe14d', life: 1.6, fs: 15 });
             }
           }
@@ -1903,7 +1892,6 @@ window.addEventListener('wheel', function (e) {        // card book scrolls with
 }, { passive: false });
 function themeWheel(e) {                 // 主题页滚轮 — 同一本书的滚轮语义；预览页滚词表
   if (themePreview) { previewScroll = Math.max(0, Math.min(previewScrollMax(), previewScroll + e.deltaY)); e.preventDefault(); return; }
-  if (window.bookScroll > 80 && themeScrollMax() < 80) console.trace('[回顶侦探] wheel clamp: scroll=' + Math.round(window.bookScroll) + ' max=' + Math.round(themeScrollMax()));
   _bsSkip = true; window.bookScroll = Math.max(0, Math.min(themeScrollMax(), window.bookScroll + e.deltaY)); _bsSkip = false;   // wheel 豁免守门
   e.preventDefault();
 }
@@ -2917,7 +2905,6 @@ function roundRect(x, y, w, h, r) {
 // most icons: Lucide (ISC License) https://lucide-icons.org — 24x24 stroke paths, extracted verbatim
 // hand-drawn originals kept where Lucide has no good animal: tiger dinosaur elephant hamburger
 // hand-drawn 24x24 line-art per word (SVG stroke style) — the icon IS the word's image
-var ICON_PATHS = null;                  // loaded async from icons.json — see loadContent() at the old WORDS slot
 var p2cache = {};
 function getP2(d) { if (!p2cache[d]) p2cache[d] = new Path2D(d); return p2cache[d]; }
 function drawWordIcon(name, x, y, s, col, lw) { // centered at x,y; 24x24 units scaled by s
@@ -3497,7 +3484,7 @@ try {   // [写零守门] 挂存取器：大幅跳零（>300 → <50）且 250ms
     set: function (v) {
       var now = performance.now();
       if (_bsSkip) { _bookScrollV = v; _bsT = now; return; }   // wheel 豁免 — 连续动量事件本就大幅
-      if (_bookScrollV > 300 && v < 50 && now - _bsT < 250 && _bsSt === state && _bsTab === themeTab) { console.trace('[写零拦截·拒绝] ' + Math.round(_bookScrollV) + ' → ' + v + '（' + Math.round(now - _bsT) + 'ms 前还是 ' + Math.round(_bookScrollV) + '，state/tab 未变 — 瞬跳已回滚）'); return; }
+      if (_bookScrollV > 300 && v < 50 && now - _bsT < 250 && _bsSt === state && _bsTab === themeTab) { return; }
       _bsT = now; _bsSt = state; _bsTab = themeTab;
       _bookScrollV = v;
     },
@@ -3506,7 +3493,7 @@ try {   // [写零守门] 挂存取器：大幅跳零（>300 → <50）且 250ms
 } catch (err) { console.warn('[写零拦截] defineProperty 失败:', err.message); }
 var bookPress = null;                   // which book button the finger is down on ('back'/'all'/'lvl'/'save'/'share') — lights until release
 var bookHover = null;                   // desktop pointer rest — same ids, lights fainter than press
-var knownTapAt = -1e9;                  // arm time of the 已会 card's two-tap undo — a quick second tap walks the word back into the pool
+var armTap = { word: null, at: -1e9 };   // 词卡册两段确认的布防态——按卡（词名）绑定：点别的卡只重新布防，不替它确认（原全局 knownTapAt 跨卡泄漏：点已会卡 A 布防、2s 内点带组卡 B 直接触发开局，2026-12-10 修复）
 var bookView = -1;                      // -1 = every level · settings.difficulty = this level only — the two views the parent asked for (2026-12-06)
 function bookCount() {                                    // "owned / total" for the pill label — one truth for draw and width
   if (!WORDS_ALL) return '…';
@@ -3747,10 +3734,11 @@ function wordZh(w) {
   if (!ZH_OF) { ZH_OF = {}; for (var i = 0; i < WORDS_ALL.length; i++) ZH_OF[WORDS_ALL[i].word] = WORDS_ALL[i].zh || ''; }
   return ZH_OF[w] || '';
 }
-function themePool(gid) {               // 组内词条引用 — 选择页词数、发牌池共用一个真相；累计口径 lv ≤ 当前档（超集语义：L7 玩家已学过 L1-L6，组内全部词都可上桌，用户裁定 2026-12-08）— 组内一词都没有的组整组隐身
+function themePool(gid) {               // 组内词条引用 — 选择页词数、发牌池共用一个真相；累计口径 lv ≤ 当前档（超集语义：L7 玩家已学过 L1-L6，组内全部词都可上桌，用户裁定 2026-12-08）— 组内一词都没有的组整组隐身；成员走 GROUP_INDEX 索引，全表扫只做索引未建的兜底
   if (!WORDS_ALL || !gid) return [];
   var lv = settings.difficulty + 1;
-  return WORDS_ALL.filter(function (w) { return w.th && w.th.indexOf(gid) >= 0 && (w.lv || 1) <= lv; });
+  var src = (GROUP_INDEX && GROUP_INDEX[gid]) || WORDS_ALL.filter(function (w) { return w.th && w.th.indexOf(gid) >= 0; });
+  return src.filter(function (w) { return (w.lv || 1) <= lv; });
 }
 function themeRootOf(sel) {             // 'root:<id>' → 词根表行（id/m/w）；非词根局返回 null
   if (!THEMES || !THEMES.roots || !sel || sel.indexOf('root:') !== 0) return null;
@@ -4122,8 +4110,7 @@ function themeRowsFor(tab) {            // 行布局 — draw 与命中共享一
   return themeRowCache[key];
 }
 function themeRows() { return themeRowsFor(themeTab); }
-var _lastScrollMax = -1;
-function themeScrollMax() { var m = Math.max(0, themeRows().h - (H - 150)); if (_lastScrollMax >= 0 && Math.abs(m - _lastScrollMax) > 200) console.trace('[回顶侦探] scrollMax 帧间跳变: ' + Math.round(_lastScrollMax) + ' → ' + Math.round(m) + ' (h=' + Math.round(themeRows().h) + ' H=' + H + ' tab=' + themeTab + ' 档=' + settings.difficulty + ')'); _lastScrollMax = m; return m; }
+function themeScrollMax() { return Math.max(0, themeRows().h - (H - 150)); }
 function themeRowAt(x, y) {             // 指针下的行（__level / 组行 / 对行）— 滚动补偿后判定
   var R = themeRows();
   if (!R.rows.length) return null;
@@ -4182,7 +4169,6 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
     cx.fillText(tlab, tx + twd / 2, T.y + T.h / 2);
   }
   var R = themeRows();
-  if (window.bookScroll > 80 && themeScrollMax() < window.bookScroll - 400) console.trace('[回顶侦探] drawThemes clamp: scroll=' + Math.round(window.bookScroll) + ' max=' + Math.round(themeScrollMax()));
   window.bookScroll = Math.max(0, Math.min(window.bookScroll, themeScrollMax()));
   var rowW = Math.min(W - 24, 600), x0 = W / 2 - rowW / 2;
   var clipTop = 138, clipBot = H - 12;   // tab 栏底 128 — 行滚到这儿才被裁，不穿 tab
@@ -5237,9 +5223,8 @@ function frame() {
     window.bookScroll += bookVel * bdt;
     bookVel *= Math.exp(-2.8 * bdt);
     if (Math.abs(bookVel) < 60) bookVel = 0;               // below a crawl just stop — endless micro-drift reads as lag
-    if (bookVel < -100 && window.bookScroll > 80) console.trace('[回顶侦探] 惯性负速: vel=' + Math.round(bookVel) + ' scroll=' + Math.round(window.bookScroll));
     if (window.bookScroll <= 0) { window.bookScroll = 0; bookVel = 0; }
-    else if (window.bookScroll >= (state === 'themes' ? themeScrollMax() : bookScrollMax())) { if (state === 'themes' && window.bookScroll - themeScrollMax() > 300) console.trace('[回顶侦探] 惯性clamp拽回: scroll=' + Math.round(window.bookScroll) + ' → max=' + Math.round(themeScrollMax()) + ' (h=' + Math.round(themeRows().h) + ' H=' + H + ')'); window.bookScroll = state === 'themes' ? themeScrollMax() : bookScrollMax(); bookVel = 0; }   // hard clamp at both ends: coasting into the edge halts instead of rubber-banding
+    else if (window.bookScroll >= (state === 'themes' ? themeScrollMax() : bookScrollMax())) { window.bookScroll = state === 'themes' ? themeScrollMax() : bookScrollMax(); bookVel = 0; }   // hard clamp at both ends: coasting into the edge halts instead of rubber-banding
   }
   try { update(); draw(); } catch (e) {                    // a thrown error kills the rest of this frame and every frame after it — pin it on-screen so any screenshot IS the diagnosis
     lastErr = e;
