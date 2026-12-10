@@ -75,3 +75,10 @@
 - 词源：ecdict.csv 独立词条——`n. <法>运动队（或比赛队）及其装备`，cet6 tag，词形变化 d:equiped
 - 裁决：不是错拼变体（是词典正式收录的法语借词，同 encore/ballet 类），带 cet6 考纲 tag，不在游戏 words.json 无重复冲突——按 attent 先例保留，D2「严格按考纲定档」原样收录
 - 操作：无改动，batch-9b 25 词维持原样
+
+### keep_no_lv 四词保留无档（2026-12-10 复核归档）
+
+- 现象：words.json 7,133 词中 bear/blue/dinosaur/pizza 四词无 `lv` 字段，游戏侧 `(lv || 1)` 兜底当 L1
+- 来路：recoup-lv4.json 的 `keep_no_lv` 名单——L4 补录合并时对这四个低龄词有意不赋档（非事故）
+- 裁决：保留现状。兜底路径与显式 L1 行为一致（发牌池/累计档/计数全部 `(lv||1)` 口径），改数据零收益
+- 游戏 side note：2026-12-10 发牌排序改 seenMap 前的回归测试即用 pizza 做 L1 due 词验证
