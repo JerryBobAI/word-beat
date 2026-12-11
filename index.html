@@ -162,13 +162,21 @@ var WB = {   // UI copy [zh, en] — WBt() picks; word/sentence translations & r
   newRec: ['★ 新纪录 · 原最佳 ', '★ NEW BEST · was '],
   firstRec: ['首次成绩', 'First run'],
   bestRec: ['最佳 ', 'Best '],
+  tapAgain: ['再点一下从「{n}」组开始', 'Tap again to start "{n}"'],
+  bookAll: ['全部 · ALL', 'ALL WORDS'],
+  bookTier: ['本档 · L{n}', 'LEVEL {n}'],
+  lvlTabN: ['（{n}个）', ' ({n})'],
+  totalOf: ['累计 {n}', '{n} total'],
+  petMore: ['再喂 {n} 个升到 Lv.{l}', '{n} more to reach Lv.{l}'],
+  learnedN: ['已学会 {n} / 100 词', '{n} / 100 WORDS LEARNED'],
+  runN: [' · 第 {n} 局 · ', ' · RUN {n} · '],
   cardsN: ['词卡收集 · CARD BOOK · ', 'CARD BOOK · '],
   cardsUnit: [' 张', ' CARDS'],
   cardsZero: ['词卡收集 · CARD BOOK', 'CARD BOOK'],
   replay: ['再玩一局', 'PLAY AGAIN'],
   saveCardL: ['保存成绩卡', 'SAVE CARD']
 };
-function WBt(k) { var s = WB[k]; return IS_EN ? s[1] : s[0]; }   // named WBt: draw fns own a local clock `t` that would shadow t()
+function WBt(k) { var s = WB[k]; return IS_EN ? s[1] : s[0]; }   // named WBt: draw fns own a local clock `t` that would shadow t(); 插值条目含 {n}/{l} 占位，调用处 WBt(k).replace() 链式填——文案只改字典这一处
 function vName(v) { if (!IS_EN) return v.name; return v.en || (/词/.test(v.name) ? v.name.replace('词', 'words') : v.name); }   // picker rows: a real en name wins ('500 词'→'STARTER'); the 词-replace is the heuristic for entries that never got one ('600 词'→'600 words', '钢琴'→its en)
 var SHOT = /[?&]shot=/.test(location.search); // shot=1: play scene, shot=2: result scene
 var SHOTCL = 0; try { SHOTCL = parseFloat(location.search.match(/[?&]cl=([\d.]+)/)[1]) || 0; } catch (e) {} // &cl= freezes the shot clock at a chosen moment (e.g. breathe-peak phase)
@@ -2158,7 +2166,7 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
               startGame();                             // state → 'play'，book 页自然让位；块尾的 bookDrag 清理照常跑
             } else {
               armTap = { word: card.word, at: rawNow() };
-              floats.push({ txt: IS_EN ? 'Tap again to start "' + card.th[0] + '"' : '再点一下从「' + card.th[0] + '」组开始', x: W / 2, y: H - 90, t: rawNow(), col: '#ffe14d', life: 1.6, fs: 15 });
+              floats.push({ txt: WBt('tapAgain').replace('{n}', card.th[0]), x: W / 2, y: H - 90, t: rawNow(), col: '#ffe14d', life: 1.6, fs: 15 });
             }
           }
         }
@@ -3371,9 +3379,9 @@ var SETTING_ROWS = [
   { key: 'themes', label: '主题册',             en: 'THEME BOOK', tab: 5, nav: true },
   { key: 'pet',    label: '獭獭 · 喂扇贝',      en: 'OTTER',     tab: 5, nav: true },
   { key: 'syncCode', label: '跨设备同步',       en: 'SYNC',      tab: 5, info: true },   // label 动态覆盖：同步码或「未关联」；行右双 icon 生成↑/输入↓，副行显示最近一次同步结果
-  { key: 'author', label: '作者 JerryBobAI',    en: 'AUTHOR',    tab: 5, link: 'https://github.com/JerryBobAI' },
-  { key: 'site',   label: '个人网站 jerrybob.com', en: 'WEBSITE',  tab: 5, link: 'https://jerrybob.com' },
-  { key: 'onemac', label: '造物站 onemac.fun',  en: 'CREATIONS', tab: 5, link: 'https://onemac.fun' },
+  { key: 'author', label: '作者 JerryBobAI',    en: 'AUTHOR',    enSub: 'JerryBobAI', tab: 5, link: 'https://github.com/JerryBobAI' },
+  { key: 'site',   label: '个人网站 jerrybob.com', en: 'WEBSITE',  enSub: 'jerrybob.com', tab: 5, link: 'https://jerrybob.com' },
+  { key: 'onemac', label: '造物站 onemac.fun',  en: 'CREATIONS', enSub: 'onemac.fun', tab: 5, link: 'https://onemac.fun' },
   { key: 'version', label: '版本',              en: 'BUILD',     tab: 5, info: true }
 ];
 SETTING_ROWS.forEach(function (r) {    // self-heal stale saved values: an out-of-range tier (saved before the list shrank) reads undefined at draw time and blanks the row
@@ -3520,10 +3528,13 @@ function drawSettingsPanel() {
     cx.font = '600 17px ' + FONT;
     var lbl = r.key === 'version' ? (BUILD_STAMP || BUILD || WBt('verNone'))
             : r.key === 'syncCode' ? (syncCode ? WBt('syncLbl') + fmtCode(syncCode) : WBt('syncNone')) : (IS_EN ? r.en : r.label);   // version/syncCode are live rows: deployed copies carry BUILD_STAMP (sed-injected) while BUILD only fills from the dev server's HEAD — reading BUILD alone left production at 版本 … forever
-    cx.fillText(lbl, b.x + 62, ry - 4);   // rows are two-line in BOTH languages — the old m.en gate was hardcoded true, the offset is unconditional now
-    cx.fillStyle = dim ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.38)';
-    cx.font = '10px ' + FONT;
-    cx.fillText(r.key === 'syncCode' ? (syncMsg || WBt('syncSub')) : (IS_EN ? r.label : r.en), b.x + 62, ry + 13);   // the sub line always mirrors the other language — EN hiding it left AUTHOR with no JerryBobAI anywhere on the row
+    var twoLine = !IS_EN || r.enSub !== undefined || r.key === 'syncCode';   // zh 恒双行（主 zh + 副 en）；EN 只在有真副行数据（enSub）或动态 sync 行才双行——词卡册这类自解释行单行居中，不再画中文回显
+    cx.fillText(lbl, b.x + 62, ry + (twoLine ? -4 : 0));
+    if (twoLine) {
+      cx.fillStyle = dim ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.38)';
+      cx.font = '10px ' + FONT;
+      cx.fillText(r.key === 'syncCode' ? (syncMsg || WBt('syncSub')) : (IS_EN ? r.enSub : r.en), b.x + 62, ry + 13);
+    }
     if (r.info) {                                      // display-only row: no control on the right…
       if (r.key === 'syncCode') { drawSyncIcon(b.x + b.w - 74, ry, true, syncBusy); drawSyncIcon(b.x + b.w - 30, ry, false, syncBusy); }   // …except the sync row's pair: 生成↑ (left) / 输入↓ (right) — 中心间隔 44px，盒(±10)边缘间隙 24px 不粘连
     }
@@ -3984,7 +3995,6 @@ function drawBook() {
   var seg = bookSeg();                   // the 全部/本档 view switch sits under the title, the summary line under the switch (user call 2026-12-06)
   var views = [seg.all, seg.lvl];
   var segIds = ['all', 'lvl'];
-  var labels = [['全部', 'ALL'], ['本档', 'L' + (settings.difficulty + 1)]];
   var pool = bookPool();
   for (var i = 0; i < 2; i++) {   // var i leads the function — the summary loop that used to declare it moved into bookSummary()
     var on = (i === 0) === (bookView < 0);
@@ -3996,7 +4006,7 @@ function drawBook() {
     roundRect(v.x, v.y, v.w, v.h, v.h / 2); cx.stroke();
     cx.fillStyle = on ? '#4ecdc4' : hot ? 'rgba(255,255,255,0.9)' : 'rgba(255,255,255,0.55)';
     cx.font = '600 14px ' + FONT;
-    cx.fillText(IS_EN ? (i === 0 ? 'ALL WORDS' : 'LEVEL ' + (settings.difficulty + 1)) : labels[i][0] + ' · ' + labels[i][1], v.x + v.w / 2, v.y + v.h / 2);
+    cx.fillText(i === 0 ? WBt('bookAll') : WBt('bookTier').replace('{n}', settings.difficulty + 1), v.x + v.w / 2, v.y + v.h / 2);   // labels 数组随这条退役
   }
   cx.fillStyle = '#8a93ad'; cx.font = (W < 560 ? 11 : 13) + 'px ' + FONT;   // the counts line grew a total — phones step down to keep one line
   cx.fillText(bookSummary(pool), W / 2, 118);
@@ -4530,7 +4540,7 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.85)';
       cx.font = '600 16px ' + FONT;
       var tabN = R.total || 0;           // 括号备注当前 tab 的内容总数 — 含折叠组里的行（行数遍历在折叠后会少算，themeRowsFor 生成时统计，用户 2026-12-08）
-      cx.fillText(WBt('lvlRowL') + (settings.difficulty + 1) + (IS_EN ? ' (' + tabN + ')' : '（' + tabN + '个）'), x0 + 20, cy);
+      cx.fillText(WBt('lvlRowL') + (settings.difficulty + 1) + WBt('lvlTabN').replace('{n}', tabN), x0 + 20, cy);
       cx.textAlign = 'right';            // 右端 › — 这行是选择器入口不是开局键（用户裁定 2026-12-08）
       cx.fillStyle = 'rgba(255,255,255,0.4)';
       cx.font = '600 18px ' + FONT;
@@ -4626,7 +4636,7 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       cx.textAlign = 'right';
       cx.fillStyle = on ? 'rgba(255,255,255,0.92)' : 'rgba(255,255,255,0.45)';
       cx.font = '600 12px ' + FONT;
-      cx.fillText(IS_EN ? vName(LEVELS[li2]) + ' total' : '累计 ' + LEVELS[li2].name, lb.x + lb.w - 34, ly + lb.rh / 2);   // name = 词表实际累计词数（loadContent 算好）
+      cx.fillText(WBt('totalOf').replace('{n}', vName(LEVELS[li2])), lb.x + lb.w - 34, ly + lb.rh / 2);   // name = 词表实际累计词数（loadContent 算好）
       cx.textAlign = 'center'; cx.textBaseline = 'alphabetic';
     }
   }
@@ -4875,7 +4885,7 @@ function drawPet() {                                     // the feeding page —
   cx.fillStyle = '#ffe14d';
   cx.fillText(wal, walX + 26 + 8 + walW / 2, H * 0.645);
   cx.font = '15px ' + FONT; cx.fillStyle = '#8a93ad';    // level ladder, the whole system in one line
-  cx.fillText(IS_EN ? (30 - PET.fed % 30) + ' more to reach Lv.' + (petLv() + 1) : '再喂 ' + (30 - PET.fed % 30) + ' 个升到 Lv.' + (petLv() + 1), W / 2, H * 0.695);
+  cx.fillText(WBt('petMore').replace('{n}', 30 - PET.fed % 30).replace('{l}', petLv() + 1), W / 2, H * 0.695);
   cx.font = '600 19px ' + FONT; cx.fillStyle = '#b8c4e0';
   cx.fillText(otterLine(), W / 2, H * 0.735);
   var a = 0.5 + 0.5 * Math.sin(t * 3);
@@ -5182,7 +5192,7 @@ function buildCard() {                  // 900×1200 share card — the artifact
   g.fillText(WBt('badgesL'), 450, 648);
   drawBadgeRow(g, 450, 742, 52);
   g.fillStyle = '#ccc'; g.font = '600 24px ' + FONT;
-  g.fillText(IS_EN ? learned + ' / 100 WORDS LEARNED' : '已学会 ' + learned + ' / 100 词', 450, 928);
+  g.fillText(WBt('learnedN').replace('{n}', learned), 450, 928);
   g.fillStyle = 'rgba(255,255,255,0.08)';
   g.fillRect(166, 966, 568, 20);
   var pw = Math.min(568, 568 * learned / 100);
@@ -5249,7 +5259,7 @@ function drawResult() {
   while (titleFs > (t5 ? 20 : 24) && cx.measureText('SESSION COMPLETE').width > W - 32) { titleFs -= 2; cx.font = '600 ' + titleFs + 'px ' + FONT; }
   cx.fillStyle = '#fff';
   cx.fillText('SESSION COMPLETE', W / 2, titleY);
-  var metaLine = dateStr + ' · L' + (settings.difficulty + 1) + (IS_EN ? ' · RUN ' + ACH.games + ' · ' : ' · 第 ' + ACH.games + ' 局 · ') +
+  var metaLine = dateStr + ' · L' + (settings.difficulty + 1) + WBt('runN').replace('{n}', ACH.games) +
     (runRecFlag === 'new' ? WBt('newRec') + runRecPrev : runRecFlag === 'first' ? WBt('firstRec') : WBt('bestRec') + (ACH.best || 0));
   var metaFs = t5 ? 14 : 19;
   cx.font = metaFs + 'px ' + FONT;
