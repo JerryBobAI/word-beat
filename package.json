@@ -1,0 +1,10 @@
+{
+  "name": "word-beat",
+  "private": true,
+  "description": "零构建单文件音游——package.json 只为 npm test 一键跑测试，游戏本体零依赖不经过这里",
+  "scripts": {
+    "test": "node tests/run-all.mjs",
+    "serve": "python3 -m http.server 8137",
+    "lan": "node tests/lan-server.mjs"
+  }
+}

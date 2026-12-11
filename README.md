@@ -34,6 +34,7 @@ voice/        词与音节朗读音频（63,345 个片段，切片自 2,541 个�
 bgm.mp3       背景音乐 loop（20.2s = 32 拍 @96 BPM，与节拍器网格锁相；-30 LUFS 轻柔垫底，TTS 朗读时 duck 到 55%）
 icons.json    词卡插画 path 库（2,134 组矢量图案）
 tools/        词表、主题标注与语音切片生成工具
+tests/        测试资产（npm test 一键全跑 50 用例：worker 单测 25 + 前端回归 25）
 ```
 
 ## 部署（onemac.fun）
