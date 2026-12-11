@@ -5,6 +5,8 @@ const results = [];
 const rec = (name, pass, info) => { results.push({ name, pass, info }); console.log(`${pass ? 'PASS' : 'FAIL'}  ${name}${info ? '  — ' + info : ''}`); };
 
 const browser = await chromium.launch({ headless: true, args: ['--mute-audio'] });
+const killBrowser = () => { try { browser.close(); } catch {} };   // 杀父必须带子：超时/杀 node 不留孤儿 Chrome
+process.on('exit', killBrowser); process.on('SIGINT', () => { killBrowser(); process.exit(130); }); process.on('SIGTERM', () => { killBrowser(); process.exit(143); });
 const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
 const page = await ctx.newPage();
 const pageErrors = [];
@@ -150,4 +152,4 @@ await freshLoad();
 await browser.close();
 const failed = results.filter(r => !r.pass);
 console.log(`\n==== ${results.length - failed.length}/${results.length} 通过 ====`);
-process.exit(0);
+process.exit(failed.length ? 1 : 0);

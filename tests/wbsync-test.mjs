@@ -95,6 +95,20 @@ r = await j(await worker.fetch(new Request(`${URL0}/api/wb-sync?code=${CODE}`, {
 }), env));
 rec('set 异形被闸为 null/保留原值不炸', r.status === 200);
 
+// 8d. set.at 毫秒级完整性：绝不能被 int32 截断（实锤：|0 使 2026-12-17 前后翻负、后写者赢整个反转）
+const NOW = Date.now();
+r = await j(await worker.fetch(new Request(`${URL0}/api/wb-sync?code=${CODE}`, {
+  method: 'PUT', headers: { 'content-type': 'application/json' },
+  body: JSON.stringify({ data: { ...devB, set: { v: { difficulty: 5 }, at: NOW } } }),
+}), env));
+rec('set.at 毫秒时间戳原样保存（不截断）', r.body.data.set.at === NOW, `at=${r.body.data.set.at} 期望=${NOW}`);
+const NOW2 = NOW + 60000;
+r = await j(await worker.fetch(new Request(`${URL0}/api/wb-sync?code=${CODE}`, {
+  method: 'PUT', headers: { 'content-type': 'application/json' },
+  body: JSON.stringify({ data: { ...devB, set: { v: { difficulty: 6 }, at: NOW2 } } }),
+}), env));
+rec('set 毫秒 at 更大者赢', r.body.data.set.v.difficulty === 6 && r.body.data.set.at === NOW2, `difficulty=${r.body.data.set.v.difficulty}`);
+
 // 8c. 读闸：GET per-IP 每日 100（独立额度，与写闸互不占）；404 固定延迟掐时序探测
 {
   const ipHdr = { 'cf-connecting-ip': '9.9.9.9' };   // 独立 IP：不污染前面用例的默认 IP 额度
@@ -103,11 +117,13 @@ rec('set 异形被闸为 null/保留原值不炸', r.status === 200);
   rec('404 no-code 带固定延迟（>=45ms）', r.status === 404 && Date.now() - t0 >= 45, `${Date.now() - t0}ms`);
   let got429read = false, okN = 0;
   for (let i = 0; i < 101; i++) {
-    const rr = await worker.fetch(new Request(`${URL0}/api/wb-sync?code=${CODE}`, { headers: ipHdr }), env);
+    const rr = await worker.fetch(new Request(`${URL0}/api/wb-sync?code=ZZZZZZ`, { headers: ipHdr }), env);   // 未知码=探测路径，404 计数
     if (rr.status === 429) { got429read = true; break; }
     okN++;
   }
-  rec('GET 每日 100 次后读闸 429', got429read && okN === 99, `通过 ${okN} 次后触发（延迟用例已耗 1 次额度）`);
+  rec('GET 探测每日 100 次后读闸 429', got429read && okN === 99, `通过 ${okN} 次后触发（延迟用例已耗 1 次额度）`);
+  r = await j(await worker.fetch(new Request(`${URL0}/api/wb-sync?code=${CODE}`, { headers: ipHdr }), env));
+  rec('读闸满后合法读仍 200（命中不计数）', r.status === 200);
   r = await j(await worker.fetch(new Request(`${URL0}/api/wb-sync?code=${CODE}`, {
     method: 'PUT', headers: { 'content-type': 'application/json', 'cf-connecting-ip': '9.9.9.9' },
     body: JSON.stringify({ data: devA }),

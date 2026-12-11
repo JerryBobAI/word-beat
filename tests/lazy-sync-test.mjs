@@ -6,6 +6,8 @@ const results = [];
 const rec = (name, pass, info) => { results.push({ name, pass }); console.log(`${pass ? 'PASS' : 'FAIL'}  ${name}${info ? '  — ' + info : ''}`); };
 
 const browser = await chromium.launch({ headless: true, args: ['--mute-audio'] });
+const killBrowser = () => { try { browser.close(); } catch {} };   // 杀父必须带子：超时/杀 node 不留孤儿 Chrome
+process.on('exit', killBrowser); process.on('SIGINT', () => { killBrowser(); process.exit(130); }); process.on('SIGTERM', () => { killBrowser(); process.exit(143); });
 const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
 const page = await ctx.newPage();
 const pageErrors = [];
@@ -106,14 +108,16 @@ const ev = (fn, arg) => page.evaluate(fn, arg);
 // ---------- 4b. 设置随码同步：远端 set.at 更新 → 输入后本机设置跟随
 {
   await freshLoad();
-  kv.set('SET678', JSON.stringify({ d: { ach: { unlocked: {}, words: {}, defuseTotal: 0, games: 0, best: 0, total: 0, hist: [] }, pet: { sc: 0, fed: 0, last: 0 }, prog: {}, review: {}, known: {}, set: { v: { difficulty: 3, bgm: 0, tick: 0 }, at: 9999 } }, at: Date.now() }));
+  const REMOTE_AT = Date.now() - 60000;   // 毫秒级真实量级（小数字曾掩盖 int32 截断 bug）
+  kv.set('SET678', JSON.stringify({ d: { ach: { unlocked: {}, words: {}, defuseTotal: 0, games: 0, best: 0, total: 0, hist: [] }, pet: { sc: 0, fed: 0, last: 0 }, prog: {}, review: {}, known: {}, set: { v: { difficulty: 3, bgm: 0, tick: 0 }, at: REMOTE_AT } }, at: Date.now() }));
   await ev(() => { settings.difficulty = 0; settings.bgm = 1; settingsAt = 0; });   // 模拟「从没动过设置」——不调 saveSet（它会把 at 刷成 now）
   await page.evaluate(() => { window.prompt = () => 'SET678'; });
   await ev(() => { syncAct('pull'); });
   await page.waitForFunction('window.syncBusy === false && window.syncMsg && window.syncMsg.indexOf("已收进") >= 0', null, { timeout: 8000 });
-  const st = await ev(() => ({ diff: settings.difficulty, bgm: settings.bgm, grade: GRADE, caps: settings.keycaps }));
+  const st = await ev(() => ({ diff: settings.difficulty, bgm: settings.bgm, grade: GRADE, caps: settings.keycaps, sat: settingsAt }));
   rec('设置同步: 输入后难度/音效跟随远端（L4）', st.diff === 3 && st.bgm === 0 && st.grade === 4 && st.caps === 1,
     `难度=${st.diff} bgm=${st.bgm} GRADE=${st.grade} keycaps=${st.caps}`);
+  rec('设置同步: apply 带远端 at（收进不冒充作者）', st.sat === REMOTE_AT, `settingsAt=${st.sat} 期望=${REMOTE_AT}`);
 }
 
 // ---------- 4c. 「生成」icon 坐标命中（drawSyncIcon 左侧热区）

@@ -671,7 +671,7 @@ var IS_TOUCH = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);
 if (/[?&]touch/.test(location.search)) IS_TOUCH = true;   // staging: audit the touch-only path on a desktop
 var settingsAt = 0;   // 设置最后修改时刻（毫秒）— 同步合并「谁最近改过听谁的；从没改过的设备跟随」的判据
 try { settingsAt = parseInt(localStorage.getItem('wb-settings-at') || '0', 10) || 0; } catch (e) {}
-function saveSet() { try { settingsAt = Date.now(); localStorage.setItem('wb-settings', JSON.stringify(settings)); localStorage.setItem('wb-settings-at', String(settingsAt)); } catch (e) {} }
+function saveSet(stamp) { try { settingsAt = typeof stamp === 'number' ? stamp : Date.now(); localStorage.setItem('wb-settings', JSON.stringify(settings)); localStorage.setItem('wb-settings-at', String(settingsAt)); } catch (e) {} }   // stamp：同步落地时带远端 at——收进不算「改过」，本机仍是跟随方
 var ACH = { unlocked: {}, defuseTotal: 0, words: {}, games: 0, best: 0, total: 0, hist: [] };   // badge wall + lifetime counters + score memory (best/total/hist, pov-ride-world's pov.best + chHistory borrow) — the collection loop's long memory
 var runRecFlag = null, runRecPrev = 0;                 // this run vs the lifetime best: 'new' broke it, 'first' is the maiden run — the result card reads these
 try {                                                   // only known shapes merge back; stale or foreign payloads can't poison it
@@ -742,7 +742,7 @@ function saveRun() {
 // 同步码：无账号跨设备进度同步。6 位码即凭证，服务端（one-mac worker.js /api/wb-sync）
 // 只按「并集 / 最大值 / 更早 due」合并——与这里 mergeSync 同构，改一处必改另一处。
 // 任何设备的写入都无法破坏另一台的进度：最坏后果是多掌握几个词。
-// settings / run / theme 是设备本地偏好，不进同步包。
+// settings 随码同步（settingsAt 后写者赢：谁最近改过听谁）；run / theme 是设备本地偏好，不进同步包。
 var syncCode = null;
 try { var scc = JSON.parse(localStorage.getItem('wb-sync-code') || 'null'); if (scc && /^[2-9A-HJKMNP-Z]{6}$/.test(scc)) syncCode = scc; } catch (e) {}
 var syncBusy = false, syncMsg = null;                   // syncMsg：最近一次同步动作的结果，落在「跨设备同步」行副行位
@@ -750,7 +750,7 @@ function fmtCode(c) { return c.slice(0, 3) + '-' + c.slice(3); }
 function saveSyncCode() { try { localStorage.setItem('wb-sync-code', JSON.stringify(syncCode)); } catch (e) {} }
 function syncPack() {                                   // 本机可同步数据快照（settings 跟随「谁最近改过」判据 settingsAt）
   return { ach: { unlocked: ACH.unlocked, defuseTotal: ACH.defuseTotal, words: ACH.words, games: ACH.games, best: ACH.best, total: ACH.total, hist: ACH.hist },
-           pet: PET, prog: prog, review: REVIEW, known: KNOWN, set: { v: settings, at: settingsAt | 0 } };
+           pet: PET, prog: prog, review: REVIEW, known: KNOWN, set: { v: settings, at: settingsAt } };   // at 是毫秒时间戳——绝不能 | 0（int32 截断，2026-12-17 前后翻负，后写者赢整个反转）
 }
 function syncNorm(d) {                                  // 空档案/半档防御：远端 d:{} 时各子对象补零值 — 与 worker wbSyncMerge 的 ?. 兜底同义
   var a = d && d.ach && typeof d.ach === 'object' ? d.ach : {};
@@ -837,7 +837,7 @@ function syncApply(d) {                                 // 合并结果落地本
   if (s && s.v && typeof s.v === 'object') {
     for (var sk in settings) if (sk in s.v) settings[sk] = s.v[sk];
     settings.keycaps = settings.difficulty >= 2 ? 1 : 0; GRADE = settings.difficulty + 1;   // 派生项跟随（settingsTap 的难度切换同款）
-    saveSet();
+    saveSet(s.at);                                      // 带远端 at：收进不刷 now——否则本机冒充「刚改过」，作者后续的真编辑会被自己反转掉
   }
   saveAch(); saveProg(); saveReview(); saveKnown();
 }
