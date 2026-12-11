@@ -3374,7 +3374,7 @@ function drawSettingsPanel() {
       cx.fillText(r.key === 'syncCode' ? (syncMsg || '与另一台设备共用进度 · 无账号') : r.en, b.x + 62, ry + 13);
     }
     if (r.info) {                                      // display-only row: no control on the right…
-      if (r.key === 'syncCode') { drawSyncIcon(b.x + b.w - 118, ry, true, syncBusy); drawSyncIcon(b.x + b.w - 30, ry, false, syncBusy); }   // …except the sync row's pair: 生成↑ (left) / 输入↓ (right) — 中心间隔 88px，盒(±10)不重叠
+      if (r.key === 'syncCode') { drawSyncIcon(b.x + b.w - 74, ry, true, syncBusy); drawSyncIcon(b.x + b.w - 30, ry, false, syncBusy); }   // …except the sync row's pair: 生成↑ (left) / 输入↓ (right) — 中心间隔 44px，盒(±10)边缘间隙 24px 不粘连
     }
     else if (r.link || r.nav) {                        // right-edge glyph: link rows leave the app (external-link), nav rows open a page inside it (chevron) — the old outward-arrow read as a tangle and lied for the in-app book (user call, 2026-12-07)
       var ax = b.x + b.w - 46;
@@ -3590,8 +3590,8 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
     if (r.link) { window.open(r.link, '_blank'); return; }   // about rows jump out — a tap is a user gesture, so no popup block
     if (r.key === 'syncCode') {                       // 双 icon 命中：热区与绘制中心对齐（gen 画在 sxr-88、pull 在 sxr-30），无缝连续区间
       var sxr = b.x + b.w - 30;
-      if (x >= sxr - 44) { syncAct('pull'); return; }   // 输入↓ 区 [-44, +∞)——icon 中心 sxr-30
-      if (x >= sxr - 110) { syncAct('gen'); return; }   // 生成↑ 区 [-110, -44)——icon 中心 sxr-88
+      if (x >= sxr - 22) { syncAct('pull'); return; }   // 输入↓ 区 [-22, +∞)——icon 中心 sxr（贴右，与其他行控件同列）
+      if (x >= sxr - 66) { syncAct('gen'); return; }    // 生成↑ 区 [-66, -22)——icon 中心 sxr-44；两区以中心中点 sxr-22 分界、无缝连续
       return;
     }
     if (r.info) return;                               // display-only: version row ignores taps
