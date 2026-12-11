@@ -4847,7 +4847,7 @@ function petPills() {                                    // feeding page geometr
   var can = PET.sc >= 5;
   return {
     back: { x: 24, y: 44, w: 40, h: 40 },   // centre (44,64) rides the page-title line — bookBack's 14,24 hugs the corner and rows to the book's own 44px title, not this page's 64px one (real-device catch 2026-12-07)
-    feed: { x: W / 2 - 110, y: H * 0.76, w: 220, h: 48, can: can },
+    feed: { x: W / 2 - Math.min(240, W - 48) / 2, y: H * 0.76, w: Math.min(240, W - 48), h: 48, can: can },   // 220→240 cap: EN 'Out of scallops — play a run' (≈285px) blew the pill's sides; phones still keep a 24px margin each
     otter: { x: W / 2, y: H * 0.40, r: 96 }   // the critter itself answers a poke — same disc discipline as the hit-boxes: radius > drawn body
   };
 }
@@ -4893,8 +4893,9 @@ function drawPet() {                                     // the feeding page —
   cx.lineWidth = 3;
   roundRect(pp.feed.x, pp.feed.y, pp.feed.w, pp.feed.h, 24); cx.stroke();
   cx.fillStyle = pp.feed.can ? 'rgba(255,255,255,' + (0.55 + 0.45 * a) + ')' : 'rgba(255,255,255,0.88)';
-  cx.font = '600 20px ' + FONT;
-  cx.fillText(pp.feed.can ? WBt('feed5') : WBt('needPlay'), W / 2, pp.feed.y + pp.feed.h / 2);
+  var bl = pp.feed.can ? WBt('feed5') : WBt('needPlay'), blF = 20;   // shrink to fit the pill, same gate as the result metaLine
+  while (blF > 14 && cx.measureText(bl).width > pp.feed.w - 24) { blF--; cx.font = '600 ' + blF + 'px ' + FONT; }
+  cx.fillText(bl, W / 2, pp.feed.y + pp.feed.h / 2);
   cx.strokeStyle = 'rgba(255,255,255,0.3)'; cx.lineWidth = 2;   // the back pill, book-page kin
   roundRect(pp.back.x, pp.back.y, pp.back.w, pp.back.h, pp.back.h / 2); cx.stroke();
   cx.fillStyle = 'rgba(255,255,255,0.75)';
@@ -5147,9 +5148,11 @@ function drawBadgeRow(g, cx0, cy0, r, capFs) {   // the five-badge wall: halo-li
     g.strokeStyle = owned ? b.hue : 'rgba(138,147,173,0.35)'; g.stroke();
     g.shadowBlur = 0;
     drawBadgeIcon(g, b.id, 0, 0, r * 0.52, b.hue, !owned);   // locked shows the shape in grey — a goal, not a question mark
-    g.font = '600 ' + Math.max(8, capFs || Math.max(10.5, Math.round(r * 0.24))) + 'px ' + FONT;
+    var cap = IS_EN ? b.en : b.name, capF = Math.max(8, capFs || Math.max(10.5, Math.round(r * 0.24)));
+    while (capF > 8 && g.measureText(cap).width > gap - 6) capF--;   // EN captions ('100-WORD CLUB' ≈85px) outrun the 74px neighbour gap — shrink to fit; zh 四字 never triggers
+    g.font = '600 ' + capF + 'px ' + FONT;
     g.fillStyle = fresh ? b.hue : (owned ? 'rgba(255,255,255,0.78)' : 'rgba(138,147,173,0.55)');
-    g.fillText(IS_EN ? b.en : b.name, 0, r + (capFs ? Math.round(capFs * 1.35) : 15));
+    g.fillText(cap, 0, r + (capFs ? Math.round(capFs * 1.35) : 15));
     g.restore();
   }
   g.restore();
