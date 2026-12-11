@@ -22,7 +22,14 @@
  * Demo synth: metronome kick via WebAudio, syllable/word voice via speechSynthesis.
  * ?shot=1 : headless screenshot mode (no audio, auto-start, fixed seed lanes).
  */
-var IS_EN = new URLSearchParams(location.search).get('lang') === 'en';   // ?lang=en — English UI; no param = the Chinese default, byte-exact
+var IS_EN = (function () {   // ?lang=en — English UI; the choice persists like every other preference (wb-settings/wb-theme/wb-pet): URL param wins and is remembered, ?lang=zh or any other value resets, no param reads the memory so a main-screen relaunch stays EN
+  var p = new URLSearchParams(location.search).get('lang');
+  try {
+    if (p !== null) localStorage.setItem('wb-lang', p === 'en' ? 'en' : '');
+    else p = localStorage.getItem('wb-lang') || '';
+  } catch (e) {}
+  return p === 'en';
+})();
 if (IS_EN) document.title = 'Word Beat \u00b7 Syllable Rhythm Game';          // static <title> 单词节拍 Word Beat stays for zh
 var WB = {   // UI copy [zh, en] — WBt() picks; word/sentence translations & root glosses are DATA and stay zh on purpose
   // sync flow
@@ -162,7 +169,7 @@ var WB = {   // UI copy [zh, en] — WBt() picks; word/sentence translations & r
   saveCardL: ['保存成绩卡', 'SAVE CARD']
 };
 function WBt(k) { var s = WB[k]; return IS_EN ? s[1] : s[0]; }   // named WBt: draw fns own a local clock `t` that would shadow t()
-function vName(v) { if (!IS_EN) return v.name; return /词/.test(v.name) ? v.name.replace('词', 'words') : (v.en || v.name); }   // picker rows: '500 词'→'500 words', '钢琴'→v.en
+function vName(v) { if (!IS_EN) return v.name; return v.en || (/词/.test(v.name) ? v.name.replace('词', 'words') : v.name); }   // picker rows: a real en name wins ('500 词'→'STARTER'); the 词-replace is the heuristic for entries that never got one ('600 词'→'600 words', '钢琴'→its en)
 var SHOT = /[?&]shot=/.test(location.search); // shot=1: play scene, shot=2: result scene
 var SHOTCL = 0; try { SHOTCL = parseFloat(location.search.match(/[?&]cl=([\d.]+)/)[1]) || 0; } catch (e) {} // &cl= freezes the shot clock at a chosen moment (e.g. breathe-peak phase)
 var RECDEBUG = /[?&]recdebug=/.test(location.search); // recdebug=1: mic chain diagnosis drawn top-left for real-device runs
@@ -3146,7 +3153,9 @@ function draw() {
     cx.font = '600 54px ' + FONT;
     cx.fillText('PAUSED', W / 2, H * 0.45);
     cx.font = '20px ' + FONT; cx.fillStyle = 'rgba(255,255,255,0.65)';
-    cx.fillText(WBt('pauseHint'), W / 2, H * 0.45 + 48);
+    var ph = WBt('pauseHint'), phFs = 20;                       // EN copy outruns a phone width — shrink to fit, same gate as the result metaLine (zh sits ~60px under the gate and never triggers)
+    while (phFs > 12 && cx.measureText(ph).width > W - 32) { phFs--; cx.font = phFs + 'px ' + FONT; }
+    cx.fillText(ph, W / 2, H * 0.45 + 48);
     cx.textBaseline = 'alphabetic';
     cx.globalAlpha = 1;                  // never leak the veil's alpha into what draws after it
   }
@@ -3384,7 +3393,7 @@ function setRowCy(b, m, i) {           // 行 i 的中心 y — draw / panelHit 
   return b.y + m.headH + m.tabH + i * m.rowH + m.rowH / 2 - setScroll;
 }
 function panelMetrics() {              // 面板总高 + chrome 恒定（用户实锤 2026-12-08 二改：旧口径「按当前 tab 行数自适应」只在行多的 tab 压 chrome，tab 条跟着行数忽高忽低）— 装不下滚（scrollMax）；装得下保持设计行高顶起排、底部留白，不硬摊（三改同日：1.45× 摊开让 3 行开关 tab 行距大到丑）
-  var m = { headH: PANEL.headH, tabH: PANEL.tabH, rowH: PANEL.rowH, pad: PANEL.pad, en: true };
+  var m = { headH: PANEL.headH, tabH: PANEL.tabH, rowH: PANEL.rowH, pad: PANEL.pad };
   var chrome = m.headH + m.tabH + m.pad;
   m.contentH = Math.min(H - 20 - chrome, Math.max(110, Math.floor(H * 0.7) - chrome));   // 固定内容区：视口 70% 减 chrome；矮窗（横屏）钳进视口，下限 110 保底
   var rows = tabRows().length;       // 成绩/历史自绘 tab 这里是 0 — 直接画进固定 contentH，不再补等效行数（旧塌缩防御随旧口径退役）
@@ -3492,8 +3501,10 @@ function drawSettingsPanel() {
     if (on) { cx.fillStyle = 'rgba(78,205,196,0.22)'; roundRect(tx, ty + 3, segW, m.tabH - 6, 14); cx.fill(); }   // fills its whole third — no gaps at either end
     cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.45)';
     cx.font = '600 17px ' + FONT;
-    cx.fillText(IS_EN ? TABS[ti].en : TABS[ti].name, tx + segW / 2, ty + m.tabH / 2 + (m.en ? -8 : 0));
-    if (m.en && !IS_EN) { cx.fillStyle = on ? 'rgba(78,205,196,0.55)' : 'rgba(255,255,255,0.22)'; cx.font = '10px ' + FONT; cx.fillText(TABS[ti].en, tx + segW / 2, ty + m.tabH / 2 + 10); }
+    var tl = IS_EN ? TABS[ti].en : TABS[ti].name, tfs = 17;   // EN word labels outrun a phone segment (HISTORY ≈68px vs segW ≈56px) — shrink to fit, zh 两字 never triggers
+    while (tfs > 11 && cx.measureText(tl).width > segW - 6) { tfs--; cx.font = '600 ' + tfs + 'px ' + FONT; }
+    cx.fillText(tl, tx + segW / 2, ty + m.tabH / 2 + (IS_EN ? 0 : -8));   // zh rides the two-line layout (en label below); EN is single-line, so it centres on the segment
+    if (!IS_EN) { cx.fillStyle = on ? 'rgba(78,205,196,0.55)' : 'rgba(255,255,255,0.22)'; cx.font = '10px ' + FONT; cx.fillText(TABS[ti].en, tx + segW / 2, ty + m.tabH / 2 + 10); }
   }
   var rows = tabRows();
   if (rows.length) {                     // 行列表裁进固定内容区 — 溢出滚动（scrollMax），不再压缩行高硬塞
@@ -3509,12 +3520,10 @@ function drawSettingsPanel() {
     cx.font = '600 17px ' + FONT;
     var lbl = r.key === 'version' ? (BUILD_STAMP || BUILD || WBt('verNone'))
             : r.key === 'syncCode' ? (syncCode ? WBt('syncLbl') + fmtCode(syncCode) : WBt('syncNone')) : (IS_EN ? r.en : r.label);   // version/syncCode are live rows: deployed copies carry BUILD_STAMP (sed-injected) while BUILD only fills from the dev server's HEAD — reading BUILD alone left production at 版本 … forever
-    cx.fillText(lbl, b.x + 62, ry + (m.en ? -4 : 0));
-    if (m.en && (!IS_EN || r.key === 'syncCode')) {
-      cx.fillStyle = dim ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.38)';
-      cx.font = '10px ' + FONT;
-      cx.fillText(r.key === 'syncCode' ? (syncMsg || WBt('syncSub')) : r.en, b.x + 62, ry + 13);
-    }
+    cx.fillText(lbl, b.x + 62, ry - 4);   // rows are two-line in BOTH languages — the old m.en gate was hardcoded true, the offset is unconditional now
+    cx.fillStyle = dim ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.38)';
+    cx.font = '10px ' + FONT;
+    cx.fillText(r.key === 'syncCode' ? (syncMsg || WBt('syncSub')) : (IS_EN ? r.label : r.en), b.x + 62, ry + 13);   // the sub line always mirrors the other language — EN hiding it left AUTHOR with no JerryBobAI anywhere on the row
     if (r.info) {                                      // display-only row: no control on the right…
       if (r.key === 'syncCode') { drawSyncIcon(b.x + b.w - 74, ry, true, syncBusy); drawSyncIcon(b.x + b.w - 30, ry, false, syncBusy); }   // …except the sync row's pair: 生成↑ (left) / 输入↓ (right) — 中心间隔 44px，盒(±10)边缘间隙 24px 不粘连
     }
@@ -3569,10 +3578,16 @@ function tabCaption(txt, y) {             // small section caption inside the sc
   cx.fillStyle = 'rgba(255,255,255,0.35)'; cx.font = '600 11px ' + FONT;
   cx.fillText(txt, W / 2, y);
 }
-function drawSegLine(parts, y, fs) {      // one centered line whose segments wear their own colours
+function drawSegLine(parts, y, fs, maxW) {   // one centered line whose segments wear their own colours; maxW shrinks EN copy to fit (the whole-rule line outran a phone panel) — zh sits at the panel edge by design and never enters the gate
   cx.font = '600 ' + fs + 'px ' + FONT;
   var tot = 0, ws = [], i;
   for (i = 0; i < parts.length; i++) { ws.push(cx.measureText(parts[i].txt).width); tot += ws[i]; }
+  if (IS_EN && maxW && tot > maxW) {
+    fs = Math.max(9, Math.floor(fs * maxW / tot));
+    cx.font = '600 ' + fs + 'px ' + FONT;
+    tot = 0; ws = [];
+    for (i = 0; i < parts.length; i++) { ws.push(cx.measureText(parts[i].txt).width); tot += ws[i]; }
+  }
   var x0 = W / 2 - tot / 2;
   for (i = 0; i < parts.length; i++) { cx.fillStyle = parts[i].col; cx.fillText(parts[i].txt, x0 + ws[i] / 2, y); x0 += ws[i]; }
 }
@@ -3599,8 +3614,8 @@ function drawScoreTab(b, m) {            // the run's trophies and the rules tha
   var y3 = y2 + s2 + 8;
   tabCaption(WBt('scoreCap'), y3 + 12);                           // each rule's verb keeps its lane colour from play
   var dim = 'rgba(255,255,255,0.62)';
-  drawSegLine([{ txt: 'PERFECT ', col: '#ffe14d' }, { txt: '+2', col: dim }, { txt: '    GOOD ', col: '#4ecdc4' }, { txt: '+1', col: dim }], y3 + 40, tight ? 12 : 14);
-  drawSegLine([{ txt: WBt('defuseL'), col: '#3dffc0' }, { txt: '+2', col: dim }, { txt: WBt('wholeL'), col: '#ff5e9c' }, { txt: WBt('wholeRule'), col: dim }, { txt: '    miss ', col: 'rgba(255,107,107,0.9)' }, { txt: WBt('comboReset'), col: dim }], y3 + 40 + (tight ? 22 : 27), tight ? 12 : 14);
+  drawSegLine([{ txt: 'PERFECT ', col: '#ffe14d' }, { txt: '+2', col: dim }, { txt: '    GOOD ', col: '#4ecdc4' }, { txt: '+1', col: dim }], y3 + 40, tight ? 12 : 14, b.w - 24);
+  drawSegLine([{ txt: WBt('defuseL'), col: '#3dffc0' }, { txt: '+2', col: dim }, { txt: WBt('wholeL'), col: '#ff5e9c' }, { txt: WBt('wholeRule'), col: dim }, { txt: '    miss ', col: 'rgba(255,107,107,0.9)' }, { txt: WBt('comboReset'), col: dim }], y3 + 40 + (tight ? 22 : 27), tight ? 12 : 14, b.w - 24);
 }
 var histOpen = -1;                       // history tab: the ACH.hist index being replayed (-1 = the list)
 var histTs = 0;                          // the replay's metaLine date — drawResult reads it instead of today (0 = today)
@@ -3986,7 +4001,9 @@ function drawBook() {
   cx.fillStyle = '#8a93ad'; cx.font = (W < 560 ? 11 : 13) + 'px ' + FONT;   // the counts line grew a total — phones step down to keep one line
   cx.fillText(bookSummary(pool), W / 2, 118);
   cx.fillStyle = 'rgba(138,147,173,0.75)'; cx.font = (W < 560 ? 10 : 11.5) + 'px ' + FONT;   // card-state legend — the cloud/grey/silhouette states had no on-page reading (user call, 2026-12-07)
-  cx.fillText(WBt('legend'), W / 2, 134);
+  var lg = WBt('legend');                                    // EN legend ≈430px outruns a phone — shrink to fit; zh sits at the edge by design and skips the gate
+  if (IS_EN) { var lgFs = W < 560 ? 10 : 11.5; while (lgFs > 8 && cx.measureText(lg).width > W - 24) { lgFs -= 0.5; cx.font = lgFs + 'px ' + FONT; } }
+  cx.fillText(lg, W / 2, 134);
   var g = bookGrid();
   window.bookScroll = Math.min(window.bookScroll, bookScrollMax());
   var clipTop = g.y0, clipBot = H - 68;   // cards roll in at the grid top and under the bottom bar — never through the header (iPad scroll-through, 2026-12-06)
