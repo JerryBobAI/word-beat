@@ -4,15 +4,21 @@
 用法：python3 tools/build-themes.py
 纯本地标注，不调任何 API。来源：2026-12-07 会话 r1-r4 勘测定稿（docs/2026-12-07-主题背诵模式-设计.md）。
 
-⚠️ 本脚本会重建 groups（词类回到 5 大类）并重建 fam/conf —— 改词表/词根后必须按全链条顺序跑：
+⚠️ 本脚本会重建 groups（词类回到 5 大类）并重建 fam/conf —— 重跑后 roots 会丢、conf 冲回内置
+老 26 对、词类子组冲回 5 大类（7884f8e 两轮实锤）。**不要手工单跑本脚本**，一律走单一入口：
+
+    node tools/build-all.cjs      （固化顺序：本脚本 → fam-trim-gen → 本脚本二跑 → roots-build
+                                   → type-split-build → conf-build → make-dump → verify-data 断言）
+
+各步职责（供读链条）：
   1. python3 tools/build-themes.py          （本脚本：重建 groups/fam/conf + th 标注）
-  2. node tools/fam-trim-gen.cjs            （roots 变了才需要：重算同根冗余 trim 表，源头全量）
+  2. node tools/fam-trim-gen.cjs            （重算同根冗余 trim 表，源头全量——不能读 themes.json，
+     那里已被上轮 trim 过滤，覆盖写会把旧裁剪对放回来，实锤 2026-12-08：trim 308→6、fam 反弹 1050）
   3. python3 tools/build-themes.py          （按新 trim 表过滤 fam）
   4. node tools/roots-build.cjs             （补回 roots 表 —— 本脚本会冲掉它）
-  5. node tools/type-split/type-split-build.cjs  （词类 5 大类拆 48 子组 —— 实锤 2026-12-08：
-     没跑这步，重跑本脚本就把 48 子组冲回 5 大类，词类 tab 只剩 5 行）
-  6. node tools/conf-build.cjs               （conf 注入 = conf-final.json 182 人工对 + conf-extra.json 140 自动挖掘对 = 322 —— 实锤 2026-12-08 同款：
-     本脚本内置 CONF 只有老 26 对，重跑就把全量冲回 26）
+  5. node tools/type-split/type-split-build.cjs  （词类 5 大类拆 48 子组 —— 没跑这步词类 tab 只剩 5 行）
+  6. node tools/conf-build.cjs               （conf 注入 = conf-final.json 人工对 + conf-extra.json 自动对
+     = 322 —— 本脚本内置 CONF 只有老 26 对，不跑这步就冲回 26）
 """
 import json, sys, os
 
@@ -75,16 +81,10 @@ if os.path.exists(EXTRA_PATH):
             continue
         T[_gid] = (T.get(_gid, '') + ' ' + ' '.join(_ws)).strip()
 
-# ---- 词族 fam（基座 19 对 + tools/fam-final.json 增量：后缀规则提取 + 人工排除假阳性）----
-FAM = [
-    ('teach', 'teacher'), ('drive', 'driver'), ('farm', 'farmer'),
-    ('build', 'building'), ('engine', 'engineer'), ('direct', 'direction'),
-    ('invent', 'invention'), ('measure', 'measurement'), ('treat', 'treatment'),
-    ('kind', 'kindness'), ('help', 'helpful'), ('wonder', 'wonderful'),
-    ('friend', 'friendly'), ('love', 'lovely'), ('feel', 'feeling'),
-    ('climb', 'climbing'), ('dance', 'dancing'), ('cross', 'crossing'),
-    ('meet', 'meeting'),
-]
+# ---- 词族 fam（基座 tools/fam-base.json + tools/fam-final.json 增量：后缀规则提取 + 人工排除假阳性）----
+# 基座单处维护在 fam-base.json（fam-trim-gen.cjs / verify-data.cjs 同读此文件）
+with open(os.path.join(ROOT, 'tools', 'fam-base.json')) as _fb:
+    FAM = [tuple(p) for p in json.load(_fb)]
 FAM_EXTRA_PATH = os.path.join(ROOT, 'tools', 'fam-final.json')
 if os.path.exists(FAM_EXTRA_PATH):
     _seen = set(map(tuple, FAM))

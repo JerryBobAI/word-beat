@@ -1,6 +1,6 @@
 // 测试总入口：npm test — 起 8137 静态服务 → 依次跑 worker 单测 + 前端两套 → 收尾
 import { spawn, spawnSync } from 'node:child_process';
-import { dirname, join } from 'node:path';
+import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -23,11 +23,13 @@ for (let i = 0; i < 25 && !up; i++) {
 }
 if (!up) { console.error('8137 起服务失败'); process.exit(1); }
 
-const suites = ['wbsync-test.mjs', 'fix-test.mjs', 'lazy-sync-test.mjs'];
+// 末位是数据管道断言（tools/verify-data.cjs，绝对路径直接跑）：源头重算 vs 产物严格等值，
+// 词库数据静默坏（7884f8e 实锤类）在这里现形
+const suites = ['wbsync-test.mjs', 'fix-test.mjs', 'lazy-sync-test.mjs', join(REPO, 'tools', 'verify-data.cjs')];
 let failed = 0;
 for (const s of suites) {
-  console.log(`\n──── ${s} ────`);
-  const r = spawnSync('node', [join(HERE, s)], { stdio: 'inherit' });
+  console.log(`\n──── ${basename(s)} ────`);
+  const r = spawnSync('node', [resolve(HERE, s)], { stdio: 'inherit' });
   if (r.status !== 0) failed++;
 }
 console.log(failed ? `\n✗ ${failed} 套件未通过` : '\n✓ 全部套件通过');

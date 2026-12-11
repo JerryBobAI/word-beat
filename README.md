@@ -33,9 +33,20 @@ themes.json   主题组（19 场景 + 48 词类）、混淆对、词族对、词
 voice/        词与音节朗读音频（63,345 个片段，切片自 2,541 个音频文件，约 1.1 GB）
 bgm.mp3       背景音乐 loop（20.2s = 32 拍 @96 BPM，与节拍器网格锁相；-30 LUFS 轻柔垫底，TTS 朗读时 duck 到 55%）
 icons.json    词卡插画 path 库（2,134 组矢量图案）
-tools/        词表、主题标注与语音切片生成工具
-tests/        测试资产（npm test 一键全跑 50 用例：worker 单测 25 + 前端回归 25）
+tools/        词表、主题标注与语音切片生成工具（一键重建：`node tools/build-all.cjs`）
+tests/        测试资产（npm test 一键全跑 50 用例：worker 单测 25 + 前端回归 25 + 数据断言）
 ```
+
+## 词库维护
+
+改词表/词根/标注源头（`themes-extra` / `fam-base` / `fam-final` / `roots-final` / `conf-*` / `type-split/`）后，一键重建全链条：
+
+```bash
+node tools/build-all.cjs       # 8 步重建 + 端到端断言（全本地，秒级）
+node tools/build-all.cjs --verify   # 只断言不重建，快速自检
+```
+
+链条顺序固化在脚本里，收尾用「源头数据重算 vs 产物严格等值」断言兜底——漏跑/倒序的静默坏（2026-12-08 两轮实锤）直接现形；`npm test` 末位也含该校验。扩词后补语音另跑 `node tools/genvoice-incr.cjs`（本地 say 合成，只补缺失片段）。
 
 ## 部署（onemac.fun）
 
