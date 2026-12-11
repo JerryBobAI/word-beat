@@ -178,6 +178,25 @@ var WB = {   // UI copy [zh, en] — WBt() picks; word/sentence translations & r
 };
 function WBt(k) { var s = WB[k]; return IS_EN ? s[1] : s[0]; }   // named WBt: draw fns own a local clock `t` that would shadow t(); 插值条目含 {n}/{l} 占位，调用处 WBt(k).replace() 链式填——文案只改字典这一处
 function vName(v) { if (!IS_EN) return v.name; return v.en || (/词/.test(v.name) ? v.name.replace('词', 'words') : v.name); }   // picker rows: a real en name wins ('500 词'→'STARTER'); the 词-replace is the heuristic for entries that never got one ('600 词'→'600 words', '钢琴'→its en)
+var GRP_EN = {   // 主题组英文名（2026-12-11 用户裁决：EN 界面组名英文化）— 组 id 是 words.json th 标注 key，数据层不动，只在前端展示层映射；zh 返回 id 原样，zh 渲染零变化
+  // scene 19
+  '动物': 'Animals', '食物': 'Food', '身体健康': 'Body & Health', '家庭与人': 'Family & People', '学校学习': 'School',
+  '家与家居': 'Home', '服装': 'Clothes', '城市场所': 'Places in Town', '交通出行': 'Transportation', '自然天气': 'Nature & Weather',
+  '运动游戏': 'Sports & Play', '时间日常': 'Time & Daily Life', '科技媒体': 'Tech & Media', '职业': 'Jobs', '音乐艺术': 'Music & Art',
+  '购物金钱': 'Shopping & Money', '社会规则': 'Society & Rules', '颜色数字': 'Colors & Numbers', '科学与测量': 'Science & Measure',
+  // type 48
+  '移动出行': 'Getting Around', '手部操作': 'Hand Actions', '沟通表达': 'Speaking', '日常家务': 'Chores', '身体反应': 'Body Reactions',
+  '社交行为': 'Social Actions', '建造修理': 'Build & Fix', '冲突破坏': 'Conflict & Damage', '感知觉': 'Senses', '消费交易': 'Buying & Selling',
+  '抽象行为': 'Abstract Actions', '记忆注意': 'Memory & Focus', '判断评价': 'Judging', '想象创造': 'Imagining', '学习理解': 'Learning',
+  '观点态度': 'Opinions', '探究解决': 'Inquiry', '快乐积极': 'Happy & Positive', '难过消极': 'Sad & Down', '惊恐惊讶': 'Surprise & Fear',
+  '情绪状态': 'Feelings', '性格特质': 'Personality', '大小长短': 'Size', '形状质感': 'Shapes & Texture', '明暗色彩': 'Color & Light',
+  '好坏评价': 'Good & Bad', '人的外观': 'Looks', '新旧程度': 'Age & Wear', '代词': 'Pronouns', '介词方位': 'Prepositions',
+  '连词疑问': 'Conjunctions & Questions', '情态助动': 'Modals', '程度方式副词': 'Degree & Manner', '感叹交际': 'Interjections',
+  '变化过程': 'Change', '致使因果': 'Cause & Effect', '程度副词': 'Degree Words', '时间频率副词': 'Time Adverbs', '能力才智': 'Ability & Wit',
+  '比较选择': 'Compare & Choose', '信任怀疑': 'Trust & Doubt', '材质触感': 'Materials & Touch', '空间名词': 'Space Words',
+  '正面评价': 'Positive Words', '负面评价': 'Negative Words', '概念抽象': 'Abstract Ideas', '性格负面': 'Negative Traits', '发声喊叫': 'Shouting'
+};
+function grpName(id) { return IS_EN && GRP_EN[id] ? GRP_EN[id] : id; }   // 组名展示统一走这里 — 表缺项回退 id（扩组没补英文也不炸）
 var SHOT = /[?&]shot=/.test(location.search); // shot=1: play scene, shot=2: result scene
 var SHOTCL = 0; try { SHOTCL = parseFloat(location.search.match(/[?&]cl=([\d.]+)/)[1]) || 0; } catch (e) {} // &cl= freezes the shot clock at a chosen moment (e.g. breathe-peak phase)
 var RECDEBUG = /[?&]recdebug=/.test(location.search); // recdebug=1: mic chain diagnosis drawn top-left for real-device runs
@@ -2166,7 +2185,7 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
               startGame();                             // state → 'play'，book 页自然让位；块尾的 bookDrag 清理照常跑
             } else {
               armTap = { word: card.word, at: rawNow() };
-              floats.push({ txt: WBt('tapAgain').replace('{n}', card.th[0]), x: W / 2, y: H - 90, t: rawNow(), col: '#ffe14d', life: 1.6, fs: 15 });
+              floats.push({ txt: WBt('tapAgain').replace('{n}', grpName(card.th[0])), x: W / 2, y: H - 90, t: rawNow(), col: '#ffe14d', life: 1.6, fs: 15 });
             }
           }
         }
@@ -2616,7 +2635,12 @@ function draw() {
       var bw = cx.measureText(fl.txt).width;
       if (bw > W - 32) bigFs = Math.max(14, bigFs * (W - 32) / bw);   // long sentences still shrink to fit, independently of the touch scale
       cx.font = '600 ' + bigFs + 'px ' + FONT;
-    } else cx.font = '600 ' + (fl.fs || 20) + 'px ' + FONT;
+    } else {                                             // small float — EN 插值长（组名进 tapAgain 文案）超屏缩字号兜底；zh 现存文案远低于阈值，门只在 EN 生效
+      var fsF = fl.fs || 20;
+      cx.font = '600 ' + fsF + 'px ' + FONT;
+      var fw9 = cx.measureText(fl.txt).width;
+      if (IS_EN && fw9 > W - 32) { fsF = Math.max(10, fsF * (W - 32) / fw9); cx.font = '600 ' + fsF + 'px ' + FONT; }
+    }
     cx.textAlign = 'center'; cx.textBaseline = 'middle';
     var coinTX = fl.x;
     if (fl.coin) {                                       // payoff float: a little gold coin leads the number — emoji reads too small at float sizes
@@ -4171,7 +4195,7 @@ function themePairLabel(sel) {          // 开始页 pill 的友好文案 — 'f
   if (sel.indexOf('root:') === 0) { var rt = themeRootOf(sel); return WBt('rootL') + sel.slice(5) + (rt ? (IS_EN ? ' (' + rt.m + ')' : '（' + rt.m + '）') : ''); }
   if (sel.indexOf('fam:') === 0) return WBt('famL') + sel.slice(4);
   if (sel.indexOf('conf:') === 0) return WBt('confL') + sel.slice(5).replace('|', '/');
-  return sel;
+  return grpName(sel);
 }
 function themePill() {                  // start page 的主题入口 pill — 词卡册 pill 的下一行（bookPill pattern）
   var S = startScale(), BY = H * 0.52 + 150 * S;
@@ -4291,7 +4315,7 @@ function drawPreview() {                 // 组词表预览页 — 「点了就�
   cx.moveTo(acx - 8, acy); cx.lineTo(acx - 2, acy + 6);
   cx.stroke();
   cx.lineCap = 'butt';
-  var title = themePreview || '';
+  var title = themePreview ? grpName(themePreview) : '';   // 组局标题 = 组名（EN 映射）；pair 局下方分支覆盖，grpName 对前缀 id 缺表回退原样
   if (themePreview && themePreview.indexOf('root:') === 0) {   // 词根行标题带构件义（rootRow 的 m）
     var rr = THEMES && THEMES.roots ? THEMES.roots.find(function (r) { return r.id === themePreview.slice(5); }) : null;
     title = themePreview.slice(5) + (rr ? ' · ' + rr.m : '');
@@ -4549,8 +4573,10 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       drawWordIcon(r.g.icon, x0 + 32, cy, 0.95, on ? '#4ecdc4' : 'rgba(255,255,255,0.75)');
       cx.textAlign = 'left';
       cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.88)';
-      cx.font = '600 16px ' + FONT;
-      cx.fillText(gid, x0 + 60, cy);
+      var gF = 16, gT = grpName(gid);      // EN 组名最长的到 24 字符（'Conjunctions & Questions'）压线右侧徽标 — 缩字号兜底；zh 四字永不触发
+      cx.font = '600 ' + gF + 'px ' + FONT;
+      while (IS_EN && gF > 12 && cx.measureText(gT).width > rowW - 60 - 90) { gF--; cx.font = '600 ' + gF + 'px ' + FONT; }
+      cx.fillText(gT, x0 + 60, cy);
       cx.textAlign = 'right';            // 右端词数徽标 — 家长一眼见组的大小；on 态用亮白 — 深青字在 teal 底上晕掉（真机 2026-12-08）
       cx.fillStyle = on ? 'rgba(255,255,255,0.92)' : 'rgba(255,255,255,0.45)';
       cx.font = '600 12px ' + FONT;
