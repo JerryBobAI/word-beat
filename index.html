@@ -22,6 +22,147 @@
  * Demo synth: metronome kick via WebAudio, syllable/word voice via speechSynthesis.
  * ?shot=1 : headless screenshot mode (no audio, auto-start, fixed seed lanes).
  */
+var IS_EN = new URLSearchParams(location.search).get('lang') === 'en';   // ?lang=en — English UI; no param = the Chinese default, byte-exact
+if (IS_EN) document.title = 'Word Beat \u00b7 Syllable Rhythm Game';          // static <title> 单词节拍 Word Beat stays for zh
+var WB = {   // UI copy [zh, en] — WBt() picks; word/sentence translations & root glosses are DATA and stay zh on purpose
+  // sync flow
+  syncOnline: ['同步需要在线使用', 'Sync needs to be online'],
+  syncing: ['同步中…', 'Syncing…'],
+  syncSent: ['已发出 · ', 'Sent · '],
+  netFail: ['网络不通，稍后再试', 'Network hiccup — try again later'],
+  genFail: ['生成失败，稍后再试', 'Could not create a code — try later'],
+  created: ['已生成 ', 'Created '],
+  syncPrompt: ['输入另一台设备显示的同步码（如 KT3-9FQ）：', 'Enter the sync code shown on the other device (e.g. KT3-9FQ):'],
+  badCode: ['码是 6 位字母数字，再看看', 'Codes are 6 letters/numbers — check again'],
+  noCode: ['没有找到这个码', 'Code not found'],
+  merged: ['已收进 · 共掌握 ', 'Merged · '],
+  wordsM: [' 词', ' words mastered'],
+  // in-play overlays
+  skipArm: ['确定我会了？再点一下', 'Sure? Tap again'],
+  skipIdle: ['我会了 · I KNOW IT', 'I KNOW IT'],
+  skipFloat: ['我会啦！', 'Got it!'],
+  undoDone: ['已会已取消 · 回到发牌池', 'Undone — back in the deck'],
+  undoArm: ['再点一下取消已会', 'Tap again to undo'],
+  tapCont: ['点按继续 ▸', 'Tap to continue ▸'],
+  spaceCont: ['按 空格 继续 ▸', 'Press SPACE to continue ▸'],
+  repWord: ['跟读 REPEAT', 'REPEAT'],
+  repFull: ['跟读全文 WHOLE SENTENCE', 'REPEAT WHOLE SENTENCE'],
+  repChunk: ['跟读 ', 'REPEAT '],
+  echoTouch: ['大声跟读 · 读完点按继续', 'Read aloud — tap when done'],
+  echoKey: ['大声跟读 · 读完按空格或点击', 'Read aloud — press space or tap'],
+  voiceMine: ['你的声音 YOUR VOICE', 'YOUR VOICE'],
+  voiceReplay: ['回放 PLAYBACK', 'PLAYBACK'],
+  pauseHint: ['点按继续 · 右上角齿轮进设置', 'Tap to resume — gear top-right for settings'],
+  badgeUnlock: ['🏅 徽章解锁 · ', '🏅 Badge unlocked · '],
+  // settings panel
+  setHead: ['设置 SETTINGS', 'SETTINGS'],
+  verNone: ['版本 …', 'BUILD …'],
+  syncLbl: ['同步码 ', 'CODE '],
+  syncNone: ['跨设备同步 · 未关联', 'SYNC · NOT LINKED'],
+  syncSub: ['与另一台设备共用进度 · 无账号', 'Share progress across devices · no account'],
+  badgeCap: ['徽章 · BADGES · 学会 ', 'BADGES · '],
+  of100: [' / 100 词', ' / 100 words'],
+  recCap: ['战绩 · RECORD · 近7天 ', 'RECORD · LAST 7 DAYS '],
+  recMid: [' 天 ', 'd '],
+  recTail: [' 局', ' runs'],
+  stBest: ['历史最高', 'BEST'],
+  stTotal: ['累计得分', 'TOTAL PTS'],
+  stRuns: ['局对局', 'RUNS'],
+  stDefuse: ['累计拆雷', 'DEFUSED'],
+  scoreCap: ['得分规则 · SCORING', 'SCORING'],
+  defuseL: ['拆雷 ', 'DEFUSE '],
+  wholeL: ['    整词 ', '    WHOLE WORD '],
+  wholeRule: ['全对+10/有好+7/漏+3', 'all+10/good+7/miss+3'],
+  comboReset: ['清零连击', 'combo resets'],
+  histCap: ['通关历史 · HISTORY · ', 'HISTORY · '],
+  histTail: [' 局', ' runs'],
+  histEmpty: ['还没有通关记录 · 打完一局就出现在这里', 'No runs yet — finish one and it shows up here'],
+  histFirst: ['第 ', 'Run '],
+  histMid: [' 局 · L', ' · L'],
+  // card book
+  bookPill: ['词卡册 · ', 'CARD BOOK · '],
+  bookTitle: ['词卡册', 'CARD BOOK'],
+  sumAll: ['全档 ', 'ALL '],
+  sumKnown: ['已会 ', 'KNOWN '],
+  sumMast: ['掌握 ', 'MASTERED '],
+  sumResc: [' · 救援中 ', ' · RESCUING '],
+  sumDue: [' · 今日到期 ', ' · DUE TODAY '],
+  sumTot: [' · 共 ', ' · '],
+  wordsUP: [' 词', ' WORDS'],
+  knownBadge: ['已会', 'KNOWN'],
+  legend: ['已会角标 = 游戏里跳过的词 · 云朵 = 救援中 · 灰卡 = 见过没掌握 · ？ = 还没见过', 'KNOWN = skipped in game · cloud = rescuing · grey = seen, not mastered · ? = not met yet'],
+  savePng: ['保存 PNG', 'SAVE PNG'],
+  shareB: ['分享', 'SHARE'],
+  noCards: ['还没有收集到词卡，先去玩一局吧！', 'No cards yet — go play a run!'],
+  imgSaved: ['已生成相册图 ✓', 'Image saved ✓'],
+  imgFail: ['保存失败…', 'Save failed…'],
+  shared: ['已分享 ✓', 'Shared ✓'],
+  shareTitle: ['word-beat 词卡册', 'word-beat card book'],
+  fnCards: ['word-beat-词卡册-', 'word-beat-cards-'],
+  // theme book
+  pickSet: ['选组开打', 'PICK A SET'],
+  rootL: ['词根 · ', 'ROOT · '],
+  famL: ['词族 · ', 'FAMILY · '],
+  confL: ['混淆 · ', 'TRICKY · '],
+  themePillL: ['主题背诵 · ', 'THEME PRACTICE · '],
+  headConf: ['易混对', 'TRICKY PAIRS'],
+  headRoot: ['同根', 'SAME ROOT'],
+  headFam: ['词族', 'FAMILY'],
+  headPrac: ['一起练 · ', 'ALSO PRACTICE · '],
+  wordsLow: [' 词', ' words'],
+  prevHint: [' 个词 · 点单词听发音 · 底部按钮开始学习', ' words · tap a word to hear it · start below'],
+  knownMid: ['已会 · ', 'KNOWN · '],
+  startLearn: ['开始学习 · ', 'START · '],
+  themeTitle: ['主题背诵', 'THEME PRACTICE'],
+  themeHint: ['点一行先看词表 · 易混词与同根词会排在同一局对照', 'Tap a row to preview — tricky pairs and same-root words land in one run'],
+  rootN: [' 根', ' roots'],
+  pairN: [' 对', ' pairs'],
+  lvlRowL: ['难度档 · L', 'LEVEL · L'],
+  knP: [' 词 · ', ' words · '],
+  knT: [' 已会', ' known'],
+  pickLevel: ['选难度档', 'PICK A LEVEL'],
+  grpOther: ['其他', 'OTHER'],
+  confNew: ['本档新对', 'NEW THIS LEVEL'],
+  confRev: [' 复习', ' REVIEW'],
+  confPairs: ['混淆对', 'TRICKY PAIRS'],
+  // otter page
+  yum: ['好吃！咔嚓咔嚓～', 'Yum! Crunch crunch~'],
+  cheerDef: ['耶！一起打节拍！', 'Yay! Clap with me!'],
+  fullT: ['今天吃得饱饱的！', 'So full today!'],
+  wantT: ['好想吃扇贝呀…', 'Could really use a scallop…'],
+  earnT: ['打一局就有扇贝啦！', 'Play a run to earn one!'],
+  otterTitle: ['獭獭 · OTTER', 'OTTER'],
+  otterSub: ['打局赚扇贝 · 喂獭獭 · 长大大', 'Play to earn scallops · feed the otter · watch it grow'],
+  otterLv: ['獭獭 Lv.', 'OTTER Lv.'],
+  feed5: ['喂 5 个扇贝', 'FEED 5 SCALLOPS'],
+  needPlay: ['扇贝不够啦 · 打一局吧', 'Out of scallops — play a run'],
+  // start page
+  gameTitle: ['单词节拍', 'WORD BEAT'],
+  gameSub: ['WORD BEAT', 'SYLLABLE BEATS'],
+  tagline: ['音节就是节拍 · ba-na-na 三拍三声 · 点上方 a b c 听发音', 'Syllables are beats — ba-na-na is 3 taps · tap a b c above to hear'],
+  tapStart: ['点按开始', 'TAP TO START'],
+  spaceStart: ['按 空格 开始', 'PRESS SPACE TO START'],
+  segs1: ['点按 ', 'Tap '],
+  segs2: [' 暂停 · ', ' to pause · '],
+  segs3: [' 设置', ' for settings'],
+  spaceHint: ['空格 确认 / 暂停', 'SPACE: select / pause'],
+  // result / score card
+  cardScore: ['本局得分 · SCORE', 'SCORE'],
+  cellWords: ['词数', 'WORDS'],
+  cellCombo: ['最高连击', 'MAX COMBO'],
+  cellDefuse: ['拆雷', 'DEFUSED'],
+  badgesL: ['徽章 · BADGES', 'BADGES'],
+  newRec: ['★ 新纪录 · 原最佳 ', '★ NEW BEST · was '],
+  firstRec: ['首次成绩', 'First run'],
+  bestRec: ['最佳 ', 'Best '],
+  cardsN: ['词卡收集 · CARD BOOK · ', 'CARD BOOK · '],
+  cardsUnit: [' 张', ' CARDS'],
+  cardsZero: ['词卡收集 · CARD BOOK', 'CARD BOOK'],
+  replay: ['再玩一局', 'PLAY AGAIN'],
+  saveCardL: ['保存成绩卡', 'SAVE CARD']
+};
+function WBt(k) { var s = WB[k]; return IS_EN ? s[1] : s[0]; }   // named WBt: draw fns own a local clock `t` that would shadow t()
+function vName(v) { if (!IS_EN) return v.name; return /词/.test(v.name) ? v.name.replace('词', 'words') : (v.en || v.name); }   // picker rows: '500 词'→'500 words', '钢琴'→v.en
 var SHOT = /[?&]shot=/.test(location.search); // shot=1: play scene, shot=2: result scene
 var SHOTCL = 0; try { SHOTCL = parseFloat(location.search.match(/[?&]cl=([\d.]+)/)[1]) || 0; } catch (e) {} // &cl= freezes the shot clock at a chosen moment (e.g. breathe-peak phase)
 var RECDEBUG = /[?&]recdebug=/.test(location.search); // recdebug=1: mic chain diagnosis drawn top-left for real-device runs
@@ -698,11 +839,11 @@ function petRecent() {                                   // the retention gauge:
 }
 var petMood = 'idle', petMoodAt = -9;                    // transient: 'cheer' after a tap, 'eat' after feeding — drawOtter reads it, 0.9s windows then back to idle
 var BADGES = [                                          // v1 wall: five badges — the first lands within a sitting, that's the hook
-  { id: 'clean', name: '首次全对', hue: '#ffe14d' },
-  { id: 'combo', name: '连击 20', hue: '#ff9d4d' },
-  { id: 'mines', name: '拆雷专家', hue: '#3dffc0' },
-  { id: 'words', name: '100 词俱乐部', hue: '#4da6ff' },
-  { id: 'tier', name: '通关一档', hue: '#ff5e9c' }
+  { id: 'clean', name: '首次全对', en: 'ALL CORRECT', hue: '#ffe14d' },
+  { id: 'combo', name: '连击 20', en: '20 COMBO', hue: '#ff9d4d' },
+  { id: 'mines', name: '拆雷专家', en: 'MINE EXPERT', hue: '#3dffc0' },
+  { id: 'words', name: '100 词俱乐部', en: '100-WORD CLUB', hue: '#4da6ff' },
+  { id: 'tier', name: '通关一档', en: 'LEVEL CLEARED', hue: '#ff5e9c' }
 ];
 var newBadges = [];                                     // ids unlocked this run — the result card spotlights them
 function unlockBadge(id) {                              // idempotent; the first time celebrates in-game with confetti + a float
@@ -711,7 +852,7 @@ function unlockBadge(id) {                              // idempotent; the first
   saveAch();
   newBadges.push(id);
   var b = BADGES.filter(function (x) { return x.id === id; })[0];
-  floats.push({ txt: '🏅 徽章解锁 · ' + b.name, x: W / 2, y: H * 0.3, t: now(), col: b.hue, life: 2.2 });
+  floats.push({ txt: WBt('badgeUnlock') + (IS_EN ? b.en : b.name), x: W / 2, y: H * 0.3, t: now(), col: b.hue, life: 2.2 });
   confettiRain();
   uiSnd('finish');
 }
@@ -852,30 +993,30 @@ function syncPush(silent) {                             // GET 远端 → 双向
 function syncSay(msg) { syncMsg = msg; }
 function syncAct(act) {                                 // 生成（↑ 发出：首点建码，再点把本机最新推上云）/ 输入（↓ 收进：输另一台的码合流）；结果文案落 syncMsg
   if (syncBusy) { uiSnd('deny'); return; }
-  if (/^\s*file:/i.test(location.href)) { syncSay('同步需要在线使用'); uiSnd('deny'); return; }
-  syncBusy = true; syncSay('同步中…');
+  if (/^\s*file:/i.test(location.href)) { syncSay(WBt('syncOnline')); uiSnd('deny'); return; }
+  syncBusy = true; syncSay(WBt('syncing'));
   var fin = function (msg, bad) { syncBusy = false; syncSay(msg); uiSnd(bad ? 'deny' : 'finish'); };
   if (act === 'gen') {
     if (syncCode) {                                     // 已有码：把本机最新进度推上去（原「上传」并入这里）
-      syncPush(false).then(function () { fin('已发出 · ' + fmtCode(syncCode)); }).catch(function () { fin('网络不通，稍后再试', 1); });
+      syncPush(false).then(function () { fin(WBt('syncSent') + fmtCode(syncCode)); }).catch(function () { fin(WBt('netFail'), 1); });
       return;
     }
     fetch('/api/wb-sync', { method: 'POST' }).then(function (r) { return r.json(); }).then(function (j) {
-      if (!j || !j.code) return fin('生成失败，稍后再试', 1);
+      if (!j || !j.code) return fin(WBt('genFail'), 1);
       syncCode = j.code; saveSyncCode();
-      return syncPush(true).then(function () { fin('已生成 ' + fmtCode(syncCode)); });
-    }).catch(function () { fin('网络不通，稍后再试', 1); });
+      return syncPush(true).then(function () { fin(WBt('created') + fmtCode(syncCode)); });
+    }).catch(function () { fin(WBt('netFail'), 1); });
   } else {                                              // 输入
-    var raw = prompt('输入另一台设备显示的同步码（如 KT3-9FQ）：');
+    var raw = prompt(WBt('syncPrompt'));
     if (!raw) { syncBusy = false; syncMsg = null; return; }             // 取消不算失败，文案归位
     var c = raw.toUpperCase().replace(/[^2-9A-HJKMNP-Z]/g, '');
-    if (c.length !== 6) return fin('码是 6 位字母数字，再看看', 1);
+    if (c.length !== 6) return fin(WBt('badCode'), 1);
     fetch('/api/wb-sync?code=' + c).then(function (r) { return r.status === 404 ? { error: 'no-code' } : r.json(); }).then(function (j) {
-      if (!j || j.error) return fin('没有找到这个码', 1);
+      if (!j || j.error) return fin(WBt('noCode'), 1);
       syncApply(mergeSync(syncPack(), j.data));         // 远端进度+设置先落地本机，立即可玩
       syncCode = c; saveSyncCode();                     // 本机换绑到这个码
-      return syncPush(true).then(function () { fin('已收进 · 共掌握 ' + Object.keys(ACH.words).length + ' 词'); });
-    }).catch(function () { fin('网络不通，稍后再试', 1); });
+      return syncPush(true).then(function () { fin(WBt('merged') + Object.keys(ACH.words).length + WBt('wordsM')); });
+    }).catch(function () { fin(WBt('netFail'), 1); });
   }
 }
 function clearRun() { runSave = null; try { localStorage.removeItem('wb-run'); } catch (e) {} }
@@ -1165,7 +1306,7 @@ function drawSkipPill(b, dim) {          // the pill itself — dim multiplies e
   cx.strokeStyle = b.arm ? 'rgba(78,205,196,0.85)' : 'rgba(255,255,255,' + (0.34 * scA * dim) + ')'; cx.lineWidth = 1.5;
   roundRect(b.x, b.y, b.w, b.h, b.h / 2); cx.stroke();
   cx.fillStyle = b.arm ? '#4ecdc4' : 'rgba(255,255,255,' + (0.72 * dim) + ')';
-  cx.fillText(b.arm ? '确定我会了？再点一下' : '我会了 · I KNOW IT', W / 2, b.y + b.h / 2);
+  cx.fillText(b.arm ? WBt('skipArm') : WBt('skipIdle'), W / 2, b.y + b.h / 2);
 }
 function skipTap() {                     // two taps on the same pill: first arms, quick second commits — a random mash can't retire a word on its own
   var t = now();
@@ -1178,7 +1319,7 @@ function skipWord() {                    // 我会了: retire this word — no s
   KNOWN[wd.word] = 1;
   delete REVIEW[wd.word];                // claimed mastery pulls the word out of the Ebbinghaus queue too
   saveKnown(); saveReview();
-  floats.push({ txt: '我会啦！', x: W / 2, y: H * 0.45, t: now(), col: '#7dffb2', life: 1.6, fs: 22 });
+  floats.push({ txt: WBt('skipFloat'), x: W / 2, y: H * 0.45, t: now(), col: '#7dffb2', life: 1.6, fs: 22 });
   uiSnd('close');
   wordIx++;
   if (wordIx < WORDS.length) { saveRun(); buildWord(wordIx); }
@@ -1873,8 +2014,9 @@ function tap(x, y) {
     if (x >= pp.feed.x && x <= pp.feed.x + pp.feed.w && y >= pp.feed.y && y <= pp.feed.y + pp.feed.h) { if (pp.feed.can) feedOtter(); else startGame(); return; }   // the broke state says "打一局吧" — so tapping it starts one; a pill whose words promise an action must perform it (user catch 2026-12-07, result-page discipline redux)
     var odx = x - pp.otter.x, ody = y - pp.otter.y;   // poking the critter itself: a hello hop + a random line — the page should answer being touched, not just take orders (user call 2026-12-07)
     if (odx * odx + ody * ody <= pp.otter.r * pp.otter.r) {
-      var nl = TAP_LINES[(Math.random() * TAP_LINES.length) | 0];
-      petTapLine = nl === petTapLine ? TAP_LINES[(TAP_LINES.indexOf(nl) + 1) % TAP_LINES.length] : nl;   // never the same line twice in a row — a pet that repeats itself reads broken
+      var TLP = IS_EN ? TAP_LINES_EN : TAP_LINES;
+      var nl = TLP[(Math.random() * TLP.length) | 0];
+      petTapLine = nl === petTapLine ? TLP[(TLP.indexOf(nl) + 1) % TLP.length] : nl;   // never the same line twice in a row — a pet that repeats itself reads broken
       petMood = 'cheer'; petMoodAt = now(); uiSnd('open');
       return;
     }
@@ -1994,12 +2136,12 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
           if (KNOWN[card.word]) {
             if (armTap.word === card.word && rawNow() - armTap.at < 2) {   // 同卡 2s 内第二下才撤销 — the otter page's two-depth idiom, one critter two depths; rawNow — the frozen pause clock never advanced, the 2s window would stay armed forever (freeze audit 2026-12-07)
               delete KNOWN[card.word]; saveKnown();
-              floats.push({ txt: '已会已取消 · 回到发牌池', x: W / 2, y: H - 90, t: rawNow(), col: '#7dffb2', life: 1.6, fs: 16 });
+              floats.push({ txt: WBt('undoDone'), x: W / 2, y: H - 90, t: rawNow(), col: '#7dffb2', life: 1.6, fs: 16 });
               uiSnd('close');
               armTap = { word: null, at: -1e9 };
             } else {
               armTap = { word: card.word, at: rawNow() };  // first tap arms the undo — the float tells the parent how; rawNow to match the read above (freeze audit 2026-12-07)
-              floats.push({ txt: '再点一下取消已会', x: W / 2, y: H - 90, t: rawNow(), col: '#4ecdc4', life: 1.6, fs: 16 });
+              floats.push({ txt: WBt('undoArm'), x: W / 2, y: H - 90, t: rawNow(), col: '#4ecdc4', life: 1.6, fs: 16 });
             }
           } else if (card.th && card.th.length) {      // 未退役且带组标注的词：两段式「从这词的组开始」— 同一个 2s 窗口惯用语，布防只认同一张卡
             if (armTap.word === card.word && rawNow() - armTap.at < 2) {
@@ -2009,7 +2151,7 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
               startGame();                             // state → 'play'，book 页自然让位；块尾的 bookDrag 清理照常跑
             } else {
               armTap = { word: card.word, at: rawNow() };
-              floats.push({ txt: '再点一下从「' + card.th[0] + '」组开始', x: W / 2, y: H - 90, t: rawNow(), col: '#ffe14d', life: 1.6, fs: 15 });
+              floats.push({ txt: IS_EN ? 'Tap again to start "' + card.th[0] + '"' : '再点一下从「' + card.th[0] + '」组开始', x: W / 2, y: H - 90, t: rawNow(), col: '#ffe14d', life: 1.6, fs: 15 });
             }
           }
         }
@@ -2826,7 +2968,7 @@ function draw() {
       var tipA = Math.min(1, Math.max(0, (t - typing.doneAt - 0.4) * 2));
       cx.fillStyle = 'rgba(255,255,255,' + (tipA * 0.6) + ')';
       cx.font = '600 18px ' + FONT;
-      cx.fillText(IS_TOUCH ? '点按继续 ▸' : '按 空格 继续 ▸', W / 2, zhY + H * 0.07);
+      cx.fillText(IS_TOUCH ? WBt('tapCont') : WBt('spaceCont'), W / 2, zhY + H * 0.07);
     }
   }
   // piano pads: chunky keycaps — gradient body, light top edge, lane-colored rim
@@ -2882,7 +3024,7 @@ function draw() {
     cx.textAlign = 'center'; cx.textBaseline = 'middle';
     cx.fillStyle = '#4ecdc4'; cx.font = '600 22px ' + FONT;
     var isFull = awaitRepeat.kind === 'full';
-    cx.fillText(awaitRepeat.kind === 'word' ? '跟读 REPEAT' : isFull ? '跟读全文 WHOLE SENTENCE' : '跟读 ' + (awaitRepeat.idx + 1) + ' / ' + awaitRepeat.chunks.length, W / 2, H * 0.30);
+    cx.fillText(awaitRepeat.kind === 'word' ? WBt('repWord') : isFull ? WBt('repFull') : WBt('repChunk') + (awaitRepeat.idx + 1) + ' / ' + awaitRepeat.chunks.length, W / 2, H * 0.30);
     cx.fillStyle = '#fff';
     if (awaitRepeat.kind === 'word') {
       var w0 = WORDS[wordIx], lets = w0.word.split('');
@@ -2942,7 +3084,7 @@ function draw() {
     var a3 = 0.5 + 0.5 * Math.sin(t * 4);
     cx.fillStyle = 'rgba(255,255,255,' + (0.45 + 0.4 * a3) + ')';
     cx.font = '20px ' + FONT;
-    cx.fillText(IS_TOUCH ? '大声跟读 · 读完点按继续' : '大声跟读 · 读完按空格或点击', W / 2, H * 0.57);
+    cx.fillText(IS_TOUCH ? WBt('echoTouch') : WBt('echoKey'), W / 2, H * 0.57);
   }
   if (!awaitRepeat && replayView) {      // KTV playback: tokens fill as they are spoken
     if (!replayView.seen) {              // no boundary events (some voices) — even-rhythm fallback
@@ -2952,7 +3094,7 @@ function draw() {
     cx.fillStyle = 'rgba(10,10,20,0.5)'; cx.fillRect(0, 0, W, H);
     cx.textAlign = 'center'; cx.textBaseline = 'middle';
     cx.fillStyle = '#4ecdc4'; cx.font = '600 22px ' + FONT;
-    cx.fillText(replayView.mine ? '你的声音 YOUR VOICE' : '回放 PLAYBACK', W / 2, H * 0.30);
+    cx.fillText(replayView.mine ? WBt('voiceMine') : WBt('voiceReplay'), W / 2, H * 0.30);
     var tk = replayView.words, gap = replayView.big ? 2 : 14;
     var rpt = replayView.sayText || replayView.words.join(' ');   // same size rule as the echo overlay: no jump on switch
     var kvfs = replayView.big ? 44 : (rpt.length > 16 ? 30 : 44);
@@ -3004,7 +3146,7 @@ function draw() {
     cx.font = '600 54px ' + FONT;
     cx.fillText('PAUSED', W / 2, H * 0.45);
     cx.font = '20px ' + FONT; cx.fillStyle = 'rgba(255,255,255,0.65)';
-    cx.fillText('点按继续 · 右上角齿轮进设置', W / 2, H * 0.45 + 48);
+    cx.fillText(WBt('pauseHint'), W / 2, H * 0.45 + 48);
     cx.textBaseline = 'alphabetic';
     cx.globalAlpha = 1;                  // never leak the veil's alpha into what draws after it
   }
@@ -3341,7 +3483,7 @@ function drawSettingsPanel() {
   roundRect(b.x, b.y, b.w, b.h, 22); cx.stroke();
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
   cx.fillStyle = '#fff'; cx.font = '600 26px ' + FONT;
-  cx.fillText('设置 SETTINGS', W / 2, b.y + m.headH / 2 - 4);
+  cx.fillText(WBt('setHead'), W / 2, b.y + m.headH / 2 - 4);
   var trackX = b.x + 14, trackW = b.w - 28, segW = trackW / TABS.length, ty = b.y + m.headH;   // segmented control: one track, segments measured inside it
   cx.fillStyle = 'rgba(255,255,255,0.07)';
   roundRect(trackX, ty + 3, trackW, m.tabH - 6, 16); cx.fill();
@@ -3350,8 +3492,8 @@ function drawSettingsPanel() {
     if (on) { cx.fillStyle = 'rgba(78,205,196,0.22)'; roundRect(tx, ty + 3, segW, m.tabH - 6, 14); cx.fill(); }   // fills its whole third — no gaps at either end
     cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.45)';
     cx.font = '600 17px ' + FONT;
-    cx.fillText(TABS[ti].name, tx + segW / 2, ty + m.tabH / 2 + (m.en ? -8 : 0));
-    if (m.en) { cx.fillStyle = on ? 'rgba(78,205,196,0.55)' : 'rgba(255,255,255,0.22)'; cx.font = '10px ' + FONT; cx.fillText(TABS[ti].en, tx + segW / 2, ty + m.tabH / 2 + 10); }
+    cx.fillText(IS_EN ? TABS[ti].en : TABS[ti].name, tx + segW / 2, ty + m.tabH / 2 + (m.en ? -8 : 0));
+    if (m.en && !IS_EN) { cx.fillStyle = on ? 'rgba(78,205,196,0.55)' : 'rgba(255,255,255,0.22)'; cx.font = '10px ' + FONT; cx.fillText(TABS[ti].en, tx + segW / 2, ty + m.tabH / 2 + 10); }
   }
   var rows = tabRows();
   if (rows.length) {                     // 行列表裁进固定内容区 — 溢出滚动（scrollMax），不再压缩行高硬塞
@@ -3365,13 +3507,13 @@ function drawSettingsPanel() {
     cx.textAlign = 'left';
     cx.fillStyle = dim ? 'rgba(255,255,255,0.28)' : 'rgba(255,255,255,0.88)';
     cx.font = '600 17px ' + FONT;
-    var lbl = r.key === 'version' ? (BUILD_STAMP || BUILD || '版本 …')
-            : r.key === 'syncCode' ? (syncCode ? '同步码 ' + fmtCode(syncCode) : '跨设备同步 · 未关联') : r.label;   // version/syncCode are live rows: deployed copies carry BUILD_STAMP (sed-injected) while BUILD only fills from the dev server's HEAD — reading BUILD alone left production at 版本 … forever
+    var lbl = r.key === 'version' ? (BUILD_STAMP || BUILD || WBt('verNone'))
+            : r.key === 'syncCode' ? (syncCode ? WBt('syncLbl') + fmtCode(syncCode) : WBt('syncNone')) : (IS_EN ? r.en : r.label);   // version/syncCode are live rows: deployed copies carry BUILD_STAMP (sed-injected) while BUILD only fills from the dev server's HEAD — reading BUILD alone left production at 版本 … forever
     cx.fillText(lbl, b.x + 62, ry + (m.en ? -4 : 0));
-    if (m.en) {
+    if (m.en && (!IS_EN || r.key === 'syncCode')) {
       cx.fillStyle = dim ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.38)';
       cx.font = '10px ' + FONT;
-      cx.fillText(r.key === 'syncCode' ? (syncMsg || '与另一台设备共用进度 · 无账号') : r.en, b.x + 62, ry + 13);
+      cx.fillText(r.key === 'syncCode' ? (syncMsg || WBt('syncSub')) : r.en, b.x + 62, ry + 13);
     }
     if (r.info) {                                      // display-only row: no control on the right…
       if (r.key === 'syncCode') { drawSyncIcon(b.x + b.w - 74, ry, true, syncBusy); drawSyncIcon(b.x + b.w - 30, ry, false, syncBusy); }   // …except the sync row's pair: 生成↑ (left) / 输入↓ (right) — 中心间隔 44px，盒(±10)边缘间隙 24px 不粘连
@@ -3440,12 +3582,12 @@ function drawScoreTab(b, m) {            // the run's trophies and the rules tha
   var r = tight ? 18 : 24;
   var s1 = ch * 0.40, s2 = ch * 0.26;    // badge / record / scoring — section heights with visible air between them
   var learned = Object.keys(ACH.words).length;
-  tabCaption('徽章 · BADGES · 学会 ' + learned + ' / 100 词', top + 12);   // learned count lives in the caption — the record row below wants its fourth slot back
+  tabCaption(WBt('badgeCap') + learned + WBt('of100'), top + 12);   // learned count lives in the caption — the record row below wants its fourth slot back
   drawBadgeRow(cx, W / 2, top + s1 * 0.52, Math.min(r, Math.floor((b.w - 184) / 10)));   // five coins at gap 2r+40 = 10r+160 wide — squeeze r before the row bleeds past the narrowed panel
   var y2 = top + s1 + 8;
   var rc = petRecent();
-  tabCaption('战绩 · RECORD · 近7天 ' + rc.days + ' 天 ' + rc.runs + ' 局', y2 + 12);   // the retention gauge rides the caption — no new storage, hist timestamps already carry it (2026-12-07)
-  var stats = [[ACH.best || 0, '历史最高'], [ACH.total || 0, '累计得分'], [ACH.games, '局对局'], [ACH.defuseTotal, '累计拆雷']];   // best/total lead — the pov-ride-world scoreboard borrow (user call, 2026-12-07)
+  tabCaption(WBt('recCap') + rc.days + WBt('recMid') + rc.runs + WBt('recTail'), y2 + 12);   // the retention gauge rides the caption — no new storage, hist timestamps already carry it (2026-12-07)
+  var stats = [[ACH.best || 0, WBt('stBest')], [ACH.total || 0, WBt('stTotal')], [ACH.games, WBt('stRuns')], [ACH.defuseTotal, WBt('stDefuse')]];   // best/total lead — the pov-ride-world scoreboard borrow (user call, 2026-12-07)
   var bw = b.w / 4;
   for (var i = 0; i < stats.length; i++) {
     var bx = b.x + bw * (i + 0.5);
@@ -3455,10 +3597,10 @@ function drawScoreTab(b, m) {            // the run's trophies and the rules tha
     cx.fillText(stats[i][1], bx, y2 + 60);
   }
   var y3 = y2 + s2 + 8;
-  tabCaption('得分规则 · SCORING', y3 + 12);                           // each rule's verb keeps its lane colour from play
+  tabCaption(WBt('scoreCap'), y3 + 12);                           // each rule's verb keeps its lane colour from play
   var dim = 'rgba(255,255,255,0.62)';
   drawSegLine([{ txt: 'PERFECT ', col: '#ffe14d' }, { txt: '+2', col: dim }, { txt: '    GOOD ', col: '#4ecdc4' }, { txt: '+1', col: dim }], y3 + 40, tight ? 12 : 14);
-  drawSegLine([{ txt: '拆雷 ', col: '#3dffc0' }, { txt: '+2', col: dim }, { txt: '    整词 ', col: '#ff5e9c' }, { txt: '全对+10/有好+7/漏+3', col: dim }, { txt: '    miss ', col: 'rgba(255,107,107,0.9)' }, { txt: '清零连击', col: dim }], y3 + 40 + (tight ? 22 : 27), tight ? 12 : 14);
+  drawSegLine([{ txt: WBt('defuseL'), col: '#3dffc0' }, { txt: '+2', col: dim }, { txt: WBt('wholeL'), col: '#ff5e9c' }, { txt: WBt('wholeRule'), col: dim }, { txt: '    miss ', col: 'rgba(255,107,107,0.9)' }, { txt: WBt('comboReset'), col: dim }], y3 + 40 + (tight ? 22 : 27), tight ? 12 : 14);
 }
 var histOpen = -1;                       // history tab: the ACH.hist index being replayed (-1 = the list)
 var histTs = 0;                          // the replay's metaLine date — drawResult reads it instead of today (0 = today)
@@ -3501,11 +3643,11 @@ function drawHistTab(b, m) {             // the run log: one row per finished ru
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
   var pad2 = function (n) { return (n < 10 ? '0' : '') + n; };
   if (histOpen >= 0) return;             // the replay draws FULL-SCREEN via drawHistReplay (drawHUD routes to it) — the panel just stays out of the way
-  tabCaption('通关历史 · HISTORY · ' + ACH.hist.length + ' 局', top + 12);
+  tabCaption(WBt('histCap') + ACH.hist.length + WBt('histTail'), top + 12);
   histRows = [];
   if (!ACH.hist.length) {
     cx.fillStyle = 'rgba(255,255,255,0.35)'; cx.font = '15px ' + FONT;
-    cx.fillText('还没有通关记录 · 打完一局就出现在这里', b.x + b.w / 2, top + 84);
+    cx.fillText(WBt('histEmpty'), b.x + b.w / 2, top + 84);
     return;
   }
   var fit = Math.max(1, Math.floor((b.y + b.h - 22 - (top + 40)) / 46));   // rows the panel body can hold — the log never scrolls, 20 entries cap the memory anyway
@@ -3517,7 +3659,7 @@ function drawHistTab(b, m) {             // the run log: one row per finished ru
     else if (i % 2 === 1) { cx.fillStyle = 'rgba(255,255,255,0.04)'; roundRect(box.x, box.y, box.w, box.h, 12); cx.fill(); }
     cx.textAlign = 'left';
     cx.fillStyle = 'rgba(255,255,255,0.75)'; cx.font = '600 14px ' + FONT;
-    cx.fillText('第 ' + hr.g + ' 局 · L' + (hr.dl + 1) + ' · ' + (hd.getMonth() + 1) + '-' + pad2(hd.getDate()) + ' ' + pad2(hd.getHours()) + ':' + pad2(hd.getMinutes()), box.x + 16, box.y + box.h / 2);
+    cx.fillText(WBt('histFirst') + hr.g + WBt('histMid') + (hr.dl + 1) + ' · ' + (hd.getMonth() + 1) + '-' + pad2(hd.getDate()) + ' ' + pad2(hd.getHours()) + ':' + pad2(hd.getMinutes()), box.x + 16, box.y + box.h / 2);
     if (hr.rec === 'new') { cx.fillStyle = '#ffe14d'; cx.font = '700 15px ' + FONT; cx.fillText('★', box.x + box.w - 70, box.y + box.h / 2); }   // the record-breaking runs wear the star
     cx.textAlign = 'right';
     cx.fillStyle = hr.rec === 'new' ? '#ffe14d' : 'rgba(255,255,255,0.85)'; cx.font = '700 20px ' + FONT;
@@ -3538,7 +3680,7 @@ function drawToneRow(xRight, cy, r) {  // ‹ voice name › with an instant pre
   var list = r.voices || TONES, val = settings[r.key];
   var locked = r.lockedFrom != null && val >= r.lockedFrom;   // locked tiers read grey, not teal
   cx.textAlign = 'center';
-  var label = list[val].name + ' · ' + list[val].en, fs = 16;   // long names shrink to fit between the arrows; starts under the 17px row label
+  var label = IS_EN ? vName(list[val]) : list[val].name + ' · ' + list[val].en, fs = 16;   // long names shrink to fit between the arrows; starts under the 17px row label
   cx.font = '600 ' + fs + 'px ' + FONT;
   while (fs > 12 && cx.measureText(label).width > 164) { fs--; cx.font = '600 ' + fs + 'px ' + FONT; }
   cx.fillStyle = locked ? 'rgba(255,255,255,0.30)' : '#4ecdc4';
@@ -3670,7 +3812,7 @@ function bookCount() {                                    // "owned / total" for
 }
 function bookPill() {                                     // the card-book door on the start page — drawStart paints it, tap() hits it, one truth
   var S = startScale(), BY = H * 0.52 + 150 * S;
-  var label = '词卡册 · ' + bookCount();      // width follows the text — the pool grew 651→1595 and the fixed 200 box went tight (真机 2026-12-07)
+  var label = WBt('bookPill') + bookCount();      // width follows the text — the pool grew 651→1595 and the fixed 200 box went tight (真机 2026-12-07)
   cx.font = '600 ' + Math.round(14 * S) + 'px ' + FONT;
   var w = Math.max(200 * S, cx.measureText(label).width + 44 * S);
   return { x: W / 2 - w / 2, y: BY + 84 * S, w: w, h: 36 * S };
@@ -3719,7 +3861,7 @@ function bookSummary(pool) {             // the parent's one line — counts, no
     if (rv) { resc++; if (rv.due <= t0) dueN++; }
     else if (ACH.words[pool[i].word]) owned++;
   }
-  return (bookView >= 0 ? 'L' + (bookView + 1) + ' ' : '全档 ') + (knownN ? '已会 ' + knownN + ' · ' : '') + '掌握 ' + owned + ' · 救援中 ' + resc + ' · 今日到期 ' + dueN + ' · 共 ' + pool.length + ' 词';
+  return (bookView >= 0 ? 'L' + (bookView + 1) + ' ' : WBt('sumAll')) + (knownN ? WBt('sumKnown') + knownN + ' · ' : '') + WBt('sumMast') + owned + WBt('sumResc') + resc + WBt('sumDue') + dueN + WBt('sumTot') + pool.length + WBt('wordsUP');
 }
 function bookCardState(w) {            // -1 retired 已会 · 0 mastered · 1 rescuing (in the Ebbinghaus queue) · 2 met-but-unfinished · 3 never seen
   if (KNOWN[w.word]) return -1;        // 已会 leads the sweep: the retired words sit at the front where the undo gesture lives
@@ -3767,7 +3909,7 @@ function drawBookCard(w, x, y, st, i) {   // st 0/1 lit polaroid (1 wears the cl
       cx.fillStyle = 'rgba(78,205,196,0.92)';
       roundRect(cw / 2 - 31, -ch / 2 + 4, 27, 14, 7); cx.fill();
       cx.fillStyle = '#062a27'; cx.font = '600 9px ' + FONT;
-      cx.fillText('已会', cw / 2 - 17.5, -ch / 2 + 11);
+      cx.fillText(WBt('knownBadge'), cw / 2 - 17.5, -ch / 2 + 11);
     }
   } else if (st === 2) {
     cx.fillStyle = 'rgba(255,255,255,0.10)';
@@ -3821,7 +3963,7 @@ function drawBook() {
   cx.stroke();
   cx.lineCap = 'butt';
   cx.fillStyle = '#fff'; cx.font = '600 22px ' + FONT;
-  cx.fillText('词卡册', W / 2, 44);
+  cx.fillText(WBt('bookTitle'), W / 2, 44);
   function btnFill(id) { return bookPress === id ? 'rgba(255,255,255,0.26)' : bookHover === id ? 'rgba(255,255,255,0.17)' : 'rgba(255,255,255,0.10)'; }   // press > hover > rest
   function btnStroke(id) { return bookPress === id ? 'rgba(255,255,255,0.5)' : bookHover === id ? 'rgba(255,255,255,0.4)' : 'rgba(255,255,255,0.22)'; }
   var seg = bookSeg();                   // the 全部/本档 view switch sits under the title, the summary line under the switch (user call 2026-12-06)
@@ -3839,12 +3981,12 @@ function drawBook() {
     roundRect(v.x, v.y, v.w, v.h, v.h / 2); cx.stroke();
     cx.fillStyle = on ? '#4ecdc4' : hot ? 'rgba(255,255,255,0.9)' : 'rgba(255,255,255,0.55)';
     cx.font = '600 14px ' + FONT;
-    cx.fillText(labels[i][0] + ' · ' + labels[i][1], v.x + v.w / 2, v.y + v.h / 2);
+    cx.fillText(IS_EN ? (i === 0 ? 'ALL WORDS' : 'LEVEL ' + (settings.difficulty + 1)) : labels[i][0] + ' · ' + labels[i][1], v.x + v.w / 2, v.y + v.h / 2);
   }
   cx.fillStyle = '#8a93ad'; cx.font = (W < 560 ? 11 : 13) + 'px ' + FONT;   // the counts line grew a total — phones step down to keep one line
   cx.fillText(bookSummary(pool), W / 2, 118);
   cx.fillStyle = 'rgba(138,147,173,0.75)'; cx.font = (W < 560 ? 10 : 11.5) + 'px ' + FONT;   // card-state legend — the cloud/grey/silhouette states had no on-page reading (user call, 2026-12-07)
-  cx.fillText('已会角标 = 游戏里跳过的词 · 云朵 = 救援中 · 灰卡 = 见过没掌握 · ？ = 还没见过', W / 2, 134);
+  cx.fillText(WBt('legend'), W / 2, 134);
   var g = bookGrid();
   window.bookScroll = Math.min(window.bookScroll, bookScrollMax());
   var clipTop = g.y0, clipBot = H - 68;   // cards roll in at the grid top and under the bottom bar — never through the header (iPad scroll-through, 2026-12-06)
@@ -3861,7 +4003,7 @@ function drawBook() {
   }
   cx.restore();
   var bs = bookSave(), bsh = bookShare();    // bottom bar: the album leaves through one door or the other
-  var bar = [[bs, '保存 PNG', 'save'], [bsh, '分享', 'share']];
+  var bar = [[bs, WBt('savePng'), 'save'], [bsh, WBt('shareB'), 'share']];
   for (i = 0; i < 2; i++) {
     var bb = bar[i][0], bid = bar[i][2];
     cx.fillStyle = btnFill(bid);
@@ -3998,15 +4140,15 @@ function themePairPool(sel) {           // 词族/混淆/词根局发牌池 — 
   return pool;
 }
 function themePairLabel(sel) {          // 开始页 pill 的友好文案 — 'fam:teach' 直接印出来没人看得懂
-  if (!sel) return '选组开打';
-  if (sel.indexOf('root:') === 0) { var rt = themeRootOf(sel); return '词根 · ' + sel.slice(5) + (rt ? '（' + rt.m + '）' : ''); }
-  if (sel.indexOf('fam:') === 0) return '词族 · ' + sel.slice(4);
-  if (sel.indexOf('conf:') === 0) return '混淆 · ' + sel.slice(5).replace('|', '/');
+  if (!sel) return WBt('pickSet');
+  if (sel.indexOf('root:') === 0) { var rt = themeRootOf(sel); return WBt('rootL') + sel.slice(5) + (rt ? (IS_EN ? ' (' + rt.m + ')' : '（' + rt.m + '）') : ''); }
+  if (sel.indexOf('fam:') === 0) return WBt('famL') + sel.slice(4);
+  if (sel.indexOf('conf:') === 0) return WBt('confL') + sel.slice(5).replace('|', '/');
   return sel;
 }
 function themePill() {                  // start page 的主题入口 pill — 词卡册 pill 的下一行（bookPill pattern）
   var S = startScale(), BY = H * 0.52 + 150 * S;
-  var label = '主题背诵 · ' + (themeSel ? themePairLabel(themeSel) : '选组开打');   // 宽度跟着实际文案走 — 硬编码短 label 会让词族/混淆态文字溢出边框（真机 2026-12-08）
+  var label = WBt('themePillL') + (themeSel ? themePairLabel(themeSel) : WBt('pickSet'));   // 宽度跟着实际文案走 — 硬编码短 label 会让词族/混淆态文字溢出边框（真机 2026-12-08）
   cx.font = '600 ' + Math.round(14 * S) + 'px ' + FONT;
   var w = Math.max(200 * S, Math.min(W - 20, cx.measureText(label).width + 44 * S));
   return { x: W / 2 - w / 2, y: BY + 84 * S + 46 * S, w: w, h: 36 * S };
@@ -4074,12 +4216,12 @@ function previewLayout() {               // 预览页行布局 — pair 局分�
     var cRows = [], xRows = [];
     for (var i = 0; i < rows.length; i++) (core[rows[i].word] ? cRows : xRows).push(rows[i]);
     if (cRows.length) {
-      var headLabel = themePreview.indexOf('conf:') === 0 ? '易混对' : themePreview.indexOf('root:') === 0 ? '同根' : '词族';   // 词根局核心是同根词对照，叫「词族」会跟词族 tab 撞概念（用户实锤 2026-12-08 sequ 局「词族·1 词」）
-      out.push({ head: headLabel + ' · ' + cRows.length + ' 词', y: y, h: 30 }); y += 30;   // 核心区头 — teal
+      var headLabel = themePreview.indexOf('conf:') === 0 ? WBt('headConf') : themePreview.indexOf('root:') === 0 ? WBt('headRoot') : WBt('headFam');   // 词根局核心是同根词对照，叫「词族」会跟词族 tab 撞概念（用户实锤 2026-12-08 sequ 局「词族·1 词」）
+      out.push({ head: headLabel + ' · ' + cRows.length + WBt('wordsLow'), y: y, h: 30 }); y += 30;   // 核心区头 — teal
       for (var c = 0; c < cRows.length; c++) { out.push({ w: cRows[c], core: true, y: y, h: b.rh }); y += b.rh; }
     }
     if (xRows.length) {                  // 借词分区显示来由（用户实锤 2026-12-08：direct 局 10 个「致使因果」组兜底词混在词族里看不出关系）
-      out.push({ head: '一起练 · ' + xRows.length + ' 词', dim: true, y: y, h: 30 }); y += 30;   // 借词区头 — 灰
+      out.push({ head: WBt('headPrac') + xRows.length + WBt('wordsLow'), dim: true, y: y, h: 30 }); y += 30;   // 借词区头 — 灰
       for (var x = 0; x < xRows.length; x++) { out.push({ w: xRows[x], y: y, h: b.rh }); y += b.rh; }
     }
     out.total = y;
@@ -4135,7 +4277,7 @@ function drawPreview() {                 // 组词表预览页 — 「点了就�
   cx.fillStyle = '#fff'; cx.font = '600 22px ' + FONT;
   cx.fillText(title, W / 2, 44);
   cx.fillStyle = 'rgba(138,147,173,0.75)'; cx.font = (W < 560 ? 10 : 11.5) + 'px ' + FONT;
-  cx.fillText(rows.length + ' 个词 · 点单词听发音 · 底部按钮开始学习', W / 2, 76);
+  cx.fillText(rows.length + WBt('prevHint'), W / 2, 76);
   cx.save();                             // 词表裁剪滚动
   cx.beginPath(); cx.rect(0, b.top, W, b.bottom - b.top); cx.clip();
   var L = previewLayout();
@@ -4162,7 +4304,7 @@ function drawPreview() {                 // 组词表预览页 — 「点了就�
     cx.textAlign = 'right';
     cx.fillStyle = known ? 'rgba(255,255,255,0.25)' : 'rgba(138,147,173,0.85)';
     cx.font = '500 13px ' + FONT;
-    cx.fillText((known ? '已会 · ' : '') + w.zh, b.x0 + b.rowW - 18, y + b.rh / 2 - 2);
+    cx.fillText((known ? WBt('knownMid') : '') + w.zh, b.x0 + b.rowW - 18, y + b.rh / 2 - 2);
     cx.textAlign = 'left';
     cx.fillStyle = 'rgba(138,147,173,0.5)'; cx.font = '600 10px ' + FONT;
     cx.fillText('L' + (w.lv || 1), b.x0 + 18, y + b.rh - 12);
@@ -4179,30 +4321,31 @@ function drawPreview() {                 // 组词表预览页 — 「点了就�
   roundRect(go.x, go.y, go.w, go.h, 18); cx.stroke();
   cx.fillStyle = '#4ecdc4'; cx.font = '600 18px ' + FONT;
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
-  cx.fillText('开始学习 · ' + rows.length + ' 词', W / 2, go.y + go.h / 2);
+  cx.fillText(WBt('startLearn') + rows.length + WBt('wordsLow'), W / 2, go.y + go.h / 2);
   cx.textBaseline = 'alphabetic';
 }
 function themeTabs() {                  // tab 栏几何 — 一屏一类；无内容的 tab 整个不显示（L7 档内没有混淆对，空 tab 挂着不如藏掉，用户裁定 2026-12-08「一个都没有就都不显示」）
   var rowW = Math.min(W - 24, 600), x0 = W / 2 - rowW / 2;
-  var names = [['scene', '场景'], ['type', '词类'], ['root', '词根'], ['fam', '词族'], ['conf', '混淆']].filter(function (n) { return themeRowsFor(n[0]).rows.length > 1; });   // rows[0] 恒为难度档行，>1 = 有真行；走 themeRowCache，零额外成本
-  if (!names.length) names = [['scene', '场景']];   // THEMES 尚未就绪的兜底 — 档位除零会把 tw 打成 Infinity
+  var TLB = IS_EN ? [['scene', 'SCENE'], ['type', 'TYPE'], ['root', 'ROOT'], ['fam', 'FAMILY'], ['conf', 'TRICKY']] : [['scene', '场景'], ['type', '词类'], ['root', '词根'], ['fam', '词族'], ['conf', '混淆']];
+  var names = TLB.filter(function (n) { return themeRowsFor(n[0]).rows.length > 1; });   // rows[0] 恒为难度档行，>1 = 有真行；走 themeRowCache，零额外成本
+  if (!names.length) names = [TLB[0]];   // THEMES 尚未就绪的兜底 — 档位除零会把 tw 打成 Infinity
   return { x0: x0, rowW: rowW, y: 92, h: 36, tw: rowW / names.length, names: names };
 }
 var themeRowCache = {};                 // 'tab@lv' → 行布局 — 每帧重建太贵（scene tab 要跑 24 次 themePool 全表扫），档与 tab 不变直接吃缓存
 var themeFold = {};                     // 组头折叠态：'tab|组键' → true=收起 — root/fam/conf 长列表的二级分组开关（2026-12-08）；切档不清（键不含档），toggle 时清行缓存
 var FAM_GROUPS = [                      // 词族对按派生词后缀归组 — 748 对平铺没法扫（用户 2026-12-08「列表不好看」）；取对 [a,b] 的 b（派生词）后缀首个命中组，fam 是后缀派生对，后缀就是天然分组轴；组内保持 fam 表序（基词聚拢）
-  [/(tion|sion)$/,                                               '-tion/-sion',       '动作→名词'],
-  [/(er|or|ian|ist)$/,                                           '-er/-or/-ist',      '做…的人·物'],
-  [/(ment|ness|ity|cy|th|ce|ure|age|ship|ism|ee|dom|hood|ery)$/, '-ment/-ness/-ity…', '状态·抽象名词'],
-  [/ly$/,                                                        '-ly',               '形容·副词'],
-  [/(y|ic|ish|ese|o)$/,                                          '-y/-ic/-ish',       '名词→形容词'],
-  [/(ful|less)$/,                                                '-ful/-less',        '有/无…'],
-  [/(able|ible)$/,                                               '-able/-ible',       '能…的'],
-  [/(ive|ous)$/,                                                 '-ive/-ous',         '…性质的'],
-  [/al$/,                                                        '-al',               '…的'],
-  [/(ant|ent)$/,                                                 '-ant/-ent',         '…的·人'],
-  [/(ing|ize|ify)$/,                                             '-ing/-ize',         '动作化'],
-  [/(ed|en)$/,                                                   '-ed/-en',           '被动·完成'],
+  [/(tion|sion)$/,                                               '-tion/-sion',       '动作→名词', 'verb→noun'],
+  [/(er|or|ian|ist)$/,                                           '-er/-or/-ist',      '做…的人·物', 'one who does'],
+  [/(ment|ness|ity|cy|th|ce|ure|age|ship|ism|ee|dom|hood|ery)$/, '-ment/-ness/-ity…', '状态·抽象名词', 'state·abstract'],
+  [/ly$/,                                                        '-ly',               '形容·副词', 'adj·adverb'],
+  [/(y|ic|ish|ese|o)$/,                                          '-y/-ic/-ish',       '名词→形容词', 'noun→adj'],
+  [/(ful|less)$/,                                                '-ful/-less',        '有/无…', 'with/without'],
+  [/(able|ible)$/,                                               '-able/-ible',       '能…的', 'able to'],
+  [/(ive|ous)$/,                                                 '-ive/-ous',         '…性质的', 'full of'],
+  [/al$/,                                                        '-al',               '…的', 'of'],
+  [/(ant|ent)$/,                                                 '-ant/-ent',         '…的·人', 'one who'],
+  [/(ing|ize|ify)$/,                                             '-ing/-ize',         '动作化', 'make into'],
+  [/(ed|en)$/,                                                   '-ed/-en',           '被动·完成', 'passive·done'],
 ];
 function themeRowsFor(tab) {            // 行布局 — draw 与命中共享一个真相；tab 定内容，LEVEL 回归行固定每 tab 首行；累计口径下该档没有对应词的行整行不显示（用户裁定 2026-12-08「一个都没有就都不显示」）
   if (!THEMES) return { rows: [], h: 0, rh: 54, total: 0 };
@@ -4247,7 +4390,7 @@ function themeRowsFor(tab) {            // 行布局 — draw 与命中共享一
         var gRows = fg3 < FAM_GROUPS.length ? buckets[fg3] : unmatched;
         if (!gRows.length) continue;
         gRows.sort(function (a, b) { return a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0; });   // 组内基座词 a-z — 742 对 11 桶单桶上百，字母序扫读（用户裁定 2026-12-08）
-        var gLab = fg3 < FAM_GROUPS.length ? FAM_GROUPS[fg3][1] + ' · ' + FAM_GROUPS[fg3][2] : '其他';
+        var gLab = fg3 < FAM_GROUPS.length ? FAM_GROUPS[fg3][1] + ' · ' + (IS_EN ? FAM_GROUPS[fg3][3] : FAM_GROUPS[fg3][2]) : WBt('grpOther');
         var fkey = 'fam|' + fg3;
         total += gRows.length;
         rows.push({ head: gLab, n: gRows.length, fold: fkey, y: y, h: 30 }); y += 34;
@@ -4264,7 +4407,7 @@ function themeRowsFor(tab) {            // 行布局 — draw 与命中共享一
       var cKeys = Object.keys(cB).sort(function (a, b) { return b - a; });   // 档降序：本档在最上
       for (var ck = 0; ck < cKeys.length; ck++) {
         var cArr = cB[cKeys[ck]];
-        var clab = lvm ? (+cKeys[ck] === lv ? '本档新对' : 'L' + cKeys[ck] + ' 复习') : '混淆对';
+        var clab = lvm ? (+cKeys[ck] === lv ? WBt('confNew') : 'L' + cKeys[ck] + WBt('confRev')) : WBt('confPairs');
         var ckey = 'conf|' + cKeys[ck];
         total += cArr.length;
         rows.push({ head: clab, n: cArr.length, fold: ckey, y: y, h: 30 }); y += 34;
@@ -4320,9 +4463,9 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
   cx.stroke();
   cx.lineCap = 'butt';
   cx.fillStyle = '#fff'; cx.font = '600 22px ' + FONT;
-  cx.fillText('主题背诵', W / 2, 44);
+  cx.fillText(WBt('themeTitle'), W / 2, 44);
   cx.fillStyle = 'rgba(138,147,173,0.75)'; cx.font = (W < 560 ? 10 : 11.5) + 'px ' + FONT;
-  cx.fillText('点一行先看词表 · 易混词与同根词会排在同一局对照', W / 2, 76);
+  cx.fillText(WBt('themeHint'), W / 2, 76);
   for (var ti = 0; ti < T.names.length; ti++) {
     var tid = T.names[ti][0], tlab = T.names[ti][1];
     var tx = T.x0 + ti * T.tw + 3, twd = T.tw - 6;
@@ -4352,7 +4495,7 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       cx.fillText((themeFold[r.fold] ? '▸ ' : '▾ ') + r.head, x0 + 24, ry + r.h / 2 + 1);
       cx.textAlign = 'right';
       cx.fillStyle = 'rgba(138,147,173,0.9)'; cx.font = '11px ' + FONT;
-      cx.fillText(r.n + (themeTab === 'root' ? ' 根' : ' 对'), x0 + rowW - 16, ry + r.h / 2 + 1);
+      cx.fillText(r.n + WBt(themeTab === 'root' ? 'rootN' : 'pairN'), x0 + rowW - 16, ry + r.h / 2 + 1);
       continue;
     }
     var isLvl = r.id === '__level', gid = isLvl ? null : r.g ? r.g.id : null;
@@ -4370,7 +4513,7 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.85)';
       cx.font = '600 16px ' + FONT;
       var tabN = R.total || 0;           // 括号备注当前 tab 的内容总数 — 含折叠组里的行（行数遍历在折叠后会少算，themeRowsFor 生成时统计，用户 2026-12-08）
-      cx.fillText('难度档 · L' + (settings.difficulty + 1) + '（' + tabN + '个）', x0 + 20, cy);
+      cx.fillText(WBt('lvlRowL') + (settings.difficulty + 1) + (IS_EN ? ' (' + tabN + ')' : '（' + tabN + '个）'), x0 + 20, cy);
       cx.textAlign = 'right';            // 右端 › — 这行是选择器入口不是开局键（用户裁定 2026-12-08）
       cx.fillStyle = 'rgba(255,255,255,0.4)';
       cx.font = '600 18px ' + FONT;
@@ -4386,7 +4529,7 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       cx.font = '600 12px ' + FONT;
       var gp = themePool(gid), kn = 0;
       for (var ki = 0; ki < gp.length; ki++) if (KNOWN[gp[ki].word]) kn++;
-      cx.fillText(kn ? gp.length + ' 词 · ' + kn + ' 已会' : gp.length + ' 词', x0 + rowW - 16, cy);   // 已会数=进度条：0 就不挂尾巴，别满屏「· 0 已会」
+      cx.fillText(kn ? gp.length + WBt('knP') + kn + WBt('knT') : gp.length + WBt('wordsLow'), x0 + rowW - 16, cy);   // 已会数=进度条：0 就不挂尾巴，别满屏「· 0 已会」
     } else if (r.rt) {                   // 词根行 — 构件大字 + 中文义两行居左，右端词数徽标；全族上桌是它的存在理由，不画图标
       cx.textAlign = 'left';
       cx.fillStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.88)';
@@ -4399,7 +4542,7 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       cx.font = '600 12px ' + FONT;
       var rn = 0, rtot = r.rt.w.length;   // 徽标按全词位计数 — 局内全族上桌不按档过滤，行上数字与进局看到的一致（用户实锤 2026-12-08：L1 档每行「1 词」但 sequ 局有 14 个同根词）；行显示条件仍是族内累计档有词（L1 只列有起步词的根）
       for (var ri2 = 0; ri2 < r.rt.w.length; ri2++) if (KNOWN[r.rt.w[ri2]]) rn++;
-      cx.fillText(rn ? rtot + ' 词 · ' + rn + ' 已会' : rtot + ' 词', x0 + rowW - 16, cy);
+      cx.fillText(rn ? rtot + WBt('knP') + rn + WBt('knT') : rtot + WBt('wordsLow'), x0 + rowW - 16, cy);
     } else {                             // 对行 — 词族/混淆：两词夹中缝箭头，zh 小注随行；对行天然成对，不画词数徽标
       var pa = r.pair[0], pb = r.pair[1], midX = x0 + rowW / 2;
       cx.strokeStyle = on ? '#4ecdc4' : 'rgba(255,255,255,0.45)';
@@ -4451,7 +4594,7 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
     cx.strokeStyle = 'rgba(255,255,255,0.18)'; cx.lineWidth = 2;
     roundRect(lb.x, lb.y, lb.w, lb.h, 20); cx.stroke();
     cx.fillStyle = '#fff'; cx.font = '600 20px ' + FONT;
-    cx.fillText('选难度档', W / 2, lb.y + lb.head / 2);
+    cx.fillText(WBt('pickLevel'), W / 2, lb.y + lb.head / 2);
     for (var li2 = 0; li2 < LEVELS.length; li2++) {
       var ly = lb.y + lb.head + li2 * lb.rh, on = li2 === settings.difficulty, hot = li2 === lvHover && !on;
       cx.fillStyle = on ? 'rgba(78,205,196,0.22)' : hot ? 'rgba(255,255,255,0.12)' : 'rgba(255,255,255,0.06)';
@@ -4466,7 +4609,7 @@ function drawThemes() {                  // 主题选择页 — book 页的兄�
       cx.textAlign = 'right';
       cx.fillStyle = on ? 'rgba(255,255,255,0.92)' : 'rgba(255,255,255,0.45)';
       cx.font = '600 12px ' + FONT;
-      cx.fillText('累计 ' + LEVELS[li2].name, lb.x + lb.w - 34, ly + lb.rh / 2);   // name = 词表实际累计词数（loadContent 算好）
+      cx.fillText(IS_EN ? vName(LEVELS[li2]) + ' total' : '累计 ' + LEVELS[li2].name, lb.x + lb.w - 34, ly + lb.rh / 2);   // name = 词表实际累计词数（loadContent 算好）
       cx.textAlign = 'center'; cx.textBaseline = 'alphabetic';
     }
   }
@@ -4523,14 +4666,14 @@ function bookExportCanvas() {                          // a clean album sheet, r
   cx.fillStyle = '#141428'; cx.fillRect(0, 0, ex, oc.height);
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
   cx.fillStyle = '#fff'; cx.font = '600 26px ' + FONT;
-  cx.fillText('词卡册', ex / 2, pad + 26);
+  cx.fillText(WBt('bookTitle'), ex / 2, pad + 26);
   cx.fillStyle = '#8a93ad'; cx.font = '14px ' + FONT;
   cx.fillText(bookSummary(pool), ex / 2, pad + 60);
   for (i = 0; i < got.length; i++) {
     var r = (i / 5) | 0, c = i % 5;
     drawBookCard(got[i].w, ex / 2 - 240 + c * 98 + 44, pad + headH + r * 98 + 43, got[i].st, got[i].i);
   }
-  if (!got.length) { cx.fillStyle = 'rgba(255,255,255,0.4)'; cx.font = '15px ' + FONT; cx.fillText('还没有收集到词卡，先去玩一局吧！', ex / 2, pad + headH + 40); }
+  if (!got.length) { cx.fillStyle = 'rgba(255,255,255,0.4)'; cx.font = '15px ' + FONT; cx.fillText(WBt('noCards'), ex / 2, pad + headH + 40); }
   cx.fillStyle = 'rgba(255,255,255,0.30)'; cx.font = '12px ' + FONT;
   cx.fillText('word-beat · onemac.fun · ' + t0, ex / 2, oc.height - footH / 2);
   cx = old;
@@ -4545,18 +4688,18 @@ function doSaveBook() {                                // album → download; iO
   try {
     var oc = bookExportCanvas();
     var a = document.createElement('a');
-    a.download = 'word-beat-词卡册-' + todayStr() + '.png';
+    a.download = WBt('fnCards') + todayStr() + '.png';
     a.href = oc.toDataURL('image/png');
     document.body.appendChild(a); a.click(); a.remove();
-    bookFloat('已生成相册图 ✓');
-  } catch (err) { bookFloat('保存失败…'); }
+    bookFloat(WBt('imgSaved'));
+  } catch (err) { bookFloat(WBt('imgFail')); }
 }
 function doShareBook() {                               // native share sheet first (files), plain save when the browser can't
   var oc = bookExportCanvas(), durl = oc.toDataURL('image/png');
   try {
-    var file = dataURLtoFile(durl, 'word-beat-词卡册-' + todayStr() + '.png');
+    var file = dataURLtoFile(durl, WBt('fnCards') + todayStr() + '.png');
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
-      navigator.share({ files: [file], title: 'word-beat 词卡册' }).then(function () { bookFloat('已分享 ✓'); }).catch(function (err) { if (err && err.name !== 'AbortError') doSaveBook(); });
+      navigator.share({ files: [file], title: WBt('shareTitle') }).then(function () { bookFloat(WBt('shared')); }).catch(function (err) { if (err && err.name !== 'AbortError') doSaveBook(); });
       return;
     }
   } catch (err) { /* fall through to save */ }
@@ -4683,6 +4826,7 @@ function petPills() {                                    // feeding page geometr
 }
 var petTapLine = '';                                     // the random hello line this poke picked — otterLine shows it inside the cheer window
 var TAP_LINES = ['咯咯咯！好痒～', '你好呀！', '想我了吗？', '一起打节拍吧！', '嘿嘿，我最闪亮！', '獭獭獭獭獭！'];
+var TAP_LINES_EN = ['Hehe, that tickles!', 'Hi there!', 'Missed me?', 'Clap a beat with me!', 'Hehe, I sparkle!', 'Otter otter otter!'];
 function feedOtter() {                                   // one tap = five scallops; the 0.9s eat window lives in drawOtter via petMood
   if (PET.sc < 5) return;
   PET.sc -= 5; PET.fed += 5; PET.last = Date.now();
@@ -4691,30 +4835,30 @@ function feedOtter() {                                   // one tap = five scall
   uiSnd('go');                                           // C5-E5-G5 walk-up: the happy munch fanfare ('lift' was never a kind — silent feed, same real-device catch)
 }
 function otterLine() {                                   // one sentence, kid-facing, no error framing — want > guilt
-  if (petMood === 'eat' && now() - petMoodAt < 0.9) return '好吃！咔嚓咔嚓～';
-  if (petMood === 'cheer' && now() - petMoodAt < 0.9) return petTapLine || '耶！一起打节拍！';   // a poke picks its own hello (start-page taps get the default — no line there to carry it)
-  if (Date.now() - PET.last < 86400e3) return '今天吃得饱饱的！';
-  if (PET.sc >= 5) return '好想吃扇贝呀…';
-  return '打一局就有扇贝啦！';
+  if (petMood === 'eat' && now() - petMoodAt < 0.9) return WBt('yum');
+  if (petMood === 'cheer' && now() - petMoodAt < 0.9) return petTapLine || WBt('cheerDef');   // a poke picks its own hello (start-page taps get the default — no line there to carry it)
+  if (Date.now() - PET.last < 86400e3) return WBt('fullT');
+  if (PET.sc >= 5) return WBt('wantT');
+  return WBt('earnT');
 }
 function drawPet() {                                     // the feeding page — the book page's little sibling: back pill, big otter, one action
   var t = now(), pp = petPills();
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
   cx.fillStyle = '#fff'; cx.font = '600 34px ' + FONT;
-  cx.fillText('獭獭 · OTTER', W / 2, 64);
+  cx.fillText(WBt('otterTitle'), W / 2, 64);
   cx.font = '13px ' + FONT; cx.fillStyle = '#8a93ad';
-  cx.fillText('打局赚扇贝 · 喂獭獭 · 长大大', W / 2, 92);
+  cx.fillText(WBt('otterSub'), W / 2, 92);
   var mood = petMood !== 'idle' && now() - petMoodAt < 0.9 ? petMood : 'idle';
   drawOtter(W / 2, H * 0.40, 2.1, t, mood);
   cx.font = '600 22px ' + FONT; cx.fillStyle = '#fff';   // name + level
-  cx.fillText('獭獭 Lv.' + petLv(), W / 2, H * 0.585);
+  cx.fillText(WBt('otterLv') + petLv(), W / 2, H * 0.585);
   cx.font = '600 18px ' + FONT;                          // wallet row: scallop + count share one centred box (coin-pair discipline — icon and text move as one)
   var wal = '× ' + PET.sc, walW = cx.measureText(wal).width, walX = W / 2 - (26 + 8 + walW) / 2;
   drawScallop(walX + 13, H * 0.645, 1.15);
   cx.fillStyle = '#ffe14d';
   cx.fillText(wal, walX + 26 + 8 + walW / 2, H * 0.645);
   cx.font = '15px ' + FONT; cx.fillStyle = '#8a93ad';    // level ladder, the whole system in one line
-  cx.fillText('再喂 ' + (30 - PET.fed % 30) + ' 个升到 Lv.' + (petLv() + 1), W / 2, H * 0.695);
+  cx.fillText(IS_EN ? (30 - PET.fed % 30) + ' more to reach Lv.' + (petLv() + 1) : '再喂 ' + (30 - PET.fed % 30) + ' 个升到 Lv.' + (petLv() + 1), W / 2, H * 0.695);
   cx.font = '600 19px ' + FONT; cx.fillStyle = '#b8c4e0';
   cx.fillText(otterLine(), W / 2, H * 0.735);
   var a = 0.5 + 0.5 * Math.sin(t * 3);
@@ -4723,7 +4867,7 @@ function drawPet() {                                     // the feeding page —
   roundRect(pp.feed.x, pp.feed.y, pp.feed.w, pp.feed.h, 24); cx.stroke();
   cx.fillStyle = pp.feed.can ? 'rgba(255,255,255,' + (0.55 + 0.45 * a) + ')' : 'rgba(255,255,255,0.88)';
   cx.font = '600 20px ' + FONT;
-  cx.fillText(pp.feed.can ? '喂 5 个扇贝' : '扇贝不够啦 · 打一局吧', W / 2, pp.feed.y + pp.feed.h / 2);
+  cx.fillText(pp.feed.can ? WBt('feed5') : WBt('needPlay'), W / 2, pp.feed.y + pp.feed.h / 2);
   cx.strokeStyle = 'rgba(255,255,255,0.3)'; cx.lineWidth = 2;   // the back pill, book-page kin
   roundRect(pp.back.x, pp.back.y, pp.back.w, pp.back.h, pp.back.h / 2); cx.stroke();
   cx.fillStyle = 'rgba(255,255,255,0.75)';
@@ -4735,11 +4879,11 @@ function drawStart() {
   var S = startScale(), pill = startPill();
   cx.textAlign = 'center'; cx.textBaseline = 'middle';
   drawLogo(W / 2, H * 0.315, S, t);                    // the mark: letter blocks falling onto the judge line
-  drawLaneText('单词节拍', W / 2, H * 0.52, '600 ' + Math.round(64 * S) + 'px ' + FONT, 8 * S);        // four chars, four lanes
-  drawLaneText('WORD BEAT', W / 2, H * 0.52 + 48 * S, '600 ' + Math.round(20 * S) + 'px ' + FONT, 14 * S); // same rule: WORD and BEAT each cycle the four
+  drawLaneText(WBt('gameTitle'), W / 2, H * 0.52, '600 ' + Math.round(64 * S) + 'px ' + FONT, 8 * S);        // four chars, four lanes
+  drawLaneText(WBt('gameSub'), W / 2, H * 0.52 + 48 * S, '600 ' + Math.round(20 * S) + 'px ' + FONT, 14 * S); // same rule: WORD and BEAT each cycle the four
   var tgFs = 15 * S;
   cx.font = tgFs + 'px ' + FONT; cx.fillStyle = '#778';
-  var tag = '音节就是节拍 · ba-na-na 三拍三声 · 点上方 a b c 听发音';
+  var tag = WBt('tagline');
   var tw2 = cx.measureText(tag).width;
   if (tw2 > W - 24) { tgFs *= (W - 24) / tw2; cx.font = tgFs + 'px ' + FONT; }   // the tagline is long — shrink rather than clip on narrow phones
   cx.fillText(tag, W / 2, H * 0.52 + 82 * S);
@@ -4749,11 +4893,11 @@ function drawStart() {
   roundRect(pill.x, pill.y, pill.w, pill.h, 30 * S); cx.stroke();
   cx.fillStyle = 'rgba(255,255,255,' + (0.55 + 0.45 * a) + ')';
   cx.font = '600 ' + Math.round(24 * S) + 'px ' + FONT;
-  cx.fillText(IS_TOUCH ? '点按开始' : '按 空格 开始', W / 2, BY);
+  cx.fillText(IS_TOUCH ? WBt('tapStart') : WBt('spaceStart'), W / 2, BY);
   cx.font = Math.round(13 * S) + 'px ' + FONT; cx.fillStyle = '#667';
   if (IS_TOUCH) {                        // inline vector icons — the same glyphs as the HUD buttons; emoji ⏸⚙ read as a different icon set (user call, 2026-12-06)
     var ir = 7 * S, pad = ir + 6 + 5 * S;              // pad = disc radius (r+6) + breathing room on each side
-    var segs = ['点按 ', ' 暂停 · ', ' 设置'], hy = BY + 58 * S;
+    var segs = [WBt('segs1'), WBt('segs2'), WBt('segs3')], hy = BY + 58 * S;
     var hw = cx.measureText(segs[0]).width + cx.measureText(segs[1]).width + cx.measureText(segs[2]).width + (pad + ir) * 4;
     var hx = W / 2 - hw / 2;
     cx.textAlign = 'left';
@@ -4766,7 +4910,7 @@ function drawStart() {
     cx.fillText(segs[2], ic2 + pad + ir, hy);
     cx.textAlign = 'center';
   } else {
-    cx.fillText('空格 确认 / 暂停', W / 2, BY + 58 * S);   // the spacebar's job is invisible on screen — DFJK stays off the line, the caps themselves say it
+    cx.fillText(WBt('spaceHint'), W / 2, BY + 58 * S);   // the spacebar's job is invisible on screen — DFJK stays off the line, the caps themselves say it
   }
   var bp = bookPill();                                   // card-book door: the collection loop gets its own page
   cx.strokeStyle = 'rgba(255,255,255,0.3)';              // steady, not breathing — the start screen already has the pill glowing to tap (user call, 2026-12-07)
@@ -4774,14 +4918,14 @@ function drawStart() {
   roundRect(bp.x, bp.y, bp.w, bp.h, bp.h / 2); cx.stroke();
   cx.fillStyle = 'rgba(255,255,255,0.6)';
   cx.font = '600 ' + Math.round(14 * S) + 'px ' + FONT;
-  cx.fillText('词卡册 · ' + bookCount(), W / 2, bp.y + bp.h / 2);
+  cx.fillText(WBt('bookPill') + bookCount(), W / 2, bp.y + bp.h / 2);
   if (THEMES && THEMES.groups && THEMES.groups.length) {   // 主题背诵入口 — 词卡册 pill 的下一行；组元数据没到就不画（防御冷加载）
     var tp = themePill();
     var themeOn = !!themeSel;                            // 主题模式进行中：pill 亮起提示当前组
     cx.strokeStyle = themeOn ? 'rgba(78,205,196,0.6)' : 'rgba(255,255,255,0.3)';
     roundRect(tp.x, tp.y, tp.w, tp.h, tp.h / 2); cx.stroke();
     cx.fillStyle = themeOn ? 'rgba(78,205,196,0.9)' : 'rgba(255,255,255,0.6)';
-    cx.fillText('主题背诵 · ' + (themeOn ? themePairLabel(themeSel) : '选组开打'), W / 2, tp.y + tp.h / 2);
+    cx.fillText(WBt('themePillL') + (themeOn ? themePairLabel(themeSel) : WBt('pickSet')), W / 2, tp.y + tp.h / 2);
   }
   var osp = otterSpot();                                 // 獭獭 on the start page — tap it for a hello, tap again to visit the feeding page (drawPet)
   var om = petMood === 'cheer' && now() - petMoodAt < 0.9 ? 'cheer' : 'idle';
@@ -4978,7 +5122,7 @@ function drawBadgeRow(g, cx0, cy0, r, capFs) {   // the five-badge wall: halo-li
     drawBadgeIcon(g, b.id, 0, 0, r * 0.52, b.hue, !owned);   // locked shows the shape in grey — a goal, not a question mark
     g.font = '600 ' + Math.max(8, capFs || Math.max(10.5, Math.round(r * 0.24))) + 'px ' + FONT;
     g.fillStyle = fresh ? b.hue : (owned ? 'rgba(255,255,255,0.78)' : 'rgba(138,147,173,0.55)');
-    g.fillText(b.name, 0, r + (capFs ? Math.round(capFs * 1.35) : 15));
+    g.fillText(IS_EN ? b.en : b.name, 0, r + (capFs ? Math.round(capFs * 1.35) : 15));
     g.restore();
   }
   g.restore();
@@ -4997,14 +5141,14 @@ function buildCard() {                  // 900×1200 share card — the artifact
   glow.addColorStop(0, 'rgba(255,225,77,0.16)'); glow.addColorStop(1, 'rgba(255,225,77,0)');
   g.fillStyle = glow; g.fillRect(0, 0, 900, 720);
   g.fillStyle = '#fff'; g.font = '600 58px ' + FONT;
-  g.fillText('单词节拍', 450, 106);
+  g.fillText(WBt('gameTitle'), 450, 106);
   g.font = '26px ' + FONT; g.fillStyle = '#8a93ad';
   g.fillText('WORD BEAT · ' + dateStr + ' · L' + (settings.difficulty + 1), 450, 158);
   g.font = '700 148px ' + FONT; g.fillStyle = '#ffe14d';
   g.fillText(score, 450, 330);
   g.font = '26px ' + FONT; g.fillStyle = '#8a93ad';
-  g.fillText('本局得分 · SCORE', 450, 418);
-  var cells = [['词数', wordIx], ['PERFECT', perfectN], ['最高连击', maxCombo], ['拆雷', runDefuses]];
+  g.fillText(WBt('cardScore'), 450, 418);
+  var cells = [[WBt('cellWords'), wordIx], ['PERFECT', perfectN], [WBt('cellCombo'), maxCombo], [WBt('cellDefuse'), runDefuses]];
   for (var i = 0; i < cells.length; i++) {
     var x0 = 43 + i * 208;
     g.beginPath();
@@ -5018,10 +5162,10 @@ function buildCard() {                  // 900×1200 share card — the artifact
     g.fillText(cells[i][0], x0 + 95, 560);
   }
   g.fillStyle = '#ccc'; g.font = '600 22px ' + FONT;
-  g.fillText('徽章 · BADGES', 450, 648);
+  g.fillText(WBt('badgesL'), 450, 648);
   drawBadgeRow(g, 450, 742, 52);
   g.fillStyle = '#ccc'; g.font = '600 24px ' + FONT;
-  g.fillText('已学会 ' + learned + ' / 100 词', 450, 928);
+  g.fillText(IS_EN ? learned + ' / 100 WORDS LEARNED' : '已学会 ' + learned + ' / 100 词', 450, 928);
   g.fillStyle = 'rgba(255,255,255,0.08)';
   g.fillRect(166, 966, 568, 20);
   var pw = Math.min(568, 568 * learned / 100);
@@ -5088,8 +5232,8 @@ function drawResult() {
   while (titleFs > (t5 ? 20 : 24) && cx.measureText('SESSION COMPLETE').width > W - 32) { titleFs -= 2; cx.font = '600 ' + titleFs + 'px ' + FONT; }
   cx.fillStyle = '#fff';
   cx.fillText('SESSION COMPLETE', W / 2, titleY);
-  var metaLine = dateStr + ' · L' + (settings.difficulty + 1) + ' · 第 ' + ACH.games + ' 局 · ' +
-    (runRecFlag === 'new' ? '★ 新纪录 · 原最佳 ' + runRecPrev : runRecFlag === 'first' ? '首次成绩' : '最佳 ' + (ACH.best || 0));
+  var metaLine = dateStr + ' · L' + (settings.difficulty + 1) + (IS_EN ? ' · RUN ' + ACH.games + ' · ' : ' · 第 ' + ACH.games + ' 局 · ') +
+    (runRecFlag === 'new' ? WBt('newRec') + runRecPrev : runRecFlag === 'first' ? WBt('firstRec') : WBt('bestRec') + (ACH.best || 0));
   var metaFs = t5 ? 14 : 19;
   cx.font = metaFs + 'px ' + FONT;
   while (metaFs > 11 && cx.measureText(metaLine).width > W - 24) { metaFs -= 1; cx.font = metaFs + 'px ' + FONT; }   // the record line can outrun a 320pt screen — shrink to fit, same gate as the title
@@ -5117,7 +5261,7 @@ function drawResult() {
   drawBadgeRow(cx, W / 2, badgeY, Math.min(28, (W - 48 - 160) / 10) * bScale, H < 680 ? (H < 560 ? 8.5 : 11) : 0);   // five coins at gap 2r+40 — squeeze r on phones/short windows so the row stays inside
   // card book: every played word becomes a tilted polaroid — v1's collection loop, seeded here
   cx.fillStyle = '#8a93ad'; cx.font = '600 ' + (H < 560 ? 12 : H < 680 ? 13 : 16) + 'px ' + FONT;
-  cx.fillText(wordIx > 15 ? '词卡收集 · CARD BOOK · ' + wordIx + ' 张' : '词卡收集 · CARD BOOK', W / 2, cbY);
+  cx.fillText(wordIx > 15 ? WBt('cardsN') + wordIx + WBt('cardsUnit') : WBt('cardsZero'), W / 2, cbY);
   var cgrid = ccols * cw + (ccols - 1) * cgx;
   var ccx0 = W / 2 - cgrid / 2;
   var rowsFit = Math.max(1, Math.floor((H - cy0 - (H < 560 ? 96 : 100) - 40) / rowH));   // rows the viewport can hold above the pill — the wall yields rows before the pill lands on it; 100 = pill floor(34) + pill(46) + 20px breath
@@ -5162,7 +5306,7 @@ function drawResult() {
   roundRect(replayPill.x, replayPill.y, pw, ph, ph / 2); cx.fill();
   cx.strokeStyle = 'rgba(255,255,255,0.5)'; cx.lineWidth = 2; roundRect(replayPill.x, replayPill.y, pw, ph, ph / 2); cx.stroke();
   cx.fillStyle = '#e8e8f0'; cx.font = '600 ' + pillFs + 'px ' + FONT;
-  cx.fillText('再玩一局', replayPill.x + pw / 2 + (pillIc ? 22 : 0), rCy);
+  cx.fillText(WBt('replay'), replayPill.x + pw / 2 + (pillIc ? 22 : 0), rCy);
   if (pillIc) drawPauseIcon(replayPill.x + pw / 2 - 45, rCy - 1, 9, t, true);   // isPaused=true borrows the ▶ branch — replay reads as play-again; the running-state ⏸ bars were wrong here (user catch 2026-12-07); icon↔text gap 2px → 14px, pair re-centred (user call, 2026-12-07)
   cx.restore();
   cx.save();                                                    // save pill: teal like the defuse relief — the relief of a finished run
@@ -5170,7 +5314,7 @@ function drawResult() {
   roundRect(savePill.x, savePill.y, pw, ph, ph / 2); cx.fill();
   cx.strokeStyle = 'rgba(78,205,196,0.7)'; cx.lineWidth = 2; roundRect(savePill.x, savePill.y, pw, ph, ph / 2); cx.stroke();
   cx.fillStyle = '#4ecdc4'; cx.font = '600 ' + pillFs + 'px ' + FONT;
-  cx.fillText('保存成绩卡', savePill.x + pw / 2 + (pillIc ? 14.5 : 0), rCy);
+  cx.fillText(WBt('saveCardL'), savePill.x + pw / 2 + (pillIc ? 14.5 : 0), rCy);
   if (pillIc) drawCameraIcon(savePill.x + pw / 2 - 54.5, rCy - 1, 10, '#4ecdc4');   // same 14px gap treatment as the replay pill (user call, 2026-12-07)
   cx.restore();
 }   // no drawMark() — the pills now sit 34px off the bottom and the stamp sat right under them; exported score cards keep it
