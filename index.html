@@ -1153,10 +1153,31 @@ function buildChart(labels, mode, tones) {
     var gap = BEAT * 0.7;
     for (var rk = 1; rk <= 2; rk++) notes.push({ s: labels[0], idx: 0, t: wordStart + rk * gap, lane: rk % LANES, tone: tones[0], done: false, judged: null });
   }
-  if (mode === 'sentence' && curSent.cz && curSent.cz.length) {       // zh words, each mapped to its English word's index
-    czUnits = curSent.cz.map(function (p) { return { txt: p[0], wi: p[1], x: 0, w: 0 }; });
-    var czEnd = (curSent.zh || '').slice(-1);   // the cz pairs drop the sentence-final punct — the hero line read as unfinished (user call, 2026-12-07)
-    if (czUnits.length && /[。！？…]/.test(czEnd) && czUnits[czUnits.length - 1].txt.slice(-1) !== czEnd) czUnits[czUnits.length - 1].txt += czEnd;
+  if (mode === 'sentence' && curSent.cz && curSent.cz.length && curSent.zh) {   // zh 标题行逐词色：cz 片段按英语词序锚定（wi），但中文语序和英语不同——
+                                                                                // 片段放回 curSent.zh 的真实位置（wi 序、首个不重叠落点）再从左到右排版，行读出来就是正确的整句；
+                                                                                // 片段段继承英语词色，空隙段（的/了等无主小词）wi=-1 走灰（2026-12-12 用户实锤：旧版按数组序拼装，75% 句子语序错乱/缺词）
+    var czZh = curSent.zh, czPieces = curSent.cz.slice().sort(function (a, b) { return a[1] - b[1]; });
+    var czSpans = [], czOk = true;
+    for (var zp = 0; zp < czPieces.length && czOk; zp++) {
+      var ztxt = czPieces[zp][0], zat = -1;
+      for (var zs = 0; zs + ztxt.length <= czZh.length && zat < 0; zs++)
+        if (czZh.startsWith(ztxt, zs)) {
+          var zclash = false;
+          for (var zt = 0; zt < czSpans.length; zt++) if (zs < czSpans[zt][1] && zs + ztxt.length > czSpans[zt][0]) { zclash = true; break; }
+          if (!zclash) zat = zs;
+        }
+      if (zat < 0) czOk = false; else czSpans.push([zat, zat + ztxt.length, czPieces[zp][1]]);
+    }
+    if (czOk) {
+      czSpans.sort(function (a, b) { return a[0] - b[0]; });
+      var zcur = 0;
+      for (var zs2 = 0; zs2 < czSpans.length; zs2++) {
+        if (czSpans[zs2][0] > zcur) czUnits.push({ txt: czZh.slice(zcur, czSpans[zs2][0]), wi: -1, x: 0, w: 0 });
+        czUnits.push({ txt: czZh.slice(czSpans[zs2][0], czSpans[zs2][1]), wi: czSpans[zs2][2], x: 0, w: 0 });
+        zcur = czSpans[zs2][1];
+      }
+      if (zcur < czZh.length) czUnits.push({ txt: czZh.slice(zcur), wi: -1, x: 0, w: 0 });
+    }   // 平铺失败（约 0.2%：重叠片段如「深蓝色的×2」）czUnits 留空 → hero 退 drawZhWrapped 整句灰行——宁要正确语序，不要逐词色
   }
   if (settings.bombs) try {             // bomb mode: mines sit 70-80% down one random lane, spaced a whole screen apart — two live at once was unreadable for a kid.
                                         // mines are decoration: any failure here degrades to a mineless chart, NEVER kills the teaching chain

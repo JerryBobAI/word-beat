@@ -25,7 +25,7 @@ if (!up) { console.error('8137 起服务失败'); process.exit(1); }
 
 // 末位是数据管道断言（tools/verify-data.cjs，绝对路径直接跑）：源头重算 vs 产物严格等值，
 // 词库数据静默坏（7884f8e 实锤类）在这里现形
-const suites = ['wbsync-test.mjs', 'fix-test.mjs', 'lazy-sync-test.mjs', join(REPO, 'tools', 'verify-data.cjs')];
+const suites = ['wbsync-test.mjs', 'fix-test.mjs', 'lazy-sync-test.mjs', 'cz-order-test.mjs', join(REPO, 'tools', 'verify-data.cjs')];
 let failed = 0;
 for (const s of suites) {
   console.log(`\n──── ${basename(s)} ────`);
