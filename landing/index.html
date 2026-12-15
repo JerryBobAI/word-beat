@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Beat — kids learn words by playing the syllables</title>
+<meta name="description" content="A free browser rhythm game that turns English words into beat charts. Tap syllables, hear each one as you hit it. 7,133 words, five-step learning chain, no account, no ads.">
+<meta property="og:url" content="https://onemac.fun/study/word-beat/landing/">
+<meta property="og:title" content="Word Beat — banana isn't seven letters, it's three beats">
+<meta property="og:description" content="A free browser game that turns English words into rhythm charts. Free to play, no account, no ads.">
+<link rel="canonical" href="https://onemac.fun/study/word-beat/landing/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffe14d'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='32' font-weight='700' fill='%231f2430' text-anchor='middle'%3E%E2%99%AA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
+<script>window.goatcounter = window.goatcounter || {}; window.goatcounter.path = "/study/word-beat/landing/";</script>
+<script data-goatcounter="https://onemac.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>
+  /* 设计语言：与 word-beat 本体同源 — Fredoka + 蓝紫底 #e8e8f0 + teal #4ecdc4 主 accent，
+     黄 #ffe14d / 粉 #ff5e9c 辅助。圆角卡 + 硬阴影，儿童产品的明快，信息结构按家长阅读习惯排。
+     硬纪律：文案与已验证能力一致 — 不写 native recordings / AI / pronunciation scoring；
+     跟读只写 record & compare；pre-order 不收款（留邮箱锁价）。 */
+  :root {
+    --bg: #eef0fa;
+    --ink: #1f2430;
+    --muted: #626a7c;
+    --faint: #8a93ad;
+    --teal: #4ecdc4;
+    --teal-deep: #1fa89e;
+    --yellow: #ffe14d;
+    --pink: #ff5e9c;
+    --card: #ffffff;
+    --line: rgba(31, 36, 48, 0.1);
+    --shadow: 0 6px 0 rgba(31, 36, 48, 0.1);
+    --radius: 20px;
+    --sans: "Fredoka", "Trebuchet MS", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--sans);
+    background: var(--bg);
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(78, 205, 196, 0.16) 0, transparent 34%),
+      radial-gradient(circle at 88% 16%, rgba(255, 225, 77, 0.2) 0, transparent 30%),
+      radial-gradient(circle at 78% 88%, rgba(255, 94, 156, 0.1) 0, transparent 34%);
+    color: var(--ink);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    touch-action: manipulation;
+    -webkit-text-size-adjust: 100%;
+  }
+  ::selection { background: rgba(78, 205, 196, 0.35); }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 22px; }
+
+  /* ---------- header ---------- */
+  header { padding: 18px 0; position: sticky; top: 0; z-index: 10;
+    background: rgba(238, 240, 250, 0.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border-bottom: 2px solid var(--line); }
+  header .wrap { display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-weight: 700; font-size: 21px; letter-spacing: -0.01em; text-decoration: none; color: var(--ink);
+    display: flex; align-items: center; gap: 9px; }
+  .logo .dot { width: 30px; height: 30px; border-radius: 9px; background: var(--yellow);
+    border: 2.5px solid var(--ink); display: flex; align-items: center; justify-content: center;
+    font-size: 16px; box-shadow: 0 3px 0 rgba(31,36,48,.9); }
+  .logo .y { color: var(--teal-deep); }
+  .head-cta {
+    font-family: var(--sans); font-weight: 600; font-size: 14.5px;
+    background: var(--teal); color: #fff; border: 2.5px solid var(--ink);
+    border-radius: 999px; padding: 8px 20px; cursor: pointer;
+    box-shadow: 0 3px 0 rgba(31,36,48,.9); text-decoration: none;
+    transition: transform .12s ease, box-shadow .12s ease;
+  }
+  .head-cta:hover { transform: translateY(-1px); box-shadow: 0 4px 0 rgba(31,36,48,.9); }
+
+  /* ---------- hero ---------- */
+  .hero { padding: 74px 0 46px; text-align: center; }
+  .hero .kicker {
+    display: inline-block; font-weight: 600; font-size: 13.5px; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--teal-deep); background: rgba(78,205,196,.14); border: 2px solid rgba(31,168,158,.3);
+    border-radius: 999px; padding: 5px 16px; margin-bottom: 22px;
+  }
+  .hero h1 { font-size: clamp(34px, 6.4vw, 62px); line-height: 1.16; letter-spacing: -0.02em; font-weight: 700; }
+  .hero h1 .hl { color: var(--ink); background: linear-gradient(transparent 56%, var(--yellow) 56%);
+    padding: 0 4px; border-radius: 4px; }
+  .hero .lead { margin: 20px auto 0; font-size: clamp(16px, 2.2vw, 19px); color: var(--muted); max-width: 640px; font-weight: 400; }
+  .hero-actions { margin-top: 30px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    font-family: var(--sans); font-weight: 600; font-size: 16.5px;
+    padding: 14px 30px; border-radius: 999px; cursor: pointer; text-decoration: none;
+    border: 3px solid var(--ink); box-shadow: 0 5px 0 rgba(31,36,48,.9);
+    transition: transform .12s ease, box-shadow .12s ease; display: inline-flex; align-items: center; gap: 9px;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 7px 0 rgba(31,36,48,.9); }
+  .btn:active { transform: translateY(3px); box-shadow: 0 2px 0 rgba(31,36,48,.9); }
+  .btn.primary { background: var(--teal); color: #fff; }
+  .btn.sun { background: var(--yellow); color: var(--ink); }
+  .trust { margin-top: 26px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .trust span {
+    font-size: 13.5px; font-weight: 500; color: var(--muted);
+    background: var(--card); border: 2px solid var(--line); border-radius: 999px; padding: 5px 15px;
+  }
+
+  /* ---------- demo ---------- */
+  .demo { padding: 30px 0 78px; }
+  .demo-frame {
+    max-width: 860px; margin: 0 auto;
+    background: var(--card); border: 3px solid var(--ink); border-radius: var(--radius);
+    box-shadow: 0 8px 0 rgba(31,36,48,.12); overflow: hidden;
+  }
+  .demo-bar { display: flex; align-items: center; gap: 8px; padding: 12px 18px;
+    background: var(--ink); color: #fff; font-size: 13.5px; font-weight: 500; }
+  .demo-bar i { width: 11px; height: 11px; border-radius: 50%; display: block; }
+  .demo-bar i:nth-child(1) { background: #ff5a3c; }
+  .demo-bar i:nth-child(2) { background: var(--yellow); }
+  .demo-bar i:nth-child(3) { background: #3ddc84; }
+  .demo-bar .live { margin-left: auto; color: var(--teal); }
+  .demo-stage { position: relative; height: min(66vh, 560px); background: #dfe3f2; }
+  .demo-start {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 18px; cursor: pointer;
+    background: linear-gradient(180deg, #eef0fa, #dfe3f2); border: 0; font-family: var(--sans); width: 100%;
+  }
+  .demo-start .big { font-size: clamp(19px, 3vw, 26px); font-weight: 600; color: var(--ink); }
+  .demo-start .hint { font-size: 14px; color: var(--faint); font-weight: 400; }
+  .demo-stage iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .demo-note { max-width: 860px; margin: 14px auto 0; text-align: center; font-size: 13.5px; color: var(--faint); font-weight: 400; }
+
+  /* ---------- sections ---------- */
+  section { padding: 70px 0; }
+  .sec-tag { font-weight: 600; font-size: 13px; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--teal-deep); margin-bottom: 10px; }
+  .sec-title { font-size: clamp(25px, 3.6vw, 36px); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 12px; }
+  .sec-desc { color: var(--muted); font-size: 16px; max-width: 660px; margin-bottom: 38px; font-weight: 400; }
+
+  /* ---------- how cards ---------- */
+  .how-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 760px) { .how-grid { grid-template-columns: 1fr; } }
+  .how-card {
+    background: var(--card); border: 3px solid var(--ink); border-radius: var(--radius);
+    padding: 26px 26px 24px; box-shadow: var(--shadow);
+  }
+  .how-card .ico { width: 54px; height: 54px; border-radius: 15px; border: 2.5px solid var(--ink);
+    display: flex; align-items: center; justify-content: center; font-size: 26px;
+    box-shadow: 0 3px 0 rgba(31,36,48,.9); }
+  .ico1 { background: var(--yellow); } .ico2 { background: var(--teal); }
+  .ico3 { background: #ffb347; } .ico4 { background: #c9b8ff; }
+  .how-card h3 { font-size: 18.5px; font-weight: 600; margin: 16px 0 7px; letter-spacing: -0.01em; }
+  .how-card p { font-size: 14.5px; color: var(--muted); font-weight: 400; }
+  .how-card p b { color: var(--ink); font-weight: 600; }
+
+  /* ---------- stats band ---------- */
+  .stats { margin-top: 34px; background: var(--ink); border-radius: var(--radius);
+    border: 3px solid var(--ink); padding: 26px 30px; display: flex; justify-content: space-between;
+    flex-wrap: wrap; gap: 18px; box-shadow: 0 8px 0 rgba(31,36,48,.12); }
+  .stat { color: #fff; text-align: center; flex: 1 1 120px; }
+  .stat .n { font-size: clamp(22px, 3vw, 30px); font-weight: 700; color: var(--yellow); }
+  .stat .l { font-size: 13px; color: #aab3c8; font-weight: 400; margin-top: 2px; }
+
+  /* ---------- pricing ---------- */
+  .price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: stretch; }
+  @media (max-width: 760px) { .price-grid { grid-template-columns: 1fr; } }
+  .plan {
+    background: var(--card); border: 3px solid var(--ink); border-radius: var(--radius);
+    padding: 30px 28px; box-shadow: var(--shadow); position: relative; display: flex; flex-direction: column;
+  }
+  .plan.hot { background: #fffbe6; }
+  .plan .flag { position: absolute; top: -16px; left: 24px; font-size: 13px; font-weight: 600;
+    background: var(--pink); color: #fff; border: 2.5px solid var(--ink); border-radius: 999px;
+    padding: 4px 15px; box-shadow: 0 3px 0 rgba(31,36,48,.9); transform: rotate(-2deg); }
+  .plan h3 { font-size: 20px; font-weight: 600; }
+  .plan .price { margin: 12px 0 4px; font-size: clamp(30px, 4vw, 40px); font-weight: 700; letter-spacing: -0.02em; }
+  .plan .price s { font-size: 0.45em; color: var(--faint); font-weight: 500; margin-left: 8px; }
+  .plan .price-note { font-size: 13.5px; color: var(--faint); font-weight: 400; }
+  .plan ul { list-style: none; margin: 18px 0 22px; flex: 1; }
+  .plan li { font-size: 14.5px; color: var(--muted); padding: 7px 0 7px 30px; position: relative; font-weight: 400; }
+  .plan li::before { content: "✓"; position: absolute; left: 4px; color: var(--teal-deep); font-weight: 700; }
+  .plan li.soon::before { content: "★"; color: var(--pink); }
+  .plan li.soon { color: var(--ink); }
+  .plan li.soon small { display: block; color: var(--faint); font-size: 12px; }
+  .plan .btn { justify-content: center; }
+  .fineprint { margin-top: 16px; font-size: 12.5px; color: var(--faint); font-weight: 400; }
+
+  /* ---------- FAQ ---------- */
+  .faq { max-width: 760px; }
+  .faq details { background: var(--card); border: 3px solid var(--ink); border-radius: 16px;
+    margin-bottom: 12px; padding: 0; box-shadow: 0 4px 0 rgba(31,36,48,.08); }
+  .faq summary { cursor: pointer; font-weight: 600; font-size: 15.5px; padding: 15px 20px; list-style: none;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; font-size: 20px; color: var(--teal-deep); font-weight: 700; }
+  .faq details[open] summary::after { content: "–"; }
+  .faq details p { padding: 0 20px 16px; font-size: 14.5px; color: var(--muted); font-weight: 400; }
+
+  /* ---------- waitlist ---------- */
+  .wl-box {
+    background: var(--ink); border-radius: 24px; border: 3px solid var(--ink);
+    padding: 46px 42px; color: #d7dcea; box-shadow: 0 8px 0 rgba(31,36,48,.2); max-width: 760px;
+  }
+  @media (max-width: 600px) { .wl-box { padding: 34px 22px; } }
+  .wl-box h2 { font-size: clamp(23px, 3.4vw, 30px); color: #fff; font-weight: 700; letter-spacing: -0.02em; }
+  .wl-box .sub { margin-top: 10px; font-size: 15px; color: #aab3c8; font-weight: 400; }
+  .wl-form { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 600px) { .wl-form { grid-template-columns: 1fr; } }
+  .wl-form label { display: block; font-size: 12px; font-weight: 600; letter-spacing: .08em;
+    text-transform: uppercase; color: #8a93ad; margin-bottom: 6px; }
+  .wl-form input, .wl-form select {
+    width: 100%; border-radius: 12px; border: 2px solid #3a4152; background: rgba(255,255,255,.92);
+    padding: 12px 14px; font-family: var(--sans); font-size: 15px; color: var(--ink); font-weight: 500;
+  }
+  .wl-form input:focus, .wl-form select:focus { outline: none; border-color: var(--teal); }
+  .wl-form .full { grid-column: 1 / -1; }
+  .hp { position: fixed; left: -9999px; opacity: 0; } /* honeypot：人看不见，bot 会填 */
+  .wl-actions { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 4px; }
+  .wl-msg { font-size: 14px; font-weight: 500; }
+  .wl-msg.ok { color: var(--teal); }
+  .wl-msg.err { color: #ff9db8; }
+
+  footer { padding: 44px 0 60px; border-top: 2px solid var(--line); margin-top: 70px;
+    font-size: 13.5px; color: var(--faint); font-weight: 400; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+  footer a { color: var(--teal-deep); text-decoration: none; font-weight: 500; }
+
+  .reveal { opacity: 0; transform: translateY(14px); transition: all .5s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="./"><span class="dot">♪</span>Word&nbsp;<span class="y">Beat</span></a>
+    <a class="head-cta" href="#preorder" id="headCta">Get $19 launch price</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="kicker">Phonics × rhythm game · free to play</span>
+    <h1>banana isn't seven letters.<br>It's <span class="hl">three beats</span>.</h1>
+    <p class="lead">Word Beat turns English words into rhythm charts. Kids tap syllables to the beat, hear each one
+      the instant they hit it — and remember words the way songs stick.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#play" id="heroPlay">▶ Play free — no sign-up</a>
+      <a class="btn sun" href="#preorder" id="heroPreorder">Lock the $19 launch price</a>
+    </div>
+    <div class="trust">
+      <span>Free core</span><span>No account</span><span>No ads</span><span>Browser only</span><span>Keyboard &amp; touch</span>
+    </div>
+  </div>
+</div>
+
+<div class="demo" id="play">
+  <div class="wrap">
+    <div class="demo-frame">
+      <div class="demo-bar"><i></i><i></i><i></i><span>wordbeat — live demo</span><span class="live">● playable below</span></div>
+      <div class="demo-stage" id="demoStage">
+        <button class="demo-start" id="demoStart" type="button">
+          <span class="big">▶ Load the real game right here</span>
+          <span class="hint">This is the actual game, not a video. Four lanes: D · F · J · K — or just tap on touch screens.</span>
+        </button>
+      </div>
+    </div>
+    <p class="demo-note">Progress you make in this demo saves on this device — it carries over if you keep playing here.
+      Heads-up: word hints inside the demo still show in Chinese; the full English teaching layer ships with the launch edition.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-tag">How it works</div>
+    <div class="sec-title">A spelling app wearing a rhythm game's shoes</div>
+    <div class="sec-desc">Every word is split into its syllables, and every syllable becomes a falling note.
+      Reading practice happens because the game can't be played without hearing the word.</div>
+    <div class="how-grid">
+      <div class="how-card reveal">
+        <div class="ico ico1">🎵</div>
+        <h3>Words become beats</h3>
+        <p>Each word is broken into syllables — <b>ba·na·na</b> is three beats — and laid out as a four-lane
+          falling-note chart. Play with <b>D F J K</b> keys or by tapping.</p>
+      </div>
+      <div class="how-card reveal">
+        <div class="ico ico2">🎧</div>
+        <h3>Hit a note, hear a syllable</h3>
+        <p>The moment a note is hit, that syllable is spoken. <b>Eyes, ears and fingers align on the same instant</b> —
+          that's the whole trick.</p>
+      </div>
+      <div class="how-card reveal">
+        <div class="ico ico3">🏆</div>
+        <h3>One word, five steps</h3>
+        <p>Word chart → whole-word playback → <b>record your own voice and compare</b> → the word inside a sentence
+          chart → type it out. A full loop from hearing to spelling.</p>
+      </div>
+      <div class="how-card reveal">
+        <div class="ico ico4">🔁</div>
+        <h3>Missed words come back</h3>
+        <p>Words that slip through return after <b>1, 2, 4, 7 and 15 days</b> — spaced repetition, disguised as
+          encores — until they stick for good.</p>
+      </div>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><div class="n">7,133</div><div class="l">words in the library</div></div>
+      <div class="stat"><div class="n">7</div><div class="l">difficulty levels</div></div>
+      <div class="stat"><div class="n">67</div><div class="l">themed word sets</div></div>
+      <div class="stat"><div class="n">322</div><div class="l">look-alike pairs, side by side</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="preorder">
+  <div class="wrap">
+    <div class="sec-tag">Pricing</div>
+    <div class="sec-title">Free today. A launch edition for those who want the full journey.</div>
+    <div class="sec-desc">The game below is the whole current game — not a trial. What we're pre-selling is the
+      guided version we're building next.</div>
+    <div class="price-grid">
+      <div class="plan reveal">
+        <h3>Free</h3>
+        <div class="price">$0</div>
+        <div class="price-note">forever — no trial, no time limit</div>
+        <ul>
+          <li>All 7,133 words, all 7 levels</li>
+          <li>Full five-step learning chain</li>
+          <li>67 themed sets, word families &amp; roots</li>
+          <li>Voice recording &amp; playback</li>
+          <li>Works on any browser, saves on device</li>
+        </ul>
+        <a class="btn primary" href="#play">▶ Start playing</a>
+      </div>
+      <div class="plan hot reveal">
+        <span class="flag">Launch edition · pre-order</span>
+        <h3>Family License</h3>
+        <div class="price">$19 <s>$29 at launch</s></div>
+        <div class="price-note">one payment, every kid in the house</div>
+        <ul>
+          <li>Everything in Free</li>
+          <li class="soon">Full English teaching layer <small>definitions &amp; sentence hints in simple English — the playable demo still shows Chinese hints</small></li>
+          <li class="soon">Guided Phonics Journey <small>a curated path through the 7,133 words, step by step</small></li>
+          <li class="soon">Printable practice packs <small>offline sheets that match what was played</small></li>
+          <li class="soon">Weekly parent report <small>what was practiced, what's coming back for review</small></li>
+          <li class="soon">Every future content pack included</li>
+        </ul>
+        <a class="btn sun" href="#waitlist">Pre-order — pay nothing yet</a>
+        <p class="fineprint">No payment now. Leave your email and the $19 price is yours when it launches
+          (estimated early 2026 — you'll get progress updates, and can cancel any time before launch).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-tag">FAQ</div>
+    <div class="sec-title">Straight answers</div>
+    <div class="faq">
+      <details open>
+        <summary>Is the free version really the whole game?</summary>
+        <p>Yes. Everything on this page describes the free game — all 7,133 words, all five steps, themed sets,
+          recording, review scheduling. No trial timer, no locked levels, no ads.</p>
+      </details>
+      <details>
+        <summary>Do we need an account?</summary>
+        <p>No. Open the page and play. Progress saves on the device; an optional 6-character sync code moves it
+          between devices. We ask for nothing.</p>
+      </details>
+      <details>
+        <summary>Why does the demo show Chinese word meanings?</summary>
+        <p>Honest answer: Word Beat was built for Chinese learners first, and the playable demo still carries that
+          layer. The core play — tapping syllables, hearing each one, the five-step chain — works in any language,
+          and that's what you can try above. The launch edition your pre-order reserves adds the full English
+          teaching layer: simple English definitions, English sentence hints, English root cards.</p>
+      </details>
+      <details>
+        <summary>What devices does it run on?</summary>
+        <p>Anything with a modern browser — laptop, tablet, phone. Four lanes via D/F/J/K keys on keyboards,
+          direct tapping on touch screens.</p>
+      </details>
+      <details>
+        <summary>How does the pre-order work?</summary>
+        <p>You leave an email, we reserve the $19 launch price for you. No card needed now. When the Family License
+          ships you get first access; ignore the emails and nothing happens, no payment is ever taken without you.</p>
+      </details>
+      <details>
+        <summary>Who's behind this?</summary>
+        <p>A one-person studio. One parent building free learning games at onemac.fun — Word Beat started as a
+          home project and grew a 7,133-word library.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="waitlist">
+  <div class="wrap">
+    <div class="wl-box reveal">
+      <h2>Get the $19 launch price, locked</h2>
+      <p class="sub">One email at launch, a few progress notes in between. Unsubscribe any time — the price stays yours.</p>
+      <form class="wl-form" id="wlForm" novalidate>
+        <div>
+          <label for="wlEmail">Email</label>
+          <input id="wlEmail" type="email" autocomplete="email" placeholder="you@family.com" required>
+        </div>
+        <div>
+          <label for="wlWho">Who will play it? (optional)</label>
+          <select id="wlWho">
+            <option value="">— pick one —</option>
+            <option value="kid-3-6">My kid · ages 3–6</option>
+            <option value="kid-7-12">My kid · ages 7–12</option>
+            <option value="kid-13">My kid · 13+</option>
+            <option value="adult">Myself</option>
+            <option value="teacher">My students (I teach)</option>
+          </select>
+        </div>
+        <input class="hp" type="text" id="wlWebsite" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="wl-actions">
+          <button class="btn primary" type="submit" id="wlSubmit">Lock my $19 price</button>
+          <span class="wl-msg" id="wlMsg" hidden></span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Word Beat — a free learning game by a one-person studio, part of <a href="https://onemac.fun">onemac.fun</a>.</span>
+    <span>banana · ba·na·na · three beats ♪</span>
+  </div>
+</footer>
+
+<script>
+// ---- 事件双发：GoatCounter（海外可达）+ 自建 /api/ev（onemac.fun 的 CF 网络，国内兜底）----
+// 失败静默——统计永远不影响主流程。事件名走 worker 白名单 ^[a-z][a-z0-9-]{1,39}$
+(function () {
+  window.WB_EV = function (name) {
+    try { if (window.goatcounter) window.goatcounter.count({ path: name, event: true }); } catch (e) {}
+    try {
+      fetch('/api/ev', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ e: name }),
+        keepalive: true
+      }).catch(function () {});
+    } catch (e) {}
+  };
+})();
+
+// ---- demo：点击才注入 iframe（首屏不背 431KB 游戏 + 数据文件的加载；音频也等交互后合法）----
+(function () {
+  var start = document.getElementById('demoStart');
+  var stage = document.getElementById('demoStage');
+  if (!start) return;
+  start.addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = '../?lang=en';   // URL 参数优先且被本体记住 — demo 首屏即英文（词义提示仍是中文，launch 版换英文教学层）
+    f.title = 'Word Beat — playable demo';
+    f.allow = 'autoplay';
+    stage.textContent = '';
+    stage.appendChild(f);
+    window.WB_EV('wbland-demo-start');
+  });
+  var anchors = document.querySelectorAll('#heroPlay, #headCta');
+  anchors.forEach(function (a) {
+    a.addEventListener('click', function () { window.WB_EV('wbland-play-click'); });
+  });
+})();
+
+// ---- pre-order 点击埋点（锚点滚动到 waitlist）----
+document.querySelectorAll('#heroPreorder').forEach(function (a) {
+  a.addEventListener('click', function () { window.WB_EV('wbland-preorder'); });
+});
+
+// ---- waitlist 表单 → /api/wl（honeypot + 字段白名单在服务端；source 区分来源）----
+(function () {
+  var form = document.getElementById('wlForm');
+  var emailEl = document.getElementById('wlEmail');
+  var whoEl = document.getElementById('wlWho');
+  var hpEl = document.getElementById('wlWebsite');
+  var msg = document.getElementById('wlMsg');
+  var btn = document.getElementById('wlSubmit');
+  if (!form) return;
+  function show(text, ok) {
+    msg.textContent = text;
+    msg.className = 'wl-msg ' + (ok ? 'ok' : 'err');
+    msg.hidden = false;
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = emailEl.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      show('That email doesn\'t look right — mind checking it?', false);
+      return;
+    }
+    btn.disabled = true;
+    show('Sending…', true);
+    fetch('/api/wl', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        email: email,
+        website: hpEl.value,          // honeypot：bot 填了会被服务端静默丢弃
+        plan: 'lifetime-family',
+        interest: whoEl.value,
+        source: 'wbland'
+      })
+    }).then(function (r) {
+      if (!r.ok) throw new Error('http ' + r.status);
+      window.WB_EV('wbland-wl-ok');
+      show('You\'re in — the $19 price is yours. Watch your inbox at launch. 🎉', true);
+      form.reset();
+    }).catch(function () {
+      window.WB_EV('wbland-wl-err');
+      show('Didn\'t get through — please try again in a moment.', false);
+    }).then(function () { btn.disabled = false; });
+  });
+})();
+
+// ---- reveal on scroll（无 IntersectionObserver 时直接显示，不锁内容）----
+if (!('IntersectionObserver' in window)) {
+  document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+} else {
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+}
+</script>
+</body>
+</html>
