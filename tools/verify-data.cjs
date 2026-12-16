@@ -40,13 +40,15 @@ const famExp = [];
   for (const p of [...base, ...extra]) { const k = p.join('|'); if (!seen.has(k)) { seen.add(k); ALL.push(p); } }
   for (const p of ALL) if (!trim.has(p.join('|')) && wset.has(p[0]) && wset.has(p[1])) famExp.push([p[0], p[1]]);
 }
-// roots = roots-final.json 词表过滤、<2 成员丢弃、词数降序 + id 字典序
+// roots = roots-final.json 词表过滤、<2 成员丢弃、词数降序 + id 字典序（mEn 同 roots-build：roots-en.json 映射，缺文件缺省）
 const rootsExp = [];
 {
   const final = JSON.parse(fs.readFileSync(path.join(D, 'roots-final.json'), 'utf8'));
+  const enMap = fs.existsSync(path.join(D, 'roots-en.json'))
+    ? JSON.parse(fs.readFileSync(path.join(D, 'roots-en.json'), 'utf8')) : {};
   for (const [id, [m, ws]] of Object.entries(final)) {
     const w = ws.filter(x => wset.has(x));
-    if (w.length >= 2) rootsExp.push({ id, m, w });
+    if (w.length >= 2) rootsExp.push({ id, m, mEn: enMap[id], w });
   }
   rootsExp.sort((a, b) => b.w.length - a.w.length || a.id.localeCompare(b.id));
 }

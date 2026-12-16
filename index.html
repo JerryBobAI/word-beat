@@ -396,9 +396,11 @@ function liveVoice() {                    // re-resolve by name EVERY speak — 
   for (var i = 0; i < vs.length; i++) if (vs[i].name === voice.name) return vs[i];
   return null;                            // name gone: speak on the system default rather than a dead instance
 }
+function glossOf(wd) { return wd ? (IS_EN ? (wd.gEn || wd.zh) : wd.zh) : ''; }   // EN teaching layer: English gloss when generated, zh fallback on un-generated tiers
 function say(text, rate, onWord, onEnd) {
   if (TTSDBG) ttsDbg.sayN++;           // count every call, even the ones the paused gate drops — the debug strip must see the attempt
   if (SHOT || paused) { if (onEnd) after(300, onEnd); return; }
+  if (IS_EN && /[一-鿿]/.test(text)) { if (onEnd) after(50, onEnd); return; }   // EN stays silent on Chinese teaching audio (gloss/sentence reads are the zh product's voice); onEnd must still fire — flows chain on it
   bgmHold(true);                       // the bed ducks for this voice; every exit path below must release its hold
   if (!VOICE.init) voiceInit();        // 清单懒加载兜底：首页 logo 块朗读等路径也想说话 — 先落 TTS，清单到位后新发言走真音频
   if (text.length === 1 && LETTER_NAMES[text.toLowerCase()]) text = LETTER_NAMES[text.toLowerCase()];   // a bare letter reads "capital X" — spell its name instead
@@ -1229,7 +1231,7 @@ function startSentenceIntro() {          // after the word repeat-confirm: read 
   var tones = ws.map(function (_, k) { return (base + k) % PENTA.length; });
   after(1800, function () {
     if (state !== 'play') return;
-    sentFly = { t0: now(), en: curSent.t, zh: curSent.zh, lay: layoutSent(curSent.t) };   // the panel's last frame hands off to this glide — same layout, so nothing reflows
+    sentFly = { t0: now(), en: curSent.t, zh: IS_EN ? (wd.gEn || curSent.zh) : curSent.zh, lay: layoutSent(curSent.t) };   // the panel's last frame hands off to this glide — same layout, so nothing reflows; EN rides the gloss echo
     sentIntro = null;
     buildChart(ws, 'sentence', tones);   // then the sentence itself is the chart
   });
@@ -1240,7 +1242,7 @@ function confirmRepeat() {               // space/tap: user echoed — play thei
   confirmAt = performance.now();        // a second space must not become a pause that kills the replay
   if (k.kind === 'word') {
     var wd = WORDS[wordIx];
-    var v = { letter: true, words: wd.word.split(''), hi: 0, t0: now(), per: 0.6 / wd.word.length, zh: wd.zh, big: true, sayText: wd.word, rate: 0.8 };
+    var v = { letter: true, words: wd.word.split(''), hi: 0, t0: now(), per: 0.6 / wd.word.length, zh: glossOf(wd), big: true, sayText: wd.word, rate: 0.8 };
     replayView = v;                     // letters fill KTV-style while the echo plays back
     stopRec(function (url, marks) {
       if (url) {
@@ -1257,7 +1259,7 @@ function confirmRepeat() {               // space/tap: user echoed — play thei
   } else {                              // 'chunk' piecewise echo, then one whole-sentence echo to seal it
     var txt = k.kind === 'full' ? k.chunks.join(' ') : k.chunks[k.idx];
     var wordsN = txt.split(' ').length;
-    var zhShow = k.kind === 'full' || !k.cz ? curSent.zh : (czChunkTxt(k.cz, k.idx) || curSent.zh);
+    var zhShow = IS_EN ? (wd.gEn || curSent.zh) : (k.kind === 'full' || !k.cz ? curSent.zh : (czChunkTxt(k.cz, k.idx) || curSent.zh));   // EN: the gloss echo replaces the zh chunk display — the chunk↔zh anchor drill belongs to the zh product
     var rv = { words: txt.split(' '), hi: 0, t0: now(), per: 0.45, sayText: txt, rate: 0.8, zh: zhShow };
     replayView = rv;
     k.idx++;
@@ -1567,13 +1569,21 @@ function drawZhWrapped(txt, y, col, fs) {   // zh subtitle inside the safe area:
   var maxW = W - 32;
   cx.font = fs + 'px ' + FONT;
   if (cx.measureText(txt).width <= maxW) { cx.fillStyle = col; cx.fillText(txt, W / 2, y); return; }
+  var toks;                            // CJK: break anywhere per char; latin (EN gloss): break on spaces — char-wrap would slice words apart
+  if (/[一-鿿]/.test(txt)) {
+    toks = txt.split('');
+  } else {
+    toks = [];
+    var wsp = txt.split(' ');
+    for (var ti = 0; ti < wsp.length; ti++) { if (ti) toks.push(' '); toks.push(wsp[ti]); }
+  }
   var lines;
   do {
     lines = [];
     var cur = '';
-    for (var zi = 0; zi < txt.length; zi++) {
-      var test = cur + txt[zi];
-      if (cur && cx.measureText(test).width > maxW) { lines.push(cur); cur = txt[zi]; }
+    for (var zi = 0; zi < toks.length; zi++) {
+      var test = cur + toks[zi];
+      if (cur && cx.measureText(test).width > maxW) { lines.push(cur); cur = toks[zi] === ' ' ? '' : toks[zi]; }
       else cur = test;
     }
     if (cur) lines.push(cur);
@@ -2522,7 +2532,7 @@ function draw() {
   if (rth) {
     cx.textAlign = 'center'; cx.textBaseline = 'alphabetic';
     cx.fillStyle = 'rgba(255,255,255,0.72)'; cx.font = '600 13px ' + FONT;
-    cx.fillText(rth.id + ' · ' + rth.m, W / 2, 32);
+    cx.fillText(rth.id + ' · ' + (IS_EN ? (rth.mEn || rth.m) : rth.m), W / 2, 32);
   }
   // lanes
   var lw = W / LANES;
@@ -2828,7 +2838,7 @@ function draw() {
     }
     if (sentFly) {                           // gliding home: the flying copy owns the whole title line — neither en nor zh nor the word's zh may echo it
   } else if (phase !== 'word') {    // same rule for the zh line under it — one sentence on screen, never two
-      if (czUnits.length) {              // zh drawn per word, each wearing its English word's lane colour live
+      if (czUnits.length && !IS_EN) {              // zh drawn per word, each wearing its English word's lane colour live — EN skips it: the zh-translation drill IS the zh product's teaching layer, EN shows a gloss echo instead
         var czFs = 20, cg = 2, cw0 = [], ctot = -cg;   // near-seamless: the old 8px gaps read as stray spaces in a continuous sentence (user call, 2026-12-07) — segments stay colour-linked, just not gapped
         do {                             // 逐词 zh 行自适应缩号，下限 12 与 drawZhWrapped 同底线 — 长句窄屏一行装不下时硬溢出两端被裁（用户实锤 2026-12-08 手机）
           cx.font = czFs + 'px ' + FONT;
@@ -2863,10 +2873,10 @@ function draw() {
           cz0 += cw0[cu] + cg;
         }
       } else {
-        drawZhWrapped(curSent.zh, heroZhY, 'rgba(255,255,255,0.5)', Math.min(20, heroFs * 0.82));   // zh rides the title's shrink — CJK squares read ~25% bigger, so a fixed 20 towered over a floor-shrunk 22 title (user call, 2026-12-07)
+        drawZhWrapped(IS_EN ? (wd.gEn || curSent.zh) : curSent.zh, heroZhY, 'rgba(255,255,255,0.5)', Math.min(20, heroFs * 0.82));   // EN: the current word's gloss rides here instead of the zh translation (zh fallback on un-generated tiers); zh rides the title's shrink — CJK squares read ~25% bigger, so a fixed 20 towered over a floor-shrunk 22 title (user call, 2026-12-07)
       }
     } else {                             // word stage: zh stays neutral grey — a whole word has no single lane to inherit
-      drawZhWrapped(wd.zh, heroZhY, 'rgba(255,255,255,0.5)', 20);
+      drawZhWrapped(glossOf(wd), heroZhY, 'rgba(255,255,255,0.5)', 20);
     }
   }
   var scp = skipChip();                  // the 我会了 pill rides under the zh subtitle while the title window is open — skipChip is the one box, tap() hits the same truth
@@ -2900,7 +2910,7 @@ function draw() {
     var siL = sentIntro.lay || (sentIntro.lay = layoutSent(sentIntro.t));   // the panel, the glide and the banner share ONE layout — nothing reflows between them (user call, 2026-12-06)
     cx.fillStyle = 'rgba(255,255,255,0.9)';
     drawSentLayout(siL, H * 0.42, siL.fs);          // already the title's final shape: the size and row count it will land in
-    drawZhWrapped(sentIntro.zh, H * 0.42 + siL.rows * siL.lineH + 26, 'rgba(255,255,255,0.5)', Math.min(20, heroFs * 0.82));   // zh clears the wrapped rows; fs anchors heroFs with the SAME expression as the hero line — layoutSent and the banner measure slightly differently (24.2 vs 24.7 on one-liners), and two anchors made the zh visibly swell through the glide (user call, 2026-12-07)
+    drawZhWrapped(IS_EN ? (wd.gEn || sentIntro.zh) : sentIntro.zh, H * 0.42 + siL.rows * siL.lineH + 26, 'rgba(255,255,255,0.5)', Math.min(20, heroFs * 0.82));   // EN rides the word's gloss (sentIntro is a curSent ref, so the swap happens here at render); zh clears the wrapped rows; fs anchors heroFs with the SAME expression as the hero line — layoutSent and the banner measure slightly differently (24.2 vs 24.7 on one-liners), and two anchors made the zh visibly swell through the glide (user call, 2026-12-07)
   }
   if (sentFly) {                                   // the read sentence glides up into the hero slot as the drop starts — a handoff, not a cut
     var fp2 = Math.min(1, (t - sentFly.t0) / 0.6);
@@ -3014,7 +3024,7 @@ function draw() {
     cx.textAlign = 'center';
     cx.font = '20px ' + FONT;
     var zhY = Math.max(H * 0.50, tyY + tyRows * tyLineH + 26);   // wrapped rows push the zh line down — never overlap (user call 2026-12-06)
-    if (czUnits.length) {                  // zh under the typing line: each word lights with its English word once typed
+    if (czUnits.length && !IS_EN) {        // zh under the typing line: each word lights with its English word once typed — EN skips the zh drill here too (same call as the hero, 2841)
       var kzg = 8, kzw = [], kzt = -kzg;
       for (var kz = 0; kz < czUnits.length; kz++) { var kw0 = cx.measureText(czUnits[kz].txt).width; kzw.push(kw0); kzt += kw0 + kzg; }
       var kx0 = W / 2 - kzt / 2;
@@ -3029,7 +3039,7 @@ function draw() {
       }
     } else {
       cx.fillStyle = 'rgba(255,255,255,0.5)';
-      cx.fillText(curSent.zh, W / 2, zhY);
+      cx.fillText(IS_EN ? (wd.gEn || curSent.zh) : curSent.zh, W / 2, zhY);   // EN rides the word's gloss echo, same as the hero line
     }
     if (typing.doneAt > 0) {
       var tipA = Math.min(1, Math.max(0, (t - typing.doneAt - 0.4) * 2));
@@ -3094,8 +3104,8 @@ function draw() {
     cx.fillText(awaitRepeat.kind === 'word' ? WBt('repWord') : isFull ? WBt('repFull') : WBt('repChunk') + (awaitRepeat.idx + 1) + ' / ' + awaitRepeat.chunks.length, W / 2, H * 0.30);
     cx.fillStyle = '#fff';
     if (awaitRepeat.kind === 'word') {
-      var w0 = WORDS[wordIx], lets = w0.word.split('');
-      var fs0 = (w0.word.length + w0.zh.length + 2) > 16 ? 30 : 44;
+      var w0 = WORDS[wordIx], lets = w0.word.split(''), w0zh = glossOf(w0);
+      var fs0 = (w0.word.length + w0zh.length + 2) > 16 ? 30 : 44;
       if (IS_TOUCH) fs0 = Math.round(fs0 * 0.8);   // phones read oversized at full scale; the sweep stays the star
       cx.font = '600 ' + fs0 + 'px ' + FONT;
       var lws = [], lw = 0;
@@ -3114,12 +3124,12 @@ function draw() {
         lx0 += lws[li];
       }
       cx.textAlign = 'center';
-      cx.fillStyle = '#ffffff';              // the Chinese gets its own line — one glued line used to blow past phone screens
+      cx.fillStyle = '#ffffff';              // the meaning gets its own line — one glued line used to blow past phone screens (EN rides the gloss)
       var wzfs = Math.round(fs0 * 0.6);
       cx.font = '600 ' + wzfs + 'px ' + FONT;
-      var zww = cx.measureText(w0.zh).width;
+      var zww = cx.measureText(w0zh).width;
       if (zww > W - 32) { wzfs = Math.max(12, wzfs * (W - 32) / zww); cx.font = '600 ' + wzfs + 'px ' + FONT; }
-      cx.fillText(w0.zh, W / 2, H * 0.42 + fs0 * 0.75);
+      cx.fillText(w0zh, W / 2, H * 0.42 + fs0 * 0.75);
     } else {
       var rw = (isFull ? awaitRepeat.chunks.join(' ') : awaitRepeat.chunks[awaitRepeat.idx]).split(' ');
       var rg = 14, rfs = (isFull ? awaitRepeat.chunks.join(' ') : awaitRepeat.chunks[awaitRepeat.idx]).length > 16 ? 30 : 44;
@@ -3142,11 +3152,11 @@ function draw() {
       }
       cx.textAlign = 'center';            // the per-word run draws left-aligned — restore before anything else
     }
-    if (awaitRepeat.kind !== 'word') {    // chunk echo: the chunk's own translation, not the whole sentence
+    if (awaitRepeat.kind !== 'word') {    // chunk echo: the chunk's own translation, not the whole sentence — EN collapses both to the word's gloss echo
       var czs = isFull ? curSent.zh : czChunkTxt(awaitRepeat.cz, awaitRepeat.idx) || curSent.zh;
       cx.textAlign = 'center';
       cx.fillStyle = '#8a93ad'; cx.font = '24px ' + FONT;
-      cx.fillText(czs, W / 2, H * 0.50);
+      cx.fillText(IS_EN ? (wd.gEn || czs) : czs, W / 2, H * 0.50);
     }
     var a3 = 0.5 + 0.5 * Math.sin(t * 4);
     cx.fillStyle = 'rgba(255,255,255,' + (0.45 + 0.4 * a3) + ')';
@@ -3309,7 +3319,7 @@ function seedRain() {                    // letter rain: the current word's own 
   rainDrops = [];                        // quiet like weather — the backdrop memorises the lesson
   var wd2 = WORDS[wordIx];
   if (!wd2) return;
-  var src = phase === 'word' ? wd2.word + wd2.zh : curSent.t + curSent.zh;
+  var src = phase === 'word' ? wd2.word + (IS_EN ? '' : wd2.zh) : curSent.t + (IS_EN ? '' : curSent.zh);   // EN: no zh rain — the lesson surface carries no CJK
   var chars = src.split('').filter(function (c) { return /[A-Za-z'’一-鿿]/.test(c); });   // letters + CJK only: punctuation rains as tiny squares
   for (var i = 0; i < 30; i++) {
     var near = i >= 18;                  // two parallax depths: near falls fast and large, far drifts slow and faint
@@ -3984,7 +3994,7 @@ function drawBookCard(w, x, y, st, i) {   // st 0/1 lit polaroid (1 wears the cl
     if (wwid > cw - 12) { fs = Math.max(9, fs * (cw - 12) / wwid); cx.font = '600 ' + fs + 'px ' + FONT; }
     cx.fillText(w.word, 0, wordY - 8);
     cx.fillStyle = '#7a7f92'; cx.font = Math.max(9, fs * 0.72) + 'px ' + FONT;
-    cx.fillText(w.zh, 0, wordY + 7);
+    cx.fillText(glossOf(w), 0, wordY + 7);
     if (st === 1) drawCloud(cw / 2 - 11, -ch / 2 + 11, 0.85);
     if (st === -1) {                     // the 已会 badge: a teal pill pinned where the rescue cloud sits — retired words can't be rescuing (skipWord deletes the REVIEW row), the corner is free
       cx.fillStyle = 'rgba(78,205,196,0.92)';
@@ -4120,9 +4130,9 @@ var previewScroll = 0;                  // 预览页词表滚动偏移 — 独�
 var prevHover = null;                   // 预览页 hover：'back' | 'go' | 'w:<word>'
 var themeStartWord = null;              // 词卡册「从这词的组开始」锁定的首词 — startGame 把它提到第一顺位后清空
 var themeHover = null;                  // desktop hover row — the scroll offset itself is window.bookScroll (两页 never coexist，进页清零)
-var ZH_OF = null;                       // word→中文释义 缓存 — 对行小注每帧要查，线性扫 1595 词会拖累 drawThemes
+var ZH_OF = null;                       // word→释义 缓存 — 对行小注每帧要查，线性扫 1595 词会拖累 drawThemes；EN 存 gloss（gEn 回退 zh）
 function wordZh(w) {
-  if (!ZH_OF) { ZH_OF = {}; for (var i = 0; i < WORDS_ALL.length; i++) ZH_OF[WORDS_ALL[i].word] = WORDS_ALL[i].zh || ''; }
+  if (!ZH_OF) { ZH_OF = {}; for (var i = 0; i < WORDS_ALL.length; i++) ZH_OF[WORDS_ALL[i].word] = (IS_EN && WORDS_ALL[i].gEn) || WORDS_ALL[i].zh || ''; }
   return ZH_OF[w] || '';
 }
 function themePool(gid) {               // 组内词条引用 — 选择页词数、发牌池共用一个真相；累计口径 lv ≤ 当前档（超集语义：L7 玩家已学过 L1-L6，组内全部词都可上桌，用户裁定 2026-12-08）— 组内一词都没有的组整组隐身；成员走 GROUP_INDEX 索引，全表扫只做索引未建的兜底
@@ -4386,7 +4396,7 @@ function drawPreview() {                 // 组词表预览页 — 「点了就�
     cx.textAlign = 'right';
     cx.fillStyle = known ? 'rgba(255,255,255,0.25)' : 'rgba(138,147,173,0.85)';
     cx.font = '500 13px ' + FONT;
-    cx.fillText((known ? WBt('knownMid') : '') + w.zh, b.x0 + b.rowW - 18, y + b.rh / 2 - 2);
+    cx.fillText((known ? WBt('knownMid') : '') + glossOf(w), b.x0 + b.rowW - 18, y + b.rh / 2 - 2);
     cx.textAlign = 'left';
     cx.fillStyle = 'rgba(138,147,173,0.5)'; cx.font = '600 10px ' + FONT;
     cx.fillText('L' + (w.lv || 1), b.x0 + 18, y + b.rh - 12);
@@ -5373,7 +5383,7 @@ function drawResult() {
     if (cwid > cw - 14) { cardFs = Math.max(10, cardFs * (cw - 14) / cwid); cx.font = '600 ' + cardFs + 'px ' + FONT; }
     cx.fillText(cwd.word, 0, -5);
     cx.fillStyle = '#7a7f92'; cx.font = '13px ' + FONT;
-    cx.fillText(cwd.zh, 0, 15);
+    cx.fillText(glossOf(cwd), 0, 15);
     cx.restore();
   }
   var t = now();
