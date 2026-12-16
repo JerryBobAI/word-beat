@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Word Beat — kids learn words by playing the syllables</title>
 <meta name="description" content="A free browser rhythm game that turns English words into beat charts. Tap syllables, hear each one as you hit it. 7,000+ words, five-step learning chain, no account, no ads.">
-<meta property="og:url" content="https://onemac.fun/study/word-beat/landing/">
+<meta property="og:url" content="https://wordbeat.onemac.fun/">
 <meta property="og:title" content="Word Beat — banana isn't seven letters, it's three beats">
 <meta property="og:description" content="A free browser game that turns English words into rhythm charts. Free to play, no account, no ads.">
-<link rel="canonical" href="https://onemac.fun/study/word-beat/landing/">
+<link rel="canonical" href="https://wordbeat.onemac.fun/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffe14d'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='32' font-weight='700' fill='%231f2430' text-anchor='middle'%3E%E2%99%AA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -350,9 +350,9 @@
 
 <section>
   <div class="wrap">
+    <div class="faq">
     <div class="sec-tag">FAQ</div>
     <div class="sec-title">Straight answers</div>
-    <div class="faq">
       <details open>
         <summary>What exactly is free?</summary>
         <p>The entire first level — about 400 beginner words — with the complete five-step chain: charts, playback,
@@ -452,7 +452,11 @@
   if (!start) return;
   start.addEventListener('click', function () {
     var f = document.createElement('iframe');
-    f.src = '../?lang=en';   // URL 参数优先且被本体记住 — demo 首屏即英文（词义提示仍是中文，launch 版换英文教学层）
+    // iframe 文档 origin 跟 src 走：线上指主域本体，进度写进 onemac.fun 的 localStorage，
+    // 家长随后直接玩主站进度无缝续上；本地预览走相对路径（localhost 同源）
+    f.src = location.hostname === 'localhost'
+      ? '../?lang=en'
+      : 'https://onemac.fun/study/word-beat/?lang=en';   // URL 参数优先且被本体记住 — demo 首屏即英文（词义提示仍是中文，launch 版换英文教学层）
     f.title = 'Word Beat — playable demo';
     f.allow = 'autoplay';
     stage.textContent = '';
