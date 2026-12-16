@@ -49,6 +49,7 @@ var WB = {   // UI copy [zh, en] — WBt() picks; word/sentence translations & r
   skipIdle: ['我会了 · I KNOW IT', 'I KNOW IT'],
   skipFloat: ['我会啦！', 'Got it!'],
   undoDone: ['已会已取消 · 回到发牌池', 'Undone — back in the deck'],
+  lvlLocked: ['第 1 档免费', 'Level 1 free · 6 more in full'],
   undoArm: ['再点一下取消已会', 'Tap again to undo'],
   tapCont: ['点按继续 ▸', 'Tap to continue ▸'],
   spaceCont: ['按 空格 继续 ▸', 'Press SPACE to continue ▸'],
@@ -894,6 +895,8 @@ try {                                                   // settings survive relo
   var ss = JSON.parse(localStorage.getItem('wb-settings') || 'null');
   if (ss) for (var sk in settings) if (sk in ss) settings[sk] = ss[sk];
 } catch (e) {}
+function healDiff() { if (IS_EN && settings.difficulty > 0) { settings.difficulty = 0; settings.keycaps = 0; } }   // EN free gate — every restore path re-heals; sync never lets this device's set win (syncPack at:0), so the zh sibling keeps its tier
+healDiff();                                            // a zh-tier localStorage cannot leak into the EN free run (GRADE reads difficulty below)
 var prog = {};                                          // difficulty tier -> words already played; the deck leads with unseen ones next run
 function saveProg() { try { localStorage.setItem('wb-progress', JSON.stringify(prog)); } catch (e) {} }
 try { var ps = JSON.parse(localStorage.getItem('wb-progress') || 'null'); if (ps && typeof ps === 'object') prog = ps; } catch (e) {}
@@ -925,7 +928,7 @@ function fmtCode(c) { return c.slice(0, 3) + '-' + c.slice(3); }
 function saveSyncCode() { try { localStorage.setItem('wb-sync-code', JSON.stringify(syncCode)); } catch (e) {} }
 function syncPack() {                                   // 本机可同步数据快照（settings 跟随「谁最近改过」判据 settingsAt）
   return { ach: { unlocked: ACH.unlocked, defuseTotal: ACH.defuseTotal, words: ACH.words, games: ACH.games, best: ACH.best, total: ACH.total, hist: ACH.hist },
-           pet: PET, prog: prog, review: REVIEW, known: KNOWN, set: { v: settings, at: settingsAt } };   // at 是毫秒时间戳——绝不能 | 0（int32 截断，2026-12-17 前后翻负，后写者赢整个反转）
+           pet: PET, prog: prog, review: REVIEW, known: KNOWN, set: { v: settings, at: IS_EN ? 0 : settingsAt } };   // EN free gate: this device's set never wins a merge (at 0 loses to any real stamp) — a gated tier can't reset the zh sibling; at 是毫秒时间戳——绝不能 | 0（int32 截断，2026-12-17 前后翻负，后写者赢整个反转）
 }
 function syncNorm(d) {                                  // 空档案/半档防御：远端 d:{} 时各子对象补零值 — 与 worker wbSyncMerge 的 ?. 兜底同义
   var a = d && d.ach && typeof d.ach === 'object' ? d.ach : {};
@@ -1011,6 +1014,7 @@ function syncApply(d) {                                 // 合并结果落地本
   var s = d.set;                                        // 设置落地：mergeSync 已按 at 裁决过赢家，这里只收本机 settings 已知的键（同 loadSave merge-back 纪律）
   if (s && s.v && typeof s.v === 'object') {
     for (var sk in settings) if (sk in s.v) settings[sk] = s.v[sk];
+    healDiff();                                         // EN free gate re-heals a synced zh tier before the derived rows read it
     settings.keycaps = settings.difficulty >= 2 ? 1 : 0; GRADE = settings.difficulty + 1;   // 派生项跟随（settingsTap 的难度切换同款）
     saveSet(s.at);                                      // 带远端 at：收进不刷 now——否则本机冒充「刚改过」，作者后续的真编辑会被自己反转掉
   }
@@ -1984,7 +1988,7 @@ function tap(x, y) {
     if (settingsTab === 4 && histOpen >= 0) {   // the full-screen replay: the pills really work, ANY other tap returns to the list (user call, 2026-12-07)
       var hR = ACH.hist[histOpen];
       if (replayPill && hitBox(x, y, replayPill) && hR) {   // 再玩一局 — for real: that round's difficulty, a fresh deal
-        settings.difficulty = hR.dl || 0;
+        settings.difficulty = hR.dl || 0; healDiff();   // EN free gate (a synced-in history row can carry a zh tier)
         histOpen = -1;
         closeSettings();                       // hands the paused run back first; startGame resets everything anyway
         if (paused) togglePause();             // the gear can be tapped on a frozen run (settingsFromPlay=false) — closeSettings wouldn't lift that pause, and a fresh deal never opens frozen
@@ -2149,8 +2153,11 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
     var lvx = e.clientX, lvy = e.clientY;
     var li3 = themeLvRowAt(lvx, lvy);
     if (li3 >= 0 && li3 !== settings.difficulty) {
-      settings.difficulty = li3; GRADE = li3 + 1; settings.keycaps = li3 >= 2 ? 1 : 0;   // keycaps 联动与设置面板同一规则
-      saveSet(); uiSnd('move');
+      if (IS_EN && li3 > 0) { uiSnd('deny'); floats.push({ txt: WBt('lvlLocked'), x: W / 2, y: H - 90, t: rawNow(), col: '#ffe14d', life: 1.6, fs: 15 }); }   // EN free gate: the tier wall answers here too
+      else {
+        settings.difficulty = li3; GRADE = li3 + 1; settings.keycaps = li3 >= 2 ? 1 : 0;   // keycaps 联动与设置面板同一规则
+        saveSet(); uiSnd('move');
+      }
     }
     themeLvOpen = false; lvHover = -1;
     return;
@@ -3386,6 +3393,7 @@ var SETTING_ICONS = {                  // 24x24 line icons, one per settings row
   author:    ['M12 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z', 'M5 20v-1.5a6.5 6.5 0 0 1 14 0V20'],
   site:      ['M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', 'M3 12h18', 'M12 3a14 14 0 0 1 0 18', 'M12 3a14 14 0 0 0 0 18'],
   onemac:    ['M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z', 'M3.3 7L12 12l8.7-5', 'M12 22V12'],
+  unlock:    ['M6 10h9v9H6z', 'M8.5 10V7a3.5 3.5 0 0 1 7 0v1', 'M10.5 14.5v2'],
   version:   ['M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', 'M12 7v5l3.5 3.5']
 };
 var LEVELS = [                         // vocab tiers on the 1368-word spine, then school milestones up to mastery
@@ -3405,9 +3413,10 @@ var RUN_LENS = [                       // words dealt per run — 5..20, the sma
 ];
 var TABS = [ { name: '玩法', en: 'PLAY' }, { name: '声音', en: 'SOUND' }, { name: '跟读', en: 'ECHO' }, { name: '成绩', en: 'SCORE' }, { name: '历史', en: 'HISTORY' }, { name: '关于', en: 'ABOUT' } ];   // settings tabs: play / sound / echo trio / score wall / run history / about
 var settingsTab = 0;
-function tabRows() { return SETTING_ROWS.filter(function (r) { return r.tab === settingsTab && !(r.key === 'keycaps' && IS_TOUCH) && !(r.key === 'themes' && !(THEMES && THEMES.groups && THEMES.groups.length)); }); }   // touch hides the keycap pick: caps are always initials there, nothing to choose; 主题册行等组元数据就绪才亮 — draw 与命中同走 tabRows，不会错位
+function tabRows() { return SETTING_ROWS.filter(function (r) { return r.tab === settingsTab && !(r.key === 'keycaps' && IS_TOUCH) && !(r.key === 'themes' && !(THEMES && THEMES.groups && THEMES.groups.length)) && !(r.enOnly && !IS_EN); }); }   // touch hides the keycap pick: caps are always initials there, nothing to choose; 主题册行等组元数据就绪才亮 — draw 与命中同走 tabRows，不会错位
 var SETTING_ROWS = [
-  { key: 'difficulty', label: '单词难度',   en: 'WORD LEVEL', tone: true, voices: LEVELS, tab: 0 },
+  { key: 'difficulty', label: '单词难度',   en: 'WORD LEVEL', tone: true, voices: LEVELS, tab: 0, lockedFrom: IS_EN ? 1 : null },   // EN free gate: tier 1 only — grey + arrow-wall + deny is lockedFrom's existing language (zh 全免费不动，保护 XHS 存量用户)
+  { key: 'unlock',     label: '解锁全部 7 档', en: 'UNLOCK ALL LEVELS', enSub: 'wordbeat.onemac.fun', tab: 0, link: 'https://wordbeat.onemac.fun/?ref=wblock#preorder', enOnly: true },   // EN-only upgrade exit — straight to the landing pre-order card; ref marks the in-game lock as the source
   { key: 'runLen',     label: '每局词数',   en: 'WORDS PER RUN', tone: true, voices: RUN_LENS, tab: 0 },
   { key: 'thump',      label: '撞击音效',   en: 'KEY THUMP', tone: true, voices: THUMPS, tab: 1 },
   { key: 'keycaps',    label: '键帽字母',   en: 'KEYCAPS',  tone: true, voices: KEYCAPS, tab: 0 },
@@ -3682,7 +3691,7 @@ function histSwap(h) {                   // swap the run's globals for snapshot 
                 rec: runRecFlag, pv: runRecPrev, df: runDefuses, games: ACH.games, dl: settings.difficulty, ts: histTs };
   score = h.sc; maxCombo = h.mc; perfectN = h.pf; goodN = h.gd; missN = h.ms;
   runRecFlag = h.rec; runRecPrev = h.pv || 0; runDefuses = h.df || 0;
-  ACH.games = h.g || 0; settings.difficulty = h.dl || 0; histTs = h.ts;
+  ACH.games = h.g || 0; settings.difficulty = h.dl || 0; healDiff(); histTs = h.ts;   // EN free gate: the replay follows the healed tier
   WORDS = []; wordIx = 0;
   if (h.ws && h.ws.length) {             // the run's own words rebuild the card wall — snapshots written before ws joined have none, the wall just stays empty
     for (var wi = 0; wi < h.ws.length; wi++) {
@@ -3695,7 +3704,7 @@ function histUnswap() {                  // hand the globals back — safe only 
   if (!histSaved) return;
   score = histSaved.score; maxCombo = histSaved.mc; perfectN = histSaved.pf; goodN = histSaved.gd; missN = histSaved.ms;
   wordIx = histSaved.ix; WORDS = histSaved.words; runRecFlag = histSaved.rec; runRecPrev = histSaved.pv; runDefuses = histSaved.df;
-  ACH.games = histSaved.games; settings.difficulty = histSaved.dl; histTs = histSaved.ts;
+  ACH.games = histSaved.games; settings.difficulty = histSaved.dl; healDiff(); histTs = histSaved.ts;
   histSaved = null;
 }
 function drawHistReplay() {              // the replay goes FULL-SCREEN: the run's globals swap in, the real result screen draws itself wholesale — wall, badges, pills — then swap back (user call, 2026-12-07)
@@ -3758,7 +3767,8 @@ function drawToneRow(xRight, cy, r) {  // ‹ voice name › with an instant pre
   cx.fillText(label, xRight - 96, cy - 4);
   cx.fillStyle = 'rgba(255,255,255,0.35)';
   cx.font = '11px ' + FONT;
-  cx.fillText((val + 1) + ' / ' + list.length, xRight - 96, cy + 16);
+  var gated = r.key === 'difficulty' && r.lockedFrom != null && val + 1 === r.lockedFrom;   // EN free gate: the counter reads as the why — the dimmed › is the what
+  cx.fillText(gated ? WBt('lvlLocked') : (val + 1) + ' / ' + list.length, xRight - 96, cy + 16);
   cx.font = '600 22px ' + FONT;
   var hi = 'rgba(255,255,255,0.75)', dim = 'rgba(255,255,255,0.18)';   // arrows dim at the walls: nowhere left to walk
   cx.fillStyle = val > 0 ? hi : dim;
