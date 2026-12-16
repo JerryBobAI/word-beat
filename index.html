@@ -44,6 +44,12 @@ var WB = {   // UI copy [zh, en] — WBt() picks; word/sentence translations & r
   noCode: ['没有找到这个码', 'Code not found'],
   merged: ['已收进 · 共掌握 ', 'Merged · '],
   wordsM: [' 词', ' words mastered'],
+  // license redeem flow（Family License：wblic: 兑换码，激活后本地+同步包双落）
+  licPrompt: ['输入购买时收到的激活码（如 WB-ABC12-DE34F）：', 'Enter the license code from your purchase (e.g. WB-ABC12-DE34F):'],
+  licBad: ['码没认出来，再看看邮件', "That code doesn't look right — check the email"],
+  licUsed: ['这个码已被另一家庭激活', 'This code was already redeemed by another family'],
+  licOk: ['Family License 已激活 · 全部 7 档解锁', 'Family License activated · all 7 levels unlocked'],
+  licFail: ['激活失败，稍后再试', 'Could not activate — try again later'],
   // in-play overlays
   skipArm: ['确定我会了？再点一下', 'Sure? Tap again'],
   skipIdle: ['我会了 · I KNOW IT', 'I KNOW IT'],
@@ -897,7 +903,12 @@ try {                                                   // settings survive relo
   var ss = JSON.parse(localStorage.getItem('wb-settings') || 'null');
   if (ss) for (var sk in settings) if (sk in ss) settings[sk] = ss[sk];
 } catch (e) {}
-function healDiff() { if (IS_EN && settings.difficulty > 0) { settings.difficulty = 0; settings.keycaps = 0; } }   // EN free gate — every restore path re-heals; sync never lets this device's set win (syncPack at:0), so the zh sibling keeps its tier
+var LIC = null;                                        // Family License：{code, at} — 兑换码激活（wblic:），本地永久 + wb-sync 同步，一次激活全家设备通用
+try { LIC = JSON.parse(localStorage.getItem('wb-lic') || 'null'); } catch (e) { LIC = null; }
+if (!LIC || typeof LIC.code !== 'string' || !LIC.code) LIC = null;
+function saveLic() { try { localStorage.setItem('wb-lic', JSON.stringify(LIC)); } catch (e) {} }
+function licensed() { return !!LIC; }                  // zh 全免费不动 — licensed 只放行 EN free gate（healDiff/lockedFrom/set.at 三处）
+function healDiff() { if (IS_EN && !LIC && settings.difficulty > 0) { settings.difficulty = 0; settings.keycaps = 0; } }   // EN free gate — every restore path re-heals; license lifts the gate; sync never lets an unlicensed device's set win (syncPack at:0), so the zh sibling keeps its tier
 healDiff();                                            // a zh-tier localStorage cannot leak into the EN free run (GRADE reads difficulty below)
 var prog = {};                                          // difficulty tier -> words already played; the deck leads with unseen ones next run
 function saveProg() { try { localStorage.setItem('wb-progress', JSON.stringify(prog)); } catch (e) {} }
@@ -930,7 +941,8 @@ function fmtCode(c) { return c.slice(0, 3) + '-' + c.slice(3); }
 function saveSyncCode() { try { localStorage.setItem('wb-sync-code', JSON.stringify(syncCode)); } catch (e) {} }
 function syncPack() {                                   // 本机可同步数据快照（settings 跟随「谁最近改过」判据 settingsAt）
   return { ach: { unlocked: ACH.unlocked, defuseTotal: ACH.defuseTotal, words: ACH.words, games: ACH.games, best: ACH.best, total: ACH.total, hist: ACH.hist },
-           pet: PET, prog: prog, review: REVIEW, known: KNOWN, set: { v: settings, at: IS_EN ? 0 : settingsAt } };   // EN free gate: this device's set never wins a merge (at 0 loses to any real stamp) — a gated tier can't reset the zh sibling; at 是毫秒时间戳——绝不能 | 0（int32 截断，2026-12-17 前后翻负，后写者赢整个反转）
+           pet: PET, prog: prog, review: REVIEW, known: KNOWN, lic: LIC,
+           set: { v: settings, at: (IS_EN && !LIC) ? 0 : settingsAt } };   // EN free gate: an unlicensed device's set never wins a merge (at 0 loses to any real stamp) — a gated tier can't reset the zh sibling; licensed 恢复后写者赢（自己改的档位能同步全家）；at 是毫秒时间戳——绝不能 | 0（int32 截断，2026-12-17 前后翻负，后写者赢整个反转）
 }
 function syncNorm(d) {                                  // 空档案/半档防御：远端 d:{} 时各子对象补零值 — 与 worker wbSyncMerge 的 ?. 兜底同义
   var a = d && d.ach && typeof d.ach === 'object' ? d.ach : {};
@@ -941,6 +953,7 @@ function syncNorm(d) {                                  // 空档案/半档防�
     prog: d && d.prog && typeof d.prog === 'object' ? d.prog : {},
     review: d && d.review && typeof d.review === 'object' ? d.review : {},
     known: d && d.known && typeof d.known === 'object' ? d.known : {},
+    lic: d && d.lic && typeof d.lic.code === 'string' && d.lic.code ? { code: String(d.lic.code).slice(0, 16), at: d.lic.at | 0 } : null,
     set: d && d.set && typeof d.set === 'object' ? d.set : null
   };
 }
@@ -958,6 +971,7 @@ function mergeSync(a, b) {                              // 双向合并：两台
     prog: mergeObjNum(a.prog, b.prog),
     review: mergeReview(a.review, b.review),
     known: Object.assign({}, a.known, b.known),
+    lic: (a.lic && a.lic.code) ? a.lic : ((b.lic && b.lic.code) ? b.lic : null),   // license：任一设备激活过即全解（并集语义）
     set: ((b.set && b.set.at) || 0) >= ((a.set && a.set.at) || 0) ? b.set : a.set   // 设置：谁最近改过听谁；双方都没动过（at 平手）跟随远端
   };
 }
@@ -1013,10 +1027,11 @@ function syncApply(d) {                                 // 合并结果落地本
   if (d.prog && typeof d.prog === 'object') for (var pk in d.prog) prog[pk] = Math.max(prog[pk] | 0, d.prog[pk] | 0);
   if (d.review && typeof d.review === 'object') REVIEW = d.review;
   if (d.known && typeof d.known === 'object') KNOWN = d.known;
+  if (d.lic && d.lic.code && !LIC) { LIC = d.lic; saveLic(); }   // license 先落地再 heal——放行随码同步进来的已购档位（顺序敏感：healDiff 读 LIC）
   var s = d.set;                                        // 设置落地：mergeSync 已按 at 裁决过赢家，这里只收本机 settings 已知的键（同 loadSave merge-back 纪律）
   if (s && s.v && typeof s.v === 'object') {
     for (var sk in settings) if (sk in s.v) settings[sk] = s.v[sk];
-    healDiff();                                         // EN free gate re-heals a synced zh tier before the derived rows read it
+    healDiff();                                         // EN free gate re-heals a synced zh tier before the derived rows read it (a licensed device passes through)
     settings.keycaps = settings.difficulty >= 2 ? 1 : 0; GRADE = settings.difficulty + 1;   // 派生项跟随（settingsTap 的难度切换同款）
     saveSet(s.at);                                      // 带远端 at：收进不刷 now——否则本机冒充「刚改过」，作者后续的真编辑会被自己反转掉
   }
@@ -1031,6 +1046,28 @@ function syncPush(silent) {                             // GET 远端 → 双向
   });
 }
 function syncSay(msg) { syncMsg = msg; }
+function redeemAct() {                                  // Family License 兑换：prompt 输码 → /api/wblic 激活（绑本机同步码）→ lic 落地放行
+  if (licensed()) { uiSnd('deny'); return; }            // FAMILY · ACTIVE 灰显行：点了只答 deny
+  if (/^\s*file:/i.test(location.href)) { syncSay(WBt('syncOnline')); uiSnd('deny'); return; }   // file:// 无 API，同 syncAct 的挡法
+  var raw = prompt(WBt('licPrompt'));
+  if (!raw) { syncMsg = null; return; }                 // 取消不算失败，文案归位
+  var c = raw.toUpperCase().replace(/[^2-9A-HJKMNP-Z]/g, '').slice(0, 16);   // 与 worker 同款规范化：去连字符/易混字符
+  if (c.length < 8) { syncSay(WBt('licBad')); uiSnd('deny'); return; }
+  syncSay(WBt('syncing'));
+  fetch('/api/wblic', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ code: c, sync: syncCode || '' }) })
+    .then(function (r) { return r.json().then(function (j) { return { st: r.status, j: j }; }); })
+    .then(function (res) {
+      if (res.st === 200 || res.st === 201) {
+        LIC = { code: c, at: Date.now() }; saveLic();
+        healDiff();                                     // 放行 free gate——激活时档位仍在 1，玩家自己去挑新档
+        syncPush(false).catch(function () {});          // lic 上云（fire-and-forget）：绑码的另一台设备下次拉取即全解
+        syncSay(WBt('licOk')); uiSnd('finish');
+      } else {
+        syncSay(res.st === 404 ? WBt('licBad') : res.st === 409 ? WBt('licUsed') : WBt('licFail')); uiSnd('deny');
+      }
+    })
+    .catch(function () { syncSay(WBt('licFail')); uiSnd('deny'); });
+}
 function syncAct(act) {                                 // 生成（↑ 发出：首点建码，再点把本机最新推上云）/ 输入（↓ 收进：输另一台的码合流）；结果文案落 syncMsg
   if (syncBusy) { uiSnd('deny'); return; }
   if (/^\s*file:/i.test(location.href)) { syncSay(WBt('syncOnline')); uiSnd('deny'); return; }
@@ -2163,7 +2200,7 @@ window.addEventListener('pointerup', function (e) {   // staged row changes land
     var lvx = e.clientX, lvy = e.clientY;
     var li3 = themeLvRowAt(lvx, lvy);
     if (li3 >= 0 && li3 !== settings.difficulty) {
-      if (IS_EN && li3 > 0) { uiSnd('deny'); floats.push({ txt: WBt('lvlLocked'), x: W / 2, y: H - 90, t: rawNow(), col: '#ffe14d', life: 1.6, fs: 15 }); }   // EN free gate: the tier wall answers here too
+      if (IS_EN && !licensed() && li3 > 0) { uiSnd('deny'); floats.push({ txt: WBt('lvlLocked'), x: W / 2, y: H - 90, t: rawNow(), col: '#ffe14d', life: 1.6, fs: 15 }); }   // EN free gate: the tier wall answers here too (license lifts it)
       else {
         settings.difficulty = li3; GRADE = li3 + 1; settings.keycaps = li3 >= 2 ? 1 : 0;   // keycaps 联动与设置面板同一规则
         saveSet(); uiSnd('move');
@@ -3423,10 +3460,11 @@ var RUN_LENS = [                       // words dealt per run — 5..20, the sma
 ];
 var TABS = [ { name: '玩法', en: 'PLAY' }, { name: '声音', en: 'SOUND' }, { name: '跟读', en: 'ECHO' }, { name: '成绩', en: 'SCORE' }, { name: '历史', en: 'HISTORY' }, { name: '关于', en: 'ABOUT' } ];   // settings tabs: play / sound / echo trio / score wall / run history / about
 var settingsTab = 0;
-function tabRows() { return SETTING_ROWS.filter(function (r) { return r.tab === settingsTab && !(r.key === 'keycaps' && IS_TOUCH) && !(r.key === 'themes' && !(THEMES && THEMES.groups && THEMES.groups.length)) && !(r.enOnly && !IS_EN); }); }   // touch hides the keycap pick: caps are always initials there, nothing to choose; 主题册行等组元数据就绪才亮 — draw 与命中同走 tabRows，不会错位
+function tabRows() { return SETTING_ROWS.filter(function (r) { return r.tab === settingsTab && !(r.key === 'keycaps' && IS_TOUCH) && !(r.key === 'themes' && !(THEMES && THEMES.groups && THEMES.groups.length)) && !(r.enOnly && !IS_EN) && !(r.key === 'unlock' && licensed()); }); }   // touch hides the keycap pick: caps are always initials there, nothing to choose; 主题册行等组元数据就绪才亮 — draw 与命中同走 tabRows，不会错位; licensed 后 unlock（购买出口）退役，redeem 行转 ACTIVE 灰显
 var SETTING_ROWS = [
   { key: 'difficulty', label: '单词难度',   en: 'WORD LEVEL', tone: true, voices: LEVELS, tab: 0, lockedFrom: IS_EN ? 1 : null },   // EN free gate: tier 1 only — grey + arrow-wall + deny is lockedFrom's existing language (zh 全免费不动，保护 XHS 存量用户)
-  { key: 'unlock',     label: '解锁全部 7 档', en: 'UNLOCK ALL LEVELS', enSub: 'wordbeat.onemac.fun', tab: 0, link: 'https://wordbeat.onemac.fun/?ref=wblock#preorder', enOnly: true },   // EN-only upgrade exit — straight to the landing pre-order card; ref marks the in-game lock as the source
+  { key: 'unlock',     label: '解锁全部 7 档', en: 'UNLOCK ALL LEVELS', enSub: 'wordbeat.onemac.fun', tab: 0, link: 'https://wordbeat.onemac.fun/?ref=wblock#preorder', enOnly: true },   // EN-only upgrade exit — straight to the landing pre-order card; ref marks the in-game lock as the source; licensed 后由 tabRows 隐藏
+  { key: 'redeem',     label: '输入激活码',   en: 'REDEEM CODE', enSub: 'from your purchase email', tab: 0, enOnly: true },   // Family License 兑换入口（/api/wblic 激活）— licensed 后显示 FAMILY · ACTIVE（灰，tap 无动作）
   { key: 'runLen',     label: '每局词数',   en: 'WORDS PER RUN', tone: true, voices: RUN_LENS, tab: 0 },
   { key: 'thump',      label: '撞击音效',   en: 'KEY THUMP', tone: true, voices: THUMPS, tab: 1 },
   { key: 'keycaps',    label: '键帽字母',   en: 'KEYCAPS',  tone: true, voices: KEYCAPS, tab: 0 },
@@ -3588,11 +3626,12 @@ function drawSettingsPanel() {
     if (i === setPress) { cx.fillStyle = 'rgba(255,255,255,0.09)'; roundRect(b.x + 14, ry - m.rowH / 2 + 5, b.w - 28, m.rowH - 10, 12); cx.fill(); }   // the finger's row lights up until release
     drawWordIcon(r.key, b.x + 42, ry + 2, 1.1, dim ? 'rgba(255,255,255,0.15)' : '#4ecdc4', 1.8);   // row icon leads the label
     cx.textAlign = 'left';
-    cx.fillStyle = dim ? 'rgba(255,255,255,0.28)' : 'rgba(255,255,255,0.88)';
+    cx.fillStyle = (dim || (r.key === 'redeem' && licensed())) ? 'rgba(255,255,255,0.28)' : 'rgba(255,255,255,0.88)';   // redeem 的 ACTIVE 态与 dim 行同灰——已激活，无动作可做
     cx.font = '600 17px ' + FONT;
     var lbl = r.key === 'version' ? (BUILD_STAMP || BUILD || WBt('verNone'))
-            : r.key === 'syncCode' ? (syncCode ? WBt('syncLbl') + fmtCode(syncCode) : WBt('syncNone')) : (IS_EN ? r.en : r.label);   // version/syncCode are live rows: deployed copies carry BUILD_STAMP (sed-injected) while BUILD only fills from the dev server's HEAD — reading BUILD alone left production at 版本 … forever
-    var twoLine = !IS_EN || r.enSub !== undefined || r.key === 'syncCode';   // zh 恒双行（主 zh + 副 en）；EN 只在有真副行数据（enSub）或动态 sync 行才双行——词卡册这类自解释行单行居中，不再画中文回显
+            : r.key === 'syncCode' ? (syncCode ? WBt('syncLbl') + fmtCode(syncCode) : WBt('syncNone'))
+            : r.key === 'redeem' && licensed() ? 'FAMILY · ACTIVE' : (IS_EN ? r.en : r.label);   // version/syncCode are live rows: deployed copies carry BUILD_STAMP (sed-injected) while BUILD only fills from the dev server's HEAD — reading BUILD alone left production at 版本 … forever; redeem 转 ACTIVE 灰显
+    var twoLine = !IS_EN || r.key === 'syncCode' || (r.key === 'redeem' ? !licensed() : r.enSub !== undefined);   // zh 恒双行（主 zh + 副 en）；EN 只在有真副行数据（enSub）或动态 sync 行才双行——词卡册这类自解释行单行居中，不再画中文回显; redeem 激活后单行灰显（enSub 退役），未激活双行提示来源
     cx.fillText(lbl, b.x + 62, ry + (twoLine ? -4 : 0));
     if (twoLine) {
       cx.fillStyle = dim ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.38)';
@@ -3622,6 +3661,21 @@ function drawSettingsPanel() {
         cx.stroke();
       }
     } else if (r.tone) drawToneRow(b.x + b.w - 30, ry, r);
+    else if (r.key === 'redeem') {                     // license 行：无 tone/link 语义，落不到 drawToggle——ACTIVE 画对勾，未激活画 chevron ›（暗示进输入流，样式复用 nav）
+      var ax = b.x + b.w - 46;
+      cx.lineCap = 'round'; cx.lineJoin = 'round';
+      if (licensed()) {
+        cx.strokeStyle = 'rgba(78,205,196,0.85)'; cx.lineWidth = 3;
+        cx.beginPath();
+        cx.moveTo(ax - 8, ry); cx.lineTo(ax - 2, ry + 7); cx.lineTo(ax + 9, ry - 7);
+        cx.stroke();
+      } else {
+        cx.strokeStyle = 'rgba(255,255,255,0.35)'; cx.lineWidth = 3;
+        cx.beginPath();
+        cx.moveTo(ax - 4, ry - 9); cx.lineTo(ax + 5, ry); cx.lineTo(ax - 4, ry + 9);
+        cx.stroke();
+      }
+    }
     else drawToggle(b.x + b.w - 30, ry, settings[r.key], dim);
     }
     cx.restore();
@@ -3768,7 +3822,7 @@ function drawToggle(xRight, cy, on, dim) {
 }
 function drawToneRow(xRight, cy, r) {  // ‹ voice name › with an instant preview on change — any voice list
   var list = r.voices || TONES, val = settings[r.key];
-  var locked = r.lockedFrom != null && val >= r.lockedFrom;   // locked tiers read grey, not teal
+  var locked = r.lockedFrom != null && !licensed() && val >= r.lockedFrom;   // locked tiers read grey, not teal (license lifts the wall)
   cx.textAlign = 'center';
   var label = IS_EN ? vName(list[val]) : list[val].name + ' · ' + list[val].en, fs = 16;   // long names shrink to fit between the arrows; starts under the 17px row label
   cx.font = '600 ' + fs + 'px ' + FONT;
@@ -3777,13 +3831,13 @@ function drawToneRow(xRight, cy, r) {  // ‹ voice name › with an instant pre
   cx.fillText(label, xRight - 96, cy - 4);
   cx.fillStyle = 'rgba(255,255,255,0.35)';
   cx.font = '11px ' + FONT;
-  var gated = r.key === 'difficulty' && r.lockedFrom != null && val + 1 === r.lockedFrom;   // EN free gate: the counter reads as the why — the dimmed › is the what
+  var gated = r.key === 'difficulty' && !licensed() && r.lockedFrom != null && val + 1 === r.lockedFrom;   // EN free gate: the counter reads as the why — the dimmed › is the what (license retires the sign)
   cx.fillText(gated ? WBt('lvlLocked') : (val + 1) + ' / ' + list.length, xRight - 96, cy + 16);
   cx.font = '600 22px ' + FONT;
   var hi = 'rgba(255,255,255,0.75)', dim = 'rgba(255,255,255,0.18)';   // arrows dim at the walls: nowhere left to walk
   cx.fillStyle = val > 0 ? hi : dim;
   cx.fillText('‹', xRight - 186, cy - 1);
-  cx.fillStyle = val + 1 < (r.lockedFrom != null ? r.lockedFrom : list.length) ? hi : dim;
+  cx.fillStyle = val + 1 < (r.lockedFrom != null && !licensed() ? r.lockedFrom : list.length) ? hi : dim;
   cx.fillText('›', xRight - 6, cy - 1);
 }
 var setPress = -9;                     // settings row the finger is resting on (tab-internal index) — highlit until release
@@ -3821,6 +3875,7 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
     if (Math.abs(y - ry) > b.m.rowH / 2 - 6) continue;
     if (r.nav) { bookFrom = settingsFromPlay ? 'play' : 'start'; settingsOpen = false; settingsFromPlay = false; uiSnd('close'); if (r.key === 'pet') { state = 'pet'; } else if (r.key === 'themes') { state = 'themes'; window.bookScroll = 0; floats = []; } else { state = 'book'; window.bookScroll = 0; floats = []; } return; }   // in-app page: panel hands off to the card book / theme book / the otter — NEVER closeSettings() here, its fromPlay path un-pauses and the run keeps playing blind behind the page; pet's exit reads bookFrom too, so a pause-time visit walks back into the paused run; the book's floats=[] is the same frozen-float guard as its start-page entry
     if (r.link) { window.open(r.link, '_blank'); return; }   // about rows jump out — a tap is a user gesture, so no popup block
+    if (r.key === 'redeem') { redeemAct(); return; }  // Family License：整行是热区（未激活输码激活；已激活灰显无动作——redeemAct 内部挡）
     if (r.key === 'syncCode') {                       // 双 icon 命中：热区与绘制中心对齐（gen 画在 sxr-88、pull 在 sxr-30），无缝连续区间
       var sxr = b.x + b.w - 30;
       if (x >= sxr - 22) { syncAct('pull'); return; }   // 输入↓ 区 [-22, +∞)——icon 中心 sxr（贴右，与其他行控件同列）
@@ -3831,7 +3886,7 @@ function settingsTap(x, y) {           // toggles flip in place; outside the car
     if (r.tone) {
       var xr = b.x + b.w - 30, list = r.voices || TONES;
       ensureAudio();                                 // panel taps are user gestures — legal to create the context here
-      var lk = r.lockedFrom != null ? r.lockedFrom : list.length;   // the last entry is a real stop, not a locked tier
+      var lk = r.lockedFrom != null && !licensed() ? r.lockedFrom : list.length;   // the last entry is a real stop, not a locked tier (license lifts the wall)
       if (x > xr - 206 && x < xr - 166) { if (settings[r.key] > 0) { settings[r.key]--; saveSet(); if (r.key === 'runLen') retuneRun(); } else { uiSnd('deny'); return; } }            // ‹ walks down; the wall answers with its deny alone — no close tick or preview stacked on top
       else if (x > xr - 26 && x < xr + 14) { if (settings[r.key] + 1 < lk) { settings[r.key]++; saveSet(); if (r.key === 'runLen') retuneRun(); } else { uiSnd('deny'); return; } }    // › stops at the first locked tier — the wall answers too
       else if (!(x > xr - 166 && x < xr - 26)) return;   // tapping the voice name re-previews the current pick
