@@ -1,0 +1,36 @@
+# 自定义 robots.txt 覆盖 CF content-signals 注入（2026-12-16）：子域独立收敛 canonical，
+# Sitemap 行让 Googlebot 自动发现收录，无需 GSC 手动提交
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# AI 爬虫显式放行（对齐主域纪律：能带来 AI 引用/推荐的放，纯训练类不放）
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+
+User-agent: Applebot
+Allow: /
+Disallow: /api/
+
+Sitemap: https://wordbeat.onemac.fun/sitemap.xml
