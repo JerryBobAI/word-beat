@@ -8,6 +8,9 @@ const words = JSON.parse(fs.readFileSync(path.join(ROOT, 'words.json'), 'utf8'))
 const wset = new Set(words.map(w => w.word));
 const final = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools', 'roots-final.json'), 'utf8'));
 const themes = JSON.parse(fs.readFileSync(path.join(ROOT, 'themes.json'), 'utf8'));
+// EN 教学层：词根释义英文映射（tools/roots-en.json，roots-en-gen.cjs 生成）——缺文件时 mEn 缺省，前端回退中文
+const enMap = fs.existsSync(path.join(__dirname, 'roots-en.json'))
+  ? JSON.parse(fs.readFileSync(path.join(__dirname, 'roots-en.json'), 'utf8')) : {};
 
 const roots = [];
 const unknown = [];
@@ -16,7 +19,7 @@ for (const [id, [m, ws]] of Object.entries(final)) {
   const ok = ws.filter(w => wset.has(w));
   for (const w of ws) if (!wset.has(w)) unknown.push(id + '/' + w);
   if (ok.length < 2) { dropped.push(id + '(' + ok.length + ')'); continue; }
-  roots.push({ id, m, w: ok });
+  roots.push({ id, m, mEn: enMap[id], w: ok });
 }
 roots.sort((a, b) => b.w.length - a.w.length || a.id.localeCompare(b.id));
 
