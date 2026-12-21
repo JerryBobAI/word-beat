@@ -58,7 +58,8 @@ var WB = {   // UI copy [zh, en] — WBt() picks; word/sentence translations & r
   lvlLocked: ['第 1 档免费', 'Level 1 free · 6 more in full'],
   undoArm: ['再点一下取消已会', 'Tap again to undo'],
   tapCont: ['点按继续 ▸', 'Tap to continue ▸'],
-  spaceCont: ['按 空格 继续 ▸', 'Press SPACE to continue ▸'],
+  spaceCont: ['点按或按空格继续 ▸', 'Tap or press Space to continue ▸'],
+  typeSentence: ['照着打出整句', 'Type the sentence'],
   repWord: ['跟读 REPEAT', 'REPEAT'],
   repFull: ['跟读全文 WHOLE SENTENCE', 'REPEAT WHOLE SENTENCE'],
   repChunk: ['跟读 ', 'REPEAT '],
@@ -3036,6 +3037,12 @@ function draw() {
     var doneA = typing.doneAt > 0 ? Math.max(0.55, 1 - Math.max(0, t - typing.doneAt - 0.8) * 0.5) : 1;
     var errHot = typing.errAt > 0 && t - typing.errAt < 0.28 && typing.doneAt < 0;
     cx.save();
+    if (typing.doneAt < 0) {
+      cx.font = '600 ' + (W < 480 ? 15 : 18) + 'px ' + FONT;
+      cx.textAlign = 'center';
+      cx.fillStyle = 'rgba(255,255,255,0.85)';
+      cx.fillText(WBt('typeSentence'), W / 2, tyY - tyFs - 12);
+    }
     cx.translate(tyErr, 0);
     var tRow = 0;
     for (ti = 0; ti < typing.text.length; ti++) {
