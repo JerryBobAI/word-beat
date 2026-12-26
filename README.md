@@ -4,12 +4,12 @@
 
 在线玩：[onemac.fun/study/word-beat/](https://onemac.fun/study/word-beat/) ｜ 档案页：[onemac.fun/works/word-beat/](https://onemac.fun/works/word-beat/)
 
-![单词节拍首页，按空格开始拼读](docs/screenshots/home.jpg)
+![national 的三个音节沿不同轨道落下](docs/screenshots/play.jpg)
 
 <details>
-<summary>national 的三个音节沿不同轨道落下</summary>
+<summary>查看游戏启动页</summary>
 
-![national 的三个音节沿不同轨道落下](docs/screenshots/play.jpg)
+![单词节拍首页，按空格开始拼读](docs/screenshots/home.jpg)
 
 </details>
 
