@@ -4,6 +4,15 @@
 
 在线玩：[onemac.fun/study/word-beat/](https://onemac.fun/study/word-beat/) ｜ 档案页：[onemac.fun/works/word-beat/](https://onemac.fun/works/word-beat/)
 
+![单词节拍首页，按空格开始拼读](docs/screenshots/home.jpg)
+
+<details>
+<summary>national 的三个音节沿不同轨道落下</summary>
+
+![national 的三个音节沿不同轨道落下](docs/screenshots/play.jpg)
+
+</details>
+
 Word Beat is a browser rhythm game for kids: the syllables of a word become falling notes. Hit a note and the syllable is spoken; clear the word and it plays back. The word bank grows with the child, from grade-school starters to CET-6 exam lists. No signup — everything runs in one HTML file.
 
 ## 玩法
